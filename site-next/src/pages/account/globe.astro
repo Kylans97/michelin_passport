@@ -280,17 +280,18 @@ import '../../styles/account.css';
         }),
       ]);
       countries = decodeOutlines(outlines);
-      // One pin per place, however many stamps it has (PassportFilterResult.of).
+      // One pin per place, however many visits it has (PassportFilterResult.of):
+      // every place visited, stamp or not, as the app's globe.
       const byPlace = new Map<string, Place>();
-      for (const s of passport.stamps) {
+      for (const s of passport.entries) {
         if (s.latitude === null || s.longitude === null) continue;
         const p = byPlace.get(s.placeId) ?? { id: s.placeId, kind: s.kind, name: s.name, city: s.city, latitude: s.latitude, longitude: s.longitude, stamps: [] };
         p.stamps.push(s);
         byPlace.set(s.placeId, p);
       }
       places = [...byPlace.values()];
-      visited = new Set(passport.countryCodes);
-      const n = places.length, c = passport.countryCodes.length;
+      visited = new Set(passport.entries.map((s) => s.countryCode).filter(Boolean));
+      const n = places.length, c = visited.size;
       $('[data-summary]').textContent = n ? `${n} place${n === 1 ? '' : 's'} in ${c} countr${c === 1 ? 'y' : 'ies'}` : 'Nothing on your globe yet';
       // Opens on the whole globe, turned towards the member's places; a
       // pin, the list or the zoom buttons take it closer.
@@ -314,7 +315,12 @@ import '../../styles/account.css';
           flyTo(clampCamera({ latitude: p.latitude, longitude: p.longitude, zoom: Math.max(camera.zoom, 4) }), () => openCard([p]));
         });
         name.append(button);
-        text.append(name, el('p', 'saved-meta', `${describe(p)} · ${p.stamps.length} stamp${p.stamps.length === 1 ? '' : 's'}`));
+        // Stamps, not visits (20261101930000); a place without one shows its visits.
+        const stamps = p.stamps.filter((s) => s.earnsStamp).length;
+        const count = stamps > 0
+          ? `${stamps} stamp${stamps === 1 ? '' : 's'}`
+          : `${p.stamps.length} ${p.kind === 'hotel' ? 'stay' : 'visit'}${p.stamps.length === 1 ? '' : 's'}`;
+        text.append(name, el('p', 'saved-meta', `${describe(p)} · ${count}`));
         li.append(text);
         list.append(li);
       }

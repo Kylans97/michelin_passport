@@ -1,8 +1,11 @@
 // The member's Passport, read-only, built the way the app builds it
 // (lib/features/passport/own_passport_loader.dart, passport_stamp_source
-// .dart, passport_booklet_data.dart): one stamp per visit, stay and
-// confirmed event attendance, never per venue; awards as they were at the
-// visit; the last five calendar years. Nothing here writes: a stamp is made
+// .dart, passport_booklet_data.dart): one stamp per stamping visit, stay
+// and confirmed event attendance, never per venue; awards as they were at
+// the visit; every year. A restaurant visit stamps only when the server's
+// earns_stamp(visits) says so (a MICHELIN star or World's 50 Best at the
+// visit, 20261101930000); every visit, stamp or not, is kept in [entries]
+// for the Visited list and the globe. Nothing here writes: a stamp is made
 // only in the app, when a visit is recorded or attendance confirmed.
 import { supabase } from './client';
 import { catalogue } from './catalogue';
@@ -28,25 +31,46 @@ export interface Stamp {
   longitude: number | null;
   /** The venue or event id, so repeat visits collapse to one pin on the globe. */
   placeId: string;
+  /** Whether this visit earns a stamp; always true for stays and events. */
+  earnsStamp: boolean;
+}
+
+/** One row of the Visited list: a restaurant or hotel, every visit to it. */
+export interface VisitedPlace {
+  placeId: string;
+  kind: 'restaurant' | 'hotel';
+  name: string;
+  city: string;
+  visits: number;
+  stamps: number;
+  /** YYYY-MM-DD of the latest visit. */
+  last: string;
+  /** The latest visit's own page. */
+  href: string;
 }
 
 export interface Passport {
   name: string;
   memberNumber: number | null;
+  /** Stamping visits, stays and events only, oldest first: the booklet. */
   stamps: Stamp[];
+  /** Every visit, stay and event, stamp or not, oldest first. */
+  entries: Stamp[];
+  /** Every restaurant and hotel visited, one row per place, latest first. */
+  visited: VisitedPlace[];
   countryCodes: string[];
   stars: number;
   firstYear: number | null;
 }
 
-interface VisitRow { id: string; entity_type: 'restaurant' | 'hotel'; entity_id: string; visited_on: string; stars_at_visit: number | null; keys_at_visit: number | null }
+interface VisitRow { id: string; entity_type: 'restaurant' | 'hotel'; entity_id: string; visited_on: string; stars_at_visit: number | null; keys_at_visit: number | null; earns_stamp: boolean | null }
 interface EventRow { id: string; name: string; start_date: string; city: string | null; country_code: string; event_type: string | null; latitude: number | null; longitude: number | null }
 
 export async function loadPassport(userId: string): Promise<Passport> {
   const db = supabase();
   const [profile, visits, attendance] = await Promise.all([
     db.from('profiles').select('display_name, username, member_number').eq('id', userId).maybeSingle(),
-    db.from('visits').select('id, entity_type, entity_id, visited_on, stars_at_visit, keys_at_visit').eq('user_id', userId),
+    db.from('visits').select('id, entity_type, entity_id, visited_on, stars_at_visit, keys_at_visit, earns_stamp').eq('user_id', userId),
     db.from('event_confirmed_attendance').select('id, event_id').eq('user_id', userId),
   ]);
   for (const r of [profile, visits, attendance]) if (r.error) throw r.error;
@@ -79,7 +103,7 @@ export async function loadPassport(userId: string): Promise<Passport> {
 
   const stamps: Stamp[] = [];
   for (const v of visitRows) {
-    const base = { id: v.id, date: v.visited_on, href: `/account/visit?id=${v.id}`, placeId: v.entity_id, eventType: null };
+    const base = { id: v.id, date: v.visited_on, href: `/account/visit?id=${v.id}`, placeId: v.entity_id, eventType: null, earnsStamp: v.entity_type === 'hotel' || v.earns_stamp !== false };
     if (v.entity_type === 'restaurant') {
       const built = cat.r[v.entity_id];
       const other = liveRestaurants.get(v.entity_id);
@@ -113,18 +137,34 @@ export async function loadPassport(userId: string): Promise<Passport> {
     stamps.push({
       id: a.id, kind: 'event', name: e.name, city: e.city ?? '', countryCode: e.country_code, date: e.start_date,
       stars: null, keys: null, eventType: TYPE_LABELS[e.event_type ?? ''] ?? 'Event',
-      href: built ? `/events/${built[0]}` : null, latitude: e.latitude, longitude: e.longitude, placeId: e.id,
+      href: built ? `/events/${built[0]}` : null, latitude: e.latitude, longitude: e.longitude, placeId: e.id, earnsStamp: true,
     });
   }
 
-  // "Tot vijf jaar terug": this year and the four before it, as the app.
-  const cutoff = new Date().getFullYear() - 4;
-  const kept = stamps.filter((s) => Number(s.date.slice(0, 4)) >= cutoff).sort((a, b) => a.date.localeCompare(b.date));
+  // Every year, as the app since 1.11.0 ("Show all years"); only stamping
+  // visits go in the booklet.
+  const entries = stamps.sort((a, b) => a.date.localeCompare(b.date));
+  const kept = entries.filter((s) => s.earnsStamp);
+
+  const byPlace = new Map<string, VisitedPlace>();
+  for (const s of entries) {
+    if (s.kind === 'event') continue;
+    const key = `${s.kind}:${s.placeId}`;
+    const place = byPlace.get(key) ?? { placeId: s.placeId, kind: s.kind, name: s.name, city: s.city, visits: 0, stamps: 0, last: s.date, href: s.href ?? '' };
+    place.visits += 1;
+    if (s.earnsStamp) place.stamps += 1;
+    if (s.date >= place.last) { place.last = s.date; place.href = s.href ?? place.href; }
+    byPlace.set(key, place);
+  }
+  const visited = [...byPlace.values()].sort((a, b) => b.last.localeCompare(a.last));
+
   const p = profile.data as { display_name: string | null; username: string | null; member_number: number | null } | null;
   return {
     name: p?.display_name?.trim() || p?.username || '',
     memberNumber: p?.member_number ?? null,
     stamps: kept,
+    entries,
+    visited,
     countryCodes: [...new Set(kept.map((s) => s.countryCode).filter(Boolean))].sort(),
     // A sum over stamps, not venues, as PassportVolume.stars.
     stars: kept.reduce((sum, s) => sum + (s.kind === 'restaurant' ? s.stars ?? 0 : 0), 0),
