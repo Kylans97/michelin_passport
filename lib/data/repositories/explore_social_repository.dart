@@ -11,8 +11,13 @@ import 'visited_repository.dart';
 class ExploreFriendsFeed {
   final List<FriendVisitItem> recent;
   final List<FriendFavourite> favourites;
+  final List<TasteMatch> tasteMatches;
 
-  const ExploreFriendsFeed({required this.recent, required this.favourites});
+  const ExploreFriendsFeed({
+    required this.recent,
+    required this.favourites,
+    this.tasteMatches = const [],
+  });
 
   static const empty = ExploreFriendsFeed(recent: [], favourites: []);
 }
@@ -32,7 +37,8 @@ class ExploreSocialRepository {
   final VisitedRepository _visits;
   final PhotoRepository _photos;
 
-  /// "From your friends" and "Your friends' favourites". Five requests at
+  /// "From your friends", "Your friends' favourites" and "Friends with
+  /// your taste". Five requests at
   /// most: friends, their visible visits (+ one restaurants and one hotels
   /// lookup, in VisitedRepository), the viewer's own visited venues, and
   /// the cover photos of the cards that will actually show.
@@ -68,6 +74,11 @@ class ExploreSocialRepository {
     return ExploreFriendsFeed(
       recent: recent,
       favourites: selectFriendsFavourites(
+        friends: friends,
+        visitsByFriend: visitsByFriend,
+        viewerVisitedKeys: visitedKeys,
+      ),
+      tasteMatches: selectFriendsWithYourTaste(
         friends: friends,
         visitsByFriend: visitsByFriend,
         viewerVisitedKeys: visitedKeys,

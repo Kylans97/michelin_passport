@@ -171,6 +171,60 @@ void main() {
     });
   });
 
+  group('selectFriendsWithYourTaste', () {
+    final r4 = RestaurantVenue(_restaurant('r4'));
+    test('friends with at least three places in common, most first', () {
+      final matches = selectFriendsWithYourTaste(
+        friends: [anna, bas, cas],
+        visitsByFriend: {
+          'Anna': [
+            for (final v in [r1, r2, r3])
+              _entry(v, [_visit('Anna', v, DateTime(2026, 5, 1))]),
+          ],
+          'Bas': [
+            for (final v in [r1, r2, r3, h1])
+              _entry(v, [_visit('Bas', v, DateTime(2026, 5, 1))]),
+          ],
+          // Two in common, plus one the viewer hasn't been to.
+          'Cas': [
+            for (final v in [r1, r2, r4])
+              _entry(v, [_visit('Cas', v, DateTime(2026, 5, 1))]),
+          ],
+        },
+        viewerVisitedKeys: {'r:r1', 'r:r2', 'r:r3', 'h:h1'},
+      );
+      expect(
+        [for (final m in matches) '${m.friend.label}:${m.sharedPlaces}'],
+        ['Bas:4', 'Anna:3'],
+      );
+    });
+
+    test('never anyone who is not a friend, nothing without visits', () {
+      final strangerVisits = {
+        'Stranger': [
+          for (final v in [r1, r2, r3])
+            _entry(v, [_visit('Stranger', v, DateTime(2026, 5, 1))]),
+        ],
+      };
+      expect(
+        selectFriendsWithYourTaste(
+          friends: [anna],
+          visitsByFriend: strangerVisits,
+          viewerVisitedKeys: {'r:r1', 'r:r2', 'r:r3'},
+        ),
+        isEmpty,
+      );
+      expect(
+        selectFriendsWithYourTaste(
+          friends: [anna],
+          visitsByFriend: {'Anna': strangerVisits['Stranger']!},
+          viewerVisitedKeys: const {},
+        ),
+        isEmpty,
+      );
+    });
+  });
+
   test('labels name friends, never a score, and members never by name', () {
     expect(friendsLovedLabel([anna]), 'Loved by Anna');
     expect(friendsLovedLabel([anna, bas]), 'Loved by Anna & Bas');
@@ -266,6 +320,35 @@ void main() {
       expect(tapped, same(r2));
     });
 
+    testWidgets('Friends with your taste names friends, opens the profile', (
+      tester,
+    ) async {
+      Friendship? tapped;
+      await tester.pumpWidget(
+        _wrap(
+          FriendsWithYourTasteSection(
+            matches: [TasteMatch(friend: bas, sharedPlaces: 6)],
+            onTapFriend: (f) => tapped = f,
+          ),
+        ),
+      );
+      expect(find.text('FRIENDS WITH YOUR TASTE'), findsOneWidget);
+      expect(find.text('6 places in common'), findsOneWidget);
+      await tester.tap(find.text('Bas'));
+      expect(tapped, same(bas));
+    });
+
+    testWidgets('Friends with your taste renders nothing when empty', (
+      tester,
+    ) async {
+      await tester.pumpWidget(
+        _wrap(
+          FriendsWithYourTasteSection(matches: const [], onTapFriend: (_) {}),
+        ),
+      );
+      expect(find.text('FRIENDS WITH YOUR TASTE'), findsNothing);
+    });
+
     for (final scale in [1.0, 1.6, 2.0]) {
       testWidgets('cards fit the rail at text scale $scale', (tester) async {
         await tester.pumpWidget(
@@ -290,6 +373,15 @@ void main() {
                 PopularWithMembersSection(
                   venues: [PopularVenue(venue: h1, memberCount: 12)],
                   onTapVenue: (_) {},
+                ),
+                FriendsWithYourTasteSection(
+                  matches: [
+                    TasteMatch(
+                      friend: _friend('Annabelle van der Berg-Achternaam'),
+                      sharedPlaces: 24,
+                    ),
+                  ],
+                  onTapFriend: (_) {},
                 ),
               ],
             ),

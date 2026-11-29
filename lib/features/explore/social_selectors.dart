@@ -161,6 +161,55 @@ List<FriendFavourite> selectFriendsFavourites({
   return favourites.take(limit).toList();
 }
 
+/// One row in "Friends with your taste": a friend and how many places
+/// you have both been to.
+class TasteMatch {
+  final Friendship friend;
+  final int sharedPlaces;
+
+  const TasteMatch({required this.friend, required this.sharedPlaces});
+}
+
+/// Fewest places in common before a friend counts as sharing your taste.
+const tasteMatchMinShared = 3;
+
+/// "Friends with your taste": friends whose shared visits overlap most
+/// with where the viewer has been ([viewerVisitedKeys], `r:`/`h:` keys),
+/// at least [tasteMatchMinShared] places in common, most first, then by
+/// name. Friends only (product owner, 2026-11-29): members who are not
+/// your friends are never named, and only a friend's visits marked
+/// `friends` are ever in [visitsByFriend]. Ranking among friends is
+/// allowed by PRODUCT_RULES.
+List<TasteMatch> selectFriendsWithYourTaste({
+  required List<Friendship> friends,
+  required Map<String, List<VenueEntry>> visitsByFriend,
+  required Set<String> viewerVisitedKeys,
+  int limit = 3,
+}) {
+  if (viewerVisitedKeys.isEmpty) return const [];
+  final matches = <TasteMatch>[];
+  for (final friend in friends) {
+    final shared = {
+      for (final entry
+          in visitsByFriend[friend.friendId] ?? const <VenueEntry>[])
+        if (viewerVisitedKeys.contains(venueKey(entry.venue)))
+          venueKey(entry.venue),
+    };
+    if (shared.length >= tasteMatchMinShared) {
+      matches.add(TasteMatch(friend: friend, sharedPlaces: shared.length));
+    }
+  }
+  matches.sort((a, b) {
+    final byShared = b.sharedPlaces.compareTo(a.sharedPlaces);
+    if (byShared != 0) return byShared;
+    return a.friend.label.compareTo(b.friend.label);
+  });
+  return matches.take(limit).toList();
+}
+
+/// "6 places in common".
+String sharedPlacesLabel(int count) => '$count places in common';
+
 /// "Loved by Anna", "Loved by Anna & Bas", "Loved by Anna & 2 friends".
 /// Names only, never a score: a friend's verdict is one tap further, on
 /// their visit.

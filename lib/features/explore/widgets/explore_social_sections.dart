@@ -1,6 +1,10 @@
 import 'package:flutter/material.dart';
+import '../../../core/constants/app_colors.dart';
 import '../../../core/theme/cs_spacing.dart';
+import '../../../core/theme/cs_typography.dart';
+import '../../../models/friendship.dart';
 import '../../../models/passport_venue.dart';
+import '../../friends/widgets/identity_row.dart';
 import '../social_selectors.dart';
 import 'explore_discovery_cards.dart';
 import 'explore_discovery_sections.dart'
@@ -143,6 +147,74 @@ class PopularWithMembersSection extends StatelessWidget {
             onTap: () => onTapVenue(popular.venue),
           ),
       ],
+    );
+  }
+}
+
+/// "FRIENDS WITH YOUR TASTE": up to three friends whose shared visits
+/// overlap most with yours, as quiet rows in one ivory card. Friends only
+/// (product owner, 2026-11-29); tapping opens the friend's profile.
+class FriendsWithYourTasteSection extends StatelessWidget {
+  final List<TasteMatch> matches;
+  final ValueChanged<Friendship> onTapFriend;
+
+  const FriendsWithYourTasteSection({
+    super.key,
+    required this.matches,
+    required this.onTapFriend,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    if (matches.isEmpty) return const SizedBox.shrink();
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(
+        CsSpacing.pageHorizontal,
+        CsSpacing.section,
+        CsSpacing.pageHorizontal,
+        0,
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          const DiscoverySectionHeader(
+            title: 'FRIENDS WITH YOUR TASTE',
+            subtitle: 'Friends who have been where you have.',
+          ),
+          const SizedBox(height: CsSpacing.base),
+          Container(
+            padding: const EdgeInsets.symmetric(
+              horizontal: CsSpacing.md,
+              vertical: CsSpacing.xs,
+            ),
+            decoration: BoxDecoration(
+              color: AppColors.ivory,
+              borderRadius: BorderRadius.circular(CsRadius.card),
+              border: Border.all(
+                color: AppColors.subtleBorderLight,
+                width: 0.5,
+              ),
+            ),
+            child: Column(
+              children: [
+                for (final match in matches)
+                  IdentityRow(
+                    label: match.friend.label,
+                    username: match.friend.username,
+                    avatarUrl: match.friend.avatarUrl,
+                    trailing: Text(
+                      sharedPlacesLabel(match.sharedPlaces),
+                      style: CsTypography.metadata.copyWith(
+                        color: AppColors.taupe,
+                      ),
+                    ),
+                    onTap: () => onTapFriend(match.friend),
+                  ),
+              ],
+            ),
+          ),
+        ],
+      ),
     );
   }
 }

@@ -26,6 +26,7 @@ import '../../data/repositories/restaurant_repository.dart';
 import '../../models/cuisine_family.dart';
 import '../../models/event.dart';
 import '../../models/hotel.dart';
+import '../../models/friendship.dart';
 import '../../models/journey.dart';
 import '../../models/passport_venue.dart';
 import '../../models/restaurant.dart';
@@ -34,7 +35,7 @@ import '../../models/vineyard.dart';
 import '../events/event_detail_screen.dart';
 import '../events/events_screen.dart';
 import '../friends/friend_profile_screen.dart'
-    show FriendVenueVisit, openVisitDetail;
+    show FriendProfileScreen, FriendVenueVisit, openVisitDetail;
 import '../guides/guides_screen.dart';
 import '../guides/widgets/guide_destination_row.dart';
 import '../hotels/hotel_detail_screen.dart';
@@ -75,10 +76,10 @@ import 'widgets/explore_social_sections.dart';
 /// EventsRepository.loadEvents(), and buildIlikeOrFilter's own note on the
 /// untrimmed-query bug this already fixed).
 ///
-/// Discovery also carries three social sections (testers' feedback,
-/// 2026-11-29): "From your friends" and "Your friends' favourites" from
-/// visits friends shared with friends, and "Popular with members" as
-/// anonymous totals only. Each is hidden until it has something to show.
+/// Discovery also carries four social sections (testers' feedback,
+/// 2026-11-29): "From your friends", "Your friends' favourites" and
+/// "Friends with your taste" from visits friends shared with friends, and
+/// "Popular with members" as anonymous totals only. Each is hidden until it has something to show.
 class ExploreScreen extends StatefulWidget {
   const ExploreScreen({super.key});
 
@@ -499,6 +500,13 @@ class _ExploreScreenState extends State<ExploreScreen> {
     HotelVenue(:final hotel) => _openHotel(hotel),
   };
 
+  void _openFriendProfile(Friendship friend) => Navigator.push(
+    context,
+    MaterialPageRoute(
+      builder: (_) => FriendProfileScreen(userId: friend.friendId),
+    ),
+  );
+
   void _openFriendVisit(FriendVisitItem item) =>
       openVisitDetail(context, FriendVenueVisit(item.venue, item.visit));
 
@@ -680,6 +688,15 @@ class _ExploreScreenState extends State<ExploreScreen> {
         builder: (context, snap) => FriendsFavouritesSection(
           favourites: snap.data?.favourites ?? const [],
           onTapVenue: _openVenue,
+        ),
+      ),
+    ),
+    SliverToBoxAdapter(
+      child: FutureBuilder<ExploreFriendsFeed>(
+        future: _friendsFeedFuture,
+        builder: (context, snap) => FriendsWithYourTasteSection(
+          matches: snap.data?.tasteMatches ?? const [],
+          onTapFriend: _openFriendProfile,
         ),
       ),
     ),
