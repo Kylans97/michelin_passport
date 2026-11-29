@@ -4,7 +4,8 @@
 -- owner on 2026-11-29 ("Kan je het restaurant sushi Misaki en Tewatashi sushi
 -- toevoegen, beide in Amsterdam. En Bar Berta en Louise Petit in Rotterdam").
 --
--- NOT APPLIED. Written 2026-11-29.
+-- APPLIED 2026-11-29 (step 1), on the product owner's go ("Yes, add all
+-- four"), as rest_4256 to rest_4259. QA-587. Written 2026-11-29.
 --
 -- None is in MICHELIN. BAG points. Tewatashi's own site gives no address:
 -- Govert Flinckstraat 326HS per Google, stored as the BAG unit 326H.

@@ -37,6 +37,24 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-11-29 — Mantelier Selection: Sushi Misaki, Tewatashi Sushi (Amsterdam), Bar Berta, Louise Petit (Rotterdam) (QA-587)
+
+| | |
+|---|---|
+| Applied | 2026-11-29, to production, at the product owner's request ("Yes, add all four"). One statement: four restaurants and their Selection entries |
+| Migration | None. Data SQL only |
+| Data file | `supabase/data/enrichment/editorial_selection/prepared_insert_20261129f.sql`. Evidence: `candidates_20261129f.csv` in the same folder |
+
+**Added.** All `editorial_selection`, `michelin_stars` NULL, `selected_on` 2026-11-29: `rest_4256` Sushi Misaki (Van Woustraat 224H, Amsterdam), `rest_4257` Tewatashi Sushi (Govert Flinckstraat 326H, Amsterdam), `rest_4258` Bar Berta (Calandstraat 6B, Rotterdam), `rest_4259` Louise Petit (Veerhaven 12-13b, Rotterdam). BAG points, Place IDs reopened on their listings. None in MICHELIN.
+
+**Before the write.** Highest code was 4255. Within 150 m only Zeezout (`rest_0121`) and Mont Blanc (`rest_4208`), both different venues. Bar Berta and Louise Petit share a latitude exactly; checked in the BAG, both are right. Step 1 was checked with `explain` first.
+
+**Checked after the apply.** All four in `editorial_selections` with `removed_on` NULL.
+
+**Still open.** QA-587.
+
+---
+
 # 2026-11-29 — Mantelier Selection: sixteen in Lisbon, Madrid, Andalusia, València and Amsterdam (QA-584 to QA-586)
 
 | | |
