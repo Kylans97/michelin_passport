@@ -148,10 +148,9 @@ class _TileInitial extends StatelessWidget {
     return Center(
       child: Text(
         initial,
-        style: CsTypography.editorialTitle(
-          size: 22,
-          italic: true,
-        ).copyWith(color: AppColors.textOnDark),
+        style: CsTypography.editorialTitle(size: 22, italic: true).copyWith(
+          color: AppColors.textOnDark,
+        ),
       ),
     );
   }
