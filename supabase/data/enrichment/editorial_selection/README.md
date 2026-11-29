@@ -62,3 +62,7 @@ Tacite's Instagram (`tacite.amsterdam`) was supplied by the product owner on
 - Chez Hugo: BAN address point (exact house number); not in MICHELIN, Gault&Millau 2026 11/20. A seasonal closure (about January to mid March) appears only in the tourism office listing, not on the venue's site, so it is stored as `open`. Gault&Millau writes 4a; the venue writes 4.
 - John Dory's MICHELIN page returns 404; possibly dropped from the guide. Wils Bakery Café, Héroine and Ofício are MICHELIN listed without a star (Bib for Ofício, likely for Wils Bakery Café); no award is stored, only their cuisines.
 - Ofício has no domain of its own; the website is its page on the operator group's site, where MICHELIN links too.
+
+## 2026-11-29: Sushi Oodo (Amsterdam)
+
+`candidates_20261129b.csv` and `prepared_insert_20261129b.sql`, as `rest_4227`. **Not applied.** Step 0 read against production and step 1 checked with `explain`. Stored as "Sushi Oodo" (the product owner's name, the domain and Instagram); the site's title says "Oodo". Not in MICHELIN; no Place ID yet; BAG point shared by 33-H, 33-1 and 33-2.
