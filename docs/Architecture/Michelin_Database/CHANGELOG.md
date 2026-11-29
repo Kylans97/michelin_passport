@@ -6,6 +6,37 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-11-29 — Benelux address check: 70 Dutch addresses corrected (QA-565–QA-572)
+
+| | |
+|---|---|
+| Applied | 2026-11-29, to production, at the product owner's request ("Yes, apply them"). One transaction, every update guarded by the address stored that morning |
+| Migration | None. Data SQL only |
+| Data file | `supabase/data/enrichment/benelux_address_check/prepared_fix.sql`. Evidence: `review.csv`, `research_sources.json`, the check scripts and `README.md` in the same folder |
+
+**Why.** The product owner found La Provence's address wrong and asked for a check of every Benelux address.
+
+**Checked.** All 317 open Benelux venues. NL against the BAG (PDOK): 73 of 152 off. BE and LU against OpenStreetMap: 156 of 165 within 150 m, the rest spelling or OSM gaps with the pin on the stored address; Sensum Gent and Philippe Fauchet researched and right.
+
+**Source of each correction.** The venue's own website and its MICHELIN page, both read 2026-11-29, then the address found in the BAG. Never Google or an aggregator.
+
+**Changed.**
+- 69 addresses: street, number and house letter from the BAG, the postcode, the place as MICHELIN writes it, without the BAG's floor addition. Examples: La Provence Langbroekerdijk A 14 to Hoofdstraat 109, 3971 KG Driebergen-Rijsenburg; De Librije's pre-2000 Broerenkerkplein 13 to Spinhuisplein 1; Fred's pre-2022 Honingerdijk 95 to Boompjes 41; De Juwelier carried Zoldering's address.
+- 6 pins moved to the BAG point: Noor 4.6 km, Wolfslaar 2.8 km, Ambrozijn 103 m, Odille 83 m, Tivoli Doelen 19 m, The Dylan 18 m. Every other pin was already right.
+- Pieters Restaurant: address only (Hoofdstraat 75, 2861 AL Bergambacht from both sources, not in the BAG; QA-570).
+
+**Checked after the apply.** The BAG check rerun on all 152 Dutch venues: 6 left, all expected (the three held back, Pieters, and two where the quick free-text check picks another number while the exact match and pin agree).
+
+**Still open.**
+- QA-566: The White Room's own site says it has closed; MICHELIN still lists it. Status is the product owner's call.
+- QA-567: Demain gone from MICHELIN and from the host hotel's site, no closure notice.
+- QA-568: Vista, one source only; the stored address stays until a second.
+- QA-569: Noor closing; Sabero (1 February 2027) and Versaen (mid February 2027) moving.
+- QA-571: Herberg Onder de Linden filed under Groningen instead of Aduard; city row "Capelle aan de Ijssel" misspelt.
+- QA-572: wrong `michelin_url` for Sense and Da Vinci.
+
+---
+
 # 2026-11-25 — Mantelier Selection: Candeal (Marbella) and Onglet (Maastricht) (QA-563, QA-564)
 
 | | |
