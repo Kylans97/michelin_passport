@@ -1,3 +1,5 @@
+import '../groups/share_to_group_sheet.dart';
+import '../../models/group.dart' show GroupShareKind, GroupShareTarget;
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/constants/app_colors.dart';
@@ -318,6 +320,16 @@ class _VisitDetailScreenState extends State<VisitDetailScreen> {
                   if (value == 'edit') _openEdit();
                   if (value == 'visibility') _toggleVisibility();
                   if (value == 'delete') _confirmDelete();
+                  if (value == 'share') {
+                    showShareToGroupSheet(
+                      context,
+                      target: GroupShareTarget(
+                        kind: GroupShareKind.visit,
+                        id: visit.id,
+                        label: restaurant.name,
+                      ),
+                    );
+                  }
                 },
                 itemBuilder: (context) => [
                   PopupMenuItem<String>(
@@ -358,6 +370,23 @@ class _VisitDetailScreenState extends State<VisitDetailScreen> {
                           style: CsFonts.sans(
                             color: AppColors.textPrimary,
                           ),
+                        ),
+                      ],
+                    ),
+                  ),
+                  PopupMenuItem<String>(
+                    value: 'share',
+                    child: Row(
+                      children: [
+                        const Icon(
+                          Icons.group_outlined,
+                          color: AppColors.textPrimary,
+                          size: 18,
+                        ),
+                        const SizedBox(width: 10),
+                        Text(
+                          'Share to a group',
+                          style: CsFonts.sans(color: AppColors.textPrimary),
                         ),
                       ],
                     ),

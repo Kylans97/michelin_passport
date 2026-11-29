@@ -35,7 +35,8 @@ export type PushType =
   | 'booking_window_opening'
   | 'invite_link_accepted'
   | 'invite_link_join_request'
-  | 'visit_tag_received';
+  | 'visit_tag_received'
+  | 'group_invite_received';
 export type ApnsEnvironment = 'sandbox' | 'production';
 
 export interface NotificationRow {
@@ -85,6 +86,12 @@ export interface VisitTagContent {
   hotel: boolean;
 }
 
+/// A friend invited the recipient to a group (20261102130000).
+export interface GroupInviteContent {
+  inviterName: string | null;
+  groupName: string | null;
+}
+
 export interface BookingReminderContent {
   restaurantName: string;
   plannedMonth: string; // yyyy-mm-01
@@ -106,6 +113,7 @@ export interface PushStore {
   bookingReminderContent(reminderId: string): Promise<BookingReminderContent | null>;
   inviteLinkContent(redemptionId: string): Promise<InviteLinkContent | null>;
   visitTagContent(tagId: string): Promise<VisitTagContent | null>;
+  groupInviteContent(memberRowId: string): Promise<GroupInviteContent | null>;
   deleteDevice(token: string): Promise<void>;
   setDeviceEnvironment(token: string, environment: ApnsEnvironment): Promise<void>;
   /// Records that APNs accepted the push for at least one device
@@ -135,6 +143,7 @@ const PUSH_TYPES: ReadonlySet<string> = new Set([
   'invite_link_accepted',
   'invite_link_join_request',
   'visit_tag_received',
+  'group_invite_received',
 ]);
 
 function jsonResponse(body: unknown, status: number): Response {
@@ -155,7 +164,8 @@ function wantsPush(type: PushType, pref: PreferenceRow | undefined): boolean {
   return type === 'friend_request_received' ||
       type === 'invite_link_accepted' ||
       type === 'invite_link_join_request' ||
-      type === 'visit_tag_received'
+      type === 'visit_tag_received' ||
+      type === 'group_invite_received'
     ? pref.push_friend_requests
     : pref.push_followed_venue_events;
 }
@@ -210,6 +220,15 @@ export function visitTagCopy(c: VisitTagContent): PushCopy {
     body: c.venueName
       ? `${name} says you ${verb} together at ${c.venueName}. Were you there?`
       : `${name} says you were together. Were you there?`,
+  };
+}
+
+export function groupInviteCopy(c: GroupInviteContent): PushCopy {
+  const name = c.inviterName ?? 'A friend';
+  return {
+    body: c.groupName
+      ? `${name} invited you to ${c.groupName}.`
+      : `${name} invited you to a group.`,
   };
 }
 
@@ -413,6 +432,13 @@ export async function handleRequest(
         continue;
       }
       copy = visitTagCopy(tag);
+    } else if (type === 'group_invite_received') {
+      const invite = await store.groupInviteContent(n.subject_id);
+      if (!invite) {
+        console.error('send-push: group invite not found for notification', { notificationId: n.id });
+        continue;
+      }
+      copy = groupInviteCopy(invite);
     } else if (type === 'booking_window_opening') {
       const reminder = await store.bookingReminderContent(n.subject_id);
       if (!reminder) {
@@ -650,6 +676,19 @@ function supabaseStore(): PushStore {
         ownerName: (p?.display_name as string | undefined) ?? (p?.username as string | undefined) ?? null,
         venueName,
         hotel: v?.entity_type === 'hotel',
+      };
+    },
+    async groupInviteContent(memberRowId) {
+      const { data: m, error } = await admin.from('group_members')
+        .select('invited_by, status, groups(name)').eq('id', memberRowId).maybeSingle();
+      // Answered or withdrawn before the push went out: nothing to say.
+      if (error || !m || m.status !== 'invited') return null;
+      const { data: p } = await admin.from('profiles')
+        .select('display_name, username').eq('id', m.invited_by).maybeSingle();
+      const group = (m as Record<string, unknown>).groups as { name: string } | null;
+      return {
+        inviterName: (p?.display_name as string | undefined) ?? (p?.username as string | undefined) ?? null,
+        groupName: group?.name ?? null,
       };
     },
     async deleteDevice(token) {

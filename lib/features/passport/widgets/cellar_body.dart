@@ -1,3 +1,6 @@
+import '../../groups/share_to_group_sheet.dart';
+import '../../../models/group.dart'
+    show GroupShareKind, GroupShareTarget, wineTitle;
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../../core/constants/app_colors.dart';
@@ -219,6 +222,19 @@ class _CellarBodyState extends State<CellarBody> {
           return false;
         }
       },
+      onShare: () => showShareToGroupSheet(
+        context,
+        target: GroupShareTarget(
+          kind: kept ? GroupShareKind.cellarWine : GroupShareKind.visitWine,
+          id: id,
+          label: wineTitle({
+            'producer': existing.producer,
+            'wine_name': existing.wineName,
+            'vintage': existing.vintage,
+            'non_vintage': existing.nonVintage,
+          }),
+        ),
+      ),
       onDelete: () async {
         try {
           await (kept ? _repo.deleteKept(id) : _repo.delete(id));

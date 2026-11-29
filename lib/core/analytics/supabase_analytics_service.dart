@@ -92,6 +92,12 @@ class SupabaseAnalyticsService implements AnalyticsService {
       case AnalyticsEvent.memberListShared:
       case AnalyticsEvent.venueRecommendationSaved:
       case AnalyticsEvent.myWinesGlobeOpened:
+      case AnalyticsEvent.groupCreated:
+      case AnalyticsEvent.groupInviteSent:
+      case AnalyticsEvent.groupInviteAccepted:
+      case AnalyticsEvent.groupPostShared:
+      case AnalyticsEvent.groupListCreated:
+      case AnalyticsEvent.groupListEntryAdded:
         unawaited(_insertUsageEvent(eventName: event.wireName));
       case AnalyticsEvent.eventOpened:
         _trackEventOpened(properties);

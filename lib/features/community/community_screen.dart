@@ -33,6 +33,7 @@ import 'friends_activity_screen.dart';
 import 'friends_plans.dart';
 import '../friends/friends_together_data.dart';
 import 'widgets/friends_round_one_sections.dart';
+import 'widgets/groups_preview.dart';
 import 'widgets/friend_activity_row.dart';
 import 'widgets/community_events_preview.dart';
 import 'widgets/community_local_tab_bar.dart';
@@ -718,6 +719,9 @@ class _FriendsTabBodyState extends State<_FriendsTabBody> {
             );
           },
         ),
+        // Groups (20261102130000): the member's circles and invitations;
+        // nothing at all until the server has them.
+        const GroupsPreview(),
         // Challenges and standings (20261101870000): nothing at all until
         // the server has them.
         const ChallengesPreview(),

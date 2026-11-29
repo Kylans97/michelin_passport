@@ -11,6 +11,7 @@ import '../../core/theme/cs_spacing.dart';
 import '../../core/theme/cs_typography.dart';
 import '../../core/utils/mailto_uri.dart';
 import '../../data/repositories/friendship_repository.dart';
+import '../../data/repositories/group_repository.dart';
 import '../../data/repositories/invite_link_repository.dart';
 import '../../data/repositories/notifications_repository.dart';
 import '../../data/repositories/planned_trips_repository.dart';
@@ -20,6 +21,7 @@ import '../../data/repositories/visit_companion_repository.dart';
 import '../../models/app_notification.dart';
 import '../../models/booking_window.dart' show monthNames;
 import '../friends/friend_profile_screen.dart';
+import '../groups/group_screen.dart';
 import '../friends/widgets/identity_row.dart';
 import '../profile/my_venues_screen.dart';
 import '../profile/venue_host_welcome_screen.dart';
@@ -85,6 +87,7 @@ class _NotificationsScreenState extends State<NotificationsScreen> {
   late final _inviteLinkRepo = InviteLinkRepository(Supabase.instance.client);
   late final _visitTagRepo = VisitCompanionRepository(Supabase.instance.client);
   late final _tripsRepo = PlannedTripsRepository(Supabase.instance.client);
+  late final _groupRepo = GroupRepository(Supabase.instance.client);
   late final AnalyticsService _analytics =
       widget.analytics ?? SupabaseAnalyticsService(Supabase.instance.client);
 
@@ -204,6 +207,11 @@ class _NotificationsScreenState extends State<NotificationsScreen> {
             accept: answer != VisitTagAnswer.notMe,
             addToPassport: answer == VisitTagAnswer.addToPassport,
           );
+        case AppNotificationType.groupInviteReceived:
+          final groupId = n.groupId;
+          if (groupId == null) return;
+          await _groupRepo.respond(groupId, accept: true);
+          trackFeatureUsed(AnalyticsEvent.groupInviteAccepted);
         default:
           return;
       }
@@ -237,6 +245,10 @@ class _NotificationsScreenState extends State<NotificationsScreen> {
           await _inviteLinkRepo.decideJoin(n.subjectId, approve: false);
         case AppNotificationType.visitTagReceived:
           await _visitTagRepo.respond(n.subjectId, accept: false);
+        case AppNotificationType.groupInviteReceived:
+          final groupId = n.groupId;
+          if (groupId == null) return;
+          await _groupRepo.respond(groupId, accept: false);
         default:
           return;
       }
@@ -705,6 +717,82 @@ class _NotificationRow extends StatelessWidget {
         return _visitTag();
       case AppNotificationType.chapeauReceived:
         return _chapeau();
+      case AppNotificationType.groupInviteReceived:
+      case AppNotificationType.groupPostAdded:
+      case AppNotificationType.groupListAdded:
+      case AppNotificationType.groupPostChapeau:
+        return _group(context);
+    }
+  }
+
+  // Groups (20261102130000). An invitation is answered here or on the
+  // group's own page; everything else opens the group.
+  Widget _group(BuildContext context) {
+    final n = notification;
+    final group = n.groupName ?? 'a group';
+    final groupId = n.groupId;
+    void openGroup() {
+      if (groupId == null) return;
+      Navigator.push(
+        context,
+        MaterialPageRoute<void>(builder: (_) => GroupScreen(groupId: groupId)),
+      );
+    }
+
+    switch (n.type) {
+      case AppNotificationType.groupInviteReceived:
+        return _NotificationTile(
+          unread: _unread,
+          leading: _avatar,
+          title: n.otherLabel,
+          description: 'Invited you to $group.',
+          onTap: groupId == null ? onTapOther : openGroup,
+          footer: switch (n.groupMemberStatus) {
+            'invited' => _answerButtons(
+              onDecline: onDecline,
+              onAccept: onAccept,
+              acceptLabel: 'Join',
+            ),
+            'member' => _statusText('You joined'),
+            'declined' => _statusText('You declined'),
+            _ => _statusText('No longer open'),
+          },
+        );
+      case AppNotificationType.groupPostAdded:
+        final what = groupShareDescription(n.groupPostKind, n.groupSubjectName);
+        return _NotificationTile(
+          unread: _unread,
+          leading: _avatar,
+          title: n.otherLabel,
+          description: 'Shared $what in $group.',
+          onTap: openGroup,
+        );
+      case AppNotificationType.groupListAdded:
+        final title = n.groupListTitle;
+        return _NotificationTile(
+          unread: _unread,
+          leading: _avatar,
+          title: n.otherLabel,
+          description: title == null
+              ? 'Started a list in $group.'
+              : 'Started the list "$title" in $group.',
+          onTap: openGroup,
+        );
+      default:
+        final others = (n.chapeauCount ?? 1) - 1;
+        final what = n.groupSubjectName == null
+            ? 'what you shared in $group'
+            : '${n.groupSubjectName}, shared in $group';
+        return _NotificationTile(
+          unread: _unread,
+          leading: _avatar,
+          title: n.otherLabel,
+          description: others <= 0
+              ? 'Chapeau for $what.'
+              : 'And $others ${others == 1 ? 'other' : 'others'}: '
+                    'Chapeau for $what.',
+          onTap: openGroup,
+        );
     }
   }
 
@@ -1008,3 +1096,14 @@ class _UnreadDot extends StatelessWidget {
         : null,
   );
 }
+
+/// What a group post shared, for its notification: "Hof van Cleve",
+/// "a visit to Hof van Cleve", "a wine, Clos Test 2019", "an event".
+@visibleForTesting
+String groupShareDescription(String? kind, String? name) => switch (kind) {
+  'visit' => name == null ? 'a visit' : 'a visit to $name',
+  'wine' => name == null ? 'a wine' : 'a wine, $name',
+  'event' => name ?? 'an event',
+  'restaurant' || 'hotel' => name ?? 'a place',
+  _ => name ?? 'something',
+};

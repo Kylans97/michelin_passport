@@ -69,7 +69,16 @@ enum AppNotificationType {
 
   // Chapeau (20261101860000): friends gave one on a visit, stay or event
   // stamp; one row per item while unread. Only get_notifications_v9.
-  chapeauReceived;
+  chapeauReceived,
+
+  // Groups (20261102130000). To the invitee (pushed): a friend invited you
+  // to a group. To the other members: something was shared, a list was
+  // started. To the poster: members gave a Chapeau, one row per post
+  // while unread. Only get_notifications_v10 returns these.
+  groupInviteReceived,
+  groupPostAdded,
+  groupListAdded,
+  groupPostChapeau;
 
   static AppNotificationType fromWire(String value) => switch (value) {
     'friend_request_received' => AppNotificationType.friendRequestReceived,
@@ -99,6 +108,10 @@ enum AppNotificationType {
     'visit_tag_received' => AppNotificationType.visitTagReceived,
     'visit_tag_accepted' => AppNotificationType.visitTagAccepted,
     'chapeau_received' => AppNotificationType.chapeauReceived,
+    'group_invite_received' => AppNotificationType.groupInviteReceived,
+    'group_post_added' => AppNotificationType.groupPostAdded,
+    'group_list_added' => AppNotificationType.groupListAdded,
+    'group_post_chapeau' => AppNotificationType.groupPostChapeau,
     _ => throw ArgumentError('Unknown notification type: $value'),
   };
 
@@ -254,6 +267,19 @@ class AppNotification {
   final String? chapeauSubjectName;
   final String? chapeauEntityType;
 
+  // Groups (get_notifications_v10). subjectType is 'group_member' (an
+  // invite: groupMemberStatus is the invite's CURRENT status, 'invited',
+  // 'member' or 'declined', null once withdrawn or the group is gone),
+  // 'group_post' (groupPostKind and groupSubjectName name what was
+  // shared) or 'member_list' (groupListTitle). otherUser* is whoever
+  // invited, shared, started the list or gave the latest Chapeau.
+  final String? groupId;
+  final String? groupName;
+  final String? groupMemberStatus;
+  final String? groupPostKind;
+  final String? groupSubjectName;
+  final String? groupListTitle;
+
   const AppNotification({
     required this.id,
     required this.type,
@@ -320,6 +346,12 @@ class AppNotification {
     this.chapeauCount,
     this.chapeauSubjectName,
     this.chapeauEntityType,
+    this.groupId,
+    this.groupName,
+    this.groupMemberStatus,
+    this.groupPostKind,
+    this.groupSubjectName,
+    this.groupListTitle,
   });
 
   /// A booking reminder's line: "Bookings for March 2027 at Le Pré
@@ -428,6 +460,12 @@ class AppNotification {
     chapeauCount: (row['chapeau_count'] as num?)?.toInt(),
     chapeauSubjectName: row['chapeau_subject_name'] as String?,
     chapeauEntityType: row['chapeau_entity_type'] as String?,
+    groupId: row['group_id'] as String?,
+    groupName: row['group_name'] as String?,
+    groupMemberStatus: row['group_member_status'] as String?,
+    groupPostKind: row['group_post_kind'] as String?,
+    groupSubjectName: row['group_subject_name'] as String?,
+    groupListTitle: row['group_list_title'] as String?,
   );
 
   /// Whether a friend_request_received row should still offer

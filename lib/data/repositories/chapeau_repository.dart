@@ -2,10 +2,12 @@ import 'dart:async';
 import 'package:supabase_flutter/supabase_flutter.dart';
 
 /// What can receive a Chapeau (20261101860000): a restaurant visit or a
-/// hotel stay ('visit'), or an event's confirmed attendance ('event_stamp').
+/// hotel stay ('visit'), or an event's confirmed attendance ('event_stamp');
+/// and a post in a group (20261102130000, 'group_post').
 enum ChapeauSubject {
   visit('visit'),
-  eventStamp('event_stamp');
+  eventStamp('event_stamp'),
+  groupPost('group_post');
 
   const ChapeauSubject(this.wire);
   final String wire;

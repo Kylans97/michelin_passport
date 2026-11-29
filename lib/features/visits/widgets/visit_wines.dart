@@ -1,3 +1,6 @@
+import '../../groups/share_to_group_sheet.dart';
+import '../../../models/group.dart'
+    show GroupShareKind, GroupShareTarget, wineTitle;
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -303,6 +306,19 @@ class _VisitWinesSectionState extends State<VisitWinesSection> {
           return false;
         }
       },
+      onShare: () => showShareToGroupSheet(
+        context,
+        target: GroupShareTarget(
+          kind: GroupShareKind.visitWine,
+          id: existing.id!,
+          label: wineTitle({
+            'producer': existing.producer,
+            'wine_name': existing.wineName,
+            'vintage': existing.vintage,
+            'non_vintage': existing.nonVintage,
+          }),
+        ),
+      ),
       onDelete: () async {
         try {
           await _repo.delete(existing.id!);
@@ -375,6 +391,7 @@ Future<void> showWineSheet(
   VineyardSearch? searchVineyards,
   required Future<bool> Function(VisitWine wine) onSave,
   Future<void> Function()? onDelete,
+  VoidCallback? onShare,
   bool keptWithoutVisit = false,
 }) => showModalBottomSheet<void>(
   context: context,
@@ -393,6 +410,7 @@ Future<void> showWineSheet(
     searchVineyards: searchVineyards,
     onSave: onSave,
     onDelete: onDelete,
+    onShare: onShare,
     keptWithoutVisit: keptWithoutVisit,
   ),
 );
@@ -406,6 +424,7 @@ class WineSheet extends StatefulWidget {
     this.searchVineyards,
     required this.onSave,
     this.onDelete,
+    this.onShare,
     this.keptWithoutVisit = false,
   });
 
@@ -422,6 +441,10 @@ class WineSheet extends StatefulWidget {
   final VineyardSearch? searchVineyards;
   final Future<bool> Function(VisitWine wine) onSave;
   final Future<void> Function()? onDelete;
+
+  /// "Share to a group" (20261102130000), for a wine already saved. The
+  /// sheet closes first; the caller opens the share sheet.
+  final VoidCallback? onShare;
 
   @override
   State<WineSheet> createState() => _WineSheetState();
@@ -946,6 +969,19 @@ class _WineSheetState extends State<WineSheet> {
                     foregroundColor: AppColors.forestGreen,
                   ),
                   child: const Text('Add and another'),
+                ),
+              if (widget.onShare != null)
+                TextButton(
+                  onPressed: _saving
+                      ? null
+                      : () {
+                          Navigator.pop(context);
+                          widget.onShare!();
+                        },
+                  style: TextButton.styleFrom(
+                    foregroundColor: AppColors.forestGreen,
+                  ),
+                  child: const Text('Share to a group'),
                 ),
               if (widget.onDelete != null)
                 TextButton(

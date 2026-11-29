@@ -240,7 +240,9 @@ class _NotificationSettingsScreenState extends State<NotificationSettingsScreen>
         ],
         _ToggleRow(
           title: 'Friend requests',
-          subtitle: 'When someone sends you a friend request.',
+          subtitle:
+              'When someone sends you a friend request, says you were '
+              'together, or invites you to a group.',
           value: allowed && prefs.friendRequests,
           busy: _saving,
           onChanged: (v) => _change(prefs.copyWith(friendRequests: v), v),

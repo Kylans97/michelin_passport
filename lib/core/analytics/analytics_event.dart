@@ -211,7 +211,28 @@ enum AnalyticsEvent {
   venueRecommendationSaved,
 
   /// The My wines layer chosen on the globe.
-  myWinesGlobeOpened;
+  myWinesGlobeOpened,
+
+  // ── Groups (20261102130000) ────────────────────────────────────────────
+  // Each written to app_usage_events by name only, after the action
+  // succeeded; no ids, no typed text.
+  /// A member started a group.
+  groupCreated,
+
+  /// A member invited friends to a group (one event per send).
+  groupInviteSent,
+
+  /// A member accepted a group invitation.
+  groupInviteAccepted,
+
+  /// A venue, event, visit or wine shared into a group.
+  groupPostShared,
+
+  /// A list started in a group.
+  groupListCreated,
+
+  /// A place added to a group's list.
+  groupListEntryAdded;
 
   /// The canonical `snake_case` wire name — the only place any of these
   /// strings is spelled out. A future provider adapter (or the debug
@@ -276,6 +297,12 @@ enum AnalyticsEvent {
     AnalyticsEvent.memberListShared => 'member_list_shared',
     AnalyticsEvent.venueRecommendationSaved => 'venue_recommendation_saved',
     AnalyticsEvent.myWinesGlobeOpened => 'my_wines_globe_opened',
+    AnalyticsEvent.groupCreated => 'group_created',
+    AnalyticsEvent.groupInviteSent => 'group_invite_sent',
+    AnalyticsEvent.groupInviteAccepted => 'group_invite_accepted',
+    AnalyticsEvent.groupPostShared => 'group_post_shared',
+    AnalyticsEvent.groupListCreated => 'group_list_created',
+    AnalyticsEvent.groupListEntryAdded => 'group_list_entry_added',
   };
 }
 

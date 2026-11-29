@@ -60,6 +60,8 @@ import '../../data/repositories/venue_signature_dish_repository.dart';
 import '../../models/venue_signature_dish.dart';
 import '../stays/stay_detail_screen.dart';
 import '../lists/add_to_member_list_sheet.dart';
+import '../groups/share_to_group_sheet.dart';
+import '../../models/group.dart' show GroupShareKind, GroupShareTarget;
 
 const _signInMessage = 'Sign in to save stays and wishlist hotels.';
 
@@ -771,21 +773,37 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
                     onCall: telUri == null ? null : () => _openCall(telUri),
                   ),
 
-                  // Member lists (20261102100000). In a manager's preview
-                  // it stays visible but does nothing, like the heart.
-                  Align(
-                    alignment: Alignment.centerLeft,
-                    child: SubtleTextAction(
-                      label: 'Add to a list',
-                      onTap: widget.isPreview
-                          ? () {}
-                          : () => showAddToMemberListSheet(
-                              context,
-                              entityType: 'hotel',
-                              entityId: widget.hotel.id,
-                              venueName: widget.hotel.name,
-                            ),
-                    ),
+                  // Member lists (20261102100000) and groups
+                  // (20261102130000). In a manager's preview they stay
+                  // visible but do nothing, like the heart.
+                  Wrap(
+                    spacing: CsSpacing.lg,
+                    children: [
+                      SubtleTextAction(
+                        label: 'Add to a list',
+                        onTap: widget.isPreview
+                            ? () {}
+                            : () => showAddToMemberListSheet(
+                                context,
+                                entityType: 'hotel',
+                                entityId: widget.hotel.id,
+                                venueName: widget.hotel.name,
+                              ),
+                      ),
+                      SubtleTextAction(
+                        label: 'Share to a group',
+                        onTap: widget.isPreview
+                            ? () {}
+                            : () => showShareToGroupSheet(
+                                context,
+                                target: GroupShareTarget(
+                                  kind: GroupShareKind.hotel,
+                                  id: widget.hotel.id,
+                                  label: widget.hotel.name,
+                                ),
+                              ),
+                      ),
+                    ],
                   ),
 
                   const SectionDivider(),

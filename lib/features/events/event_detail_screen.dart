@@ -21,6 +21,9 @@ import '../../data/repositories/friendship_repository.dart';
 import '../../data/repositories/vineyard_repository.dart';
 import '../../data/repositories/wishlist_repository.dart';
 import '../../models/event.dart';
+import '../../models/group.dart' show GroupShareKind, GroupShareTarget;
+import '../../core/widgets/subtle_text_action.dart';
+import '../groups/share_to_group_sheet.dart';
 import '../../models/event_attendance.dart';
 import '../../models/event_attendance_eligibility.dart';
 import '../../models/event_confirmed_attendance.dart';
@@ -966,6 +969,23 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   EventMetaSection(event: event),
+
+                  // Groups (20261102130000): share the event with a
+                  // group of friends, on purpose.
+                  Align(
+                    alignment: Alignment.centerLeft,
+                    child: SubtleTextAction(
+                      label: 'Share to a group',
+                      onTap: () => showShareToGroupSheet(
+                        context,
+                        target: GroupShareTarget(
+                          kind: GroupShareKind.event,
+                          id: event.id,
+                          label: event.name,
+                        ),
+                      ),
+                    ),
+                  ),
 
                   // Events V2 Time Precision Phase B — Event Detail
                   // Hierarchy UX correction: ACTIONS moved up from the

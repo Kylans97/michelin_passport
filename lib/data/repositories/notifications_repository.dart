@@ -30,8 +30,8 @@ class NotificationsRepository {
 
   final SupabaseClient _client;
 
-  /// Reads the newest functions this server has: _v9 (20261101860000,
-  /// adds Chapeau), _v8 (20261101850000,
+  /// Reads the newest functions this server has: _v10 (20261102130000,
+  /// adds groups), _v9 (20261101860000, adds Chapeau), _v8 (20261101850000,
   /// adds visit companions), _v7 (20261101670000,
   /// adds invite links), _v6 (20261101400000,
   /// adds booking reminders), _v5 (20261101210000, adds birthdays), _v4
@@ -51,6 +51,7 @@ class NotificationsRepository {
   Future<NotificationsPage> getNotifications({int offset = 0}) async {
     final rows = await _rpcWithFallback(
       const [
+        'get_notifications_v10',
         'get_notifications_v9',
         'get_notifications_v8',
         'get_notifications_v7',
@@ -85,6 +86,7 @@ class NotificationsRepository {
 
   Future<int> getUnreadCount() async {
     final result = await _rpcWithFallback(const [
+      'get_unread_notification_count_v10',
       'get_unread_notification_count_v9',
       'get_unread_notification_count_v8',
       'get_unread_notification_count_v7',

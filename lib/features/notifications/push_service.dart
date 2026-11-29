@@ -232,6 +232,9 @@ class PushService {
       case 'booking_window_opening':
       case 'invite_link_accepted':
       case 'invite_link_join_request':
+      // A group invite (20261102130000) is answered in its row there; the
+      // push carries the invitation's id, not the group's.
+      case 'group_invite_received':
         return MaterialPageRoute(builder: (_) => const NotificationsScreen());
       default:
         return null;

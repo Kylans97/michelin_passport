@@ -96,6 +96,13 @@ class FakeStore implements PushStore {
   visitTagContent(_id: string) {
     return Promise.resolve(this.visitTag);
   }
+  groupInvite: { inviterName: string | null; groupName: string | null } | null = {
+    inviterName: 'Kylan',
+    groupName: 'Supper Club',
+  };
+  groupInviteContent(_id: string) {
+    return Promise.resolve(this.groupInvite);
+  }
   deleteDevice(token: string) {
     this.deleted.push(token);
     return Promise.resolve();
@@ -498,5 +505,44 @@ Deno.test('a visit tag is pushed on the friends toggle and asks whether you were
   store.visitTag = null;
   apns = recordingApns();
   await handleRequest(req({ body: { notification_ids: ['t1'] } }), store, apns.send, SECRET, NOW);
+  assertEquals(apns.sent.length, 0);
+});
+
+Deno.test('a group invite is pushed on the friends toggle and names the group', async () => {
+  const store = new FakeStore();
+  store.notifications = [{ id: 'g1', recipient_id: 'u1', type: 'group_invite_received', subject_id: 'm1' }];
+  store.devices = [DEVICE];
+  let apns = recordingApns();
+  await handleRequest(req({ body: { notification_ids: ['g1'] } }), store, apns.send, SECRET, NOW);
+  assertEquals(apns.sent.length, 1);
+  const payload = apns.sent[0].payload as Record<string, unknown>;
+  assertEquals((payload.aps as { alert: unknown }).alert, {
+    body: 'Kylan invited you to Supper Club.',
+  });
+  assertEquals(payload.type, 'group_invite_received');
+
+  store.preferences = [{ user_id: 'u1', push_friend_requests: false, push_followed_venue_events: true }];
+  apns = recordingApns();
+  await handleRequest(req({ body: { notification_ids: ['g1'] } }), store, apns.send, SECRET, NOW);
+  assertEquals(apns.sent.length, 0);
+
+  // Answered or withdrawn before the push went out.
+  store.preferences = [];
+  store.groupInvite = null;
+  apns = recordingApns();
+  await handleRequest(req({ body: { notification_ids: ['g1'] } }), store, apns.send, SECRET, NOW);
+  assertEquals(apns.sent.length, 0);
+});
+
+Deno.test('group posts, lists and Chapeaus are never pushed', async () => {
+  const store = new FakeStore();
+  store.notifications = [
+    { id: 'p1', recipient_id: 'u1', type: 'group_post_added', subject_id: 's1' },
+    { id: 'p2', recipient_id: 'u1', type: 'group_list_added', subject_id: 's2' },
+    { id: 'p3', recipient_id: 'u1', type: 'group_post_chapeau', subject_id: 's3' },
+  ];
+  store.devices = [DEVICE];
+  const apns = recordingApns();
+  await handleRequest(req({ body: { notification_ids: ['p1', 'p2', 'p3'] } }), store, apns.send, SECRET, NOW);
   assertEquals(apns.sent.length, 0);
 });

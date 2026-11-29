@@ -68,6 +68,12 @@ void main() {
         AnalyticsEvent.memberListShared: 'member_list_shared',
         AnalyticsEvent.venueRecommendationSaved: 'venue_recommendation_saved',
         AnalyticsEvent.myWinesGlobeOpened: 'my_wines_globe_opened',
+        AnalyticsEvent.groupCreated: 'group_created',
+        AnalyticsEvent.groupInviteSent: 'group_invite_sent',
+        AnalyticsEvent.groupInviteAccepted: 'group_invite_accepted',
+        AnalyticsEvent.groupPostShared: 'group_post_shared',
+        AnalyticsEvent.groupListCreated: 'group_list_created',
+        AnalyticsEvent.groupListEntryAdded: 'group_list_entry_added',
       };
 
       for (final event in AnalyticsEvent.values) {
