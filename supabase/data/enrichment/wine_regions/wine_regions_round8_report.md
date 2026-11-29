@@ -2,7 +2,7 @@
 
 Product owner, 2026-11-29: "we are also missing quite a few south african
 wine regions, can you add those?" Prepared 2026-11-29 on
-`claude/wine-regions-za`. **Not loaded into production.**
+`claude/wine-regions-za`. **Loaded into production 2026-11-29** (product owner: "Yes, load them"); see `docs/Plannnig/CHANGELOG.md` for the order and the counts before and after.
 
 ## What is added
 
