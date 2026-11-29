@@ -1,0 +1,97 @@
+{
+  "name": "Tinta Barocca",
+  "aliases": ["Tinta Barroca", "Baroccas", "Boca de Mina", "Tinta das Baroccas", "Tinta Gorda", "Tinta Grossa", "Tinta Vigaria"],
+  "colour": "red",
+  "summary": "Tinta Barocca, known in Portugal as Tinta Barroca, is a red grape from the Douro Valley, where it is widely planted as one of the varieties used for port. In South Africa it is used for port style wines and for dry reds, both as a single variety and in blends.",
+  "tastes": ["Plum", "Cherry", "Blackberry"],
+  "aged_note": null,
+  "body": null,
+  "acidity": null,
+  "tannin": null,
+  "similar": null,
+  "sources": {
+    "aliases": [
+      "https://www.vivc.de/index.php?r=passport%2Fview&id=12462",
+      "https://southafrica.co.za/tinta-barocca.html",
+      "https://app.ckbk.com/reference/wine05383c20s001e114"
+    ],
+    "summary": [
+      "https://winesofportugal.com/en/portuguese-wines/grape-varieties/tinta-barroca",
+      "https://app.ckbk.com/reference/wine05383c20s001e114",
+      "https://southafrica.co.za/tinta-barocca.html",
+      "https://www.wosa.co.za/The-Industry/Varieties-and-Styles/Red-Wine-Varieties/"
+    ],
+    "tastes": [
+      "https://winesofportugal.com/en/portuguese-wines/grape-varieties/tinta-barroca",
+      "https://www.viniou.co.uk/grape-varieties/289_tinta-barroca",
+      "https://vinovoss.com/grapes/tinta-barroca/",
+      "https://winemaps.com/red-varieties/tinta-barroca"
+    ],
+    "body": [],
+    "acidity": [],
+    "tannin": []
+  },
+  "quotes": {
+    "VIVC prime name is Tinta Barroca, Tinta Barocca a synonym": [
+      ["https://www.vivc.de/index.php?r=passport%2Fview&id=12462", "Prime name TINTA BARROCA Color of berry skin NOIR Variety number VIVC 12462 Country or region of origin of the variety PORTUGAL"],
+      ["https://www.vivc.de/index.php?r=passport%2Fview&id=12462", "Synonyms: 10 BAROCCAS BARROCA BARROCAS BOCA DE MINA TINTA BAROCCA TINTA DA BARROCAS TINTA DAS BAROCCAS TINTA GORDA TINTA GROSSA TINTA VIGARIA"]
+    ],
+    "aliases": [
+      ["https://southafrica.co.za/tinta-barocca.html", "It also used to be known as Tinta Barroca, Baroccas, Boca de mina, Tinta das Barrocas, Tinta gorda, Tinta grossa and Tinta vigaria."],
+      ["https://app.ckbk.com/reference/wine05383c20s001e114", "(sometimes misspelt and referred to as Tinta Barocca or Tinta das Baroccas ) is a speciality in South Africa"]
+    ],
+    "Douro grape used for port": [
+      ["https://winesofportugal.com/en/portuguese-wines/grape-varieties/tinta-barroca", "This is one of the most commonly-planted vines in the Douro, and one of the five officially recommended varieties for port."],
+      ["https://app.ckbk.com/reference/wine05383c20s001e114", "common, relatively thick-skinned port grape variety which is the third most planted in Portugal’s douro Valley, mainy for port"]
+    ],
+    "South Africa: port style and dry reds, varietal and blends": [
+      ["https://southafrica.co.za/tinta-barocca.html", "Tinta Barocca is a red wine grape variety used for the production of fortified Port-style or dry red wines."],
+      ["https://winesofportugal.com/en/portuguese-wines/grape-varieties/tinta-barroca", "exported to South Africa where is is a component in port-style wines as well as making some varietal table wines"],
+      ["https://app.ckbk.com/reference/wine05383c20s001e114", "one of the most popular varieties for fortified port-like wines in South Africa’s vineyards, and full-throttle, unfortified varietal Tinta Barroca"],
+      ["https://www.wosa.co.za/The-Industry/Varieties-and-Styles/Red-Wine-Varieties/", "Considered one of the best varieties for the production of port-style wines in South Africa."],
+      ["https://www.wosa.co.za/The-Industry/Varieties-and-Styles/Red-Wine-Varieties/", "It produces earthy, organic red wines and is excellent for blending."]
+    ],
+    "Plum": [
+      ["https://winesofportugal.com/en/portuguese-wines/grape-varieties/tinta-barroca", "contributing dark colour without too much tannin, thanks to its dark but thin skins, along with plummy, cherry fruit."],
+      ["https://www.viniou.co.uk/grape-varieties/289_tinta-barroca", "often reminiscent of ripe blackberries, plums, and black cherries, complemented by subtle floral nuances and a gentle hint of spice."],
+      ["https://vinovoss.com/grapes/tinta-barroca/", "It is also known for its fruity aromas, with notes of red fruits, cherries, and plums."]
+    ],
+    "Cherry": [
+      ["https://winesofportugal.com/en/portuguese-wines/grape-varieties/tinta-barroca", "along with plummy, cherry fruit."],
+      ["https://winemaps.com/red-varieties/tinta-barroca", "include red and black fruits, such as cherries and blackberries, as well as notes of chocolate and mocha."],
+      ["https://vinovoss.com/grapes/tinta-barroca/", "with notes of red fruits, cherries, and plums."]
+    ],
+    "Blackberry": [
+      ["https://www.viniou.co.uk/grape-varieties/289_tinta-barroca", "often reminiscent of ripe blackberries, plums, and black cherries"],
+      ["https://winemaps.com/red-varieties/tinta-barroca", "such as cherries and blackberries, as well as notes of chocolate and mocha."]
+    ],
+    "body (conflict, held back)": [
+      ["https://winemaps.com/red-varieties/tinta-barroca", "The varietal produces a full-bodied, intensely colored and richly flavored wine."],
+      ["https://www.viniou.co.uk/grape-varieties/289_tinta-barroca", "On the palate, it tends to deliver medium to full-bodied wines characterised by velvety tannins, moderate acidity"],
+      ["https://vinovoss.com/grapes/tinta-barroca/", "On the palate, it has a medium-bodied texture and structure, with tannins that are well-balanced and noticeable."]
+    ],
+    "tannin (conflict, held back)": [
+      ["https://winesofportugal.com/en/portuguese-wines/grape-varieties/tinta-barroca", "contributing dark colour without too much tannin, thanks to its dark but thin skins"],
+      ["https://www.kobrandwineandspirits.com/grape_glossary/tinta_barroca/", "Aromas Floral character, ripe black fruit, firm tannins"],
+      ["https://vinovoss.com/grapes/tinta-barroca/", "Tinta Barroca is known for its dark colour and high tannin content, which makes it an ideal grape variety for ageing."]
+    ],
+    "acidity (conflict, held back)": [
+      ["https://www.viniou.co.uk/grape-varieties/289_tinta-barroca", "medium to full-bodied wines characterised by velvety tannins, moderate acidity"],
+      ["https://cellartours.com/blog/portugal/a-port-legend-tinta-barroca", "the resulting wine will be soft and blowzy, with low acidity/high alcohol."]
+    ]
+  },
+  "held_back": [
+    "VIVC prime name is TINTA BARROCA (VIVC 12462, Portugal, pedigree Marufo x Touriga Nacional), and VIVC does list TINTA BAROCCA as one of its 10 synonyms. The Oxford Companion entry (via ckbk) calls Tinta Barocca a misspelling used in South Africa. The catalogue name should perhaps be Tinta Barroca, with Tinta Barocca kept as the South African alias; a decision for the product owner.",
+    "Body held back: winemaps says full-bodied, viniou medium to full, vinovoss medium; sources conflict.",
+    "Tannin held back: Wines of Portugal says without too much tannin, Kobrand firm tannins, vinovoss high tannin content, viniou velvety; sources conflict.",
+    "Acidity held back: only viniou gives a general level (moderate); cellartours says low acidity only for overcropped fruit; the winemag.co.za fresh acidity note is for one wine (The Old Vine Series Treinspoor 2015).",
+    "Earthy (WOSA: earthy, organic red wines) has only one source; not used as a tasting note.",
+    "Floral has two sources (Kobrand floral character, viniou subtle floral nuances) but was left out to keep three fruit notes; available if wanted.",
+    "Aged note held back: only vinovoss says its wines can last for decades.",
+    "Calitzdorp not used: no general source read here names Calitzdorp for the variety (southafrica.co.za names Swartland, Little Karoo and Stellenbosch as the biggest plantings). SAWIS hectares not checked; Oxford Companion gives 215 ha in South Africa in 2012, a single dated source.",
+    "Conflict on skin thickness: Wines of Portugal says dark but thin skins, southafrica.co.za thin and tough; Oxford Companion and winemaps say thick-skinned. Not used.",
+    "Conflict on heat: Wines of Portugal and Oxford Companion say it copes badly with heat; winemaps says it deals well with intense heat. Not used.",
+    "Alias spelling: southafrica.co.za writes Tinta das Barrocas; VIVC and Oxford Companion write Tinta das Baroccas (used). VIVC alone also gives Barroca, Barrocas and Tinta da Barrocas, held back. Tinta Grossa is a generic name also used for other varieties, so treat that alias with care in search.",
+    "Unreachable: Jancis Robinson (403), vinetowinecircle.com (connection failed), wein.plus glossary (401), Wine Folly and Decanter grape pages (404), IVDP page not found."
+  ]
+}
