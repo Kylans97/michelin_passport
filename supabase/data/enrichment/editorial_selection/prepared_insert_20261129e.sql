@@ -7,7 +7,8 @@
 -- then "Kan je ook Fyr uit Amsterdam nog toevoegen?"); for La Perla they chose
 -- the one in Benalmádena Pueblo.
 --
--- NOT APPLIED. Written 2026-11-29.
+-- APPLIED 2026-11-29 (step 1), on the product owner's go ("Yes, add all
+-- sixteen"), as rest_4240 to rest_4255. QA-584 to QA-586. Written 2026-11-29.
 --
 -- Not here: Belcanto (rest_0324), Blossom (rest_1622) and Cañabota
 -- (rest_1629) are already in the catalogue with MICHELIN stars.
