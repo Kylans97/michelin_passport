@@ -9,7 +9,8 @@
 -- Elan en Roux ook toevoegen, beide in Amsterdam ook" and "Kan je Capri
 -- enoteca ook toevoegen, zit ook in Amsterdam".
 --
--- NOT APPLIED. Written 2026-11-29.
+-- APPLIED 2026-11-29 (step 1), on the product owner's go ("Yes, add all
+-- nine"), as rest_4228 to rest_4236. QA-582. Written 2026-11-29.
 --
 -- Kaagman & Kortekaas, Restobar Massalia and Roux are MICHELIN listed without a
 -- star: no award stored, only their MICHELIN cuisines. Coordinates are BAG

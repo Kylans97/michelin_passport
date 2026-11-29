@@ -37,6 +37,36 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-11-29 — Mantelier Selection: nine more in Amsterdam (QA-582)
+
+| | |
+|---|---|
+| Applied | 2026-11-29, to production, at the product owner's request ("Yes, add all nine"). One statement: nine restaurants, their Selection entries and their cuisines |
+| Migration | None. Data SQL only |
+| Data file | `supabase/data/enrichment/editorial_selection/prepared_insert_20261129c.sql`. Evidence: `candidates_20261129c.csv` in the same folder |
+
+**Why.** The product owner chose them for the Selection on 2026-11-29 ("Parea, Kai, Toscanini, Kaagman & Kortekaas, Cafe de Klepel en Massalia", then "Elan en Roux" and "Capri enoteca"); for Kai they picked "KAI, teppanyaki, Oud-West".
+
+**Added.** All `editorial_selection`, `michelin_stars` NULL, `selected_on` 2026-11-29, city Amsterdam.
+- `rest_4228` Parea, Eerste van der Helststraat 59-61, 1073 AD.
+- `rest_4229` Kai, De Clercqstraat 81H, 1053 AG.
+- `rest_4230` Toscanini, Lindengracht 75, 1015 KD.
+- `rest_4231` Kaagman & Kortekaas, Sint Nicolaasstraat 43, 1012 NJ. Cuisine Farm to table (319) from MICHELIN.
+- `rest_4232` Café de Klepel, Prinsenstraat 22, 1015 DD.
+- `rest_4233` Restobar Massalia, Beukenplein 21, 1092 BB. Cuisines Greek (370) and French (197) from MICHELIN.
+- `rest_4234` Élan, Frans Halsstraat 76, 1072 BV.
+- `rest_4235` Roux, Westerstraat 132H, 1015 MP. Cuisine Modern Cuisine (395) from MICHELIN.
+- `rest_4236` Enoteca Capri, Lindengracht 63, 1015 KC; Toscanini's wine bar, a separate venue with its own address, phone, site and Google listing.
+- Addresses and phones from each venue's own site (Élan's phone from Google, QA-582), coordinates BAG points, Place IDs for all but Massalia.
+
+**Before the write.** Highest code was 4227. No row shared a Place ID, phone or website domain. Within 150 m only Daalder (`rest_0783`, Lindengracht 90), a different venue. Step 1 was checked with `explain` first.
+
+**Checked after the apply.** All nine in `editorial_selections` with `removed_on` NULL; cuisines on rest_4231, rest_4233 and rest_4235 as above.
+
+**Still open.** QA-582.
+
+---
+
 # 2026-11-29 — Mantelier Selection: Sushi Oodo (Amsterdam) (QA-580)
 
 | | |
