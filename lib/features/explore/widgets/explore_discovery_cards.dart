@@ -228,6 +228,10 @@ class ExploreDiscoveryRestaurantCard extends StatelessWidget {
   /// Forest green, never gold: editorial judgement, not an award.
   final bool inSelection;
 
+  /// Why this card is here for this member ("For your trip to Lisbon in
+  /// March"), one quiet line under everything else. Null shows nothing.
+  final String? reason;
+
   static const double width = 200;
 
   const ExploreDiscoveryRestaurantCard({
@@ -235,6 +239,7 @@ class ExploreDiscoveryRestaurantCard extends StatelessWidget {
     required this.restaurant,
     required this.onTap,
     this.inSelection = false,
+    this.reason,
   });
 
   @override
@@ -318,6 +323,7 @@ class ExploreDiscoveryRestaurantCard extends StatelessWidget {
                         ),
                       ),
                     ],
+                    if (reason != null) _PersonalReasonLine(reason!),
                   ],
                 ),
               ),
@@ -337,12 +343,17 @@ class ExploreDiscoveryHotelCard extends StatelessWidget {
   final Hotel hotel;
   final VoidCallback onTap;
 
+  /// Why this card is here for this member; see
+  /// [ExploreDiscoveryRestaurantCard.reason].
+  final String? reason;
+
   static const double width = 240;
 
   const ExploreDiscoveryHotelCard({
     super.key,
     required this.hotel,
     required this.onTap,
+    this.reason,
   });
 
   @override
@@ -421,6 +432,7 @@ class ExploreDiscoveryHotelCard extends StatelessWidget {
                         ),
                       ),
                     ],
+                    if (reason != null) _PersonalReasonLine(reason!),
                   ],
                 ),
               ),
@@ -683,4 +695,25 @@ class ExploreSocialVenueCard extends StatelessWidget {
       ),
     );
   }
+}
+
+/// The one quiet line saying why a card is here for this member: forest
+/// green, never gold (it is not an award), one line, no badge.
+class _PersonalReasonLine extends StatelessWidget {
+  final String text;
+  const _PersonalReasonLine(this.text);
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(top: CsSpacing.xs),
+    child: Text(
+      text,
+      maxLines: 1,
+      overflow: TextOverflow.ellipsis,
+      style: CsTypography.metadata.copyWith(
+        color: AppColors.forestGreen,
+        fontStyle: FontStyle.italic,
+      ),
+    ),
+  );
 }
