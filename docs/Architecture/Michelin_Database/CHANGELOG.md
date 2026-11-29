@@ -37,6 +37,57 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-11-29 — Mantelier Selection: Sushi Oodo (Amsterdam) (QA-580)
+
+| | |
+|---|---|
+| Applied | 2026-11-29, to production, at the product owner's request ("Yes, add it"). One statement: the restaurant and its Selection entry |
+| Migration | None. Data SQL only |
+| Data file | `supabase/data/enrichment/editorial_selection/prepared_insert_20261129b.sql`. Evidence: `candidates_20261129b.csv` in the same folder |
+
+**Added.** `rest_4227` Sushi Oodo, Utrechtsestraat 33, 1017 VH Amsterdam, `editorial_selection`, `michelin_stars` NULL. Address, phone and website from the venue's own site; coordinates the BAG point for number 33.
+
+**Before the write.** Highest code was 4226. No row shared its phone or website. Within 150 m: Spectrum (`rest_0144`), De Juwelier (`rest_0032`), CUE (`rest_0028`) and Bistro de la Mer (`rest_0013`), all different venues at other addresses. Step 1 was checked with `explain` first.
+
+**Checked after the apply.** In `editorial_selections` with `removed_on` NULL and `selected_on` 2026-11-29.
+
+**Still open.** QA-580: display name, Place ID.
+
+---
+
+# 2026-11-29 — Mantelier Selection: nine restaurants in Amsterdam, Rotterdam, Lisbon and Seillans (QA-573 to QA-578)
+
+| | |
+|---|---|
+| Applied | 2026-11-29, to production, at the product owner's request ("Yes, apply all three"). One statement: the Seillans city row, nine restaurants, their Selection entries and their cuisines |
+| Migration | None. Data SQL only |
+| Data file | `supabase/data/enrichment/editorial_selection/prepared_insert_20261129.sql`. Evidence: `candidates_20261129.csv` in the same folder |
+
+**Why.** The product owner chose them for the Selection on 2026-11-29 ("Oficio in Lissabon, Restaurant Heroine in Rotterdam, John Dory, Oocker, De Utrechtse Dwarstafel, wils cafe, Remouillage, hatsune, Umeno", then "Wils bakery cafe moet er nog bij" and Chez Hugo in Seillans).
+
+**Added.** All `editorial_selection`, `michelin_stars` NULL, `selected_on` 2026-11-29.
+- `rest_4218` John Dory, Prinsengracht 999, 1017 KM Amsterdam (QA-574).
+- `rest_4219` Oocker, Frederiksplein 29H, 1017 XL Amsterdam.
+- `rest_4220` Wils Bakery Café, Stadionplein 24, 1076 CM Amsterdam; a separate venue from Wils (`rest_0118`) in the same building. Cuisine French (197) from MICHELIN.
+- `rest_4221` Remouillage, Trompenburgstraat 111, 1079 TV Amsterdam.
+- `rest_4222` Hatsune, Beethovenstraat 180, 1077 JX Amsterdam.
+- `rest_4223` Umeno, Agamemnonstraat 27, 1076 LP Amsterdam (QA-573: the venue writes 1076 JA).
+- `rest_4224` Héroine, Kipstraat 12, 3011 RT Rotterdam. Cuisine Modern Cuisine (395) from MICHELIN.
+- `rest_4225` Ofício, Rua Nova da Trindade 11K, 1200-301 Lisboa. Cuisines Traditional Cuisine (314) and Contemporary (170) from MICHELIN.
+- `rest_4226` Chez Hugo, 4 Rue de l'Hospice, 83440 Seillans, with a new `cities` row Seillans (FR, region NULL like every French city) (QA-577).
+- Addresses and phones from each venue's own site, checked against MICHELIN where listed and Google. Coordinates: BAG points for the Dutch venues, the BAN point for Chez Hugo, MICHELIN's for Ofício. Place IDs for Remouillage, Hatsune, Umeno and Héroine, each opened back on the matching Google listing; none yet for the other five.
+- Wils Bakery Café, Héroine and Ofício are MICHELIN listed without a star; no award is stored (QA-578).
+
+**Not added.** La Dame de Pic London, closed 15 February 2025 (QA-576). De Utrechtse Dwarstafel, held: no exact BAG point and no 2026 sign it is open (QA-575).
+
+**Before the write.** Highest code was 4217. No row shared a Place ID, phone or website domain. Within 150 m only Wils (`rest_0118`) and Zoldering (`rest_0122`, Utrechtsestraat 141), both different venues. No Seillans row existed. Step 1 was checked with `explain` first.
+
+**Checked after the apply.** All nine in `editorial_selections` with `removed_on` NULL; cuisines on rest_4220, rest_4224 and rest_4225 as above.
+
+**Still open.** QA-573, QA-574, QA-575, QA-577. None has photos yet.
+
+---
+
 # 2026-11-25 — Mantelier Selection: Candeal (Marbella) and Onglet (Maastricht) (QA-563, QA-564)
 
 | | |

@@ -51,3 +51,18 @@ Tacite's Instagram (`tacite.amsterdam`) was supplied by the product owner on
 ## 2026-11-25: Candeal (Marbella), Onglet (Maastricht)
 
 `candidates_20261125.csv` and `prepared_insert_20261125.sql`, with Place IDs and MICHELIN cuisines. **Applied 2026-11-25** as `rest_4216` and `rest_4217`. Step 0 was read against production on 2026-11-25 and step 1 checked with `explain` (no rows written). QA-563, QA-564.
+
+## 2026-11-29: nine more (Amsterdam, Rotterdam, Lisbon, Seillans)
+
+`candidates_20261129.csv` and `prepared_insert_20261129.sql`: John Dory, Oocker, Wils Bakery Café, Remouillage, Hatsune and Umeno (Amsterdam), Héroine (Rotterdam), Ofício (Lisbon), Chez Hugo (Seillans, with a new city row), as `rest_4218` to `rest_4226`. **Applied 2026-11-29.** QA-573 to QA-578; see the Michelin_Database changelog. Step 0 read against production on 2026-11-29 (expected rows only: Wils `rest_0118` and Zoldering `rest_0122`, both different venues) and step 1 checked with `explain` (no rows written).
+
+- Left out: La Dame de Pic London, closed 15 February 2025. Held: De Utrechtse Dwarstafel, no BAG point for 107-109 and no 2026 sign it is open.
+- Umeno: the venue and Google write 1076 JA; the BAG has Agamemnonstraat 27 under 1076 LP, which is stored.
+- No Place ID yet for John Dory, Oocker, Wils Bakery Café, Ofício and Chez Hugo.
+- Chez Hugo: BAN address point (exact house number); not in MICHELIN, Gault&Millau 2026 11/20. A seasonal closure (about January to mid March) appears only in the tourism office listing, not on the venue's site, so it is stored as `open`. Gault&Millau writes 4a; the venue writes 4.
+- John Dory's MICHELIN page returns 404; possibly dropped from the guide. Wils Bakery Café, Héroine and Ofício are MICHELIN listed without a star (Bib for Ofício, likely for Wils Bakery Café); no award is stored, only their cuisines.
+- Ofício has no domain of its own; the website is its page on the operator group's site, where MICHELIN links too.
+
+## 2026-11-29: Sushi Oodo (Amsterdam)
+
+`candidates_20261129b.csv` and `prepared_insert_20261129b.sql`, as `rest_4227`. **Applied 2026-11-29.** QA-580. Step 0 read against production and step 1 checked with `explain`. Stored as "Sushi Oodo" (the product owner's name, the domain and Instagram); the site's title says "Oodo". Not in MICHELIN; no Place ID yet; BAG point shared by 33-H, 33-1 and 33-2.
