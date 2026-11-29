@@ -11,11 +11,13 @@ import '../../core/widgets/country_filter_control.dart';
 import '../../core/widgets/cs_search_field.dart';
 import '../../data/repositories/restaurant_worlds_50_best_repository.dart';
 import '../../models/restaurant.dart';
+import '../../models/cuisine_family.dart';
 import '../../models/venue_country.dart';
 import '../restaurants/restaurant_detail_screen.dart';
 import 'fifty_best_view_model.dart';
 import 'widgets/guide_catalogue_layout.dart';
 import 'widgets/guide_catalogue_states.dart';
+import 'widgets/guide_cuisine_filter.dart';
 import 'widgets/guide_venue_card.dart';
 import 'widgets/guide_year_selector.dart';
 import '../../core/analytics/analytics_properties.dart';
@@ -59,7 +61,21 @@ class _FiftyBestRestaurantGuideScreenState
   bool _loading = true;
   bool _error = false;
 
-  bool get _hasActiveFilters => _query.trim().isNotEmpty || _country != null;
+  // Cuisine family slugs, applied on the device over [_results] (see
+  // guide_cuisine_filter.dart); empty means all cuisines.
+  Set<String> _cuisines = const {};
+  late final Future<List<CuisineFamily>> _cuisineCatalogue =
+      loadGuideCuisineCatalogue();
+
+  bool get _hasActiveFilters =>
+      _query.trim().isNotEmpty || _country != null || _cuisines.isNotEmpty;
+
+  List<RestaurantWorlds50BestRankingEntry>? get _shown => _results == null
+      ? null
+      : [
+          for (final e in _results!)
+            if (matchesGuideCuisines(e.restaurant, _cuisines)) e,
+        ];
 
   @override
   void initState() {
@@ -197,6 +213,7 @@ class _FiftyBestRestaurantGuideScreenState
   );
 
   Widget _content() {
+    final shown = _shown;
     final years = _years!;
     final year = _selectedYear;
     if (year == null) {
@@ -209,7 +226,7 @@ class _FiftyBestRestaurantGuideScreenState
       children: [
         CsSearchField(
           controller: _searchCtrl,
-          hintText: 'Search restaurants, cities & countries',
+          hintText: 'Search restaurants, cities & cuisines',
           onChanged: _onQueryChanged,
         ),
         const SizedBox(height: CsSpacing.sm),
@@ -222,36 +239,47 @@ class _FiftyBestRestaurantGuideScreenState
             ),
             const SizedBox(width: CsSpacing.sm),
             Expanded(
-              child: Align(
-                alignment: Alignment.centerLeft,
-                child: CountryFilterControl(
-                  selected: _country,
-                  countries: _countryOptions,
-                  onChanged: _onCountryChanged,
-                  surface: CsSurface.light,
-                ),
+              child: Wrap(
+                spacing: CsSpacing.sm,
+                runSpacing: CsSpacing.sm,
+                children: [
+                  CountryFilterControl(
+                    selected: _country,
+                    countries: _countryOptions,
+                    onChanged: _onCountryChanged,
+                    surface: CsSurface.light,
+                  ),
+                  GuideCuisineFilter(
+                    catalogue: _cuisineCatalogue,
+                    restaurants: [
+                      for (final e in _results ?? const []) e.restaurant,
+                    ],
+                    selected: _cuisines,
+                    onChanged: (c) => setState(() => _cuisines = c),
+                  ),
+                ],
               ),
             ),
           ],
         ),
-        if (_results != null) ...[
+        if (shown != null) ...[
           const SizedBox(height: CsSpacing.base),
-          GuideResultCountLine(count: _results!.length, loading: _loading),
+          GuideResultCountLine(count: shown.length, loading: _loading),
         ],
         const SizedBox(height: CsSpacing.sm),
         Expanded(
           child: _error && _results == null
               ? GuideCatalogueErrorState(onRetry: _load)
-              : _results == null
+              : shown == null
               ? const GuideCatalogueLoading()
-              : _results!.isEmpty
+              : shown.isEmpty
               ? GuideCatalogueEmptyState(hasActiveFilters: _hasActiveFilters)
               : ListView.separated(
                   padding: const EdgeInsets.only(bottom: CsSpacing.xxl),
-                  itemCount: _results!.length,
+                  itemCount: shown.length,
                   separatorBuilder: (_, _) => const GuideVenueCardDivider(),
                   itemBuilder: (context, index) {
-                    final entry = _results![index];
+                    final entry = shown[index];
                     trackImpression(
                       AnalyticsEntityType.restaurant,
                       entry.restaurant.id,

@@ -11,10 +11,12 @@ import '../../core/widgets/country_filter_control.dart';
 import '../../core/widgets/cs_search_field.dart';
 import '../../data/repositories/guide_award_repository.dart';
 import '../../models/guide_award.dart';
+import '../../models/cuisine_family.dart';
 import '../../models/venue_country.dart';
 import '../restaurants/restaurant_detail_screen.dart';
 import 'widgets/guide_catalogue_layout.dart';
 import 'widgets/guide_catalogue_states.dart';
+import 'widgets/guide_cuisine_filter.dart';
 import 'widgets/guide_venue_card.dart';
 import '../../core/analytics/analytics_properties.dart';
 import '../../core/analytics/impressions.dart';
@@ -64,7 +66,21 @@ class _SharedGuideRestaurantScreenState
       .loadLatestCoverage(widget.guideCode)
       .catchError((_) => null);
 
-  bool get _hasActiveFilters => _query.trim().isNotEmpty || _country != null;
+  // Cuisine family slugs, applied on the device over [_results] (see
+  // guide_cuisine_filter.dart); empty means all cuisines.
+  Set<String> _cuisines = const {};
+  late final Future<List<CuisineFamily>> _cuisineCatalogue =
+      loadGuideCuisineCatalogue();
+
+  bool get _hasActiveFilters =>
+      _query.trim().isNotEmpty || _country != null || _cuisines.isNotEmpty;
+
+  List<SharedGuideEntry>? get _shown => _results == null
+      ? null
+      : [
+          for (final e in _results!)
+            if (matchesGuideCuisines(e.restaurant, _cuisines)) e,
+        ];
 
   @override
   void initState() {
@@ -124,99 +140,123 @@ class _SharedGuideRestaurantScreenState
   );
 
   @override
-  Widget build(BuildContext context) => GuideCatalogueLayout(
-    source: widget.source,
-    title: widget.title,
-    subtitle: widget.subtitle,
-    content: Padding(
-      padding: const EdgeInsets.symmetric(horizontal: CsSpacing.pageHorizontal),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          CsSearchField(
-            controller: _searchCtrl,
-            hintText: 'Search restaurants, cities & countries',
-            onChanged: _onQueryChanged,
-          ),
-          const SizedBox(height: CsSpacing.sm),
-          FutureBuilder<List<VenueCountry>>(
-            future: _countriesFuture,
-            builder: (context, snap) => Align(
-              alignment: Alignment.centerLeft,
-              child: CountryFilterControl(
-                selected: _country,
-                countries: snap.data ?? const [],
-                onChanged: _onCountryChanged,
-                surface: CsSurface.light,
-              ),
+  Widget build(BuildContext context) {
+    final shown = _shown;
+    return GuideCatalogueLayout(
+      source: widget.source,
+      title: widget.title,
+      subtitle: widget.subtitle,
+      content: Padding(
+        padding: const EdgeInsets.symmetric(
+          horizontal: CsSpacing.pageHorizontal,
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            CsSearchField(
+              controller: _searchCtrl,
+              hintText: 'Search restaurants, cities & cuisines',
+              onChanged: _onQueryChanged,
             ),
-          ),
-          if (_results != null) ...[
-            const SizedBox(height: CsSpacing.base),
-            _ResultCountLine(count: _results!.length, loading: _loading),
-          ],
-          FutureBuilder<GuideCoverage?>(
-            future: _coverageFuture,
-            builder: (context, snap) {
-              final note = snap.data?.note;
-              if (note == null || note.isEmpty) return const SizedBox.shrink();
-              return Padding(
-                padding: const EdgeInsets.only(top: CsSpacing.xs),
-                child: Text(
-                  note,
-                  style: CsTypography.metadata.copyWith(color: AppColors.taupe),
-                ),
-              );
-            },
-          ),
-          const SizedBox(height: CsSpacing.sm),
-          Expanded(
-            child: _error && _results == null
-                ? GuideCatalogueErrorState(onRetry: _load)
-                : _results == null
-                ? const GuideCatalogueLoading()
-                : _results!.isEmpty
-                ? GuideCatalogueEmptyState(hasActiveFilters: _hasActiveFilters)
-                : ListView.separated(
-                    padding: const EdgeInsets.only(bottom: CsSpacing.xxl),
-                    itemCount: _results!.length,
-                    separatorBuilder: (_, _) => const GuideVenueCardDivider(),
-                    itemBuilder: (context, index) {
-                      final entry = _results![index];
-                      trackImpression(
-                        AnalyticsEntityType.restaurant,
-                        entry.restaurant.id,
-                        ImpressionSurface.guides,
-                      );
-                      final value = formatGuideAwardValue(entry.award);
-                      final line = value == null
-                          ? '${entry.award.editionYear}'
-                          : '$value · ${entry.award.editionYear}';
-                      return GuideVenueCard(
-                        title: entry.restaurant.name,
-                        imageUrl: entry.restaurant.cardImageUrl,
-                        drawing: HeaderDrawing.restaurant(entry.restaurant.id),
-                        imageFraming: entry.restaurant.cardFraming,
-                        metadataLine: Text(
-                          line,
-                          style: CsTypography.metadata.copyWith(
-                            color: AppColors.forestGreen,
-                            fontWeight: FontWeight.w600,
-                          ),
-                        ),
-                        cityName: entry.restaurant.cityName,
-                        countryName: entry.restaurant.countryName,
-                        flagEmoji: entry.restaurant.flagEmoji,
-                        recognitionSemanticLabel: value,
-                        onTap: () => _open(entry),
-                      );
-                    },
+            const SizedBox(height: CsSpacing.sm),
+            Wrap(
+              spacing: CsSpacing.sm,
+              runSpacing: CsSpacing.sm,
+              children: [
+                FutureBuilder<List<VenueCountry>>(
+                  future: _countriesFuture,
+                  builder: (context, snap) => CountryFilterControl(
+                    selected: _country,
+                    countries: snap.data ?? const [],
+                    onChanged: _onCountryChanged,
+                    surface: CsSurface.light,
                   ),
-          ),
-        ],
+                ),
+                GuideCuisineFilter(
+                  catalogue: _cuisineCatalogue,
+                  restaurants: [
+                    for (final e in _results ?? const []) e.restaurant,
+                  ],
+                  selected: _cuisines,
+                  onChanged: (c) => setState(() => _cuisines = c),
+                ),
+              ],
+            ),
+            if (shown != null) ...[
+              const SizedBox(height: CsSpacing.base),
+              _ResultCountLine(count: shown.length, loading: _loading),
+            ],
+            FutureBuilder<GuideCoverage?>(
+              future: _coverageFuture,
+              builder: (context, snap) {
+                final note = snap.data?.note;
+                if (note == null || note.isEmpty) {
+                  return const SizedBox.shrink();
+                }
+                return Padding(
+                  padding: const EdgeInsets.only(top: CsSpacing.xs),
+                  child: Text(
+                    note,
+                    style: CsTypography.metadata.copyWith(
+                      color: AppColors.taupe,
+                    ),
+                  ),
+                );
+              },
+            ),
+            const SizedBox(height: CsSpacing.sm),
+            Expanded(
+              child: _error && _results == null
+                  ? GuideCatalogueErrorState(onRetry: _load)
+                  : shown == null
+                  ? const GuideCatalogueLoading()
+                  : shown.isEmpty
+                  ? GuideCatalogueEmptyState(
+                      hasActiveFilters: _hasActiveFilters,
+                    )
+                  : ListView.separated(
+                      padding: const EdgeInsets.only(bottom: CsSpacing.xxl),
+                      itemCount: shown.length,
+                      separatorBuilder: (_, _) => const GuideVenueCardDivider(),
+                      itemBuilder: (context, index) {
+                        final entry = shown[index];
+                        trackImpression(
+                          AnalyticsEntityType.restaurant,
+                          entry.restaurant.id,
+                          ImpressionSurface.guides,
+                        );
+                        final value = formatGuideAwardValue(entry.award);
+                        final line = value == null
+                            ? '${entry.award.editionYear}'
+                            : '$value · ${entry.award.editionYear}';
+                        return GuideVenueCard(
+                          title: entry.restaurant.name,
+                          imageUrl: entry.restaurant.cardImageUrl,
+                          drawing: HeaderDrawing.restaurant(
+                            entry.restaurant.id,
+                          ),
+                          imageFraming: entry.restaurant.cardFraming,
+                          metadataLine: Text(
+                            line,
+                            style: CsTypography.metadata.copyWith(
+                              color: AppColors.forestGreen,
+                              fontWeight: FontWeight.w600,
+                            ),
+                          ),
+                          cityName: entry.restaurant.cityName,
+                          countryName: entry.restaurant.countryName,
+                          flagEmoji: entry.restaurant.flagEmoji,
+                          recognitionSemanticLabel: value,
+                          onTap: () => _open(entry),
+                        );
+                      },
+                    ),
+            ),
+          ],
+        ),
       ),
-    ),
-  );
+    );
+  }
 }
 
 class _ResultCountLine extends StatelessWidget {

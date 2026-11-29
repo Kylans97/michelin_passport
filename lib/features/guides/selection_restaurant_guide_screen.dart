@@ -9,6 +9,7 @@ import '../../core/widgets/country_filter_control.dart';
 import '../../core/widgets/cs_search_field.dart';
 import '../../core/widgets/star_row.dart';
 import '../../data/repositories/editorial_selection_repository.dart';
+import '../../models/cuisine_family.dart';
 import '../../models/venue_country.dart';
 import '../../data/repositories/missing_listing_repository.dart';
 import '../explore/widgets/explore_discovery_cards.dart'
@@ -17,6 +18,7 @@ import '../reports/widgets/report_missing_listing_sheet.dart';
 import '../restaurants/restaurant_detail_screen.dart';
 import 'widgets/guide_catalogue_layout.dart';
 import 'widgets/guide_catalogue_states.dart';
+import 'widgets/guide_cuisine_filter.dart';
 import 'widgets/guide_venue_card.dart';
 import '../../core/analytics/analytics_properties.dart';
 import '../../core/analytics/impressions.dart';
@@ -26,8 +28,11 @@ import '../../core/analytics/impressions.dart';
 /// layout as the MICHELIN/50 Best/Gault&Millau guides.
 ///
 /// The Selection is small and chosen one restaurant at a time, so it loads
-/// once and search/country narrow it on the device. The country list comes
-/// from the Selection itself (country codes), never a fixed market list.
+/// once and search/country/cuisine narrow it on the device. The country
+/// list comes from the Selection itself (country codes), never a fixed
+/// market list; the cuisine list likewise offers only the families its
+/// restaurants have, with counts (see guide_cuisine_filter.dart). Search
+/// matches cuisine too, on the same cuisine_search text Explore uses.
 ///
 /// The list ends with one quiet line inviting a suggestion, which opens
 /// the existing missing-listing sheet with "restaurant" chosen: the same
@@ -36,7 +41,14 @@ class SelectionRestaurantGuideScreen extends StatefulWidget {
   /// Overridable for tests; production passes nothing.
   final Future<List<SelectionEntry>> Function()? load;
 
-  const SelectionRestaurantGuideScreen({super.key, this.load});
+  /// Overridable for tests; production reads the cuisine families.
+  final Future<List<CuisineFamily>> Function()? loadCuisineFamilies;
+
+  const SelectionRestaurantGuideScreen({
+    super.key,
+    this.load,
+    this.loadCuisineFamilies,
+  });
 
   @override
   State<SelectionRestaurantGuideScreen> createState() =>
@@ -50,7 +62,10 @@ class _SelectionRestaurantGuideScreenState
 
   String _query = '';
   VenueCountry? _country;
+  Set<String> _cuisines = const {};
   List<SelectionEntry>? _all;
+  late final Future<List<CuisineFamily>> _cuisineCatalogue =
+      (widget.loadCuisineFamilies ?? loadGuideCuisineCatalogue)();
   bool _error = false;
 
   @override
@@ -93,7 +108,9 @@ class _SelectionRestaurantGuideScreenState
     return byCode.values.toList()..sort((a, b) => a.name.compareTo(b.name));
   }
 
-  List<SelectionEntry> get _results {
+  // Search and country, before the cuisine filter: what the cuisine
+  // picker counts.
+  List<SelectionEntry> get _searched {
     final words = _query
         .toLowerCase()
         .split(RegExp(r'\s+'))
@@ -106,6 +123,7 @@ class _SelectionRestaurantGuideScreenState
               e.restaurant.name,
               e.restaurant.cityName,
               e.restaurant.countryName,
+              e.restaurant.cuisineSearch ?? e.restaurant.cuisineNames ?? '',
             ].any((field) => field.toLowerCase().contains(w)),
           ))
             e,
@@ -125,7 +143,11 @@ class _SelectionRestaurantGuideScreenState
   @override
   Widget build(BuildContext context) {
     final all = _all;
-    final results = _results;
+    final searched = _searched;
+    final results = [
+      for (final e in searched)
+        if (matchesGuideCuisines(e.restaurant, _cuisines)) e,
+    ];
     return GuideCatalogueLayout(
       source: mantelierSelectionLabel.toUpperCase(),
       title: 'Restaurants',
@@ -139,18 +161,27 @@ class _SelectionRestaurantGuideScreenState
           children: [
             CsSearchField(
               controller: _searchCtrl,
-              hintText: 'Search restaurants, cities & countries',
+              hintText: 'Search restaurants, cities & cuisines',
               onChanged: (v) => setState(() => _query = v),
             ),
             const SizedBox(height: CsSpacing.sm),
-            Align(
-              alignment: Alignment.centerLeft,
-              child: CountryFilterControl(
-                selected: _country,
-                countries: _countries,
-                onChanged: (c) => setState(() => _country = c),
-                surface: CsSurface.light,
-              ),
+            Wrap(
+              spacing: CsSpacing.sm,
+              runSpacing: CsSpacing.sm,
+              children: [
+                CountryFilterControl(
+                  selected: _country,
+                  countries: _countries,
+                  onChanged: (c) => setState(() => _country = c),
+                  surface: CsSurface.light,
+                ),
+                GuideCuisineFilter(
+                  catalogue: _cuisineCatalogue,
+                  restaurants: [for (final e in searched) e.restaurant],
+                  selected: _cuisines,
+                  onChanged: (c) => setState(() => _cuisines = c),
+                ),
+              ],
             ),
             if (all != null) ...[
               const SizedBox(height: CsSpacing.base),
@@ -168,7 +199,9 @@ class _SelectionRestaurantGuideScreenState
                   : results.isEmpty
                   ? GuideCatalogueEmptyState(
                       hasActiveFilters:
-                          _query.trim().isNotEmpty || _country != null,
+                          _query.trim().isNotEmpty ||
+                          _country != null ||
+                          _cuisines.isNotEmpty,
                     )
                   : ListView.separated(
                       padding: const EdgeInsets.only(bottom: CsSpacing.xxl),

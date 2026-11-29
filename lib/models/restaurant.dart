@@ -77,6 +77,11 @@ class Restaurant {
   // what Explore's cuisine filter overlaps on. Empty when none is known.
   final List<String> cuisineFamilySlugs;
 
+  // restaurants_full.cuisine_search: the cuisine labels, their family
+  // names and their Dutch search words in one string. Read only where a
+  // list is searched on the device (the Selection guide); null elsewhere.
+  final String? cuisineSearch;
+
   // Non-null only for a restaurant inside a non-Key hotel.
   final String? propertyName;
 
@@ -200,6 +205,7 @@ class Restaurant {
     this.phone,
     this.cuisineNames,
     this.cuisineFamilySlugs = const [],
+    this.cuisineSearch,
     this.propertyName,
     this.isInHotel = false,
     this.hotelId,
@@ -270,6 +276,7 @@ class Restaurant {
     cuisineNames: json['cuisine_names'] as String?,
     cuisineFamilySlugs:
         (json['cuisine_family_slugs'] as List?)?.cast<String>() ?? const [],
+    cuisineSearch: json['cuisine_search'] as String?,
     propertyName: json['property_name'] as String?,
     isInHotel: (json['is_in_hotel'] as bool?) ?? false,
     hotelId: json['hotel_id'] as String?,

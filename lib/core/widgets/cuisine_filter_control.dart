@@ -2,24 +2,34 @@ import 'package:flutter/material.dart';
 import '../../models/cuisine_family.dart';
 import '../constants/app_colors.dart';
 import '../theme/cs_fonts.dart';
+import '../theme/cs_surface_context.dart';
 
 /// Explore's cuisine filter: one compact "All cuisines ▾" trigger beside
 /// CountryFilterControl, never a permanent chip row. It opens a sheet of
 /// cuisine families to tick (any number); the trigger itself is the
 /// active-filter summary ("Japanese", "Japanese +1").
 ///
-/// Dark-surface only (Explore's deep green), styled exactly like
-/// CountryFilterControl's [CsSurface.dark] look — no gold.
+/// Styled exactly like CountryFilterControl on the same [surface]: dark
+/// (Explore's deep green, the default) or light (the Guides' ivory). No
+/// gold either way.
+///
+/// [counts], when given, puts the number of places beside each family in
+/// the sheet (the Guides pass the families present in that guide, with
+/// how many of its places each one has).
 class CuisineFilterControl extends StatelessWidget {
   final Set<String> selected;
   final List<CuisineFamily> families;
   final ValueChanged<Set<String>> onChanged;
+  final CsSurface surface;
+  final Map<String, int>? counts;
 
   const CuisineFilterControl({
     super.key,
     required this.selected,
     required this.families,
     required this.onChanged,
+    this.surface = CsSurface.dark,
+    this.counts,
   });
 
   /// The trigger's label: "All cuisines", the one family's name, or the
@@ -39,7 +49,11 @@ class CuisineFilterControl extends StatelessWidget {
       context: context,
       isScrollControlled: true,
       backgroundColor: Colors.transparent,
-      builder: (_) => CuisinePickerSheet(families: families, initial: selected),
+      builder: (_) => CuisinePickerSheet(
+        families: families,
+        initial: selected,
+        counts: counts,
+      ),
     );
     // Dismissed without "Show restaurants": no change.
     if (picked != null) onChanged(picked);
@@ -48,7 +62,11 @@ class CuisineFilterControl extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final active = selected.isNotEmpty;
-    final color = active ? AppColors.textOnDark : AppColors.secondaryOnDark;
+    final onLight = surface == CsSurface.light;
+    final color = onLight
+        ? (active ? AppColors.forestGreen : AppColors.taupe)
+        : (active ? AppColors.textOnDark : AppColors.secondaryOnDark);
+    final textColor = onLight ? AppColors.forestGreen : AppColors.textOnDark;
     return Material(
       color: Colors.transparent,
       child: InkWell(
@@ -58,7 +76,12 @@ class CuisineFilterControl extends StatelessWidget {
           padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
           decoration: BoxDecoration(
             borderRadius: BorderRadius.circular(20),
-            border: Border.all(color: AppColors.subtleBorderDark, width: 0.5),
+            border: Border.all(
+              color: onLight
+                  ? AppColors.subtleBorderLight
+                  : AppColors.subtleBorderDark,
+              width: 0.5,
+            ),
           ),
           child: Row(
             mainAxisSize: MainAxisSize.min,
@@ -71,7 +94,7 @@ class CuisineFilterControl extends StatelessWidget {
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: CsFonts.sans(
-                    color: AppColors.textOnDark,
+                    color: textColor,
                     fontSize: 13.5,
                     fontWeight: FontWeight.w600,
                   ),
@@ -90,15 +113,17 @@ class CuisineFilterControl extends StatelessWidget {
 /// The sheet behind [CuisineFilterControl]: every family as a tickable row,
 /// "Clear" to untick all, and "Show restaurants" to apply. Pops the chosen
 /// slugs; a dismiss pops null (no change). Same light modal as the country
-/// picker.
+/// picker. With [counts], each row shows its number of places.
 class CuisinePickerSheet extends StatefulWidget {
   final List<CuisineFamily> families;
   final Set<String> initial;
+  final Map<String, int>? counts;
 
   const CuisinePickerSheet({
     super.key,
     required this.families,
     required this.initial,
+    this.counts,
   });
 
   @override
@@ -175,18 +200,36 @@ class _CuisinePickerSheetState extends State<CuisinePickerSheet> {
                   itemBuilder: (context, i) {
                     final family = widget.families[i];
                     final on = _selected.contains(family.slug);
+                    final count = widget.counts?[family.slug];
+                    final tick = Icon(
+                      on
+                          ? Icons.check_circle_rounded
+                          : Icons.radio_button_unchecked_rounded,
+                      color: on
+                          ? AppColors.forestGreen
+                          : AppColors.textSecondary,
+                      size: 22,
+                    );
                     return ListTile(
                       onTap: () => _toggle(family.slug),
                       title: Text(family.name, style: rowStyle),
-                      trailing: Icon(
-                        on
-                            ? Icons.check_circle_rounded
-                            : Icons.radio_button_unchecked_rounded,
-                        color: on
-                            ? AppColors.forestGreen
-                            : AppColors.textSecondary,
-                        size: 22,
-                      ),
+                      trailing: count == null
+                          ? tick
+                          : Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Text(
+                                  '$count',
+                                  style: CsFonts.sans(
+                                    color: AppColors.taupe,
+                                    fontSize: 13.5,
+                                    fontWeight: FontWeight.w500,
+                                  ),
+                                ),
+                                const SizedBox(width: 12),
+                                tick,
+                              ],
+                            ),
                     );
                   },
                 ),

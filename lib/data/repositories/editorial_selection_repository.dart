@@ -44,7 +44,9 @@ class EditorialSelectionRepository {
     };
     final restaurantRows = await _client
         .from('restaurants_full')
-        .select(restaurantFullColumns)
+        // cuisine_search too: the Selection guide searches on the device,
+        // and should find "sushi" or "Japans" the way Explore does.
+        .select('$restaurantFullColumns, cuisine_search')
         .inFilter('id', selectedOn.keys.toList());
     final byId = {
       for (final row in restaurantRows as List)

@@ -89,10 +89,12 @@ class RestaurantWorlds50BestRepository {
         .from('restaurants_full')
         .select(restaurantFullColumns)
         .inFilter('id', restaurantIds.toList());
+    // cuisine_search, like Explore: "sushi" or "Japans" finds the place.
     final orFilter = buildIlikeOrFilter(query, [
       'name',
       'city_name',
       'country_name',
+      'cuisine_search',
     ]);
     if (orFilter != null) {
       builder = builder.or(orFilter);

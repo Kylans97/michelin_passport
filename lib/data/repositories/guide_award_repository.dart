@@ -116,10 +116,12 @@ class GuideAwardRepository {
         .from('restaurants_full')
         .select(restaurantFullColumns)
         .inFilter('id', {for (final a in awards) a['restaurant_id']}.toList());
+    // cuisine_search, like Explore: "sushi" or "Japans" finds the place.
     final orFilter = buildIlikeOrFilter(query, [
       'name',
       'city_name',
       'country_name',
+      'cuisine_search',
     ]);
     if (orFilter != null) builder = builder.or(orFilter);
     if (countryCode != null) builder = builder.eq('country_code', countryCode);

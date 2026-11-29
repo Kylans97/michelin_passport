@@ -10,10 +10,12 @@ import '../../core/constants/app_colors.dart';
 import '../../core/widgets/country_filter_control.dart';
 import '../../core/widgets/cs_search_field.dart';
 import '../../data/repositories/restaurant_gault_millau_repository.dart';
+import '../../models/cuisine_family.dart';
 import '../../models/venue_country.dart';
 import '../restaurants/restaurant_detail_screen.dart';
 import 'widgets/guide_catalogue_layout.dart';
 import 'widgets/guide_catalogue_states.dart';
+import 'widgets/guide_cuisine_filter.dart';
 import 'widgets/guide_gault_millau_mark.dart';
 import 'widgets/guide_venue_card.dart';
 import '../../core/analytics/analytics_properties.dart';
@@ -62,7 +64,21 @@ class _GaultMillauRestaurantGuideScreenState
 
   late final Future<List<VenueCountry>> _countriesFuture = _repo.getCountries();
 
-  bool get _hasActiveFilters => _query.trim().isNotEmpty || _country != null;
+  // Cuisine family slugs, applied on the device over [_results] (see
+  // guide_cuisine_filter.dart); empty means all cuisines.
+  Set<String> _cuisines = const {};
+  late final Future<List<CuisineFamily>> _cuisineCatalogue =
+      loadGuideCuisineCatalogue();
+
+  bool get _hasActiveFilters =>
+      _query.trim().isNotEmpty || _country != null || _cuisines.isNotEmpty;
+
+  List<RestaurantGaultMillauEntry>? get _shown => _results == null
+      ? null
+      : [
+          for (final e in _results!)
+            if (matchesGuideCuisines(e.restaurant, _cuisines)) e,
+        ];
 
   @override
   void initState() {
@@ -121,77 +137,98 @@ class _GaultMillauRestaurantGuideScreenState
   );
 
   @override
-  Widget build(BuildContext context) => GuideCatalogueLayout(
-    source: 'GAULT&MILLAU',
-    title: 'Restaurants',
-    subtitle: 'Distinctive restaurants recognised by Gault&Millau.',
-    content: Padding(
-      padding: const EdgeInsets.symmetric(horizontal: CsSpacing.pageHorizontal),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          CsSearchField(
-            controller: _searchCtrl,
-            hintText: 'Search restaurants, cities & countries',
-            onChanged: _onQueryChanged,
-          ),
-          const SizedBox(height: CsSpacing.sm),
-          FutureBuilder<List<VenueCountry>>(
-            future: _countriesFuture,
-            builder: (context, snap) => Align(
-              alignment: Alignment.centerLeft,
-              child: CountryFilterControl(
-                selected: _country,
-                countries: snap.data ?? const [],
-                onChanged: _onCountryChanged,
-                surface: CsSurface.light,
-              ),
+  Widget build(BuildContext context) {
+    final shown = _shown;
+    return GuideCatalogueLayout(
+      source: 'GAULT&MILLAU',
+      title: 'Restaurants',
+      subtitle: 'Distinctive restaurants recognised by Gault&Millau.',
+      content: Padding(
+        padding: const EdgeInsets.symmetric(
+          horizontal: CsSpacing.pageHorizontal,
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            CsSearchField(
+              controller: _searchCtrl,
+              hintText: 'Search restaurants, cities & cuisines',
+              onChanged: _onQueryChanged,
             ),
-          ),
-          if (_results != null) ...[
-            const SizedBox(height: CsSpacing.base),
-            _ResultCountLine(count: _results!.length, loading: _loading),
-          ],
-          const SizedBox(height: CsSpacing.sm),
-          Expanded(
-            child: _error && _results == null
-                ? GuideCatalogueErrorState(onRetry: _load)
-                : _results == null
-                ? const GuideCatalogueLoading()
-                : _results!.isEmpty
-                ? GuideCatalogueEmptyState(hasActiveFilters: _hasActiveFilters)
-                : ListView.separated(
-                    padding: const EdgeInsets.only(bottom: CsSpacing.xxl),
-                    itemCount: _results!.length,
-                    separatorBuilder: (_, _) => const GuideVenueCardDivider(),
-                    itemBuilder: (context, index) {
-                      final entry = _results![index];
-                      trackImpression(
-                        AnalyticsEntityType.restaurant,
-                        entry.restaurant.id,
-                        ImpressionSurface.guides,
-                      );
-                      return GuideVenueCard(
-                        title: entry.restaurant.name,
-                        imageUrl: entry.restaurant.cardImageUrl,
-                        drawing: HeaderDrawing.restaurant(entry.restaurant.id),
-                        imageFraming: entry.restaurant.cardFraming,
-                        metadataLine: GuideGaultMillauMark(award: entry.award),
-                        cityName: entry.restaurant.cityName,
-                        countryName: entry.restaurant.countryName,
-                        flagEmoji: entry.restaurant.flagEmoji,
-                        recognitionSemanticLabel: formatGaultMillauDistinction(
-                          entry.award,
-                        ),
-                        onTap: () => _open(entry),
-                      );
-                    },
+            const SizedBox(height: CsSpacing.sm),
+            Wrap(
+              spacing: CsSpacing.sm,
+              runSpacing: CsSpacing.sm,
+              children: [
+                FutureBuilder<List<VenueCountry>>(
+                  future: _countriesFuture,
+                  builder: (context, snap) => CountryFilterControl(
+                    selected: _country,
+                    countries: snap.data ?? const [],
+                    onChanged: _onCountryChanged,
+                    surface: CsSurface.light,
                   ),
-          ),
-        ],
+                ),
+                GuideCuisineFilter(
+                  catalogue: _cuisineCatalogue,
+                  restaurants: [
+                    for (final e in _results ?? const []) e.restaurant,
+                  ],
+                  selected: _cuisines,
+                  onChanged: (c) => setState(() => _cuisines = c),
+                ),
+              ],
+            ),
+            if (shown != null) ...[
+              const SizedBox(height: CsSpacing.base),
+              _ResultCountLine(count: shown.length, loading: _loading),
+            ],
+            const SizedBox(height: CsSpacing.sm),
+            Expanded(
+              child: _error && _results == null
+                  ? GuideCatalogueErrorState(onRetry: _load)
+                  : shown == null
+                  ? const GuideCatalogueLoading()
+                  : shown.isEmpty
+                  ? GuideCatalogueEmptyState(
+                      hasActiveFilters: _hasActiveFilters,
+                    )
+                  : ListView.separated(
+                      padding: const EdgeInsets.only(bottom: CsSpacing.xxl),
+                      itemCount: shown.length,
+                      separatorBuilder: (_, _) => const GuideVenueCardDivider(),
+                      itemBuilder: (context, index) {
+                        final entry = shown[index];
+                        trackImpression(
+                          AnalyticsEntityType.restaurant,
+                          entry.restaurant.id,
+                          ImpressionSurface.guides,
+                        );
+                        return GuideVenueCard(
+                          title: entry.restaurant.name,
+                          imageUrl: entry.restaurant.cardImageUrl,
+                          drawing: HeaderDrawing.restaurant(
+                            entry.restaurant.id,
+                          ),
+                          imageFraming: entry.restaurant.cardFraming,
+                          metadataLine: GuideGaultMillauMark(
+                            award: entry.award,
+                          ),
+                          cityName: entry.restaurant.cityName,
+                          countryName: entry.restaurant.countryName,
+                          flagEmoji: entry.restaurant.flagEmoji,
+                          recognitionSemanticLabel:
+                              formatGaultMillauDistinction(entry.award),
+                          onTap: () => _open(entry),
+                        );
+                      },
+                    ),
+            ),
+          ],
+        ),
       ),
-    ),
-  );
+    );
+  }
 }
 
 class _ResultCountLine extends StatelessWidget {

@@ -352,6 +352,18 @@ class RestaurantRepository {
     return resolveVenueCountries(_client, presentCodes);
   }
 
+  // Every cuisine family, in its own display order, and nothing else: one
+  // small query. The Guides narrow it to the families present in the
+  // places they already loaded (see guide_cuisine_filter.dart), so they
+  // need no scan of every restaurant the way getCuisineFamilies() does.
+  Future<List<CuisineFamily>> getCuisineFamilyCatalogue() async {
+    final rows = await _client
+        .from('cuisine_families')
+        .select('slug, name')
+        .order('display_order', ascending: true);
+    return [for (final row in rows) CuisineFamily.fromJson(row)];
+  }
+
   // Explore's cuisine filter options: the cuisine families, in their own
   // display order, that at least one restaurant actually has — the same
   // "only what exists" rule as getCountries(), so the picker never offers a
