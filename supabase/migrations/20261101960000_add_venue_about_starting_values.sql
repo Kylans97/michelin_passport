@@ -3,7 +3,9 @@
 --
 -- Written 2026-11-29. PREPARED, NOT APPLIED: needs the product owner's
 -- go-ahead. The filename is a sequence number after the highest
--- migration on any branch (20261101940000), not a date.
+-- migration on any branch (20261101950000_add_explore_for_you, on the
+-- Explore branch; renumbered from 20261101950000 on 2026-11-29 to avoid
+-- that clash), not a date.
 --
 -- Why. Product owner, 2026-11-29: a short bio on every restaurant,
 -- starting with the Netherlands, written from the restaurant's own

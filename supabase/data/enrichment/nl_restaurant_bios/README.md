@@ -13,7 +13,7 @@ restaurants claim their page they can change it."
 | `nl_restaurant_bios.csv` | One row per NL restaurant in production (144): `restaurant_code, name, bio, source_url, read_on, notes`. `source_url` lists every page read, space separated. Blank `bio` means not written; `notes` says why. |
 | `nl_restaurant_bios_evidence.csv` | Per restaurant, the facts each bio rests on, as `fact \| page url \| original wording`, separated by ` \|\| `, so every claim can be checked against the site. |
 | `nl_restaurant_bios_load.sql` | Loads the 124 written bios into `venue_about_starting_values` in one transaction, resolving on `restaurant_code` + `country_code = 'NL'` (never on name). It refuses to write if any code doesn't resolve to exactly one NL restaurant, if any of them already has a starting value, if any bio has a dash or an award word, or if the loaded count isn't 124. |
-| `../../../migrations/20261101950000_add_venue_about_starting_values.sql` | The table and the updated `venue_about_current` view. It must be applied before the load. |
+| `../../../migrations/20261101960000_add_venue_about_starting_values.sql` | The table and the updated `venue_about_current` view. It must be applied before the load. |
 
 ## Where the text lives (the design)
 
@@ -98,7 +98,7 @@ needs a human decision.
 
 ## Needs the product owner's go-ahead
 
-1. Apply migration `20261101950000_add_venue_about_starting_values.sql`.
+1. Apply migration `20261101960000_add_venue_about_starting_values.sql`.
 2. Run `nl_restaurant_bios_load.sql` against production.
 3. Whether a bio from our own reading may show with no label. The app shows
    it under the same "ABOUT" heading as a venue's own text.
