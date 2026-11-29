@@ -37,8 +37,24 @@ class MyWinesVillage {
   final String? name;
   final List<CellarWine> wines;
 
-  const MyWinesVillage({this.code, this.name, required this.wines});
+  /// The village's centre (`wine_region_communes`), for its dot on the
+  /// globe; null for the region-wide group and while no centre is loaded.
+  final double? latitude;
+  final double? longitude;
+
+  const MyWinesVillage({
+    this.code,
+    this.name,
+    required this.wines,
+    this.latitude,
+    this.longitude,
+  });
+
+  bool get hasCentre => latitude != null && longitude != null;
 }
+
+/// `region id|commune code` → centre, the key [MyWinesMap.build] reads.
+String villageKey(String regionId, String code) => '$regionId|$code';
 
 /// A member's wines placed on the globe: per wine region, per village.
 ///
@@ -69,10 +85,12 @@ class MyWinesMap {
   /// Groups [wines] (newest first, as [VisitWineRepository.loadCellar]
   /// returns them; the order is kept inside each village) by [places],
   /// keyed by vineyard id.
+  /// [centres] by [villageKey]; a village without one gets no dot.
   factory MyWinesMap.build(
     List<CellarWine> wines,
-    Map<String, EstatePlace> places,
-  ) {
+    Map<String, EstatePlace> places, {
+    Map<String, (double, double)> centres = const {},
+  }) {
     var unplaced = 0;
     // region → village code ('' for region-wide) → wines
     final grouped = <String, Map<String, List<CellarWine>>>{};
@@ -100,6 +118,8 @@ class MyWinesMap {
                 code: key.isEmpty ? null : key,
                 name: key.isEmpty ? null : names[key],
                 wines: value,
+                latitude: centres[villageKey(region, key)]?.$1,
+                longitude: centres[villageKey(region, key)]?.$2,
               ),
           ]..sort(_villageOrder),
       },

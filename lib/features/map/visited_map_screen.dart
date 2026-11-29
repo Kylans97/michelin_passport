@@ -178,6 +178,17 @@ class _VisitedMapScreenState extends State<VisitedMapScreen> {
           radiusKm: region.radiusKm,
           outline: region.outline,
           marked: !widget._isFriend && _myWines.countIn(region.id) > 0,
+          villages: _layer == GlobeLayer.myWines
+              ? [
+                  for (final v in _myWines.regions[region.id] ?? const [])
+                    if (v.hasCentre)
+                      GlobeVillage(
+                        latitude: v.latitude!,
+                        longitude: v.longitude!,
+                        label: v.name ?? '',
+                      ),
+                ]
+              : const [],
         ),
   ];
 

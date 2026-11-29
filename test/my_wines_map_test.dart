@@ -6,6 +6,8 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:michelin_passport/core/constants/app_colors.dart';
 import 'package:michelin_passport/data/repositories/visit_wine_repository.dart';
+import 'package:michelin_passport/features/map/globe/globe_camera.dart';
+import 'package:michelin_passport/features/map/globe/globe_region_layer.dart';
 import 'package:michelin_passport/features/map/wine/my_wines_region_sheet.dart';
 import 'package:michelin_passport/models/my_wines_map.dart';
 import 'package:michelin_passport/models/visit_wine.dart';
@@ -127,6 +129,73 @@ void main() {
       final map = MyWinesMap.build(const [], _places);
       expect(map.isEmpty, isTrue);
       expect(map.placed, 0);
+    });
+  });
+
+  group('village centres', () {
+    test('a village gets its centre; the region-wide group none', () {
+      final map = MyWinesMap.build(
+        [
+          _wine('a', estate: 'pichon'),
+          _wine('b', estate: 'nowhere-village'),
+          _wine('c', estate: 'palmer'),
+        ],
+        _places,
+        centres: {villageKey(_bordeaux, 'FR_33314'): (45.19788, -0.76693)},
+      );
+      final byCode = {for (final v in map.regions[_bordeaux]!) v.code: v};
+      expect(byCode['FR_33314']!.hasCentre, isTrue);
+      expect(byCode['FR_33314']!.latitude, 45.19788);
+      // Margaux has no centre loaded: no dot, still listed.
+      expect(byCode['FR_33268']!.hasCentre, isFalse);
+      expect(byCode[null]!.hasCentre, isFalse);
+    });
+
+    test('a centre keyed to another region is not used', () {
+      final map = MyWinesMap.build(
+        [_wine('a', estate: 'pichon')],
+        _places,
+        centres: {villageKey(_burgundy, 'FR_33314'): (1, 1)},
+      );
+      expect(map.regions[_bordeaux]!.single.hasCentre, isFalse);
+    });
+
+    Widget layer(double zoom) => MaterialApp(
+      home: SizedBox(
+        width: 400,
+        height: 400,
+        child: GlobeRegionLayer(
+          camera: GlobeCamera(latitude: 45.2, longitude: -0.7, zoom: zoom),
+          size: const Size(400, 400),
+          onTap: (_) {},
+          regions: const [
+            GlobeRegion(
+              id: _bordeaux,
+              label: 'Bordeaux',
+              // The region's own point well away from the village, so
+              // their names don't compete (a name that would overlap
+              // another waits for a closer zoom).
+              latitude: 44.0,
+              longitude: 1.0,
+              radiusKm: 60,
+              villages: [
+                GlobeVillage(
+                  latitude: 45.19788,
+                  longitude: -0.76693,
+                  label: 'Pauillac',
+                ),
+              ],
+            ),
+          ],
+        ),
+      ),
+    );
+
+    testWidgets('village names only close in', (tester) async {
+      await tester.pumpWidget(layer(3));
+      expect(find.text('Pauillac'), findsNothing);
+      await tester.pumpWidget(layer(8));
+      expect(find.text('Pauillac'), findsOneWidget);
     });
   });
 

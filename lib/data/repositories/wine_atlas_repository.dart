@@ -103,6 +103,42 @@ class WineAtlasRepository {
         if (place != null) places[place.vineyardId] = place;
       }
     }
-    return MyWinesMap.build(wines, places);
+    return MyWinesMap.build(
+      wines,
+      places,
+      centres: await _loadVillageCentres(places.values),
+    );
+  }
+
+  /// The centres of the villages [places] point at
+  /// (`wine_region_communes.latitude`/`longitude`). Before those are
+  /// filled, or on any error, none: the globe then shows regions only.
+  Future<Map<String, (double, double)>> _loadVillageCentres(
+    Iterable<EstatePlace> places,
+  ) async {
+    final codes = {
+      for (final p in places)
+        if (p.villageCode != null) p.villageCode!,
+    };
+    if (codes.isEmpty) return const {};
+    try {
+      final rows = await _client
+          .from('wine_region_communes')
+          .select('region_id, commune_code, latitude, longitude')
+          .inFilter('commune_code', codes.toList())
+          .not('latitude', 'is', null);
+      return {
+        for (final row in rows as List)
+          villageKey(
+            row['region_id'] as String,
+            row['commune_code'] as String,
+          ): (
+            (row['latitude'] as num).toDouble(),
+            (row['longitude'] as num).toDouble(),
+          ),
+      };
+    } catch (_) {
+      return const {};
+    }
   }
 }
