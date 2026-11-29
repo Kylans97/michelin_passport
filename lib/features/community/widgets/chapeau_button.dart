@@ -4,6 +4,94 @@ import '../../../core/constants/app_colors.dart';
 import '../../../core/theme/cs_typography.dart';
 import '../../../data/repositories/chapeau_repository.dart';
 
+/// "Chapeau", "Chapeau from Pieter", "Chapeau from Pieter and 2 others".
+String chapeauLabel(ChapeauSummary s) {
+  if (s.count == 0) return 'Chapeau';
+  final names = s.recentNames;
+  if (s.count == 1 && names.isNotEmpty) return 'Chapeau from ${names.first}';
+  if (names.isEmpty) return 'Chapeau · ${s.count}';
+  final others = s.count - 1;
+  return 'Chapeau from ${names.first} and $others '
+      '${others == 1 ? 'other' : 'others'}';
+}
+
+/// The Chapeaus you received, on your own visit or stay: who gave one,
+/// read only (you can't give your own). Nothing until there is at least
+/// one, so a quiet visit stays quiet. On the light detail canvas.
+class ReceivedChapeaus extends StatefulWidget {
+  final ChapeauSubject subject;
+  final String subjectId;
+
+  /// For tests: a repository with canned answers.
+  final ChapeauRepository? repository;
+
+  const ReceivedChapeaus({
+    super.key,
+    required this.subject,
+    required this.subjectId,
+    this.repository,
+  });
+
+  @override
+  State<ReceivedChapeaus> createState() => _ReceivedChapeausState();
+}
+
+class _ReceivedChapeausState extends State<ReceivedChapeaus> {
+  ChapeauSummary _summary = ChapeauSummary.none;
+
+  @override
+  void initState() {
+    super.initState();
+    ChapeauRepository? repo = widget.repository;
+    if (repo == null) {
+      try {
+        repo = ChapeauRepository(Supabase.instance.client);
+      } catch (_) {
+        return; // No Supabase (a widget test): nothing to show.
+      }
+    }
+    repo
+        .summary(widget.subject, widget.subjectId)
+        .then((s) {
+          if (mounted) setState(() => _summary = s);
+        })
+        .catchError((_) {});
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (_summary.count == 0) return const SizedBox.shrink();
+    final label = chapeauLabel(_summary);
+    return Padding(
+      padding: const EdgeInsets.only(top: 6),
+      child: Semantics(
+        label: label,
+        excludeSemantics: true,
+        child: Row(
+          children: [
+            CustomPaint(
+              size: const Size(16, 12),
+              painter: TopHatPainter(
+                color: AppColors.forestGreen,
+                filled: true,
+              ),
+            ),
+            const SizedBox(width: 6),
+            Flexible(
+              child: Text(
+                label,
+                style: CsTypography.metadata.copyWith(
+                  color: AppColors.forestGreen,
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
 /// "Chapeau" under a friend's visit, stay or event stamp (20261101860000):
 /// a small top hat and who gave one. Tapping gives it, tapping again takes
 /// it back. On the feed's deep-green canvas.
@@ -36,6 +124,7 @@ class _ChapeauButtonState extends State<ChapeauButton> {
       return null;
     }
   }
+
   ChapeauSummary _summary = ChapeauSummary.none;
   bool _busy = false;
 
@@ -68,16 +157,7 @@ class _ChapeauButtonState extends State<ChapeauButton> {
     }
   }
 
-  String get _label {
-    final s = _summary;
-    if (s.count == 0) return 'Chapeau';
-    final names = s.recentNames;
-    if (s.count == 1 && names.isNotEmpty) return 'Chapeau from ${names.first}';
-    if (names.isEmpty) return 'Chapeau · ${s.count}';
-    final others = s.count - 1;
-    return 'Chapeau from ${names.first} and $others '
-        '${others == 1 ? 'other' : 'others'}';
-  }
+  String get _label => chapeauLabel(_summary);
 
   @override
   Widget build(BuildContext context) {

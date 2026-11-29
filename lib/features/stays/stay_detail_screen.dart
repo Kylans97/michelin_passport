@@ -14,6 +14,8 @@ import '../photos/widgets/visit_photos_section.dart';
 import '../hotels/hotel_detail_screen.dart';
 import '../../core/analytics/analytics_properties.dart';
 import '../../core/theme/cs_fonts.dart';
+import '../../data/repositories/chapeau_repository.dart';
+import '../community/widgets/chapeau_button.dart';
 
 const _monthNames = [
   'January',
@@ -380,6 +382,11 @@ class _StayDetailScreenState extends State<StayDetailScreen> {
                   ),
                 ],
               ),
+              if (_isOwner)
+                ReceivedChapeaus(
+                  subject: ChapeauSubject.visit,
+                  subjectId: stay.id,
+                ),
               const SizedBox(height: 32),
 
               Text(

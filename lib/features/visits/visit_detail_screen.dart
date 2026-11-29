@@ -19,6 +19,8 @@ import '../restaurants/restaurant_detail_screen.dart';
 import '../../core/theme/cs_fonts.dart';
 import '../../data/repositories/visit_companion_repository.dart';
 import 'widgets/visit_companions_field.dart';
+import '../../data/repositories/chapeau_repository.dart';
+import '../community/widgets/chapeau_button.dart';
 
 const _monthNames = [
   'January',
@@ -436,6 +438,14 @@ class _VisitDetailScreenState extends State<VisitDetailScreen> {
                   ),
                 ],
               ),
+              // The Chapeaus friends gave this visit (product owner,
+              // 2026-11-29: "can you see it somewhere on your visit that you
+              // received a chapeau?").
+              if (_isOwner)
+                ReceivedChapeaus(
+                  subject: ChapeauSubject.visit,
+                  subjectId: visit.id,
+                ),
               if (_sharedCopy) ...[
                 const SizedBox(height: 6),
                 Text(
