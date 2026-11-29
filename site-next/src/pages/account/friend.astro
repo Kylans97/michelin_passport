@@ -135,12 +135,12 @@ import '../../styles/account.css';
   async function shared(friendId: string) {
     const db = supabase();
     const [visits, going, wishlist] = await Promise.all([
-      db.from('visits').select('id, entity_type, entity_id, visited_on, stars_at_visit, keys_at_visit, rating').eq('user_id', friendId).order('visited_on', { ascending: false }),
+      db.from('visits').select('id, entity_type, entity_id, visited_on, stars_at_visit, keys_at_visit, rating, earns_stamp').eq('user_id', friendId).order('visited_on', { ascending: false }),
       db.from('event_attendance').select('event_id').eq('user_id', friendId).eq('status', 'going'),
       db.from('wishlist').select('entity_type, entity_id').eq('user_id', friendId).order('added_at', { ascending: false }),
     ]);
     for (const r of [visits, going, wishlist]) if (r.error) throw r.error;
-    const v = (visits.data ?? []) as { id: string; entity_type: string; entity_id: string; visited_on: string; stars_at_visit: number | null; keys_at_visit: number | null; rating: number | null }[];
+    const v = (visits.data ?? []) as { id: string; entity_type: string; entity_id: string; visited_on: string; stars_at_visit: number | null; keys_at_visit: number | null; rating: number | null; earns_stamp: boolean | null }[];
     const w = (wishlist.data ?? []) as { entity_type: string; entity_id: string }[];
     const goingIds = ((going.data ?? []) as { event_id: string }[]).map((g) => g.event_id);
     const cat = await catalogue([...v.map((x) => x.entity_id), ...w.map((x) => x.entity_id), ...goingIds]);
@@ -161,7 +161,9 @@ import '../../styles/account.css';
       return x ? { name: x.name as string, href: null, place: [x.city_name, x.country_name].filter(Boolean).join(', '), country: '' } : null;
     };
 
-    // FriendProfileStats: stamps per visit, stars at each venue's latest visit.
+    // FriendProfileStats: stamps, not visits (20261101930000: a restaurant
+    // visit without a star or a World's 50 Best place at the time earns
+    // none), stars at each venue's latest visit.
     const countries = new Set<string>();
     const latestStars = new Map<string, number>();
     const scores = v.map((x) => x.rating).filter((x): x is number => x !== null);
@@ -170,7 +172,7 @@ import '../../styles/account.css';
       if (ven?.country) countries.add(ven.country);
       if (x.entity_type === 'restaurant' && !latestStars.has(x.entity_id)) latestStars.set(x.entity_id, x.stars_at_visit ?? 0);
     }
-    $('[data-stamps]').textContent = String(v.length);
+    $('[data-stamps]').textContent = String(v.filter((x) => x.entity_type === 'hotel' || x.earns_stamp !== false).length);
     $('[data-countries]').textContent = String(countries.size);
     $('[data-stars]').textContent = String([...latestStars.values()].reduce((a, b) => a + b, 0));
     $('[data-score]').textContent = scores.length ? (scores.reduce((a, b) => a + b, 0) / scores.length).toFixed(1) : '—';

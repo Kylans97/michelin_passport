@@ -1,0 +1,94 @@
+---
+// Visited: every restaurant and hotel the member has been to, one row per
+// place, every year, stamp or not, as the app's VisitedPlacesScreen
+// (product owner, 2026-11-29). The booklet holds the stamps; this is the
+// complete record. Read in the browser only.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import '../../styles/account.css';
+---
+<Base title="Visited" description="Every place you have been, in your Mantelier account." noindex>
+  <PageHeader eyebrow='<a href="/account">Your account</a>' title="Visited" intro="Every restaurant and hotel you have been to, every year. Starred and World’s 50 Best restaurants and every stay also earn a stamp in your Passport." />
+
+  <div class="wrap account-body">
+    <p class="empty" data-loading>Loading your places…</p>
+    <p class="notice error" data-error hidden>Your places couldn’t be loaded. Please try again.</p>
+    <p class="empty" data-empty hidden>Nothing here yet. Record a visit or a stay in the Mantelier app and it appears here.</p>
+    <div class="field visited-search" data-search-wrap hidden>
+      <label for="visited-search">Search your places</label>
+      <input id="visited-search" type="search" autocomplete="off" placeholder="Name or city" data-search />
+    </div>
+    <section class="saved-group" data-group="restaurant" hidden>
+      <h2 class="eyebrow">Restaurants</h2>
+      <ul class="saved-list"></ul>
+    </section>
+    <section class="saved-group" data-group="hotel" hidden>
+      <h2 class="eyebrow">Hotels</h2>
+      <ul class="saved-list"></ul>
+    </section>
+    <p class="empty" data-no-match hidden>No place matches that search.</p>
+  </div>
+</Base>
+
+<style>
+  .visited-search { max-width: 420px; margin-bottom: 40px; }
+  .stamp-count { flex: none; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); }
+</style>
+
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { el } from '../../lib/account/catalogue';
+  import { loadPassport, type VisitedPlace } from '../../lib/account/passport';
+  import { MONTHS } from '../../lib/event-dates';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+
+  /** visitedPlaceSummary: city, visits, and when last. */
+  function summary(p: VisitedPlace): string {
+    const [y, m] = p.last.split('-').map(Number);
+    const noun = p.kind === 'hotel' ? (p.visits === 1 ? 'stay' : 'stays') : (p.visits === 1 ? 'visit' : 'visits');
+    return [p.city, `${p.visits} ${noun}`, `last ${MONTHS[m - 1]} ${y}`].filter(Boolean).join(' · ');
+  }
+
+  function render(places: VisitedPlace[]) {
+    for (const kind of ['restaurant', 'hotel'] as const) {
+      const group = $(`[data-group="${kind}"]`);
+      const list = group.querySelector('ul')!;
+      list.replaceChildren();
+      const mine = places.filter((p) => p.kind === kind);
+      group.hidden = mine.length === 0;
+      for (const p of mine) {
+        const li = el('li');
+        const text = el('div');
+        const name = el('p', 'saved-name');
+        const a = el('a', undefined, p.name);
+        a.href = p.href;
+        name.append(a);
+        text.append(name, el('p', 'saved-meta', summary(p)));
+        li.append(text);
+        if (p.stamps > 0) li.append(el('span', 'stamp-count', p.stamps === 1 ? 'Stamp' : `${p.stamps} stamps`));
+        list.append(li);
+      }
+    }
+  }
+
+  async function main() {
+    const session = await requireSession();
+    try {
+      const { visited } = await loadPassport(session.user.id);
+      render(visited);
+      $('[data-empty]').hidden = visited.length > 0;
+      $('[data-search-wrap]').hidden = visited.length < 8;
+      $('[data-search]').addEventListener('input', (e) => {
+        const q = (e.target as HTMLInputElement).value.trim().toLowerCase();
+        const shown = q ? visited.filter((p) => `${p.name} ${p.city}`.toLowerCase().includes(q)) : visited;
+        render(shown);
+        $('[data-no-match]').hidden = shown.length > 0;
+      });
+    } catch {
+      $('[data-error]').hidden = false;
+    }
+    $('[data-loading]').hidden = true;
+  }
+  main();
+</script>

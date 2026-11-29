@@ -8,6 +8,13 @@ The format follows Keep a Changelog.
 
 ## Unreleased
 
+### Changed
+- **Website brought up to date with 1.11.0** (product owner, 2026-11-29: "Yes please update the website with all that we have done"). On branch `claude/site-update-1-11`, not merged: `main` deploys straight to mantelier.app.
+  - **Account pages follow the stamp rule.** `site-next/src/lib/account/passport.ts` selects `earns_stamp` with each visit (the same computed column the app reads, 20261101930000) and keeps only stamping visits in the booklet; every stay and confirmed event still stamps. The five year cut off is gone, as in the app. STARS stays a sum over stamps. The account home's Entries, the Passport and a friend's "Stamps" now count stamps, not visits; the globe keeps a pin for every place visited, as the app's globe, and its list says "N stamps" for a place with stamps and "N visits" for one without.
+  - **Visited** (`/account/visited`, new): every restaurant and hotel, one row per place, all years, with visits, the latest date and its stamps, searchable from eight places; linked from the account home and the Passport page, as the app's Visited list.
+  - **Feature copy** (`src/lib/app-features.ts`, `/app`, the home page, `public/lookbook.html`): no longer says every dinner becomes a stamp. Adds Explore made personal, members' lists shared with friends or by link, friends and groups with Chapeau, About you and friends' photos, the My wines globe, and Visited.
+  - Restaurant pages show no about text on the site (by design, `src/lib/restaurants.ts`: no descriptive text of our own), so `venue_about_current` needed no change there. All 50 current Selection restaurants have a built page.
+
 ---
 
 ## v1.11.0 (55) — 2026-11-29
