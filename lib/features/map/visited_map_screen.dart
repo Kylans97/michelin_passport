@@ -199,7 +199,7 @@ class _VisitedMapScreenState extends State<VisitedMapScreen> {
         if (points.isEmpty) {
           _globeController.flyToPoint(45, 3, zoom: 5);
         } else {
-          _globeController.fitTo(points);
+          _globeController.fitTo(points, maxZoom: 3);
         }
     }
   }

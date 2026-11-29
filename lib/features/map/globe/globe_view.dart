@@ -21,11 +21,18 @@ class GlobeController {
 
   GlobeCamera? get camera => _state?._camera.value;
 
-  /// Flies to the camera that frames every point (see [fitGlobeCamera]).
-  Future<void> fitTo(List<(double, double)> points) async {
+  /// Flies to the camera that frames every point (see [fitGlobeCamera]),
+  /// zoomed in no further than [maxZoom] when given: one small region
+  /// alone would otherwise fill the screen and lose its surroundings.
+  Future<void> fitTo(List<(double, double)> points, {double? maxZoom}) async {
     final state = _state;
     if (state == null) return;
-    await state._flyTo(fitGlobeCamera(points, fallback: state._camera.value));
+    final fit = fitGlobeCamera(points, fallback: state._camera.value);
+    await state._flyTo(
+      maxZoom == null || fit.zoom <= maxZoom
+          ? fit
+          : fit.copyWith(zoom: maxZoom),
+    );
   }
 
   /// Places the globe without animating: centred on the [points]' middle
