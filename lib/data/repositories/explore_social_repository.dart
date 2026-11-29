@@ -1,10 +1,12 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../features/explore/social_selectors.dart';
+import '../../features/friends/friends_together_data.dart' show venueKey;
 import '../../models/hotel.dart';
 import '../../models/passport_venue.dart';
 import '../../models/restaurant.dart';
 import 'friendship_repository.dart';
 import 'photo_repository.dart';
+import 'venue_recommendation_repository.dart';
 import 'visited_repository.dart';
 
 /// What Explore's two friends' sections show, already selected.
@@ -71,13 +73,51 @@ class ExploreSocialRepository {
       ];
     } catch (_) {}
 
+    var favourites = selectFriendsFavourites(
+      friends: friends,
+      visitsByFriend: visitsByFriend,
+      viewerVisitedKeys: visitedKeys,
+    );
+    // Friends' own recommendations (20261101980000), best-effort: without
+    // them the section is the scored favourites alone.
+    try {
+      final notes = await VenueRecommendationRepository(
+        _client,
+      ).recentFriendsNotes(friends: friends);
+      if (notes.isNotEmpty) {
+        final (restaurants, hotels) = await _visits.loadVenuesByIds(
+          restaurantIds: [
+            for (final n in notes)
+              if (n.entityType == 'restaurant') n.entityId,
+          ],
+          hotelIds: [
+            for (final n in notes)
+              if (n.entityType == 'hotel') n.entityId,
+          ],
+        );
+        favourites = attachFriendNotes(
+          favourites: favourites,
+          notes: [
+            for (final n in notes)
+              (
+                venueKey:
+                    '${n.entityType == 'hotel' ? 'h' : 'r'}:${n.entityId}',
+                by: n.rec.friend,
+                note: n.rec.note,
+              ),
+          ],
+          venuesByKey: {
+            for (final r in restaurants.values) 'r:${r.id}': RestaurantVenue(r),
+            for (final h in hotels.values) 'h:${h.id}': HotelVenue(h),
+          },
+          viewerVisitedKeys: visitedKeys,
+        );
+      }
+    } catch (_) {}
+
     return ExploreFriendsFeed(
       recent: recent,
-      favourites: selectFriendsFavourites(
-        friends: friends,
-        visitsByFriend: visitsByFriend,
-        viewerVisitedKeys: visitedKeys,
-      ),
+      favourites: favourites,
       tasteMatches: selectFriendsWithYourTaste(
         friends: friends,
         visitsByFriend: visitsByFriend,
@@ -86,19 +126,83 @@ class ExploreSocialRepository {
     );
   }
 
+  /// "Most saved by members": anonymous totals from
+  /// get_most_saved_by_members (20261101980000), each with a why line: a
+  /// friend's own note when there is one, else the first sentence of the
+  /// venue's own approved about text, else none. Empty before the
+  /// migration is applied (PGRST202).
+  Future<List<PopularVenue>> loadMostSaved({int limit = 12}) async {
+    if (_client.auth.currentUser == null) return const [];
+    final totals = await _venueTotals('get_most_saved_by_members', {
+      'p_limit': limit,
+    });
+    if (totals.isEmpty) return const [];
+    final restaurantIds = [
+      for (final t in totals)
+        if (t.venue is RestaurantVenue)
+          (t.venue as RestaurantVenue).restaurant.id,
+    ];
+    final hotelIds = [
+      for (final t in totals)
+        if (t.venue is HotelVenue) (t.venue as HotelVenue).hotel.id,
+    ];
+    final notesFuture = _friends
+        .getFriends()
+        .then(
+          (friends) => VenueRecommendationRepository(_client).friendsNotesFor(
+            friends: friends,
+            restaurantIds: restaurantIds,
+            hotelIds: hotelIds,
+          ),
+        )
+        .catchError((Object _) => <String, List<FriendRecommendation>>{});
+    final aboutFuture = _client
+        .from('venue_about_current')
+        .select('venue_type, venue_id, about_text')
+        .inFilter('venue_id', [...restaurantIds, ...hotelIds])
+        .then(
+          (rows) => {
+            for (final row in (rows as List).cast<Map<String, dynamic>>())
+              '${row['venue_type'] == 'hotel' ? 'h' : 'r'}:${row['venue_id']}':
+                  row['about_text'] as String?,
+          },
+        )
+        .catchError((Object _) => <String, String?>{});
+    final (notes, about) = await (notesFuture, aboutFuture).wait;
+    return [
+      for (final t in totals)
+        PopularVenue(
+          venue: t.venue,
+          memberCount: t.memberCount,
+          why: switch (notes[venueKey(t.venue)]) {
+            final list? when list.isNotEmpty => friendNoteLabel(
+              list.first.note,
+              list.first.friend,
+            ),
+            _ => firstSentence(about[venueKey(t.venue)]),
+          },
+        ),
+    ];
+  }
+
   /// "Popular with members": anonymous totals from
   /// get_popular_with_members (20261101940000). Empty, never an error,
   /// until that migration is applied (PGRST202).
   Future<List<PopularVenue>> loadPopularWithMembers({int limit = 12}) async {
     if (_client.auth.currentUser == null) return const [];
+    return _venueTotals('get_popular_with_members', {'p_limit': limit});
+  }
+
+  /// An anonymous totals function's rows (entity_type, entity_id,
+  /// member_count) as venues, in the server's order. Empty when the
+  /// function isn't there yet (PGRST202).
+  Future<List<PopularVenue>> _venueTotals(
+    String function,
+    Map<String, dynamic> params,
+  ) async {
     List rows;
     try {
-      rows =
-          await _client.rpc(
-                'get_popular_with_members',
-                params: {'p_limit': limit},
-              )
-              as List;
+      rows = await _client.rpc(function, params: params) as List;
     } on PostgrestException catch (e) {
       if (e.code == 'PGRST202') return const [];
       rethrow;

@@ -590,6 +590,10 @@ class ExploreSocialVenueCard extends StatelessWidget {
   final String? photoUrl;
   final VoidCallback onTap;
 
+  /// A second, quiet line under [note]: why it stands out ("Most saved
+  /// by members"). Null shows nothing.
+  final String? detail;
+
   static const double width = ExploreDiscoveryRestaurantCard.width;
 
   const ExploreSocialVenueCard({
@@ -598,6 +602,7 @@ class ExploreSocialVenueCard extends StatelessWidget {
     required this.note,
     required this.onTap,
     this.photoUrl,
+    this.detail,
   });
 
   @override
@@ -686,6 +691,7 @@ class ExploreSocialVenueCard extends StatelessWidget {
                         fontWeight: FontWeight.w600,
                       ),
                     ),
+                    if (detail != null) _PersonalReasonLine(detail!),
                   ],
                 ),
               ),

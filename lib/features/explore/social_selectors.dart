@@ -48,12 +48,31 @@ class FriendFavourite {
   final List<Friendship> friends;
   final double topScore;
 
+  /// A friend's own recommendation of this venue (20261101980000), shown
+  /// in place of "Loved by …" when there is one; [noteBy] wrote it.
+  final String? note;
+  final Friendship? noteBy;
+
   const FriendFavourite({
     required this.venue,
     required this.friends,
     required this.topScore,
+    this.note,
+    this.noteBy,
   });
+
+  FriendFavourite withNote(String note, Friendship by) => FriendFavourite(
+    venue: venue,
+    friends: friends,
+    topScore: topScore,
+    note: note,
+    noteBy: by,
+  );
 }
+
+/// "Anna: “Order the eel”": a friend's note, name first so a long note
+/// is what gets cut, never who wrote it.
+String friendNoteLabel(String note, Friendship by) => '${by.label}: “$note”';
 
 /// One card in "Popular with members": a venue and how many other members
 /// shared a visit there. Anonymous by construction: the server returns
@@ -62,7 +81,86 @@ class PopularVenue {
   final PassportVenue venue;
   final int memberCount;
 
-  const PopularVenue({required this.venue, required this.memberCount});
+  /// Why it stands out, for "Most saved by members": a friend's own note,
+  /// else the first sentence of the venue's own about text. Never
+  /// written by us.
+  final String? why;
+
+  const PopularVenue({
+    required this.venue,
+    required this.memberCount,
+    this.why,
+  });
+}
+
+/// "8 members saved it". Never a name.
+String savedLabel(int memberCount) => '$memberCount members saved it';
+
+/// The first sentence of a venue's own about text, for a one line why:
+/// up to the first full stop, question or exclamation mark within
+/// [maxLength], else cut at a word with an ellipsis. Null for blank text.
+String? firstSentence(String? text, {int maxLength = 140}) {
+  final t = text?.trim().replaceAll(RegExp(r'\s+'), ' ');
+  if (t == null || t.isEmpty) return null;
+  final end = RegExp(r'[.!?](\s|$)').firstMatch(t);
+  if (end != null && end.start < maxLength) {
+    return t.substring(0, end.start + 1);
+  }
+  if (t.length <= maxLength) return t;
+  final cut = t.lastIndexOf(' ', maxLength);
+  return '${t.substring(0, cut > 0 ? cut : maxLength)}…';
+}
+
+/// A friend's note on a venue, newest first per venue, for
+/// [attachFriendNotes].
+typedef FriendNote = ({String venueKey, Friendship by, String note});
+
+/// "Your friends' favourites" with friends' own recommendations
+/// (20261101980000): a favourite a friend wrote about carries that note;
+/// a place a friend recommended but didn't score highly joins the list
+/// (a written recommendation is the stronger signal), unless the viewer
+/// has been there. Noted places first, then the rest, at most [limit].
+List<FriendFavourite> attachFriendNotes({
+  required List<FriendFavourite> favourites,
+  required List<FriendNote> notes,
+  required Map<String, PassportVenue> venuesByKey,
+  required Set<String> viewerVisitedKeys,
+  int limit = 8,
+}) {
+  final firstNote = <String, FriendNote>{};
+  for (final n in notes) {
+    firstNote.putIfAbsent(n.venueKey, () => n);
+  }
+  final noted = <FriendFavourite>[];
+  final plain = <FriendFavourite>[];
+  final listed = <String>{};
+  for (final f in favourites) {
+    final key = venueKey(f.venue);
+    listed.add(key);
+    final n = firstNote[key];
+    if (n != null) {
+      noted.add(f.withNote(n.note, n.by));
+    } else {
+      plain.add(f);
+    }
+  }
+  for (final n in firstNote.values) {
+    if (listed.contains(n.venueKey) || viewerVisitedKeys.contains(n.venueKey)) {
+      continue;
+    }
+    final venue = venuesByKey[n.venueKey];
+    if (venue == null) continue;
+    noted.add(
+      FriendFavourite(
+        venue: venue,
+        friends: [n.by],
+        topScore: 0,
+        note: n.note,
+        noteBy: n.by,
+      ),
+    );
+  }
+  return [...noted, ...plain].take(limit).toList();
 }
 
 /// How far back "From your friends" looks.

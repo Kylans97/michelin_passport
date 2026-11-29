@@ -23,10 +23,14 @@ class _SocialRail extends StatelessWidget {
   final String subtitle;
   final List<Widget> cards;
 
+  /// Whether any card carries a second, quiet line.
+  final bool withDetail;
+
   const _SocialRail({
     required this.title,
     required this.subtitle,
     required this.cards,
+    this.withDetail = false,
   });
 
   @override
@@ -43,7 +47,7 @@ class _SocialRail extends StatelessWidget {
         ),
         const SizedBox(height: CsSpacing.base),
         SizedBox(
-          height: restaurantRailHeight(context),
+          height: restaurantRailHeight(context, withReason: withDetail),
           child: ListView.separated(
             scrollDirection: Axis.horizontal,
             padding: const EdgeInsets.symmetric(
@@ -113,7 +117,9 @@ class FriendsFavouritesSection extends StatelessWidget {
         for (final favourite in favourites)
           ExploreSocialVenueCard(
             venue: favourite.venue,
-            note: friendsLovedLabel(favourite.friends),
+            note: favourite.note != null && favourite.noteBy != null
+                ? friendNoteLabel(favourite.note!, favourite.noteBy!)
+                : friendsLovedLabel(favourite.friends),
             onTap: () => onTapVenue(favourite.venue),
           ),
       ],
@@ -215,6 +221,40 @@ class FriendsWithYourTasteSection extends StatelessWidget {
           ),
         ],
       ),
+    );
+  }
+}
+
+/// "MOST SAVED BY MEMBERS": places at least three other members have on
+/// their wishlist, as an anonymous total, each with why it stands out
+/// when we have that in someone's own words: a friend's note, else the
+/// venue's own about text. Never a member's name beyond your friends.
+class MostSavedSection extends StatelessWidget {
+  final List<PopularVenue> venues;
+  final ValueChanged<PassportVenue> onTapVenue;
+
+  const MostSavedSection({
+    super.key,
+    required this.venues,
+    required this.onTapVenue,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    if (venues.isEmpty) return const SizedBox.shrink();
+    return _SocialRail(
+      title: 'MOST SAVED BY MEMBERS',
+      subtitle: 'The places members are keeping for later.',
+      withDetail: venues.any((v) => v.why != null),
+      cards: [
+        for (final saved in venues)
+          ExploreSocialVenueCard(
+            venue: saved.venue,
+            note: savedLabel(saved.memberCount),
+            detail: saved.why,
+            onTap: () => onTapVenue(saved.venue),
+          ),
+      ],
     );
   }
 }

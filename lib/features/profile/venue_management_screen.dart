@@ -1,3 +1,6 @@
+import '../../data/repositories/venue_signature_dish_repository.dart';
+import '../../models/venue_signature_dish.dart';
+import 'venue_signature_dish_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -96,6 +99,9 @@ class VenueManagementScreen extends StatefulWidget {
   final VenuePhotoSubmissionRepository? photoRepo;
   final VenueEventsRepository? eventsRepo;
   final VenueTeamRepository? teamRepo;
+
+  /// Test seam for the signature dish row and preview.
+  final VenueSignatureDishRepository? signatureDishRepo;
   final OpeningHoursRepository? openingHoursRepo;
   final BookingWindowRepository? bookingWindowRepo;
   final VenueContactRepository? contactRepo;
@@ -119,6 +125,7 @@ class VenueManagementScreen extends StatefulWidget {
     this.photoRepo,
     this.eventsRepo,
     this.teamRepo,
+    this.signatureDishRepo,
     this.openingHoursRepo,
     this.bookingWindowRepo,
     this.contactRepo,
@@ -158,6 +165,9 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
   late final _eventsRepo =
       widget.eventsRepo ?? VenueEventsRepository(Supabase.instance.client);
   late final _teamRepo = widget.teamRepo ?? VenueTeamRepository(Supabase.instance.client);
+  late final _dishRepo =
+      widget.signatureDishRepo ?? VenueSignatureDishRepository(Supabase.instance.client);
+  Future<(SignatureDish?, SignatureDishSubmission?)>? _dishFuture;
   late final _contactRepo =
       widget.contactRepo ?? VenueContactRepository(Supabase.instance.client);
   late final _hoursRepo =
@@ -255,6 +265,13 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
           ? _eventsRepo.loadVenueEvents(widget.venue)
           : Future.value(const <VenueEvent>[]);
       _teamFuture = _hasTeam ? _loadTeam(type, id) : null;
+      _dishFuture = _hasTeam
+          ? (
+              _dishRepo.loadCurrent(venueType: type, venueId: id),
+              _dishRepo.loadMyLatest(venueType: type, venueId: id),
+            ).wait
+          : null;
+      _dishFuture?.ignore();
       // A failed load only blanks the row's summary; marked handled so a
       // reload that replaces it before it settles reports nothing.
       _contactFuture = _contactRepo.load(venueType: type, venueId: id)..ignore();
@@ -357,11 +374,25 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
       final teamFuture = _hasTeam
           ? _loadTeam(cachedVenue.venueTypeWireValue, cachedVenue.id)
           : null;
+      final pendingDishFuture = _hasTeam
+          ? _dishRepo
+                .loadMyLatest(
+                  venueType: cachedVenue.venueTypeWireValue,
+                  venueId: cachedVenue.id,
+                )
+                .catchError((Object _) => null)
+          : Future<SignatureDishSubmission?>.value(null);
       final freshVenue = await freshVenueFuture;
       final published = await publishedFuture;
       final openSubmissions = await openSubmissionsFuture;
       final pendingAbout = await pendingAboutFuture;
       final team = await teamFuture;
+      final pendingDish = await pendingDishFuture;
+      // Like the about text: only a still-pending dish is a proposed
+      // future; null falls back to the live, approved one.
+      final dishOverride = pendingDish?.status == VenueAboutSubmissionStatus.pending
+          ? pendingDish!.dish
+          : null;
       final teamOverride = team == null
           ? null
           : previewTeam(
@@ -402,6 +433,7 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
               restaurant: restaurant,
               aboutTextOverride: aboutOverride,
               teamOverride: teamOverride,
+              signatureDishOverride: dishOverride,
               photosOverride: [
                 for (var i = 0; i < mergedPhotos.length; i++)
                   PublishedVenuePhoto(
@@ -418,6 +450,7 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
               hotel: hotel,
               aboutTextOverride: aboutOverride,
               teamOverride: teamOverride,
+              signatureDishOverride: dishOverride,
               photosOverride: [
                 for (var i = 0; i < mergedPhotos.length; i++)
                   PublishedVenuePhoto(
@@ -627,6 +660,22 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
                       : null,
                   onTap: () => _open(
                     VenueEventsScreen(venue: widget.venue, repository: widget.eventsRepo),
+                  ),
+                ),
+              ),
+            if (_dishFuture != null)
+              FutureBuilder<(SignatureDish?, SignatureDishSubmission?)>(
+                future: _dishFuture,
+                builder: (context, snap) => _SectionRow(
+                  title: 'Signature dish',
+                  summary: snap.hasData
+                      ? VenueSignatureDishScreen.summary(snap.data!.$1, snap.data!.$2)
+                      : null,
+                  onTap: () => _open(
+                    VenueSignatureDishScreen(
+                      venue: widget.venue,
+                      repository: widget.signatureDishRepo,
+                    ),
                   ),
                 ),
               ),

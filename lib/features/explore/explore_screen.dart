@@ -78,9 +78,10 @@ import 'widgets/explore_social_sections.dart';
 /// EventsRepository.loadEvents(), and buildIlikeOrFilter's own note on the
 /// untrimmed-query bug this already fixed).
 ///
-/// Discovery also carries four social sections (testers' feedback,
+/// Discovery also carries five social sections (testers' feedback,
 /// 2026-11-29): "From your friends", "Your friends' favourites" and
-/// "Friends with your taste" from visits friends shared with friends, and
+/// "Friends with your taste" from visits friends shared with friends, "Most
+/// saved by members" and
 /// "Popular with members" as anonymous totals only. Each is hidden until it has something to show.
 class ExploreScreen extends StatefulWidget {
   const ExploreScreen({super.key});
@@ -155,6 +156,9 @@ class _ExploreScreenState extends State<ExploreScreen> {
       .catchError((Object _) => ExploreFriendsFeed.empty);
   late final Future<List<PopularVenue>> _popularFuture = _socialRepo
       .loadPopularWithMembers()
+      .catchError((Object _) => const <PopularVenue>[]);
+  late final Future<List<PopularVenue>> _mostSavedFuture = _socialRepo
+      .loadMostSaved()
       .catchError((Object _) => const <PopularVenue>[]);
 
   // Personal ordering (testers, 2026-11-29; product owner: reorder the
@@ -762,6 +766,15 @@ class _ExploreScreenState extends State<ExploreScreen> {
       child: FutureBuilder<List<PopularVenue>>(
         future: _popularFuture,
         builder: (context, snap) => PopularWithMembersSection(
+          venues: snap.data ?? const [],
+          onTapVenue: _openVenue,
+        ),
+      ),
+    ),
+    SliverToBoxAdapter(
+      child: FutureBuilder<List<PopularVenue>>(
+        future: _mostSavedFuture,
+        builder: (context, snap) => MostSavedSection(
           venues: snap.data ?? const [],
           onTapVenue: _openVenue,
         ),

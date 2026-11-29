@@ -1,3 +1,4 @@
+import '../../models/venue_signature_dish.dart';
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -99,6 +100,7 @@ class _ReviewItemScreenState extends State<ReviewItemScreen> {
       ReviewKind.venuePhoto => widget.repository.approvePhoto(_item),
       ReviewKind.venueTeam => widget.repository.approveTeam(_item),
       ReviewKind.venueInstagram => widget.repository.approveInstagram(_item),
+      ReviewKind.venueSignatureDish => widget.repository.approveSignatureDish(_item),
       ReviewKind.venueContactEdit => widget.repository.markContactEditSeen(_item),
       ReviewKind.contentReport => widget.repository.resolveContentReport(_item),
       ReviewKind.missingListing => widget.repository.markMissingListingHandled(_item),
@@ -137,6 +139,10 @@ class _ReviewItemScreenState extends State<ReviewItemScreen> {
           _item,
           note.trim(),
         ),
+        ReviewKind.venueSignatureDish => widget.repository.rejectSignatureDish(
+          _item,
+          note.trim(),
+        ),
         // Marked dealt with, never rejected: the button isn't shown.
         ReviewKind.venueContactEdit ||
         ReviewKind.contentReport ||
@@ -158,6 +164,17 @@ class _ReviewItemScreenState extends State<ReviewItemScreen> {
     final signed = withPhoto ? await _signedUrl : null;
     if (!mounted) return;
     final about = _item.kind == ReviewKind.venueAbout ? _item.aboutText : null;
+    final dish = _item.kind == ReviewKind.venueSignatureDish &&
+            _item.dishName != null &&
+            _item.dishStory != null
+        ? SignatureDish(
+            dishName: _item.dishName!,
+            story: _item.dishStory!,
+            homeVersion: (_item.dishHomeVersion ?? '').trim().isEmpty
+                ? null
+                : _item.dishHomeVersion!.trim(),
+          )
+        : null;
     final team = await _previewTeam(client);
     if (!mounted) return;
     final Widget page;
@@ -173,6 +190,7 @@ class _ReviewItemScreenState extends State<ReviewItemScreen> {
           restaurant: venue,
           aboutTextOverride: about,
           teamOverride: team,
+          signatureDishOverride: dish,
           photosOverride: photos,
           isPreview: true,
         );
@@ -187,6 +205,7 @@ class _ReviewItemScreenState extends State<ReviewItemScreen> {
           hotel: venue,
           aboutTextOverride: about,
           teamOverride: team,
+          signatureDishOverride: dish,
           photosOverride: photos,
           isPreview: true,
         );
@@ -495,6 +514,32 @@ class _ReviewItemScreenState extends State<ReviewItemScreen> {
         "Check it's this venue's own account before approving.",
         style: CsTypography.metadata.copyWith(color: AppColors.taupe),
       ),
+    ],
+    ReviewKind.venueSignatureDish => [
+      _label('DISH'),
+      const SizedBox(height: CsSpacing.sm),
+      Text(
+        _item.dishName ?? '',
+        style: CsTypography.body.copyWith(color: AppColors.forestGreen),
+      ),
+      const SizedBox(height: CsSpacing.md),
+      _label('ITS STORY'),
+      const SizedBox(height: CsSpacing.sm),
+      Text(
+        _item.dishStory ?? '',
+        style: CsTypography.body.copyWith(color: AppColors.forestGreen),
+      ),
+      if ((_item.dishHomeVersion ?? '').trim().isNotEmpty) ...[
+        const SizedBox(height: CsSpacing.md),
+        _label('MAKE IT AT HOME'),
+        const SizedBox(height: CsSpacing.sm),
+        Text(
+          _item.dishHomeVersion!,
+          style: CsTypography.body.copyWith(color: AppColors.forestGreen),
+        ),
+      ],
+      const SizedBox(height: CsSpacing.md),
+      _previewButton(() => _previewPage()),
     ],
     ReviewKind.venueAbout => [
       _label('NEW ABOUT TEXT'),

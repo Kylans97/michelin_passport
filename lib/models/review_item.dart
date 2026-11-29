@@ -24,6 +24,10 @@ enum ReviewKind {
   /// A venue's Instagram account (20261101170000).
   venueInstagram,
 
+  /// A venue's signature dish: name, story and an optional home version
+  /// (20261101990000).
+  venueSignatureDish,
+
   /// A website or phone number a venue changed itself: already live,
   /// shown so an admin can check it now and then (20261101190000).
   venueContactEdit,
@@ -42,6 +46,7 @@ enum ReviewKind {
     'venue_event_edit' => ReviewKind.venueEventEdit,
     'venue_team' => ReviewKind.venueTeam,
     'venue_instagram' => ReviewKind.venueInstagram,
+    'venue_signature_dish' => ReviewKind.venueSignatureDish,
     'venue_contact_edit' => ReviewKind.venueContactEdit,
     'content_report' => ReviewKind.contentReport,
     'missing_listing' => ReviewKind.missingListing,
@@ -56,6 +61,7 @@ enum ReviewKind {
     ReviewKind.venueEventEdit => 'Change to a live event',
     ReviewKind.venueTeam => 'Team',
     ReviewKind.venueInstagram => 'Instagram',
+    ReviewKind.venueSignatureDish => 'Signature dish',
     ReviewKind.venueContactEdit => 'Website or phone changed',
     ReviewKind.contentReport => 'Report',
     ReviewKind.missingListing => 'Missing listing',
@@ -70,6 +76,7 @@ enum ReviewKind {
     ReviewKind.venueEventEdit => 'CHANGES TO LIVE EVENTS',
     ReviewKind.venueTeam => 'TEAM',
     ReviewKind.venueInstagram => 'INSTAGRAM',
+    ReviewKind.venueSignatureDish => 'SIGNATURE DISHES',
     ReviewKind.venueContactEdit => 'WEBSITE AND PHONE CHANGES',
     ReviewKind.contentReport => 'REPORTED BY MEMBERS',
     ReviewKind.missingListing => 'MISSING LISTINGS',
@@ -86,7 +93,8 @@ enum ReviewKind {
     ReviewKind.venueClaim => ReviewTopic.claims,
     ReviewKind.venueAbout ||
     ReviewKind.venueTeam ||
-    ReviewKind.venueInstagram => ReviewTopic.profiles,
+    ReviewKind.venueInstagram ||
+    ReviewKind.venueSignatureDish => ReviewTopic.profiles,
     ReviewKind.venuePhoto => ReviewTopic.photos,
     ReviewKind.venueEvent || ReviewKind.venueEventEdit => ReviewTopic.events,
     ReviewKind.venueContactEdit => ReviewTopic.contact,
@@ -161,6 +169,11 @@ class ReviewItem {
 
   final String? instagramHandle;
 
+  // venueSignatureDish
+  final String? dishName;
+  final String? dishStory;
+  final String? dishHomeVersion;
+
   // venueContactEdit
   final String? contactField;
   final String? contactOldValue;
@@ -223,6 +236,9 @@ class ReviewItem {
     this.teamRole,
     this.teamName,
     this.teamBio,
+    this.dishName,
+    this.dishStory,
+    this.dishHomeVersion,
     this.teamPhotoPath,
     this.teamRemovePhoto = false,
     this.instagramHandle,
@@ -284,6 +300,9 @@ class ReviewItem {
       teamRole: json['team_role'] as String?,
       teamName: json['team_name'] as String?,
       teamBio: json['team_bio'] as String?,
+      dishName: json['dish_name'] as String?,
+      dishStory: json['dish_story'] as String?,
+      dishHomeVersion: json['dish_home_version'] as String?,
       teamPhotoPath: json['team_photo_path'] as String?,
       teamRemovePhoto: (json['team_remove_photo'] as bool?) ?? false,
       instagramHandle: json['instagram_handle'] as String?,
