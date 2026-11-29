@@ -296,17 +296,32 @@ void main() {
     );
 
     testWidgets(
-      'a back-dated visit outside the 5-year booklet has no page, so no '
-      'ceremony',
+      'a visit that earns no stamp (no star or 50 Best at the time, '
+      '20261101930000) has no page: no ceremony, a quiet note instead',
       (tester) async {
         final context = await _pumpHome(tester);
-        final old = _visit('v-ancient', on: DateTime(_year - 10, 5, 1));
-        final loader = _Loader(() async => _passport(visits: [_visit('v-1'), old]));
+        final none = Visit(
+          id: 'v-selection',
+          userId: 'u1',
+          entityType: 'restaurant',
+          entityId: 'r-1',
+          visitedOn: DateTime(_year, 2, 1),
+          earnsStamp: false,
+        );
+        final loader = _Loader(
+          () async => _passport(visits: [_visit('v-1'), none]),
+        );
 
-        await celebrateNewStamp(context, EarnedStamp.visit(old), load: loader.call);
-        await tester.pumpAndSettle();
+        await celebrateNewStamp(
+          context,
+          EarnedStamp.visit(none),
+          load: loader.call,
+        );
+        await tester.pump();
 
         expect(_ceremony, findsNothing);
+        expect(find.textContaining('Saved to your Visited list'), findsOneWidget);
+        await tester.pump(const Duration(seconds: 5));
       },
     );
 
