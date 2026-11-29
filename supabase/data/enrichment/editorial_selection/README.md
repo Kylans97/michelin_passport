@@ -66,3 +66,7 @@ Tacite's Instagram (`tacite.amsterdam`) was supplied by the product owner on
 ## 2026-11-29: Sushi Oodo (Amsterdam)
 
 `candidates_20261129b.csv` and `prepared_insert_20261129b.sql`, as `rest_4227`. **Applied 2026-11-29.** QA-580. Step 0 read against production and step 1 checked with `explain`. Stored as "Sushi Oodo" (the product owner's name, the domain and Instagram); the site's title says "Oodo". Not in MICHELIN; no Place ID yet; BAG point shared by 33-H, 33-1 and 33-2.
+
+## 2026-11-29: six more in Amsterdam
+
+`candidates_20261129c.csv` and `prepared_insert_20261129c.sql`: Parea, Kai (the teppanyaki bar on De Clercqstraat, chosen by the product owner), Toscanini, Kaagman & Kortekaas, Café de Klepel and Restobar Massalia, as `rest_4228` to `rest_4233`. **Not applied.** Step 0 read against production (only Daalder, a different venue, within 150 m) and step 1 checked with `explain`. Kaagman & Kortekaas and Massalia carry MICHELIN cuisines, no award. Massalia's Place ID is blank (Google says number 17; venue, MICHELIN and BAG say 21).
