@@ -532,6 +532,41 @@ class VisitedRepository {
     };
   }
 
+  // The visits [userIds] shared with friends at one restaurant or hotel,
+  // newest first: what "From your friends" on Restaurant/Hotel Detail
+  // reads photos through. RLS already returns only `friends` visits for
+  // a friend; the explicit filter keeps the caller's own private visits
+  // out too, should their own id ever be passed in.
+  Future<List<Visit>> loadSharedVisitsAt({
+    required String entityType,
+    required String entityId,
+    required List<String> userIds,
+  }) async {
+    if (userIds.isEmpty) return const [];
+    final rows = await _client
+        .from('visits')
+        .select(_visitColumns)
+        .eq('entity_type', entityType)
+        .eq('entity_id', entityId)
+        .eq('visibility', VisitVisibility.friends.dbValue)
+        .inFilter('user_id', userIds)
+        .order('visited_on', ascending: false);
+    return [
+      for (final row in (rows as List).cast<Map<String, dynamic>>())
+        Visit.fromJson(row),
+    ];
+  }
+
+  // Restaurants and hotels by id, two queries at most: Explore's
+  // "Popular with members" turns the server's anonymous totals into cards.
+  Future<(Map<String, Restaurant>, Map<String, Hotel>)> loadVenuesByIds({
+    Iterable<String> restaurantIds = const [],
+    Iterable<String> hotelIds = const [],
+  }) async => (
+    await _resolveRestaurantsByIds(restaurantIds),
+    await _resolveHotelsByIds(hotelIds),
+  );
+
   Future<Map<String, Hotel>> _resolveHotelsByIds(Iterable<String> ids) async {
     final idList = ids.toSet().toList();
     if (idList.isEmpty) return {};

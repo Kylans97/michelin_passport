@@ -18,6 +18,8 @@ import '../../core/widgets/cs_search_field.dart';
 import '../../core/widgets/floating_nav_bar.dart';
 import '../../data/repositories/editorial_selection_repository.dart';
 import '../../data/repositories/events_repository.dart';
+import '../../data/repositories/explore_for_you_repository.dart';
+import '../../data/repositories/explore_social_repository.dart';
 import '../../data/repositories/hotel_repository.dart';
 import '../../data/repositories/journey_repository.dart';
 import '../../data/repositories/vineyard_repository.dart';
@@ -25,12 +27,16 @@ import '../../data/repositories/restaurant_repository.dart';
 import '../../models/cuisine_family.dart';
 import '../../models/event.dart';
 import '../../models/hotel.dart';
+import '../../models/friendship.dart';
 import '../../models/journey.dart';
+import '../../models/passport_venue.dart';
 import '../../models/restaurant.dart';
 import '../../models/venue_country.dart';
 import '../../models/vineyard.dart';
 import '../events/event_detail_screen.dart';
 import '../events/events_screen.dart';
+import '../friends/friend_profile_screen.dart'
+    show FriendProfileScreen, FriendVenueVisit, openVisitDetail;
 import '../guides/guides_screen.dart';
 import '../guides/widgets/guide_destination_row.dart';
 import '../hotels/hotel_detail_screen.dart';
@@ -42,10 +48,13 @@ import 'explore_view_model.dart';
 import 'models/explore_filters.dart'
     show RestaurantAwardFilter, HotelKeysFilter;
 import 'explore_signals.dart';
+import 'social_selectors.dart';
 import 'models/explore_search_results.dart';
 import 'models/explore_search_type.dart';
+import 'personal_ranking.dart';
 import 'widgets/explore_discovery_sections.dart';
 import 'widgets/explore_search_results_view.dart';
+import 'widgets/explore_social_sections.dart';
 
 /// Explore — Mantelier's discovery front door. Two mutually exclusive
 /// modes, switched purely by whether the search query is empty (see
@@ -69,8 +78,11 @@ import 'widgets/explore_search_results_view.dart';
 /// EventsRepository.loadEvents(), and buildIlikeOrFilter's own note on the
 /// untrimmed-query bug this already fixed).
 ///
-/// Catalogue-read-only, same as before this redesign: no visited or
-/// wishlist state surfaces here.
+/// Discovery also carries five social sections (testers' feedback,
+/// 2026-11-29): "From your friends", "Your friends' favourites" and
+/// "Friends with your taste" from visits friends shared with friends, "Most
+/// saved by members" and
+/// "Popular with members" as anonymous totals only. Each is hidden until it has something to show.
 class ExploreScreen extends StatefulWidget {
   const ExploreScreen({super.key});
 
@@ -135,6 +147,79 @@ class _ExploreScreenState extends State<ExploreScreen> {
   late final Future<List<SelectionEntry>> _selectionFuture = _selectionRepo
       .loadCurrent()
       .catchError((Object _) => const <SelectionEntry>[]);
+
+  // The social sections. Each degrades to "nothing to show" on failure,
+  // like every other discovery section.
+  late final _socialRepo = ExploreSocialRepository(Supabase.instance.client);
+  late final Future<ExploreFriendsFeed> _friendsFeedFuture = _socialRepo
+      .loadFriendsFeed()
+      .catchError((Object _) => ExploreFriendsFeed.empty);
+  late final Future<List<PopularVenue>> _popularFuture = _socialRepo
+      .loadPopularWithMembers()
+      .catchError((Object _) => const <PopularVenue>[]);
+  late final Future<List<PopularVenue>> _mostSavedFuture = _socialRepo
+      .loadMostSaved()
+      .catchError((Object _) => const <PopularVenue>[]);
+
+  // Personal ordering (testers, 2026-11-29; product owner: reorder the
+  // existing rails, not a separate section). The member's own picks go
+  // first in Worth the Journey and Stay a Little Longer, and Mantelier's
+  // latest is put in their order; each card says why in one quiet line.
+  // Without signals, or before 20261101950000 is applied, every rail is
+  // exactly the editorial one. What's On keeps its own event ranking and
+  // Fresh Finds its chronology.
+  late final _forYouRepo = ExploreForYouRepository(Supabase.instance.client);
+
+  late final Future<PersonalRail<Restaurant>> _worthTheJourneyFuture =
+      () async {
+        final (editorial, personal) = await (
+          _discoveryRestaurantsFuture
+              .then(selectDiscoveryRestaurants)
+              .catchError((Object _) => const <Restaurant>[]),
+          _forYouRepo.forYouRestaurants().catchError(
+            (Object _) => PersonalRail.empty<Restaurant>(),
+          ),
+        ).wait;
+        return PersonalRail(
+          personalFirst(
+            personal: personal.venues,
+            editorial: editorial,
+            idOf: (r) => r.id,
+          ),
+          personal.reasons,
+        );
+      }();
+
+  late final Future<PersonalRail<Hotel>> _stayFuture = () async {
+    final (editorial, personal) = await (
+      _discoveryHotelsFuture
+          .then(selectDiscoveryHotels)
+          .catchError((Object _) => const <Hotel>[]),
+      _forYouRepo.forYouHotels().catchError(
+        (Object _) => PersonalRail.empty<Hotel>(),
+      ),
+    ).wait;
+    return PersonalRail(
+      personalFirst(
+        personal: personal.venues,
+        editorial: editorial,
+        idOf: (h) => h.id,
+      ),
+      personal.reasons,
+    );
+  }();
+
+  late final Future<PersonalRail<Restaurant>> _latestFuture = () async {
+    final latest = [
+      for (final entry in (await _selectionFuture).take(mantelierLatestCount))
+        entry.restaurant,
+    ];
+    return _forYouRepo
+        .reorderRestaurants(latest)
+        .catchError(
+          (Object _) => PersonalRail(latest, const <String, String>{}),
+        );
+  }();
 
   // Search mode's country picker options — doesn't depend on the query or
   // any other filter, only on which countries exist in each catalogue.
@@ -476,6 +561,21 @@ class _ExploreScreenState extends State<ExploreScreen> {
     ),
   );
 
+  void _openVenue(PassportVenue venue) => switch (venue) {
+    RestaurantVenue(:final restaurant) => _openRestaurant(restaurant),
+    HotelVenue(:final hotel) => _openHotel(hotel),
+  };
+
+  void _openFriendProfile(Friendship friend) => Navigator.push(
+    context,
+    MaterialPageRoute(
+      builder: (_) => FriendProfileScreen(userId: friend.friendId),
+    ),
+  );
+
+  void _openFriendVisit(FriendVisitItem item) =>
+      openVisitDetail(context, FriendVenueVisit(item.venue, item.visit));
+
   void _openEventsScreen() => Navigator.push(
     context,
     MaterialPageRoute(builder: (_) => const EventsScreen()),
@@ -592,18 +692,25 @@ class _ExploreScreenState extends State<ExploreScreen> {
         ),
       ),
     ),
+    // What friends have been up to, right under What's On: the human
+    // factor testers missed (2026-11-29).
+    SliverToBoxAdapter(
+      child: FutureBuilder<ExploreFriendsFeed>(
+        future: _friendsFeedFuture,
+        builder: (context, snap) => FromYourFriendsSection(
+          items: snap.data?.recent ?? const [],
+          onTapVisit: _openFriendVisit,
+        ),
+      ),
+    ),
     // Directly below What's On (product owner, 2026-10-28): the newest
     // restaurants in our own Selection.
     SliverToBoxAdapter(
-      child: FutureBuilder<List<SelectionEntry>>(
-        future: _selectionFuture,
+      child: FutureBuilder<PersonalRail<Restaurant>>(
+        future: _latestFuture,
         builder: (context, snap) => MantelierLatestSection(
-          restaurants: [
-            for (final entry in (snap.data ?? const <SelectionEntry>[]).take(
-              mantelierLatestCount,
-            ))
-              entry.restaurant,
-          ],
+          restaurants: snap.data?.venues ?? const [],
+          reasons: snap.data?.reasons ?? const {},
           onTapRestaurant: _openRestaurant,
         ),
       ),
@@ -638,19 +745,57 @@ class _ExploreScreenState extends State<ExploreScreen> {
       ),
     ),
     SliverToBoxAdapter(
-      child: FutureBuilder<List<Restaurant>>(
-        future: _discoveryRestaurantsFuture,
+      child: FutureBuilder<ExploreFriendsFeed>(
+        future: _friendsFeedFuture,
+        builder: (context, snap) => FriendsFavouritesSection(
+          favourites: snap.data?.favourites ?? const [],
+          onTapVenue: _openVenue,
+        ),
+      ),
+    ),
+    SliverToBoxAdapter(
+      child: FutureBuilder<ExploreFriendsFeed>(
+        future: _friendsFeedFuture,
+        builder: (context, snap) => FriendsWithYourTasteSection(
+          matches: snap.data?.tasteMatches ?? const [],
+          onTapFriend: _openFriendProfile,
+        ),
+      ),
+    ),
+    SliverToBoxAdapter(
+      child: FutureBuilder<List<PopularVenue>>(
+        future: _popularFuture,
+        builder: (context, snap) => PopularWithMembersSection(
+          venues: snap.data ?? const [],
+          onTapVenue: _openVenue,
+        ),
+      ),
+    ),
+    SliverToBoxAdapter(
+      child: FutureBuilder<List<PopularVenue>>(
+        future: _mostSavedFuture,
+        builder: (context, snap) => MostSavedSection(
+          venues: snap.data ?? const [],
+          onTapVenue: _openVenue,
+        ),
+      ),
+    ),
+    SliverToBoxAdapter(
+      child: FutureBuilder<PersonalRail<Restaurant>>(
+        future: _worthTheJourneyFuture,
         builder: (context, snap) => WorthTheJourneySection(
-          restaurants: selectDiscoveryRestaurants(snap.data ?? const []),
+          restaurants: snap.data?.venues ?? const [],
+          reasons: snap.data?.reasons ?? const {},
           onTapRestaurant: _openRestaurant,
         ),
       ),
     ),
     SliverToBoxAdapter(
-      child: FutureBuilder<List<Hotel>>(
-        future: _discoveryHotelsFuture,
+      child: FutureBuilder<PersonalRail<Hotel>>(
+        future: _stayFuture,
         builder: (context, snap) => StayALittleLongerSection(
-          hotels: selectDiscoveryHotels(snap.data ?? const []),
+          hotels: snap.data?.venues ?? const [],
+          reasons: snap.data?.reasons ?? const {},
           onTapHotel: _openHotel,
         ),
       ),

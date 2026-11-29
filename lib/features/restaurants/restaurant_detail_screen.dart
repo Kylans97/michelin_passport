@@ -61,6 +61,12 @@ import 'widgets/restaurant_info_card.dart';
 import 'widgets/restaurant_visits_card.dart';
 import '../notifications/push_service.dart';
 import '../friends/widgets/venue_friends_been_row.dart';
+import '../friends/widgets/venue_friends_photos.dart';
+import '../friends/widgets/venue_recommendations_section.dart';
+import '../../core/widgets/venue_signature_dish_section.dart';
+import '../../data/repositories/venue_signature_dish_repository.dart';
+import '../../models/venue_signature_dish.dart';
+import '../visits/visit_detail_screen.dart';
 import '../wishlist/planned_month_flow.dart';
 
 const _signInMessage = 'Sign in to save visits and wishlist restaurants.';
@@ -79,6 +85,10 @@ class RestaurantDetailScreen extends StatefulWidget {
   /// names and texts merged over the published ones. Null is the live
   /// page, unchanged.
   final List<VenueTeamMember>? teamOverride;
+
+  /// Owner and reviewer preview only: a pending signature dish shown in
+  /// place of the approved one, like [aboutTextOverride].
+  final SignatureDish? signatureDishOverride;
 
   /// Owner preview only. When supplied, replaces the venue's own
   /// published photo set and skips that fetch entirely — see
@@ -129,6 +139,7 @@ class RestaurantDetailScreen extends StatefulWidget {
     required this.restaurant,
     this.aboutTextOverride,
     this.teamOverride,
+    this.signatureDishOverride,
     this.photosOverride,
     this.isPreview = false,
     this.previewIsStale = false,
@@ -158,6 +169,10 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
   );
   late final _eventsRepo = EventsRepository(Supabase.instance.client);
   late final _venueAboutRepo = VenueAboutRepository(Supabase.instance.client);
+  late final _signatureDishRepo = VenueSignatureDishRepository(
+    Supabase.instance.client,
+  );
+  SignatureDish? _signatureDish;
   late final _venueTeamRepo = VenueTeamRepository(Supabase.instance.client);
   late final _instagramRepo = VenueInstagramRepository(
     Supabase.instance.client,
@@ -273,6 +288,11 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
     } else {
       _loadAboutText();
     }
+    if (widget.signatureDishOverride != null) {
+      _signatureDish = widget.signatureDishOverride;
+    } else {
+      _loadSignatureDish();
+    }
     if (widget.teamOverride != null) {
       _team = widget.teamOverride!;
     } else {
@@ -336,6 +356,19 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
       );
       if (!mounted) return;
       setState(() => _team = team);
+    } catch (_) {
+      // Leave the section hidden on a failed lookup, like the about text.
+    }
+  }
+
+  Future<void> _loadSignatureDish() async {
+    try {
+      final dish = await _signatureDishRepo.loadCurrent(
+        venueType: 'restaurant',
+        venueId: widget.restaurant.id,
+      );
+      if (!mounted) return;
+      setState(() => _signatureDish = dish);
     } catch (_) {
       // Leave the section hidden on a failed lookup, like the about text.
     }
@@ -1037,6 +1070,11 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                     VenueTeamSection(members: _team, venueType: 'restaurant'),
                   ],
 
+                  if (_signatureDish case final dish?) ...[
+                    const SectionDivider(),
+                    VenueSignatureDishSection(dish: dish),
+                  ],
+
                   const SectionDivider(),
 
                   // ── History — recording a visit that already happened.
@@ -1083,6 +1121,35 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                     const SizedBox(height: CsSpacing.md),
                     PersonalPhotosPreview(latestVisitId: latestVisit.id),
                   ],
+
+                  // Friends' photos from visits they shared with friends.
+                  // Members' photos, never the venue's gallery or cover;
+                  // personal state, so left out of the manager's preview.
+                  if (!widget.isPreview && isAuthenticated)
+                    VenueFriendsPhotos(
+                      entityType: 'restaurant',
+                      entityId: restaurant.id,
+                      onOpenVisit: (visit) => Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (_) => VisitDetailScreen(
+                            restaurant: restaurant,
+                            visit: visit,
+                            linkToVenue: false,
+                          ),
+                        ),
+                      ),
+                    ),
+
+                  // Friends' recommendations by name, other members only
+                  // as a count; the member's own note once they've been.
+                  if (!widget.isPreview && isAuthenticated)
+                    VenueRecommendationsSection(
+                      key: ValueKey('recs-${_visits.isNotEmpty}'),
+                      entityType: 'restaurant',
+                      entityId: restaurant.id,
+                      canRecommend: _visits.isNotEmpty,
+                    ),
 
                   if (hasHotelBadge) ...[
                     const SectionDivider(),

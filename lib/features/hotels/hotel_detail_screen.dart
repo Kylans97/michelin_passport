@@ -53,6 +53,12 @@ import 'widgets/hotel_restaurants_card.dart';
 import 'widgets/hotel_stays_card.dart';
 import '../notifications/push_service.dart';
 import '../friends/widgets/venue_friends_been_row.dart';
+import '../friends/widgets/venue_friends_photos.dart';
+import '../friends/widgets/venue_recommendations_section.dart';
+import '../../core/widgets/venue_signature_dish_section.dart';
+import '../../data/repositories/venue_signature_dish_repository.dart';
+import '../../models/venue_signature_dish.dart';
+import '../stays/stay_detail_screen.dart';
 
 const _signInMessage = 'Sign in to save stays and wishlist hotels.';
 
@@ -68,6 +74,10 @@ class HotelDetailScreen extends StatefulWidget {
 
   /// Owner preview only — see RestaurantDetailScreen.teamOverride.
   final List<VenueTeamMember>? teamOverride;
+
+  /// Owner and reviewer preview only: a pending signature dish shown in
+  /// place of the approved one, like [aboutTextOverride].
+  final SignatureDish? signatureDishOverride;
 
   /// Owner preview only — see RestaurantDetailScreen.photosOverride's own
   /// doc comment, identical reasoning.
@@ -94,6 +104,7 @@ class HotelDetailScreen extends StatefulWidget {
     required this.hotel,
     this.aboutTextOverride,
     this.teamOverride,
+    this.signatureDishOverride,
     this.photosOverride,
     this.isPreview = false,
     this.previewIsStale = false,
@@ -118,6 +129,10 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
   );
   late final _eventsRepo = EventsRepository(Supabase.instance.client);
   late final _venueAboutRepo = VenueAboutRepository(Supabase.instance.client);
+  late final _signatureDishRepo = VenueSignatureDishRepository(
+    Supabase.instance.client,
+  );
+  SignatureDish? _signatureDish;
   late final _venueTeamRepo = VenueTeamRepository(Supabase.instance.client);
   late final _instagramRepo = VenueInstagramRepository(
     Supabase.instance.client,
@@ -205,6 +220,11 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
     } else {
       _loadAboutText();
     }
+    if (widget.signatureDishOverride != null) {
+      _signatureDish = widget.signatureDishOverride;
+    } else {
+      _loadSignatureDish();
+    }
     if (widget.teamOverride != null) {
       _team = widget.teamOverride!;
     } else {
@@ -251,6 +271,19 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
       );
       if (!mounted) return;
       setState(() => _team = team);
+    } catch (_) {
+      // Leave the section hidden on a failed lookup, like the about text.
+    }
+  }
+
+  Future<void> _loadSignatureDish() async {
+    try {
+      final dish = await _signatureDishRepo.loadCurrent(
+        venueType: 'hotel',
+        venueId: widget.hotel.id,
+      );
+      if (!mounted) return;
+      setState(() => _signatureDish = dish);
     } catch (_) {
       // Leave the section hidden on a failed lookup, like the about text.
     }
@@ -791,6 +824,11 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
                     VenueTeamSection(members: _team, venueType: 'hotel'),
                   ],
 
+                  if (_signatureDish case final dish?) ...[
+                    const SectionDivider(),
+                    VenueSignatureDishSection(dish: dish),
+                  ],
+
                   const SectionDivider(),
 
                   // ── History — recording a stay that already happened.
@@ -837,6 +875,35 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
                     const SizedBox(height: CsSpacing.md),
                     PersonalPhotosPreview(latestVisitId: latestStay.id),
                   ],
+
+                  // Friends' photos from stays they shared with friends.
+                  // Members' photos, never the venue's gallery or cover;
+                  // personal state, so left out of the manager's preview.
+                  if (!widget.isPreview && isAuthenticated)
+                    VenueFriendsPhotos(
+                      entityType: 'hotel',
+                      entityId: hotel.id,
+                      onOpenVisit: (stay) => Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (_) => StayDetailScreen(
+                            hotel: hotel,
+                            stay: stay,
+                            linkToVenue: false,
+                          ),
+                        ),
+                      ),
+                    ),
+
+                  // Friends' recommendations by name, other members only
+                  // as a count; the member's own note once they've been.
+                  if (!widget.isPreview && isAuthenticated)
+                    VenueRecommendationsSection(
+                      key: ValueKey('recs-${_stays.isNotEmpty}'),
+                      entityType: 'hotel',
+                      entityId: hotel.id,
+                      canRecommend: _stays.isNotEmpty,
+                    ),
 
                   if (hotel.hasMichelinRestaurant) ...[
                     const SectionDivider(),

@@ -121,6 +121,16 @@ class ReviewRepository {
     params: {'p_submission_id': item.itemId, 'p_review_note': note},
   );
 
+  Future<void> approveSignatureDish(ReviewItem item) => _client.rpc(
+    'admin_approve_venue_signature_dish',
+    params: {'p_submission_id': item.itemId},
+  );
+
+  Future<void> rejectSignatureDish(ReviewItem item, String note) => _client.rpc(
+    'admin_reject_venue_signature_dish',
+    params: {'p_submission_id': item.itemId, 'p_review_note': note},
+  );
+
   Future<void> approveInstagram(ReviewItem item) => _client.rpc(
     'admin_approve_venue_instagram',
     params: {'p_submission_id': item.itemId},
