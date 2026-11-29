@@ -10,6 +10,8 @@ import '../../data/repositories/map_repository.dart';
 import '../../data/repositories/undated_visit_repository.dart';
 import '../../data/repositories/visited_repository.dart';
 import '../../data/repositories/wine_atlas_repository.dart';
+import '../../data/repositories/visit_wine_repository.dart';
+import '../../models/my_wines_map.dart';
 import '../../models/passport_venue.dart';
 import '../../models/undated_visit.dart';
 import '../../models/venue_entry.dart';
@@ -26,6 +28,7 @@ import 'widgets/event_map_preview_sheet.dart';
 import 'widgets/map_cluster_sheet.dart';
 import 'widgets/undated_visit_sheet.dart';
 import 'widgets/venue_preview_sheet.dart';
+import 'wine/my_wines_region_sheet.dart';
 import 'wine/wine_list_search_screen.dart';
 import 'wine/wine_region_sheet.dart';
 import '../../core/analytics/analytics_properties.dart';
@@ -112,64 +115,92 @@ class _VisitedMapScreenState extends State<VisitedMapScreen> {
   bool _loadError = false;
   MapFilterType _filter = MapFilterType.all;
 
-  // The wine layer (product owner, 2026-11-20): wine regions instead of
-  // the member's places. Only on the member's own map, and only once
-  // published regions exist — before the migration or its content, no
+  // The wine layers. Wine regions (product owner, 2026-11-20): every
+  // published region, only on the member's own map. My wines (product
+  // owner, 2026-11-29): only the regions the member has had a glass from,
+  // by village in the sheet, also on a friend's map when that friend
+  // shares their Cellar (`can_see_cellar`). Before the regions exist no
   // toggle shows and My Map is exactly as before.
-  bool _wineMode = false;
+  GlobeLayer _layer = GlobeLayer.places;
   WineAtlas _atlas = WineAtlas.empty;
-  Map<String, int> _myWineCounts = const {};
+  MyWinesMap _myWines = MyWinesMap.empty;
+  bool _winesVisible = false;
   String? _selectedRegionId;
+
+  bool get _wineMode => _layer != GlobeLayer.places;
 
   @override
   void initState() {
     super.initState();
-    if (!widget._isFriend) {
-      trackScreenOpened(AnalyticsScreen.map);
-      _loadAtlas();
-    }
+    if (!widget._isFriend) trackScreenOpened(AnalyticsScreen.map);
+    _loadAtlas();
     _load();
   }
 
   Future<void> _loadAtlas() async {
-    final repo = WineAtlasRepository(Supabase.instance.client);
     try {
+      final client = Supabase.instance.client;
+      final repo = WineAtlasRepository(client);
+      final owner = widget.userId ?? client.auth.currentUser?.id ?? '';
+      // A friend who keeps their Cellar to themself shows no wine layer
+      // at all: not even the wines on visits they shared.
+      if (widget._isFriend &&
+          !await VisitWineRepository(client).canSeeCellar(owner)) {
+        return;
+      }
       final atlas = await repo.load();
       if (!mounted) return;
-      setState(() => _atlas = atlas);
-      final uid = Supabase.instance.client.auth.currentUser?.id ?? '';
-      final counts = await repo.loadMyWineCountsByRegion(uid);
-      if (mounted) setState(() => _myWineCounts = counts);
+      setState(() {
+        _atlas = atlas;
+        _winesVisible = true;
+      });
+      final wines = await repo.loadMyWinesMap(owner);
+      if (mounted) setState(() => _myWines = wines);
     } catch (_) {
       // No wine layer: the tables or their content aren't there yet.
     }
   }
 
+  /// The layers the toggle offers: all three on the member's own map,
+  /// places and wines on a friend's.
+  List<GlobeLayer> get _layers => widget._isFriend
+      ? const [GlobeLayer.places, GlobeLayer.myWines]
+      : GlobeLayer.values;
+
   List<GlobeRegion> get _globeRegions => [
     for (final region in _atlas.globeRegions)
-      GlobeRegion(
-        id: region.id,
-        label: region.name,
-        latitude: region.latitude,
-        longitude: region.longitude,
-        radiusKm: region.radiusKm,
-        outline: region.outline,
-        marked: (_myWineCounts[region.id] ?? 0) > 0,
-      ),
+      if (_layer == GlobeLayer.wineRegions || _myWines.countIn(region.id) > 0)
+        GlobeRegion(
+          id: region.id,
+          label: region.name,
+          latitude: region.latitude,
+          longitude: region.longitude,
+          radiusKm: region.radiusKm,
+          outline: region.outline,
+          marked: !widget._isFriend && _myWines.countIn(region.id) > 0,
+        ),
   ];
 
-  void _setWineMode(bool on) {
-    if (on == _wineMode) return;
+  void _setLayer(GlobeLayer layer) {
+    if (layer == _layer) return;
     setState(() {
-      _wineMode = on;
+      _layer = layer;
       _selectedRegionId = null;
     });
-    if (on) {
-      // The first set of regions is all in western Europe: close enough
-      // that their names can be read.
-      _globeController.flyToPoint(45, 3, zoom: 5);
-    } else {
-      _globeController.showWholeGlobeAround(_visiblePoints);
+    switch (layer) {
+      case GlobeLayer.places:
+        _globeController.showWholeGlobeAround(_visiblePoints);
+      case GlobeLayer.wineRegions:
+        // The first set of regions is all in western Europe: close enough
+        // that their names can be read.
+        _globeController.flyToPoint(45, 3, zoom: 5);
+      case GlobeLayer.myWines:
+        final points = [for (final r in _globeRegions) ...r.extent];
+        if (points.isEmpty) {
+          _globeController.flyToPoint(45, 3, zoom: 5);
+        } else {
+          _globeController.fitTo(points);
+        }
     }
   }
 
@@ -179,9 +210,25 @@ class _VisitedMapScreenState extends State<VisitedMapScreen> {
       context,
       atlas: _atlas,
       region: region,
-      myWineCount: _myWineCounts[region.id] ?? 0,
+      myWineCount: widget._isFriend ? 0 : _myWines.countIn(region.id),
     );
     if (mounted) setState(() => _selectedRegionId = null);
+  }
+
+  Future<void> _openMyWinesRegion(WineRegion region) async {
+    final villages = _myWines.regions[region.id];
+    if (villages == null || villages.isEmpty) return;
+    setState(() => _selectedRegionId = region.id);
+    await showMyWinesRegionSheet(
+      context,
+      region: region,
+      villages: villages,
+      ownerName: widget._isFriend ? _ownerName : null,
+      onOpenRegion: () => _openRegion(region),
+    );
+    if (mounted && _selectedRegionId == region.id) {
+      setState(() => _selectedRegionId = null);
+    }
   }
 
   Future<void> _openWineSearch() async {
@@ -534,6 +581,7 @@ class _VisitedMapScreenState extends State<VisitedMapScreen> {
         _undated.isNotEmpty;
     final canAddPlaces =
         !widget._isFriend && !_wineMode && !_loading && _undatedAvailable;
+    final unplaced = unplacedLine(_myWines.unplaced);
 
     // Light status bar on the green map, also when coming back from the
     // ivory Add places screens, which set it dark.
@@ -563,7 +611,7 @@ class _VisitedMapScreenState extends State<VisitedMapScreen> {
                         child: EditorialBackButton(color: AppColors.ivory),
                       ),
                     ),
-                    if (!widget._isFriend && !_atlas.isEmpty)
+                    if (_winesVisible && !_atlas.isEmpty)
                       Padding(
                         padding: const EdgeInsets.fromLTRB(
                           CsSpacing.pageHorizontal,
@@ -572,8 +620,10 @@ class _VisitedMapScreenState extends State<VisitedMapScreen> {
                           CsSpacing.sm,
                         ),
                         child: _ModeToggle(
-                          wine: _wineMode,
-                          onChanged: _setWineMode,
+                          layers: _layers,
+                          selected: _layer,
+                          friend: widget._isFriend,
+                          onChanged: _setLayer,
                         ),
                       ),
                     Padding(
@@ -588,22 +638,35 @@ class _VisitedMapScreenState extends State<VisitedMapScreen> {
                         mainAxisSize: MainAxisSize.min,
                         children: [
                           Text(
-                            _wineMode
-                                ? 'Wine regions'
-                                : widget._isFriend
-                                ? "$_ownerName's Map"
-                                : 'My Map',
+                            switch (_layer) {
+                              GlobeLayer.wineRegions => 'Wine regions',
+                              GlobeLayer.myWines =>
+                                widget._isFriend
+                                    ? "$_ownerName's wines"
+                                    : 'My wines',
+                              GlobeLayer.places =>
+                                widget._isFriend
+                                    ? "$_ownerName's Map"
+                                    : 'My Map',
+                            },
                             style: CsTypography.screenTitle.copyWith(
                               color: AppColors.ivory,
                             ),
                           ),
                           const SizedBox(height: CsSpacing.xs),
                           Text(
-                            _wineMode
-                                ? 'Tap a region to see its grapes and how they taste.'
-                                : widget._isFriend
-                                ? 'Every place $_ownerName has shared with you.'
-                                : "Every place you've experienced.",
+                            switch (_layer) {
+                              GlobeLayer.wineRegions =>
+                                'Tap a region to see its grapes and how they taste.',
+                              GlobeLayer.myWines =>
+                                widget._isFriend
+                                    ? 'Every region $_ownerName has had a glass from.'
+                                    : "Every region you've had a glass from.",
+                              GlobeLayer.places =>
+                                widget._isFriend
+                                    ? 'Every place $_ownerName has shared with you.'
+                                    : "Every place you've experienced.",
+                            },
                             style: CsTypography.body.copyWith(
                               color: AppColors.secondaryOnDark,
                             ),
@@ -618,19 +681,27 @@ class _VisitedMapScreenState extends State<VisitedMapScreen> {
                         CsSpacing.pageHorizontal,
                         CsSpacing.base,
                       ),
-                      child: _wineMode
-                          ? _WineSearchButton(onTap: _openWineSearch)
-                          : Row(
-                              children: [
-                                _FilterButton(
-                                  label: _filter.label,
-                                  onTap: _openFilterMenu,
-                                ),
-                                const Spacer(),
-                                if (canAddPlaces)
-                                  _AddButton(onTap: _openAddPlaces),
-                              ],
+                      child: switch (_layer) {
+                        GlobeLayer.wineRegions => _WineSearchButton(
+                          onTap: _openWineSearch,
+                        ),
+                        GlobeLayer.myWines => Text(
+                          unplaced ?? '',
+                          style: CsTypography.metadata.copyWith(
+                            color: AppColors.secondaryOnDark,
+                          ),
+                        ),
+                        GlobeLayer.places => Row(
+                          children: [
+                            _FilterButton(
+                              label: _filter.label,
+                              onTap: _openFilterMenu,
                             ),
+                            const Spacer(),
+                            if (canAddPlaces) _AddButton(onTap: _openAddPlaces),
+                          ],
+                        ),
+                      },
                     ),
                   ],
                 ),
@@ -654,14 +725,26 @@ class _VisitedMapScreenState extends State<VisitedMapScreen> {
                         selectedRegionId: _selectedRegionId,
                         onRegionTap: (globeRegion) {
                           final region = _atlas.region(globeRegion.id);
-                          if (region != null) _openRegion(region);
+                          if (region == null) return;
+                          if (_layer == GlobeLayer.myWines) {
+                            _openMyWinesRegion(region);
+                          } else {
+                            _openRegion(region);
+                          }
                         },
                       ),
                     ),
                     // No overlay in wine mode. SizedBox.expand, not shrink: a
                     // zero-sized child here would make this Stack, and with it
                     // the globe, zero wide (seen in the simulator, 2026-11-20).
-                    if (_wineMode)
+                    if (_layer == GlobeLayer.myWines && _myWines.placed == 0)
+                      _MapMessage(
+                        icon: Icons.wine_bar_outlined,
+                        message: widget._isFriend
+                            ? '$_ownerName has no wines on the map yet.'
+                            : 'Link a wine to its estate in your Cellar and its region lights up here.',
+                      )
+                    else if (_wineMode)
                       const SizedBox.expand()
                     else if (_loading)
                       const Center(
@@ -776,12 +859,28 @@ class _MapMessage extends StatelessWidget {
   );
 }
 
-/// "My places | Wine regions" — which layer the globe shows.
-class _ModeToggle extends StatelessWidget {
-  final bool wine;
-  final ValueChanged<bool> onChanged;
+/// Which layer the globe shows: My places | Wine regions | My wines on
+/// the member's own map, Places | Wines on a friend's.
+enum GlobeLayer { places, wineRegions, myWines }
 
-  const _ModeToggle({required this.wine, required this.onChanged});
+class _ModeToggle extends StatelessWidget {
+  final List<GlobeLayer> layers;
+  final GlobeLayer selected;
+  final bool friend;
+  final ValueChanged<GlobeLayer> onChanged;
+
+  const _ModeToggle({
+    required this.layers,
+    required this.selected,
+    required this.friend,
+    required this.onChanged,
+  });
+
+  String _label(GlobeLayer layer) => switch (layer) {
+    GlobeLayer.places => friend ? 'Places' : 'My places',
+    GlobeLayer.wineRegions => 'Wine regions',
+    GlobeLayer.myWines => friend ? 'Wines' : 'My wines',
+  };
 
   @override
   Widget build(BuildContext context) => Container(
@@ -794,8 +893,8 @@ class _ModeToggle extends StatelessWidget {
     child: Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        _segment('My places', !wine, () => onChanged(false)),
-        _segment('Wine regions', wine, () => onChanged(true)),
+        for (final layer in layers)
+          _segment(_label(layer), layer == selected, () => onChanged(layer)),
       ],
     ),
   );

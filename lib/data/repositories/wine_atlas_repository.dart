@@ -1,4 +1,5 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
+import '../../models/my_wines_map.dart';
 import '../../models/wine_atlas.dart';
 import 'visit_wine_repository.dart';
 
@@ -80,31 +81,28 @@ class WineAtlasRepository {
     }
   }
 
-  /// How many of [userId]'s logged wines come from each region — through
-  /// the estate a wine was linked to (`vineyards.wine_region_id`). Wines
-  /// with only a free-text producer are never matched to a region by name.
-  Future<Map<String, int>> loadMyWineCountsByRegion(String userId) async {
-    if (userId.isEmpty) return const {};
+  /// [userId]'s wines by region and village, for the My wines globe: the
+  /// member's own, or a friend's (the caller checks `can_see_cellar`
+  /// first; RLS still decides which rows come back). Placed only through
+  /// the linked estate's `wine_region_id` and `commune_code`.
+  Future<MyWinesMap> loadMyWinesMap(String userId) async {
+    if (userId.isEmpty) return MyWinesMap.empty;
     final wines = await VisitWineRepository(_client).loadCellar(userId);
     final vineyardIds = {
       for (final w in wines)
         if (w.wine.vineyardId != null) w.wine.vineyardId!,
     };
-    if (vineyardIds.isEmpty) return const {};
-    final rows = await _client
-        .from('vineyards')
-        .select('id, wine_region_id')
-        .inFilter('id', vineyardIds.toList())
-        .not('wine_region_id', 'is', null);
-    final regionOf = {
-      for (final row in rows as List)
-        row['id'] as String: row['wine_region_id'] as String,
-    };
-    final counts = <String, int>{};
-    for (final w in wines) {
-      final region = regionOf[w.wine.vineyardId];
-      if (region != null) counts[region] = (counts[region] ?? 0) + 1;
+    final places = <String, EstatePlace>{};
+    if (vineyardIds.isNotEmpty) {
+      final rows = await _client
+          .from('vineyards_full')
+          .select('id, wine_region_id, commune_code, commune_name')
+          .inFilter('id', vineyardIds.toList());
+      for (final row in rows as List) {
+        final place = EstatePlace.fromRow(row as Map<String, dynamic>);
+        if (place != null) places[place.vineyardId] = place;
+      }
     }
-    return counts;
+    return MyWinesMap.build(wines, places);
   }
 }
