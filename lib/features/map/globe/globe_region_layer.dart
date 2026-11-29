@@ -8,6 +8,20 @@ import 'globe_camera.dart';
 
 const double _earthRadiusKm = 6371;
 
+/// A village drawn as a dot inside its region (the My wines globe): the
+/// official unit's centre (`wine_region_communes`).
+class GlobeVillage {
+  final double latitude;
+  final double longitude;
+  final String label;
+
+  const GlobeVillage({
+    required this.latitude,
+    required this.longitude,
+    required this.label,
+  });
+}
+
 /// One wine region on the globe. With an [outline] it is drawn as its own
 /// shape — the union of the municipalities in its official specification
 /// (20261101590000_add_wine_region_outlines.sql) — once that shape is big
@@ -27,6 +41,9 @@ class GlobeRegion {
   /// The member has logged a wine from this region: drawn with a ring.
   final bool marked;
 
+  /// Villages to dot inside the region; a tap on one opens the region.
+  final List<GlobeVillage> villages;
+
   const GlobeRegion({
     required this.id,
     required this.label,
@@ -35,6 +52,7 @@ class GlobeRegion {
     required this.radiusKm,
     this.outline = const [],
     this.marked = false,
+    this.villages = const [],
   });
 
   /// The outline's corners, for flying in on the whole region; the point
@@ -69,13 +87,17 @@ class _Placed {
   final Path? shape;
   final double patchRadius;
 
+  /// The region's villages on this side of the globe, projected.
+  final List<(GlobeVillage, Offset)> villages;
+
   _Placed(
     this.region,
     this.position,
     this.opacity,
     this.shape,
-    this.patchRadius,
-  );
+    this.patchRadius, [
+    this.villages = const [],
+  ]);
 
   bool hit(Offset point) => shape != null
       ? shape!.contains(point) || (point - position).distance < 18
@@ -111,6 +133,8 @@ class GlobeRegionLayer extends StatelessWidget {
   static const _maxRadius = 90.0;
   // Below this size on screen an outline reads as a speck: draw the patch.
   static const _minShapeSize = 8.0;
+  // Zoom from which village names are written beside their dots.
+  static const _villageLabelZoom = 6.0;
 
   @override
   Widget build(BuildContext context) {
@@ -145,7 +169,15 @@ class GlobeRegionLayer extends StatelessWidget {
         }
         if (path.getBounds().longestSide >= _minShapeSize) shape = path;
       }
-      placed.add(_Placed(region, position, opacity, shape, r));
+      final villages = <(GlobeVillage, Offset)>[
+        for (final v in region.villages)
+          if (projection.project(v.latitude, v.longitude) case (
+            final p,
+            final vz,
+          ) when vz > _hideDepth)
+            (v, p),
+      ];
+      placed.add(_Placed(region, position, opacity, shape, r, villages));
     }
     // Large shapes first, then smaller ones, then patches, so a region
     // inside another (Vijlen and Voerendaalse Bergen in Mergelland) is
@@ -189,6 +221,25 @@ class GlobeRegionLayer extends StatelessWidget {
         if (coversDot || placedRects.any((p) => p.overlaps(rect))) continue;
         placedRects.add(rect);
         labels.add((entry, topLeft));
+      }
+    }
+    // Village names only close in, where they can be told apart; the same
+    // never-overlap rule, after the region names.
+    final villageLabels = <(GlobeVillage, Offset, double)>[];
+    if (camera.zoom >= _villageLabelZoom) {
+      final taken = [
+        for (final (entry, topLeft) in labels)
+          topLeft & Size(entry.region.label.length * 6.4 + 4, 16),
+      ];
+      for (final entry in placed) {
+        for (final (village, p) in entry.villages) {
+          final width = village.label.length * 6.0 + 4;
+          final topLeft = p + const Offset(6, -7);
+          final rect = topLeft & Size(width, 14);
+          if (taken.any((t) => t.overlaps(rect))) continue;
+          taken.add(rect);
+          villageLabels.add((village, topLeft, entry.opacity));
+        }
       }
     }
     return Stack(
@@ -239,6 +290,26 @@ class GlobeRegionLayer extends StatelessWidget {
                     fontWeight: entry.region.id == selectedId
                         ? FontWeight.w600
                         : FontWeight.w500,
+                    shadows: const [
+                      Shadow(color: Colors.black54, blurRadius: 3),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          ),
+        for (final (village, topLeft, opacity) in villageLabels)
+          Positioned(
+            left: topLeft.dx,
+            top: topLeft.dy,
+            child: IgnorePointer(
+              child: Opacity(
+                opacity: opacity,
+                child: Text(
+                  village.label,
+                  style: CsFonts.sans(
+                    color: AppColors.ivory,
+                    fontSize: 9.5,
                     shadows: const [
                       Shadow(color: Colors.black54, blurRadius: 3),
                     ],
@@ -309,6 +380,24 @@ class _RegionPainter extends CustomPainter {
             ..style = PaintingStyle.stroke
             ..strokeWidth = 1.2
             ..color = AppColors.ivory.withValues(alpha: opacity),
+        );
+      }
+    }
+    // Village dots on top of every region: claret with an ivory ring.
+    for (final entry in placed) {
+      for (final (_, p) in entry.villages) {
+        canvas.drawCircle(
+          p,
+          3.2,
+          Paint()..color = AppColors.claret.withValues(alpha: entry.opacity),
+        );
+        canvas.drawCircle(
+          p,
+          3.2,
+          Paint()
+            ..style = PaintingStyle.stroke
+            ..strokeWidth = 1.2
+            ..color = AppColors.ivory.withValues(alpha: entry.opacity),
         );
       }
     }
