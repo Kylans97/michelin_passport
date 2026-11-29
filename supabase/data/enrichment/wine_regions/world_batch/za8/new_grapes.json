@@ -1,0 +1,43 @@
+[
+ {
+  "name": "Tinta Barroca",
+  "aliases": [
+   "Tinta Barocca",
+   "Tinta das Baroccas",
+   "Baroccas",
+   "Boca de Mina",
+   "Tinta Gorda",
+   "Tinta Vigaria"
+  ],
+  "colour": "red",
+  "summary": "A red grape from Portugal's Douro Valley, one of the most planted there and used for port. In South Africa, where it is usually spelled Tinta Barocca, it makes port style wines and dry reds, on its own and in blends.",
+  "tastes": [
+   "Plum",
+   "Cherry"
+  ],
+  "aged_note": null,
+  "body": null,
+  "acidity": null,
+  "tannin": null,
+  "similar": null,
+  "sources": {
+   "aliases": [
+    "https://www.vivc.de/index.php?r=passport%2Fview&id=12462",
+    "https://southafrica.co.za/tinta-barocca.html",
+    "https://app.ckbk.com/reference/wine05383c20s001e114"
+   ],
+   "summary": [
+    "https://winesofportugal.com/en/portuguese-wines/grape-varieties/tinta-barroca",
+    "https://app.ckbk.com/reference/wine05383c20s001e114",
+    "https://southafrica.co.za/tinta-barocca.html",
+    "https://www.wosa.co.za/The-Industry/Varieties-and-Styles/Red-Wine-Varieties/"
+   ],
+   "tastes": [
+    "https://winesofportugal.com/en/portuguese-wines/grape-varieties/tinta-barroca",
+    "https://www.viniou.co.uk/grape-varieties/289_tinta-barroca",
+    "https://vinovoss.com/grapes/tinta-barroca/",
+    "https://winemaps.com/red-varieties/tinta-barroca"
+   ]
+  }
+ }
+]

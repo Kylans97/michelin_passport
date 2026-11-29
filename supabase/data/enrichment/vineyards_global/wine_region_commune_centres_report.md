@@ -3,10 +3,10 @@
 Generated 2026-11-29 by `build_wine_region_commune_centres.py`.
 GISCO file sha256 `ae07901e0a11cb7891d1a6d6a31cfd833e25672ca318908856b0e34a1acca594`.
 
-- Rows in the village lists: 13293; given a centre: 13292; held back: 1.
-- Distinct units with a centre: 12940.
-- Boundary source per unit: GISCO LAU 2024 12381, au_units.geojson 9, au_za7_units.geojson 17, br_mx_units.geojson 7, gb_ge_units.geojson 12, held_units.geojson 276, jp_cn_units.geojson 3, lb_uy_units.geojson 2, na_asia7_units.geojson 8, nl_finer_units.geojson 6, nz_units.geojson 21, sa7_units.geojson 91, sa_units.geojson 88, us_ca_units.geojson 7, us_units.geojson 5, za_units.geojson 7.
-- Centroid used: 12833; point on surface (centroid fell outside the unit): 107.
+- Rows in the village lists: 13305; given a centre: 13304; held back: 1.
+- Distinct units with a centre: 12952.
+- Boundary source per unit: GISCO LAU 2024 12381, au_units.geojson 9, au_za7_units.geojson 17, br_mx_units.geojson 7, gb_ge_units.geojson 12, held_units.geojson 276, jp_cn_units.geojson 3, lb_uy_units.geojson 2, na_asia7_units.geojson 8, nl_finer_units.geojson 6, nz_units.geojson 21, sa7_units.geojson 91, sa_units.geojson 88, us_ca_units.geojson 7, us_units.geojson 5, za8_units.geojson 12, za_units.geojson 7.
+- Centroid used: 12843; point on surface (centroid fell outside the unit): 109.
 - Whole units whose centre falls outside their region outline (beyond ~1 km): 13.
 - Partial units whose centre falls outside their region outline: 0 (expected: the unit is drawn whole, only part is in the region).
 
@@ -145,6 +145,8 @@ outline, not at the centre.
 - PT_160626
 - PT_170814
 - PT_182301
+- ZA_district_central-orange-river
+- ZA_district_worcester
 
 ## Partial units outside their region outline
 
