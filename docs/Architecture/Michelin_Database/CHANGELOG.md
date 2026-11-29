@@ -37,6 +37,24 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-11-29 — Mantelier Selection: Sushi Oodo (Amsterdam) (QA-580)
+
+| | |
+|---|---|
+| Applied | 2026-11-29, to production, at the product owner's request ("Yes, add it"). One statement: the restaurant and its Selection entry |
+| Migration | None. Data SQL only |
+| Data file | `supabase/data/enrichment/editorial_selection/prepared_insert_20261129b.sql`. Evidence: `candidates_20261129b.csv` in the same folder |
+
+**Added.** `rest_4227` Sushi Oodo, Utrechtsestraat 33, 1017 VH Amsterdam, `editorial_selection`, `michelin_stars` NULL. Address, phone and website from the venue's own site; coordinates the BAG point for number 33.
+
+**Before the write.** Highest code was 4226. No row shared its phone or website. Within 150 m: Spectrum (`rest_0144`), De Juwelier (`rest_0032`), CUE (`rest_0028`) and Bistro de la Mer (`rest_0013`), all different venues at other addresses. Step 1 was checked with `explain` first.
+
+**Checked after the apply.** In `editorial_selections` with `removed_on` NULL and `selected_on` 2026-11-29.
+
+**Still open.** QA-580: display name, Place ID.
+
+---
+
 # 2026-11-29 — Mantelier Selection: nine restaurants in Amsterdam, Rotterdam, Lisbon and Seillans (QA-573 to QA-578)
 
 | | |

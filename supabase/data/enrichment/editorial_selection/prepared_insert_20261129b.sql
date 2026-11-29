@@ -3,7 +3,8 @@
 -- by the product owner on 2026-11-29 ("kan je het restaurant sushi oodo in
 -- Amsterdam ook nog toevoegen?").
 --
--- NOT APPLIED. Written 2026-11-29.
+-- APPLIED 2026-11-29 (step 1), on the product owner's go ("Yes, add
+-- it"), as rest_4227. QA-580. Written 2026-11-29.
 --
 -- Name: the venue's site title says "Oodo"; its description, domain and
 -- Instagram say "Sushi Oodo", as the product owner wrote it. Stored as
