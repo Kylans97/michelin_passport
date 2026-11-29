@@ -1,7 +1,10 @@
 -- EXPLORE FOR YOU: restaurant ranking on base tables
 --
 -- Written 2026-11-29 on branch claude/infallible-greider-074ae0, right
--- after 20261101950000 was applied to production.
+-- after 20261101950000 was applied to production. First named
+-- 20261101960000, renumbered before any apply because
+-- claude/nl-restaurant-bios already holds 20261101960000
+-- (add_venue_about_starting_values).
 --
 -- Why: timed on production after the apply (EXPLAIN ANALYZE as a made-up
 -- member with no data, so no member's data was read),
