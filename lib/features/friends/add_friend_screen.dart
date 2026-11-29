@@ -8,10 +8,12 @@ import '../../core/theme/cs_typography.dart';
 import '../../core/widgets/cs_search_field.dart';
 import '../../core/widgets/editorial_back_button.dart';
 import '../../data/repositories/friendship_repository.dart';
+import '../../data/repositories/member_social_repository.dart';
 import '../../models/profile_identity.dart';
 import '../community/widgets/community_shared.dart';
 import 'friend_profile_screen.dart';
 import 'widgets/identity_row.dart';
+import 'widgets/relationship_action.dart';
 
 /// "Find friends" — name or username search → send request. Server-side
 /// eligibility (blocked pairs excluded, self excluded, minimum query
@@ -37,10 +39,15 @@ class AddFriendScreen extends StatefulWidget {
   final Future<List<ProfileIdentity>> Function(String query)? searchProfiles;
   final Future<void> Function(String targetUserId)? sendFriendRequest;
 
+  /// People you may know (20261101910000), shown while the search is
+  /// empty. Defaults to MemberSocialRepository.suggestions.
+  final Future<List<FriendSuggestion>> Function()? loadSuggestions;
+
   const AddFriendScreen({
     super.key,
     this.searchProfiles,
     this.sendFriendRequest,
+    this.loadSuggestions,
   });
 
   @override
@@ -56,6 +63,27 @@ class _AddFriendScreenState extends State<AddFriendScreen> {
   bool _searching = false;
   bool _hasSearched = false;
   final Set<String> _sentTo = {};
+  List<FriendSuggestion> _suggestions = const [];
+
+  @override
+  void initState() {
+    super.initState();
+    Future<List<FriendSuggestion>> load() {
+      if (widget.loadSuggestions case final seam?) return seam();
+      try {
+        return MemberSocialRepository(Supabase.instance.client).suggestions();
+      } catch (_) {
+        // No Supabase (a widget test without the seam): no suggestions.
+        return Future.value(const []);
+      }
+    }
+
+    load()
+        .then((l) {
+          if (mounted) setState(() => _suggestions = l);
+        })
+        .catchError((_) {});
+  }
 
   @override
   void dispose() {
@@ -208,7 +236,11 @@ class _AddFriendScreenState extends State<AddFriendScreen> {
                               ),
                             ),
                           )
-                        : const SizedBox.shrink())
+                        : _SuggestionsList(
+                            suggestions: _suggestions,
+                            sentTo: _sentTo,
+                            onAdd: _send,
+                          ))
                   : ListView.separated(
                       padding: const EdgeInsets.fromLTRB(
                         CsSpacing.pageHorizontal,
@@ -239,7 +271,7 @@ class _AddFriendScreenState extends State<AddFriendScreen> {
                               label: result.label,
                               username: result.username,
                               avatarUrl: result.avatarUrl,
-                              trailing: _ActionForStatus(
+                              trailing: RelationshipAction(
                                 status: result.relationshipStatus,
                                 justSent: _sentTo.contains(result.id),
                                 onAdd: () => _send(result),
@@ -257,52 +289,73 @@ class _AddFriendScreenState extends State<AddFriendScreen> {
   }
 }
 
-class _ActionForStatus extends StatelessWidget {
-  final RelationshipStatus status;
-  final bool justSent;
-  final VoidCallback onAdd;
-  const _ActionForStatus({
-    required this.status,
-    required this.justSent,
+String friendsInCommonLabel(int n) =>
+    n == 1 ? '1 friend in common' : '$n friends in common';
+
+/// "People you may know": friends of friends, most in common first.
+/// Nothing at all when there are none, so a new member sees a clean page.
+class _SuggestionsList extends StatelessWidget {
+  final List<FriendSuggestion> suggestions;
+  final Set<String> sentTo;
+  final void Function(ProfileIdentity) onAdd;
+
+  const _SuggestionsList({
+    required this.suggestions,
+    required this.sentTo,
     required this.onAdd,
   });
 
   @override
   Widget build(BuildContext context) {
-    if (justSent || status == RelationshipStatus.pendingSent) {
-      return Text(
-        'Request sent',
-        style: CsTypography.metadata.copyWith(color: AppColors.taupe),
-      );
-    }
-    switch (status) {
-      case RelationshipStatus.accepted:
-        return Text(
-          'Friends',
-          style: CsTypography.metadata.copyWith(color: AppColors.taupe),
-        );
-      case RelationshipStatus.pendingReceived:
-        return Text(
-          'Respond in requests',
-          style: CsTypography.metadata.copyWith(color: AppColors.taupe),
-        );
-      case RelationshipStatus.declined:
-        return Text(
-          'Unavailable',
-          style: CsTypography.metadata.copyWith(color: AppColors.taupe),
-        );
-      case RelationshipStatus.none:
-      case RelationshipStatus.pendingSent:
-        return TextButton(
-          onPressed: onAdd,
-          child: Text(
-            'Add',
-            style: CsTypography.metadata.copyWith(
-              color: AppColors.forestGreen,
-              fontWeight: FontWeight.w600,
+    if (suggestions.isEmpty) return const SizedBox.shrink();
+    return ListView.separated(
+      padding: const EdgeInsets.fromLTRB(
+        CsSpacing.pageHorizontal,
+        0,
+        CsSpacing.pageHorizontal,
+        CsSpacing.section,
+      ),
+      itemCount: suggestions.length + 1,
+      separatorBuilder: (_, i) =>
+          SizedBox(height: i == 0 ? CsSpacing.md : CsSpacing.sm),
+      itemBuilder: (context, i) {
+        if (i == 0) {
+          return Text(
+            'PEOPLE YOU MAY KNOW',
+            style: CsTypography.editorialLabel().copyWith(
+              color: AppColors.secondaryOnDark,
+            ),
+          );
+        }
+        final s = suggestions[i - 1];
+        final p = s.identity;
+        return InkWell(
+          borderRadius: BorderRadius.circular(12),
+          onTap: () => Navigator.push(
+            context,
+            MaterialPageRoute(
+              builder: (_) => FriendProfileScreen(userId: p.id),
+            ),
+          ),
+          child: CommunityIvoryCard(
+            padding: const EdgeInsets.symmetric(
+              horizontal: CsSpacing.md,
+              vertical: CsSpacing.xs,
+            ),
+            child: IdentityRow(
+              label: p.label,
+              username: p.username,
+              avatarUrl: p.avatarUrl,
+              note: friendsInCommonLabel(s.mutualCount),
+              trailing: RelationshipAction(
+                status: p.relationshipStatus,
+                justSent: sentTo.contains(p.id),
+                onAdd: () => onAdd(p),
+              ),
             ),
           ),
         );
-    }
+      },
+    );
   }
 }

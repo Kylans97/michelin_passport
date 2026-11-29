@@ -9,8 +9,18 @@ import '../friend_profile_data.dart';
 import '../friend_profile_screen.dart' show FriendVenueVisit;
 
 const _months = [
-  'Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun',
-  'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec',
+  'Jan',
+  'Feb',
+  'Mar',
+  'Apr',
+  'May',
+  'Jun',
+  'Jul',
+  'Aug',
+  'Sep',
+  'Oct',
+  'Nov',
+  'Dec',
 ];
 
 /// One friend verdict — the Overview tab's "{NAME}'S VERDICTS" preview and
@@ -59,7 +69,9 @@ class FriendVerdictRow extends StatelessWidget {
           : isHotel && keys > 0
           ? KeyRow(count: keys, size: 12)
           : null,
-      scoreText: visit.score == null ? null : '${formatOverall(visit.score!)}/10',
+      scoreText: visit.score == null
+          ? null
+          : '${formatOverall(visit.score!)}/10',
       visitText: isHotel ? 'Stayed $dateLabel' : 'Visited $dateLabel',
       onTap: onTap,
     );

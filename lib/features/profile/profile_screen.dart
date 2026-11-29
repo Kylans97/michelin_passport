@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../data/repositories/member_instagram_repository.dart';
+import '../../data/repositories/member_social_repository.dart';
+import '../friends/widgets/member_profile_extras.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/theme/cs_spacing.dart';
@@ -81,7 +83,9 @@ class _ProfileScreenState extends State<ProfileScreen> {
   late final _eventAttendanceRepo = EventConfirmedAttendanceRepository(
     Supabase.instance.client,
   );
-  late final _venueManagerRepo = VenueManagerRepository(Supabase.instance.client);
+  late final _venueManagerRepo = VenueManagerRepository(
+    Supabase.instance.client,
+  );
 
   late Future<UserProfile> _profileFuture;
   late Future<String?> _avatarUrlFuture;
@@ -113,9 +117,14 @@ class _ProfileScreenState extends State<ProfileScreen> {
 
   // Loaded once, not re-fetched on pull-to-refresh (_load) — the running
   // build's own version/build number can't change at runtime.
-  late final Future<PackageInfo> _packageInfoFuture = PackageInfo.fromPlatform();
+  late final Future<PackageInfo> _packageInfoFuture =
+      PackageInfo.fromPlatform();
 
   final String _uid = Supabase.instance.client.auth.currentUser?.id ?? '';
+
+  // Your about fields (20261101920000), shown under your name as other
+  // members see them. Best effort; empty hides the block.
+  MemberAbout _myAbout = MemberAbout.empty;
 
   @override
   void initState() {
@@ -124,6 +133,12 @@ class _ProfileScreenState extends State<ProfileScreen> {
   }
 
   void _load() {
+    MemberSocialRepository(Supabase.instance.client)
+        .myAbout(_uid)
+        .then((a) {
+          if (mounted) setState(() => _myAbout = a);
+        })
+        .catchError((_) {});
     setState(() {
       // One Passport load feeds both the profile's Journey Stats and the
       // journey card below.
@@ -146,15 +161,17 @@ class _ProfileScreenState extends State<ProfileScreen> {
       // Places = restaurants + hotels + confirmed-attendance events
       // combined (see journey_metrics.dart) — just these same two lists,
       // no Trips query needed anymore now the card no longer shows one.
-      _journeyFuture = Future.wait([
-        passportVenues,
-        _eventAttendanceRepo.loadPassportEventAttendance(_uid),
-      ]).then(
-        (results) => computeJourneyMetrics(
-          passportVenues: results[0] as List<VenueEntry>,
-          confirmedEventAttendance: results[1] as List<EventAttendanceEntry>,
-        ),
-      );
+      _journeyFuture =
+          Future.wait([
+            passportVenues,
+            _eventAttendanceRepo.loadPassportEventAttendance(_uid),
+          ]).then(
+            (results) => computeJourneyMetrics(
+              passportVenues: results[0] as List<VenueEntry>,
+              confirmedEventAttendance:
+                  results[1] as List<EventAttendanceEntry>,
+            ),
+          );
 
       // Genuinely cheap and already-needed data (the Friends screen itself
       // fetches the same two lists) — not a new aggregate query invented
@@ -378,6 +395,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                       onEditAvatar: () => _openChangeAvatar(user),
                     ),
                   ),
+                  MemberAboutBlock(about: _myAbout, centered: false),
 
                   if (user.username == null) ...[
                     const SizedBox(height: CsSpacing.lg),
@@ -465,8 +483,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
                         // profile reload.
                         if (mounted) {
                           setState(() {
-                            _unreadNotificationCountFuture =
-                                _notificationsRepo.getUnreadCount();
+                            _unreadNotificationCountFuture = _notificationsRepo
+                                .getUnreadCount();
                           });
                         }
                       },
@@ -535,8 +553,9 @@ class _ProfileScreenState extends State<ProfileScreen> {
                             onTap: () => Navigator.push(
                               context,
                               MaterialPageRoute(
-                                builder: (_) =>
-                                    MemberInsightsScreen(repository: _reviewRepo),
+                                builder: (_) => MemberInsightsScreen(
+                                  repository: _reviewRepo,
+                                ),
                               ),
                             ),
                           ),
@@ -601,8 +620,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     icon: Icons.privacy_tip_outlined,
                     label: 'Privacy policy',
                     trailingIcon: Icons.open_in_new_rounded,
-                    onTap: () =>
-                        _openExternal('https://mantelier.app/privacy'),
+                    onTap: () => _openExternal('https://mantelier.app/privacy'),
                   ),
                   _SettingsRow(
                     icon: Icons.gavel_rounded,
@@ -983,8 +1001,17 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
   // The member's own Instagram (20261101900000): every member who may see
   // this profile sees it. Loaded here; written only when it changed.
   final _instagramCtrl = TextEditingController();
+  // About you (20261101920000): every member who may see the profile.
+  final _occupationCtrl = TextEditingController();
+  final _bioCtrl = TextEditingController();
+  Set<String> _hereFor = {};
+  Set<String> _interests = {};
+  MemberAbout _initialAbout = MemberAbout.empty;
+  late final _socialRepo = MemberSocialRepository(Supabase.instance.client);
   String? _initialInstagram;
-  late final _instagramRepo = MemberInstagramRepository(Supabase.instance.client);
+  late final _instagramRepo = MemberInstagramRepository(
+    Supabase.instance.client,
+  );
   // Internal-only field (see UserProfile.homeCountryCode's own doc comment)
   // — never shown to other users, so this sheet is the only place it's
   // ever read back after being set.
@@ -1006,11 +1033,29 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
   void initState() {
     super.initState();
     _loadPrivate();
-    _instagramRepo.mine(widget.userId).then((h) {
-      if (!mounted) return;
-      _initialInstagram = h;
-      if (_instagramCtrl.text.isEmpty && h != null) _instagramCtrl.text = h;
-    }).catchError((_) {});
+    _instagramRepo
+        .mine(widget.userId)
+        .then((h) {
+          if (!mounted) return;
+          _initialInstagram = h;
+          if (_instagramCtrl.text.isEmpty && h != null) _instagramCtrl.text = h;
+        })
+        .catchError((_) {});
+    _socialRepo
+        .myAbout(widget.userId)
+        .then((a) {
+          if (!mounted) return;
+          setState(() {
+            _initialAbout = a;
+            if (_occupationCtrl.text.isEmpty) {
+              _occupationCtrl.text = a.occupation ?? '';
+            }
+            if (_bioCtrl.text.isEmpty) _bioCtrl.text = a.bio ?? '';
+            _hereFor = {...a.hereFor};
+            _interests = {...a.interests};
+          });
+        })
+        .catchError((_) {});
     final code = widget.initialHomeCountryCode;
     if (code == null) {
       _countryResolved = true;
@@ -1030,6 +1075,8 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
     _nameCtrl.dispose();
     _usernameCtrl.dispose();
     _instagramCtrl.dispose();
+    _occupationCtrl.dispose();
+    _bioCtrl.dispose();
     super.dispose();
   }
 
@@ -1092,7 +1139,8 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
   }
 
   void _clearBirthDate() => setState(
-    () => _private = ProfilePrivate(birthdayGreeting: _private.birthdayGreeting),
+    () =>
+        _private = ProfilePrivate(birthdayGreeting: _private.birthdayGreeting),
   );
 
   Future<void> _save() async {
@@ -1108,8 +1156,9 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
       return;
     }
     final instagramText = _instagramCtrl.text.trim();
-    final instagram =
-        instagramText.isEmpty ? null : normalizeMemberInstagram(instagramText);
+    final instagram = instagramText.isEmpty
+        ? null
+        : normalizeMemberInstagram(instagramText);
     if (instagramText.isNotEmpty && instagram == null) {
       setState(() => _error = "That doesn't look like an Instagram handle");
       return;
@@ -1131,6 +1180,26 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
       // own doc comment).
       if (instagram != _initialInstagram) {
         await _instagramRepo.setMine(widget.userId, instagram);
+      }
+      final about = MemberAbout(
+        bio: _bioCtrl.text.trim().isEmpty ? null : _bioCtrl.text.trim(),
+        occupation: _occupationCtrl.text.trim().isEmpty
+            ? null
+            : _occupationCtrl.text.trim(),
+        hereFor: [
+          for (final k in memberHereForLabels.keys)
+            if (_hereFor.contains(k)) k,
+        ],
+        interests: [
+          for (final k in memberInterestLabels.keys)
+            if (_interests.contains(k)) k,
+        ],
+      );
+      if (about.bio != _initialAbout.bio ||
+          about.occupation != _initialAbout.occupation ||
+          about.hereFor.join(',') != _initialAbout.hereFor.join(',') ||
+          about.interests.join(',') != _initialAbout.interests.join(',')) {
+        await _socialRepo.setMyAbout(widget.userId, about);
       }
       if (_country?.code != widget.initialHomeCountryCode) {
         await widget.profileRepo.updateHomeCountryCode(
@@ -1183,127 +1252,180 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
           // phone's sheet.
           child: SingleChildScrollView(
             child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Center(
-                child: Container(
-                  width: 36,
-                  height: 4,
-                  decoration: BoxDecoration(
-                    color: AppColors.textOnDark.withValues(alpha: 0.3),
-                    borderRadius: BorderRadius.circular(2),
-                  ),
-                ),
-              ),
-              const SizedBox(height: CsSpacing.xl),
-              Text(
-                'EDIT PROFILE',
-                style: CsTypography.eyebrow.copyWith(
-                  color: AppColors.secondaryOnDark,
-                ),
-              ),
-              const SizedBox(height: CsSpacing.lg),
-              Center(
-                child: Semantics(
-                  button: true,
-                  label: 'Change profile photo',
-                  child: GestureDetector(
-                    onTap: _changePhoto,
-                    child: MemberAvatar(
-                      avatarUrl: widget.currentAvatarUrl,
-                      displayName: widget.initialDisplayName,
-                      size: 64,
-                      onEdit: _changePhoto,
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Center(
+                  child: Container(
+                    width: 36,
+                    height: 4,
+                    decoration: BoxDecoration(
+                      color: AppColors.textOnDark.withValues(alpha: 0.3),
+                      borderRadius: BorderRadius.circular(2),
                     ),
                   ),
                 ),
-              ),
-              const SizedBox(height: CsSpacing.lg),
-              CsTextField(label: 'Name', controller: _nameCtrl),
-              const SizedBox(height: CsSpacing.lg),
-              CsTextField(label: 'Username', controller: _usernameCtrl),
-              const SizedBox(height: CsSpacing.lg),
-              CsTextField(
-                label: 'Instagram',
-                controller: _instagramCtrl,
-                hintText: 'your.handle',
-                keyboardType: TextInputType.url,
-              ),
-              const SizedBox(height: 6),
-              Text(
-                'Optional. Members who can see your profile can open it.',
-                style: CsTypography.metadata.copyWith(color: AppColors.taupe),
-              ),
-              const SizedBox(height: CsSpacing.lg),
-              _CountryField(
-                country: _country,
-                resolved: _countryResolved,
-                onTap: _saving ? null : _pickCountry,
-                onClear: _saving ? null : _clearCountry,
-              ),
-              const SizedBox(height: CsSpacing.lg),
-              CsPickerField(
-                label: 'Birthday',
-                value: _private.birthDate == null
-                    ? null
-                    : formatBirthDate(_private.birthDate!),
-                placeholder: 'Not set (optional)',
-                helper:
-                    'Only you see this. We use it to wish you a happy birthday, '
-                    'and in anonymous age statistics.',
-                onTap: _saving ? null : _pickBirthDate,
-                onClear: _saving ? null : _clearBirthDate,
-              ),
-              if (_private.birthDate != null)
-                SwitchListTile(
-                  contentPadding: EdgeInsets.zero,
-                  value: _private.birthdayGreeting,
-                  // The sheet is green itself, so the switch is inverted:
-                  // an ivory track when on, a quiet outline when off.
-                  activeThumbColor: AppColors.deepGreen,
-                  activeTrackColor: AppColors.ivory,
-                  inactiveThumbColor: AppColors.secondaryOnDark,
-                  inactiveTrackColor: Colors.transparent,
-                  trackOutlineColor: const WidgetStatePropertyAll(
-                    AppColors.subtleBorderDark,
+                const SizedBox(height: CsSpacing.xl),
+                Text(
+                  'EDIT PROFILE',
+                  style: CsTypography.eyebrow.copyWith(
+                    color: AppColors.secondaryOnDark,
                   ),
-                  title: Text(
-                    'Birthday greeting',
-                    style: CsTypography.body.copyWith(color: AppColors.textOnDark),
-                  ),
-                  subtitle: Text(
-                    'A note from Mantelier on the day',
-                    style: CsTypography.metadata.copyWith(
-                      color: AppColors.secondaryOnDark,
+                ),
+                const SizedBox(height: CsSpacing.lg),
+                Center(
+                  child: Semantics(
+                    button: true,
+                    label: 'Change profile photo',
+                    child: GestureDetector(
+                      onTap: _changePhoto,
+                      child: MemberAvatar(
+                        avatarUrl: widget.currentAvatarUrl,
+                        displayName: widget.initialDisplayName,
+                        size: 64,
+                        onEdit: _changePhoto,
+                      ),
                     ),
                   ),
+                ),
+                const SizedBox(height: CsSpacing.lg),
+                CsTextField(label: 'Name', controller: _nameCtrl),
+                const SizedBox(height: CsSpacing.lg),
+                CsTextField(label: 'Username', controller: _usernameCtrl),
+                const SizedBox(height: CsSpacing.lg),
+                CsTextField(
+                  label: 'Instagram',
+                  controller: _instagramCtrl,
+                  hintText: 'your.handle',
+                  keyboardType: TextInputType.url,
+                ),
+                const SizedBox(height: 6),
+                Text(
+                  'Optional. Members who can see your profile can open it.',
+                  style: CsTypography.metadata.copyWith(color: AppColors.taupe),
+                ),
+                const SizedBox(height: CsSpacing.xl),
+                Text(
+                  'ABOUT YOU',
+                  style: CsTypography.eyebrow.copyWith(
+                    color: AppColors.secondaryOnDark,
+                  ),
+                ),
+                const SizedBox(height: 6),
+                Text(
+                  'All optional. Members who can see your profile see this.',
+                  style: CsTypography.metadata.copyWith(color: AppColors.taupe),
+                ),
+                const SizedBox(height: CsSpacing.lg),
+                CsTextField(
+                  label: 'Occupation',
+                  controller: _occupationCtrl,
+                  hintText: 'Sommelier, architect, chef…',
+                  textCapitalization: TextCapitalization.sentences,
+                  maxLength: memberOccupationMaxLength,
+                ),
+                const SizedBox(height: CsSpacing.md),
+                CsTextField(
+                  label: 'Bio',
+                  controller: _bioCtrl,
+                  hintText: 'A few words about you and the table.',
+                  textCapitalization: TextCapitalization.sentences,
+                  keyboardType: TextInputType.multiline,
+                  minLines: 2,
+                  maxLines: 4,
+                  maxLength: memberBioMaxLength,
+                ),
+                const SizedBox(height: CsSpacing.md),
+                ProfileKeyChips(
+                  label: "I'm here for",
+                  labels: memberHereForLabels,
+                  selected: _hereFor,
                   onChanged: _saving
                       ? null
-                      : (v) => setState(
-                          () => _private = ProfilePrivate(
-                            birthDate: _private.birthDate,
-                            birthdayGreeting: v,
-                          ),
-                        ),
+                      : (v) => setState(() => _hereFor = v),
                 ),
-              if (_error != null) ...[
-                const SizedBox(height: CsSpacing.base),
-                Text(
-                  _error!,
-                  style: CsTypography.metadata.copyWith(color: AppColors.error),
+                const SizedBox(height: CsSpacing.lg),
+                ProfileKeyChips(
+                  label: 'Interests',
+                  labels: memberInterestLabels,
+                  selected: _interests,
+                  onChanged: _saving
+                      ? null
+                      : (v) => setState(() => _interests = v),
+                ),
+                const SizedBox(height: CsSpacing.lg),
+                _CountryField(
+                  country: _country,
+                  resolved: _countryResolved,
+                  onTap: _saving ? null : _pickCountry,
+                  onClear: _saving ? null : _clearCountry,
+                ),
+                const SizedBox(height: CsSpacing.lg),
+                CsPickerField(
+                  label: 'Birthday',
+                  value: _private.birthDate == null
+                      ? null
+                      : formatBirthDate(_private.birthDate!),
+                  placeholder: 'Not set (optional)',
+                  helper:
+                      'Only you see this. We use it to wish you a happy birthday, '
+                      'and in anonymous age statistics.',
+                  onTap: _saving ? null : _pickBirthDate,
+                  onClear: _saving ? null : _clearBirthDate,
+                ),
+                if (_private.birthDate != null)
+                  SwitchListTile(
+                    contentPadding: EdgeInsets.zero,
+                    value: _private.birthdayGreeting,
+                    // The sheet is green itself, so the switch is inverted:
+                    // an ivory track when on, a quiet outline when off.
+                    activeThumbColor: AppColors.deepGreen,
+                    activeTrackColor: AppColors.ivory,
+                    inactiveThumbColor: AppColors.secondaryOnDark,
+                    inactiveTrackColor: Colors.transparent,
+                    trackOutlineColor: const WidgetStatePropertyAll(
+                      AppColors.subtleBorderDark,
+                    ),
+                    title: Text(
+                      'Birthday greeting',
+                      style: CsTypography.body.copyWith(
+                        color: AppColors.textOnDark,
+                      ),
+                    ),
+                    subtitle: Text(
+                      'A note from Mantelier on the day',
+                      style: CsTypography.metadata.copyWith(
+                        color: AppColors.secondaryOnDark,
+                      ),
+                    ),
+                    onChanged: _saving
+                        ? null
+                        : (v) => setState(
+                            () => _private = ProfilePrivate(
+                              birthDate: _private.birthDate,
+                              birthdayGreeting: v,
+                            ),
+                          ),
+                  ),
+                if (_error != null) ...[
+                  const SizedBox(height: CsSpacing.base),
+                  Text(
+                    _error!,
+                    style: CsTypography.metadata.copyWith(
+                      color: AppColors.error,
+                    ),
+                  ),
+                ],
+                const SizedBox(height: CsSpacing.xl),
+                SizedBox(
+                  width: double.infinity,
+                  child: CsPrimaryButton(
+                    label: 'Save changes',
+                    onTap: _save,
+                    loading: _saving,
+                  ),
                 ),
               ],
-              const SizedBox(height: CsSpacing.xl),
-              SizedBox(
-                width: double.infinity,
-                child: CsPrimaryButton(
-                  label: 'Save changes',
-                  onTap: _save,
-                  loading: _saving,
-                ),
-              ),
-            ],
             ),
           ),
         ),
@@ -1401,4 +1523,88 @@ class _CountryField extends StatelessWidget {
       ],
     );
   }
+}
+
+/// A label and a set of quiet toggles from a fixed list, for the about
+/// fields (20261101920000).
+class ProfileKeyChips extends StatelessWidget {
+  final String label;
+  final Map<String, String> labels;
+  final Set<String> selected;
+  final ValueChanged<Set<String>>? onChanged;
+
+  const ProfileKeyChips({
+    super.key,
+    required this.label,
+    required this.labels,
+    required this.selected,
+    this.onChanged,
+  });
+
+  @override
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.start,
+    children: [
+      Text(
+        label,
+        style: CsTypography.metadata.copyWith(
+          color: AppColors.secondaryOnDark,
+          letterSpacing: 1.2,
+        ),
+      ),
+      const SizedBox(height: CsSpacing.sm),
+      Wrap(
+        spacing: 8,
+        runSpacing: 8,
+        children: [
+          for (final e in labels.entries)
+            _KeyChip(
+              text: e.value,
+              on: selected.contains(e.key),
+              onTap: onChanged == null
+                  ? null
+                  : () {
+                      final next = {...selected};
+                      if (!next.remove(e.key)) next.add(e.key);
+                      onChanged!(next);
+                    },
+            ),
+        ],
+      ),
+    ],
+  );
+}
+
+class _KeyChip extends StatelessWidget {
+  final String text;
+  final bool on;
+  final VoidCallback? onTap;
+  const _KeyChip({required this.text, required this.on, this.onTap});
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+    button: true,
+    selected: on,
+    child: InkWell(
+      onTap: onTap,
+      borderRadius: BorderRadius.circular(20),
+      child: AnimatedContainer(
+        duration: const Duration(milliseconds: 150),
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+        decoration: BoxDecoration(
+          color: on ? AppColors.ivory : Colors.transparent,
+          borderRadius: BorderRadius.circular(20),
+          border: Border.all(
+            color: on ? AppColors.ivory : AppColors.hairlineOnGreen,
+          ),
+        ),
+        child: Text(
+          text,
+          style: CsTypography.metadata.copyWith(
+            color: on ? AppColors.forestGreen : AppColors.textOnDark,
+          ),
+        ),
+      ),
+    ),
+  );
 }

@@ -35,6 +35,10 @@ class NonFriendProfile extends StatelessWidget {
   /// see this profile; nothing when null.
   final String? instagramHandle;
 
+  /// About fields and the friends line, under the name
+  /// (20261101910000, 20261101920000).
+  final Widget? extras;
+
   const NonFriendProfile({
     super.key,
     required this.identity,
@@ -45,6 +49,7 @@ class NonFriendProfile extends StatelessWidget {
     required this.onBlock,
     required this.onReport,
     this.instagramHandle,
+    this.extras,
   });
 
   String get _name => identity.displayName?.trim().isNotEmpty == true
@@ -126,6 +131,7 @@ class NonFriendProfile extends StatelessWidget {
                     const SizedBox(height: 6),
                     MemberInstagramLink(handle: instagramHandle!),
                   ],
+                  ?extras,
                   const SizedBox(height: CsSpacing.xl),
                   Container(
                     width: 32,

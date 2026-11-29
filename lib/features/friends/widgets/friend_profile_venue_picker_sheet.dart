@@ -38,7 +38,10 @@ class _VenuePickerSheet extends StatefulWidget {
   final List<PassportVenue> sharedWishlist;
   final List<PassportVenue> myWishlist;
 
-  const _VenuePickerSheet({required this.sharedWishlist, required this.myWishlist});
+  const _VenuePickerSheet({
+    required this.sharedWishlist,
+    required this.myWishlist,
+  });
 
   @override
   State<_VenuePickerSheet> createState() => _VenuePickerSheetState();
@@ -91,7 +94,11 @@ class _VenuePickerSheetState extends State<_VenuePickerSheet> {
   Widget build(BuildContext context) {
     final showingSearch = _query.length >= 2;
     final myOnly = widget.myWishlist
-        .where((v) => !widget.sharedWishlist.any((s) => wishlistVenueKey(s) == wishlistVenueKey(v)))
+        .where(
+          (v) => !widget.sharedWishlist.any(
+            (s) => wishlistVenueKey(s) == wishlistVenueKey(v),
+          ),
+        )
         .toList();
 
     return DraggableScrollableSheet(
@@ -123,11 +130,19 @@ class _VenuePickerSheetState extends State<_VenuePickerSheet> {
             child: TextField(
               controller: _searchCtrl,
               onChanged: _onQueryChanged,
-              style: CsTypography.editorialBody.copyWith(color: AppColors.textPrimary),
+              style: CsTypography.editorialBody.copyWith(
+                color: AppColors.textPrimary,
+              ),
               decoration: InputDecoration(
                 hintText: 'Search restaurants, hotels…',
-                hintStyle: CsTypography.editorialBody.copyWith(color: AppColors.taupe),
-                prefixIcon: const Icon(Icons.search, color: AppColors.taupe, size: 20),
+                hintStyle: CsTypography.editorialBody.copyWith(
+                  color: AppColors.taupe,
+                ),
+                prefixIcon: const Icon(
+                  Icons.search,
+                  color: AppColors.taupe,
+                  size: 20,
+                ),
                 filled: true,
                 fillColor: AppColors.card,
                 border: OutlineInputBorder(
@@ -159,10 +174,14 @@ class _VenuePickerSheetState extends State<_VenuePickerSheet> {
                         )
                       else if (_results.isEmpty)
                         Padding(
-                          padding: const EdgeInsets.symmetric(vertical: CsSpacing.lg),
+                          padding: const EdgeInsets.symmetric(
+                            vertical: CsSpacing.lg,
+                          ),
                           child: Text(
                             'No results for "$_query".',
-                            style: CsTypography.editorialLead().copyWith(color: AppColors.taupe),
+                            style: CsTypography.editorialLead().copyWith(
+                              color: AppColors.taupe,
+                            ),
                           ),
                         )
                       else
@@ -171,7 +190,8 @@ class _VenuePickerSheetState extends State<_VenuePickerSheet> {
                   : [
                       if (widget.sharedWishlist.isNotEmpty) ...[
                         _SectionLabel('ON BOTH YOUR WISHLISTS'),
-                        for (final v in widget.sharedWishlist) _PickerRow(venue: v),
+                        for (final v in widget.sharedWishlist)
+                          _PickerRow(venue: v),
                       ],
                       if (myOnly.isNotEmpty) ...[
                         _SectionLabel('YOUR WISHLIST'),
@@ -179,10 +199,14 @@ class _VenuePickerSheetState extends State<_VenuePickerSheet> {
                       ],
                       if (widget.sharedWishlist.isEmpty && myOnly.isEmpty)
                         Padding(
-                          padding: const EdgeInsets.symmetric(vertical: CsSpacing.lg),
+                          padding: const EdgeInsets.symmetric(
+                            vertical: CsSpacing.lg,
+                          ),
                           child: Text(
                             'Search for a place above.',
-                            style: CsTypography.editorialLead().copyWith(color: AppColors.taupe),
+                            style: CsTypography.editorialLead().copyWith(
+                              color: AppColors.taupe,
+                            ),
                           ),
                         ),
                     ],
@@ -223,7 +247,9 @@ class _PickerRow extends StatelessWidget {
       ),
       HotelVenue(:final hotel) => (
         hotel.cityName,
-        hotel.hasMichelinKeys ? CsEditorialKeyRow(count: hotel.michelinKeys!, size: 12) : null,
+        hotel.hasMichelinKeys
+            ? CsEditorialKeyRow(count: hotel.michelinKeys!, size: 12)
+            : null,
       ),
     };
 
@@ -235,7 +261,12 @@ class _PickerRow extends StatelessWidget {
           padding: const EdgeInsets.symmetric(vertical: CsSpacing.sm),
           child: Row(
             children: [
-              PhotoOrTile(photoUrl: null, venueName: venue.name, width: 48, height: 48),
+              PhotoOrTile(
+                photoUrl: null,
+                venueName: venue.name,
+                width: 48,
+                height: 48,
+              ),
               const SizedBox(width: CsSpacing.md),
               Expanded(
                 child: Column(
@@ -245,9 +276,9 @@ class _PickerRow extends StatelessWidget {
                       venue.name,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
-                      style: CsTypography.editorialTitle(size: 15.5).copyWith(
-                        color: AppColors.textPrimary,
-                      ),
+                      style: CsTypography.editorialTitle(
+                        size: 15.5,
+                      ).copyWith(color: AppColors.textPrimary),
                     ),
                     const SizedBox(height: 2),
                     Row(

@@ -2,6 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../data/repositories/member_instagram_repository.dart';
+import '../../data/repositories/member_social_repository.dart';
+import 'member_friends_screen.dart';
+import 'widgets/member_profile_extras.dart';
 import '../../core/analytics/analytics_properties.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/theme/cs_spacing.dart';
@@ -179,6 +182,12 @@ class _FriendProfileScreenState extends State<FriendProfileScreen>
   // The friend's Instagram (20261101900000), loaded on its own so the
   // profile never waits for it.
   String? _instagram;
+  // About fields, the member's friends (for their friends only) and the
+  // friends in common (20261101910000, 20261101920000), each loaded on
+  // its own so the profile never waits for them.
+  MemberAbout _about = MemberAbout.empty;
+  List<ProfileIdentity> _theirFriends = const [];
+  List<ProfileIdentity> _inCommon = const [];
   // Constructed eagerly in initState, NOT as a `late final` field
   // initializer: `late final x = TabController(...)` only actually runs
   // the initializer the first time `x` is read, and this widget's own
@@ -210,7 +219,61 @@ class _FriendProfileScreenState extends State<FriendProfileScreen>
     super.dispose();
   }
 
+  void _loadSocial() {
+    final social = MemberSocialRepository(Supabase.instance.client);
+    social
+        .about(widget.userId)
+        .then((a) {
+          if (mounted) setState(() => _about = a);
+        })
+        .catchError((_) {});
+    social
+        .memberFriends(widget.userId)
+        .then((l) {
+          if (mounted) setState(() => _theirFriends = l);
+        })
+        .catchError((_) {});
+    social
+        .mutualFriends(widget.userId)
+        .then((l) {
+          if (mounted) setState(() => _inCommon = l);
+        })
+        .catchError((_) {});
+  }
+
+  void _openFriends(String firstName, MemberFriendsMode mode) => Navigator.push(
+    context,
+    MaterialPageRoute(
+      builder: (_) => MemberFriendsScreen(
+        userId: widget.userId,
+        ownerName: firstName,
+        mode: mode,
+      ),
+    ),
+  );
+
+  /// About block plus the friends line. [isFriend] decides whether the
+  /// full list may be opened; the server enforces the same.
+  Widget _extras(String name, {required bool isFriend}) {
+    final first = name.split(' ').first;
+    // The viewer is one of a friend's friends but left out of the list.
+    final count = isFriend ? _theirFriends.length + 1 : null;
+    return Column(
+      mainAxisSize: MainAxisSize.min,
+      children: [
+        MemberCircleLine(
+          friendCount: count,
+          inCommonNames: [for (final p in _inCommon) p.label],
+          onOpenFriends: () => _openFriends(first, MemberFriendsMode.all),
+          onOpenInCommon: () => _openFriends(first, MemberFriendsMode.inCommon),
+        ),
+        MemberAboutBlock(about: _about),
+      ],
+    );
+  }
+
   void _load() {
+    _loadSocial();
     MemberInstagramRepository(Supabase.instance.client)
         .forUser(widget.userId)
         .then((h) {
@@ -569,6 +632,7 @@ class _FriendProfileScreenState extends State<FriendProfileScreen>
                 onBlock: () => _blockUser(_labelFor(identity)),
                 onReport: _reportProfile,
                 instagramHandle: _instagram,
+                extras: _extras(_labelFor(identity), isFriend: false),
               );
             }
             return FutureBuilder<FriendProfileLayoutData>(
@@ -599,6 +663,7 @@ class _FriendProfileScreenState extends State<FriendProfileScreen>
                         onBlock: () => _blockUser(data.friendName),
                         onReport: _reportProfile,
                         instagramHandle: _instagram,
+                        extras: _extras(data.friendName, isFriend: true),
                       ),
                     ),
                     SliverPersistentHeader(

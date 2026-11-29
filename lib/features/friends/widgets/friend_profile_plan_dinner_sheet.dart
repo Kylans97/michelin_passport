@@ -79,7 +79,8 @@ class FriendProfilePlanDinnerSheet extends StatefulWidget {
       _FriendProfilePlanDinnerSheetState();
 }
 
-class _FriendProfilePlanDinnerSheetState extends State<FriendProfilePlanDinnerSheet> {
+class _FriendProfilePlanDinnerSheetState
+    extends State<FriendProfilePlanDinnerSheet> {
   late final VenueInviteRepository _repo =
       widget.repo ?? VenueInviteRepository(Supabase.instance.client);
   late final AnalyticsService _analytics =
@@ -95,7 +96,9 @@ class _FriendProfilePlanDinnerSheetState extends State<FriendProfilePlanDinnerSh
     super.initState();
     _venue = widget.initialVenue;
     if (_venue == null) {
-      WidgetsBinding.instance.addPostFrameCallback((_) => _changePlace(autoCloseIfCancelled: true));
+      WidgetsBinding.instance.addPostFrameCallback(
+        (_) => _changePlace(autoCloseIfCancelled: true),
+      );
     }
   }
 
@@ -172,7 +175,9 @@ class _FriendProfilePlanDinnerSheetState extends State<FriendProfilePlanDinnerSh
     return SafeArea(
       top: false,
       child: Padding(
-        padding: EdgeInsets.only(bottom: MediaQuery.of(context).viewInsets.bottom),
+        padding: EdgeInsets.only(
+          bottom: MediaQuery.of(context).viewInsets.bottom,
+        ),
         child: DraggableScrollableSheet(
           initialChildSize: 0.7,
           minChildSize: 0.4,
@@ -240,20 +245,25 @@ class _FriendProfilePlanDinnerSheetState extends State<FriendProfilePlanDinnerSh
                         children: [
                           Center(
                             child: _InvitationPreview(
-                              viewerLabel: widget.data.myIdentity?.label ?? 'You',
+                              viewerLabel:
+                                  widget.data.myIdentity?.label ?? 'You',
                               friendName: widget.data.friendName,
                               venue: venue,
                               onChangePlace: () => _changePlace(),
                             ),
                           ),
                           const SizedBox(height: CsSpacing.xl),
-                          Container(height: 1, color: AppColors.hairlineOnPaper),
+                          Container(
+                            height: 1,
+                            color: AppColors.hairlineOnPaper,
+                          ),
                           TextField(
                             controller: _noteCtrl,
                             maxLines: 3,
-                            style: CsTypography.editorialTitle(size: 14.5, italic: true).copyWith(
-                              color: AppColors.textPrimary,
-                            ),
+                            style: CsTypography.editorialTitle(
+                              size: 14.5,
+                              italic: true,
+                            ).copyWith(color: AppColors.textPrimary),
                             decoration: InputDecoration(
                               hintText: 'Add a note… (optional)',
                               hintStyle: CsTypography.editorialTitle(
@@ -266,13 +276,18 @@ class _FriendProfilePlanDinnerSheetState extends State<FriendProfilePlanDinnerSh
                               ),
                             ),
                           ),
-                          Container(height: 1, color: AppColors.hairlineOnPaper),
+                          Container(
+                            height: 1,
+                            color: AppColors.hairlineOnPaper,
+                          ),
                           if (_error != null) ...[
                             const SizedBox(height: CsSpacing.md),
                             Text(
                               _error!,
                               textAlign: TextAlign.center,
-                              style: CsTypography.body.copyWith(color: AppColors.error),
+                              style: CsTypography.body.copyWith(
+                                color: AppColors.error,
+                              ),
                             ),
                           ],
                           const SizedBox(height: CsSpacing.xl),
@@ -283,8 +298,8 @@ class _FriendProfilePlanDinnerSheetState extends State<FriendProfilePlanDinnerSh
                               style: ElevatedButton.styleFrom(
                                 backgroundColor: AppColors.forestGreen,
                                 foregroundColor: AppColors.textOnDark,
-                                disabledBackgroundColor:
-                                    AppColors.forestGreen.withValues(alpha: 0.4),
+                                disabledBackgroundColor: AppColors.forestGreen
+                                    .withValues(alpha: 0.4),
                                 shape: const StadiumBorder(),
                                 textStyle: CsTypography.editorialBody.copyWith(
                                   fontWeight: FontWeight.w600,
@@ -347,7 +362,9 @@ class _InvitationPreview extends StatelessWidget {
           Text(
             '$viewerLabel wants to go with $friendName to',
             textAlign: TextAlign.center,
-            style: CsTypography.editorialLead().copyWith(color: AppColors.taupe),
+            style: CsTypography.editorialLead().copyWith(
+              color: AppColors.taupe,
+            ),
           ),
           const SizedBox(height: 12),
           Text(
@@ -355,9 +372,9 @@ class _InvitationPreview extends StatelessWidget {
             textAlign: TextAlign.center,
             maxLines: 2,
             overflow: TextOverflow.ellipsis,
-            style: CsTypography.editorialTitle(size: 34.5).copyWith(
-              color: AppColors.forestGreen,
-            ),
+            style: CsTypography.editorialTitle(
+              size: 34.5,
+            ).copyWith(color: AppColors.forestGreen),
           ),
           const SizedBox(height: 6),
           Row(
@@ -367,19 +384,27 @@ class _InvitationPreview extends StatelessWidget {
                 child: CsCountryLabel(
                   cityName: cityName,
                   countryCode: venue.countryCode,
-                  style: CsTypography.editorialBody.copyWith(color: AppColors.taupe),
+                  style: CsTypography.editorialBody.copyWith(
+                    color: AppColors.taupe,
+                  ),
                 ),
               ),
               if (awardText != null) ...[
                 const SizedBox(width: 6),
                 Text(
                   '· $awardText',
-                  style: CsTypography.editorialBody.copyWith(color: AppColors.terracotta),
+                  style: CsTypography.editorialBody.copyWith(
+                    color: AppColors.terracotta,
+                  ),
                 ),
               ],
-              if (venue is HotelVenue && (venue as HotelVenue).hotel.hasMichelinKeys) ...[
+              if (venue is HotelVenue &&
+                  (venue as HotelVenue).hotel.hasMichelinKeys) ...[
                 const SizedBox(width: 6),
-                CsEditorialKeyRow(count: (venue as HotelVenue).hotel.michelinKeys!, size: 12),
+                CsEditorialKeyRow(
+                  count: (venue as HotelVenue).hotel.michelinKeys!,
+                  size: 12,
+                ),
               ],
             ],
           ),
@@ -390,7 +415,9 @@ class _InvitationPreview extends StatelessWidget {
             onTap: onChangePlace,
             child: Text(
               'Change place',
-              style: CsTypography.editorialLabel().copyWith(color: AppColors.forestGreen),
+              style: CsTypography.editorialLabel().copyWith(
+                color: AppColors.forestGreen,
+              ),
             ),
           ),
         ],

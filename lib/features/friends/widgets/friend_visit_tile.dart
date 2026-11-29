@@ -151,7 +151,8 @@ class FriendVisitTile extends StatelessWidget {
                                           child: SizedBox(width: CsSpacing.xs),
                                         ),
                                         WidgetSpan(
-                                          alignment: PlaceholderAlignment.middle,
+                                          alignment:
+                                              PlaceholderAlignment.middle,
                                           child: recognition,
                                         ),
                                       ],
