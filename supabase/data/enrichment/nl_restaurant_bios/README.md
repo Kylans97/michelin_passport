@@ -4,7 +4,7 @@ Product owner, 2026-11-29: "starting with the Netherlands, can we write a
 short bio on all the restaurants using text from their own website? When
 restaurants claim their page they can change it."
 
-**Status: prepared for review. Nothing is applied to production.**
+**Status: applied to production 2026-11-29** (product owner: "you have the go for the bio's"). Migration `20261102110000`, then `nl_restaurant_bios_load.sql` (124) and `selection_restaurant_bios_load.sql` (12): 136 starting values. See `docs/Plannnig/CHANGELOG.md`.
 
 ## Files
 
