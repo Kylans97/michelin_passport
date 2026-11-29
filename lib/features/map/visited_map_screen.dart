@@ -178,7 +178,14 @@ class _VisitedMapScreenState extends State<VisitedMapScreen> {
           longitude: region.longitude,
           radiusKm: region.radiusKm,
           outline: region.outline,
-          marked: !widget._isFriend && _myWines.countIn(region.id) > 0,
+          // Your own wines are marked on My wines only; Wine regions shows
+          // every region alike (product owner, 2026-11-29: "bij wine
+          // regions nu niet meer de regio's waar je wijn hebt gedronken
+          // ... aangezien dit nu in my wines zit").
+          marked:
+              _layer == GlobeLayer.myWines &&
+              !widget._isFriend &&
+              _myWines.countIn(region.id) > 0,
           villages: _layer == GlobeLayer.myWines
               ? [
                   for (final v in _myWines.regions[region.id] ?? const [])
