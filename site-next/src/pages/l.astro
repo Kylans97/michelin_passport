@@ -1,0 +1,213 @@
+---
+// A member's list: mantelier.app/l/<token>, rewritten to this one static
+// page by public/_redirects. With the app installed the link opens the
+// app instead (apple-app-site-association lists /l/*), so this page is
+// for someone who doesn't have it.
+//
+// It reads get_public_member_list (20261102100000) with the public anon
+// key: only a list its maker set to "anyone with the link", and of the
+// maker only the first name, never a photo, username or way to the
+// profile (product owner, 2026-11-29). The list's notes are shown, since
+// the maker wrote them for whoever gets the link. A restaurant links to
+// its page on this site when this build has one; a hotel has no page yet.
+// Following and saving a copy happen in the app only.
+import Base from '../layouts/Base.astro';
+import Mark from '../components/Mark.astro';
+import { APP_STORE_LINK } from '../config';
+import '../styles/account.css';
+---
+<Base title="A list on Mantelier" description="A list of favourite restaurants and hotels, shared by a Mantelier member." noindex>
+  <section class="list-page">
+    <div class="wrap list-wrap" aria-live="polite">
+      <div class="loading" data-loading>
+        <Mark size={44} color="var(--green)" />
+        <p class="help">Opening the list</p>
+      </div>
+
+      <article class="open" data-open hidden>
+        <header class="head">
+          <p class="kicker" data-maker></p>
+          <h1 class="title" data-title></h1>
+          <p class="desc" data-desc hidden></p>
+          <p class="count" data-count></p>
+        </header>
+        <ol class="entries" data-entries></ol>
+        <aside class="cta">
+          <p class="cta-title">Keep this list</p>
+          <p class="help">In the Mantelier app you can follow it, save a copy of your own and make lists of your favourites.</p>
+          {APP_STORE_LINK && <a class="button" href={APP_STORE_LINK}>Get Mantelier on the App Store</a>}
+          <p class="help small">Already have the app? Tap the link in your message again and it opens there.</p>
+        </aside>
+      </article>
+
+      <div class="closed" data-closed hidden>
+        <Mark size={44} color="var(--green)" />
+        <h1 class="title" data-closed-title></h1>
+        <p class="help" data-closed-sub></p>
+        {APP_STORE_LINK && <a class="button" href={APP_STORE_LINK}>Get Mantelier on the App Store</a>}
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style is:global>
+  /* Global, under .list-page: the entries are built by the script
+     below, so Astro's scoped styles would not reach them. */
+  .list-page { background: var(--ivory); padding: 64px 0 120px; }
+  .list-page .list-wrap { max-width: 680px; }
+  .list-page .loading, .list-page .closed { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 18px; padding: 48px 0; }
+  .list-page .head { display: flex; flex-direction: column; gap: 10px; margin-bottom: 32px; }
+  .list-page .kicker { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: var(--ink-soft); margin: 0; }
+  .list-page .title { font-family: var(--display); font-weight: 400; font-size: clamp(32px, 6vw, 48px); line-height: 1.1; margin: 0; text-wrap: balance; color: var(--green); }
+  .list-page .desc { font-size: 18px; line-height: 1.55; color: var(--green); margin: 0; max-width: 56ch; white-space: pre-line; }
+  .list-page .count { font-size: 14px; color: var(--ink-soft); margin: 0; }
+  .list-page .entries { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+  .list-page .entry { background: var(--card); border: 1px solid var(--rule); border-radius: 18px; padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+  .list-page .entry-row { display: flex; gap: 16px; align-items: center; }
+  .list-page .thumb { width: 72px; height: 72px; flex: none; border-radius: 12px; overflow: hidden; background: linear-gradient(160deg, #6E5A3C, #1A211C); }
+  .list-page .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .list-page .entry-text { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+  .list-page .entry-name { font-family: var(--display); font-size: 22px; line-height: 1.2; margin: 0; color: var(--green); overflow-wrap: anywhere; }
+  .list-page .entry-name a { color: inherit; text-decoration: none; border-bottom: 1px solid var(--rule); }
+  .list-page .entry-name a:hover { border-bottom-color: var(--green); }
+  .list-page .gold { color: var(--gold); letter-spacing: 0.12em; font-size: 13px; margin: 0; }
+  .list-page .entry-meta { font-size: 14px; color: var(--ink-soft); margin: 0; }
+  .list-page .note { font-family: var(--display); font-style: italic; font-size: 17px; line-height: 1.5; color: var(--green); margin: 0; padding-left: 14px; border-left: 2px solid var(--rule); white-space: pre-line; }
+  .list-page .cta { margin-top: 40px; background: var(--card); border: 1px solid var(--rule); border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
+  .list-page .cta-title { font-family: var(--display); font-size: 26px; margin: 0; color: var(--green); }
+  .list-page .help { font-size: 16px; color: var(--ink-soft); margin: 0; max-width: 46ch; }
+  .list-page .help.small { font-size: 14px; }
+  @media (max-width: 480px) { .list-page { padding-top: 36px; } .list-page .thumb { width: 60px; height: 60px; } .list-page .entry-name { font-size: 20px; } .list-page .cta { padding: 22px; } }
+</style>
+
+<script>
+  import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../lib/supabase';
+  import { catalogue, el } from '../lib/account/catalogue';
+
+  interface Entry {
+    entity_type: 'restaurant' | 'hotel';
+    entity_id: string;
+    note: string | null;
+    name: string;
+    city: string | null;
+    country: string | null;
+    michelin_stars: number | null;
+    michelin_keys: number | null;
+    card_photo_url: string | null;
+    card_focus_x: number | null;
+    card_focus_y: number | null;
+  }
+  interface PublicList {
+    state: 'open' | 'unavailable';
+    title?: string;
+    description?: string | null;
+    maker_first_name?: string | null;
+    items?: Entry[];
+  }
+
+  const $ = (s: string) => document.querySelector(s) as HTMLElement;
+
+  function closed(title: string, sub: string) {
+    $('[data-loading]').hidden = true;
+    $('[data-closed-title]').textContent = title;
+    $('[data-closed-sub]').textContent = sub;
+    $('[data-closed]').hidden = false;
+  }
+
+  function award(e: Entry): string | null {
+    const stars = e.michelin_stars ?? 0;
+    const keys = e.michelin_keys ?? 0;
+    if (stars > 0) return '★'.repeat(stars);
+    if (keys > 0) return `${keys} MICHELIN Key${keys > 1 ? 's' : ''}`;
+    return null;
+  }
+
+  async function render(list: PublicList) {
+    const items = list.items ?? [];
+    const first = list.maker_first_name?.trim();
+    document.title = `${list.title} | Mantelier`;
+    $('[data-maker]').textContent = first ? `A list by ${first}` : 'A list from a Mantelier member';
+    $('[data-title]').textContent = list.title ?? '';
+    if (list.description) {
+      $('[data-desc]').textContent = list.description;
+      $('[data-desc]').hidden = false;
+    }
+    $('[data-count]').textContent = items.length === 1 ? '1 place' : `${items.length} places`;
+
+    // Restaurant pages this build made; without them the names stay text.
+    let slugs: Record<string, string> = {};
+    try {
+      const known = await catalogue(items.filter((e) => e.entity_type === 'restaurant').map((e) => e.entity_id));
+      slugs = Object.fromEntries(Object.entries(known.r).map(([id, row]) => [id, row[0]]));
+    } catch (_) { /* names without links */ }
+
+    const ol = $('[data-entries]');
+    for (const e of items) {
+      const li = el('li', 'entry');
+      const row = el('div', 'entry-row');
+      const thumb = el('div', 'thumb');
+      thumb.setAttribute('aria-hidden', 'true');
+      if (e.card_photo_url) {
+        const img = el('img');
+        img.src = e.card_photo_url;
+        img.alt = '';
+        img.loading = 'lazy';
+        img.style.objectPosition = `${(e.card_focus_x ?? 0.5) * 100}% ${(e.card_focus_y ?? 0.5) * 100}%`;
+        thumb.append(img);
+      }
+      const text = el('div', 'entry-text');
+      const name = el('h2', 'entry-name');
+      const slug = e.entity_type === 'restaurant' ? slugs[e.entity_id] : undefined;
+      if (slug) {
+        const a = el('a', undefined, e.name);
+        a.href = `/restaurants/${slug}`;
+        name.append(a);
+      } else {
+        name.textContent = e.name;
+      }
+      text.append(name);
+      const a = award(e);
+      if (a) {
+        const p = el('p', 'gold', a);
+        if (e.michelin_stars) p.setAttribute('aria-label', `${e.michelin_stars} MICHELIN star${e.michelin_stars > 1 ? 's' : ''}`);
+        text.append(p);
+      }
+      const where = [e.city, e.country].filter(Boolean).join(', ');
+      if (where) text.append(el('p', 'entry-meta', where));
+      row.append(thumb, text);
+      li.append(row);
+      if (e.note) li.append(el('p', 'note', e.note));
+      ol.append(li);
+    }
+    $('[data-loading]').hidden = true;
+    $('[data-open]').hidden = false;
+  }
+
+  async function load() {
+    const token = location.pathname.split('/').filter(Boolean)[1] || '';
+    if (!/^[A-Za-z0-9_-]{22}$/.test(token)) {
+      closed('This list is not available', 'Ask whoever sent it for a new link.');
+      return;
+    }
+    let list: PublicList;
+    try {
+      const res = await fetch(`${SUPABASE_URL}/rest/v1/rpc/get_public_member_list`, {
+        method: 'POST',
+        headers: { apikey: SUPABASE_ANON_KEY, Authorization: `Bearer ${SUPABASE_ANON_KEY}`, 'Content-Type': 'application/json' },
+        body: JSON.stringify({ p_token: token }),
+      });
+      if (!res.ok) throw new Error(String(res.status));
+      list = await res.json();
+    } catch (_) {
+      closed('This list could not be opened', 'Check your connection and reload the page.');
+      return;
+    }
+    if (!list || list.state !== 'open') {
+      closed('This list is not available', 'Its maker may have made it private or made a new link. Ask them to send it again.');
+      return;
+    }
+    await render(list);
+  }
+
+  load();
+</script>

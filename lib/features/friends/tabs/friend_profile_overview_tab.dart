@@ -12,6 +12,7 @@ import '../friends_together_data.dart';
 import '../widgets/friend_event_row.dart';
 import '../widgets/friend_profile_verdict_row.dart';
 import '../widgets/friend_profile_widgets.dart';
+import '../../lists/widgets/friend_lists_section.dart';
 
 const _comingUpPreviewCount = 3;
 
@@ -81,6 +82,10 @@ class FriendProfileOverviewTab extends StatelessWidget {
               ),
             ),
           ),
+        ),
+        FriendListsSection(
+          ownerId: data.identity.id,
+          friendName: data.friendName,
         ),
         const SizedBox(height: CsSpacing.xl),
         Row(

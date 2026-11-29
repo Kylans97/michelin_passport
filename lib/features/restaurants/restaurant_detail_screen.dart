@@ -62,6 +62,7 @@ import 'widgets/restaurant_visits_card.dart';
 import '../notifications/push_service.dart';
 import '../friends/widgets/venue_friends_been_row.dart';
 import '../wishlist/planned_month_flow.dart';
+import '../lists/add_to_member_list_sheet.dart';
 
 const _signInMessage = 'Sign in to save visits and wishlist restaurants.';
 
@@ -963,6 +964,23 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                           )
                         : null,
                     onCall: telUri == null ? null : () => _openCall(telUri),
+                  ),
+
+                  // Member lists (20261102100000). In a manager's preview
+                  // it stays visible but does nothing, like the heart.
+                  Align(
+                    alignment: Alignment.centerLeft,
+                    child: SubtleTextAction(
+                      label: 'Add to a list',
+                      onTap: widget.isPreview
+                          ? () {}
+                          : () => showAddToMemberListSheet(
+                              context,
+                              entityType: 'restaurant',
+                              entityId: widget.restaurant.id,
+                              venueName: widget.restaurant.name,
+                            ),
+                    ),
                   ),
 
                   const SectionDivider(),
