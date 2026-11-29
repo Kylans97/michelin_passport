@@ -126,6 +126,13 @@ class Visit {
   final bool verified;
   final String? verificationMethod;
 
+  /// Whether this visit earns a Passport stamp (20261101930000,
+  /// `earns_stamp(visits)`): every hotel stay, and a restaurant visit with
+  /// a MICHELIN star or a World's 50 Best listing at the time. True when
+  /// the server didn't say (an older server, or a select without it), so
+  /// nothing is ever hidden by a missing column.
+  final bool earnsStamp;
+
   const Visit({
     required this.id,
     required this.userId,
@@ -149,6 +156,7 @@ class Visit {
     this.visibility = VisitVisibility.private,
     this.verified = false,
     this.verificationMethod,
+    this.earnsStamp = true,
   });
 
   factory Visit.fromJson(Map<String, dynamic> json) => Visit(
@@ -178,6 +186,7 @@ class Visit {
     visibility: VisitVisibility.fromDbValue(json['visibility'] as String?),
     verified: (json['verified'] as bool?) ?? false,
     verificationMethod: json['verification_method'] as String?,
+    earnsStamp: (json['earns_stamp'] as bool?) ?? true,
   );
 }
 

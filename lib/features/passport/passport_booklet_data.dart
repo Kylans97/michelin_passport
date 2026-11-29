@@ -91,7 +91,13 @@ List<PassportVolume> buildPassportVolumes({
   List<JourneyTravelEntry> journeyEntries = const [],
   List<VineyardVisitEntry> vineyardEntries = const [],
 }) {
-  final restaurantItems = buildRestaurantStampItems(entries);
+  // Only restaurant visits that earn a stamp (20261101930000): a MICHELIN
+  // star or a World's 50 Best listing at the visit. The rest stay in the
+  // Visited list, never in the booklet.
+  final restaurantItems = [
+    for (final item in buildRestaurantStampItems(entries))
+      if (item is! RestaurantStampItem || item.visit.earnsStamp) item,
+  ];
   final hotelItems = buildHotelStampItems(entries);
   final eventItems = buildEventStampItems(eventEntries);
   final journeyItems = buildJourneyStampItems(journeyEntries);
@@ -106,14 +112,10 @@ List<PassportVolume> buildPassportVolumes({
 
   if (allItems.isEmpty) return [];
 
-  // "Tot vijf jaar terug" — this year plus the 4 before it, a real data
-  // cutoff, not the old cover-stack's purely VISUAL 5-peek cap
-  // (PassportCoverStackState._maxPeek, which never actually hid data —
-  // every year beyond the front 6 was still reachable by swiping). Stamps
-  // older than this window are dropped from the booklet entirely.
-  final cutoffYear = DateTime.now().year - 4;
-  final items = allItems.where((item) => item.date.year >= cutoffYear).toList();
-  if (items.isEmpty) return [];
+  // Every year (product owner, 2026-11-29, "Show all years"): the old
+  // five year cut-off hid older visits members had just added, with no
+  // explanation ("lukt het mij niet om bezoeken voor 2022 toe te voegen").
+  final items = allItems;
 
   final firstYear = items.map((item) => item.date.year).reduce(math.min);
   final countryCodes =
@@ -123,9 +125,10 @@ List<PassportVolume> buildPassportVolumes({
           .toSet()
           .toList()
         ..sort();
-  final stars = items
-      .whereType<RestaurantStampItem>()
-      .fold<int>(0, (sum, item) => sum + (item.stars ?? 0));
+  final stars = items.whereType<RestaurantStampItem>().fold<int>(
+    0,
+    (sum, item) => sum + (item.stars ?? 0),
+  );
 
   return [
     PassportVolume(

@@ -27,6 +27,10 @@ class FriendProfileHeaderTop extends StatelessWidget {
   /// The friend's own Instagram handle (20261101900000); nothing when null.
   final String? instagramHandle;
 
+  /// About fields and the friends line, under the name
+  /// (20261101910000, 20261101920000).
+  final Widget? extras;
+
   const FriendProfileHeaderTop({
     super.key,
     required this.friendPhoto,
@@ -42,6 +46,7 @@ class FriendProfileHeaderTop extends StatelessWidget {
     required this.onBlock,
     required this.onReport,
     this.instagramHandle,
+    this.extras,
   });
 
   @override
@@ -113,6 +118,7 @@ class FriendProfileHeaderTop extends StatelessWidget {
               const SizedBox(height: 6),
               MemberInstagramLink(handle: instagramHandle!),
             ],
+            ?extras,
           ],
         ),
       ),

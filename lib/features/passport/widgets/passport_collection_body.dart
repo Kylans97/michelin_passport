@@ -21,6 +21,9 @@ import '../../vineyards/log_estate_visit.dart';
 import '../../vineyards/vineyard_detail_screen.dart';
 import '../models/passport_stamp_item.dart';
 import '../passport_all_visits_screen.dart';
+import '../visited_places_screen.dart';
+import '../../../models/passport_venue.dart';
+import '../../../core/theme/cs_typography.dart';
 import '../passport_booklet_data.dart';
 import '../passport_filter_type.dart';
 import '../own_passport_loader.dart';
@@ -220,6 +223,30 @@ class _PassportCollectionBodyState extends State<PassportCollectionBody>
     ),
   );
 
+  void _openVisited() => Navigator.push(
+    context,
+    MaterialPageRoute(
+      builder: (_) => VisitedPlacesScreen(
+        entries: _entries,
+        onOpenVenue: (venue) => Navigator.push(
+          context,
+          MaterialPageRoute(
+            builder: (_) => switch (venue) {
+              RestaurantVenue(:final restaurant) => RestaurantDetailScreen(
+                restaurant: restaurant,
+                openSource: AnalyticsOpenSource.passport,
+              ),
+              HotelVenue(:final hotel) => HotelDetailScreen(
+                hotel: hotel,
+                openSource: AnalyticsOpenSource.passport,
+              ),
+            },
+          ),
+        ),
+      ),
+    ),
+  );
+
   Future<void> _addVisit() async {
     final uid = Supabase.instance.client.auth.currentUser?.id ?? '';
     Vineyard? estate;
@@ -276,19 +303,33 @@ class _PassportCollectionBodyState extends State<PassportCollectionBody>
           floatingNavClearance(context),
         ),
         child: SingleChildScrollView(
-          child: Center(
-            child: PassportBookletView(
-              volumes: _volumes,
-              holderName: _holderName,
-              avatarUrl: _avatarUrl,
-              memberNumber: _memberNumber,
-              countryNameByCode: _countryNameByCode,
-              newStampIds: _newStampIds,
-              includeBackCoverPage: true,
-              onTapStamp: _onTapStamp,
-              onTapNextStamp: _addVisit,
-              onOpenAllVisits: _openAllVisits,
-            ),
+          child: Column(
+            children: [
+              // Every place, stamp or not (20261101930000): the booklet
+              // holds the stamps, Visited the complete record.
+              if (_entries.isNotEmpty)
+                Align(
+                  alignment: Alignment.centerRight,
+                  child: _VisitedLink(
+                    places: _entries.where((e) => e.visits.isNotEmpty).length,
+                    onTap: _openVisited,
+                  ),
+                ),
+              Center(
+                child: PassportBookletView(
+                  volumes: _volumes,
+                  holderName: _holderName,
+                  avatarUrl: _avatarUrl,
+                  memberNumber: _memberNumber,
+                  countryNameByCode: _countryNameByCode,
+                  newStampIds: _newStampIds,
+                  includeBackCoverPage: true,
+                  onTapStamp: _onTapStamp,
+                  onTapNextStamp: _addVisit,
+                  onOpenAllVisits: _openAllVisits,
+                ),
+              ),
+            ],
           ),
         ),
       ),
@@ -312,10 +353,7 @@ class _ErrorState extends StatelessWidget {
       const SizedBox(height: CsSpacing.base),
       Text(
         'Could not load data',
-        style: CsFonts.sans(
-          color: AppColors.secondaryOnDark,
-          fontSize: 14.5,
-        ),
+        style: CsFonts.sans(color: AppColors.secondaryOnDark, fontSize: 14.5),
       ),
       const SizedBox(height: CsSpacing.md),
       SizedBox(
@@ -323,5 +361,46 @@ class _ErrorState extends StatelessWidget {
         child: CsSecondaryButton(label: 'Retry', onTap: onRetry, height: 44),
       ),
     ],
+  );
+}
+
+/// "Visited · 42 places" above the booklet.
+class _VisitedLink extends StatelessWidget {
+  final int places;
+  final VoidCallback onTap;
+  const _VisitedLink({required this.places, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+    button: true,
+    label: 'Visited, $places places',
+    excludeSemantics: true,
+    child: InkWell(
+      onTap: onTap,
+      borderRadius: BorderRadius.circular(16),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(
+          horizontal: CsSpacing.sm,
+          vertical: CsSpacing.sm,
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Text(
+              places == 1 ? 'VISITED · 1 PLACE' : 'VISITED · $places PLACES',
+              style: CsTypography.editorialLabel().copyWith(
+                color: AppColors.textOnDark,
+              ),
+            ),
+            const SizedBox(width: 4),
+            const Icon(
+              Icons.chevron_right_rounded,
+              size: 18,
+              color: AppColors.textOnDark,
+            ),
+          ],
+        ),
+      ),
+    ),
   );
 }

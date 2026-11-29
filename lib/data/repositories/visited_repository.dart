@@ -33,7 +33,31 @@ const _visitColumns =
     'experience_rating, menu_type, notes, price_paid, currency, '
     'keys_at_visit, stars_at_visit, visibility';
 
+/// Whether the server has `earns_stamp(visits)` (20261101930000), probed
+/// once per app run. Before that migration every visit keeps its stamp,
+/// exactly as Visit.earnsStamp defaults.
+Future<bool>? _stampColumnProbe;
+
+Future<bool> _hasStampColumn(SupabaseClient client) =>
+    _stampColumnProbe ??= () async {
+      try {
+        await client.from('visits').select('earns_stamp').limit(1);
+        return true;
+      } on PostgrestException {
+        return false;
+      } catch (_) {
+        // Not reachable (offline): ask again next time.
+        _stampColumnProbe = null;
+        return false;
+      }
+    }();
+
 class VisitedRepository {
+  /// The visit columns, with earns_stamp once the server has it.
+  Future<String> _visitCols() async => await _hasStampColumn(_client)
+      ? '$_visitColumns, earns_stamp'
+      : _visitColumns;
+
   VisitedRepository(this._client);
 
   final SupabaseClient _client;
@@ -233,7 +257,7 @@ class VisitedRepository {
           'stars_at_visit': ?starsAtVisit,
           'visibility': visibility.dbValue,
         })
-        .select(_visitColumns)
+        .select(await _visitCols())
         .single();
     return Visit.fromJson(row);
   }
@@ -255,7 +279,7 @@ class VisitedRepository {
         .update({'visibility': visibility.dbValue})
         .eq('id', visitId)
         .eq('user_id', userId)
-        .select(_visitColumns)
+        .select(await _visitCols())
         .single();
     return Visit.fromJson(row);
   }
@@ -299,7 +323,7 @@ class VisitedRepository {
         })
         .eq('id', visitId)
         .eq('user_id', userId)
-        .select(_visitColumns)
+        .select(await _visitCols())
         .single();
     return Visit.fromJson(row);
   }
@@ -352,7 +376,7 @@ class VisitedRepository {
   ) async {
     final rows = await _client
         .from('visits')
-        .select(_visitColumns)
+        .select(await _visitCols())
         .eq('user_id', userId)
         .eq('entity_type', entityType)
         .eq('entity_id', entityId)
@@ -369,7 +393,7 @@ class VisitedRepository {
   Future<Visit?> loadVisitById(String visitId) async {
     final rows = await _client
         .from('visits')
-        .select(_visitColumns)
+        .select(await _visitCols())
         .eq('id', visitId)
         .limit(1);
     final list = rows as List;
@@ -406,7 +430,7 @@ class VisitedRepository {
   Future<List<VenueEntry>> loadPassportVenues(String userId) async {
     final rows = await _client
         .from('visits')
-        .select(_visitColumns)
+        .select(await _visitCols())
         .eq('user_id', userId)
         .order('visited_on', ascending: false);
     final visitRows = (rows as List).cast<Map<String, dynamic>>();
@@ -457,7 +481,7 @@ class VisitedRepository {
     if (userIds.isEmpty) return {};
     final rows = await _client
         .from('visits')
-        .select(_visitColumns)
+        .select(await _visitCols())
         .inFilter('user_id', userIds)
         .order('visited_on', ascending: false);
     final visits = [

@@ -1,0 +1,186 @@
+// Friend discovery (20261101910000) and About you (20261101920000).
+
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:michelin_passport/data/repositories/member_social_repository.dart';
+import 'package:michelin_passport/features/friends/add_friend_screen.dart';
+import 'package:michelin_passport/features/friends/member_friends_screen.dart';
+import 'package:michelin_passport/features/friends/widgets/member_profile_extras.dart';
+import 'package:michelin_passport/models/profile_identity.dart';
+
+ProfileIdentity member(String id, String name, {RelationshipStatus? status}) =>
+    ProfileIdentity(
+      id: id,
+      username: name.toLowerCase(),
+      displayName: name,
+      relationshipStatus: status ?? RelationshipStatus.none,
+    );
+
+void main() {
+  group('MemberAbout', () {
+    test('keeps known keys in the fixed order, drops unknown and blanks', () {
+      final a = MemberAbout.fromRow({
+        'bio': '  ',
+        'occupation': ' Sommelier ',
+        'here_for': ['meet_diners', 'golf', 'events'],
+        'interests': ['cocktails', 'wine'],
+      });
+      expect(a.bio, isNull);
+      expect(a.occupation, 'Sommelier');
+      expect(a.hereFor, ['events', 'meet_diners']);
+      expect(a.interests, ['wine', 'cocktails']);
+      expect(a.hereForLabels, ['Gastronomy events', 'Meeting fellow diners']);
+      expect(a.isEmpty, isFalse);
+    });
+
+    test('an empty row is empty', () {
+      expect(
+        MemberAbout.fromRow({'here_for': [], 'interests': []}).isEmpty,
+        isTrue,
+      );
+    });
+  });
+
+  test('friends in common reads naturally', () {
+    expect(MemberCircleLine.inCommonText([]), '');
+    expect(MemberCircleLine.inCommonText(['Anna']), '1 friend in common: Anna');
+    expect(
+      MemberCircleLine.inCommonText(['Anna', 'Sara']),
+      '2 friends in common: Anna and Sara',
+    );
+    expect(
+      MemberCircleLine.inCommonText(['Anna', 'Sara', 'Pieter', 'Dan']),
+      '4 friends in common: Anna, Sara and 2 more',
+    );
+  });
+
+  Widget dark(Widget child) => MaterialApp(
+    home: Scaffold(backgroundColor: Colors.black, body: child),
+  );
+
+  testWidgets('the about block shows what was filled in, nothing when empty', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      dark(
+        const MemberAboutBlock(
+          about: MemberAbout(
+            bio: 'Chasing dinners across Europe.',
+            occupation: 'Sommelier',
+            hereFor: ['events'],
+            interests: ['wine', 'natural_wine'],
+          ),
+        ),
+      ),
+    );
+    expect(find.text('SOMMELIER'), findsOneWidget);
+    expect(find.text('Chasing dinners across Europe.'), findsOneWidget);
+    expect(find.textContaining('Gastronomy events'), findsOneWidget);
+    expect(find.textContaining('Wine · Natural wine'), findsOneWidget);
+
+    await tester.pumpWidget(
+      dark(const MemberAboutBlock(about: MemberAbout.empty)),
+    );
+    expect(find.textContaining('Here for'), findsNothing);
+  });
+
+  testWidgets('a friend sees the count; a stranger sees who is in common', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      dark(const MemberCircleLine(friendCount: 12, inCommonNames: ['Anna'])),
+    );
+    expect(find.text('12 friends'), findsOneWidget);
+    expect(find.text('1 in common'), findsOneWidget);
+
+    await tester.pumpWidget(
+      dark(const MemberCircleLine(inCommonNames: ['Anna', 'Sara'])),
+    );
+    expect(find.text('2 friends in common: Anna and Sara'), findsOneWidget);
+    expect(find.textContaining('friends ·'), findsNothing);
+
+    await tester.pumpWidget(dark(const MemberCircleLine()));
+    expect(find.byType(Text), findsNothing);
+  });
+
+  testWidgets("a friend's list can be searched", (tester) async {
+    final friends = [
+      member('1', 'Sara', status: RelationshipStatus.accepted),
+      for (final n in ['Anna', 'Bram', 'Cas', 'Dan', 'Eva', 'Femke'])
+        member(n, n),
+    ];
+    await tester.pumpWidget(
+      MaterialApp(
+        home: MemberFriendsScreen(
+          userId: 'pieter',
+          ownerName: 'Pieter',
+          loadFriends: (_) async => friends,
+          sendFriendRequest: (_) async {},
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text("Pieter's friends"), findsOneWidget);
+    expect(find.text('7 members'), findsOneWidget);
+    expect(find.text('Friends'), findsOneWidget); // Sara, already a friend
+
+    await tester.enterText(find.byType(TextField), 'fem');
+    await tester.pumpAndSettle();
+    expect(find.text('Femke'), findsOneWidget);
+    expect(find.text('Anna'), findsNothing);
+  });
+
+  testWidgets('a short list has no search field', (tester) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        home: MemberFriendsScreen(
+          userId: 'pieter',
+          ownerName: 'Pieter',
+          mode: MemberFriendsMode.inCommon,
+          loadFriends: (_) async => [member('a', 'Anna')],
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('Friends in common'), findsOneWidget);
+    expect(find.byType(TextField), findsNothing);
+  });
+
+  testWidgets('Find friends shows people you may know before a search', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        home: AddFriendScreen(
+          searchProfiles: (_) async => const [],
+          sendFriendRequest: (_) async {},
+          loadSuggestions: () async => [
+            FriendSuggestion(member('a', 'Anna'), 2),
+            FriendSuggestion(member('b', 'Bram'), 1),
+          ],
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('PEOPLE YOU MAY KNOW'), findsOneWidget);
+    expect(find.text('2 friends in common'), findsOneWidget);
+    expect(find.text('1 friend in common'), findsOneWidget);
+
+    await tester.tap(find.text('Add').first);
+    await tester.pumpAndSettle();
+    expect(find.text('Request sent'), findsOneWidget);
+  });
+
+  testWidgets('no suggestions, a clean page', (tester) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        home: AddFriendScreen(
+          searchProfiles: (_) async => const [],
+          loadSuggestions: () async => const [],
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('PEOPLE YOU MAY KNOW'), findsNothing);
+  });
+}

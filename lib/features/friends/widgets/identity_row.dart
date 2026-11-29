@@ -17,6 +17,10 @@ class IdentityRow extends StatelessWidget {
   final Widget? trailing;
   final VoidCallback? onTap;
 
+  /// One quiet line under the username, e.g. "2 friends in common"
+  /// (20261101910000). Social context only, never activity.
+  final String? note;
+
   const IdentityRow({
     super.key,
     required this.label,
@@ -24,6 +28,7 @@ class IdentityRow extends StatelessWidget {
     this.avatarUrl,
     this.trailing,
     this.onTap,
+    this.note,
   });
 
   @override
@@ -57,6 +62,15 @@ class IdentityRow extends StatelessWidget {
                 const SizedBox(height: 2),
                 Text(
                   '@$username',
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: CsTypography.metadata.copyWith(color: AppColors.taupe),
+                ),
+              ],
+              if (note != null) ...[
+                const SizedBox(height: 2),
+                Text(
+                  note!,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
                   style: CsTypography.metadata.copyWith(color: AppColors.taupe),

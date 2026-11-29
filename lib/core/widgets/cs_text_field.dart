@@ -47,6 +47,12 @@ class CsTextField extends StatefulWidget {
   /// take six digits and nothing else.
   final List<TextInputFormatter>? inputFormatters;
 
+  /// Lines and a character limit, for the profile bio (20261101920000).
+  /// Default one line, no limit, as every other field.
+  final int maxLines;
+  final int? minLines;
+  final int? maxLength;
+
   const CsTextField({
     super.key,
     required this.label,
@@ -64,6 +70,9 @@ class CsTextField extends StatefulWidget {
     this.focusNode,
     this.surface = CsSurface.dark,
     this.inputFormatters,
+    this.maxLines = 1,
+    this.minLines,
+    this.maxLength,
   });
 
   @override
@@ -108,6 +117,9 @@ class _CsTextFieldState extends State<CsTextField> {
             onChanged: widget.onChanged,
             focusNode: widget.focusNode,
             inputFormatters: widget.inputFormatters,
+            maxLines: widget.obscureText ? 1 : widget.maxLines,
+            minLines: widget.minLines,
+            maxLength: widget.maxLength,
             style: CsTypography.body.copyWith(color: AppColors.charcoal),
             decoration: InputDecoration(
               hintText: widget.hintText,
