@@ -51,3 +51,13 @@ Tacite's Instagram (`tacite.amsterdam`) was supplied by the product owner on
 ## 2026-11-25: Candeal (Marbella), Onglet (Maastricht)
 
 `candidates_20261125.csv` and `prepared_insert_20261125.sql`, with Place IDs and MICHELIN cuisines. **Applied 2026-11-25** as `rest_4216` and `rest_4217`. Step 0 was read against production on 2026-11-25 and step 1 checked with `explain` (no rows written). QA-563, QA-564.
+
+## 2026-11-29: eight more (Amsterdam, Rotterdam, Lisbon)
+
+`candidates_20261129.csv` and `prepared_insert_20261129.sql`: John Dory, Oocker, Wils Bakery Café, Remouillage, Hatsune and Umeno (Amsterdam), Héroine (Rotterdam), Ofício (Lisbon), as `rest_4218` to `rest_4225`. **Not applied.** Step 0 read against production on 2026-11-29 (expected rows only: Wils `rest_0118` and Zoldering `rest_0122`, both different venues) and step 1 checked with `explain` (no rows written).
+
+- Left out: La Dame de Pic London, closed 15 February 2025. Held: De Utrechtse Dwarstafel, no BAG point for 107-109 and no 2026 sign it is open.
+- Umeno: the venue and Google write 1076 JA; the BAG has Agamemnonstraat 27 under 1076 LP, which is stored.
+- No Place ID yet for John Dory, Oocker, Wils Bakery Café and Ofício.
+- John Dory's MICHELIN page returns 404; possibly dropped from the guide. Wils Bakery Café, Héroine and Ofício are MICHELIN listed without a star (Bib for Ofício, likely for Wils Bakery Café); no award is stored, only their cuisines.
+- Ofício has no domain of its own; the website is its page on the operator group's site, where MICHELIN links too.
