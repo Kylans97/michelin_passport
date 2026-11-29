@@ -54,7 +54,7 @@ Tacite's Instagram (`tacite.amsterdam`) was supplied by the product owner on
 
 ## 2026-11-29: nine more (Amsterdam, Rotterdam, Lisbon, Seillans)
 
-`candidates_20261129.csv` and `prepared_insert_20261129.sql`: John Dory, Oocker, Wils Bakery Café, Remouillage, Hatsune and Umeno (Amsterdam), Héroine (Rotterdam), Ofício (Lisbon), Chez Hugo (Seillans, with a new city row), as `rest_4218` to `rest_4226`. **Not applied.** Step 0 read against production on 2026-11-29 (expected rows only: Wils `rest_0118` and Zoldering `rest_0122`, both different venues) and step 1 checked with `explain` (no rows written).
+`candidates_20261129.csv` and `prepared_insert_20261129.sql`: John Dory, Oocker, Wils Bakery Café, Remouillage, Hatsune and Umeno (Amsterdam), Héroine (Rotterdam), Ofício (Lisbon), Chez Hugo (Seillans, with a new city row), as `rest_4218` to `rest_4226`. **Applied 2026-11-29.** QA-573 to QA-578; see the Michelin_Database changelog. Step 0 read against production on 2026-11-29 (expected rows only: Wils `rest_0118` and Zoldering `rest_0122`, both different venues) and step 1 checked with `explain` (no rows written).
 
 - Left out: La Dame de Pic London, closed 15 February 2025. Held: De Utrechtse Dwarstafel, no BAG point for 107-109 and no 2026 sign it is open.
 - Umeno: the venue and Google write 1076 JA; the BAG has Agamemnonstraat 27 under 1076 LP, which is stored.

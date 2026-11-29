@@ -8,7 +8,9 @@
 -- Umeno"; "Wils bakery cafe moet er nog bij"; "kan je chez hugo in Seillans
 -- ook nog toevoegen? Dit is de website: https://www.chezhugo.fr").
 --
--- NOT APPLIED. Written 2026-11-29. Not in this file:
+-- APPLIED 2026-11-29 (step 1), on the product owner's explicit go ("Yes,
+-- apply all three"), as rest_4218 to rest_4226. QA-573 to QA-578.
+-- Written 2026-11-29. Not in this file:
 --   * La Dame de Pic London: closed 15 February 2025 (product owner: "La
 --     dame de pic permanently closed in 2025"; The Caterer, Harden's), out
 --     of the MICHELIN GB & I 2026 edition.
