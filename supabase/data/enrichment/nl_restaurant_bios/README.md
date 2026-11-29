@@ -7,7 +7,8 @@ restaurants claim their page they can change it."
 **Status:** the migration and the first two loads were applied to production
 on 2026-11-29 on the product owner's go ("you have the go for the bio's"):
 136 starting values, recorded on main. `selection_restaurant_bios_2_load.sql`
-(3 more) is prepared and not applied.
+(3 more) and `selection_restaurant_bios_3_load.sql` (13 more) are prepared
+and not applied; each can be applied on its own.
 
 ## Files
 
@@ -18,6 +19,7 @@ on 2026-11-29 on the product owner's go ("you have the go for the bio's"):
 | `nl_restaurant_bios_load.sql` | Loads the 124 written bios into `venue_about_starting_values` in one transaction, resolving on `restaurant_code` + `country_code = 'NL'` (never on name). It refuses to write if any code doesn't resolve to exactly one NL restaurant, if any of them already has a starting value, if any bio has a sentence break dash or an award word, or if the loaded count isn't 124. |
 | `selection_restaurant_bios.csv`, `_evidence.csv`, `_load.sql` | The Mantelier Selection restaurants not in the NL file (12: three outside NL and nine Amsterdam additions), with the same columns plus `country_code`. The load resolves each row on `restaurant_code` and its own `country_code`, with the same guards. See "Mantelier Selection" below. |
 | `selection_restaurant_bios_2.csv`, `_evidence.csv`, `_load.sql` | Three Selection restaurants added after the first loads went live: InVINcible (Antwerp), Boon & de Koot and Wolf Atelier (Amsterdam). Same columns and the same guards, expected count 3. |
+| `selection_restaurant_bios_3.csv`, `_evidence.csv`, `_load.sql` | Sixteen Selection restaurants added later on 2026-11-29 (rest_4240 to rest_4255, Lisbon, Madrid, Andalusia, Valencia, Amsterdam): 13 written, 3 blank. Same guards, expected count 13. |
 | `../../../migrations/20261102110000_add_venue_about_starting_values.sql` | The table and the updated `venue_about_current` view. It must be applied before either load. |
 
 ## Where the text lives (the design)
@@ -150,8 +152,35 @@ first: no starting value or submission for any of the three. On a stub the
 three earlier and new loads ran in order (124, 12, 3) and a rerun of the
 new one was refused.
 
+### Sixteen more (rest_4240 to rest_4255)
+
+Product owner, 2026-11-29: "En kan je voor alle ook een bio schrijven?".
+Production was checked read-only first: all sixteen in the Selection, none
+with a starting value or submission. Sites were read with curl, by two
+agents under the same rules, and every bio was reviewed here.
+
+- **Written (13):** Skizzo, Familjen, Da Noi and Bono Lisboa (Lisbon);
+  Gioia and Tramo (Madrid); La Bulla Gastrobar (Estepona); La Perla
+  (Benalmádena, its address confirmed as the old village); Dynamit
+  (Málaga); Haku, Karak and Xanglot (Valencia); Fyr (Amsterdam).
+- **Blank (3):** Fismuler (its Madrid page has only a tagline, hours and
+  the address), Sala de Despiece (the site's text is only addresses and
+  hours across several venues; nothing describes the original at Alonso
+  Cano 28 on its own), Cávala (no website in the catalogue).
+- **Worth a look:** Karak's bio is two sentences from a site with no
+  about page, and the site never calls Rakel Cernicharo the chef, so the
+  bio doesn't either. Tramo's and Xanglot's sites list awards (Tramo a
+  Green Star), all left out. Reviewer edits: Da Noi's site says the name
+  means "from us" but not that it is Italian, so "Italian for" was taken
+  out; Gioia's first sentence was untangled. Gioia's "joy and jewel" and La
+  Bulla's lunch in the sun were checked against the live pages.
+- The load ran on a stub before and after the three-bio file, in either
+  order, and refused a rerun; a decoy row with the same code in another
+  country was not touched.
+
 ## Needs the product owner's go-ahead
 
-1. Run `selection_restaurant_bios_2_load.sql` against production.
+1. Run `selection_restaurant_bios_2_load.sql` and
+   `selection_restaurant_bios_3_load.sql` against production (independent).
 2. Whether a bio from our own reading may show with no label. The app shows
    it under the same "ABOUT" heading as a venue's own text.
