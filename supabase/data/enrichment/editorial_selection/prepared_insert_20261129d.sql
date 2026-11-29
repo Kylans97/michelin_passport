@@ -4,7 +4,8 @@
 -- 2026-11-29 ("Kan je restaurant invincible in Antwerpen toevoegen, en Boon &
 -- de koot in Amsterdam, en restaurant wolf atelier in Amsterdam").
 --
--- NOT APPLIED. Written 2026-11-29.
+-- APPLIED 2026-11-29 (step 1), on the product owner's go ("Yes, add all
+-- three"), as rest_4237 to rest_4239. QA-583. Written 2026-11-29.
 --
 -- All three are MICHELIN listed without a star (Boon & de Koot holds a Bib
 -- Gourmand 2026): no award stored, only their MICHELIN cuisines. Names as

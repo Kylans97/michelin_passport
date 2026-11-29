@@ -37,6 +37,28 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-11-29 — Mantelier Selection: InVINcible (Antwerp), Boon & de Koot and Wolf Atelier (Amsterdam) (QA-583)
+
+| | |
+|---|---|
+| Applied | 2026-11-29, to production, at the product owner's request ("Yes, add all three"). One statement: three restaurants, their Selection entries and their cuisines |
+| Migration | None. Data SQL only |
+| Data file | `supabase/data/enrichment/editorial_selection/prepared_insert_20261129d.sql`. Evidence: `candidates_20261129d.csv` in the same folder |
+
+**Added.** All `editorial_selection`, `michelin_stars` NULL, `selected_on` 2026-11-29.
+- `rest_4237` InVINcible, Haarstraat 9, 2000 Antwerpen. Cuisines Modern Cuisine (395) and Creative French (350) from MICHELIN. Coordinates from the Flanders address register.
+- `rest_4238` Boon & de Koot, Barentszstraat 171-173, 1013 NM Amsterdam. Cuisine Modern Cuisine (395). BAG point for 173.
+- `rest_4239` Wolf Atelier, Westerdoksplein 20, 1013 AZ Amsterdam. Cuisine Modern French (241). Exact BAG point.
+- All three are MICHELIN listed without a star; Boon & de Koot's Bib Gourmand is out of scope and not stored.
+
+**Before the write.** Highest code was 4236. No row shared a phone or website domain, none within 150 m. Step 1 was checked with `explain` first.
+
+**Checked after the apply.** All three in `editorial_selections` with `removed_on` NULL; cuisines as above.
+
+**Still open.** QA-583: house numbers to confirm, no Place IDs.
+
+---
+
 # 2026-11-29 — Mantelier Selection: nine more in Amsterdam (QA-582)
 
 | | |
