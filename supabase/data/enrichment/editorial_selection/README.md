@@ -70,3 +70,7 @@ Tacite's Instagram (`tacite.amsterdam`) was supplied by the product owner on
 ## 2026-11-29: nine more in Amsterdam
 
 `candidates_20261129c.csv` and `prepared_insert_20261129c.sql`: Parea, Kai (the teppanyaki bar on De Clercqstraat, chosen by the product owner), Toscanini, Kaagman & Kortekaas, Café de Klepel, Restobar Massalia, Élan, Roux and Enoteca Capri, as `rest_4228` to `rest_4236`. **Applied 2026-11-29.** QA-582. Step 0 read against production (only Daalder, a different venue, within 150 m) and step 1 checked with `explain`. Kaagman & Kortekaas, Massalia and Roux carry MICHELIN cuisines, no award. Massalia's Place ID is blank (Google says number 17; venue, MICHELIN and BAG say 21). Élan's phone is from its Google listing only.
+
+## 2026-11-29: InVINcible (Antwerp), Boon & de Koot, Wolf Atelier (Amsterdam)
+
+`candidates_20261129d.csv` and `prepared_insert_20261129d.sql`, as `rest_4237` to `rest_4239`. **Not applied.** Step 0 read against production (no duplicates, nothing within 150 m) and step 1 checked with `explain`. All three MICHELIN listed without a star (Boon & de Koot Bib Gourmand 2026): cuisines only, no award. InVINcible: the venue writes Haarstraat 9, MICHELIN 7, one building; coordinates from the Flanders address register. Boon & de Koot: BAG point for 173, no 171 in the BAG. No Place IDs yet.
