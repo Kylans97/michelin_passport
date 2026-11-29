@@ -37,6 +37,33 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-11-29 — Mantelier Selection: sixteen in Lisbon, Madrid, Andalusia, València and Amsterdam (QA-584 to QA-586)
+
+| | |
+|---|---|
+| Applied | 2026-11-29, to production, at the product owner's request ("Yes, add all sixteen"). One statement: two city rows, sixteen restaurants, their Selection entries and their cuisines |
+| Migration | None. Data SQL only |
+| Data file | `supabase/data/enrichment/editorial_selection/prepared_insert_20261129e.sql`. Evidence: `candidates_20261129e.csv` in the same folder |
+
+**Added.** All `editorial_selection`, `michelin_stars` NULL, `selected_on` 2026-11-29.
+- Lisbon: `rest_4240` Skizzo, `rest_4241` Familjen, `rest_4242` Da Noi, `rest_4243` Bono Lisboa (Place IDs, Google pins).
+- Madrid: `rest_4244` Gioia (Italian 223), `rest_4245` Fismuler (Traditional Cuisine 314, Contemporary 170), `rest_4246` Sala de Despiece, `rest_4247` Tramo (Contemporary 170); CartoCiudad points, Place IDs.
+- `rest_4248` La Bulla Gastrobar, Estepona, and `rest_4249` La Perla, Benalmádena: new `cities` rows Estepona and Benalmádena (ES, region NULL).
+- Málaga: `rest_4250` Cávala (Creative 308), `rest_4251` Dynamit.
+- València (the restaurants' row): `rest_4252` Haku (Japanese Contemporary 384), `rest_4253` Karak (Fusion 213; `property_name` One Shot Mercat 09), `rest_4254` Xanglot.
+- Amsterdam: `rest_4255` Fyr, BAG point.
+- Cuisines from MICHELIN where listed without a star; no award stored.
+
+**Not added.** Belcanto (`rest_0324`), Blossom (`rest_1622`) and Cañabota (`rest_1629`): already in with MICHELIN stars.
+
+**Before the write.** Highest code was 4239. No row shared a Place ID, phone or website domain. Within 150 m only Toki (`rest_1810`, Sagasta 28), a different venue. No Estepona or Benalmádena row existed. Step 1 was checked with `explain` first.
+
+**Checked after the apply.** All sixteen in `editorial_selections` with `removed_on` NULL, in the cities above; seven cuisine rows.
+
+**Found on the way.** QA-585: València exists twice in `cities`. QA-586: Cañabota's catalogue address (Orfila 3) against its own site (Orfila 1). Neither changed.
+
+---
+
 # 2026-11-29 — Mantelier Selection: InVINcible (Antwerp), Boon & de Koot and Wolf Atelier (Amsterdam) (QA-583)
 
 | | |
