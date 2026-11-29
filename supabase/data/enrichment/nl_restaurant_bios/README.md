@@ -13,7 +13,8 @@ restaurants claim their page they can change it."
 | `nl_restaurant_bios.csv` | One row per NL restaurant in production (144): `restaurant_code, name, bio, source_url, read_on, notes`. `source_url` lists every page read, space separated. Blank `bio` means not written; `notes` says why. |
 | `nl_restaurant_bios_evidence.csv` | Per restaurant, the facts each bio rests on, as `fact \| page url \| original wording`, separated by ` \|\| `, so every claim can be checked against the site. |
 | `nl_restaurant_bios_load.sql` | Loads the 124 written bios into `venue_about_starting_values` in one transaction, resolving on `restaurant_code` + `country_code = 'NL'` (never on name). It refuses to write if any code doesn't resolve to exactly one NL restaurant, if any of them already has a starting value, if any bio has a dash or an award word, or if the loaded count isn't 124. |
-| `../../../migrations/20261101960000_add_venue_about_starting_values.sql` | The table and the updated `venue_about_current` view. It must be applied before the load. |
+| `selection_restaurant_bios.csv`, `_evidence.csv`, `_load.sql` | The Mantelier Selection restaurants outside NL (3), with the same columns plus `country_code`. The load resolves each row on `restaurant_code` and its own `country_code`, with the same guards. See "Mantelier Selection" below. |
+| `../../../migrations/20261101960000_add_venue_about_starting_values.sql` | The table and the updated `venue_about_current` view. It must be applied before either load. |
 
 ## Where the text lives (the design)
 
@@ -96,9 +97,35 @@ needs a human decision.
   is part).
 - **Website to check:** Remouillage (`cafe.remouillage.com`).
 
+## Mantelier Selection (added the same day)
+
+Product owner, 2026-11-29: "zorg je er gelijk voor dat alle restaurants die
+in de mantelier selection staan ook een korte toelichting krijgen wanneer je
+dat van de website kan afhalen?"
+
+Production read only: 18 restaurants with a current `editorial_selections`
+row (`removed_on is null`). The same method and rules apply.
+
+- **15 in NL**, already in `nl_restaurant_bios.csv`: 12 with a bio; 3 blank
+  (Troef and Sushi Oodo have nothing usable on their sites, and Remouillage's
+  site isn't confirmed as this restaurant).
+- **3 outside NL**, in `selection_restaurant_bios.csv`, all written:
+  - Candeal (Marbella, rest_4216).
+  - Chez Hugo (Seillans, rest_4226). The site says the chef trained in
+    "restaurants étoilés"; the bio says "fine dining kitchens" to keep
+    awards out.
+  - Ofício (Lisbon, rest_4225). It was read from its page on the site of
+    Paradigma, the group that runs it, which is the catalogue's own URL.
+
+Each of these bios was checked against the page text while it was written.
+Six Amsterdam restaurants being added to the Selection (Parea, Kai,
+Toscanini, Kaagman & Kortekaas, Café de Klepel, Massalia) are not yet in the
+catalogue; they get bios once they are inserted.
+
 ## Needs the product owner's go-ahead
 
 1. Apply migration `20261101960000_add_venue_about_starting_values.sql`.
-2. Run `nl_restaurant_bios_load.sql` against production.
+2. Run `nl_restaurant_bios_load.sql` and `selection_restaurant_bios_load.sql`
+   against production.
 3. Whether a bio from our own reading may show with no label. The app shows
    it under the same "ABOUT" heading as a venue's own text.
