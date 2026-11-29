@@ -4,6 +4,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/widgets/branded_splash.dart';
 import '../../data/repositories/two_step_repository.dart';
 import '../claims/claim_link_gate.dart';
+import '../lists/pending_list_link.dart';
 import '../invites/invite_link_gate.dart';
 import '../onboarding/onboarding_gate.dart';
 import 'auth_link_notice.dart';
@@ -153,11 +154,15 @@ class _AuthGateState extends State<AuthGate> {
         // A venue guide arrival opens the venue explainer the same way,
         // and OnboardingGate then leaves the guests' welcome flow out.
         child: ClaimLinkGate(
-          child: OnboardingGate(
-            userId: session.user.id,
-            hasSeenWelcome: widget.hasSeenWelcome,
-            markWelcomeSeen: widget.markWelcomeSeen,
-            child: widget.child,
+          // A shared list's link (mantelier.app/l/, 20261102100000)
+          // opens that list on top, the same way.
+          child: MemberListLinkGate(
+            child: OnboardingGate(
+              userId: session.user.id,
+              hasSeenWelcome: widget.hasSeenWelcome,
+              markWelcomeSeen: widget.markWelcomeSeen,
+              child: widget.child,
+            ),
           ),
         ),
       ),

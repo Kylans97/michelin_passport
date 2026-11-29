@@ -59,6 +59,7 @@ import '../../core/widgets/venue_signature_dish_section.dart';
 import '../../data/repositories/venue_signature_dish_repository.dart';
 import '../../models/venue_signature_dish.dart';
 import '../stays/stay_detail_screen.dart';
+import '../lists/add_to_member_list_sheet.dart';
 
 const _signInMessage = 'Sign in to save stays and wishlist hotels.';
 
@@ -768,6 +769,23 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
                           )
                         : null,
                     onCall: telUri == null ? null : () => _openCall(telUri),
+                  ),
+
+                  // Member lists (20261102100000). In a manager's preview
+                  // it stays visible but does nothing, like the heart.
+                  Align(
+                    alignment: Alignment.centerLeft,
+                    child: SubtleTextAction(
+                      label: 'Add to a list',
+                      onTap: widget.isPreview
+                          ? () {}
+                          : () => showAddToMemberListSheet(
+                              context,
+                              entityType: 'hotel',
+                              entityId: widget.hotel.id,
+                              venueName: widget.hotel.name,
+                            ),
+                    ),
                   ),
 
                   const SectionDivider(),

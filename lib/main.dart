@@ -8,6 +8,7 @@ import 'package:timezone/data/latest_all.dart' as tz_data;
 import 'app.dart';
 import 'core/supabase/supabase_config.dart';
 import 'features/claims/pending_claim.dart';
+import 'features/lists/pending_list_link.dart';
 import 'features/invites/pending_invite.dart';
 import 'features/notifications/push_service.dart';
 import 'core/widgets/app_network_image.dart';
@@ -69,6 +70,8 @@ void main() async {
   // Likewise a mantelier.app/claim link from the website's venue guide
   // (ClaimLinkGate).
   unawaited(PendingClaim.instance.start());
+  // And a shared list's mantelier.app/l/ link (MemberListLinkGate).
+  unawaited(PendingListLink.instance.start());
 
   enableImageDiskCache();
   runApp(const TablePassportApp());

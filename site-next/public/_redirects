@@ -1,2 +1,3 @@
 /auth/confirmed /auth/confirm 200
 /i/* /i 200
+/l/* /l 200

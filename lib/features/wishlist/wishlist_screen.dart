@@ -15,6 +15,7 @@ import '../../models/journey.dart';
 import '../../models/passport_venue.dart';
 import '../../models/restaurant.dart';
 import '../events/events_screen.dart';
+import '../lists/member_lists_screen.dart';
 import '../passport/widgets/passport_empty_state.dart';
 import 'event_wishlist_schedule.dart';
 import 'planned_month_flow.dart';
@@ -237,6 +238,11 @@ class _WishlistBodyState extends State<WishlistBody> {
     if (picked != null && mounted) setState(() => _view = picked);
   }
 
+  void _openLists() => Navigator.push(
+    context,
+    MaterialPageRoute<void>(builder: (_) => const MemberListsScreen()),
+  );
+
   void _openExploreEvents() => Navigator.push(
     context,
     MaterialPageRoute(builder: (_) => const EventsScreen()),
@@ -291,6 +297,17 @@ class _WishlistBodyState extends State<WishlistBody> {
                           onTap: _loading || _loadError ? null : _openSelector,
                         ),
                       ),
+                    ),
+                    // Member lists (20261102100000): the member's own
+                    // lists of favourites, next to the wishlist.
+                    IconButton(
+                      onPressed: _openLists,
+                      icon: const Icon(
+                        Icons.format_list_bulleted_rounded,
+                        size: 24,
+                      ),
+                      color: AppColors.textOnDark,
+                      tooltip: 'Your lists',
                     ),
                     if (!_loading && !_loadError)
                       IconButton(
