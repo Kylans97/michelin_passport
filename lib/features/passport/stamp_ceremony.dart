@@ -29,11 +29,16 @@ class EarnedStamp {
   /// uuid.
   final String id;
 
-  EarnedStamp.visit(Visit visit) : id = visit.id;
+  /// A restaurant or hotel visit: one that may not earn a stamp
+  /// (20261101930000), which gets a quiet note instead of the ceremony.
+  final bool isVisit;
+
+  EarnedStamp.visit(Visit visit) : id = visit.id, isVisit = true;
   EarnedStamp.attendance(EventConfirmedAttendance attendance)
-    : id = attendance.id;
-  EarnedStamp.travel(JourneyTravel travel) : id = travel.id;
-  EarnedStamp.estateVisit(VineyardVisit visit) : id = visit.id;
+    : id = attendance.id,
+      isVisit = false;
+  EarnedStamp.travel(JourneyTravel travel) : id = travel.id, isVisit = false;
+  EarnedStamp.estateVisit(VineyardVisit visit) : id = visit.id, isVisit = false;
 }
 
 /// Book-keeping for "once per stamp", across every flow in this app
@@ -97,7 +102,28 @@ Future<void> celebrateNewStamp(
   final pageIndex = volume == null
       ? null
       : stampCeremonyPageIndex(volume, stamp.id);
-  if (volume == null || pageIndex == null || !context.mounted) return;
+  if (!context.mounted) return;
+  if (volume == null || pageIndex == null) {
+    // Saved, but no stamp: a restaurant without a star or a World's 50
+    // Best listing at the visit (20261101930000). Say where it went.
+    final noStamp =
+        stamp.isVisit &&
+        passport.entries.any(
+          (e) => e.visits.any((v) => v.id == stamp.id && !v.earnsStamp),
+        );
+    if (noStamp) {
+      ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+        const SnackBar(
+          content: Text(
+            'Saved to your Visited list. Stamps are for MICHELIN starred '
+            "and World's 50 Best restaurants.",
+          ),
+          duration: Duration(seconds: 4),
+        ),
+      );
+    }
+    return;
+  }
 
   StampCeremony._shown.add(stamp.id);
   await Navigator.of(context, rootNavigator: true).push(

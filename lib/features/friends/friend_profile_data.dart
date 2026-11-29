@@ -83,7 +83,9 @@ class FriendProfileStats {
 
     for (final entry in entries) {
       if (entry.visits.isEmpty) continue;
-      stamps += entry.visits.length;
+      // Stamps, not visits (20261101930000): a restaurant visit without a
+      // star or 50 Best listing at the time doesn't count.
+      stamps += entry.visits.where((v) => v.earnsStamp).length;
       countries.add(entry.venue.countryCode);
       for (final visit in entry.visits) {
         if (visit.rating != null) scores.add(visit.rating!);
