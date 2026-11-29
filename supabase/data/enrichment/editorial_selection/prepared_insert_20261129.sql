@@ -1,10 +1,12 @@
--- Adds eight restaurants to the catalogue and to the editorial Selection:
+-- Adds nine restaurants to the catalogue and to the editorial Selection:
 -- John Dory, Oocker, Wils Bakery Café, Remouillage, Hatsune and Umeno in
--- Amsterdam, Héroine in Rotterdam and Ofício in Lisbon. Values from
+-- Amsterdam, Héroine in Rotterdam, Ofício in Lisbon and Chez Hugo in
+-- Seillans (new city row, FR, region NULL like every French city). Values from
 -- candidates_20261129.csv in this folder. Requested by the product owner on
 -- 2026-11-29 ("Oficio in Lissabon, Restaurant Heroine in Rotterdam, John
 -- Dory, Oocker, De Utrechtse Dwarstafel, wils cafe, Remouillage, hatsune,
--- Umeno"; "Wils bakery cafe moet er nog bij").
+-- Umeno"; "Wils bakery cafe moet er nog bij"; "kan je chez hugo in Seillans
+-- ook nog toevoegen? Dit is de website: https://www.chezhugo.fr").
 --
 -- NOT APPLIED. Written 2026-11-29. Not in this file:
 --   * La Dame de Pic London: closed 15 February 2025 (product owner: "La
@@ -21,7 +23,8 @@
 -- Instagram column; a venue's handle comes from its own submission.
 --
 -- Run step 0 and read its output. Step 1 is one statement: all eight
--- restaurants, their Selection entries and cuisines, or nothing.
+-- restaurants, the Seillans city row, their Selection entries and
+-- cuisines, or nothing.
 
 -- ============================================================
 -- 0. Checks: read before running step 1
@@ -30,6 +33,9 @@
 -- The city rows. Expect Amsterdam (NL), Rotterdam (NL), Lisbon (PT).
 select id, name, country_code from public.cities
 where id in ('3736b37d-e6b0-4786-b427-e85f5a47be16', '645bfdfe-2b16-4abe-8d62-c3304b0ab9cc', 'bfa199f5-40cf-444a-a64e-0087a7118e33');
+
+-- No Seillans yet. Expect zero rows; step 1 creates it.
+select id, name, region from public.cities where country_code = 'FR' and name = 'Seillans';
 
 -- Nothing already in the catalogue with the same Place ID, phone or website
 -- domain, or within 150 m. Never matched on name (CLAUDE.md). Expect only
@@ -42,8 +48,8 @@ where id in ('3736b37d-e6b0-4786-b427-e85f5a47be16', '645bfdfe-2b16-4abe-8d62-c3
 select r.restaurant_code, r.name, r.address, r.google_place_id, r.phone, r.website_url
 from public.restaurants r
 where r.google_place_id in ('ChIJ9xVEMygKxkcRKmHlwFqiXjE', 'ChIJx_QnizcLxkcRXvssB__fUuE', 'ChIJXVlh1__hxUcRQSzpuhMPfog', 'ChIJ1fi8MEUzxEcRKsWr0m6-Ruk')
-   or r.phone in ('+31627117115', '+31623064612', '+31202366521', '+31615315103', '+31203585949', '+31681107899', '+31681963763', '+351910456440')
-   or r.website_url ilike any (array['%johndory.nl%', '%oockeramsterdam.nl%', '%wilsbakerycafe.nl%', '%cafe.remouillage.com%', '%hatsune-ams.nl%', '%restaurant-umeno.com%', '%restaurantheroine.nl%', '%paradigma.pt%'])
+   or r.phone in ('+31627117115', '+31623064612', '+31202366521', '+31615315103', '+31203585949', '+31681107899', '+31681963763', '+351910456440', '+33494855470')
+   or r.website_url ilike any (array['%johndory.nl%', '%oockeramsterdam.nl%', '%wilsbakerycafe.nl%', '%cafe.remouillage.com%', '%chezhugo.fr%', '%hatsune-ams.nl%', '%restaurant-umeno.com%', '%restaurantheroine.nl%', '%paradigma.pt%'])
    or exists (
      select 1 from (values
        (st_setsrid(st_makepoint(4.89385643, 52.36212144), 4326)::geography),
@@ -53,11 +59,12 @@ where r.google_place_id in ('ChIJ9xVEMygKxkcRKmHlwFqiXjE', 'ChIJx_QnizcLxkcRXvss
        (st_setsrid(st_makepoint(4.87623893, 52.34302862), 4326)::geography),
        (st_setsrid(st_makepoint(4.86379117, 52.34458304), 4326)::geography),
        (st_setsrid(st_makepoint(4.49185486, 51.92372073), 4326)::geography),
-       (st_setsrid(st_makepoint(-9.1426207, 38.7124522), 4326)::geography)
+       (st_setsrid(st_makepoint(-9.1426207, 38.7124522), 4326)::geography),
+       (st_setsrid(st_makepoint(6.643914, 43.63656), 4326)::geography)
      ) as p(pt) where st_dwithin(r.location, p.pt, 150));
 
--- The highest restaurant_code. Expect 4217, so the eight get
--- rest_4218 to rest_4225 in the order below.
+-- The highest restaurant_code. Expect 4217, so the nine get
+-- rest_4218 to rest_4226 in the order below.
 select max(substring(restaurant_code from 6)::int) as highest
 from public.restaurants
 where restaurant_code ~ '^rest_[0-9]+$';
@@ -70,7 +77,12 @@ select id, name from public.cuisines where id in (170, 197, 314, 395) order by i
 -- 1. Insert
 -- ============================================================
 
-with base as (
+with seillans as (
+  insert into public.cities (country_code, name)
+  values ('FR', 'Seillans')
+  returning id
+),
+base as (
   select max(substring(restaurant_code from 6)::int) as n
   from public.restaurants
   where restaurant_code ~ '^rest_[0-9]+$'
@@ -109,7 +121,11 @@ candidates (ord, name, city_id, country_code, address, lon, lat, phone,
     (8, 'Ofício', 'bfa199f5-40cf-444a-a64e-0087a7118e33'::uuid, 'PT',
         'Rua Nova da Trindade 11K, 1200-301 Lisboa',
         -9.1426207, 38.7124522, '+351910456440',
-        'https://www.paradigma.pt/venues/oficio-lisboa', null)
+        'https://www.paradigma.pt/venues/oficio-lisboa', null),
+    (9, 'Chez Hugo', (select id from seillans), 'FR',
+        '4 Rue de l''Hospice, 83440 Seillans',
+        6.643914, 43.63656, '+33494855470',
+        'https://www.chezhugo.fr/', null)
 ),
 coded as (
   select c.*, 'rest_' || lpad((base.n + c.ord)::text, greatest(4, length((base.n + c.ord)::text)), '0') as code
