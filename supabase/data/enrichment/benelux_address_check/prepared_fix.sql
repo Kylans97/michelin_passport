@@ -1,6 +1,6 @@
 -- Benelux address check: corrected addresses and pins for 70 Dutch venues.
 --
--- Written 2026-11-29. NOT APPLIED. Product owner, 2026-11-29: "kan je een
+-- Written 2026-11-29. APPLIED 2026-11-29 on the product owner's explicit go. Product owner, 2026-11-29: "kan je een
 -- check doen op alle addressen in de benelux? het adres van la provence
 -- klopte bijvoorbeeld al niet". QA-565..QA-572; evidence in review.csv and
 -- research_sources.json in this folder, method in README.md.

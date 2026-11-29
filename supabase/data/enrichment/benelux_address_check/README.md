@@ -2,7 +2,7 @@
 
 Product owner, 2026-11-29: "kan je een check doen op alle addressen in de
 benelux? het adres van la provence klopte bijvoorbeeld al niet".
-**Prepared, not applied.** QA-565 to QA-572.
+**Applied 2026-11-29** (`prepared_fix.sql`, one transaction). QA-565 to QA-572.
 
 ## What was checked
 
