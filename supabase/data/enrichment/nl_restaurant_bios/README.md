@@ -4,7 +4,10 @@ Product owner, 2026-11-29: "starting with the Netherlands, can we write a
 short bio on all the restaurants using text from their own website? When
 restaurants claim their page they can change it."
 
-**Status: prepared for review. Nothing is applied to production.**
+**Status:** the migration and the first two loads were applied to production
+on 2026-11-29 on the product owner's go ("you have the go for the bio's"):
+136 starting values, recorded on main. `selection_restaurant_bios_2_load.sql`
+(3 more) is prepared and not applied.
 
 ## Files
 
@@ -14,6 +17,7 @@ restaurants claim their page they can change it."
 | `nl_restaurant_bios_evidence.csv` | Per restaurant, the facts each bio rests on, as `fact \| page url \| original wording`, separated by ` \|\| `, so every claim can be checked against the site. |
 | `nl_restaurant_bios_load.sql` | Loads the 124 written bios into `venue_about_starting_values` in one transaction, resolving on `restaurant_code` + `country_code = 'NL'` (never on name). It refuses to write if any code doesn't resolve to exactly one NL restaurant, if any of them already has a starting value, if any bio has a sentence break dash or an award word, or if the loaded count isn't 124. |
 | `selection_restaurant_bios.csv`, `_evidence.csv`, `_load.sql` | The Mantelier Selection restaurants not in the NL file (12: three outside NL and nine Amsterdam additions), with the same columns plus `country_code`. The load resolves each row on `restaurant_code` and its own `country_code`, with the same guards. See "Mantelier Selection" below. |
+| `selection_restaurant_bios_2.csv`, `_evidence.csv`, `_load.sql` | Three Selection restaurants added after the first loads went live: InVINcible (Antwerp), Boon & de Koot and Wolf Atelier (Amsterdam). Same columns and the same guards, expected count 3. |
 | `../../../migrations/20261102110000_add_venue_about_starting_values.sql` | The table and the updated `venue_about_current` view. It must be applied before either load. |
 
 ## Where the text lives (the design)
@@ -133,10 +137,21 @@ Each of these bios was checked against the page text while it was written.
 Both loads were run one after the other on a stub database: 124 plus 12,
 no clash.
 
+### Three more, after the first loads went live
+
+InVINcible (rest_4237, Antwerp), Boon & de Koot (rest_4238) and Wolf
+Atelier (rest_4239), inserted into the Selection on 2026-11-29, all written,
+in `selection_restaurant_bios_2.csv`. InVINcible's site is a single page, so
+its bio is two sentences; the page also shows a guide score and a wine list
+award, which are left out. Boon & de Koot's catalogue URL is the group
+overview page (Zoldering, Boon & de Koot, Lof); the bio comes from the
+restaurant's own page at `/boonendekoot`. Production was checked read only
+first: no starting value or submission for any of the three. On a stub the
+three earlier and new loads ran in order (124, 12, 3) and a rerun of the
+new one was refused.
+
 ## Needs the product owner's go-ahead
 
-1. Apply migration `20261102110000_add_venue_about_starting_values.sql`.
-2. Run `nl_restaurant_bios_load.sql` and `selection_restaurant_bios_load.sql`
-   against production.
-3. Whether a bio from our own reading may show with no label. The app shows
+1. Run `selection_restaurant_bios_2_load.sql` against production.
+2. Whether a bio from our own reading may show with no label. The app shows
    it under the same "ABOUT" heading as a venue's own text.
