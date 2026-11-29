@@ -74,3 +74,7 @@ Tacite's Instagram (`tacite.amsterdam`) was supplied by the product owner on
 ## 2026-11-29: InVINcible (Antwerp), Boon & de Koot, Wolf Atelier (Amsterdam)
 
 `candidates_20261129d.csv` and `prepared_insert_20261129d.sql`, as `rest_4237` to `rest_4239`. **Applied 2026-11-29.** QA-583. Step 0 read against production (no duplicates, nothing within 150 m) and step 1 checked with `explain`. All three MICHELIN listed without a star (Boon & de Koot Bib Gourmand 2026): cuisines only, no award. InVINcible: the venue writes Haarstraat 9, MICHELIN 7, one building; coordinates from the Flanders address register. Boon & de Koot: BAG point for 173, no 171 in the BAG. No Place IDs yet.
+
+## 2026-11-29: sixteen in Lisbon, Madrid, Andalusia, València and Amsterdam
+
+`candidates_20261129e.csv` and `prepared_insert_20261129e.sql`, as `rest_4240` to `rest_4255`, with new city rows Estepona and Benalmádena. **Not applied.** Step 0 read against production (only Toki, a different venue, within 150 m) and step 1 checked with `explain`. Left out as already starred: Belcanto, Blossom, Cañabota. Karak carries `property_name` One Shot Mercat 09 (not a catalogue hotel). La Perla is the Benalmádena Pueblo restaurant the product owner chose; its house number (2 or 12) and postcode (29631 or 29639) differ between sources. Cávala has no website of its own.
