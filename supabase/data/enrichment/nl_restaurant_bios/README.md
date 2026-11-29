@@ -1,0 +1,104 @@
+# NL restaurant bios: starting values from each restaurant's own website
+
+Product owner, 2026-11-29: "starting with the Netherlands, can we write a
+short bio on all the restaurants using text from their own website? When
+restaurants claim their page they can change it."
+
+**Status: prepared for review. Nothing is applied to production.**
+
+## Files
+
+| File | What |
+|---|---|
+| `nl_restaurant_bios.csv` | One row per NL restaurant in production (144): `restaurant_code, name, bio, source_url, read_on, notes`. `source_url` lists every page read, space separated. Blank `bio` means not written; `notes` says why. |
+| `nl_restaurant_bios_evidence.csv` | Per restaurant, the facts each bio rests on, as `fact \| page url \| original wording`, separated by ` \|\| `, so every claim can be checked against the site. |
+| `nl_restaurant_bios_load.sql` | Loads the 124 written bios into `venue_about_starting_values` in one transaction, resolving on `restaurant_code` + `country_code = 'NL'` (never on name). It refuses to write if any code doesn't resolve to exactly one NL restaurant, if any of them already has a starting value, if any bio has a dash or an award word, or if the loaded count isn't 124. |
+| `../../../migrations/20261101950000_add_venue_about_starting_values.sql` | The table and the updated `venue_about_current` view. It must be applied before the load. |
+
+## Where the text lives (the design)
+
+There was no place for a bio written by us. `venue_about_submissions` holds
+the venue's own text, `venue_about_current` resolves the latest approved one,
+and `restaurants_full` has no about column. The migration adds
+`venue_about_starting_values (venue_type, venue_id, about_text, source_url,
+read_on)`. Only `service_role` writes to it; `anon` and `authenticated` can
+read it under RLS. `venue_about_current` keeps its four columns and adds
+`source` (`'venue'` or `'starting_value'`). The venue's latest approved text
+always wins, and ours shows only while the venue has none. Shipped builds
+read `about_text` from that view, so the bios appear with no app change. A
+manager's About editor prefills from the same view, so it opens on our text,
+ready to replace. Approving a venue's submission never deletes our row; the
+row just stops being shown.
+
+## How the bios were written (2026-11-29)
+
+- Production read only: 144 NL restaurants (`michelin_star` and
+  `editorial_selection`), 141 with a `website_url`, none with an about
+  submission of any status.
+- Each restaurant's own site was read: the home page plus at most a few
+  about, chef or restaurant pages on the same site. For a restaurant inside
+  a hotel, that was the hotel's page about the restaurant. No third party
+  sources were used.
+- Each bio is in English, two to four sentences, in our own words from facts
+  on the site. It names chefs only where the site does, never mentions
+  awards, contains no dashes (hyphenated proper names such as Sint-Oedenrode
+  or Pieter-Jan are kept as written), and leaves out prices, hours and
+  anything time limited.
+- Review pass: all 124 bios were read. Accents dropped by the drafting step
+  were restored (André, Geneviève, Juliën, Huwaë, Joëlle, Persévérance, Céu,
+  Dão). Phrasing that would go out of date was removed ("28 years",
+  "almost forty years", "some forty years ago", "now"). Umeno was cut to
+  four sentences. Each change is recorded in that row's `notes`.
+- Spot check: 16 bios (10 from the two batches read through an extraction
+  tool rather than raw HTML) were refetched with curl. Every proper name
+  and number in them appears on the pages read, apart from spelling
+  variants (Château, Noordzee, Nationaal). Key claims in six of them (Flore,
+  De Librije, Ciel Bleu, Petit Péché, Kaatje bij de Sluis, Restaurant 1857)
+  were matched to the site's own wording.
+
+## Counts
+
+124 written, 20 blank:
+
+- **No `website_url` (3):** Demain, Sense, Graphite by Peter Gast.
+- **Closed or closing (3):** The White Room by Jacob Jan Boerma ("officially
+  closed"), Noor ("The Final Chapter", last tables up to 9 December), Ron
+  Gastrobar (closing mid February 2027).
+- **Moving or changing hands (3):** Sabero (moves to Eindhoven on
+  1 February 2027), Restaurant Calva (site announces a new location at
+  Markt 53, Nootdorp; a draft bio is in `notes`), 't Lansink (farewell note
+  from Lars van Galen, operation passes to new owners "per 1 januari", year
+  not given).
+- **Site down (2):** Vista (connection refused), De Groene Lantaarn (agency
+  maintenance page).
+- **Site has nothing usable (8):** Bistro de la Mer, Restaurant 212,
+  Brut172 (JavaScript only), Studio, Spectrum, Rozewied, Troef, Sushi Oodo.
+- **Site not confirmed as this restaurant (1):** Remouillage. The catalogue
+  URL is `cafe.remouillage.com`, which gives no city, address or chef.
+
+## Data findings for review (not acted on)
+
+These came up while reading the sites. None was changed. Each is a catalogue
+question for the Michelin_Database changelog and `qa_issues.csv`, so each
+needs a human decision.
+
+- **Closures:** The White Room by Jacob Jan Boerma (closed), Noor (closing
+  December 2026), Ron Gastrobar (closing February 2027).
+- **Da Vinci (rest_0029):** its own /over-da-vinci/ page says it held its star
+  "van 1999 tot oktober 2026". Check against the 2027 edition.
+- **Addresses to check:** Restaurant Calva (new location on the Markt,
+  Nootdorp), Daalder (back at Lindengracht 90), Versaen (moves to Marktstraat
+  14, Hotel de Keurvorst, mid February 2027), Sabero (to Eindhoven, February
+  2027), Petit Péché (Amsterdam from November to April, Zandvoort from May to
+  September).
+- **City as stored vs site:** Herberg Onder de Linden is in Aduard (stored
+  as Groningen); Apicius is in Bakkum (stored as Castricum, of which Bakkum
+  is part).
+- **Website to check:** Remouillage (`cafe.remouillage.com`).
+
+## Needs the product owner's go-ahead
+
+1. Apply migration `20261101950000_add_venue_about_starting_values.sql`.
+2. Run `nl_restaurant_bios_load.sql` against production.
+3. Whether a bio from our own reading may show with no label. The app shows
+   it under the same "ABOUT" heading as a venue's own text.
