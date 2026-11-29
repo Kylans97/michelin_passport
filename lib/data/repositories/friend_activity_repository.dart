@@ -5,10 +5,12 @@ import '../../features/community/friends_plans.dart';
 import '../../models/planned_trip.dart';
 import '../../models/event.dart';
 import '../../models/event_attendance.dart';
+import '../../models/friend_venue_photo.dart';
 import '../../models/friendship.dart';
 import 'events_repository.dart' show publishedEventsOnly;
 import 'event_attendance_repository.dart';
 import 'friendship_repository.dart';
+import 'photo_repository.dart';
 import 'planned_trips_repository.dart';
 import 'venue_invite_repository.dart';
 import 'visit_wine_repository.dart';
@@ -179,6 +181,54 @@ class FriendActivityRepository {
       for (final row in (rows as List).cast<Map<String, dynamic>>())
         if (seen.add(row['user_id'] as String)) ?byId[row['user_id']],
     ];
+  }
+
+  /// Friends' photos of one restaurant or hotel, newest taken first —
+  /// "From your friends" on Restaurant/Hotel Detail. Only visits a friend
+  /// marked `friends` count (visits_read and photos_read already enforce
+  /// that; [VisitedRepository.loadSharedVisitsAt] filters on it too), so
+  /// a private visit's photos never appear. Four requests regardless of
+  /// how many friends: friends, their visits here, those visits' photos,
+  /// one batch of signed URLs (plus thumbnails when transforms are on).
+  Future<FriendVenuePhotos> loadFriendPhotosAtVenue({
+    required String entityType,
+    required String entityId,
+    int limit = 24,
+  }) async {
+    final friends = await _friends.getFriends();
+    if (friends.isEmpty) return FriendVenuePhotos.empty;
+    final byId = {for (final f in friends) f.friendId: f};
+    final visits = await _visits.loadSharedVisitsAt(
+      entityType: entityType,
+      entityId: entityId,
+      userIds: byId.keys.toList(),
+    );
+    if (visits.isEmpty) return FriendVenuePhotos.empty;
+    final visitById = {for (final v in visits) v.id: v};
+
+    final photoRepo = PhotoRepository(_client);
+    final photos = await photoRepo.loadPhotosForVisits(
+      visitById.keys.toList(),
+      limit: limit,
+    );
+    final items = [
+      for (final photo in photos)
+        if (visitById[photo.visitId] case final visit?)
+          if (byId[visit.userId] case final friend?)
+            FriendVenuePhoto(friend: friend, visit: visit, photo: photo),
+    ];
+    if (items.isEmpty) return FriendVenuePhotos.empty;
+
+    final paths = [for (final item in items) item.photo.storagePath];
+    final (urls, thumbnails) = await (
+      photoRepo.resolveDisplayUrls(paths),
+      photoRepo.resolveThumbnailUrls(paths),
+    ).wait;
+    return FriendVenuePhotos(
+      items: items,
+      urls: urls,
+      thumbnails: {...urls, ...thumbnails},
+    );
   }
 
   Future<Map<String, Event>> _eventsById(Set<String> ids) async {

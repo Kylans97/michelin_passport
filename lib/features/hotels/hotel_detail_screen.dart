@@ -53,6 +53,8 @@ import 'widgets/hotel_restaurants_card.dart';
 import 'widgets/hotel_stays_card.dart';
 import '../notifications/push_service.dart';
 import '../friends/widgets/venue_friends_been_row.dart';
+import '../friends/widgets/venue_friends_photos.dart';
+import '../stays/stay_detail_screen.dart';
 
 const _signInMessage = 'Sign in to save stays and wishlist hotels.';
 
@@ -837,6 +839,25 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
                     const SizedBox(height: CsSpacing.md),
                     PersonalPhotosPreview(latestVisitId: latestStay.id),
                   ],
+
+                  // Friends' photos from stays they shared with friends.
+                  // Members' photos, never the venue's gallery or cover;
+                  // personal state, so left out of the manager's preview.
+                  if (!widget.isPreview && isAuthenticated)
+                    VenueFriendsPhotos(
+                      entityType: 'hotel',
+                      entityId: hotel.id,
+                      onOpenVisit: (stay) => Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (_) => StayDetailScreen(
+                            hotel: hotel,
+                            stay: stay,
+                            linkToVenue: false,
+                          ),
+                        ),
+                      ),
+                    ),
 
                   if (hotel.hasMichelinRestaurant) ...[
                     const SectionDivider(),

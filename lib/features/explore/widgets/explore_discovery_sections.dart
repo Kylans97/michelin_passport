@@ -23,12 +23,13 @@ import 'explore_discovery_cards.dart';
 /// one Row previously forced the subtitle to compete with trailing for
 /// horizontal space, clipping it on narrow widths even though nothing sat
 /// directly beside it visually.
-class _DiscoverySectionHeader extends StatelessWidget {
+class DiscoverySectionHeader extends StatelessWidget {
   final String title;
   final String subtitle;
   final Widget? trailing;
 
-  const _DiscoverySectionHeader({
+  const DiscoverySectionHeader({
+    super.key,
     required this.title,
     required this.subtitle,
     this.trailing,
@@ -146,7 +147,7 @@ class WhatsOnSection extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          _DiscoverySectionHeader(
+          DiscoverySectionHeader(
             title: "WHAT'S ON",
             subtitle: 'Things worth making plans for.',
             trailing: _ViewAllLink(label: 'View all events', onTap: onViewAll),
@@ -203,7 +204,7 @@ class FreshFindsSection extends StatelessWidget {
             padding: const EdgeInsets.symmetric(
               horizontal: CsSpacing.pageHorizontal,
             ),
-            child: const _DiscoverySectionHeader(
+            child: const DiscoverySectionHeader(
               title: 'FRESH FINDS',
               subtitle: 'Found by you, added by us.',
             ),
@@ -212,7 +213,7 @@ class FreshFindsSection extends StatelessWidget {
           // Same row height as WorthTheJourneySection — ExploreFreshFindCard
           // shares its exact card shape/content proportions.
           SizedBox(
-            height: _restaurantRailHeight(context),
+            height: restaurantRailHeight(context),
             child: ListView.separated(
               scrollDirection: Axis.horizontal,
               padding: const EdgeInsets.symmetric(
@@ -238,7 +239,7 @@ class FreshFindsSection extends StatelessWidget {
 // fixed 340 and 176, sized for 1.6x, which left a third of every card blank.
 // The scaled parts grew by 4 with the 2026-11-19 type change (metadata went
 // from 14/20 to 14.5/21), caught overflowing at 1.6x and 2.0x.
-double _restaurantRailHeight(BuildContext context) =>
+double restaurantRailHeight(BuildContext context) =>
     186 + MediaQuery.textScalerOf(context).scale(90);
 
 double _hotelRailHeight(BuildContext context) =>
@@ -275,7 +276,7 @@ class WorthTheJourneySection extends StatelessWidget {
             padding: const EdgeInsets.symmetric(
               horizontal: CsSpacing.pageHorizontal,
             ),
-            child: const _DiscoverySectionHeader(
+            child: const DiscoverySectionHeader(
               title: 'WORTH THE JOURNEY',
               subtitle: 'Tables carrying real distinction.',
             ),
@@ -283,9 +284,9 @@ class WorthTheJourneySection extends StatelessWidget {
           const SizedBox(height: CsSpacing.base),
           // A ListView can't use IntrinsicHeight to size itself (a lazy
           // Viewport doesn't support intrinsic-dimension queries), so this
-          // is worked out: see _restaurantRailHeight.
+          // is worked out: see restaurantRailHeight.
           SizedBox(
-            height: _restaurantRailHeight(context),
+            height: restaurantRailHeight(context),
             child: ListView.separated(
               scrollDirection: Axis.horizontal,
               padding: const EdgeInsets.symmetric(
@@ -337,14 +338,14 @@ class MantelierLatestSection extends StatelessWidget {
             padding: const EdgeInsets.symmetric(
               horizontal: CsSpacing.pageHorizontal,
             ),
-            child: const _DiscoverySectionHeader(
+            child: const DiscoverySectionHeader(
               title: "MANTELIER'S LATEST",
               subtitle: 'New to our own Selection.',
             ),
           ),
           const SizedBox(height: CsSpacing.base),
           SizedBox(
-            height: _restaurantRailHeight(context),
+            height: restaurantRailHeight(context),
             child: ListView.separated(
               scrollDirection: Axis.horizontal,
               padding: const EdgeInsets.symmetric(
@@ -392,7 +393,7 @@ class StayALittleLongerSection extends StatelessWidget {
             padding: const EdgeInsets.symmetric(
               horizontal: CsSpacing.pageHorizontal,
             ),
-            child: const _DiscoverySectionHeader(
+            child: const DiscoverySectionHeader(
               title: 'STAY A LITTLE LONGER',
               subtitle: 'Hotels worth extending your trip for.',
             ),

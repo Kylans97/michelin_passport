@@ -79,6 +79,26 @@ class PhotoRepository {
         .toList();
   }
 
+  // The photos on several visits at once, newest-taken first, at most
+  // [limit]: friends' photos of one venue (VenueFriendsPhotos). photos_read
+  // returns a friend's photo only when its visit is marked `friends`.
+  Future<List<VisitPhoto>> loadPhotosForVisits(
+    List<String> visitIds, {
+    int limit = 24,
+  }) async {
+    if (visitIds.isEmpty) return const [];
+    final rows = await _client
+        .from('photos')
+        .select(_photoColumns)
+        .inFilter('visit_id', visitIds)
+        .eq('is_public', true)
+        .order('taken_at', ascending: false, nullsFirst: false)
+        .limit(limit);
+    return (rows as List)
+        .map((row) => VisitPhoto.fromJson(row as Map<String, dynamic>))
+        .toList();
+  }
+
   // Signed, time-limited URLs for a batch of storage paths — one request
   // regardless of how many photos, never one per photo. The bucket is
   // private, so this is the only way to actually display an image; the

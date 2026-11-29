@@ -61,6 +61,8 @@ import 'widgets/restaurant_info_card.dart';
 import 'widgets/restaurant_visits_card.dart';
 import '../notifications/push_service.dart';
 import '../friends/widgets/venue_friends_been_row.dart';
+import '../friends/widgets/venue_friends_photos.dart';
+import '../visits/visit_detail_screen.dart';
 import '../wishlist/planned_month_flow.dart';
 
 const _signInMessage = 'Sign in to save visits and wishlist restaurants.';
@@ -1083,6 +1085,25 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                     const SizedBox(height: CsSpacing.md),
                     PersonalPhotosPreview(latestVisitId: latestVisit.id),
                   ],
+
+                  // Friends' photos from visits they shared with friends.
+                  // Members' photos, never the venue's gallery or cover;
+                  // personal state, so left out of the manager's preview.
+                  if (!widget.isPreview && isAuthenticated)
+                    VenueFriendsPhotos(
+                      entityType: 'restaurant',
+                      entityId: restaurant.id,
+                      onOpenVisit: (visit) => Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (_) => VisitDetailScreen(
+                            restaurant: restaurant,
+                            visit: visit,
+                            linkToVenue: false,
+                          ),
+                        ),
+                      ),
+                    ),
 
                   if (hasHotelBadge) ...[
                     const SectionDivider(),

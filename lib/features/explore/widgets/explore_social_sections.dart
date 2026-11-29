@@ -1,0 +1,148 @@
+import 'package:flutter/material.dart';
+import '../../../core/theme/cs_spacing.dart';
+import '../../../models/passport_venue.dart';
+import '../social_selectors.dart';
+import 'explore_discovery_cards.dart';
+import 'explore_discovery_sections.dart'
+    show DiscoverySectionHeader, restaurantRailHeight;
+
+// Explore's social sections (testers' feedback and product owner
+// decisions, 2026-11-29): sections inside the existing feed, never a
+// separate screen, each rendering nothing at all (no header, no empty
+// state) until it has something to show, like every other discovery
+// section. Friends appear by name; other members only as a total.
+
+/// A titled, horizontally scrolling rail of [ExploreSocialVenueCard]s,
+/// the same rhythm and row height as Worth the Journey.
+class _SocialRail extends StatelessWidget {
+  final String title;
+  final String subtitle;
+  final List<Widget> cards;
+
+  const _SocialRail({
+    required this.title,
+    required this.subtitle,
+    required this.cards,
+  });
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(top: CsSpacing.section),
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Padding(
+          padding: const EdgeInsets.symmetric(
+            horizontal: CsSpacing.pageHorizontal,
+          ),
+          child: DiscoverySectionHeader(title: title, subtitle: subtitle),
+        ),
+        const SizedBox(height: CsSpacing.base),
+        SizedBox(
+          height: restaurantRailHeight(context),
+          child: ListView.separated(
+            scrollDirection: Axis.horizontal,
+            padding: const EdgeInsets.symmetric(
+              horizontal: CsSpacing.pageHorizontal,
+            ),
+            itemCount: cards.length,
+            separatorBuilder: (_, _) => const SizedBox(width: CsSpacing.md),
+            itemBuilder: (_, i) => cards[i],
+          ),
+        ),
+      ],
+    ),
+  );
+}
+
+/// "FROM YOUR FRIENDS": friends' recent visits they shared with friends,
+/// each with the visit's own photo where there is one. Tapping opens the
+/// friend's visit.
+class FromYourFriendsSection extends StatelessWidget {
+  final List<FriendVisitItem> items;
+  final ValueChanged<FriendVisitItem> onTapVisit;
+
+  const FromYourFriendsSection({
+    super.key,
+    required this.items,
+    required this.onTapVisit,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    if (items.isEmpty) return const SizedBox.shrink();
+    return _SocialRail(
+      title: 'FROM YOUR FRIENDS',
+      subtitle: 'Where your friends have been lately.',
+      cards: [
+        for (final item in items)
+          ExploreSocialVenueCard(
+            venue: item.venue,
+            note: friendVisitLabel(item),
+            photoUrl: item.photoUrl,
+            onTap: () => onTapVisit(item),
+          ),
+      ],
+    );
+  }
+}
+
+/// "YOUR FRIENDS' FAVOURITES": places friends scored highest that the
+/// viewer hasn't been to. Names, never a score.
+class FriendsFavouritesSection extends StatelessWidget {
+  final List<FriendFavourite> favourites;
+  final ValueChanged<PassportVenue> onTapVenue;
+
+  const FriendsFavouritesSection({
+    super.key,
+    required this.favourites,
+    required this.onTapVenue,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    if (favourites.isEmpty) return const SizedBox.shrink();
+    return _SocialRail(
+      title: "YOUR FRIENDS' FAVOURITES",
+      subtitle: 'Places they loved that you have yet to try.',
+      cards: [
+        for (final favourite in favourites)
+          ExploreSocialVenueCard(
+            venue: favourite.venue,
+            note: friendsLovedLabel(favourite.friends),
+            onTap: () => onTapVenue(favourite.venue),
+          ),
+      ],
+    );
+  }
+}
+
+/// "POPULAR WITH MEMBERS": anonymous totals only, from visits members
+/// shared with friends, at least three other members per place.
+class PopularWithMembersSection extends StatelessWidget {
+  final List<PopularVenue> venues;
+  final ValueChanged<PassportVenue> onTapVenue;
+
+  const PopularWithMembersSection({
+    super.key,
+    required this.venues,
+    required this.onTapVenue,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    if (venues.isEmpty) return const SizedBox.shrink();
+    return _SocialRail(
+      title: 'POPULAR WITH MEMBERS',
+      subtitle: 'Where members have been this past year.',
+      cards: [
+        for (final popular in venues)
+          ExploreSocialVenueCard(
+            venue: popular.venue,
+            note: popularLabel(popular.memberCount),
+            onTap: () => onTapVenue(popular.venue),
+          ),
+      ],
+    );
+  }
+}

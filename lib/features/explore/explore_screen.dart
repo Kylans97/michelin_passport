@@ -18,6 +18,7 @@ import '../../core/widgets/cs_search_field.dart';
 import '../../core/widgets/floating_nav_bar.dart';
 import '../../data/repositories/editorial_selection_repository.dart';
 import '../../data/repositories/events_repository.dart';
+import '../../data/repositories/explore_social_repository.dart';
 import '../../data/repositories/hotel_repository.dart';
 import '../../data/repositories/journey_repository.dart';
 import '../../data/repositories/vineyard_repository.dart';
@@ -26,11 +27,14 @@ import '../../models/cuisine_family.dart';
 import '../../models/event.dart';
 import '../../models/hotel.dart';
 import '../../models/journey.dart';
+import '../../models/passport_venue.dart';
 import '../../models/restaurant.dart';
 import '../../models/venue_country.dart';
 import '../../models/vineyard.dart';
 import '../events/event_detail_screen.dart';
 import '../events/events_screen.dart';
+import '../friends/friend_profile_screen.dart'
+    show FriendVenueVisit, openVisitDetail;
 import '../guides/guides_screen.dart';
 import '../guides/widgets/guide_destination_row.dart';
 import '../hotels/hotel_detail_screen.dart';
@@ -42,10 +46,12 @@ import 'explore_view_model.dart';
 import 'models/explore_filters.dart'
     show RestaurantAwardFilter, HotelKeysFilter;
 import 'explore_signals.dart';
+import 'social_selectors.dart';
 import 'models/explore_search_results.dart';
 import 'models/explore_search_type.dart';
 import 'widgets/explore_discovery_sections.dart';
 import 'widgets/explore_search_results_view.dart';
+import 'widgets/explore_social_sections.dart';
 
 /// Explore — Mantelier's discovery front door. Two mutually exclusive
 /// modes, switched purely by whether the search query is empty (see
@@ -69,8 +75,10 @@ import 'widgets/explore_search_results_view.dart';
 /// EventsRepository.loadEvents(), and buildIlikeOrFilter's own note on the
 /// untrimmed-query bug this already fixed).
 ///
-/// Catalogue-read-only, same as before this redesign: no visited or
-/// wishlist state surfaces here.
+/// Discovery also carries three social sections (testers' feedback,
+/// 2026-11-29): "From your friends" and "Your friends' favourites" from
+/// visits friends shared with friends, and "Popular with members" as
+/// anonymous totals only. Each is hidden until it has something to show.
 class ExploreScreen extends StatefulWidget {
   const ExploreScreen({super.key});
 
@@ -135,6 +143,16 @@ class _ExploreScreenState extends State<ExploreScreen> {
   late final Future<List<SelectionEntry>> _selectionFuture = _selectionRepo
       .loadCurrent()
       .catchError((Object _) => const <SelectionEntry>[]);
+
+  // The social sections. Each degrades to "nothing to show" on failure,
+  // like every other discovery section.
+  late final _socialRepo = ExploreSocialRepository(Supabase.instance.client);
+  late final Future<ExploreFriendsFeed> _friendsFeedFuture = _socialRepo
+      .loadFriendsFeed()
+      .catchError((Object _) => ExploreFriendsFeed.empty);
+  late final Future<List<PopularVenue>> _popularFuture = _socialRepo
+      .loadPopularWithMembers()
+      .catchError((Object _) => const <PopularVenue>[]);
 
   // Search mode's country picker options — doesn't depend on the query or
   // any other filter, only on which countries exist in each catalogue.
@@ -476,6 +494,14 @@ class _ExploreScreenState extends State<ExploreScreen> {
     ),
   );
 
+  void _openVenue(PassportVenue venue) => switch (venue) {
+    RestaurantVenue(:final restaurant) => _openRestaurant(restaurant),
+    HotelVenue(:final hotel) => _openHotel(hotel),
+  };
+
+  void _openFriendVisit(FriendVisitItem item) =>
+      openVisitDetail(context, FriendVenueVisit(item.venue, item.visit));
+
   void _openEventsScreen() => Navigator.push(
     context,
     MaterialPageRoute(builder: (_) => const EventsScreen()),
@@ -592,6 +618,17 @@ class _ExploreScreenState extends State<ExploreScreen> {
         ),
       ),
     ),
+    // What friends have been up to, right under What's On: the human
+    // factor testers missed (2026-11-29).
+    SliverToBoxAdapter(
+      child: FutureBuilder<ExploreFriendsFeed>(
+        future: _friendsFeedFuture,
+        builder: (context, snap) => FromYourFriendsSection(
+          items: snap.data?.recent ?? const [],
+          onTapVisit: _openFriendVisit,
+        ),
+      ),
+    ),
     // Directly below What's On (product owner, 2026-10-28): the newest
     // restaurants in our own Selection.
     SliverToBoxAdapter(
@@ -635,6 +672,24 @@ class _ExploreScreenState extends State<ExploreScreen> {
             onTapEvent: _openEvent,
           );
         },
+      ),
+    ),
+    SliverToBoxAdapter(
+      child: FutureBuilder<ExploreFriendsFeed>(
+        future: _friendsFeedFuture,
+        builder: (context, snap) => FriendsFavouritesSection(
+          favourites: snap.data?.favourites ?? const [],
+          onTapVenue: _openVenue,
+        ),
+      ),
+    ),
+    SliverToBoxAdapter(
+      child: FutureBuilder<List<PopularVenue>>(
+        future: _popularFuture,
+        builder: (context, snap) => PopularWithMembersSection(
+          venues: snap.data ?? const [],
+          onTapVenue: _openVenue,
+        ),
       ),
     ),
     SliverToBoxAdapter(

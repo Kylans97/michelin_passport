@@ -7,6 +7,7 @@ import '../../../core/widgets/key_row.dart';
 import '../../../core/widgets/star_row.dart';
 import '../../../models/event.dart';
 import '../../../models/hotel.dart';
+import '../../../models/passport_venue.dart';
 import '../../../models/restaurant.dart';
 import '../../events/event_date_format.dart';
 import '../discovery_selectors.dart'
@@ -552,6 +553,127 @@ class ExploreFreshFindCard extends StatelessWidget {
                         overflow: TextOverflow.ellipsis,
                         style: CsTypography.metadata,
                       ),
+                  ],
+                ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// One card in Explore's social sections ("From your friends", "Your
+/// friends' favourites", "Popular with members"): the same shape as
+/// [ExploreDiscoveryRestaurantCard], for a restaurant or a hotel, with one
+/// line saying why it is here ([note]) in place of the award line.
+///
+/// [photoUrl] is a friend's own visit photo on "From your friends"; it
+/// stays on this card and never becomes the venue's photo anywhere else.
+/// Without one, the venue's card photo, else its line drawing.
+class ExploreSocialVenueCard extends StatelessWidget {
+  final PassportVenue venue;
+  final String note;
+  final String? photoUrl;
+  final VoidCallback onTap;
+
+  static const double width = ExploreDiscoveryRestaurantCard.width;
+
+  const ExploreSocialVenueCard({
+    super.key,
+    required this.venue,
+    required this.note,
+    required this.onTap,
+    this.photoUrl,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    final (location, drawing) = switch (venue) {
+      RestaurantVenue(:final restaurant) => (
+        _locationOf(
+          flagEmoji: restaurant.flagEmoji,
+          cityName: restaurant.cityName,
+        ),
+        HeaderDrawing.restaurant(restaurant.id),
+      ),
+      HotelVenue(:final hotel) => (
+        _locationOf(flagEmoji: hotel.flagEmoji, cityName: hotel.cityName),
+        HeaderDrawing.hotel(hotel.id),
+      ),
+    };
+    switch (venue) {
+      case RestaurantVenue(:final restaurant):
+        trackImpression(
+          AnalyticsEntityType.restaurant,
+          restaurant.id,
+          ImpressionSurface.explore,
+        );
+      case HotelVenue(:final hotel):
+        trackImpression(
+          AnalyticsEntityType.hotel,
+          hotel.id,
+          ImpressionSurface.explore,
+        );
+    }
+    final ownPhoto = photoUrl;
+
+    return Material(
+      color: Colors.transparent,
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(CsRadius.card),
+        child: Container(
+          width: width,
+          decoration: BoxDecoration(
+            color: AppColors.ivory,
+            borderRadius: BorderRadius.circular(CsRadius.card),
+            border: Border.all(color: AppColors.subtleBorderLight, width: 0.5),
+          ),
+          clipBehavior: Clip.antiAlias,
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              AspectRatio(
+                aspectRatio: 4 / 3,
+                child: ownPhoto != null
+                    ? _DiscoveryImage(imageUrl: ownPhoto, drawing: drawing)
+                    : _DiscoveryImage(
+                        imageUrl: venue.cardImageUrl,
+                        drawing: drawing,
+                        framing: venue.cardFraming,
+                      ),
+              ),
+              Padding(
+                padding: const EdgeInsets.all(CsSpacing.md),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      venue.name,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: CsTypography.bodyMedium,
+                    ),
+                    const SizedBox(height: 2),
+                    if (location.isNotEmpty)
+                      Text(
+                        location,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: CsTypography.metadata,
+                      ),
+                    const SizedBox(height: CsSpacing.xs),
+                    Text(
+                      note,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: CsTypography.metadata.copyWith(
+                        color: AppColors.forestGreen,
+                        fontWeight: FontWeight.w600,
+                      ),
+                    ),
                   ],
                 ),
               ),
