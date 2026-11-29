@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import '../../data/repositories/member_instagram_repository.dart';
 import '../../core/analytics/analytics_properties.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/theme/cs_spacing.dart';
@@ -175,6 +176,9 @@ class _FriendProfileScreenState extends State<FriendProfileScreen>
     Supabase.instance.client,
   );
   late final _tripsRepo = PlannedTripsRepository(Supabase.instance.client);
+  // The friend's Instagram (20261101900000), loaded on its own so the
+  // profile never waits for it.
+  String? _instagram;
   // Constructed eagerly in initState, NOT as a `late final` field
   // initializer: `late final x = TabController(...)` only actually runs
   // the initializer the first time `x` is read, and this widget's own
@@ -207,6 +211,12 @@ class _FriendProfileScreenState extends State<FriendProfileScreen>
   }
 
   void _load() {
+    MemberInstagramRepository(Supabase.instance.client)
+        .forUser(widget.userId)
+        .then((h) {
+          if (mounted) setState(() => _instagram = h);
+        })
+        .catchError((_) {});
     setState(() {
       _future = _repo.getProfileIdentity(widget.userId);
       _layoutFuture = null;
@@ -558,6 +568,7 @@ class _FriendProfileScreenState extends State<FriendProfileScreen>
                 },
                 onBlock: () => _blockUser(_labelFor(identity)),
                 onReport: _reportProfile,
+                instagramHandle: _instagram,
               );
             }
             return FutureBuilder<FriendProfileLayoutData>(
@@ -587,6 +598,7 @@ class _FriendProfileScreenState extends State<FriendProfileScreen>
                         onRemoveFriend: _removeFriend,
                         onBlock: () => _blockUser(data.friendName),
                         onReport: _reportProfile,
+                        instagramHandle: _instagram,
                       ),
                     ),
                     SliverPersistentHeader(

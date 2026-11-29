@@ -3,6 +3,7 @@ import '../../../core/constants/app_colors.dart';
 import '../../../core/theme/cs_spacing.dart';
 import '../../../core/theme/cs_typography.dart';
 import 'friend_profile_widgets.dart';
+import 'member_instagram_link.dart';
 
 /// The scrolls-away top of the friend-profile header: topbar (back
 /// chevron, "⋯" menu), the friend's + viewer's overlapping avatars, name,
@@ -23,6 +24,9 @@ class FriendProfileHeaderTop extends StatelessWidget {
   final VoidCallback onBlock;
   final VoidCallback onReport;
 
+  /// The friend's own Instagram handle (20261101900000); nothing when null.
+  final String? instagramHandle;
+
   const FriendProfileHeaderTop({
     super.key,
     required this.friendPhoto,
@@ -37,6 +41,7 @@ class FriendProfileHeaderTop extends StatelessWidget {
     required this.onRemoveFriend,
     required this.onBlock,
     required this.onReport,
+    this.instagramHandle,
   });
 
   @override
@@ -104,6 +109,10 @@ class FriendProfileHeaderTop extends StatelessWidget {
                 color: AppColors.secondaryOnDark,
               ),
             ),
+            if (instagramHandle != null) ...[
+              const SizedBox(height: 6),
+              MemberInstagramLink(handle: instagramHandle!),
+            ],
           ],
         ),
       ),

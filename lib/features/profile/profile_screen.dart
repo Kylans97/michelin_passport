@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import '../../data/repositories/member_instagram_repository.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/theme/cs_spacing.dart';
@@ -979,6 +980,11 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
   late final _usernameCtrl = TextEditingController(
     text: widget.initialUsername ?? '',
   );
+  // The member's own Instagram (20261101900000): every member who may see
+  // this profile sees it. Loaded here; written only when it changed.
+  final _instagramCtrl = TextEditingController();
+  String? _initialInstagram;
+  late final _instagramRepo = MemberInstagramRepository(Supabase.instance.client);
   // Internal-only field (see UserProfile.homeCountryCode's own doc comment)
   // — never shown to other users, so this sheet is the only place it's
   // ever read back after being set.
@@ -1000,6 +1006,11 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
   void initState() {
     super.initState();
     _loadPrivate();
+    _instagramRepo.mine(widget.userId).then((h) {
+      if (!mounted) return;
+      _initialInstagram = h;
+      if (_instagramCtrl.text.isEmpty && h != null) _instagramCtrl.text = h;
+    }).catchError((_) {});
     final code = widget.initialHomeCountryCode;
     if (code == null) {
       _countryResolved = true;
@@ -1018,6 +1029,7 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
   void dispose() {
     _nameCtrl.dispose();
     _usernameCtrl.dispose();
+    _instagramCtrl.dispose();
     super.dispose();
   }
 
@@ -1095,6 +1107,13 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
       setState(() => _error = usernameError);
       return;
     }
+    final instagramText = _instagramCtrl.text.trim();
+    final instagram =
+        instagramText.isEmpty ? null : normalizeMemberInstagram(instagramText);
+    if (instagramText.isNotEmpty && instagram == null) {
+      setState(() => _error = "That doesn't look like an Instagram handle");
+      return;
+    }
 
     setState(() {
       _saving = true;
@@ -1110,6 +1129,9 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
       // null-means-untouched convention can't express "clear this field",
       // which is exactly why updateHomeCountryCode is separate (see its
       // own doc comment).
+      if (instagram != _initialInstagram) {
+        await _instagramRepo.setMine(widget.userId, instagram);
+      }
       if (_country?.code != widget.initialHomeCountryCode) {
         await widget.profileRepo.updateHomeCountryCode(
           userId: widget.userId,
@@ -1201,6 +1223,18 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
               CsTextField(label: 'Name', controller: _nameCtrl),
               const SizedBox(height: CsSpacing.lg),
               CsTextField(label: 'Username', controller: _usernameCtrl),
+              const SizedBox(height: CsSpacing.lg),
+              CsTextField(
+                label: 'Instagram',
+                controller: _instagramCtrl,
+                hintText: 'your.handle',
+                keyboardType: TextInputType.url,
+              ),
+              const SizedBox(height: 6),
+              Text(
+                'Optional. Members who can see your profile can open it.',
+                style: CsTypography.metadata.copyWith(color: AppColors.taupe),
+              ),
               const SizedBox(height: CsSpacing.lg),
               _CountryField(
                 country: _country,

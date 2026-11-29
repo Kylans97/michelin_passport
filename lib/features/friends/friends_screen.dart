@@ -1,3 +1,7 @@
+import '../../data/repositories/member_instagram_repository.dart';
+import '../../data/repositories/venue_instagram_repository.dart'
+    show instagramProfileUri;
+import 'package:url_launcher/url_launcher.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -57,12 +61,26 @@ class _FriendsScreenState extends State<FriendsScreen> {
     _load();
   }
 
+  // Friends' Instagram handles (20261101900000), loaded after the list so
+  // the list never waits for them.
+  Map<String, String> _instagram = const {};
+
   void _load() {
     setState(() {
       _friendsFuture = _repo.getFriends();
       _incomingFuture = _repo.getIncomingRequests();
       _outgoingFuture = _repo.getOutgoingRequests();
     });
+    _friendsFuture
+        .then(
+          (friends) => MemberInstagramRepository(
+            Supabase.instance.client,
+          ).forUsers([for (final f in friends) f.friendId]),
+        )
+        .then((map) {
+          if (mounted) setState(() => _instagram = map);
+        })
+        .catchError((_) {});
   }
 
   void _showSnack(String message, {bool isError = false}) {
@@ -271,6 +289,7 @@ class _FriendsScreenState extends State<FriendsScreen> {
                           future: _friendsFuture,
                           onTapFriend: (f) => _openProfile(f.friendId),
                           onRemove: _removeFriend,
+                          instagram: _instagram,
                           onShareLink: _openInvite,
                           linksVersion: _linksVersion,
                           onLinksChanged: _load,
@@ -327,6 +346,7 @@ class _FriendsTab extends StatelessWidget {
   final Future<List<Friendship>> future;
   final ValueChanged<Friendship> onTapFriend;
   final ValueChanged<Friendship> onRemove;
+  final Map<String, String> instagram;
   final VoidCallback onShareLink;
   final int linksVersion;
   final VoidCallback onLinksChanged;
@@ -334,6 +354,7 @@ class _FriendsTab extends StatelessWidget {
     required this.future,
     required this.onTapFriend,
     required this.onRemove,
+    this.instagram = const {},
     required this.onShareLink,
     required this.linksVersion,
     required this.onLinksChanged,
@@ -431,14 +452,32 @@ class _FriendsTab extends StatelessWidget {
             username: friend.username,
             avatarUrl: friend.avatarUrl,
             onTap: () => onTapFriend(friend),
-            trailing: IconButton(
-              icon: const Icon(
-                Icons.more_horiz_rounded,
-                color: AppColors.taupe,
-                size: 20,
-              ),
-              tooltip: 'Remove friend',
-              onPressed: () => onRemove(friend),
+            trailing: Row(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                if (instagram[friend.friendId] case final handle?)
+                  IconButton(
+                    icon: const Icon(
+                      Icons.camera_alt_outlined,
+                      color: AppColors.forestGreen,
+                      size: 20,
+                    ),
+                    tooltip: '@$handle on Instagram',
+                    onPressed: () => launchUrl(
+                      instagramProfileUri(handle),
+                      mode: LaunchMode.externalApplication,
+                    ),
+                  ),
+                IconButton(
+                  icon: const Icon(
+                    Icons.more_horiz_rounded,
+                    color: AppColors.taupe,
+                    size: 20,
+                  ),
+                  tooltip: 'Remove friend',
+                  onPressed: () => onRemove(friend),
+                ),
+              ],
             ),
           );
         },

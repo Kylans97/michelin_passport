@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'member_instagram_link.dart';
 import '../../../core/constants/app_colors.dart';
 import '../../../core/theme/cs_spacing.dart';
 import '../../../core/theme/cs_typography.dart';
@@ -30,6 +31,10 @@ class NonFriendProfile extends StatelessWidget {
   final VoidCallback onBlock;
   final VoidCallback onReport;
 
+  /// Their Instagram handle (20261101900000), for every member who may
+  /// see this profile; nothing when null.
+  final String? instagramHandle;
+
   const NonFriendProfile({
     super.key,
     required this.identity,
@@ -39,6 +44,7 @@ class NonFriendProfile extends StatelessWidget {
     required this.onDecline,
     required this.onBlock,
     required this.onReport,
+    this.instagramHandle,
   });
 
   String get _name => identity.displayName?.trim().isNotEmpty == true
@@ -115,6 +121,10 @@ class NonFriendProfile extends StatelessWidget {
                         color: AppColors.secondaryOnDark,
                       ),
                     ),
+                  ],
+                  if (instagramHandle != null) ...[
+                    const SizedBox(height: 6),
+                    MemberInstagramLink(handle: instagramHandle!),
                   ],
                   const SizedBox(height: CsSpacing.xl),
                   Container(
