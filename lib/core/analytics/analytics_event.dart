@@ -160,7 +160,58 @@ enum AnalyticsEvent {
 
   /// An Explore search filter (type, country, stars, Keys) changed. Never
   /// carries the chosen value.
-  exploreFilterApplied;
+  exploreFilterApplied,
+
+  // ── Features added 2026-11-29 (20261102120000) ─────────────────────────
+  // Each written to app_usage_events by name only, after the action
+  // succeeded; no ids, no typed text.
+  /// A friend's visit opened from Explore's "From your friends" section.
+  exploreFriendsVisitOpened,
+
+  /// A venue opened from Explore's "Your friends' favourites" section.
+  exploreFriendsFavouriteOpened,
+
+  /// A friend's profile opened from Explore's "Friends with your taste" section.
+  exploreTasteFriendOpened,
+
+  /// A venue opened from Explore's "Popular with members" section.
+  explorePopularOpened,
+
+  /// A venue opened from Explore's "Most saved" section.
+  exploreMostSavedOpened,
+
+  /// A friend's visit photo opened from a venue page.
+  friendPhotoOpened,
+
+  /// A friend request sent from "People you may know", after the request succeeded.
+  friendSuggestionAdded,
+
+  /// Another member's Instagram link opened.
+  memberInstagramOpened,
+
+  /// The member saved changed About you fields.
+  profileAboutSaved,
+
+  /// The member saved a changed Instagram handle.
+  profileInstagramSaved,
+
+  /// A visit saved that earns no stamp (20261101930000); the member saw the Visited note.
+  visitSavedWithoutStamp,
+
+  /// A member created a list, after the write succeeded.
+  memberListCreated,
+
+  /// A venue added to one of the member's lists, after the write succeeded.
+  memberListEntryAdded,
+
+  /// A list's share sheet opened with its link.
+  memberListShared,
+
+  /// A member saved a recommendation of a venue for friends.
+  venueRecommendationSaved,
+
+  /// The My wines layer chosen on the globe.
+  myWinesGlobeOpened;
 
   /// The canonical `snake_case` wire name — the only place any of these
   /// strings is spelled out. A future provider adapter (or the debug
@@ -208,6 +259,23 @@ enum AnalyticsEvent {
     AnalyticsEvent.screenOpened => 'screen_opened',
     AnalyticsEvent.exploreSearchPerformed => 'explore_search_performed',
     AnalyticsEvent.exploreFilterApplied => 'explore_filter_applied',
+    AnalyticsEvent.exploreFriendsVisitOpened => 'explore_friends_visit_opened',
+    AnalyticsEvent.exploreFriendsFavouriteOpened =>
+      'explore_friends_favourite_opened',
+    AnalyticsEvent.exploreTasteFriendOpened => 'explore_taste_friend_opened',
+    AnalyticsEvent.explorePopularOpened => 'explore_popular_opened',
+    AnalyticsEvent.exploreMostSavedOpened => 'explore_most_saved_opened',
+    AnalyticsEvent.friendPhotoOpened => 'friend_photo_opened',
+    AnalyticsEvent.friendSuggestionAdded => 'friend_suggestion_added',
+    AnalyticsEvent.memberInstagramOpened => 'member_instagram_opened',
+    AnalyticsEvent.profileAboutSaved => 'profile_about_saved',
+    AnalyticsEvent.profileInstagramSaved => 'profile_instagram_saved',
+    AnalyticsEvent.visitSavedWithoutStamp => 'visit_saved_without_stamp',
+    AnalyticsEvent.memberListCreated => 'member_list_created',
+    AnalyticsEvent.memberListEntryAdded => 'member_list_entry_added',
+    AnalyticsEvent.memberListShared => 'member_list_shared',
+    AnalyticsEvent.venueRecommendationSaved => 'venue_recommendation_saved',
+    AnalyticsEvent.myWinesGlobeOpened => 'my_wines_globe_opened',
   };
 }
 

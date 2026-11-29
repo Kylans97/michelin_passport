@@ -52,6 +52,22 @@ void main() {
         AnalyticsEvent.screenOpened: 'screen_opened',
         AnalyticsEvent.exploreSearchPerformed: 'explore_search_performed',
         AnalyticsEvent.exploreFilterApplied: 'explore_filter_applied',
+        AnalyticsEvent.exploreFriendsVisitOpened: 'explore_friends_visit_opened',
+        AnalyticsEvent.exploreFriendsFavouriteOpened: 'explore_friends_favourite_opened',
+        AnalyticsEvent.exploreTasteFriendOpened: 'explore_taste_friend_opened',
+        AnalyticsEvent.explorePopularOpened: 'explore_popular_opened',
+        AnalyticsEvent.exploreMostSavedOpened: 'explore_most_saved_opened',
+        AnalyticsEvent.friendPhotoOpened: 'friend_photo_opened',
+        AnalyticsEvent.friendSuggestionAdded: 'friend_suggestion_added',
+        AnalyticsEvent.memberInstagramOpened: 'member_instagram_opened',
+        AnalyticsEvent.profileAboutSaved: 'profile_about_saved',
+        AnalyticsEvent.profileInstagramSaved: 'profile_instagram_saved',
+        AnalyticsEvent.visitSavedWithoutStamp: 'visit_saved_without_stamp',
+        AnalyticsEvent.memberListCreated: 'member_list_created',
+        AnalyticsEvent.memberListEntryAdded: 'member_list_entry_added',
+        AnalyticsEvent.memberListShared: 'member_list_shared',
+        AnalyticsEvent.venueRecommendationSaved: 'venue_recommendation_saved',
+        AnalyticsEvent.myWinesGlobeOpened: 'my_wines_globe_opened',
       };
 
       for (final event in AnalyticsEvent.values) {

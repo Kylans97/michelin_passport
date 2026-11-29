@@ -1,3 +1,5 @@
+import '../../core/analytics/analytics_event.dart';
+import '../../core/analytics/screen_usage.dart';
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart' show HapticFeedback;
@@ -112,6 +114,7 @@ Future<void> celebrateNewStamp(
           (e) => e.visits.any((v) => v.id == stamp.id && !v.earnsStamp),
         );
     if (noStamp) {
+      trackFeatureUsed(AnalyticsEvent.visitSavedWithoutStamp);
       ScaffoldMessenger.maybeOf(context)?.showSnackBar(
         const SnackBar(
           content: Text(

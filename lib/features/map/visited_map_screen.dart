@@ -1,3 +1,4 @@
+import '../../core/analytics/analytics_event.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -198,6 +199,9 @@ class _VisitedMapScreenState extends State<VisitedMapScreen> {
       _layer = layer;
       _selectedRegionId = null;
     });
+    if (layer == GlobeLayer.myWines && !widget._isFriend) {
+      trackFeatureUsed(AnalyticsEvent.myWinesGlobeOpened);
+    }
     switch (layer) {
       case GlobeLayer.places:
         _globeController.showWholeGlobeAround(_visiblePoints);

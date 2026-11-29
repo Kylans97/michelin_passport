@@ -40,10 +40,17 @@ void main() {
   final sql = File(_migration).readAsStringSync();
 
   group('wire names match the migration CHECK constraints', () {
+    // The screen list was widened by 20261102120000_track_new_features,
+    // which is now the CHECK the database holds.
     test('AnalyticsScreen ↔ app_usage_events.screen', () {
       expect(
         AnalyticsScreen.values.map((s) => s.wireName).toSet(),
-        _checkValues(sql, 'screen      text check'),
+        _checkValues(
+          File(
+            'supabase/migrations/20261102120000_track_new_features.sql',
+          ).readAsStringSync(),
+          'add constraint app_usage_events_screen_check',
+        ),
       );
     });
 

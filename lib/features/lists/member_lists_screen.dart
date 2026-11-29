@@ -1,3 +1,6 @@
+import '../../core/analytics/analytics_event.dart';
+import '../../core/analytics/analytics_properties.dart';
+import '../../core/analytics/screen_usage.dart';
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/constants/app_colors.dart';
@@ -34,6 +37,7 @@ class _MemberListsScreenState extends State<MemberListsScreen> {
   @override
   void initState() {
     super.initState();
+    trackScreenOpened(AnalyticsScreen.memberLists);
     _load();
   }
 
@@ -68,6 +72,7 @@ class _MemberListsScreenState extends State<MemberListsScreen> {
         description: draft.description,
         visibility: draft.visibility,
       );
+      trackFeatureUsed(AnalyticsEvent.memberListCreated);
       if (!mounted) return;
       await _open(id);
     } on PostgrestException catch (e) {

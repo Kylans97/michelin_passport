@@ -1,3 +1,5 @@
+import '../../core/analytics/analytics_event.dart';
+import '../../core/analytics/screen_usage.dart';
 import 'package:flutter/material.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -1180,6 +1182,7 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
       // own doc comment).
       if (instagram != _initialInstagram) {
         await _instagramRepo.setMine(widget.userId, instagram);
+        trackFeatureUsed(AnalyticsEvent.profileInstagramSaved);
       }
       final about = MemberAbout(
         bio: _bioCtrl.text.trim().isEmpty ? null : _bioCtrl.text.trim(),
@@ -1200,6 +1203,7 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
           about.hereFor.join(',') != _initialAbout.hereFor.join(',') ||
           about.interests.join(',') != _initialAbout.interests.join(',')) {
         await _socialRepo.setMyAbout(widget.userId, about);
+        trackFeatureUsed(AnalyticsEvent.profileAboutSaved);
       }
       if (_country?.code != widget.initialHomeCountryCode) {
         await widget.profileRepo.updateHomeCountryCode(

@@ -1,3 +1,5 @@
+import '../../core/analytics/analytics_properties.dart';
+import '../../core/analytics/screen_usage.dart';
 import 'package:flutter/material.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/theme/cs_spacing.dart';
@@ -80,6 +82,12 @@ class _VisitedPlacesScreenState extends State<VisitedPlacesScreen> {
   final _searchCtrl = TextEditingController();
   String _query = '';
   VisitedFilter _filter = VisitedFilter.all;
+
+  @override
+  void initState() {
+    super.initState();
+    trackScreenOpened(AnalyticsScreen.visited);
+  }
 
   @override
   void dispose() {

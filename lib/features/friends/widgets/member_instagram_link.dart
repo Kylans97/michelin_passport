@@ -1,3 +1,5 @@
+import '../../../core/analytics/analytics_event.dart';
+import '../../../core/analytics/screen_usage.dart';
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../../core/constants/app_colors.dart';
@@ -20,7 +22,8 @@ class MemberInstagramLink extends StatelessWidget {
   Future<void> _open() async {
     final uri = instagramProfileUri(handle);
     try {
-      await launchUrl(uri, mode: LaunchMode.externalApplication);
+      final opened = await launchUrl(uri, mode: LaunchMode.externalApplication);
+      if (opened) trackFeatureUsed(AnalyticsEvent.memberInstagramOpened);
     } catch (_) {
       // Nothing to open: the handle itself is still shown.
     }

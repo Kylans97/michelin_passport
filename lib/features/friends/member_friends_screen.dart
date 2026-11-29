@@ -1,3 +1,5 @@
+import '../../core/analytics/analytics_properties.dart';
+import '../../core/analytics/screen_usage.dart';
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/constants/app_colors.dart';
@@ -60,6 +62,7 @@ class _MemberFriendsScreenState extends State<MemberFriendsScreen> {
   @override
   void initState() {
     super.initState();
+    trackScreenOpened(AnalyticsScreen.memberFriends);
     _future = _load();
   }
 

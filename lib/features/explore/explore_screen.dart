@@ -361,7 +361,10 @@ class _ExploreScreenState extends State<ExploreScreen> {
         if (!mounted) return;
         setState(() {
           _vineyardCountries = mergeVenueCountries([
-            [for (final c in rows) VenueCountry(name: c.name, code: c.code, flag: c.flag)],
+            [
+              for (final c in rows)
+                VenueCountry(name: c.name, code: c.code, flag: c.flag),
+            ],
           ]);
         });
       })
@@ -699,7 +702,10 @@ class _ExploreScreenState extends State<ExploreScreen> {
         future: _friendsFeedFuture,
         builder: (context, snap) => FromYourFriendsSection(
           items: snap.data?.recent ?? const [],
-          onTapVisit: _openFriendVisit,
+          onTapVisit: (x) {
+            trackFeatureUsed(AnalyticsEvent.exploreFriendsVisitOpened);
+            _openFriendVisit(x);
+          },
         ),
       ),
     ),
@@ -749,7 +755,10 @@ class _ExploreScreenState extends State<ExploreScreen> {
         future: _friendsFeedFuture,
         builder: (context, snap) => FriendsFavouritesSection(
           favourites: snap.data?.favourites ?? const [],
-          onTapVenue: _openVenue,
+          onTapVenue: (x) {
+            trackFeatureUsed(AnalyticsEvent.exploreFriendsFavouriteOpened);
+            _openVenue(x);
+          },
         ),
       ),
     ),
@@ -758,7 +767,10 @@ class _ExploreScreenState extends State<ExploreScreen> {
         future: _friendsFeedFuture,
         builder: (context, snap) => FriendsWithYourTasteSection(
           matches: snap.data?.tasteMatches ?? const [],
-          onTapFriend: _openFriendProfile,
+          onTapFriend: (x) {
+            trackFeatureUsed(AnalyticsEvent.exploreTasteFriendOpened);
+            _openFriendProfile(x);
+          },
         ),
       ),
     ),
@@ -767,7 +779,10 @@ class _ExploreScreenState extends State<ExploreScreen> {
         future: _popularFuture,
         builder: (context, snap) => PopularWithMembersSection(
           venues: snap.data ?? const [],
-          onTapVenue: _openVenue,
+          onTapVenue: (x) {
+            trackFeatureUsed(AnalyticsEvent.explorePopularOpened);
+            _openVenue(x);
+          },
         ),
       ),
     ),
@@ -776,7 +791,10 @@ class _ExploreScreenState extends State<ExploreScreen> {
         future: _mostSavedFuture,
         builder: (context, snap) => MostSavedSection(
           venues: snap.data ?? const [],
-          onTapVenue: _openVenue,
+          onTapVenue: (x) {
+            trackFeatureUsed(AnalyticsEvent.exploreMostSavedOpened);
+            _openVenue(x);
+          },
         ),
       ),
     ),

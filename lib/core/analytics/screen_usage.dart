@@ -12,3 +12,15 @@ void trackScreenOpened(AnalyticsScreen screen) {
     AnalyticsProperties(screen: screen),
   );
 }
+
+/// Records a feature use that needs nothing but its name (the events added
+/// with 20261102120000, written to `app_usage_events`). Never throws and
+/// never awaited, like [trackScreenOpened]; call it after the action
+/// succeeded.
+void trackFeatureUsed(AnalyticsEvent event) {
+  try {
+    SupabaseAnalyticsService.ofInstance().track(event);
+  } catch (_) {
+    // No Supabase (a widget test): nothing to record.
+  }
+}

@@ -1,3 +1,5 @@
+import '../../core/analytics/analytics_event.dart';
+import '../../core/analytics/screen_usage.dart';
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/constants/app_colors.dart';
@@ -94,6 +96,7 @@ class _AddToMemberListSheetState extends State<AddToMemberListSheet> {
           entityType: widget.entityType,
           entityId: widget.entityId,
         );
+        trackFeatureUsed(AnalyticsEvent.memberListEntryAdded);
       } else {
         await widget.repository.removeEntry(
           listId: list.id,
@@ -128,6 +131,8 @@ class _AddToMemberListSheetState extends State<AddToMemberListSheet> {
         entityType: widget.entityType,
         entityId: widget.entityId,
       );
+      trackFeatureUsed(AnalyticsEvent.memberListCreated);
+      trackFeatureUsed(AnalyticsEvent.memberListEntryAdded);
       await _load();
     } catch (e) {
       if (!mounted) return;

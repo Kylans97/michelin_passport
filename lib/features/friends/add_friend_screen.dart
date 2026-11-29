@@ -1,3 +1,6 @@
+import '../../core/analytics/analytics_event.dart';
+import '../../core/analytics/analytics_properties.dart';
+import '../../core/analytics/screen_usage.dart';
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -68,6 +71,7 @@ class _AddFriendScreenState extends State<AddFriendScreen> {
   @override
   void initState() {
     super.initState();
+    trackScreenOpened(AnalyticsScreen.findFriends);
     Future<List<FriendSuggestion>> load() {
       if (widget.loadSuggestions case final seam?) return seam();
       try {
@@ -119,12 +123,18 @@ class _AddFriendScreenState extends State<AddFriendScreen> {
     });
   }
 
-  Future<void> _send(ProfileIdentity target) async {
+  Future<void> _send(
+    ProfileIdentity target, {
+    bool fromSuggestion = false,
+  }) async {
     try {
       final send = widget.sendFriendRequest ?? _repo.sendRequest;
       await send(target.id);
       if (mounted) {
         setState(() => _sentTo.add(target.id));
+        if (fromSuggestion) {
+          trackFeatureUsed(AnalyticsEvent.friendSuggestionAdded);
+        }
         ScaffoldMessenger.of(context).showSnackBar(
           SnackBar(
             content: Text(
@@ -239,7 +249,7 @@ class _AddFriendScreenState extends State<AddFriendScreen> {
                         : _SuggestionsList(
                             suggestions: _suggestions,
                             sentTo: _sentTo,
-                            onAdd: _send,
+                            onAdd: (p) => _send(p, fromSuggestion: true),
                           ))
                   : ListView.separated(
                       padding: const EdgeInsets.fromLTRB(

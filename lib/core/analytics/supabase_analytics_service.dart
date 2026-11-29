@@ -76,6 +76,22 @@ class SupabaseAnalyticsService implements AnalyticsService {
         _trackScreenOpened(properties);
       case AnalyticsEvent.exploreSearchPerformed:
       case AnalyticsEvent.exploreFilterApplied:
+      case AnalyticsEvent.exploreFriendsVisitOpened:
+      case AnalyticsEvent.exploreFriendsFavouriteOpened:
+      case AnalyticsEvent.exploreTasteFriendOpened:
+      case AnalyticsEvent.explorePopularOpened:
+      case AnalyticsEvent.exploreMostSavedOpened:
+      case AnalyticsEvent.friendPhotoOpened:
+      case AnalyticsEvent.friendSuggestionAdded:
+      case AnalyticsEvent.memberInstagramOpened:
+      case AnalyticsEvent.profileAboutSaved:
+      case AnalyticsEvent.profileInstagramSaved:
+      case AnalyticsEvent.visitSavedWithoutStamp:
+      case AnalyticsEvent.memberListCreated:
+      case AnalyticsEvent.memberListEntryAdded:
+      case AnalyticsEvent.memberListShared:
+      case AnalyticsEvent.venueRecommendationSaved:
+      case AnalyticsEvent.myWinesGlobeOpened:
         unawaited(_insertUsageEvent(eventName: event.wireName));
       case AnalyticsEvent.eventOpened:
         _trackEventOpened(properties);

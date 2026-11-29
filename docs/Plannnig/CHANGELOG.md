@@ -8,6 +8,9 @@ The format follows Keep a Changelog.
 
 ## Unreleased
 
+### Added
+- **Usage tracking for the features added on 2026-11-29.** Product owner, 2026-11-29: "can you make sure we also track the data on all the new things added to the app?" Sixteen new events, each written to `app_usage_events` by name only after the action succeeded (no ids, no typed text): a card opened from each Explore social section (from your friends, friends' favourites, friends with your taste, popular with members, most saved), a friend's photo opened on a venue page, a request sent from People you may know, another member's Instagram opened, About you saved, own Instagram saved, a visit saved that earns no stamp, a list created, a venue added to a list, a list shared, a recommendation saved, and the My wines layer chosen on the globe. Five new screens for `screen_opened`: Visited, a member's friends, Find friends, My lists, a list. Migration `20261102120000_track_new_features.sql` widens the two checks on `app_usage_events`; the Explore section is part of the event name, not a new column, because `prune_usage_records()` keeps only event name and screen or source in its monthly totals. Replayed locally on top of all 198 migrations. A new test reads the latest migration and fails if the app can send a name the database would refuse (a refused insert is swallowed, so a gap would otherwise go unnoticed); two existing tests updated for the new names. **Not yet applied to production.** A build with these events before the migration simply loses those rows.
+
 ---
 
 ## v1.11.0 (54) — 2026-11-29

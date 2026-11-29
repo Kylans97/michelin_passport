@@ -1,3 +1,5 @@
+import '../../core/analytics/analytics_event.dart';
+import '../../core/analytics/screen_usage.dart';
 import 'package:flutter/material.dart';
 import 'package:share_plus/share_plus.dart';
 import '../../core/constants/app_colors.dart';
@@ -63,5 +65,6 @@ Future<MemberListDetail?> shareMemberList(
   } else {
     await SharePlus.instance.share(params);
   }
+  trackFeatureUsed(AnalyticsEvent.memberListShared);
   return current;
 }

@@ -1,3 +1,5 @@
+import '../../../core/analytics/analytics_event.dart';
+import '../../../core/analytics/screen_usage.dart';
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../../core/constants/app_colors.dart';
@@ -79,7 +81,12 @@ class _VenueFriendsPhotosState extends State<VenueFriendsPhotos> {
     }
   }
 
-  void _openPhoto(int index) => Navigator.push(
+  void _openPhoto(int index) {
+    trackFeatureUsed(AnalyticsEvent.friendPhotoOpened);
+    _pushPhoto(index);
+  }
+
+  void _pushPhoto(int index) => Navigator.push(
     context,
     MaterialPageRoute(
       builder: (_) => PhotoViewerScreen(
