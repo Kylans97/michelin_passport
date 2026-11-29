@@ -13,7 +13,7 @@ restaurants claim their page they can change it."
 | `nl_restaurant_bios.csv` | One row per NL restaurant in production (144): `restaurant_code, name, bio, source_url, read_on, notes`. `source_url` lists every page read, space separated. Blank `bio` means not written; `notes` says why. |
 | `nl_restaurant_bios_evidence.csv` | Per restaurant, the facts each bio rests on, as `fact \| page url \| original wording`, separated by ` \|\| `, so every claim can be checked against the site. |
 | `nl_restaurant_bios_load.sql` | Loads the 124 written bios into `venue_about_starting_values` in one transaction, resolving on `restaurant_code` + `country_code = 'NL'` (never on name). It refuses to write if any code doesn't resolve to exactly one NL restaurant, if any of them already has a starting value, if any bio has a dash or an award word, or if the loaded count isn't 124. |
-| `selection_restaurant_bios.csv`, `_evidence.csv`, `_load.sql` | The Mantelier Selection restaurants outside NL (3), with the same columns plus `country_code`. The load resolves each row on `restaurant_code` and its own `country_code`, with the same guards. See "Mantelier Selection" below. |
+| `selection_restaurant_bios.csv`, `_evidence.csv`, `_load.sql` | The Mantelier Selection restaurants not in the NL file (12: three outside NL and nine Amsterdam additions), with the same columns plus `country_code`. The load resolves each row on `restaurant_code` and its own `country_code`, with the same guards. See "Mantelier Selection" below. |
 | `../../../migrations/20261101960000_add_venue_about_starting_values.sql` | The table and the updated `venue_about_current` view. It must be applied before either load. |
 
 ## Where the text lives (the design)
@@ -117,10 +117,20 @@ row (`removed_on is null`). The same method and rules apply.
   - Ofício (Lisbon, rest_4225). It was read from its page on the site of
     Paradigma, the group that runs it, which is the catalogue's own URL.
 
+- **9 Amsterdam additions**, inserted into production later on 2026-11-29
+  (product owner: "Yes, add all nine"), all written and in the same file:
+  Parea, Kai, Toscanini, Kaagman & Kortekaas, Café de Klepel, Restobar
+  Massalia, Élan, Roux and Enoteca Capri (rest_4228 to rest_4236). Parea's
+  and Kai's sites are a single page each, so their bios stay short. Élan's
+  site gives first names only. Roux's site names Sebastiano Guglielmucci as
+  one of its two chefs, while Élan's names a Sebastiano among its founders,
+  so the Roux kitchen may have changed and is worth confirming. Sushi Oodo
+  (rest_4227), added earlier the same day, is in the NL file and is blank
+  because its site has no text.
+
 Each of these bios was checked against the page text while it was written.
-Six Amsterdam restaurants being added to the Selection (Parea, Kai,
-Toscanini, Kaagman & Kortekaas, Café de Klepel, Massalia) are not yet in the
-catalogue; they get bios once they are inserted.
+Both loads were run one after the other on a stub database: 124 plus 12,
+no clash.
 
 ## Needs the product owner's go-ahead
 
