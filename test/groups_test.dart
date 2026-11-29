@@ -388,6 +388,26 @@ void main() {
       expect(find.textContaining('No groups yet'), findsOneWidget);
       expect(find.byTooltip('New group'), findsOneWidget);
     });
+
+    // Community's Groups tab (product owner, 2026-11-29): the same list,
+    // without its own back button and title, with a New group button.
+    testWidgets(
+      'inside the Community tab: no back button, a New group button',
+      (tester) async {
+        final repo = _FakeGroups(
+          groups: [_summary('g1', 'Supper Club', members: 4)],
+        );
+        await tester.pumpWidget(
+          _app(Scaffold(body: GroupsScreen(repository: repo, embedded: true))),
+        );
+        await tester.pumpAndSettle();
+        expect(find.text('Supper Club'), findsOneWidget);
+        expect(find.text('New group'), findsOneWidget);
+        expect(find.byTooltip('New group'), findsNothing);
+        expect(find.byType(BackButton), findsNothing);
+        expect(find.text('Groups'), findsNothing);
+      },
+    );
   });
 
   group('GroupScreen', () {

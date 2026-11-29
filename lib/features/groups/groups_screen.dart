@@ -16,9 +16,14 @@ import 'group_screen.dart';
 /// Your groups: open invitations first, then the groups you are in,
 /// most recent activity first. Reached from Community, Friends.
 class GroupsScreen extends StatefulWidget {
-  const GroupsScreen({super.key, this.repository});
+  const GroupsScreen({super.key, this.repository, this.embedded = false});
 
   final GroupRepository? repository;
+
+  /// Inside Community's Groups tab: no Scaffold, back button or page
+  /// title, which the Community screen already shows; a "New group"
+  /// button takes the place of the + in the top bar.
+  final bool embedded;
 
   @override
   State<GroupsScreen> createState() => _GroupsScreenState();
@@ -106,7 +111,56 @@ class _GroupsScreenState extends State<GroupsScreen> {
   }
 
   @override
-  Widget build(BuildContext context) => Scaffold(
+  Widget build(BuildContext context) =>
+      widget.embedded ? _embeddedList() : _standalone();
+
+  Widget _intro() => Text(
+    'Small circles of friends. Share places, evenings and wines, '
+    'and keep lists together. Only members see what is shared.',
+    style: CsTypography.body.copyWith(color: AppColors.secondaryOnDark),
+  );
+
+  Widget _embeddedList() => RefreshIndicator(
+    color: AppColors.textOnDark,
+    backgroundColor: AppColors.forestGreen,
+    onRefresh: _load,
+    child: ListView(
+      padding: EdgeInsets.only(
+        top: CsSpacing.lg,
+        bottom: floatingNavClearance(context),
+      ),
+      children: [
+        Padding(
+          padding: const EdgeInsets.symmetric(
+            horizontal: CsSpacing.pageHorizontal,
+          ),
+          child: _intro(),
+        ),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(
+            CsSpacing.pageHorizontal - 8,
+            CsSpacing.sm,
+            CsSpacing.pageHorizontal,
+            CsSpacing.md,
+          ),
+          child: Align(
+            alignment: Alignment.centerLeft,
+            child: TextButton.icon(
+              onPressed: _groups == null ? null : _create,
+              icon: const Icon(Icons.add_rounded, size: 20),
+              label: const Text('New group'),
+              style: TextButton.styleFrom(
+                foregroundColor: AppColors.textOnDark,
+              ),
+            ),
+          ),
+        ),
+        ..._body(),
+      ],
+    ),
+  );
+
+  Widget _standalone() => Scaffold(
     backgroundColor: AppColors.deepGreen,
     body: SafeArea(
       bottom: false,
@@ -158,13 +212,7 @@ class _GroupsScreenState extends State<GroupsScreen> {
                 CsSpacing.pageHorizontal,
                 CsSpacing.lg,
               ),
-              child: Text(
-                'Small circles of friends. Share places, evenings and wines, '
-                'and keep lists together. Only members see what is shared.',
-                style: CsTypography.body.copyWith(
-                  color: AppColors.secondaryOnDark,
-                ),
-              ),
+              child: _intro(),
             ),
             ..._body(),
           ],
@@ -227,7 +275,9 @@ class _GroupsScreenState extends State<GroupsScreen> {
         Padding(
           padding: pad,
           child: Text(
-            'No groups yet. Start one with +, then invite your friends.',
+            widget.embedded
+                ? 'No groups yet. Start one, then invite your friends.'
+                : 'No groups yet. Start one with +, then invite your friends.',
             style: CsTypography.body.copyWith(color: AppColors.textOnDark),
           ),
         )

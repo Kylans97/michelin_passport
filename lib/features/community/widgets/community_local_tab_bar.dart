@@ -8,7 +8,10 @@ import '../../../core/theme/cs_typography.dart';
 /// bottom-nav item for both; switching between them never pushes a new
 /// route or leaves this screen, exactly like Passport's own
 /// PASSPORT/WISHLIST/RANKING/TRIPS local subsections.
-enum CommunityTopTab { community, friends }
+/// Groups got its own tab next to Friends (product owner, 2026-11-29: "why
+/// don't we make a groups tab next to friends on community instead of the
+/// current flow through friends").
+enum CommunityTopTab { community, friends, groups }
 
 /// The same understated local-tab-bar language `_PassportLocalTabBar`
 /// already established for Passport's own four subsections — active tab
@@ -30,6 +33,7 @@ class CommunityLocalTabBar extends StatelessWidget {
   static const _labels = {
     CommunityTopTab.community: 'Community',
     CommunityTopTab.friends: 'Friends',
+    CommunityTopTab.groups: 'Groups',
   };
 
   @override

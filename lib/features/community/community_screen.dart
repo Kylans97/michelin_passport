@@ -33,7 +33,8 @@ import 'friends_activity_screen.dart';
 import 'friends_plans.dart';
 import '../friends/friends_together_data.dart';
 import 'widgets/friends_round_one_sections.dart';
-import 'widgets/groups_preview.dart';
+import '../../data/repositories/group_repository.dart';
+import '../groups/groups_screen.dart';
 import 'widgets/friend_activity_row.dart';
 import 'widgets/community_events_preview.dart';
 import 'widgets/community_local_tab_bar.dart';
@@ -79,6 +80,9 @@ class CommunityScreen extends StatefulWidget {
   final Future<FriendsTabExtras> Function(List<Friendship> friends)?
   loadFriendsExtras;
 
+  /// Test seam for the Groups tab; defaults to the real repository.
+  final GroupRepository? groupRepository;
+
   const CommunityScreen({
     super.key,
     this.loadCommunityRankings,
@@ -88,6 +92,7 @@ class CommunityScreen extends StatefulWidget {
     this.loadFriends,
     this.loadFriendActivity,
     this.loadFriendsExtras,
+    this.groupRepository,
   });
 
   @override
@@ -116,18 +121,23 @@ class _CommunityScreenState extends State<CommunityScreen> {
       _tab = tab;
       _bodies.putIfAbsent(
         tab,
-        () => tab == CommunityTopTab.friends
-            ? _FriendsTabBody(
-                loadFriends: widget.loadFriends,
-                loadFriendActivity: widget.loadFriendActivity,
-                loadFriendsExtras: widget.loadFriendsExtras,
-              )
-            : _CommunityTabBody(
-                loadCommunityRankings: widget.loadCommunityRankings,
-                getRestaurantById: widget.getRestaurantById,
-                loadUpcomingEvents: widget.loadUpcomingEvents,
-                loadGoingMemberCount: widget.loadGoingMemberCount,
-              ),
+        () => switch (tab) {
+          CommunityTopTab.friends => _FriendsTabBody(
+            loadFriends: widget.loadFriends,
+            loadFriendActivity: widget.loadFriendActivity,
+            loadFriendsExtras: widget.loadFriendsExtras,
+          ),
+          CommunityTopTab.groups => GroupsScreen(
+            embedded: true,
+            repository: widget.groupRepository,
+          ),
+          CommunityTopTab.community => _CommunityTabBody(
+            loadCommunityRankings: widget.loadCommunityRankings,
+            getRestaurantById: widget.getRestaurantById,
+            loadUpcomingEvents: widget.loadUpcomingEvents,
+            loadGoingMemberCount: widget.loadGoingMemberCount,
+          ),
+        },
       );
     });
   }
@@ -719,9 +729,6 @@ class _FriendsTabBodyState extends State<_FriendsTabBody> {
             );
           },
         ),
-        // Groups (20261102130000): the member's circles and invitations;
-        // nothing at all until the server has them.
-        const GroupsPreview(),
         // Challenges and standings (20261101870000): nothing at all until
         // the server has them.
         const ChallengesPreview(),
