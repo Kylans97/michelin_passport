@@ -2,7 +2,7 @@
 -- venue_about_starting_values.
 --
 -- PREPARED 2026-11-29, NOT APPLIED. Needs the product owner's go-ahead.
--- Apply migration 20261101960000_add_venue_about_starting_values.sql
+-- Apply migration 20261102110000_add_venue_about_starting_values.sql
 -- first. The 15 Dutch Selection restaurants in the first read are in
 -- nl_restaurant_bios.csv and nl_restaurant_bios_load.sql. This file covers
 -- the 3 outside NL and the 9 Amsterdam restaurants added on 2026-11-29

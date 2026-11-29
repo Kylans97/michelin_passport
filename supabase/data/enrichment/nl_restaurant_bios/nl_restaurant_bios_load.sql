@@ -1,7 +1,7 @@
 -- Load the NL restaurant bios into venue_about_starting_values.
 --
 -- PREPARED 2026-11-29, NOT APPLIED. Needs the product owner's go-ahead,
--- and migration 20261101960000_add_venue_about_starting_values.sql must
+-- and migration 20261102110000_add_venue_about_starting_values.sql must
 -- be applied first. Source and review file: nl_restaurant_bios.csv in
 -- this folder (124 bios; blank rows are not loaded, their reasons are in
 -- the CSV's notes column). source_url here is the first page read; the
