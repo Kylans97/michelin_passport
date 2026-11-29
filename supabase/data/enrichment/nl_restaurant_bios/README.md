@@ -12,7 +12,7 @@ restaurants claim their page they can change it."
 |---|---|
 | `nl_restaurant_bios.csv` | One row per NL restaurant in production (144): `restaurant_code, name, bio, source_url, read_on, notes`. `source_url` lists every page read, space separated. Blank `bio` means not written; `notes` says why. |
 | `nl_restaurant_bios_evidence.csv` | Per restaurant, the facts each bio rests on, as `fact \| page url \| original wording`, separated by ` \|\| `, so every claim can be checked against the site. |
-| `nl_restaurant_bios_load.sql` | Loads the 124 written bios into `venue_about_starting_values` in one transaction, resolving on `restaurant_code` + `country_code = 'NL'` (never on name). It refuses to write if any code doesn't resolve to exactly one NL restaurant, if any of them already has a starting value, if any bio has a dash or an award word, or if the loaded count isn't 124. |
+| `nl_restaurant_bios_load.sql` | Loads the 124 written bios into `venue_about_starting_values` in one transaction, resolving on `restaurant_code` + `country_code = 'NL'` (never on name). It refuses to write if any code doesn't resolve to exactly one NL restaurant, if any of them already has a starting value, if any bio has a sentence break dash or an award word, or if the loaded count isn't 124. |
 | `selection_restaurant_bios.csv`, `_evidence.csv`, `_load.sql` | The Mantelier Selection restaurants not in the NL file (12: three outside NL and nine Amsterdam additions), with the same columns plus `country_code`. The load resolves each row on `restaurant_code` and its own `country_code`, with the same guards. See "Mantelier Selection" below. |
 | `../../../migrations/20261101960000_add_venue_about_starting_values.sql` | The table and the updated `venue_about_current` view. It must be applied before either load. |
 
@@ -42,8 +42,9 @@ row just stops being shown.
   sources were used.
 - Each bio is in English, two to four sentences, in our own words from facts
   on the site. It names chefs only where the site does, never mentions
-  awards, contains no dashes (hyphenated proper names such as Sint-Oedenrode
-  or Pieter-Jan are kept as written), and leaves out prices, hours and
+  awards, uses no dash as a sentence break (ordinary hyphenated words are fine; the
+  product owner clarified this the same day, and the first draft's
+  avoided hyphens were put back, for example walk-in and 17th-century), and leaves out prices, hours and
   anything time limited.
 - Review pass: all 124 bios were read. Accents dropped by the drafting step
   were restored (André, Geneviève, Juliën, Huwaë, Joëlle, Persévérance, Céu,
