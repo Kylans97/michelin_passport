@@ -78,3 +78,7 @@ Tacite's Instagram (`tacite.amsterdam`) was supplied by the product owner on
 ## 2026-11-29: sixteen in Lisbon, Madrid, Andalusia, València and Amsterdam
 
 `candidates_20261129e.csv` and `prepared_insert_20261129e.sql`, as `rest_4240` to `rest_4255`, with new city rows Estepona and Benalmádena. **Applied 2026-11-29.** QA-584 to QA-586. Step 0 read against production (only Toki, a different venue, within 150 m) and step 1 checked with `explain`. Left out as already starred: Belcanto, Blossom, Cañabota. Karak carries `property_name` One Shot Mercat 09 (not a catalogue hotel). La Perla is the Benalmádena Pueblo restaurant the product owner chose; its house number (2 or 12) and postcode (29631 or 29639) differ between sources. Cávala has no website of its own.
+
+## 2026-11-29: Sushi Misaki, Tewatashi Sushi (Amsterdam), Bar Berta, Louise Petit (Rotterdam)
+
+`candidates_20261129f.csv` and `prepared_insert_20261129f.sql`, as `rest_4256` to `rest_4259`. **Not applied.** Step 0 read against production (Zeezout and Mont Blanc nearby, different venues) and step 1 checked with `explain`. None in MICHELIN. Tewatashi's address and phone come from its Google listing (its own site gives neither); stored as BAG 326H. Louise Petit as it writes itself, Veerhaven 12-13b.
