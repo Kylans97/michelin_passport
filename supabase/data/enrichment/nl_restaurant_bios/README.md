@@ -4,11 +4,10 @@ Product owner, 2026-11-29: "starting with the Netherlands, can we write a
 short bio on all the restaurants using text from their own website? When
 restaurants claim their page they can change it."
 
-**Status:** the migration and the first two loads were applied to production
-on 2026-11-29 on the product owner's go ("you have the go for the bio's"):
-136 starting values, recorded on main. `selection_restaurant_bios_2_load.sql`
-(3 more) and `selection_restaurant_bios_3_load.sql` (13 more) are prepared
-and not applied; each can be applied on its own.
+**Status:** the migration and the loads up to
+`selection_restaurant_bios_3_load.sql` are applied to production (152
+starting values on 2026-11-29, recorded on main).
+`selection_restaurant_bios_4_load.sql` (4 more) is prepared and not applied.
 
 ## Files
 
@@ -20,6 +19,7 @@ and not applied; each can be applied on its own.
 | `selection_restaurant_bios.csv`, `_evidence.csv`, `_load.sql` | The Mantelier Selection restaurants not in the NL file (12: three outside NL and nine Amsterdam additions), with the same columns plus `country_code`. The load resolves each row on `restaurant_code` and its own `country_code`, with the same guards. See "Mantelier Selection" below. |
 | `selection_restaurant_bios_2.csv`, `_evidence.csv`, `_load.sql` | Three Selection restaurants added after the first loads went live: InVINcible (Antwerp), Boon & de Koot and Wolf Atelier (Amsterdam). Same columns and the same guards, expected count 3. |
 | `selection_restaurant_bios_3.csv`, `_evidence.csv`, `_load.sql` | Sixteen Selection restaurants added later on 2026-11-29 (rest_4240 to rest_4255, Lisbon, Madrid, Andalusia, Valencia, Amsterdam): 13 written, 3 blank. Same guards, expected count 13. |
+| `selection_restaurant_bios_4.csv`, `_evidence.csv`, `_load.sql` | Sushi Misaki, Tewatashi Sushi (Amsterdam), Bar Berta and Louise Petit (Rotterdam), added on 2026-11-29: all 4 written. Same guards, expected count 4. |
 | `../../../migrations/20261102110000_add_venue_about_starting_values.sql` | The table and the updated `venue_about_current` view. It must be applied before either load. |
 
 ## Where the text lives (the design)
@@ -178,9 +178,18 @@ agents under the same rules, and every bio was reviewed here.
   order, and refused a rerun; a decoy row with the same code in another
   country was not touched.
 
+### Four more (rest_4256 to rest_4259)
+
+Sushi Misaki and Tewatashi Sushi (Amsterdam), Bar Berta and Louise Petit
+(Rotterdam), all written. Production was checked read-only first: all four
+in the Selection, none with a starting value or submission. Sushi Misaki's
+announced second counter in Rotterdam is left out as time-sensitive. Bar
+Berta's site also covers its sister Bistro Eddie; only the Bar Berta page
+was used. Louise Petit's site is thin, so its bio is two sentences. Tested
+on a stub: 4 loaded, a rerun refused.
+
 ## Needs the product owner's go-ahead
 
-1. Run `selection_restaurant_bios_2_load.sql` and
-   `selection_restaurant_bios_3_load.sql` against production (independent).
+1. Run `selection_restaurant_bios_4_load.sql` against production.
 2. Whether a bio from our own reading may show with no label. The app shows
    it under the same "ABOUT" heading as a venue's own text.
