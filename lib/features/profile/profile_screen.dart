@@ -1015,6 +1015,9 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
   // About you (20261101920000): every member who may see the profile.
   final _occupationCtrl = TextEditingController();
   final _bioCtrl = TextEditingController();
+  // Where you live and your nationality (20261102210000), same rule.
+  final _livesInCtrl = TextEditingController();
+  final _nationalityCtrl = TextEditingController();
   Set<String> _hereFor = {};
   Set<String> _interests = {};
   MemberAbout _initialAbout = MemberAbout.empty;
@@ -1072,6 +1075,10 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
               _occupationCtrl.text = a.occupation ?? '';
             }
             if (_bioCtrl.text.isEmpty) _bioCtrl.text = a.bio ?? '';
+            if (_livesInCtrl.text.isEmpty) _livesInCtrl.text = a.livesIn ?? '';
+            if (_nationalityCtrl.text.isEmpty) {
+              _nationalityCtrl.text = a.nationality ?? '';
+            }
             _hereFor = {...a.hereFor};
             _interests = {...a.interests};
           });
@@ -1098,6 +1105,8 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
     _usernameCtrl.dispose();
     _instagramCtrl.dispose();
     _occupationCtrl.dispose();
+    _livesInCtrl.dispose();
+    _nationalityCtrl.dispose();
     _bioCtrl.dispose();
     _favWineCtrl.dispose();
     _youtubeCtrl.dispose();
@@ -1295,12 +1304,23 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
           for (final k in memberInterestLabels.keys)
             if (_interests.contains(k)) k,
         ],
+        livesIn: _livesInCtrl.text.trim().isEmpty
+            ? null
+            : _livesInCtrl.text.trim(),
+        nationality: _nationalityCtrl.text.trim().isEmpty
+            ? null
+            : _nationalityCtrl.text.trim(),
       );
       if (about.bio != _initialAbout.bio ||
           about.occupation != _initialAbout.occupation ||
           about.hereFor.join(',') != _initialAbout.hereFor.join(',') ||
           about.interests.join(',') != _initialAbout.interests.join(',')) {
         await _socialRepo.setMyAbout(widget.userId, about);
+        trackFeatureUsed(AnalyticsEvent.profileAboutSaved);
+      }
+      if (about.livesIn != _initialAbout.livesIn ||
+          about.nationality != _initialAbout.nationality) {
+        await _socialRepo.setMyOrigin(widget.userId, about);
         trackFeatureUsed(AnalyticsEvent.profileAboutSaved);
       }
       final favourites = MemberFavourites(
@@ -1453,6 +1473,22 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
                   hintText: 'Sommelier, architect, chef…',
                   textCapitalization: TextCapitalization.sentences,
                   maxLength: memberOccupationMaxLength,
+                ),
+                const SizedBox(height: CsSpacing.md),
+                CsTextField(
+                  label: 'Lives in',
+                  controller: _livesInCtrl,
+                  hintText: 'Amsterdam',
+                  textCapitalization: TextCapitalization.words,
+                  maxLength: memberLivesInMaxLength,
+                ),
+                const SizedBox(height: CsSpacing.md),
+                CsTextField(
+                  label: 'Nationality',
+                  controller: _nationalityCtrl,
+                  hintText: 'Dutch',
+                  textCapitalization: TextCapitalization.words,
+                  maxLength: memberNationalityMaxLength,
                 ),
                 const SizedBox(height: CsSpacing.md),
                 CsTextField(

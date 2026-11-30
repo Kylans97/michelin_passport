@@ -396,7 +396,9 @@ class MemberProfileSections extends StatelessWidget {
             ),
           ),
         ),
-      if (about.occupation != null || about.bio != null)
+      if (about.occupation != null ||
+          about.bio != null ||
+          about.originLine != null)
         MemberProfileSection(
           label: 'About',
           child: Column(
@@ -409,8 +411,16 @@ class MemberProfileSections extends StatelessWidget {
                     color: AppColors.secondaryOnDark,
                   ),
                 ),
+              if (about.originLine case final origin?)
+                Text(
+                  origin,
+                  style: CsTypography.metadata.copyWith(
+                    color: AppColors.secondaryOnDark,
+                  ),
+                ),
               if (about.bio case final bio?) ...[
-                if (about.occupation != null) const SizedBox(height: 4),
+                if (about.occupation != null || about.originLine != null)
+                  const SizedBox(height: 4),
                 Text(
                   bio,
                   style: CsTypography.body.copyWith(

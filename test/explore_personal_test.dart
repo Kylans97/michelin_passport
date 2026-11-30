@@ -66,6 +66,7 @@ void main() {
         label(_pick('trip_country', ref: 'PT', date: DateTime(2027, 3, 4))),
         label(_pick('loved', ref: 'Boury')),
         label(_pick('cuisine', ref: 'Japanese')),
+        label(_pick('interest', ref: 'Modern & creative')),
         label(_pick('home', ref: 'NL')),
         label(_pick('country', ref: 'PT')),
       ];
@@ -74,6 +75,7 @@ void main() {
         'For your trip to Portugal in March',
         'Like Boury, which you loved',
         'Japanese, as you often choose',
+        'Modern & creative, from your interests',
         'Close to home',
         'In Portugal, where you often travel',
       ]);

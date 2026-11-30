@@ -12,20 +12,31 @@ const memberHereForLabels = <String, String>{
   'plan_travel': 'Planning travel',
 };
 
-/// A member's interests (20261101920000).
+/// A member's interests (20261101920000; seven more in 20261102210000,
+/// product owner 2026-11-30). Creative, Farm to table and Organic food
+/// also steer Explore's For you towards those cuisines.
 const memberInterestLabels = <String, String>{
   'wine': 'Wine',
   'natural_wine': 'Natural wine',
+  'wine_fanatic': 'Wine fanatic',
   'fine_dining': 'Fine dining',
+  'creative': 'Creative',
+  'farm_to_table': 'Farm to table',
+  'organic_food': 'Organic food',
+  'food_concepts': 'Food concepts',
   'events': 'Events',
   'chefs': 'Chefs',
   'travel': 'Travel',
+  'business_travel': 'Business travel',
   'hotels': 'Hotels',
   'cocktails': 'Cocktails',
+  'coffee_lover': 'Coffee lover',
 };
 
 const memberBioMaxLength = 160;
 const memberOccupationMaxLength = 60;
+const memberLivesInMaxLength = 60;
+const memberNationalityMaxLength = 40;
 
 /// "About you" on a profile: bio, occupation, why they're here, interests.
 class MemberAbout {
@@ -34,11 +45,18 @@ class MemberAbout {
   final List<String> hereFor;
   final List<String> interests;
 
+  /// Where the member lives and their nationality, as they write them
+  /// (20261102210000). Read through get_member_origin.
+  final String? livesIn;
+  final String? nationality;
+
   const MemberAbout({
     this.bio,
     this.occupation,
     this.hereFor = const [],
     this.interests = const [],
+    this.livesIn,
+    this.nationality,
   });
 
   static const empty = MemberAbout();
@@ -60,8 +78,31 @@ class MemberAbout {
     interests: _known(row['interests'], memberInterestLabels),
   );
 
+  MemberAbout withOrigin(Map<String, dynamic>? row) => MemberAbout(
+    bio: bio,
+    occupation: occupation,
+    hereFor: hereFor,
+    interests: interests,
+    livesIn: _blankToNull(row?['lives_in'] as String?),
+    nationality: _blankToNull(row?['nationality'] as String?),
+  );
+
   bool get isEmpty =>
-      bio == null && occupation == null && hereFor.isEmpty && interests.isEmpty;
+      bio == null &&
+      occupation == null &&
+      hereFor.isEmpty &&
+      interests.isEmpty &&
+      livesIn == null &&
+      nationality == null;
+
+  /// "Lives in Amsterdam · Dutch", either half alone, or null.
+  String? get originLine {
+    final parts = [
+      if (livesIn case final place?) 'Lives in $place',
+      ?nationality,
+    ];
+    return parts.isEmpty ? null : parts.join(' · ');
+  }
 
   List<String> get hereForLabels => [
     for (final k in hereFor) memberHereForLabels[k]!,
@@ -254,10 +295,26 @@ class MemberSocialRepository {
         params: {'p_user_id': userId},
       );
       final list = (rows as List).cast<Map<String, dynamic>>();
-      return list.isEmpty ? MemberAbout.empty : MemberAbout.fromRow(list.first);
+      if (list.isEmpty) return MemberAbout.empty;
+      return MemberAbout.fromRow(list.first).withOrigin(await _origin(userId));
     } on PostgrestException catch (e) {
       if (e.code == 'PGRST202') return MemberAbout.empty;
       rethrow;
+    }
+  }
+
+  /// Where a member lives and their nationality; null on a server
+  /// without 20261102210000, or when nothing is set.
+  Future<Map<String, dynamic>?> _origin(String userId) async {
+    try {
+      final rows = await _client.rpc(
+        'get_member_origin',
+        params: {'p_user_id': userId},
+      );
+      final list = (rows as List).cast<Map<String, dynamic>>();
+      return list.isEmpty ? null : list.first;
+    } on PostgrestException {
+      return null;
     }
   }
 
@@ -269,9 +326,22 @@ class MemberSocialRepository {
           .select('bio, occupation, here_for, interests')
           .eq('id', userId)
           .maybeSingle();
-      return row == null ? MemberAbout.empty : MemberAbout.fromRow(row);
+      if (row == null) return MemberAbout.empty;
+      return MemberAbout.fromRow(row).withOrigin(await _myOrigin(userId));
     } on PostgrestException {
       return MemberAbout.empty;
+    }
+  }
+
+  Future<Map<String, dynamic>?> _myOrigin(String userId) async {
+    try {
+      return await _client
+          .from('profiles')
+          .select('lives_in, nationality')
+          .eq('id', userId)
+          .maybeSingle();
+    } on PostgrestException {
+      return null;
     }
   }
 
@@ -282,6 +352,14 @@ class MemberSocialRepository {
         'occupation': _blankToNull(about.occupation),
         'here_for': about.hereFor,
         'interests': about.interests,
+      })
+      .eq('id', userId);
+
+  Future<void> setMyOrigin(String userId, MemberAbout about) => _client
+      .from('profiles')
+      .update({
+        'lives_in': _blankToNull(about.livesIn),
+        'nationality': _blankToNull(about.nationality),
       })
       .eq('id', userId);
 
