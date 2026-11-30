@@ -5,7 +5,7 @@ Belgium and Luxembourg. Same method, same rules, same table
 (`venue_about_starting_values`, migration `20261102110000`, shown through
 `venue_about_current` until a venue's own approved text takes over).
 
-**Status: PREPARED 2026-11-30, NOT APPLIED.** Needs the product owner's go.
+**Status: applied to production 2026-11-30** (product owner: "Yes, load them"). `be_restaurant_bios_load.sql` (119) then `lu_restaurant_bios_load.sql` (12), each one transaction with its checks passing. Read back: 293 starting values in the table (162 before); open BE restaurants with one 123 of 137, LU 12 of 12, all shown through `venue_about_current` with `source = 'starting_value'`. See `docs/Plannnig/CHANGELOG.md`.
 
 ## Files
 
