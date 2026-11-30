@@ -5,7 +5,7 @@ and Luxembourg (`../be_lu_restaurant_bios/`). Same method, rules and table
 (`venue_about_starting_values`, shown through `venue_about_current` until a
 venue's own approved text takes over).
 
-**Status: PREPARED 2026-11-30, NOT APPLIED.** Needs the product owner's go.
+**Status: applied to production 2026-11-30** (product owner: "Yes, load them"), `de_restaurant_bios_load.sql` in one transaction with its checks passing. Read back: 608 starting values in the table (293 before); 315 of the 340 open DE restaurants show theirs through `venue_about_current` with `source = 'starting_value'`. See `docs/Plannnig/CHANGELOG.md`.
 
 ## Files
 
