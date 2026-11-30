@@ -34,16 +34,69 @@
 --                 stated in Studio beside the number; the app records no
 --                 install source, so nothing finer is claimed.
 --
--- Not here, because the app does not record it yet: how many members see
--- Hottest Places and open a venue from it (venue opens from Community are
--- recorded as 'community', all blocks together), and opens of the
--- Challenges screen. Both need an app change first; see the changelog.
+--   community     Hottest Places seen (once per visit to Community) and a
+--                 place in it tapped, and the Challenges screen opened, with
+--                 the members behind each. Product owner, same day, to the
+--                 app change these need: "oke laten we die aanpassing maken
+--                 in de app met de nieuwe build". Recorded from the build
+--                 that sends hottest_places_seen, hottest_place_opened and
+--                 challenges_opened, which part 1 below allows; before it,
+--                 these are 0.
+--
+-- Part 1 allows those three event names in app_usage_events, the list
+-- otherwise exactly 20261102160000's (nothing in between changed it).
+-- Builds without them never send them, so nothing else changes.
 --
 -- Counts only, never a person. Same guard as the other Studio reports:
 -- aal2 first, so a password-only session gets 'mfa_required', then
 -- is_admin(). Revoked from public and anon below, in this file.
 --
--- No new table, no new tracking: it reads what the app already records.
+-- No new table. The only new tracking is the three event names in part 1,
+-- names only like every other app_usage_events row: no ids, no text.
+
+-- 1. Three more usage event names ------------------------------------------
+
+alter table public.app_usage_events
+  drop constraint app_usage_events_event_name_check,
+  add constraint app_usage_events_event_name_check check (event_name in (
+    'screen_opened',
+    'explore_search_performed',
+    'explore_filter_applied',
+    'event_opened',
+    'ticket_link_opened',
+    'event_website_opened',
+    'explore_friends_visit_opened',
+    'explore_friends_favourite_opened',
+    'explore_taste_friend_opened',
+    'explore_popular_opened',
+    'explore_most_saved_opened',
+    'friend_photo_opened',
+    'friend_suggestion_added',
+    'member_instagram_opened',
+    'profile_about_saved',
+    'profile_instagram_saved',
+    'visit_saved_without_stamp',
+    'member_list_created',
+    'member_list_entry_added',
+    'member_list_shared',
+    'venue_recommendation_saved',
+    'my_wines_globe_opened',
+    'group_created',
+    'group_invite_sent',
+    'group_invite_accepted',
+    'group_post_shared',
+    'group_list_created',
+    'group_list_entry_added',
+    'profile_favourites_saved',
+    'member_favourite_opened',
+    'profile_channels_saved',
+    'member_channel_opened',
+    'hottest_places_seen',
+    'hottest_place_opened',
+    'challenges_opened'
+  ));
+
+-- 2. The report --------------------------------------------------------------
 
 create function public.admin_studio_social_report(p_days integer default 30)
 returns jsonb
@@ -139,7 +192,25 @@ begin
                                and r.redeemed_at >= w.lo and r.redeemed_at < w.hi),
       'arrivals_new',      (select count(distinct r.redeemed_by) from redemptions r
                              where r.new_member
-                               and r.redeemed_at >= w.lo and r.redeemed_at < w.hi)
+                               and r.redeemed_at >= w.lo and r.redeemed_at < w.hi),
+      'hottest_seen',      (select count(*) from public.app_usage_events u
+                             where u.event_name = 'hottest_places_seen'
+                               and u.occurred_at >= w.lo and u.occurred_at < w.hi),
+      'hottest_seen_members', (select count(distinct u.user_id) from public.app_usage_events u
+                             where u.event_name = 'hottest_places_seen'
+                               and u.occurred_at >= w.lo and u.occurred_at < w.hi),
+      'hottest_opened',    (select count(*) from public.app_usage_events u
+                             where u.event_name = 'hottest_place_opened'
+                               and u.occurred_at >= w.lo and u.occurred_at < w.hi),
+      'hottest_openers',   (select count(distinct u.user_id) from public.app_usage_events u
+                             where u.event_name = 'hottest_place_opened'
+                               and u.occurred_at >= w.lo and u.occurred_at < w.hi),
+      'challenges_opened', (select count(*) from public.app_usage_events u
+                             where u.event_name = 'challenges_opened'
+                               and u.occurred_at >= w.lo and u.occurred_at < w.hi),
+      'challenges_members', (select count(distinct u.user_id) from public.app_usage_events u
+                             where u.event_name = 'challenges_opened'
+                               and u.occurred_at >= w.lo and u.occurred_at < w.hi)
     ) as doc
     from windows w
   ),

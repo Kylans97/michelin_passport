@@ -80,6 +80,9 @@ void main() {
         AnalyticsEvent.memberFavouriteOpened: 'member_favourite_opened',
         AnalyticsEvent.profileChannelsSaved: 'profile_channels_saved',
         AnalyticsEvent.memberChannelOpened: 'member_channel_opened',
+        AnalyticsEvent.hottestPlacesSeen: 'hottest_places_seen',
+        AnalyticsEvent.hottestPlaceOpened: 'hottest_place_opened',
+        AnalyticsEvent.challengesOpened: 'challenges_opened',
       };
 
       for (final event in AnalyticsEvent.values) {

@@ -10,6 +10,7 @@ import 'dart:io';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:michelin_passport/core/analytics/analytics_event.dart';
 import 'package:michelin_passport/core/analytics/analytics_properties.dart';
+import 'package:michelin_passport/core/analytics/supabase_analytics_service.dart';
 
 /// The quoted names inside the latest migration's check for [constraint].
 Set<String> latestCheckValues(String constraint) {
@@ -64,6 +65,35 @@ void main() {
       ...newEvents,
     }.map((e) => e.wireName);
     expect(allowed, containsAll(sent));
+  });
+
+  // 20261102160000 allowed four profile events that the service never
+  // wrote, because its own list was kept by hand (found 2026-11-30). Both
+  // directions are checked now: every name-only event the service writes
+  // is allowed, and every name-only event the database allows that the app
+  // defines is one the service writes.
+  test('the service writes exactly the name-only events the database allows', () {
+    final allowed = latestCheckValues('app_usage_events_event_name_check');
+    final written = SupabaseAnalyticsService.nameOnlyUsageEvents;
+    expect(allowed, containsAll(written.map((e) => e.wireName)));
+    const writtenElsewhere = {
+      AnalyticsEvent.screenOpened,
+      AnalyticsEvent.eventOpened,
+      AnalyticsEvent.ticketLinkOpened,
+      AnalyticsEvent.eventWebsiteOpened,
+    };
+    for (final e in AnalyticsEvent.values) {
+      if (!allowed.contains(e.wireName) || writtenElsewhere.contains(e)) continue;
+      expect(written, contains(e), reason: '${e.wireName} is allowed but never written');
+    }
+  });
+
+  test('Hottest Places and Challenges are tracked', () {
+    expect(SupabaseAnalyticsService.nameOnlyUsageEvents, containsAll([
+      AnalyticsEvent.hottestPlacesSeen,
+      AnalyticsEvent.hottestPlaceOpened,
+      AnalyticsEvent.challengesOpened,
+    ]));
   });
 
   test('every screen the app reports is allowed by the database', () {

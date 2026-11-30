@@ -56,6 +56,46 @@ class SupabaseAnalyticsService implements AnalyticsService {
   @override
   void resetIdentity() {}
 
+  /// Usage events written to `app_usage_events` by name only: no ids, no
+  /// text. Every name here must also be allowed by the database's
+  /// `app_usage_events_event_name_check` (test/analytics_new_features_test
+  /// .dart checks both ways), or the insert is refused and, swallowed, the
+  /// data is simply missing. Four profile events were allowed by
+  /// 20261102160000 but missing from this list until 2026-11-30.
+  static const nameOnlyUsageEvents = {
+    AnalyticsEvent.exploreSearchPerformed,
+    AnalyticsEvent.exploreFilterApplied,
+    AnalyticsEvent.exploreFriendsVisitOpened,
+    AnalyticsEvent.exploreFriendsFavouriteOpened,
+    AnalyticsEvent.exploreTasteFriendOpened,
+    AnalyticsEvent.explorePopularOpened,
+    AnalyticsEvent.exploreMostSavedOpened,
+    AnalyticsEvent.friendPhotoOpened,
+    AnalyticsEvent.friendSuggestionAdded,
+    AnalyticsEvent.memberInstagramOpened,
+    AnalyticsEvent.profileAboutSaved,
+    AnalyticsEvent.profileInstagramSaved,
+    AnalyticsEvent.visitSavedWithoutStamp,
+    AnalyticsEvent.memberListCreated,
+    AnalyticsEvent.memberListEntryAdded,
+    AnalyticsEvent.memberListShared,
+    AnalyticsEvent.venueRecommendationSaved,
+    AnalyticsEvent.myWinesGlobeOpened,
+    AnalyticsEvent.groupCreated,
+    AnalyticsEvent.groupInviteSent,
+    AnalyticsEvent.groupInviteAccepted,
+    AnalyticsEvent.groupPostShared,
+    AnalyticsEvent.groupListCreated,
+    AnalyticsEvent.groupListEntryAdded,
+    AnalyticsEvent.profileFavouritesSaved,
+    AnalyticsEvent.memberFavouriteOpened,
+    AnalyticsEvent.profileChannelsSaved,
+    AnalyticsEvent.memberChannelOpened,
+    AnalyticsEvent.hottestPlacesSeen,
+    AnalyticsEvent.hottestPlaceOpened,
+    AnalyticsEvent.challengesOpened,
+  };
+
   /// Never throws, never awaited by the caller (matches the abstract
   /// `void track(...)` signature — there is no Future to await in the
   /// first place) — "faal nooit de navigatie als het loggen misgaat": a
@@ -63,6 +103,10 @@ class SupabaseAnalyticsService implements AnalyticsService {
   /// whoever called [track].
   @override
   void track(AnalyticsEvent event, [AnalyticsProperties? properties]) {
+    if (nameOnlyUsageEvents.contains(event)) {
+      unawaited(_insertUsageEvent(eventName: event.wireName));
+      return;
+    }
     switch (event) {
       case AnalyticsEvent.venueBookingLinkOpened:
         _trackVenueBookingLinkOpened(properties);
@@ -74,31 +118,6 @@ class SupabaseAnalyticsService implements AnalyticsService {
         _trackVenueDetailOpened(properties);
       case AnalyticsEvent.screenOpened:
         _trackScreenOpened(properties);
-      case AnalyticsEvent.exploreSearchPerformed:
-      case AnalyticsEvent.exploreFilterApplied:
-      case AnalyticsEvent.exploreFriendsVisitOpened:
-      case AnalyticsEvent.exploreFriendsFavouriteOpened:
-      case AnalyticsEvent.exploreTasteFriendOpened:
-      case AnalyticsEvent.explorePopularOpened:
-      case AnalyticsEvent.exploreMostSavedOpened:
-      case AnalyticsEvent.friendPhotoOpened:
-      case AnalyticsEvent.friendSuggestionAdded:
-      case AnalyticsEvent.memberInstagramOpened:
-      case AnalyticsEvent.profileAboutSaved:
-      case AnalyticsEvent.profileInstagramSaved:
-      case AnalyticsEvent.visitSavedWithoutStamp:
-      case AnalyticsEvent.memberListCreated:
-      case AnalyticsEvent.memberListEntryAdded:
-      case AnalyticsEvent.memberListShared:
-      case AnalyticsEvent.venueRecommendationSaved:
-      case AnalyticsEvent.myWinesGlobeOpened:
-      case AnalyticsEvent.groupCreated:
-      case AnalyticsEvent.groupInviteSent:
-      case AnalyticsEvent.groupInviteAccepted:
-      case AnalyticsEvent.groupPostShared:
-      case AnalyticsEvent.groupListCreated:
-      case AnalyticsEvent.groupListEntryAdded:
-        unawaited(_insertUsageEvent(eventName: event.wireName));
       case AnalyticsEvent.eventOpened:
         _trackEventOpened(properties);
       case AnalyticsEvent.ticketLinkOpened:

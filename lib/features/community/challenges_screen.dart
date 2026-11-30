@@ -1,6 +1,8 @@
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import '../../core/analytics/analytics_event.dart';
+import '../../core/analytics/screen_usage.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/theme/cs_spacing.dart';
 import '../../core/theme/cs_typography.dart';
@@ -48,6 +50,7 @@ class _ChallengesScreenState extends State<ChallengesScreen> {
   @override
   void initState() {
     super.initState();
+    trackFeatureUsed(AnalyticsEvent.challengesOpened);
     if (widget.scrollToStandings) {
       WidgetsBinding.instance.addPostFrameCallback((_) async {
         await _challenges;

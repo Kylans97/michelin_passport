@@ -311,14 +311,17 @@
           <div id="suggestions"></div>
         </article>
       </div>
-      <article class="panel quiet">
-        <h3>Not measured yet</h3>
-        <p class="sub">These need a small change in the app before Studio can count them.</p>
-        <ul class="plain">
-          <li><b>Hottest Places.</b> A venue opened from Community is recorded, but not which block on Community it came from, and not when Hottest Places is seen.</li>
-          <li><b>Challenges.</b> Opening the Challenges screen is not recorded.</li>
-        </ul>
-      </article>
+      <div class="grid two">
+        <article class="panel">
+          <div class="p-head"><div><h3>Hottest Places</h3><p class="sub">Members who saw it on Community, and who tapped a place in it</p></div><p class="p-stat" id="hottest-stat"></p></div>
+          <div id="hottest"></div>
+        </article>
+        <article class="panel">
+          <div class="p-head"><div><h3>Challenges</h3><p class="sub">Times the Challenges screen was opened</p></div><p class="p-stat" id="challenges-stat"></p></div>
+          <div id="challenges"></div>
+        </article>
+      </div>
+      <p class="fine">Hottest Places and Challenges are counted from the app build that records them (after 1.12.0); before that, they show nothing.</p>
     </section>
 
     <section class="s" id="s-news">
