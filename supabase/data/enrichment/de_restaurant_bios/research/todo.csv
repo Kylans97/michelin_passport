@@ -1,0 +1,341 @@
+restaurant_code,country_code,name,city,address,website_url,property_name,status_note
+rest_0175,DE,Restaurant Bareiss,Baiersbronn,"Hermine-Bareiss-Weg 1, 72270 Baiersbronn-Mitteltal",https://www.bareiss.com/en/gastronomy.html,NULL,NULL
+rest_0176,DE,Schwarzwaldstube,Baiersbronn,"Tonbachstraße 237, 72270 Baiersbronn-Tonbach",https://www.traube-tonbach.de/kulinarik/schwarzwaldstube/,NULL,NULL
+rest_0177,DE,Rutz,Berlin,"Chausseestraße 8, 10115 Berlin",https://rutz-restaurant.de/,NULL,NULL
+rest_0178,DE,Waldhotel Sonnora,Dreis,"1 Auf dem Eichelfeld, 54518 Dreis",https://www.hotel-sonnora.de/,NULL,NULL
+rest_0179,DE,ES:SENZ,Grassau,"Mietenkamer Str. 65, 83224 Grassau-Grafing",https://www.das-achental.com/essenz,NULL,NULL
+rest_0180,DE,Restaurant Haerlin,Hamburg,"Neuer Jungfernstieg 9-14, 20354 Hamburg",https://restaurant-haerlin.de/en/home.html,NULL,NULL
+rest_0181,DE,The Table Kevin Fehling,Hamburg,"Shanghaiallee 15, 20457 Hamburg",https://thetable-hamburg.de/,NULL,NULL
+rest_0182,DE,JAN,Munich,"Luisenstraße 27, 80333 München-Maxvorstadt",https://jan-hartwig.com/,NULL,NULL
+rest_0183,DE,Tohru in der Schreiberei,Munich,"Burgstraße 5, 80331 München",https://www.schreiberei-muc.de/tohru,NULL,NULL
+rest_0184,DE,Victor's Fine Dining by Christian Bau,Perl,"Schloßstraße 27-29, 66706 Perl-Nennig",https://www.victors-fine-dining.de/en/restaurant,Victor's Residenz - Hotel Schloss Berg,NULL
+rest_0185,DE,schanz. restaurant.,Piesport,"Bahnhofstraße 8A, 54498 Piesport-Niederemmel",https://www.schanz-restaurant.de/en/,NULL,NULL
+rest_0187,DE,AUGUST,Augsburg,"Johannes-Haag-Straße 14, 86153 Augsburg",https://restaurantaugust.de/,NULL,NULL
+rest_0188,DE,PUR,Berchtesgaden,"Hintereck 1, 83471 Berchtesgaden",https://www.kempinski.com/de/kempinski-hotel-berchtesgaden/restaurants-bars/gourmet-restaurant-pur,NULL,NULL
+rest_0189,DE,Vendôme,Bergisch Gladbach,"Kadettenstraße, 51429 Bergisch Gladbach-Bensberg",https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg,NULL,NULL
+rest_0190,DE,CODA Dessert Dining,Berlin,"Friedelstraße 47, 12047 Berlin-Neukölln",https://www.coda-berlin.com/,NULL,NULL
+rest_0191,DE,FACIL,Berlin,"Potsdamer Str. 3, 10785 Berlin",https://facil.de/de/,NULL,NULL
+rest_0192,DE,Horváth,Berlin,"Paul-Lincke-Ufer 44a, 10999 Berlin",https://www.restaurant-horvath.de/,NULL,NULL
+rest_0193,DE,Tim Raue,Berlin,"Rudi-Dutschke-Straße 26, 10969 Berlin",https://tim-raue.com/,NULL,NULL
+rest_0194,DE,L.A. Jordan,Deidesheim,"Ketschauerhofstraße 1, 67146 Deidesheim",https://www.ketschauer-hof.com/kulinarik/restaurant-l-a-jordan/,NULL,NULL
+rest_0195,DE,Ösch Noir,Donaueschingen,"Golfpl. 1, 78166 Donaueschingen",https://www.oeschberghof.com/restaurants-bars/oesch-noir,NULL,NULL
+rest_0196,DE,Lafleur,Frankfurt am Main,"Palmengartenstraße 11, 60325 Frankfurt am Main",https://www.restaurant-lafleur.de/,NULL,NULL
+rest_0197,DE,Meierei Dirk Luther,Glücksburg,"Uferstraße 1, 24960 Glücksburg-Meierwik",https://www.alter-meierhof.de/,NULL,NULL
+rest_0198,DE,100/200 Kitchen,Hamburg,"Brandshofer Deich 68, 20539 Hamburg",https://100200.kitchen/,NULL,NULL
+rest_0199,DE,bianc,Hamburg,"Am Sandtorkai 50, 20457 Hamburg",NULL,NULL,NULL
+rest_0200,DE,Lakeside,Hamburg,"Fontenay 10, 20354 Hamburg",https://www.thefontenay.com/restaurants-bar/lakeside-restaurant/,NULL,NULL
+rest_0201,DE,Jante,Hanover,"Marienstraße 116, 30171 Hannover",https://www.jante-restaurant.de/,NULL,NULL
+rest_0202,DE,VOTUM,Hanover,"Hannah-Arendt-Platz 1, 30159 Hannover",https://vo-tum.de/,NULL,NULL
+rest_0203,DE,sein,Karlsruhe,"Scheffelstraße 57, 76135 Karlsruhe",https://www.restaurant-sein.de,NULL,NULL
+rest_0204,DE,Gotthardt's by Yannick Noack,Koblenz,"An d. Fähre 3, 56072 Koblenz-Metternich",https://faehr.haus/restaurant-bar/restaurant-gotthardts/,NULL,NULL
+rest_0205,DE,Ox & Klee,Cologne,"Im Zollhafen 18, 50678 Köln",https://oxundklee.de/,NULL,NULL
+rest_0206,DE,Ophelia,Konstanz,"Seestraße 25, 78464 Konstanz",https://www.restaurant-ophelia.de/,NULL,NULL
+rest_0207,DE,IKIGAI,Krün,"In Elmau 2, 82493 Krün",https://www.schloss-elmau.de/restaurants/ikigai/,NULL,NULL
+rest_0208,DE,OPUS V,Mannheim,"O5 9-12, 68161 Mannheim",https://www.restaurant-opus-v.de/,NULL,NULL
+rest_0209,DE,Alois - Dallmayr Fine Dining,Munich,"Dienerstraße 14-15, 80331 München",https://www.dallmayr.com/de/delikatessenhaus/restaurant/,NULL,NULL
+rest_0210,DE,Atelier,Munich,"Promenadepl. 2-6, 80333 München",https://www.bayerischerhof.de/de/,NULL,NULL
+rest_0211,DE,KOMU,Munich,"Hackenstraße 4, 80331 München",https://komu-restaurant.de/,NULL,NULL
+rest_0212,DE,Tantris,Munich,"Johann-Fichte-Straße 7, 80805 München",https://tantris.de/,NULL,NULL
+rest_0213,DE,Cœur D'Artichaut,Münster,"Alter Fischmarkt 11a, 48143 Münster",https://www.coeur-dartichaut.de/,NULL,NULL
+rest_0214,DE,Steinheuers Restaurant,Bad Neuenahr-Ahrweiler,"Landskroner Str. 108, 53474 Bad Neuenahr-Ahrweiler",https://www.steinheuers.de/steinheuers-restaurant/,NULL,NULL
+rest_0215,DE,Obendorfers Eisvogel,Neunburg vorm Wald,"Hofenstetten 55, 92431 Neunburg vorm Wald",https://www.obendorfers-eisvogel.de/,NULL,NULL
+rest_0216,DE,Essigbrätlein,Nuremberg,"Weinmarkt 3, 90403 Nürnberg",https://essigbraetlein.de/,NULL,NULL
+rest_0217,DE,etz,Nuremberg,"Wiesentalstraße 40, 90419 Nürnberg",https://etzrestaurant.de/,NULL,NULL
+rest_0218,DE,Le Pavillon,Bad Peterstal-Griesbach,"Dollenberg 3, 77740 Bad Peterstal-Griesbach",https://www.dollenberg.de,NULL,NULL
+rest_0219,DE,Gourmetrestaurant Dichter,Rottach-Egern,"Aribostraße 19, 83700 Rottach-Egern",https://www.gourmetrestaurant-dichter.de/,NULL,NULL
+rest_0220,DE,ammolite - The Lighthouse Restaurant,Rust,"Peter-Thumb-Straße 6, 77977 Rust",https://www.ammolite-restaurant.de/,NULL,NULL
+rest_0221,DE,Esplanade,Saarbrücken,"Nauwieserstraße 5, 66111 Saarbrücken",https://www.esplanade-sb.de/,NULL,NULL
+rest_0222,DE,GästeHaus Klaus Erfort,Saarbrücken,"Mainzer Str. 95, 66121 Saarbrücken",https://www.gaestehaus-erfort.de/,NULL,NULL
+rest_0223,DE,LOUIS restaurant,Saarlouis,"Prälat-Subtil-Ring 22, 66740 Saarlouis",https://lamaison-hotel.de/,NULL,NULL
+rest_0224,DE,ATAMA by Martin Stopp,St. Ingbert,"Ensheimer Str. 20, 66386 St. Ingbert",https://atama.de/,NULL,NULL
+rest_0225,DE,Speisemeisterei,Stuttgart,"Schloss Hohenheim 1B, 70599 Stuttgart",https://www.speisemeisterei.de/,NULL,NULL
+rest_0226,DE,Hirschen,Sulzburg,"Hauptstraße 69, 79295 Sulzburg",https://www.douce-steiner.de,NULL,NULL
+rest_0227,DE,Söl'ring Hof,Sylt/Rantum,"Am Sandwall 1, 25980 Sylt",https://www.soelring-hof.de/,NULL,NULL
+rest_0228,DE,Oswald's Gourmetstube,Teisnach,"Am Platzl 2, 94244 Teisnach-Kaikenried",https://www.hotel-oswald.de/,NULL,NULL
+rest_0229,DE,Intense,Wachenheim an der Weinstraße,"Weinstraße 31, 67157 Wachenheim an der Weinstraße",https://www.restaurant-inten.se/,NULL,NULL
+rest_0230,DE,Courtier,Wangels,"Parkallee 1, 23758 Wangels-Weißenhaus",NULL,NULL,NULL
+rest_0231,DE,Pietsch,Wernigerode,"Breite Str. 53a, 38855 Wernigerode",https://www.robin-pietsch.de/,NULL,NULL
+rest_0232,DE,AURA by Alexander Herrmann & Tobias Bätz,Wirsberg,"Marktpl. 11, 95339 Wirsberg",https://www.herrmanns-posthotel.de/de/gourmetwelten/aura.html,NULL,NULL
+rest_0233,DE,Le Cerf,Zweiflingen,"Kärcherstraße 12, 74639 Zweiflingen",https://schlosshotel-friedrichsruhe.de/gourmet-restaurant-le-cerf/,NULL,NULL
+rest_1373,DE,Nobelhart & Schmutzig,Berlin,"Friedrichstraße 218, 10969 Berlin-Bezirk Friedrichshain-Kreuzberg, Germany",https://www.nobelhartundschmutzig.com/,NULL,NULL
+rest_1842,DE,1789,Baiersbronn,"Tonbachstraße 237, 72270 Baiersbronn",https://www.traube-tonbach.de/kulinarik/1789/,NULL,NULL
+rest_1843,DE,1804 Hirschau,Munich,"Gyßlingstraße 15, 80805 Munich",https://www.1804muc.de,NULL,NULL
+rest_1844,DE,1876 Daniel Dal-Ben,Düsseldorf,"Grunerstraße 42a, 40239 Düsseldorf",https://www.1876.restaurant/,NULL,NULL
+rest_1845,DE,360°,Limburg an der Lahn,"Bahnhofsplatz 1a, 65549 Limburg an der Lahn",https://www.restaurant360grad.de/,NULL,NULL
+rest_1846,DE,5,Stuttgart,"Bolzstraße 8, 70173 Stuttgart",https://www.5.fo/,NULL,NULL
+rest_1847,DE,Adler,Lahr,"Reichenbacher Hauptstraße 18, 77933 Lahr",https://adler-lahr.de,NULL,NULL
+rest_1848,DE,Admiral,Weisenheim am Berg,"Leistadter Straße 6, 67273 Weisenheim am Berg",https://www.admiral-weisenheim.de/,NULL,NULL
+rest_1849,DE,Agata's,Düsseldorf,"Kirchfeldstraße 59, 40217 Düsseldorf",https://www.agatas.de/,NULL,NULL
+rest_1850,DE,Ahlmanns,Kiel,"Niemannsweg 102, 24105 Kiel",https://www.kieler-kaufmann.de/ahlmanns,Romantik Hotel Kieler Kaufmann,NULL
+rest_1851,DE,Alt Wyk,Wyk,"Große Straße 4, 25938 Wyk",https://www.alt-wyk.de/,NULL,NULL
+rest_1852,DE,Alte Baiz,Neuhausen,"Hauptstraße 2, 75242 Neuhausen",https://www.gruenerwald.de,NULL,NULL
+rest_1853,DE,Alte Liebe,Augsburg,"Alpenstraße 21, 86159 Augsburg",https://www.alte-liebe-augsburg.de/,NULL,NULL
+rest_1854,DE,Alte Schule - Klassenzimmer,Feldberger Seenlandschaft,"Zur Alten Schule 5, 17258 Feldberger Seenlandschaft",https://www.hotelalteschule.de/,NULL,NULL
+rest_1855,DE,Alte Überfahrt,Werder,"Fischerstraße 48b, 14542 Werder",https://www.alte-ueberfahrt.de/,NULL,NULL
+rest_1856,DE,ANIMA,Tuttlingen,"In Wöhrden 5, 78532 Tuttlingen",https://www.restaurant-anima.de,NULL,NULL
+rest_1857,DE,Anthony's Kitchen,Meerbusch,"Moerser Straße 81, 40667 Meerbusch",https://www.anthonys.kitchen/,NULL,NULL
+rest_1858,DE,Arc Restaurant,Hamburg,"Eppendorfer Weg 58, 20259 Hamburg",https://www.arcrestaurant.de/,NULL,NULL
+rest_1859,DE,Aska,Regensburg,"Watmarkt 5, 93047 Regensburg",https://aska.restaurant/,NULL,NULL
+rest_1860,DE,Atelier Sanssouci,Radebeul,"Augustusweg 48, 01445 Radebeul",https://www.hotel-villa-sorgenfrei.de/restaurant,NULL,NULL
+rest_1861,DE,Atlantic Restaurant,Hamburg,"An der Alster 72, 20099 Hamburg",https://brhhh.com/atlantic-hamburg/taste/,Hotel Atlantic Hamburg,NULL
+rest_1862,DE,Aubergine,Starnberg,"Münchner Straße 17, 82319 Starnberg",https://www.aubergine-starnberg.de/,NULL,NULL
+rest_1863,DE,Bachofer,Waiblingen,"Marktplatz 6, 71332 Waiblingen",https://www.bachofer.info/,NULL,NULL
+rest_1864,DE,Bagatelle,Trier,"Zurlaubener Ufer 78, 54292 Trier",https://bagatelle.de/,NULL,NULL
+rest_1865,DE,Balthasar,Paderborn,"Warburger Straße 28, 33098 Paderborn",https://www.restaurant-balthasar.de/,NULL,NULL
+rest_1866,DE,Bandol sur mer,Berlin,"Torstraße 167, 10115 Berlin",https://www.bandolsurmer.de/,NULL,NULL
+rest_1867,DE,bi:braud,Ulm,"Kohlgasse 6, 89073 Ulm",https://bebrout.com/,NULL,NULL
+rest_1868,DE,bidlabu,Frankfurt on the Main,"Kleine Bockenheimer Straße 14, 60313 Frankfurt on the Main",https://bidlabu.de/,NULL,NULL
+rest_1869,DE,BjörnsOx,Dermbach,"Bahnhofstraße 2, 36466 Dermbach",https://www.rhoener-botschaft.de,NULL,NULL
+rest_1870,DE,BODENDORF'S,Tinnum,"Boy-Nielsen-Straße 10, 25980 Tinnum",https://www.landhaus-stricker.com/,NULL,NULL
+rest_1871,DE,BOK Restaurant Brust oder Keule,Münster,"Melchersstraße 32, 48149 Münster",https://www.brustoderkeule.de/,NULL,NULL
+rest_1872,DE,Bonvivant,Berlin,"Goltzstraße 32, 10781 Berlin",https://bonvivant.berlin/,NULL,NULL
+rest_1873,DE,Borst,Maßweiler,"Luitpoldstraße 4, 66506 Maßweiler",https://www.restaurant-borst.de/,NULL,NULL
+rest_1874,DE,Bricole,Berlin,"Senefelderstraße 30, 10437 Berlin",https://www.bricole.de/,NULL,NULL
+rest_1875,DE,Brothers,Munich,"Kurfürstenstraße 31, 80801 Munich",https://www.brothers-munich.com/,NULL,NULL
+rest_1876,DE,Buchner Welchenberg 1658,Niederwinkling,"Freymannstraße 15, 94559 Niederwinkling",https://www.buchner-welchenberg.de/,NULL,NULL
+rest_1877,DE,Café GUPI,Weil am Rhein,"Römerstraße 1, 79576 Weil am Rhein",https://www.cafegupi.de/,NULL,NULL
+rest_1878,DE,Cédric,Weinstadt,"Marktstraße 39, 71384 Weinstadt",https://www.restaurant-cedric.de/,NULL,NULL
+rest_1879,DE,Chefs Atelier,Essen,"Im Löwental 60A, 45239 Essen",https://www.chefsatelier.de,NULL,NULL
+rest_1880,DE,Cheval Blanc,Illschwang,"Am Kirchberg 1, 92278 Illschwang",https://www.weisses-ross.de/,NULL,NULL
+rest_1881,DE,"Christian & Friends, Tastekitchen",Fulda,"Nonnengasse 5, 36037 Fulda",https://christianandfriends.de/,NULL,NULL
+rest_1882,DE,Christian's Restaurant - Gasthof Grainer,Kirchdorf,"Dorfstraße 1, 83527 Kirchdorf",https://christians-restaurant.de/,NULL,NULL
+rest_1883,DE,Clara - Restaurant im Kaisersaal,Erfurt,"Futterstraße 15, 99084 Erfurt",https://www.restaurant-clara.de/,NULL,NULL
+rest_1884,DE,Cølbo,Klingenberg am Main,"Rathausstraße 15, 63911 Klingenberg am Main",https://www.colbo-restaurant.de/,NULL,NULL
+rest_1885,DE,Colombi Restaurant Zirbelstube,Freiburg im Breisgau,"Rotteckring 16, 79098 Freiburg im Breisgau",https://www.colombi.de/,NULL,NULL
+rest_1886,DE,Cookies Cream,Berlin,"Behrenstraße 55, 10117 Berlin",https://www.cookiescream.com/,NULL,NULL
+rest_1887,DE,Das garbo zum Löwen,Eggenstein-Leopoldshafen,"Hauptstraße 51, 76344 Eggenstein-Leopoldshafen",https://www.garbo-loewen.de/,NULL,NULL
+rest_1888,DE,Das Grace,Flensburg,"Fördepromenade 30, 24944 Flensburg",https://www.dasjames.com/,NULL,NULL
+rest_1889,DE,Das Marktrestaurant,Mittenwald,"Dekan-Karl-Platz 21, 82481 Mittenwald",https://www.das-marktrestaurant.de/,NULL,NULL
+rest_1890,DE,Das Philippin,Rutesheim,"Seestraße 7, 71277 Rutesheim",https://das-philippin.de,NULL,NULL
+rest_1891,DE,Délice,Stuttgart,"Hauptstätter Straße 61, 70178 Stuttgart",https://www.restaurant-delice.de/de/,NULL,NULL
+rest_1892,DE,Der Zauberlehrling,Stuttgart,"Rosenstraße 38, 70182 Stuttgart",https://www.zauberlehrling.de/,Der Zauberlehrling,NULL
+rest_1893,DE,Die Brasserie,Pirmasens,"Landauer Straße 105, 66953 Pirmasens",https://www.diebrasserie-ps.de/,NULL,NULL
+rest_1894,DE,die burg - fine dining,Donaueschingen,"Burgring 6, 78166 Donaueschingen",https://www.burg-aasen.de/,NULL,NULL
+rest_1895,DE,DIE GOURMET STUBE im Gasthaus Hummel,Duggendorf,"Heitzenhofener Straße 16, 93182 Duggendorf",https://gasthaushummel.de/,NULL,NULL
+rest_1896,DE,DiVa,Scharbeutz,"Strandallee 146, 23683 Scharbeutz",https://www.hotel-belveder.de/bar-restaurants,NULL,NULL
+rest_1897,DE,Dobler's,Mannheim,"Seckenheimer Straße 20, 68159 Mannheim",https://doblers-restaurant.de/web/,NULL,NULL
+rest_1898,DE,Dopamin,Saarburg,"Brückenstraße 1, 54439 Saarburg",https://www.villa-keller.de/dopamin-fine-dining,NULL,NULL
+rest_1899,DE,Eatrenalin,Rust,"Roland-Mack-Ring 5, 77977 Rust",https://www.eatrenalin.de/,NULL,NULL
+rest_1900,DE,Eckert | Fine Dining,Grenzach-Wyhlen,"Basler Straße 20, 79639 Grenzach-Wyhlen",https://www.eckert-grenzach.de,Hotel Eckert,NULL
+rest_1901,DE,edl.eins,Deggendorf,"Edlmairstraße 1, 94469 Deggendorf",https://www.edleins.de/,NULL,NULL
+rest_1902,DE,Eichhalde,Freiburg im Breisgau,"Stadtstraße 91, 79104 Freiburg im Breisgau",https://www.eichhalde-freiburg.de/,NULL,NULL
+rest_1903,DE,Eisenbahn,Schwäbisch Hall,"Karl-Kurz-Straße 2, 74523 Schwäbisch Hall",https://www.landhauswolf.eu/,NULL,NULL
+rest_1904,DE,elements,Dresden,"Königsbrücker Straße 96, 01099 Dresden",https://www.restaurant-elements.de/,NULL,NULL
+rest_1905,DE,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,Eltville am Rhein,"Kloster-Eberbach-Straße 1, 65346 Eltville am Rhein",https://www.hommage-hotels.com/nassauer-hof-wiesbaden/kulinarik/restaurant-ente,NULL,NULL
+rest_1906,DE,Entenstuben,Nuremberg,"Schranke 9, 90489 Nuremberg",https://www.entenstuben.de/,NULL,NULL
+rest_1907,DE,Epicures,Aschau im Chiemgau,"Kirchplatz 1, 83229 Aschau im Chiemgau",https://www.residenz-heinz-winkler.de/,NULL,NULL
+rest_1908,DE,Erbprinz,Ettlingen,"Rheinstraße 1, 76275 Ettlingen",https://www.erbprinz.de/de,NULL,NULL
+rest_1909,DE,Erno's Bistro,Frankfurt on the Main,"Liebigstraße 15, 60323 Frankfurt on the Main",https://ernosbistro.de/,NULL,NULL
+rest_1910,DE,ESS ATELIER STRAUSS,Oberstdorf,"Kirchstraße 1, 87561 Oberstdorf",https://www.loewen-strauss.de/,NULL,NULL
+rest_1911,DE,Esszimmer im Oberschwäbischen Hof,Schwendi,"Hauptstrasse 9, 88477 Schwendi",https://www.oberschwaebischer-hof.de/,NULL,NULL
+rest_1912,DE,Falconera,Öhningen,"Zum Mühlental 1, 78337 Öhningen",https://falconera.de/,NULL,NULL
+rest_1913,DE,FAVORITE restaurant,Mainz,"Karl-Weiser-Straße 1, 55131 Mainz",https://favorite-mainz.de/,NULL,NULL
+rest_1914,DE,freustil,Ostseebad Binz,"Zeppelinstraße 8, 18609 Ostseebad Binz",https://www.freustil.de/,NULL,NULL
+rest_1915,DE,Frieda,Leipzig,"Menckestraße 48, 04155 Leipzig",https://www.frieda-restaurant.de/,NULL,NULL
+rest_1916,DE,Friedrich Franz,Bad Doberan,"Prof.-Dr.-Vogel-Straße 6, 18209 Bad Doberan",https://www.grandhotel-heiligendamm.de/,NULL,NULL
+rest_1917,DE,Gabelspiel,Munich,"Zehentbauernstraße 20, 81539 Munich",https://www.restaurant-gabelspiel.de/,NULL,NULL
+rest_1918,DE,Gasthof Alex,Weißenbrunn,"Gössersdorf 25, 96369 Weißenbrunn",https://www.gasthofalex.de/,NULL,NULL
+rest_1919,DE,Gasthof Krone,Waldenbuch,"Nürtinger Straße 14, 71111 Waldenbuch",https://krone-waldenbuch.de/startseite.html,NULL,NULL
+rest_1920,DE,Genuss-Apotheke,Bad Säckingen,"Schönaugasse 11, 79713 Bad Säckingen",https://www.genuss-apotheke.de,NULL,NULL
+rest_1921,DE,Genuss-Atelier,Dresden,"Bautzner Straße 149, 01099 Dresden",https://www.genuss-atelier.net/,NULL,NULL
+rest_1922,DE,GLORIE,Hamburg,"Brandshofer Deich 68, 20539 Hamburg",https://www.100200.kitchen/glorie-la-carte-im-100200,NULL,NULL
+rest_1923,DE,Goldener Anker,Dorsten,"Lippetor 4, 46282 Dorsten",https://www.bjoern-freitag.de,NULL,NULL
+rest_1924,DE,GOLVET,Berlin,"Potsdamer Straße 58, 10785 Berlin",https://golvet.de/,NULL,NULL
+rest_1925,DE,"Gourmetrestaurant ""1751""",Schwerin,"Schusterstraße 15, 19055 Schwerin",https://www.weinhaus-uhle.de/restaurant,NULL,NULL
+rest_1926,DE,Gourmetrestaurant Berlins Krone,Bad Teinach-Zavelstein,"Marktplatz 2, 75385 Bad Teinach-Zavelstein",https://www.kronelamm.de,NULL,NULL
+rest_1927,DE,Gourmet-Restaurant Der Butt,Rostock,"Am Yachthafen 1, 18119 Rostock",https://www.hohe-duene.de/hotel-ostsee/restaurant/gourmetrestaurant-der-butt.html,Yachthafenresidenz Hohe Düne,NULL
+rest_1928,DE,"Gourmetrestaurant ""fine dining RS""",Salach,"Burg Staufeneck 1, 73084 Salach",https://www.burg-staufeneck.de/de/,NULL,NULL
+rest_1929,DE,Gourmetrestaurant Nico Burkhardt,Schorndorf,"Höllgasse 9, 73614 Schorndorf",https://pfauen-schorndorf.de/gourmetrestaurant-nico-burkhardt-3/,NULL,NULL
+rest_1930,DE,Gut Lärchenhof,Pulheim,"Hahnenstraße, 50259 Pulheim",https://restaurant-gutlaerchenhof.de/,NULL,NULL
+rest_1931,DE,HAEBEL,Hamburg,"Paul-Roosen-Straße 31, 22767 Hamburg",https://www.haebel.hamburg/,NULL,NULL
+rest_1932,DE,halbedel's Gasthaus,Bonn,"Rheinallee 47, 53173 Bonn",https://www.halbedels-gasthaus.de/,NULL,NULL
+rest_1933,DE,hallmann & klee,Berlin,"Böhmische Straße 13, 12055 Berlin",https://www.hallmann-klee.de/,NULL,NULL
+rest_1934,DE,Hämmerle's Restaurant,Blieskastel,"Bliestalstraße 110a, 66440 Blieskastel",https://haemmerles.de/,NULL,NULL
+rest_1935,DE,Handwerk,Hanover,"Altenbekener Damm 17, 30173 Hanover",https://www.handwerk-hannover.com,NULL,NULL
+rest_1936,DE,Hannappel,Essen,"Dahlhauser Straße 173, 45279 Essen",https://www.restaurant-hannappel.de/,NULL,NULL
+rest_1937,DE,Harzfenster by Johannes Steingrüber,Seesen,"Bulkstraße 1, 38723 Seesen",https://restaurant-harzfenster.de,NULL,NULL
+rest_1938,DE,Haubentaucher,Rottach-Egern,"Seestraße 30, 83700 Rottach-Egern",https://www.haubentaucher-tegernsee.de/,NULL,NULL
+rest_1939,DE,Haus Stemberg ANNO 1864,Velbert,"Kuhlendahler Straße 295, 42553 Velbert",https://haus-stemberg.de/,NULL,NULL
+rest_1940,DE,Hawara,Freiburg im Breisgau,"Dreikönigstraße 8, 79102 Freiburg im Breisgau",https://www.hawara-restaurant.de/,NULL,NULL
+rest_1941,DE,Heiderand,Dresden,"Ullersdorfer Platz 4, 01324 Dresden",https://www.heiderand.restaurant,NULL,NULL
+rest_1942,DE,Heimatjuwel,Hamburg,"Stellinger Weg 47, 20255 Hamburg",https://heimatjuwel.de/,NULL,NULL
+rest_1943,DE,Hirsch,Sonnenbühl,"Im Dorf 12, 72820 Sonnenbühl",https://www.romantikhotel-hirsch.de/de/,NULL,NULL
+rest_1944,DE,HOCHZWEI,Langenau,"Burghof 11, 89129 Langenau",https://gasthof-zum-bad.de/restaurant/,NULL,NULL
+rest_1945,DE,Hofstube Deimann,Schmallenberg,"Alte Handelsstraße 5, 57392 Schmallenberg",https://www.deimann.de/hofstube,NULL,NULL
+rest_1946,DE,Hugos,Berlin,"Budapester Straße 2, 10787 Berlin",https://www.berlin.intercontinental.com/de/dine/hugos-restaurant/,NULL,NULL
+rest_1947,DE,Hupperts,Stuttgart,"Gebelsbergstraße 97, 70199 Stuttgart",https://www.hupperts-restaurant.de/,NULL,NULL
+rest_1948,DE,Ich weiß ein Haus am See,Krakow am See,"Paradiesweg 3, 18292 Krakow am See",https://www.hausamsee.de/,NULL,NULL
+rest_1949,DE,IKO,Osnabrück,"Stadtweg 38a, 49086 Osnabrück",https://www.iko-restaurant.de/,NULL,NULL
+rest_1950,DE,Im Schiffchen,Düsseldorf,"Kaiserswerther Markt 9, 40489 Düsseldorf",https://im-schiffchen.de/,NULL,NULL
+rest_1951,DE,Irma la Douce,Berlin,"Potsdamer Straße 102, 10785 Berlin",https://www.irmaladouce.de/,NULL,NULL
+rest_1952,DE,irori,Knittelsheim,"Hauptstraße 15a, 76879 Knittelsheim",https://irori.restaurant/irori-im-isenhof/,NULL,NULL
+rest_1953,DE,Jacobi,Freiburg im Breisgau,"Herrenstraße 43, 79098 Freiburg im Breisgau",https://jacobi-freiburg.de/,NULL,NULL
+rest_1954,DE,Jae,Düsseldorf,"Keplerstraße 13, 40215 Düsseldorf",https://jae-restaurant.de/,NULL,NULL
+rest_1955,DE,Jean,Eltville am Rhein,"Wilhelmstraße 13, 65343 Eltville am Rhein",https://www.hotel-frankenbach.de/,NULL,NULL
+rest_1956,DE,Jellyfish,Hamburg,"Weidenallee 12, 20357 Hamburg",https://www.jellyfish-restaurant.de/,NULL,NULL
+rest_1957,DE,Johanns,Waldkirchen,"Marktplatz 24, 94065 Waldkirchen",https://www.restaurant-johanns.de/,NULL,NULL
+rest_1958,DE,Joseph's Fine Dining,Bad Sachsa,"Bismarckstraße 23, 37441 Bad Sachsa",https://www.josephs-fine-dining.de/,NULL,NULL
+rest_1959,DE,June,Übersee,"Seestraße 10, 83236 Übersee",https://www.june.restaurant,NULL,NULL
+rest_1960,DE,KAI3,Hörnum,"Am Kai 3, 25997 Hörnum",https://www.budersand.de/de,BUDERSAND Hotel – Golf & Spa - Sylt,NULL
+rest_1961,DE,Kaisersaal,Ravensburg,"Mauerstraße 17, 88212 Ravensburg",https://www.kaiserhof-rv.de/restaurant-kaisersaal/,NULL,NULL
+rest_1962,DE,KARRisma,Lindau,"Alter Schulplatz 1, 88131 Lindau",https://karrisma-lindau.de/,NULL,NULL
+rest_1963,DE,Kaupers Restaurant im Kapellenhof,Selzen,"Kapellenstraße 18a, 55278 Selzen",https://www.kaupers-kapellenhof.de/,NULL,NULL
+rest_1964,DE,Keidenzeller Hof,Langenzenn,"Fürther Straße 11, 90579 Langenzenn",https://www.keidenzeller-hof.de,NULL,NULL
+rest_1965,DE,Kesselhaus,Osnabrück,"Neulandstraße 12, 49084 Osnabrück",https://www.kesselhaus-os.de/,NULL,NULL
+rest_1966,DE,Kettner's Kamota,Essen,"Hufergasse 23, 45239 Essen",https://kettnerskamota.de/,NULL,NULL
+rest_1967,DE,Koer,Hamburg,"Maria-Louisen-Straße 3, 22301 Hamburg",https://www.koer-hamburg.de/,NULL,NULL
+rest_1968,DE,Kucher's Gourmet,Darscheid,"Karl-Kaufmann-Straße 2, 54552 Darscheid",https://www.kucherslandhotel.de/genuss-restaurant-eifel/michelin-sterne-restaurant/,NULL,NULL
+rest_1969,DE,Kulmeck by Tom Wickboldt,Heringsdorf,"Kulmstraße 17, 17424 Heringsdorf",https://www.kulmeck.de/,NULL,NULL
+rest_1970,DE,KUNO 1408,Würzburg,"Neubaustraße 7, 97070 Würzburg",https://www.restaurant-kuno.de/main/index.php,NULL,NULL
+rest_1971,DE,Kuultivo,Leipzig,"Könneritzstraße 24, 04229 Leipzig",https://www.kuultivo.com,NULL,NULL
+rest_1972,DE,La Bécasse,Aachen,"Hanbrucher Straße 1, 52064 Aachen",https://labecasse.de/,NULL,NULL
+rest_1973,DE,La Boucherie,Kreuzwertheim,"Hauptstraße 18, 97892 Kreuzwertheim",https://www.landgasthofzumkaffelstein.de/kulinarik/la-boucherie/,NULL,NULL
+rest_1974,DE,La Cuisine Rademacher,Cologne,"Dellbrücker Hauptstraße 176, 51069 Cologne",https://la-cuisine-koeln.de/,NULL,NULL
+rest_1975,DE,La Société,Cologne,"Kyffhäuser Straße 53, 50674 Cologne",https://www.restaurant-lasociete.de/,NULL,NULL
+rest_1976,DE,La Vallée Verte,Herleshausen,"Hohenhaus 1, 37293 Herleshausen",https://hohenhaus.de/restaurants/gourmetrestaurant-la-vallee-verte/,NULL,NULL
+rest_1977,DE,LA VIE by thomas bühner,Düsseldorf,"Schlüterstraße 1, 40235 Düsseldorf",https://laviebythomasbuehner.de/,NULL,NULL
+rest_1978,DE,Laesâ,Stuttgart,"Wilhelmsplatz 6, 70182 Stuttgart",https://www.laesa.de/,NULL,NULL
+rest_1979,DE,Lamm Rosswag,Vaihingen an der Enz,"Rathausstraße 4, 71665 Vaihingen an der Enz",https://www.lamm-rosswag.de/,NULL,NULL
+rest_1980,DE,Landhaus Feckl,Ehningen,"Keltenweg 1, 71139 Ehningen",https://www.landhausfeckl.de/,NULL,NULL
+rest_1981,DE,Landhaus Scherrer,Hamburg,"Elbchaussee 130, 22763 Hamburg",https://www.landhausscherrer.de/,NULL,NULL
+rest_1982,DE,Laudensacks Gourmet Restaurant,Bad Kissingen,"Kurhausstraße 28, 97688 Bad Kissingen",https://www.laudensacks.de/gourmet/speisekarte,Laudensacks Parkhotel,NULL
+rest_1983,DE,Le Jardin de France im Stahlbad,Baden-Baden,"Augustaplatz 2, 76530 Baden-Baden",https://www.lejardindefrance.de/baden-baden/aktuell,NULL,NULL
+rest_1984,DE,Le Moissonnier Bistro,Cologne,"Krefelder Straße 25, 50670 Cologne",https://lemoissonnier.de/,NULL,NULL
+rest_1985,DE,Le temple,Neuhütten,"Saarstraße 2, 54422 Neuhütten",https://www.le-temple.de/,NULL,NULL
+rest_1986,DE,LECH-LINE,Landsberg am Lech,"Bahnhofsplatz 1, 86899 Landsberg am Lech",https://www.lech-line.de,NULL,NULL
+rest_1987,DE,Leos by Stephan Brandl,Bad Kötzing,"Liebenstein 25, 93444 Bad Kötzing",https://www.bayerwaldhof.de/,NULL,NULL
+rest_1988,DE,Les Deux,Munich,"Maffeistraße 3a, 80333 Munich",https://lesdeux-muc.de/,NULL,NULL
+rest_1989,DE,L'étable,Bad Hersfeld,"Linggplatz 11, 36251 Bad Hersfeld",https://www.dersternhersfeld.de/kulinarik#letable,NULL,NULL
+rest_1990,DE,LISBETH,Hamburg,"Deichstraße 32, 20459 Hamburg",https://www.cantinepapalisbeth.de/,NULL,NULL
+rest_1991,DE,Lohninger,Frankfurt on the Main,"Schweizer Straße 1, 60594 Frankfurt on the Main",https://lohninger.de/,NULL,NULL
+rest_1992,DE,Lorenz Adlon Esszimmer,Berlin,"Unter den Linden 77, 10117 Berlin",https://www.lorenzadlon-esszimmer.de/,NULL,NULL
+rest_1993,DE,Loumi,Berlin,"Ritterstraße 2, 10969 Berlin",https://www.loumi-dining.com/loumi-dining,NULL,NULL
+rest_1994,DE,Maerz - Das Restaurant,Bietigheim-Bissingen,"Kronenbergstraße 14, 74321 Bietigheim-Bissingen",https://maerzundmaerz.de/,NULL,NULL
+rest_1995,DE,MAIN TOWER Restaurant & Lounge,Frankfurt on the Main,"Neue Mainzer Straße 52, 60311 Frankfurt on the Main",https://www.maintower-restaurant.de/,NULL,NULL
+rest_1996,DE,Malathounis,Kernen im Remstal,"Gartenstraße 5, 71394 Kernen im Remstal",https://www.malathounis.de/,NULL,NULL
+rest_1997,DE,Maltes hidden kitchen,Baden-Baden,"Gernsbacher Straße 24, 76530 Baden-Baden",https://exquisite-concepts.com/maltes-hidden-kitchen/,NULL,NULL
+rest_1998,DE,Marcel von Winckelmann,Passau,"Hans-Hösl-Straße 3, 94036 Passau",https://www.marcel-von-winckelmann.de/restaurant,NULL,NULL
+rest_1999,DE,Marie,Hanover,"Wedekindplatz 1, 30161 Hanover",https://www.restaurantmarie.de/,NULL,NULL
+rest_2000,DE,Masa Japanese Cuisine,Frankfurt on the Main,"Hanauer Landstraße 131, 60314 Frankfurt on the Main",https://masa-frankfurt.de,NULL,NULL
+rest_2001,DE,Masters,Blankenhain,"Lindenallee 1, 99444 Blankenhain",https://www.restaurant-masters.de/,Spa & Golf Hotel Weimarer Land,NULL
+rest_2002,DE,Matthias,Berlin,"Kollwitzstraße 87, 10435 Berlin",https://www.matthiasrestaurant.com/,NULL,NULL
+rest_2003,DE,maximilian lorenz,Cologne,"Johannisstraße 64, 50668 Cologne",https://maximilianlorenz.de/,NULL,NULL
+rest_2004,DE,Meisenheimer Hof,Meisenheim,"Obergasse 33, 55590 Meisenheim",https://www.meisenheimer-hof.de/kulinarik,Meisenheimer Hof,NULL
+rest_2005,DE,Merkles Restaurant,Endingen am Kaiserstuhl,"Hauptstraße 2, 79346 Endingen am Kaiserstuhl",https://www.merkles-restaurant.de/,NULL,NULL
+rest_2006,DE,Michaels Leitenberg,Frasdorf,"Weiherweg 3, 83112 Frasdorf",https://www.michaels-leitenberg.de/,NULL,NULL
+rest_2007,DE,midi,Sankt Ingbert,"Ernst-Heckel-Straße 4, 66386 Sankt Ingbert",https://www.midi-restaurant.de,NULL,NULL
+rest_2008,DE,MIND,Markt Indersdorf,"Dachauer Straße 11, 85229 Markt Indersdorf",https://www.mind-dining.de,NULL,NULL
+rest_2009,DE,Mittermeier,Rothenburg ob der Tauber,"Vorm Würzburger Tor 7, 91541 Rothenburg ob der Tauber",https://www.villamittermeier.de/,NULL,NULL
+rest_2010,DE,MiZAR,Würzburg,"Katzengasse 7, 97082 Würzburg",https://restaurant-mizar.de/,NULL,NULL
+rest_2011,DE,Mod by Sven Nöthel,Duisburg,"Grafschafter Straße 197a, 47199 Duisburg",https://www.mod-dining.com/,NULL,NULL
+rest_2012,DE,Mountain Hub Gourmet,Munich,"Terminalstraße Mitte 20, 85356 Munich",https://mountainhub.de/gourmet-restaurant/,NULL,NULL
+rest_2013,DE,Mühle,Schluchsee,"Unterer Mühlenweg 13, 79859 Schluchsee",https://www.muehle-schluchsee.de/,NULL,NULL
+rest_2014,DE,Mühlenhelle,Gummersbach,"Hohler Straße 1, 51645 Gummersbach",https://www.muehlenhelle.de/,NULL,NULL
+rest_2015,DE,Nagaya,Düsseldorf,"Klosterstraße 42, 40211 Düsseldorf",https://www.nagaya.de/,NULL,NULL
+rest_2016,DE,NeoBiota,Cologne,"Pantaleonswall 27, 50676 Cologne",https://www.restaurant-neobiota.de/,NULL,NULL
+rest_2017,DE,Nose & Belly,Augsburg,"Heilig-Kreuz-Straße 10, 86152 Augsburg",https://www.noseandbelly.de,NULL,NULL
+rest_2018,DE,Oben,Heidelberg,"Am Kohlhof 5, 69117 Heidelberg",https://restaurant-oben.de/,NULL,NULL
+rest_2019,DE,Oettinger's Restaurant,Fellbach,"Fellbacher Straße 2, 70736 Fellbach",https://www.hirsch-fellbach.de/,NULL,NULL
+rest_2020,DE,Ontra's Gourmetstube,Regensburg,"Franz-Mayer-Straße 5a, 93053 Regensburg",https://www.ontra-regensburg.de/gourmetmenue/,NULL,NULL
+rest_2021,DE,Orangerie,Timmendorfer Strand,"Strandallee 73, 23669 Timmendorfer Strand",https://www.orangerie-timmendorfer-strand.de/,NULL,NULL
+rest_2022,DE,Ostseelounge,Dierhagen,"Birkenallee 20, 18347 Dierhagen",https://www.strandhotel-duenenmeer.de/kulinarik/ostseeloungeimduenenmeer/,NULL,NULL
+rest_2023,DE,OX,Darmstadt,"Mauerstraße 6, 64289 Darmstadt",https://ox-restaurant.de/,NULL,NULL
+rest_2024,DE,pars Restaurant,Berlin,"Grolmanstraße 53, 10623 Berlin",https://parspralinen.com/pages/das-restaurant,NULL,NULL
+rest_2025,DE,PAVO,Pfronten,"Auf dem Falkenstein 1, 87459 Pfronten",https://www.blaueburg.com,NULL,NULL
+rest_2026,DE,Petit Amour,Hamburg,"Spritzenplatz 11, 22765 Hamburg",https://petitamour-hh.com/,NULL,NULL
+rest_2027,DE,Philipp,Sommerhausen,"Hauptstraße 12, 97286 Sommerhausen",https://www.restaurant-philipp.de/,NULL,NULL
+rest_2028,DE,Philipp Soldan,Frankenberg,"Marktplatz 2, 35066 Frankenberg",https://sonne-frankenberg.de/philipp-soldan/,NULL,NULL
+rest_2029,DE,Piment,Hamburg,"Lehmweg 29, 20251 Hamburg",https://restaurant-piment.de/,NULL,NULL
+rest_2030,DE,Porte Neuf,Detmold,"Woldemarstraße 9, 32756 Detmold",https://www.porteneuf.de,NULL,NULL
+rest_2031,DE,Pottkind,Cologne,"Darmstädter Straße 9, 50678 Cologne",https://www.restaurant-pottkind.de/,NULL,NULL
+rest_2032,DE,PURS Nordic Japanese,Andernach,"Steinweg 30, 56626 Andernach",https://purs.com/,NULL,NULL
+rest_2033,DE,Raro im Mühlenhof,Schriesheim,"Talstraße 188, 69198 Schriesheim",https://www.raro-restaurant.de,NULL,NULL
+rest_2034,DE,Ratsstuben,Haltern am See,"Mühlenstraße 3, 45721 Haltern am See",https://hotel-haltern.de/,NULL,NULL
+rest_2035,DE,RAUSCH,Frankfurt on the Main,"Reuterweg 57, 60323 Frankfurt on the Main",https://rauschrauschrausch.com/,NULL,NULL
+rest_2036,DE,Rebers Pflug,Schwäbisch Hall,"Weckriedener Straße 2, 74523 Schwäbisch Hall",https://www.rebers-pflug.de,NULL,NULL
+rest_2037,DE,Restaurant 1950,Hayingen,"Aichelauer Straße 6, 72534 Hayingen",https://www.tressbrueder.de/bio-fine-dining-restaurant-1950,NULL,NULL
+rest_2038,DE,Restaurant Alexander Huber,Pleiskirchen,"Hofmark 3, 84568 Pleiskirchen",https://www.huber-wirt.de/,NULL,NULL
+rest_2039,DE,Restaurant auf Schloss Filseck,Uhingen,"Filseck 1, 73066 Uhingen",https://www.restaurant-auf-schloss-filseck.de/,NULL,NULL
+rest_2040,DE,Restaurant Brogsitter - Historisches Gasthaus Sanct Peter,Bad Neuenahr-Ahrweiler,"Walporzheimer Straße 134, 53474 Bad Neuenahr-Ahrweiler",https://www.sanct-peter.de/,NULL,NULL
+rest_2041,DE,Restaurant Karner,Frasdorf,"Nußbaumstraße 6, 83112 Frasdorf",https://www.restaurant-karner.com/,NULL,NULL
+rest_2042,DE,Restaurant Kunz,Sankt Wendel,"Kirchstraße 22, 66606 Sankt Wendel",https://www.restaurant-kunz.de,NULL,NULL
+rest_2043,DE,Restaurant Mohn,Hohnhorst,"Hauptstraße 25, 31559 Hohnhorst",https://restaurantmohn.de/,NULL,NULL
+rest_2044,DE,Restaurant Überfahrt,Rottach-Egern,"Überfahrtstraße 10, 83700 Rottach-Egern",https://www.althoffcollection.com/de/althoff-seehotel-ueberfahrt/restaurant-ueberfahrt,NULL,NULL
+rest_2045,DE,Restaurant Villa Merton,Frankfurt on the Main,"Am Leonhardsbrunn 12, 60487 Frankfurt on the Main",https://restaurant-villa-merton.de/,NULL,NULL
+rest_2046,DE,Reuter,Rheda-Wiedenbrück,"Bleichstraße 3, 33378 Rheda-Wiedenbrück",https://www.hotelreuter.de/restaurant/gourmet-restaurant,NULL,NULL
+rest_2047,DE,Rosin,Dorsten,"Hervester Straße 18, 46286 Dorsten",https://www.frankrosin.de/,NULL,NULL
+rest_2048,DE,Rüssel's Landhaus,Naurath/Wald,"Büdlicherbrück 1, 54426 Naurath/Wald",https://www.ruessels-landhaus.de/,NULL,NULL
+rest_2049,DE,Sahila - The Restaurant,Cologne,"Kämmergasse 18, 50676 Cologne",https://sahila-restaurant.de/,NULL,NULL
+rest_2050,DE,Sankt Benedikt,Aachen,"Benediktusplatz 12, 52076 Aachen",https://stbenedikt.de/,NULL,NULL
+rest_2051,DE,Sartory,Augsburg,"Maximilianstraße 40, 86150 Augsburg",https://www.sartory-augsburg.de/,NULL,NULL
+rest_2052,DE,Sawito,Falkensee,"Spandauer Straße 14, 14612 Falkensee",https://restaurant-sawito.com/,NULL,NULL
+rest_2053,DE,Schiller's Manufaktur,Koblenz,"Mayenerstraße 126, 56070 Koblenz",https://www.hotel-stein.de,NULL,NULL
+rest_2054,DE,Schlossberg,Baiersbronn,"Murgtalstraße 602, 72270 Baiersbronn",https://www.hotel-sackmann.de/,NULL,NULL
+rest_2055,DE,Schockes Küche,Birkweiler,"Hauptstraße 21, 76831 Birkweiler",https://schockes-laurentiushof.de/,NULL,NULL
+rest_2056,DE,Schote,Bergisch Gladbach,"Diepeschrather Weg 80, 51469 Bergisch Gladbach",https://www.diepeschrather-muehle.de/,NULL,NULL
+rest_2057,DE,Schwabenstube,Asperg,"Stuttgarter Straße 2, 71679 Asperg",https://www.adler-asperg.de/de/,NULL,NULL
+rest_2058,DE,Schwarz Gourmet,Kirchheim an der Weinstraße,"Weinstraße Süd 1, 67281 Kirchheim an der Weinstraße",https://schwarz-restaurant.de/,NULL,NULL
+rest_2059,DE,Schwarzer Adler,Vogtsburg im Kaiserstuhl,"Badbergstraße 23, 79235 Vogtsburg im Kaiserstuhl",https://www.franz-keller.de/,NULL,NULL
+rest_2060,DE,Schwarzer Hahn,Deidesheim,"Am Marktplatz 1, 67146 Deidesheim",https://www.deidesheimerhof.de/de/home,NULL,NULL
+rest_2061,DE,SchwarzGold,Dortmund,"Emscherallee 11, 44369 Dortmund",https://schwarzgold-dortmund.de/,NULL,NULL
+rest_2062,DE,Schwingshackl ESSKULTUR,Bernried,"Rebling 3, 94505 Bernried",https://naturhotel-rebling.de/index.php/kulinarik-wein/schwingshackl-esskultur,NULL,NULL
+rest_2063,DE,Schwitzer's Gourmet-Restaurant,Waldbronn,"Etzenroter Straße 4, 76337 Waldbronn",https://schwitzers.com/gourmet-restaurant/,NULL,NULL
+rest_2064,DE,Seesteg,Norderney,"Damenpfad 36a, 26548 Norderney",https://seesteg-norderney.de/,NULL,NULL
+rest_2065,DE,Seestern,Ulm,"Friedrichsau 50, 89073 Ulm",https://hotel.lago-ulm.de/gourmet-restaurant-seestern/,NULL,NULL
+rest_2066,DE,Setzkasten,Düsseldorf,"Berliner Allee 52, 40212 Düsseldorf",https://www.setzkasten-duesseldorf.de/,NULL,NULL
+rest_2067,DE,Seven Swans,Frankfurt on the Main,"Mainkai 4, 60311 Frankfurt on the Main",https://www.sevenswans.de/,NULL,NULL
+rest_2068,DE,Shiraz,Wuppertal,"Einern 120, 42279 Wuppertal",https://restaurant-shiraz.com/,NULL,NULL
+rest_2069,DE,Silberdistel,Ofterschwang,"Sonnenalp 1, 87527 Ofterschwang",https://www.sonnenalp.de/gourmetrestaurant-silberdistel,NULL,NULL
+rest_2070,DE,Solo Du,Bischofswiesen,"Berchtesgadener Straße 111, 83483 Bischofswiesen",https://www.kulturhof.bayern/solo-du,NULL,NULL
+rest_2071,DE,Sommerfeld,Frankfurt on the Main,"Weserstraße 4, 60329 Frankfurt on the Main",https://www.sommerfeld-frankfurt.de/,NULL,NULL
+rest_2072,DE,SoulFood,Auerbach in der Oberpfalz,"Unterer Markt 35, 91275 Auerbach in der Oberpfalz",https://www.restaurant-soulfood.com/,NULL,NULL
+rest_2073,DE,Sparkling Bistro,Munich,"Amalienstraße 89/ Türkenstraße 86, 80799 Munich",https://www.restaurantsparklingbistro.com/,NULL,NULL
+rest_2074,DE,Speiseberg,Halle (saale),"Kröllwitzer Straße 45, 06120 Halle (saale)",https://www.speiseberg.com,NULL,NULL
+rest_2075,DE,Spitzner,Münster,"Königsstraße 42, 48143 Münster",https://www.spitzner-restaurant.de/,NULL,NULL
+rest_2076,DE,St. Andreas,Aue - Bad Schlema,"Altmarkt 1, 08280 Aue - Bad Schlema",https://www.hotel-blauerengel.de,NULL,NULL
+rest_2077,DE,Staderer,Eichstätt,"Franz-Xaver Platz 1, 85072 Eichstätt",https://dasaltmuehltal.de/staderer/,NULL,NULL
+rest_2078,DE,Stadtpfeiffer,Leipzig,"Augustusplatz 8, 04109 Leipzig",https://www.stadtpfeiffer.de/,NULL,NULL
+rest_2079,DE,Steins Traube,Mainz,"Poststraße 4, 55126 Mainz",https://steins-traube.de/,NULL,NULL
+rest_2080,DE,Stephans Stuben by Marco Langer,Neu-Ulm,"Bahnhofstraße 65, 89231 Neu-Ulm",https://www.stephansstuben.com,NULL,NULL
+rest_2081,DE,Sterneck,Cuxhaven,"Cuxhavener Straße 86, 27476 Cuxhaven",https://www.badhotel-sternhagen.de/,NULL,NULL
+rest_2082,DE,Storchen,Bad Krozingen,"Felix und Nabor Straße 2, 79189 Bad Krozingen",https://storchen-schmidhofen.de/,NULL,NULL
+rest_2083,DE,Storstad,Regensburg,"Watmarkt 5, 93047 Regensburg",https://storstad.de/,NULL,NULL
+rest_2084,DE,taku,Cologne,"Trankgasse 5, 50667 Cologne",https://www.taku.de,NULL,NULL
+rest_2085,DE,Tante Anna,Sprockhövel,"Hauptstraße 58, 45549 Sprockhövel",https://www.tanteanna-restaurant.de/,NULL,NULL
+rest_2086,DE,Tantris DNA,Munich,"Johann-Fichte-Straße 7, 80805 Munich",https://tantris.de/,NULL,NULL
+rest_2087,DE,Teko by Lange Rodriguez,Essen,"Wegenerstraße 3, 45131 Essen",https://www.teko-by-langerodriguez.de/,NULL,NULL
+rest_2088,DE,THE CLOUD by Käfer,Munich,"Am Olympiapark 1, 80809 Munich",https://thecloud.restaurant/,NULL,NULL
+rest_2089,DE,the dune,Frankfurt on the Main,"Paul-Ehrlich-Straße 9, 60596 Frankfurt on the Main",https://www.althoffcollection.com/de/the-florentin/kulinarik,NULL,NULL
+rest_2090,DE,The First,Blankenhain,"Lindenallee 1, 99444 Blankenhain",https://restaurant-thefirst.de/,NULL,NULL
+rest_2091,DE,The Tourist Trap,Mannheim,"Neckarvorlandstraße 2a, 68159 Mannheim",https://the-tourist-trap.de/,NULL,NULL
+rest_2092,DE,Theodor's,Bonn,"Friedrich-Breuer-Str. 98, 53225 Bonn",https://theodors-restaurant.de/,NULL,NULL
+rest_2093,DE,Tipken's by Nils Henkel,Keitum,"Am Tipkenhoog 18, 25980 Keitum",https://www.severins-sylt.de/,Severin's Resort & Spa,NULL
+rest_2094,DE,Tisane,Nuremberg,"Augustinerhof 1, 90403 Nuremberg",https://restaurant-tisane.de/,NULL,NULL
+rest_2095,DE,Traube,Efringen-Kirchen,"Alemannenstraße 19, 79588 Efringen-Kirchen",https://www.traube-blansingen.de/,NULL,NULL
+rest_2096,DE,Troyka,Erkelenz,"Rurstraße 19, 41812 Erkelenz",https://www.troyka.de/start,NULL,NULL
+rest_2097,DE,tulus lotrek,Berlin,"Fichtestraße 24, 10967 Berlin",https://www.tuluslotrek.de/,NULL,NULL
+rest_2098,DE,Ursprung,Königsbronn,"Struthstraße 17, 89551 Königsbronn",https://www.widmanns-albleben.de/,NULL,NULL
+rest_2099,DE,Veles,Nuremberg,"Kernstraße 29, 90429 Nuremberg",https://www.veles-restaurant.de/,NULL,NULL
+rest_2100,DE,Verbene,Koblenz,"Brunnenhof Königspfalz, 56068 Koblenz",https://www.restaurant-verbene.de/,NULL,NULL
+rest_2101,DE,VILLINO,Lindau,"Mittenbuch 6, 88131 Lindau",https://www.villino.de/,NULL,NULL
+rest_2102,DE,Wachter Foodbar,Prien am Chiemsee,"Bernauer Straße 31, 83209 Prien am Chiemsee",https://www.wachter-foodbar.de/,NULL,NULL
+rest_2103,DE,Waidwerk,Nuremberg,"Winterstraße 15, 90431 Nuremberg",https://www.waidwerk-restaurant.de/,NULL,NULL
+rest_2104,DE,Wein- und Tafelhaus,Trittenheim,"Moselpromenade 4, 54349 Trittenheim",https://www.wein-tafelhaus.de/,NULL,NULL
+rest_2105,DE,Weinstock,Volkach,"Hauptstraße 12, 97332 Volkach",https://www.schwane.de/,NULL,NULL
+rest_2106,DE,Werneckhof Sigi Schelling,Munich,"Werneckstraße 11, 80802 Munich",https://werneckhof-schelling.de,NULL,NULL
+rest_2107,DE,Werners Restaurant,Gernsbach,"Schloss Eberstein 1, 76593 Gernsbach",https://www.hotel-schloss-eberstein.de/,NULL,NULL
+rest_2108,DE,Wielandshöhe,Stuttgart,"Alte Weinsteige 71, 70597 Stuttgart",https://www.wielandshoehe.de/,NULL,NULL
+rest_2109,DE,Winzerhof Stahl,Simmershofen,"Lange Dorfstraße 21, 97215 Simmershofen",https://www.winzerhof-stahl.de/,NULL,NULL
+rest_2110,DE,Wirtshaus Meyers Keller,Nördlingen,"Marienhöhe 8, 86720 Nördlingen",https://jockl-kaiser.de/,NULL,NULL
+rest_2111,DE,Wonka,Nuremberg,"Johannisstraße 38, 90419 Nuremberg",https://www.restaurant-wonka.de/,NULL,NULL
+rest_2112,DE,Wullenwever,Lübeck,"Beckergrube 71, 23552 Lübeck",https://www.wullenwever.de/,NULL,NULL
+rest_2113,DE,Yoshi by Nagaya,Düsseldorf,"Kreuzstraße 17, 40213 Düsseldorf",https://yoshibynagaya.wixsite.com/nagayaduesseldorf,NULL,NULL
+rest_2114,DE,Yunico,Bonn,"Am Bonner Bogen 1, 53227 Bonn",https://www.kamehabonn.de/yunico/,Kameha Grand,NULL
+rest_2115,DE,Zeik,Hamburg,"Sierichstraße 112, 22299 Hamburg",https://zeik.de/,NULL,NULL
+rest_2116,DE,Zeitwerk,Wernigerode,"Breite Straße 53a, 38855 Wernigerode",https://robin-pietsch.de/zeitwerk/,NULL,NULL
+rest_2117,DE,Zur Post,Odenthal,"Altenberger-Dom-Straße 23, 51519 Odenthal",https://www.zurpost.eu,NULL,NULL
+rest_2118,DE,Zur Tant,Cologne,"Rheinbergstraße 49, 51143 Cologne",https://www.zurtant.de/,NULL,NULL
+rest_2119,DE,ZUR WEINSTEIGE,Stuttgart,"Hohenheimer Straße 30, 70184 Stuttgart",https://www.zur-weinsteige.de/,NULL,NULL
+rest_2120,DE,Zur Wolfshöhle,Freiburg im Breisgau,"Konviktstraße 8, 79098 Freiburg im Breisgau",https://www.wolfshoehle-freiburg.de,NULL,NULL
+rest_2121,DE,Zwanzig23 by Lukas Jakobi,Düsseldorf,"Brunnenstraße 35, 40223 Düsseldorf",https://www.zwanzig23.com,NULL,NULL
+rest_2122,DE,ZweiSinn Meiers | Fine Dining,Nuremberg,"Äußere Sulzbacher Straße 118, 90491 Nuremberg",https://www.meierszweisinn.de/,NULL,NULL
