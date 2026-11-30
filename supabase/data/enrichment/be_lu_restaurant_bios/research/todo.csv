@@ -1,0 +1,146 @@
+restaurant_code,country_code,name,city,address,website_url,property_name,status_note
+rest_0154,BE,Zilte,Antwerp,"Hanzestedenplaats 5, 2000 Antwerpen",https://www.zilte.be/en/,NULL,NULL
+rest_0155,BE,Boury,Roeselare,"Rumbeeksesteenweg 300, 8800 Roeselare",https://www.restaurantboury.be/,NULL,NULL
+rest_0156,BE,Bozar Restaurant,Brussels,"Rue Baron Horta 3, 1000 Bruxelles",https://bozarrestaurant.be/,NULL,NULL
+rest_0157,BE,Le Chalet de la Forêt,Uccle,"Drève de Lorraine 43, 1180 Uccle",https://www.lechaletdelaforet.be/,NULL,NULL
+rest_0159,BE,Hertog Jan at Botanic,Antwerp,"Leopoldstraat 26, 2000 Antwerpen",https://hertog-jan.com/,NULL,NULL
+rest_0160,BE,Castor,Beveren-Leie,"Kortrijkseweg 164, 8791 Waregem",https://www.cas-tor.be/,NULL,NULL
+rest_0161,BE,Nuance,Duffel,"Kiliaanstraat 6-8, 2570 Duffel",https://resto-nuance.be/,NULL,NULL
+rest_0162,BE,Vrijmoed,Ghent,"Vlaanderenstraat 22, 9000 Gent",https://www.vrijmoed.be/nl,NULL,NULL
+rest_0163,BE,La Durée,Izegem,"Leenstraat 28, 8870 Izegem",NULL,NULL,NULL
+rest_0164,BE,Bartholomeus,Knokke-Heist,"Zeedijk-Heist 267, 8301 Knokke-Heist",https://www.restaurantbartholomeus.be/,NULL,NULL
+rest_0165,BE,Hof van Cleve,Kruisem,"Riemegemstraat 1, 9770 Kruisem",https://www.hofvancleve.com/,NULL,NULL
+rest_0166,BE,Cuchara,Lommel,"Lepelstraat 3, 3920 Lommel",https://www.cuchara.be,NULL,NULL
+rest_0167,BE,Ralf Berendsen,Neerharen,"Paalsteenlaan 90, 3620 Lanaken",NULL,NULL,NULL
+rest_0168,BE,Slagmolen,Opglabbeek,"Molenweg 177, 3660 Oudsbergen",https://www.slagmolen.be/,NULL,NULL
+rest_0169,BE,De Jonkman,Bruges,"Maalse Steenweg 438, 8310 Brugge",https://dejonkman.be/nl,NULL,NULL
+rest_0170,BE,Sir Kwinten,Sint-Kwintens-Lennik,"Markt 9, 1750 Lennik",https://www.sirkwinten.be/,NULL,NULL
+rest_0171,BE,Maison Colette,Tongerlo,"De Trannoyplein 17, 2260 Westerlo",https://maison-colette.be/,NULL,NULL
+rest_0172,BE,L'Eau Vive,Arbre,"Rte de Floreffe 37, 5170 Profondeville",https://www.eau-vive.be/,NULL,NULL
+rest_0173,BE,d'Eugénie à Emilie,Baudour,"Pl. de la Résistance 1, 7331 Saint-Ghislain",https://eugenie-emilie.be/,NULL,NULL
+rest_0174,BE,La Table de Maxime,Our,"Our 23, 6852 Paliseul",https://www.maximecollard.be/,NULL,NULL
+rest_0795,BE,Bistrot du Nord,Antwerp,"Lange Dijkstraat 36, 2060 Antwerpen, Belgium",https://www.bistrotdunord.be/,NULL,NULL
+rest_0796,BE,The Butcher's son,Antwerp,"Boomgaardstraat 1, 2018 Antwerpen, Belgium",https://www.thebutchersson.be/,NULL,NULL
+rest_0797,BE,Fine Fleur,Antwerp,"Lange Gasthuisstraat 41b, 2000 Antwerpen, Belgium",https://www.restaurantfinefleur.be/,NULL,NULL
+rest_0798,BE,Kommilfoo,Antwerp,"Vlaamse Kaai 17, 2000 Antwerpen, Belgium",http://www.restaurantkommilfoo.be/,NULL,NULL
+rest_0799,BE,Misera,Antwerp,"Michel de Braeystraat 18, 2000 Antwerpen, Belgium",https://nicolasmisera.com/,NULL,NULL
+rest_0800,BE,Nathan,Antwerp,"Lange Koepoortstraat 13, 2000 Antwerpen, Belgium",https://www.restaurant-nathan.be/,NULL,NULL
+rest_0801,BE,Pont neuf,Antwerp,"Verbindingsdok Oostkaai 9, 2000 Antwerpen, Belgium",https://www.pont-neuf.be/,NULL,NULL
+rest_0802,BE,'t Fornuis,Antwerp,"Reyndersstraat 24, 2000 Antwerpen, Belgium",https://fornuisantwerpen.be/,NULL,NULL
+rest_0803,BE,Centpourcent,Sint-Katelijne-Waver,"Antwerpsesteenweg 1, 2860 Sint-Katelijne-Waver, Belgium",https://www.centpourcent.be/,NULL,NULL
+rest_0804,BE,De Pastorie,Lichtaart,"Plaats 2, 2460 Lichtaart, Belgium",https://www.restaurantdepastorie.be/,NULL,NULL
+rest_0805,BE,Hert,Turnhout,"Turnovatoren 18, 2300 Turnhout, Belgium",https://www.hert.be/,NULL,NULL
+rest_0806,BE,Hof Ter Hulst,Hulshout,"Kerkstraat 33, 2235 Hulshout, Belgium",https://www.hofterhulst.be/,NULL,NULL
+rest_0807,BE,La Belle,Geel,"Bel 162, 2440 Geel, Belgium",https://la-belle.be/,NULL,NULL
+rest_0808,BE,Neon,Lier,"Barbara-Vettersplein 4, 2500 Lier, Belgium",https://www.neonrestaurant.be,NULL,NULL
+rest_0809,BE,Kelderman,Aalst,"Parklaan 4, 9300 Aalst, Belgium",https://visrestaurant-kelderman.be/,NULL,NULL
+rest_0810,BE,Sense,Waasmunster,"Fortenstraat 62, 9250 Waasmunster, Belgium",https://www.restaurantsense.be/,NULL,NULL
+rest_0811,BE,Goffin,Sint-Kruis,"Maalse Steenweg 2, 8310 Sint-Kruis (Brugge), Belgium",https://timothygoffin.be/,NULL,NULL
+rest_0812,BE,Hostellerie St-Nicolas,Elverdinge,"Veurnseweg 532, 8906 Elverdinge (Ieper), Belgium",https://hostellerie-stnicolas.com/,NULL,NULL
+rest_0813,BE,Tinèlle,Mechelen,"Goswin de Stassartstraat 90, 2800 Mechelen, Belgium",https://tinelle.be/,NULL,NULL
+rest_0814,BE,Bloesem,Borgerhout,"De Leescorfstraat 8, 2140 Borgerhout, Belgium",https://www.restaurantbloesem.com/,NULL,NULL
+rest_0815,BE,Komaf,Wommelgem,"Schranshoevebaan 35, 2160 Wommelgem, Belgium",https://restaurantkomaf.be/,NULL,NULL
+rest_0816,BE,Vintage,Kontich,"Rijkerooistraat 14, 2550 Kontich, Belgium",https://www.vintagekontich.be,NULL,NULL
+rest_0817,BE,Benoit en Bernard Dewitte,Ouwegem,"Beertegemstraat 52, 9750 Ouwegem, Belgium",NULL,NULL,NULL
+rest_0818,BE,Fleur de Lin,Zele,"Lokerenbaan 100, 9240 Zele, Belgium",https://fleurdelin.be/,NULL,NULL
+rest_0819,BE,Le Julien,Lotenhulle,"Prinsenstraat 9, 9880 Lotenhulle, Belgium",https://lejulien.be/,NULL,NULL
+rest_0820,BE,Publiek,Ghent,"Ham 39, 9000 Gent, Belgium",https://www.publiekgent.be/,NULL,NULL
+rest_0821,BE,Hofke van Bazel,Bazel,"Kon. Astridplein 11, 9150 Bazel, Belgium",https://www.hofkevanbazel.be/,NULL,NULL
+rest_0822,BE,'t Korennaer,Nieuwkerken-Waas,"Nieuwkerkenstraat 4, 9100 Nieuwkerken-Waas, Belgium",https://www.korennaer.be/nl/,NULL,NULL
+rest_0823,BE,Moscou by Danny Horseele,Gentbrugge,"Oefenpleinstraat 3, 9050 Gentbrugge, Belgium",https://www.restaurantmoscou.be/,NULL,NULL
+rest_0824,BE,Bar Bulot Zedelgem,Zedelgem,"Loppemsestraat 52, 8210 Zedelgem, Belgium",https://barbulot.be/,NULL,NULL
+rest_0825,BE,Boo Raan,Knokke-Heist,"Edward Verheyestraat 17, 8300 Knokke-Heist, Belgium",https://booraan.be,NULL,NULL
+rest_0826,BE,Carcasse,Sint-Idesbald,"Henri Christiaenlaan 5, 8670 Sint-Idesbald, Belgium",https://www.carcasse.be/,NULL,NULL
+rest_0827,BE,De Zuidkant,Damme,"Jacob van Maerlantstraat 6, 8340 Damme, Belgium",https://www.restaurantdezuidkant.be/,NULL,NULL
+rest_0828,BE,HAUT,Oostende,"Leopold III-Laan 2, 8400 Oostende, Belgium",https://hautrestaurant.be/,NULL,NULL
+rest_0829,BE,L'Envie,Sint-Denijs,"Helkijnstraat 38, 8554 Sint-Denijs, Belgium",https://www.lenvie-restaurant.be/,NULL,NULL
+rest_0830,BE,Mémoire,Bruges,"Dijver 7, 8000 Brugge, Belgium",NULL,NULL,NULL
+rest_0831,BE,Rebelle,Marke,"Rekkemsestraat 226, 8510 Marke, Belgium",https://www.restaurantrebelle.be/,NULL,NULL
+rest_0832,BE,Sans Cravate,Bruges,"Langestraat 159, 8000 Brugge, Belgium",https://www.sanscravate.be/nl/,NULL,NULL
+rest_0833,BE,Cuines 33,Knokke-Heist,"Smedenstraat 33, 8300 Knokke-Heist, Belgium",https://www.cuines33.be,NULL,NULL
+rest_0834,BE,L'air du temps,Eghezée,"Rue de la Croix Monet 2, 5310 Eghezee, Belgium",https://airdutemps.be/,NULL,NULL
+rest_0835,BE,Arabelle Meirlaen,Marchin,"Chemin de Bertrandfontaine 7, 4570 Marchin, Belgium",https://www.arabelle.be/,NULL,NULL
+rest_0836,BE,La Paix,Brussels,"Rue Ropsy-Chaudron 49, 1070 Anderlecht, Belgium",NULL,NULL,NULL
+rest_0837,BE,The Jane,Antwerp,"Limastraat 5, 2000 Antwerp, Belgium",https://www.thejaneantwerp.com,NULL,NULL
+rest_0838,BE,Comme chez Soi,Brussels,"Place Rouppe 23, 1000 Brussels, Belgium",https://www.commechezsoi.be/,NULL,NULL
+rest_0839,BE,Sel Gris,Knokke-Heist,"Zeedijk 314, 8300 Knokke-Heist, Belgium",https://www.selgris.be/nl,NULL,NULL
+rest_0840,BE,Table d'Amis,Kortrijk,"Sint-Maartenskerkhof 8, 8500 Kortrijk, Belgium",NULL,NULL,NULL
+rest_0841,BE,Vol-Ver,Marke,"Watervalstraat 23, 8510 Marke, Belgium",https://www.vol-ver.be/index.php/nl/,NULL,NULL
+rest_0842,BE,Willem Hiele,Oudenburg,"Kapittelstraat 71, 8460 Oudenburg, Belgium",https://restaurant.willemhiele.be/,NULL,NULL
+rest_0843,BE,Zet'Joe by Geert Van Hecke,Bruges,"Langestraat 11, 8000 Brugge, Belgium",https://www.zetjoe.be,NULL,NULL
+rest_0844,BE,Subtiel,De Panne,"Westhoeklaan 31, 8660 De Panne, Belgium",https://www.subtiel-dining.be/,NULL,NULL
+rest_0845,BE,Alter,Tongeren,"Bilzersteenweg 366, 3700 Tongeren, Belgium",https://www.restaurant-alter.be/,NULL,NULL
+rest_0846,BE,Aurum by Gary Kirchens,Ordingen,"Ordingen-Dorp 5, 3800 Sint-Truiden, Belgium",NULL,NULL,NULL
+rest_0847,BE,De Kristalijn,Genk,"Wiemesmeerstraat 105, 3600 Genk, Belgium",https://www.dekristalijn.be/,NULL,NULL
+rest_0848,BE,De Mijlpaal,Tongeren,"Sint-Truiderstraat 25, 3700 Tongeren, Belgium",https://www.demijlpaal.org/,NULL,NULL
+rest_0849,BE,Hoeve De Bies,Sint-Martens-Voeren,"Bies 4, 3790 Sint-Martens-Voeren, Belgium",https://www.hoevedebies.be/,NULL,NULL
+rest_0850,BE,Hostellerie Vivendum,Dilsen-Stokkem,"Vissersstraat 2, 3650 Dilsen-Stokkem, Belgium",https://www.restaurant-vivendum.com/,NULL,NULL
+rest_0851,BE,Innesto,Zonhoven,"Kapelhof 13, 3520 Zonhoven, Belgium",https://www.innesto.be/,NULL,NULL
+rest_0852,BE,JER,Hasselt,"Persoonstraat 16, 3500 Hasselt, Belgium",https://www.jer.be/,NULL,NULL
+rest_0853,BE,La Botte,Genk,"Europalaan 99, 3600 Genk, Belgium",https://labotte.be/,NULL,NULL
+rest_0854,BE,Modest,Opglabbeek,"Weg naar Opoeteren 117, 3660 Opglabbeek, Belgium",https://www.restaurantmodest.be/,NULL,NULL
+rest_0855,BE,Ogst,Hasselt,"Ridder Portmansstraat 4, 3500 Hasselt, Belgium",https://www.ogst.be/,NULL,NULL
+rest_0856,BE,Melchior,Tienen,"Veemarkt 47, 3300 Tienen, Belgium",https://www.melchi-or.be/,NULL,NULL
+rest_0857,BE,Agnes,Sint-Martens-Bodegem,"Processiestraat 3, 1700 Dilbeek, Belgium",https://agnes.restaurant,NULL,NULL
+rest_0858,BE,EST,Heverlee,"Kapeldreef 46, 3001 Heverlee, Belgium",https://www.restaurant-est.be/,NULL,NULL
+rest_0859,BE,Atelier Noun,Leefdaal,"Dorpstraat 252, 3061 Leefdaal, Belgium",https://www.ateliernoun.be/,NULL,NULL
+rest_0860,BE,Barge,Brussels,"Boulevard d'Ypres 33, 1000 Bruxelles, Belgium",https://bargerestaurant.be/,NULL,NULL
+rest_0861,BE,Da Mimmo,Woluwe-Saint-Lambert,"Avenue du Roi Chevalier 24, 1200 Woluwe-Saint-Lambert, Belgium",https://www.da-mimmo.be/,NULL,NULL
+rest_0862,BE,Eliane,Brussels,"Rue Saint-Laurent 36, 1000 Bruxelles, Belgium",https://www.elianerestaurant.be/,NULL,NULL
+rest_0863,BE,humus x hortense,Ixelles,"Rue De Vergnies 2, 1050 Ixelles, Belgium",https://humushortense.be/,NULL,NULL
+rest_0864,BE,Kamo,Ixelles,"Chaussée de Waterloo 550A, 1050 Ixelles, Belgium",https://www.restaurant-kamo.be/,NULL,NULL
+rest_0865,BE,La Villa in the Sky,Brussels,"Avenue Louise 480, 1050 Bruxelles, Belgium",https://www.lavillainthesky.be/,NULL,NULL
+rest_0866,BE,Les Gourmands,Blaregnies,"Rue de Sars 15, 7040 Blaregnies, Belgium",https://www.les-gourmands.be/,NULL,NULL
+rest_0867,BE,Le Vieux Château,Flobecq,"Rue Docteur Degavre 23, 7880 Flobecq, Belgium",https://www.levieuxchateau.be/,NULL,NULL
+rest_0868,BE,l'Impératif d'Éole,Quévy-le-Grand,"Grand'Route 58, 7040 Quévy-le-Grand, Belgium",https://www.limperatifdeole.be/,NULL,NULL
+rest_0869,BE,Vicomté,Roucourt,"Rue d'Arondeau 29, 7601 Roucourt, Belgium",https://www.levicomte.be,NULL,NULL
+rest_0870,BE,Au Gré du Vent,Seneffe,"Rue de Soudromont 67, 7180 Seneffe, Belgium",https://www.resto-augreduvent.be/,NULL,NULL
+rest_0871,BE,Le Coq aux Champs,Soheit-Tinlot,"Rue du Montys 71, 4557 Soheit-Tinlot, Belgium",https://www.lecoqauxchamps.be/,NULL,NULL
+rest_0872,BE,Le Roannay,Francorchamps,"Rue de Spa 155, 4970 Francorchamps, Belgium",https://roannay.be,NULL,NULL
+rest_0873,BE,Quadras,Saint-Vith,"Malmedyer Straße 53, 4780 Saint-Vith, Belgium",https://www.restaurant-quadras.be/,NULL,NULL
+rest_0874,BE,¡Toma!,Liège,"Boulevard de la Sauvenière 70, 4000 Liège, Belgium",https://www.toma-restaurant.be/,NULL,NULL
+rest_0875,BE,Zur Post,Saint-Vith,"Hauptstraße 39, 4780 Saint-Vith, Belgium",https://www.hotelzurpost.be/,NULL,NULL
+rest_0876,BE,Chai Gourmand,Beuzet,"rue Chainisse 53, 5030 Beuzet, Belgium",https://www.chaigourmand.be/,NULL,NULL
+rest_0877,BE,Pré de chez vous,Bouge,"Chaussée de Louvain 380, 5004 Bouge, Belgium",https://www.predechezvous.be,NULL,NULL
+rest_0878,BE,Le Beau Rivage by Curtis,Dave,"Rue du Rivage 8, 5100 Dave, Belgium",https://www.curtismaquet.be/,NULL,NULL
+rest_0879,BE,La Grange d'Hamois,Emptinne,"Chaussée d'Andenne 10a, 5363 Emptinne, Belgium",https://www.lagrangedhamois.be/,NULL,NULL
+rest_0880,BE,Attablez-vous,Namur,"Tienne Maquet 16, 5000 Namur, Belgium",https://www.attablezvous.be/,NULL,NULL
+rest_0881,BE,l'Essentiel,Temploux,"Rue Roger Clément 32, 5020 Temploux, Belgium",https://www.lessentiel.be/,NULL,NULL
+rest_0882,BE,Arden,Villers-sur-Lesse,"Rue de Montainpré 27, 5580 Villers-sur-Lesse, Belgium",https://www.chateaudevignee.be/,NULL,NULL
+rest_0883,BE,La Table-Lasne by Alain Bianchin,Ohain,"Rue du Try Bara 33, 1380 Lasne, Belgium",https://www.latablelasne.be/,NULL,NULL
+rest_0884,BE,Maison Marit,Braine-l'Alleud,"Chaussée de Nivelles 336, 1420 Braine-l'Alleud, Belgium",https://www.maisonmarit.be/,NULL,NULL
+rest_0885,BE,Philippe Meyers,Braine-l'Alleud,"rue Doyen Van Belle 6, 1420 Braine-l'Alleud, Belgium",https://www.philippe-meyers.be/,NULL,NULL
+rest_0886,BE,Bistro Racine,Braine-le-Château,"Place de la Station 3, 1440 Braine-le-Château, Belgium",https://www.bistroracine.be/,NULL,NULL
+rest_0887,BE,Aux petits oignons,Jodoigne,"Chaussée de Tirlemont 260, 1370 Jodoigne, Belgium",https://www.auxpetitsoignons.be/,NULL,NULL
+rest_0888,BE,La Grappe d'Or,Arlon,"Route de Luxembourg 317, 6700 Arlon, Belgium",https://lagrappedor.com/,NULL,NULL
+rest_0889,BE,Le Grand Verre,Durbuy,"Place aux Foires 26, 6940 Durbuy, Belgium",https://www.legrandverre.be/,NULL,NULL
+rest_0890,BE,La Table de Manon,Grandhan,"Rue de Givet 79, 6940 Grandhan, Belgium",NULL,NULL,NULL
+rest_0891,BE,Bistrot Blaise,Marche-en-Famenne,"Rue Porte Haute 5, 6900 Marche-en-Famenne, Belgium",https://bistrotblaise.be/,NULL,NULL
+rest_0892,BE,Les Pieds dans le Plat,Marenne,"Rue du Centre 3, 6990 Marenne, Belgium",https://www.lespiedsdansleplat.be/,NULL,NULL
+rest_0893,BE,Le Gastronome,Paliseul,"rue de Bouillon 2, 6850 Paliseul, Belgium",https://www.le-gastronome.be/,NULL,NULL
+rest_0894,BE,Le Cor de Chasse,Wéris,"Rue des Combattants 16, 6940 Wéris, Belgium",https://www.lecordechasse.be/,NULL,NULL
+rest_1827,BE,'t Stoveke,Strombeek-Bever,"Jetsestraat 52, 1853 Strombeek-Bever",https://www.tstoveke.be/,NULL,NULL
+rest_1828,BE,Couvert Couvert,Heverlee,"Sint-Jansbergsesteenweg 171, 3001 Heverlee",https://couvertcouvert.be/,NULL,NULL
+rest_1829,BE,De Bakermat,Ninove,"Leopoldlaan 95, 9400 Ninove",https://www.debakermatninove.be/,NULL,NULL
+rest_1830,BE,EED,Leuven,"Vaartstraat 14, 3000 Leuven",https://eedleuven.be/,NULL,NULL
+rest_1831,BE,EssenCiel,Leuven,"Bondgenotenlaan 114, 3000 Leuven",https://www.essenciel.be/,NULL,NULL
+rest_1832,BE,Héliport Brasserie,Liège,"allée des Érables, 4000 Liège",https://www.heliportbrasserie.be/,NULL,NULL
+rest_1833,BE,La Roseraie Modave,Modave,"route de Limet 80, 4577 Modave",https://www.laroseraiemodave.com/,NULL,NULL
+rest_1834,BE,Menssa,Woluwe-Saint-Pierre,"Avenue de Tervueren 453, 1150 Woluwe-Saint-Pierre",https://www.menssa.be/,NULL,NULL
+rest_1835,BE,Nebo,Antwerp,"Panamarenkoplein 5, 2000 Antwerpen",https://www.restaurantnebo.be/,NULL,NULL
+rest_1836,BE,OAK,Ghent,"Burgstraat 16, 9000 Gent",https://oakgent.be/,NULL,NULL
+rest_1837,BE,Philippe Fauchet,Saint-Georges-sur-Meuse,"rue de Warfée 62, 4470 Saint-Georges-sur-Meuse",https://philippefauchet.be/,NULL,NULL
+rest_1838,BE,Sensum Gent,Sint-Denijs-Westrem,"Kortrijksesteenweg 1026, 9051 Sint-Denijs-Westrem",https://sensumgent.be/,NULL,NULL
+rest_1839,BE,Un Max de Goût,Comblain-au-Pont,"quai de l'Ourthe 17, 4170 Comblain-au-Pont",https://maxdegout.be/,NULL,NULL
+rest_0285,LU,Ma langue sourit,Moutfort,"1 Rte de Remich, 5331 Oetrange Contern",https://www.mls.lu/fr/,NULL,NULL
+rest_0286,LU,Louis Linster,Frisange,"17 Letzebuergerstrooss, 5752 Fréiseng",https://louis-linster.lu/,NULL,NULL
+rest_0287,LU,Guillou Campagne,Schouweiler,"17-19 Rue de la Résistance, 4996 Schouweiler",https://www.guilloucampagne.lu/,NULL,NULL
+rest_0288,LU,Fani,Roeser,"51 Grand-Rue, 3394 Roeser",https://ristorantefani.lu/Fani.lu,NULL,NULL
+rest_0289,LU,Mosconi,Luxembourg City,"13 Rue Münster, 2160 Grund Luxembourg",https://www.mosconi.lu/,NULL,NULL
+rest_0290,LU,Ryôdô,Luxembourg City,"27 Rue Raymond Poincaré, 2342 Hollerich Luxembourg",https://ryodoes.com/,NULL,NULL
+rest_0291,LU,La Villa de Camille et Julien,Luxembourg City,"5 Rue de Pulvermuhl, 2356 Polfermillen Luxembourg",https://www.lavilla.lu/fr,NULL,NULL
+rest_0292,LU,Apdikt,Steinfort,"1 Rue des Martyrs, 8442 Steinfort",https://www.restaurantapdikt.lu/,NULL,NULL
+rest_0293,LU,Fields by René Mathieu,Findel,"6 Rue de Trèves, 2632 Findel Sandweiler",https://fields.lu/,NULL,NULL
+rest_0294,LU,Archibald De Prince,Lauterborn,"6 Lauterborn, 6562 Iechternach",https://www.archibalddeprince.lu,NULL,NULL
+rest_0295,LU,Grünewald Chef's Table,Luxembourg City,"2 Rue des Hauts-Fourneaux, 1719 Dommeldange Luxembourg",https://gct.lu,NULL,NULL
+rest_1368,LU,Le Lys,Luxembourg City,"1 Avenue Marie-Thérèse, 2132 Luxembourg",https://villapetrusse.lu/fr/restaurant-le-lys.html,Villa Pétrusse,NULL
