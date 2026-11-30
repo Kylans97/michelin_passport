@@ -69,7 +69,9 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 **Cuisines, same day** (product owner: "zoek apart de keukens op en voeg die nog toe"; `supabase/data/enrichment/selection_cuisines/selection_cuisines_20261130.sql`, sources beside it): KID Asian Influences (own dinner menu and AmsterdamNow), Cafe Binnenvisser Seasonal Cuisine (own site and Roadbook Amsterdam; not Vegetarian, its menu has meat and fish). Bottleshop left without one: its current guest chef menu leans Mexican with Asian and French touches and names no cuisine, AmsterdamNow says French-Japanese, Amsterdam Foodie European.
 
-**Open (QA-604).** KID's earlier addresses in secondary sources; no phone on KID's or Cafe Binnenvisser's site; Place IDs; Bottleshop's cuisine.
+Bottleshop then got Mexican and Fusion on the product owner's word ("It's Mexican Fusion"; no single list entry), backed by its own menu: `selection_cuisines_20261130b.sql`.
+
+**Open (QA-604).** KID's earlier addresses in secondary sources; no phone on KID's or Cafe Binnenvisser's site; Place IDs.
 
 ---
 
