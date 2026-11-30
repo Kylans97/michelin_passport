@@ -403,7 +403,9 @@ class _CommunityTabBodyState extends State<_CommunityTabBody> {
                     michelinStars: pick.michelinStars,
                     imageUrl: pick.imageUrl,
                     imageFraming: pick.imageFraming,
-                    caption: 'Chosen by our editors',
+                    // Product owner, 2026-11-30: "hottest places should say
+                    // Editor's pick".
+                    caption: "Editor's pick",
                     onTap: () => _openRestaurant(pick.restaurantId),
                   )
               else if (ranking.isNotEmpty)

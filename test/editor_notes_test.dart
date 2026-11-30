@@ -393,7 +393,7 @@ void main() {
       expect(find.text('Hottest Places'), findsOneWidget);
       expect(find.text('Parkheuvel'), findsOneWidget);
       expect(find.text('Flore'), findsOneWidget);
-      expect(find.text('Chosen by our editors'), findsNWidgets(2));
+      expect(find.text("Editor's pick"), findsNWidgets(2));
       expect(find.text('Highest rated by the community'), findsNothing);
     });
 
@@ -410,7 +410,7 @@ void main() {
       );
       await tester.pumpAndSettle();
       expect(find.text('Highest rated by the community'), findsOneWidget);
-      expect(find.text('Chosen by our editors'), findsNothing);
+      expect(find.text("Editor's pick"), findsNothing);
     });
 
     testWidgets('a failed picks load falls back too', (tester) async {

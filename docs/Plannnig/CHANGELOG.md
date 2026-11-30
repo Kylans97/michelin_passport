@@ -8,6 +8,9 @@ The format follows Keep a Changelog.
 
 ## Unreleased
 
+### Changed
+- **Hottest Places says "Editor's pick".** Product owner, 2026-11-30: "hottest places should say Editor's pick instead of highest rated by the community". A restaurant chosen as a hottest place now carries "Editor's pick" (was "Chosen by our editors"). "Highest rated by the community" stays only for the fallback, the community's number one shown while no hottest place is chosen; with Tacite chosen in production, members on this build see "Editor's pick". 1.11.0 (in the App Store) predates the editors' picks and still shows the community's number one. Not in the 1.12.0 (56) archive.
+
 ## v1.12.0 (56) — 2026-11-30
 
 The first build after 1.11.0 went live in the App Store (product owner, 2026-11-30: "kan je een nieuwe build maken met alles wat we gedaan hebben?"): profiles with a large photo, favourite restaurant, hotel and wine, YouTube and TikTok; Explore search by type, cuisine or country without typing, and "Missing a venue? Let us know" on Explore and in the Wishlist; editor's notes and hottest places; the venue page's list and group actions under Plan your visit; cuisine search in the Guides and the Mantelier Selection; and the app side of the 30 November security fixes. Migrations `20261102140000`, `20261102150000` and `20261102160000` were applied to production before this build. Schema diff before the bump (replay of all 203 migrations on a scratch stack against `supabase db dump --linked`, plus storage and auth compared directly): only the known noise (EXTRACT quoting, blank pg_net lines, the three platform triggers on `storage.buckets`). Data since 1.11.0 (55), already live and shown by earlier builds too: 6 more Selection restaurants (Album, Bar Bordell, Veranda, Blossem, Pikaar, Roze Gastro) with their bios.
