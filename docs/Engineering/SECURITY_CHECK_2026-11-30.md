@@ -22,6 +22,14 @@ policies on `profiles`/`admins`, triggers on `profiles`, Vault access, the
 Points 4 to 7 of the checklist (prices, carts, payment webhooks, discount
 codes) do not apply: Mantelier sells nothing.
 
+**Status, later on 30 November 2026:** every finding below except D1 is
+fixed (`security-fixes-2026-11-30`, merged to main as `cddbd81e`).
+Migration `20261102140000_security_check_fixes.sql` is applied to
+production, `delete-account` is deployed (version 20), and mantelier.app
+serves the new headers and the new `safeNext`. The app-side fixes (C1, C2)
+ship with build 1.12.0. Not changed: the production Auth settings (D1) and
+the `net`/`cron` function grants.
+
 ---
 
 ## Summary
