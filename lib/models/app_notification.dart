@@ -82,7 +82,12 @@ enum AppNotificationType {
 
   // We marked a new hottest place (20261102240000): to every member,
   // pushed unless they turned it off. Only get_notifications_v11.
-  hottestPlaceAdded;
+  hottestPlaceAdded,
+
+  // A friend suggested a restaurant or hotel for a trip you show on your
+  // profile (20261102270000): pushed under the friends toggle. Only
+  // get_notifications_v12.
+  tripTipReceived;
 
   static AppNotificationType fromWire(String value) => switch (value) {
     'friend_request_received' => AppNotificationType.friendRequestReceived,
@@ -117,6 +122,7 @@ enum AppNotificationType {
     'group_list_added' => AppNotificationType.groupListAdded,
     'group_post_chapeau' => AppNotificationType.groupPostChapeau,
     'hottest_place_added' => AppNotificationType.hottestPlaceAdded,
+    'trip_tip_received' => AppNotificationType.tripTipReceived,
     _ => throw ArgumentError('Unknown notification type: $value'),
   };
 
@@ -291,6 +297,13 @@ class AppNotification {
   final String? hottestRestaurantName;
   final String? hottestRestaurantCity;
 
+  // A trip tip (get_notifications_v12): the venue suggested and the trip.
+  // subjectId is the trip_tips row. other* is the friend who gave it.
+  final String? tipVenueName;
+  final String? tipVenueCity;
+  final String? tipTripId;
+  final String? tipTripTitle;
+
   const AppNotification({
     required this.id,
     required this.type,
@@ -366,6 +379,10 @@ class AppNotification {
     this.hottestRestaurantId,
     this.hottestRestaurantName,
     this.hottestRestaurantCity,
+    this.tipVenueName,
+    this.tipVenueCity,
+    this.tipTripId,
+    this.tipTripTitle,
   });
 
   /// A booking reminder's line: "Bookings for March 2027 at Le Pré
@@ -483,6 +500,10 @@ class AppNotification {
     hottestRestaurantId: row['hottest_restaurant_id'] as String?,
     hottestRestaurantName: row['hottest_restaurant_name'] as String?,
     hottestRestaurantCity: row['hottest_restaurant_city'] as String?,
+    tipVenueName: row['tip_venue_name'] as String?,
+    tipVenueCity: row['tip_venue_city'] as String?,
+    tipTripId: row['tip_trip_id'] as String?,
+    tipTripTitle: row['tip_trip_title'] as String?,
   );
 
   /// Whether a friend_request_received row should still offer

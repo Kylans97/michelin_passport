@@ -275,6 +275,8 @@ class PushService {
       // A new hottest place opens its restaurant (see _openFromPush); the
       // list is where it lands if that can't load.
       case 'hottest_place_added':
+      // A friend's trip tip (20261102270000): its row opens the trip.
+      case 'trip_tip_received':
         return MaterialPageRoute(builder: (_) => const NotificationsScreen());
       default:
         return null;

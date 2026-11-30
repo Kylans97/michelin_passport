@@ -24,6 +24,8 @@ import {
   type PreferenceRow,
   type PushStore,
   timezoneCity,
+  type TripTipContent,
+  tripTipCopy,
 } from './index.ts';
 
 const SECRET = 'test-webhook-secret';
@@ -110,6 +112,10 @@ class FakeStore implements PushStore {
   hottestPlaceContent(_id: string) {
     this.hottestLookups++;
     return Promise.resolve(this.hottest);
+  }
+  tripTip: TripTipContent | null = { authorName: 'Sam', venueName: 'Tacite', city: 'Amsterdam', tripId: 't1' };
+  tripTipContent(_id: string) {
+    return Promise.resolve(this.tripTip);
   }
   deleteDevice(token: string) {
     this.deleted.push(token);
@@ -608,6 +614,45 @@ Deno.test('a hottest place taken off before the push is skipped, not sent blank'
   store.hottest = null;
   const apns = recordingApns();
   const res = await handleRequest(req({ body: { notification_ids: ['h1'] } }), store, apns.send, SECRET, NOW);
+  assertEquals(res.status, 200);
+  assertEquals(apns.sent.length, 0);
+});
+
+Deno.test('trip tip copy names the friend, the place and its city, without a dash', () => {
+  assertEquals(
+    tripTipCopy({ authorName: 'Sam', venueName: 'Tacite', city: 'Amsterdam', tripId: 't' }).body,
+    'Sam suggested Tacite, Amsterdam, for your trip.',
+  );
+  assertEquals(
+    tripTipCopy({ authorName: null, venueName: 'Tacite', city: null, tripId: 't' }).body,
+    'A friend suggested Tacite for your trip.',
+  );
+});
+
+Deno.test('a trip tip is pushed under the friends toggle, with the trip id', async () => {
+  const store = new FakeStore();
+  store.notifications = [{ id: 'k1', recipient_id: 'u1', type: 'trip_tip_received', subject_id: 'tip1' }];
+  store.devices = [DEVICE];
+  let apns = recordingApns();
+  await handleRequest(req({ body: { notification_ids: ['k1'] } }), store, apns.send, SECRET, NOW);
+  assertEquals(apns.sent.length, 1);
+  const payload = apns.sent[0].payload as Record<string, unknown>;
+  assertEquals(payload.type, 'trip_tip_received');
+  assertEquals(payload.trip_id, 't1');
+
+  store.preferences = [{ user_id: 'u1', push_friend_requests: false, push_followed_venue_events: true }];
+  apns = recordingApns();
+  await handleRequest(req({ body: { notification_ids: ['k1'] } }), store, apns.send, SECRET, NOW);
+  assertEquals(apns.sent.length, 0);
+});
+
+Deno.test('a trip tip removed before the push is skipped, not sent blank', async () => {
+  const store = new FakeStore();
+  store.notifications = [{ id: 'k1', recipient_id: 'u1', type: 'trip_tip_received', subject_id: 'tip1' }];
+  store.devices = [DEVICE];
+  store.tripTip = null;
+  const apns = recordingApns();
+  const res = await handleRequest(req({ body: { notification_ids: ['k1'] } }), store, apns.send, SECRET, NOW);
   assertEquals(res.status, 200);
   assertEquals(apns.sent.length, 0);
 });

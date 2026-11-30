@@ -37,7 +37,8 @@ export type PushType =
   | 'invite_link_join_request'
   | 'visit_tag_received'
   | 'group_invite_received'
-  | 'hottest_place_added';
+  | 'hottest_place_added'
+  | 'trip_tip_received';
 export type ApnsEnvironment = 'sandbox' | 'production';
 
 export interface NotificationRow {
@@ -102,6 +103,15 @@ export interface HottestPlaceContent {
   city: string | null;
 }
 
+/// A friend suggested a place for one of the recipient's trips
+/// (20261102270000).
+export interface TripTipContent {
+  authorName: string | null;
+  venueName: string;
+  city: string | null;
+  tripId: string;
+}
+
 export interface BookingReminderContent {
   restaurantName: string;
   plannedMonth: string; // yyyy-mm-01
@@ -125,6 +135,7 @@ export interface PushStore {
   visitTagContent(tagId: string): Promise<VisitTagContent | null>;
   groupInviteContent(memberRowId: string): Promise<GroupInviteContent | null>;
   hottestPlaceContent(hottestPlaceId: string): Promise<HottestPlaceContent | null>;
+  tripTipContent(tipId: string): Promise<TripTipContent | null>;
   deleteDevice(token: string): Promise<void>;
   setDeviceEnvironment(token: string, environment: ApnsEnvironment): Promise<void>;
   /// Records that APNs accepted the push for at least one device
@@ -156,6 +167,7 @@ const PUSH_TYPES: ReadonlySet<string> = new Set([
   'visit_tag_received',
   'group_invite_received',
   'hottest_place_added',
+  'trip_tip_received',
 ]);
 
 function jsonResponse(body: unknown, status: number): Response {
@@ -178,7 +190,8 @@ function wantsPush(type: PushType, pref: PreferenceRow | undefined): boolean {
       type === 'invite_link_accepted' ||
       type === 'invite_link_join_request' ||
       type === 'visit_tag_received' ||
-      type === 'group_invite_received'
+      type === 'group_invite_received' ||
+      type === 'trip_tip_received'
     ? pref.push_friend_requests
     : pref.push_followed_venue_events;
 }
@@ -250,6 +263,13 @@ export function groupInviteCopy(c: GroupInviteContent): PushCopy {
 export function hottestPlaceCopy(c: HottestPlaceContent): PushCopy {
   const where = c.city ? `${c.restaurantName}, ${c.city},` : c.restaurantName;
   return { title: 'A new hottest place', body: `${where} is our latest Editor's pick.` };
+}
+
+/// "Sam suggested Tacite, Amsterdam, for your trip."
+export function tripTipCopy(c: TripTipContent): PushCopy {
+  const name = c.authorName ?? 'A friend';
+  const where = c.city ? `${c.venueName}, ${c.city},` : c.venueName;
+  return { body: `${name} suggested ${where} for your trip.` };
 }
 
 export function birthdayCopy(): PushCopy {
@@ -485,6 +505,14 @@ export async function handleRequest(
       }
       copy = hottestPlaceCopy(place);
       extra = { restaurant_id: place.restaurantId };
+    } else if (type === 'trip_tip_received') {
+      const tip = await store.tripTipContent(n.subject_id);
+      if (!tip) {
+        console.error('send-push: trip tip not found for notification', { notificationId: n.id });
+        continue;
+      }
+      copy = tripTipCopy(tip);
+      extra = { trip_id: tip.tripId };
     } else {
       if (!eventCache.has(n.subject_id)) {
         eventCache.set(n.subject_id, await store.eventContent(n.subject_id));
@@ -727,6 +755,25 @@ function supabaseStore(): PushStore {
       if (!r || r.status !== 'open') return null;
       const city = (r as Record<string, unknown>).cities as { name: string } | null;
       return { restaurantId: r.id as string, restaurantName: r.name as string, city: city?.name ?? null };
+    },
+    async tripTipContent(tipId) {
+      const { data: t, error } = await admin.from('trip_tips')
+        .select('trip_id, author_id, entity_type, entity_id').eq('id', tipId).maybeSingle();
+      // Removed before the push went out: nothing to say.
+      if (error || !t) return null;
+      const table = t.entity_type === 'hotel' ? 'hotels' : 'restaurants';
+      const [{ data: v }, { data: p }] = await Promise.all([
+        admin.from(table).select('name, cities(name)').eq('id', t.entity_id).maybeSingle(),
+        admin.from('profiles').select('display_name, username').eq('id', t.author_id).maybeSingle(),
+      ]);
+      if (!v) return null;
+      const city = (v as Record<string, unknown>).cities as { name: string } | null;
+      return {
+        authorName: (p?.display_name as string | undefined) ?? (p?.username as string | undefined) ?? null,
+        venueName: v.name as string,
+        city: city?.name ?? null,
+        tripId: t.trip_id as string,
+      };
     },
     async groupInviteContent(memberRowId) {
       const { data: m, error } = await admin.from('group_members')

@@ -6,6 +6,8 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../data/repositories/editor_note_repository.dart';
 import '../../data/repositories/member_instagram_repository.dart';
 import '../../data/repositories/member_social_repository.dart';
+import '../../data/repositories/travel_plans_repository.dart';
+import '../../models/member_travel_plan.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/theme/cs_spacing.dart';
@@ -142,6 +144,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
   MemberFavourites _myFavourites = MemberFavourites.empty;
   MemberChannels _myChannels = MemberChannels.empty;
   String? _myInstagram;
+  // The trips you show to friends (20261102270000), as they see them.
+  List<MemberTravelPlan> _myTravelPlans = const [];
 
   @override
   void initState() {
@@ -171,6 +175,12 @@ class _ProfileScreenState extends State<ProfileScreen> {
         .mine(_uid)
         .then((h) {
           if (mounted) setState(() => _myInstagram = h);
+        })
+        .catchError((_) {});
+    TravelPlansRepository(Supabase.instance.client)
+        .memberPlans(_uid)
+        .then((p) {
+          if (mounted) setState(() => _myTravelPlans = p);
         })
         .catchError((_) {});
     setState(() {
@@ -431,6 +441,7 @@ class _ProfileScreenState extends State<ProfileScreen> {
                         favourites: _myFavourites,
                         instagramHandle: _myInstagram,
                         channels: _myChannels,
+                        travelPlans: _myTravelPlans,
                         emptyHint: _AboutEmptyHint(
                           onTap: () => _openEditProfile(user),
                         ),
@@ -1032,6 +1043,11 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
   final _youtubeCtrl = TextEditingController();
   final _tiktokCtrl = TextEditingController();
   MemberChannels _initialChannels = MemberChannels.empty;
+  // Travel plans (20261102270000): one on/off for every trip you show.
+  late final _travelRepo = TravelPlansRepository(Supabase.instance.client);
+  // Null until read, and on a server without the column: no switch.
+  bool? _showTravelPlans;
+  bool? _initialShowTravelPlans;
   String? _initialInstagram;
   late final _instagramRepo = MemberInstagramRepository(
     Supabase.instance.client,
@@ -1085,6 +1101,16 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
         })
         .catchError((_) {});
     _loadFavourites();
+    _travelRepo
+        .myShowTravelPlans(widget.userId)
+        .then((v) {
+          if (!mounted) return;
+          setState(() {
+            _initialShowTravelPlans = v;
+            _showTravelPlans = v;
+          });
+        })
+        .catchError((_) {});
     final code = widget.initialHomeCountryCode;
     if (code == null) {
       _countryResolved = true;
@@ -1339,6 +1365,10 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
         await _socialRepo.setMyFavourites(widget.userId, favourites);
         trackFeatureUsed(AnalyticsEvent.profileFavouritesSaved);
       }
+      if (_showTravelPlans case final show?
+          when show != _initialShowTravelPlans) {
+        await _travelRepo.setMyShowTravelPlans(widget.userId, show);
+      }
       if (_country?.code != widget.initialHomeCountryCode) {
         await widget.profileRepo.updateHomeCountryCode(
           userId: widget.userId,
@@ -1580,6 +1610,36 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
                     ),
                   ),
                 ),
+                if (_showTravelPlans case final showTravelPlans?) ...[
+                  const SizedBox(height: CsSpacing.lg),
+                  SwitchListTile(
+                    contentPadding: EdgeInsets.zero,
+                    value: showTravelPlans,
+                    activeThumbColor: AppColors.deepGreen,
+                    activeTrackColor: AppColors.ivory,
+                    inactiveThumbColor: AppColors.secondaryOnDark,
+                    inactiveTrackColor: Colors.transparent,
+                    trackOutlineColor: const WidgetStatePropertyAll(
+                      AppColors.subtleBorderDark,
+                    ),
+                    title: Text(
+                      'Travel plans',
+                      style: CsTypography.body.copyWith(
+                        color: AppColors.textOnDark,
+                      ),
+                    ),
+                    subtitle: Text(
+                      'Friends see the trips you choose to show, so they can '
+                      'suggest places. Choose them on each trip.',
+                      style: CsTypography.metadata.copyWith(
+                        color: AppColors.secondaryOnDark,
+                      ),
+                    ),
+                    onChanged: _saving
+                        ? null
+                        : (v) => setState(() => _showTravelPlans = v),
+                  ),
+                ],
                 const SizedBox(height: CsSpacing.lg),
                 _CountryField(
                   country: _country,

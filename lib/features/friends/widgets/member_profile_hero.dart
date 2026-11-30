@@ -11,12 +11,14 @@ import '../../../data/repositories/hotel_repository.dart';
 import '../../../data/repositories/member_social_repository.dart';
 import '../../../data/repositories/restaurant_repository.dart';
 import '../../../models/hotel.dart';
+import '../../../models/member_travel_plan.dart';
 import '../../../models/passport_venue.dart';
 import '../../../models/restaurant.dart';
 import '../../hotels/hotel_detail_screen.dart';
 import '../../passport/widgets/venue_picker_parts.dart';
 import '../../restaurants/restaurant_detail_screen.dart';
 import 'member_instagram_link.dart';
+import 'member_travel_plans.dart';
 
 /// The top of a member's profile (product owner, 2026-11-30: "de profiel
 /// pagina van users in deze stijl … Met zo'n grote foto bovenaan"): the
@@ -353,8 +355,8 @@ class HeroPillButton extends StatelessWidget {
   );
 }
 
-/// The labelled sections under the hero: Here for, About, Favourites,
-/// Interests, Online. Each shows only when the member filled it in; with
+/// The labelled sections under the hero: Here for, About, Travel plans,
+/// Favourites, Interests, Online. Each shows only when the member filled it in; with
 /// nothing at all, nothing shows (or [emptyHint], on your own profile).
 class MemberProfileSections extends StatelessWidget {
   final MemberAbout about;
@@ -363,6 +365,11 @@ class MemberProfileSections extends StatelessWidget {
 
   /// YouTube and TikTok, beside Instagram under Online (20261102160000).
   final MemberChannels channels;
+
+  /// Trips the member shows to friends (20261102270000). [onSuggestTip]
+  /// is null on your own profile.
+  final List<MemberTravelPlan> travelPlans;
+  final ValueChanged<MemberTravelPlan>? onSuggestTip;
 
   /// Your own profile only: shown when every section is empty.
   final Widget? emptyHint;
@@ -377,6 +384,8 @@ class MemberProfileSections extends StatelessWidget {
     required this.favourites,
     this.instagramHandle,
     this.channels = MemberChannels.empty,
+    this.travelPlans = const [],
+    this.onSuggestTip,
     this.emptyHint,
     this.loadRestaurant,
     this.loadHotel,
@@ -430,6 +439,14 @@ class MemberProfileSections extends StatelessWidget {
                 ),
               ],
             ],
+          ),
+        ),
+      if (travelPlans.isNotEmpty)
+        MemberProfileSection(
+          label: 'Travel plans',
+          child: MemberTravelPlansList(
+            plans: travelPlans,
+            onSuggest: onSuggestTip,
           ),
         ),
       if (!favourites.isEmpty)

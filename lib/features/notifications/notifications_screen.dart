@@ -15,6 +15,7 @@ import '../../data/repositories/group_repository.dart';
 import '../../data/repositories/invite_link_repository.dart';
 import '../../data/repositories/notifications_repository.dart';
 import '../../data/repositories/planned_trips_repository.dart';
+import '../trips/trip_detail_screen.dart';
 import '../../data/repositories/restaurant_repository.dart';
 import '../../data/repositories/venue_invite_repository.dart';
 import '../../data/repositories/visit_companion_repository.dart';
@@ -595,6 +596,23 @@ class _NotificationRow extends StatelessWidget {
     }
   }
 
+  // A trip tip names its trip by id; the trip page needs the whole trip,
+  // read when tapped. A trip since deleted opens nothing.
+  Future<void> _openTrip(BuildContext context, String tripId) async {
+    final navigator = Navigator.of(context);
+    try {
+      final trip = await PlannedTripsRepository(
+        Supabase.instance.client,
+      ).loadTrip(tripId);
+      if (trip == null) return;
+      navigator.push(
+        MaterialPageRoute(builder: (_) => TripDetailScreen(trip: trip)),
+      );
+    } catch (_) {
+      // Best effort: the row itself already said what it was about.
+    }
+  }
+
   void _openEvent(BuildContext context) => Navigator.push(
     context,
     MaterialPageRoute(
@@ -736,6 +754,24 @@ class _NotificationRow extends StatelessWidget {
           onTap: n.hottestRestaurantId == null
               ? null
               : () => _openRestaurant(context, n.hottestRestaurantId!),
+        );
+      // A friend's tip for your trip (20261102270000): opens the trip,
+      // where the tips are listed.
+      case AppNotificationType.tripTipReceived:
+        final venue = n.tipVenueName ?? 'a place';
+        final where = n.tipVenueCity == null
+            ? venue
+            : '$venue, ${n.tipVenueCity}';
+        return _NotificationTile(
+          unread: _unread,
+          leading: _avatar,
+          title: n.otherLabel,
+          description: n.tipTripTitle == null
+              ? 'Suggested $where for your trip'
+              : 'Suggested $where for ${n.tipTripTitle}',
+          onTap: n.tipTripId == null
+              ? null
+              : () => _openTrip(context, n.tipTripId!),
         );
     }
   }

@@ -14,15 +14,16 @@
 class PersonalPick {
   final String venueId;
 
-  /// `trip_city`, `trip_country`, `loved`, `cuisine`, `home`, `country`,
-  /// or null when nothing personal matched (reorder mode only).
+  /// `trip_tip` (a friend's tip for your trip, 20261102270000),
+  /// `trip_city`, `trip_country`, `loved`, `cuisine`, `interest`, `home`,
+  /// `country`, or null when nothing personal matched (reorder mode only).
   final String? reason;
 
-  /// A city name, a country code, a restaurant name or a cuisine family
-  /// name, depending on [reason].
+  /// The friend's name, a city name, a country code, a restaurant name or
+  /// a cuisine family name, depending on [reason].
   final String? reasonRef;
 
-  /// The trip's first day, for the two trip reasons.
+  /// The trip's first day, for the three trip reasons.
   final DateTime? reasonDate;
 
   const PersonalPick({
@@ -68,6 +69,7 @@ String? personalReasonLabel(PersonalPick pick, {required String countryName}) {
       ? ''
       : ' in ${_monthNames[pick.reasonDate!.month - 1]}';
   return switch (pick.reason) {
+    'trip_tip' when ref != null => 'Suggested by $ref for your trip',
     'trip_city' when ref != null => 'For your trip to $ref$month',
     'trip_country' when countryName.isNotEmpty =>
       'For your trip to $countryName$month',

@@ -3,6 +3,9 @@ import 'package:flutter/services.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../data/repositories/member_instagram_repository.dart';
 import '../../data/repositories/member_social_repository.dart';
+import '../../data/repositories/travel_plans_repository.dart';
+import '../../models/member_travel_plan.dart';
+import 'widgets/member_travel_plans.dart';
 import 'member_friends_screen.dart';
 import 'widgets/member_profile_extras.dart';
 import 'widgets/member_profile_hero.dart';
@@ -192,6 +195,8 @@ class _FriendProfileScreenState extends State<FriendProfileScreen>
   // (2026-11-30), each loaded on its own as well.
   MemberFavourites _favourites = MemberFavourites.empty;
   MemberChannels _channels = MemberChannels.empty;
+  // Trips they show to friends (20261102270000), loaded on its own too.
+  List<MemberTravelPlan> _travelPlans = const [];
   String? _heroUrl;
   List<ProfileIdentity> _theirFriends = const [];
   List<ProfileIdentity> _inCommon = const [];
@@ -245,6 +250,7 @@ class _FriendProfileScreenState extends State<FriendProfileScreen>
           }
         })
         .catchError((_) {});
+    _loadTravelPlans();
     MemberAvatarRepository(Supabase.instance.client)
         .heroUrlFor(widget.userId)
         .then((u) {
@@ -263,6 +269,29 @@ class _FriendProfileScreenState extends State<FriendProfileScreen>
           if (mounted) setState(() => _inCommon = l);
         })
         .catchError((_) {});
+  }
+
+  void _loadTravelPlans() {
+    TravelPlansRepository(Supabase.instance.client)
+        .memberPlans(widget.userId)
+        .then((p) {
+          if (mounted) setState(() => _travelPlans = p);
+        })
+        .catchError((_) {});
+  }
+
+  Future<void> _suggestTip(MemberTravelPlan plan, String firstName) async {
+    final sent = await showSuggestTripTipSheet(
+      context,
+      plan: plan,
+      memberId: widget.userId,
+      memberFirstName: firstName,
+    );
+    if (!sent || !mounted) return;
+    ScaffoldMessenger.of(
+      context,
+    ).showSnackBar(SnackBar(content: Text('Sent to $firstName.')));
+    _loadTravelPlans();
   }
 
   void _openFriends(String firstName, MemberFriendsMode mode) => Navigator.push(
@@ -303,6 +332,8 @@ class _FriendProfileScreenState extends State<FriendProfileScreen>
           favourites: _favourites,
           instagramHandle: _instagram,
           channels: _channels,
+          travelPlans: isFriend ? _travelPlans : const [],
+          onSuggestTip: isFriend ? (p) => _suggestTip(p, first) : null,
         ),
       ],
     );

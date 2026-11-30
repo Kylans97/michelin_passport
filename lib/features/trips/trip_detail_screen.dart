@@ -11,6 +11,7 @@ import '../../data/repositories/hotel_repository.dart';
 import '../../data/repositories/map_repository.dart';
 import '../../data/repositories/planned_trips_repository.dart';
 import '../../data/repositories/restaurant_repository.dart';
+import '../../data/repositories/travel_plans_repository.dart';
 import '../../models/event.dart';
 import '../../models/event_trip_match.dart';
 import '../../models/passport_venue.dart';
@@ -35,6 +36,7 @@ import 'widgets/trip_card.dart' show formatTripDateRange, tripVenueCountsLine;
 import 'widgets/trip_chrome.dart';
 import 'widgets/trip_eyebrow.dart';
 import 'widgets/trip_members_sheet.dart';
+import 'widgets/trip_profile_share.dart';
 import '../../core/analytics/screen_usage.dart';
 
 /// A single trip: its destinations, dates, notes, who's travelling, and
@@ -93,6 +95,9 @@ class _TripDetailScreenState extends State<TripDetailScreen> {
     Supabase.instance.client,
   );
   late final MapRepository _mapRepo = MapRepository(Supabase.instance.client);
+  late final TravelPlansRepository _travelRepo = TravelPlansRepository(
+    Supabase.instance.client,
+  );
 
   String get _userId => Supabase.instance.client.auth.currentUser?.id ?? '';
 
@@ -105,6 +110,26 @@ class _TripDetailScreenState extends State<TripDetailScreen> {
   // Country code -> country, for display only ("🇫🇷 France"). A missing
   // entry falls back to the bare code rather than failing the screen.
   Map<String, VenueCountry> _countries = {};
+
+  // Travel plans (20261102270000): whether you show this trip on your
+  // profile (null until known, or when the server doesn't have it), and
+  // the tips friends gave you for it. Best effort; never blocks the trip.
+  bool? _onProfile;
+  bool _profileShowsPlans = true;
+  bool _savingOnProfile = false;
+  List<({TripTip tip, PassportVenue venue})> _tips = const [];
+
+  /// Owner or accepted member: someone who can show it as their trip.
+  bool get _isTraveller =>
+      _isOwner ||
+      _members.any(
+        (m) => m.userId == _userId && m.status == TripMemberStatus.accepted,
+      );
+
+  bool get _notEnded {
+    final now = DateTime.now();
+    return !_trip.endDate.isBefore(DateTime(now.year, now.month, now.day));
+  }
 
   bool get _isOwner => _trip.userId == _userId;
   bool get _sharing => _repo.sharedTripsAvailable;
@@ -155,10 +180,92 @@ class _TripDetailScreenState extends State<TripDetailScreen> {
         _countries = countries;
         _loading = false;
       });
+      _loadTravelSharing();
     } catch (_) {
       if (!mounted) return;
       setState(() => _loading = false);
     }
+  }
+
+  Future<void> _loadTravelSharing() async {
+    try {
+      final results = await Future.wait([
+        _travelRepo.isTripOnMyProfile(_userId, _trip.id),
+        _travelRepo.myShowTravelPlans(_userId),
+        _travelRepo.tipsForMyTrip(_trip.id),
+      ]);
+      final tips = results[2] as List<TripTip>;
+      final resolved = <({TripTip tip, PassportVenue venue})>[];
+      for (final t in tips) {
+        final PassportVenue? venue = t.isHotel
+            ? await _hotelRepo
+                  .getById(t.entityId)
+                  .then((h) => h == null ? null : HotelVenue(h))
+            : await _restaurantRepo
+                  .getById(t.entityId)
+                  .then((r) => r == null ? null : RestaurantVenue(r));
+        if (venue != null) resolved.add((tip: t, venue: venue));
+      }
+      if (!mounted) return;
+      setState(() {
+        _onProfile = results[0] as bool?;
+        _profileShowsPlans = (results[1] as bool?) ?? true;
+        _tips = resolved;
+      });
+    } catch (_) {
+      // Leaves the switch hidden and no tips; the trip itself is fine.
+    }
+  }
+
+  Future<void> _setOnProfile(bool show) async {
+    setState(() {
+      _onProfile = show;
+      _savingOnProfile = true;
+    });
+    try {
+      await _travelRepo.setTripOnProfile(_trip.id, show);
+    } catch (_) {
+      if (!mounted) return;
+      setState(() => _onProfile = !show);
+      _showSnack('Could not change this. Please try again.', isError: true);
+    } finally {
+      if (mounted) setState(() => _savingOnProfile = false);
+    }
+  }
+
+  Future<void> _removeTip(TripTip tip) async {
+    final before = _tips;
+    setState(
+      () => _tips = [
+        for (final t in _tips)
+          if (t.tip.id != tip.id) t,
+      ],
+    );
+    try {
+      await _travelRepo.removeTip(tip.id);
+    } catch (_) {
+      if (!mounted) return;
+      setState(() => _tips = before);
+      _showSnack('Could not remove the tip. Please try again.', isError: true);
+    }
+  }
+
+  void _openTipVenue(PassportVenue venue) {
+    Navigator.push(
+      context,
+      MaterialPageRoute(
+        builder: (_) => switch (venue) {
+          RestaurantVenue(:final restaurant) => RestaurantDetailScreen(
+            restaurant: restaurant,
+            openSource: AnalyticsOpenSource.trips,
+          ),
+          HotelVenue(:final hotel) => HotelDetailScreen(
+            hotel: hotel,
+            openSource: AnalyticsOpenSource.trips,
+          ),
+        },
+      ),
+    );
   }
 
   Future<Map<String, VenueCountry>> _loadCountries() async {
@@ -739,6 +846,17 @@ class _TripDetailScreenState extends State<TripDetailScreen> {
                           ),
                         ],
 
+                        if (_onProfile != null &&
+                            _isTraveller &&
+                            _notEnded) ...[
+                          const SizedBox(height: CsSpacing.sm),
+                          TripOnProfileRow(
+                            value: _onProfile!,
+                            profileShowsPlans: _profileShowsPlans,
+                            onChanged: _savingOnProfile ? null : _setOnProfile,
+                          ),
+                        ],
+
                         // Omitted outright when absent rather than an
                         // empty-state block — a trip with no notes
                         // shouldn't look "broken".
@@ -749,6 +867,25 @@ class _TripDetailScreenState extends State<TripDetailScreen> {
 
                         const SizedBox(height: CsSpacing.section),
                         ..._legSections(),
+
+                        if (_tips.isNotEmpty) ...[
+                          const SizedBox(height: CsSpacing.section),
+                          const TripSectionHeader(
+                            title: 'TIPS FROM FRIENDS',
+                            subtitle:
+                                'Places your friends suggest for this trip.',
+                          ),
+                          const SizedBox(height: CsSpacing.base),
+                          for (var i = 0; i < _tips.length; i++) ...[
+                            if (i > 0) const SizedBox(height: CsSpacing.md),
+                            TripTipRow(
+                              tip: _tips[i].tip,
+                              venue: _tips[i].venue,
+                              onTap: () => _openTipVenue(_tips[i].venue),
+                              onRemove: () => _removeTip(_tips[i].tip),
+                            ),
+                          ],
+                        ],
 
                         // Omitted outright when empty rather than an
                         // empty-state block — a trip with no matching
