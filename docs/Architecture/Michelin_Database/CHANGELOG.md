@@ -47,7 +47,9 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 **Added.** rest_4286 Bottleshop (Wibautstraat 130), rest_4287 KID (Frederik Hendrikplantsoen 36), rest_4288 Cafe Binnenvisser (Bilderdijkstraat 36), each in the Selection from 2026-11-30 with a bio written from its own site. Address and name as each venue writes them on its own site; pins on the BAG address, which matched street, number and postcode for all three. None is listed by MICHELIN: no cuisine, no award. No duplicate by phone, website or within 150 m. No Place IDs.
 
-**Open (QA-604).** KID's earlier addresses in secondary sources; no phone on KID's or Cafe Binnenvisser's site; Place IDs.
+**Cuisines, same day** (product owner: "zoek apart de keukens op en voeg die nog toe"; `supabase/data/enrichment/selection_cuisines/selection_cuisines_20261130.sql`, sources beside it): KID Asian Influences (own dinner menu and AmsterdamNow), Cafe Binnenvisser Seasonal Cuisine (own site and Roadbook Amsterdam; not Vegetarian, its menu has meat and fish). Bottleshop left without one: its current guest chef menu leans Mexican with Asian and French touches and names no cuisine, AmsterdamNow says French-Japanese, Amsterdam Foodie European.
+
+**Open (QA-604).** KID's earlier addresses in secondary sources; no phone on KID's or Cafe Binnenvisser's site; Place IDs; Bottleshop's cuisine.
 
 ---
 
