@@ -3,7 +3,9 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/theme/cs_spacing.dart';
 import '../../core/theme/cs_typography.dart';
+import '../../data/repositories/editor_note_repository.dart';
 import '../../data/repositories/review_repository.dart';
+import '../editor_notes/editor_note_editor_screen.dart';
 import '../../models/review_item.dart';
 import 'review_event_screen.dart';
 import 'review_item_screen.dart';
@@ -17,7 +19,14 @@ import 'review_item_screen.dart';
 /// docs/Architecture/VENUE_EVENTS_AND_ADMIN_REVIEW_PLAN.md.
 class ReviewQueueScreen extends StatefulWidget {
   final ReviewRepository? repository;
-  const ReviewQueueScreen({super.key, this.repository});
+
+  /// Hottest places waiting for an editor's note (20261102150000).
+  final EditorNoteRepository? editorNoteRepository;
+  const ReviewQueueScreen({
+    super.key,
+    this.repository,
+    this.editorNoteRepository,
+  });
 
   @override
   State<ReviewQueueScreen> createState() => _ReviewQueueScreenState();
@@ -26,12 +35,29 @@ class ReviewQueueScreen extends StatefulWidget {
 class _ReviewQueueScreenState extends State<ReviewQueueScreen> {
   late final _repo =
       widget.repository ?? ReviewRepository(Supabase.instance.client);
+  late final _notes =
+      widget.editorNoteRepository ??
+      EditorNoteRepository(Supabase.instance.client);
   late Future<List<ReviewItem>> _future;
+
+  // Shown above the topics when nothing narrows the list; empty until
+  // loaded, and on any failure.
+  List<EditorNoteTask> _tasks = const [];
 
   @override
   void initState() {
     super.initState();
     _future = _repo.loadQueue();
+    _loadTasks();
+  }
+
+  Future<void> _loadTasks() async {
+    try {
+      final tasks = await _notes.loadTasks();
+      if (mounted) setState(() => _tasks = tasks);
+    } catch (_) {
+      // No tasks shown; the queue itself is unaffected.
+    }
   }
 
   Future<void> _reload() async {
@@ -39,7 +65,22 @@ class _ReviewQueueScreenState extends State<ReviewQueueScreen> {
     setState(() {
       _future = next;
     });
-    await next;
+    await Future.wait([next, _loadTasks()]);
+  }
+
+  Future<void> _openTask(EditorNoteTask task) async {
+    await Navigator.push<bool>(
+      context,
+      MaterialPageRoute(
+        builder: (_) => EditorNoteEditorScreen(
+          venueType: task.venueType,
+          venueId: task.venueId,
+          venueName: task.venueName,
+          repository: _notes,
+        ),
+      ),
+    );
+    if (mounted) _loadTasks();
   }
 
   Future<void> _open(ReviewItem item) async {
@@ -205,7 +246,8 @@ class _ReviewQueueScreenState extends State<ReviewQueueScreen> {
   Widget _list(List<ReviewItem> items) {
     final topics = _topic == null ? ReviewTopic.values : [_topic!];
     final mine = items.where((i) => topics.contains(i.kind.topic)).toList();
-    if (mine.isEmpty) {
+    final tasks = _topic == null ? _tasks : const <EditorNoteTask>[];
+    if (mine.isEmpty && tasks.isEmpty) {
       return _message(
         _topic == null
             ? 'Nothing waiting for review.'
@@ -220,6 +262,20 @@ class _ReviewQueueScreenState extends State<ReviewQueueScreen> {
         CsSpacing.section,
       ),
       children: [
+        if (tasks.isNotEmpty) ...[
+          Padding(
+            padding: const EdgeInsets.only(
+              top: CsSpacing.lg,
+              bottom: CsSpacing.xs,
+            ),
+            child: Text(
+              'EDITOR\'S NOTES TO WRITE · ${tasks.length}',
+              style: CsTypography.eyebrow.copyWith(color: AppColors.terracotta),
+            ),
+          ),
+          for (final task in tasks)
+            _TaskRow(task: task, onTap: () => _openTask(task)),
+        ],
         for (final topic in topics)
           if (mine.any((i) => i.kind.topic == topic)) ...[
             Padding(
@@ -264,6 +320,49 @@ class _ReviewQueueScreenState extends State<ReviewQueueScreen> {
     children: [
       Text(text, style: CsTypography.body.copyWith(color: AppColors.taupe)),
     ],
+  );
+}
+
+/// A hottest place without a published editor's note.
+class _TaskRow extends StatelessWidget {
+  final EditorNoteTask task;
+  final VoidCallback onTap;
+  const _TaskRow({required this.task, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) => InkWell(
+    onTap: onTap,
+    borderRadius: BorderRadius.circular(CsRadius.medium),
+    child: Padding(
+      padding: const EdgeInsets.symmetric(vertical: CsSpacing.sm),
+      child: Row(
+        children: [
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  task.venueName,
+                  style: CsTypography.bodyMedium.copyWith(
+                    color: AppColors.forestGreen,
+                  ),
+                ),
+                const SizedBox(height: 2),
+                Text(
+                  [
+                    'Hottest place',
+                    ?task.venueCity,
+                    task.hasDraft ? 'draft started' : 'no note yet',
+                  ].join(' · '),
+                  style: CsTypography.metadata.copyWith(color: AppColors.taupe),
+                ),
+              ],
+            ),
+          ),
+          const Icon(Icons.chevron_right_rounded, color: AppColors.taupe),
+        ],
+      ),
+    ),
   );
 }
 

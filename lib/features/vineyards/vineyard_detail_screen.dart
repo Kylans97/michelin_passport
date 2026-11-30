@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../editor_notes/venue_editor_note.dart';
 import 'package:flutter/services.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
@@ -425,6 +426,16 @@ class _VineyardDetailScreenState extends State<VineyardDetailScreen> {
                   style: CsTypography.metadata.copyWith(color: AppColors.taupe),
                 ),
               ],
+              // Our own editorial voice (20261102150000), above the
+              // estate's own text and never mixed with it.
+              VenueEditorNote(
+                venueType: 'vineyard',
+                venueId: vineyard.id,
+                venueName: vineyard.name,
+                allowEdit: !widget.isPreview,
+                leadingDivider: false,
+                padding: const EdgeInsets.only(top: CsSpacing.xl),
+              ),
               if ((_aboutText ?? '').trim().isNotEmpty) ...[
                 _sectionTitle('THE ESTATE'),
                 Text(

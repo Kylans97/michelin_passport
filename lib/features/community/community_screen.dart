@@ -13,11 +13,13 @@ import '../../data/repositories/country_lookup.dart';
 import '../../data/repositories/events_repository.dart';
 import '../../data/repositories/friend_activity_repository.dart';
 import '../../data/repositories/friendship_repository.dart';
+import '../../data/repositories/hottest_places_repository.dart';
 import '../../data/repositories/rankings_repository.dart';
 import '../../data/repositories/restaurant_repository.dart';
 import '../../models/event.dart';
 import '../../models/friendship.dart';
 import '../../models/going_member_count.dart';
+import '../../models/photo_framing.dart';
 import '../../models/ranking_entry.dart';
 import '../../models/restaurant.dart';
 import '../events/event_detail_screen.dart';
@@ -83,8 +85,12 @@ class CommunityScreen extends StatefulWidget {
   /// Test seam for the Groups tab; defaults to the real repository.
   final GroupRepository? groupRepository;
 
+  /// Test seam for the Hottest Places hero's editorial picks.
+  final Future<List<HottestPlace>> Function()? loadHottestPlaces;
+
   const CommunityScreen({
     super.key,
+    this.loadHottestPlaces,
     this.loadCommunityRankings,
     this.getRestaurantById,
     this.loadUpcomingEvents,
@@ -109,6 +115,7 @@ class _CommunityScreenState extends State<CommunityScreen> {
   // visited once.
   late final Map<CommunityTopTab, Widget> _bodies = {
     CommunityTopTab.community: _CommunityTabBody(
+      loadHottestPlaces: widget.loadHottestPlaces,
       loadCommunityRankings: widget.loadCommunityRankings,
       getRestaurantById: widget.getRestaurantById,
       loadUpcomingEvents: widget.loadUpcomingEvents,
@@ -132,6 +139,7 @@ class _CommunityScreenState extends State<CommunityScreen> {
             repository: widget.groupRepository,
           ),
           CommunityTopTab.community => _CommunityTabBody(
+            loadHottestPlaces: widget.loadHottestPlaces,
             loadCommunityRankings: widget.loadCommunityRankings,
             getRestaurantById: widget.getRestaurantById,
             loadUpcomingEvents: widget.loadUpcomingEvents,
@@ -216,12 +224,14 @@ class _EventsWithGoingCounts {
 }
 
 class _CommunityTabBody extends StatefulWidget {
+  final Future<List<HottestPlace>> Function()? loadHottestPlaces;
   final Future<List<CommunityRankingEntry>> Function()? loadCommunityRankings;
   final Future<Restaurant?> Function(String id)? getRestaurantById;
   final Future<List<Event>> Function()? loadUpcomingEvents;
   final Future<GoingMemberCount> Function(String eventId)? loadGoingMemberCount;
 
   const _CommunityTabBody({
+    this.loadHottestPlaces,
     this.loadCommunityRankings,
     this.getRestaurantById,
     this.loadUpcomingEvents,
@@ -240,6 +250,24 @@ class _CommunityTabBodyState extends State<_CommunityTabBody> {
       _loadRankings();
   late final Future<_EventsWithGoingCounts> _eventsFuture =
       _loadEventsWithGoing();
+
+  // Our own editorial picks (20261102150000). While there are none, the
+  // hero keeps showing the community's number one, as before.
+  late final Future<List<HottestPlace>> _hottestFuture = _loadHottest();
+
+  /// How many picks the hero shows at most.
+  static const _hottestShown = 3;
+
+  Future<List<HottestPlace>> _loadHottest() async {
+    try {
+      final load =
+          widget.loadHottestPlaces ??
+          HottestPlacesRepository(Supabase.instance.client).loadCurrent;
+      return await load();
+    } catch (_) {
+      return const [];
+    }
+  }
 
   Future<List<CommunityRankingEntry>> _loadRankings() async {
     try {
@@ -355,25 +383,57 @@ class _CommunityTabBodyState extends State<_CommunityTabBody> {
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        FutureBuilder<List<CommunityRankingEntry>>(
-          future: _rankingsFuture,
+        FutureBuilder<(List<HottestPlace>, List<CommunityRankingEntry>)>(
+          future: (_hottestFuture, _rankingsFuture).wait,
           builder: (context, snap) {
-            if (snap.connectionState != ConnectionState.done ||
-                (snap.data ?? const []).isEmpty) {
+            if (snap.connectionState != ConnectionState.done) {
+              return const SizedBox.shrink();
+            }
+            final (picks, ranking) =
+                snap.data ??
+                (const <HottestPlace>[], const <CommunityRankingEntry>[]);
+            final cards = <Widget>[
+              if (picks.isNotEmpty)
+                for (final pick in picks.take(_hottestShown))
+                  _HottestPlacesRestaurantCard(
+                    restaurantId: pick.restaurantId,
+                    name: pick.name,
+                    city: pick.city,
+                    countryFlag: pick.countryFlag,
+                    michelinStars: pick.michelinStars,
+                    imageUrl: pick.imageUrl,
+                    imageFraming: pick.imageFraming,
+                    caption: 'Chosen by our editors',
+                    onTap: () => _openRestaurant(pick.restaurantId),
+                  )
+              else if (ranking.isNotEmpty)
+                _HottestPlacesRestaurantCard(
+                  restaurantId: ranking.first.restaurantId,
+                  name: ranking.first.name,
+                  city: ranking.first.city,
+                  countryFlag: ranking.first.countryFlag,
+                  michelinStars: ranking.first.michelinStars,
+                  imageUrl: ranking.first.imageUrl,
+                  imageFraming: ranking.first.imageFraming,
+                  caption: 'Highest rated by the community',
+                  rating: ranking.first.communityRating,
+                  onTap: () => _openRestaurant(ranking.first.restaurantId),
+                ),
+            ];
+            if (cards.isEmpty) {
               // Loading or genuinely empty — omit the whole section
               // rather than show a heading over nothing.
               return const SizedBox.shrink();
             }
-            final hottest = snap.data!.first;
             return Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 CommunitySectionTitle('Hottest Places'),
                 const SizedBox(height: CsSpacing.sm),
-                _HottestPlacesRestaurantCard(
-                  entry: hottest,
-                  onTap: () => _openRestaurant(hottest.restaurantId),
-                ),
+                for (var i = 0; i < cards.length; i++) ...[
+                  if (i > 0) const SizedBox(height: CsSpacing.sm),
+                  cards[i],
+                ],
                 const SizedBox(height: CsSpacing.section),
               ],
             );
@@ -467,19 +527,40 @@ class _SectionLoading extends StatelessWidget {
   );
 }
 
-/// Community's editorial hero — the community's highest-rated restaurant,
-/// via the same real `restaurant_rankings` view `CommunityRankingsTab`
-/// already reads. Deliberately not styled as a generic Material dashboard
-/// card: dark-canvas editorial treatment (VenueThumbnail, serif name,
-/// StarRow — gold there is correct, it's the Michelin-star signal —
-/// everything else ivory/secondaryOnDark, never gold on the rating
-/// numeral itself).
+/// Community's editorial hero: one of our own hottest places
+/// (20261102150000), or, while there are none, the community's
+/// highest-rated restaurant from `restaurant_rankings`. Deliberately not
+/// styled as a generic Material dashboard card: dark-canvas editorial
+/// treatment (VenueThumbnail, serif name, StarRow — gold there is correct,
+/// it's the Michelin-star signal — everything else ivory/secondaryOnDark,
+/// never gold on the rating numeral itself, and never gold for a pick:
+/// it is editorial judgement, not an award).
 class _HottestPlacesRestaurantCard extends StatelessWidget {
-  final CommunityRankingEntry entry;
+  final String restaurantId;
+  final String name;
+  final String city;
+  final String countryFlag;
+  final int michelinStars;
+  final String? imageUrl;
+  final PhotoFraming imageFraming;
+
+  /// Why this place is here, under its name.
+  final String caption;
+
+  /// The community rating, for the computed number one only.
+  final double? rating;
   final VoidCallback onTap;
 
   const _HottestPlacesRestaurantCard({
-    required this.entry,
+    required this.restaurantId,
+    required this.name,
+    required this.city,
+    required this.countryFlag,
+    required this.michelinStars,
+    required this.imageUrl,
+    required this.imageFraming,
+    required this.caption,
+    this.rating,
     required this.onTap,
   });
 
@@ -487,7 +568,7 @@ class _HottestPlacesRestaurantCard extends StatelessWidget {
   Widget build(BuildContext context) {
     trackImpression(
       AnalyticsEntityType.restaurant,
-      entry.restaurantId,
+      restaurantId,
       ImpressionSurface.community,
     );
     return _buildCard(context);
@@ -495,9 +576,10 @@ class _HottestPlacesRestaurantCard extends StatelessWidget {
 
   Widget _buildCard(BuildContext context) => Semantics(
     button: true,
-    label:
-        '${entry.name}, ${entry.city}. Highest rated by the community, '
-        '${entry.communityRating.toStringAsFixed(1)}.',
+    label: [
+      '$name, $city. $caption',
+      if (rating != null) rating!.toStringAsFixed(1),
+    ].join(', '),
     excludeSemantics: true,
     child: Material(
       color: Colors.transparent,
@@ -515,8 +597,8 @@ class _HottestPlacesRestaurantCard extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               VenueThumbnail(
-                imageUrl: entry.imageUrl,
-                framing: entry.imageFraming,
+                imageUrl: imageUrl,
+                framing: imageFraming,
                 size: 64,
               ),
               const SizedBox(width: CsSpacing.base),
@@ -533,7 +615,7 @@ class _HottestPlacesRestaurantCard extends StatelessWidget {
                     ),
                     const SizedBox(height: 4),
                     Text(
-                      entry.name,
+                      name,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                       style: CsTypography.placeTitle.copyWith(
@@ -543,13 +625,13 @@ class _HottestPlacesRestaurantCard extends StatelessWidget {
                     const SizedBox(height: 4),
                     Row(
                       children: [
-                        if (entry.michelinStars > 0) ...[
-                          StarRow(count: entry.michelinStars, size: 12),
+                        if (michelinStars > 0) ...[
+                          StarRow(count: michelinStars, size: 12),
                           const SizedBox(width: CsSpacing.xs),
                         ],
                         Flexible(
                           child: Text(
-                            '${entry.countryFlag} ${entry.city}',
+                            '$countryFlag $city',
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: CsTypography.metadata.copyWith(
@@ -561,7 +643,7 @@ class _HottestPlacesRestaurantCard extends StatelessWidget {
                     ),
                     const SizedBox(height: CsSpacing.xs),
                     Text(
-                      'Highest rated by the community',
+                      caption,
                       style: CsTypography.metadata.copyWith(
                         color: AppColors.secondaryOnDark,
                       ),
@@ -569,13 +651,15 @@ class _HottestPlacesRestaurantCard extends StatelessWidget {
                   ],
                 ),
               ),
-              const SizedBox(width: CsSpacing.sm),
-              Text(
-                entry.communityRating.toStringAsFixed(1),
-                style: CsTypography.largeMetric.copyWith(
-                  color: AppColors.ivory,
+              if (rating != null) ...[
+                const SizedBox(width: CsSpacing.sm),
+                Text(
+                  rating!.toStringAsFixed(1),
+                  style: CsTypography.largeMetric.copyWith(
+                    color: AppColors.ivory,
+                  ),
                 ),
-              ),
+              ],
             ],
           ),
         ),

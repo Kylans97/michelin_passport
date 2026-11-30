@@ -3,6 +3,7 @@ import '../../core/analytics/screen_usage.dart';
 import 'package:flutter/material.dart';
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import '../../data/repositories/editor_note_repository.dart';
 import '../../data/repositories/member_instagram_repository.dart';
 import '../../data/repositories/member_social_repository.dart';
 import '../friends/widgets/member_profile_extras.dart';
@@ -110,10 +111,15 @@ class _ProfileScreenState extends State<ProfileScreen> {
 
   Future<int?> _loadReviewCount() async {
     if (!await _reviewRepo.isAdmin()) return null;
+    // Hottest places waiting for an editor's note count too
+    // (20261102150000); loadTasks is empty on any failure.
+    final tasks = await EditorNoteRepository(
+      Supabase.instance.client,
+    ).loadTasks();
     try {
-      return (await _reviewRepo.loadQueue()).length;
+      return (await _reviewRepo.loadQueue()).length + tasks.length;
     } catch (_) {
-      return 0;
+      return tasks.length;
     }
   }
 

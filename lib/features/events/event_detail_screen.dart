@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../core/widgets/venue_utility_actions.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../core/analytics/analytics_event.dart';
@@ -22,7 +23,6 @@ import '../../data/repositories/vineyard_repository.dart';
 import '../../data/repositories/wishlist_repository.dart';
 import '../../models/event.dart';
 import '../../models/group.dart' show GroupShareKind, GroupShareTarget;
-import '../../core/widgets/subtle_text_action.dart';
 import '../groups/share_to_group_sheet.dart';
 import '../../models/event_attendance.dart';
 import '../../models/event_attendance_eligibility.dart';
@@ -971,20 +971,25 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
                   EventMetaSection(event: event),
 
                   // Groups (20261102130000): share the event with a
-                  // group of friends, on purpose.
-                  Align(
-                    alignment: Alignment.centerLeft,
-                    child: SubtleTextAction(
-                      label: 'Share to a group',
-                      onTap: () => showShareToGroupSheet(
-                        context,
-                        target: GroupShareTarget(
-                          kind: GroupShareKind.event,
-                          id: event.id,
-                          label: event.name,
+                  // group of friends, on purpose. The same quiet line the
+                  // venue pages carry under Directions, Website and Call
+                  // (chosen 2026-11-30), rather than a loose text link.
+                  const SizedBox(height: CsSpacing.md),
+                  VenueSecondaryActionsRow(
+                    actions: [
+                      VenueSecondaryAction(
+                        icon: Icons.ios_share_rounded,
+                        label: 'Share to a group',
+                        onTap: () => showShareToGroupSheet(
+                          context,
+                          target: GroupShareTarget(
+                            kind: GroupShareKind.event,
+                            id: event.id,
+                            label: event.name,
+                          ),
                         ),
                       ),
-                    ),
+                    ],
                   ),
 
                   // Events V2 Time Precision Phase B — Event Detail

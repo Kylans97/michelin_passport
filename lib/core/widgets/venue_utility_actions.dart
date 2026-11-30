@@ -33,17 +33,24 @@ class VenueUtilityActions extends StatelessWidget {
   final VoidCallback? onOpenInstagram;
   final VoidCallback? onCall;
 
+  /// The member's own actions on this venue (Add to a list, Share to a
+  /// group): one quiet line under the practical row, chosen by the
+  /// product owner on 2026-11-30 over a single icon row and a "More"
+  /// sheet. Empty shows none.
+  final List<VenueSecondaryAction> secondary;
+
   const VenueUtilityActions({
     super.key,
     required this.onOpenMaps,
     this.onOpenWebsite,
     this.onOpenInstagram,
     this.onCall,
+    this.secondary = const [],
   });
 
   @override
   Widget build(BuildContext context) {
-    return Row(
+    final primary = Row(
       children: [
         Expanded(
           child: _UtilityAction(
@@ -78,7 +85,109 @@ class VenueUtilityActions extends StatelessWidget {
           ),
       ],
     );
+    if (secondary.isEmpty) {
+      return primary;
+    }
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        primary,
+        const SizedBox(height: CsSpacing.sm),
+        VenueSecondaryActionsRow(actions: secondary),
+      ],
+    );
   }
+}
+
+/// One of the member's own actions on a venue or event.
+class VenueSecondaryAction {
+  final IconData icon;
+
+  final String label;
+  final VoidCallback onTap;
+
+  const VenueSecondaryAction({
+    required this.icon,
+    required this.label,
+    required this.onTap,
+  });
+}
+
+/// The member's own actions as one quiet line: equal halves, icon and
+/// label in the page's green, under a hairline so the line reads as one
+/// set with the row above rather than loose links. The section divider
+/// that follows closes it.
+class VenueSecondaryActionsRow extends StatelessWidget {
+  final List<VenueSecondaryAction> actions;
+  const VenueSecondaryActionsRow({super.key, required this.actions});
+
+  @override
+  Widget build(BuildContext context) {
+    final rule = Divider(
+      color: AppColors.taupe.withValues(alpha: 0.25),
+      thickness: 0.5,
+      height: 0.5,
+    );
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        rule,
+        IntrinsicHeight(
+          child: Row(
+            children: [
+              for (var i = 0; i < actions.length; i++) ...[
+                if (i > 0)
+                  VerticalDivider(
+                    width: 0.5,
+                    thickness: 0.5,
+                    indent: 10,
+                    endIndent: 10,
+                    color: AppColors.taupe.withValues(alpha: 0.25),
+                  ),
+                Expanded(child: _QuietAction(action: actions[i])),
+              ],
+            ],
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+class _QuietAction extends StatelessWidget {
+  final VenueSecondaryAction action;
+  const _QuietAction({required this.action});
+
+  @override
+  Widget build(BuildContext context) => Material(
+    color: Colors.transparent,
+    child: InkWell(
+      onTap: action.onTap,
+      splashColor: AppColors.forestGreen.withValues(alpha: 0.08),
+      highlightColor: AppColors.forestGreen.withValues(alpha: 0.08),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(vertical: CsSpacing.md),
+        child: Row(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            Icon(action.icon, size: 17, color: AppColors.forestGreen),
+            const SizedBox(width: CsSpacing.sm),
+            Flexible(
+              child: Text(
+                action.label,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: CsTypography.smallLabel.copyWith(
+                  color: AppColors.forestGreen,
+                  fontWeight: FontWeight.w600,
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
+    ),
+  );
 }
 
 class _UtilityAction extends StatelessWidget {
@@ -140,10 +249,8 @@ class InstagramGlyph extends StatelessWidget {
   const InstagramGlyph({super.key, required this.color, this.size = 20});
 
   @override
-  Widget build(BuildContext context) => CustomPaint(
-    size: Size.square(size),
-    painter: _InstagramPainter(color),
-  );
+  Widget build(BuildContext context) =>
+      CustomPaint(size: Size.square(size), painter: _InstagramPainter(color));
 }
 
 class _InstagramPainter extends CustomPainter {
@@ -165,7 +272,11 @@ class _InstagramPainter extends CustomPainter {
       stroke,
     );
     canvas.drawCircle(Offset(10 * s, 10 * s), 3.6 * s, stroke);
-    canvas.drawCircle(Offset(14.4 * s, 5.6 * s), 1.1 * s, Paint()..color = color);
+    canvas.drawCircle(
+      Offset(14.4 * s, 5.6 * s),
+      1.1 * s,
+      Paint()..color = color,
+    );
   }
 
   @override

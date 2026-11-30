@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
+import '../editor_notes/venue_editor_note.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../core/analytics/photo_views.dart';
@@ -771,15 +772,12 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
                           )
                         : null,
                     onCall: telUri == null ? null : () => _openCall(telUri),
-                  ),
-
-                  // Member lists (20261102100000) and groups
-                  // (20261102130000). In a manager's preview they stay
-                  // visible but do nothing, like the heart.
-                  Wrap(
-                    spacing: CsSpacing.lg,
-                    children: [
-                      SubtleTextAction(
+                    // Member lists (20261102100000) and groups
+                    // (20261102130000). In a manager's preview they stay
+                    // visible but do nothing, like the heart.
+                    secondary: [
+                      VenueSecondaryAction(
+                        icon: Icons.playlist_add_rounded,
                         label: 'Add to a list',
                         onTap: widget.isPreview
                             ? () {}
@@ -790,7 +788,8 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
                                 venueName: widget.hotel.name,
                               ),
                       ),
-                      SubtleTextAction(
+                      VenueSecondaryAction(
+                        icon: Icons.ios_share_rounded,
                         label: 'Share to a group',
                         onTap: widget.isPreview
                             ? () {}
@@ -849,6 +848,15 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
                       ],
                     ),
                   ],
+
+                  // Our own editorial voice (20261102150000), above the
+                  // venue's own About and never mixed with it.
+                  VenueEditorNote(
+                    venueType: 'hotel',
+                    venueId: widget.hotel.id,
+                    venueName: widget.hotel.name,
+                    allowEdit: !widget.isPreview,
+                  ),
 
                   if (aboutText != null) ...[
                     const SectionDivider(),

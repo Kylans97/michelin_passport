@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'package:flutter/material.dart';
+import '../editor_notes/venue_editor_note.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../core/analytics/analytics_event.dart';
@@ -649,6 +650,16 @@ class _PrivateChefDetailScreenState extends State<PrivateChefDetailScreen> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
+        // Our own editorial voice (20261102150000), above ABOUT and never
+        // mixed with it or the biography.
+        VenueEditorNote(
+          venueType: 'private_chef',
+          venueId: chef.id,
+          venueName: chef.displayName,
+          allowEdit: !widget.isPreview,
+          leadingDivider: false,
+          trailingDivider: sections.isNotEmpty,
+        ),
         for (var i = 0; i < sections.length; i++) ...[
           if (i > 0) const SectionDivider(),
           sections[i],
