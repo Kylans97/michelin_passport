@@ -105,3 +105,27 @@ Michelin_Database changelog and `qa_issues.csv`; none was changed.
   goldeneranker.info; many catalogue URLs are hotel home pages or redirect
   (listed in the notes). Mod by Sven Nöthel's home page carries injected
   casino spam, so the site looks compromised.
+
+## Findings followed up (2026-11-30, QA-595 to QA-602)
+
+Product owner: "Yes, follow them up". Each finding was checked against
+production, the venue's site and its MICHELIN page; addresses against
+OpenStreetMap.
+
+- **To correct, in `prepared_catalogue_fixes.sql` (PREPARED, NOT
+  APPLIED):** hotel links for Das Grace (Das James) and the dune (The
+  Florentin), both hotels already in `hotels` (QA-595); `property_name`
+  for bi:braud (Hotel Maison Meissner) and DiVa (Hotel Gran BelVeder),
+  hotels not in `hotels` (QA-596); Dobler's postcode 68165 (QA-597);
+  seven website URLs, four of them dead (QA-598). Every statement is
+  guarded by the value stored that day; each guard was checked read only
+  to match exactly one row.
+- **For the product owner (QA-599):** Im Schiffchen (MICHELIN: "Restaurant
+  closed."), Mountain Hub Gourmet (MICHELIN page gone, site: temporarily
+  closed) and Berlins Krone (MICHELIN page gone, renamed WEIT. im
+  Kronelamm). Status and names stay as they are until decided.
+- **To recheck later (QA-600):** pars, Laudensacks, Schwarz Gourmet, Ente
+  (moving back to Wiesbaden), Esszimmer, Le Moissonnier, OX, elements, Nose
+  & Belly, Nagaya.
+- **Not changed (QA-601, QA-602):** the address and name differences all
+  match MICHELIN (Admiral's house number open); chef changes have no field.
