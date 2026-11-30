@@ -319,6 +319,14 @@ function showTip(node, value, line) {
 const hideTip = () => { tip.hidden = true; };
 window.addEventListener("scroll", hideTip, { passive: true });
 
+/**
+ * Charts are drawn at the width they will show at, so their text stays
+ * at its real size instead of shrinking with a scaled picture.
+ */
+function chartWidth(target) {
+  return Math.max(Math.round(target.clientWidth || target.parentElement?.clientWidth || 560), 280);
+}
+
 /** Gridlines and their numbers; returns the y scale. */
 function axes(node, W, H, padL, padB, padT, max) {
   const marks = ticks(max);
@@ -326,7 +334,7 @@ function axes(node, W, H, padL, padB, padT, max) {
   const y = (v) => padT + (H - padB - padT) * (1 - v / top);
   for (const t of marks) {
     node.append(svg("line", { x1: padL, x2: W, y1: y(t), y2: y(t), class: t ? "gridline" : "baseline" }));
-    const text = svg("text", { x: padL - 8, y: y(t) + 3.5, "text-anchor": "end", class: "axis" });
+    const text = svg("text", { x: padL - 10, y: y(t) + 4.5, "text-anchor": "end", class: "axis" });
     text.textContent = num(t);
     node.append(text);
   }
@@ -338,14 +346,14 @@ function axes(node, W, H, padL, padB, padT, max) {
  * is a group under 5, drawn as a hairline. With partial, the last column
  * is the period still running, drawn lighter and named as such.
  */
-function renderColumns(target, rows, key, label, { W = 560, partial = null, emptyText = "Nothing to show yet." } = {}) {
+function renderColumns(target, rows, key, label, { partial = null, emptyText = "Nothing to show yet." } = {}) {
   if (!rows.some((r) => r[key] !== 0)) return empty(target, emptyText);
-  const H = 210, padL = 40, padB = 24, padT = 10;
+  const W = chartWidth(target), H = 240, padL = 52, padB = 30, padT = 12;
   const values = rows.map((r) => r[key]);
   const node = svg("svg", { viewBox: `0 0 ${W} ${H}`, role: "img" });
   const y = axes(node, W, H, padL, padB, padT, Math.max(...values.map((v) => v ?? 0)));
   const step = (W - padL) / values.length;
-  const show = labelEvery(values.length);
+  const show = labelEvery(values.length, Math.max(3, Math.floor(W / 90)));
   values.forEach((v, i) => {
     const x = padL + i * step + step * 0.2;
     const w = step * 0.6;
@@ -387,9 +395,9 @@ function swatch(color) {
 }
 
 /** A line over a soft area, for a running total; hover shows each point. */
-function renderLine(target, rows, key, label, { W = 560 } = {}) {
+function renderLine(target, rows, key, label) {
   if (!rows.length) return empty(target, "Nothing to show yet.");
-  const H = 210, padL = 40, padB = 24, padT = 10;
+  const W = chartWidth(target), H = 240, padL = 52, padB = 30, padT = 12;
   const values = rows.map((r) => r[key] ?? 0);
   const node = svg("svg", { viewBox: `0 0 ${W} ${H}`, role: "img" });
   const y = axes(node, W, H, padL, padB, padT, Math.max(...values));
@@ -400,7 +408,7 @@ function renderLine(target, rows, key, label, { W = 560 } = {}) {
     svg("path", { d, fill: "none", stroke: "var(--green-mid)", "stroke-width": 2, "stroke-linejoin": "round" }),
     svg("circle", { cx: x(values.length - 1), cy: y(values[values.length - 1]), r: 3.5, fill: "var(--green)" }),
   );
-  const show = labelEvery(values.length);
+  const show = labelEvery(values.length, Math.max(3, Math.floor(W / 90)));
   rows.forEach((r, i) => {
     if (!show(i)) return;
     const text = svg("text", { x: x(i), y: H - 6, "text-anchor": "middle", class: "axis" });
@@ -852,7 +860,7 @@ function renderWebsite(res) {
     return;
   }
   if (w.daily.some((d) => d.visits > 0)) {
-    renderColumns($("web-daily"), w.daily, "visits", dayLabel, { W: 1120, partial: "Today so far" });
+    renderColumns($("web-daily"), w.daily, "visits", dayLabel, { partial: "Today so far" });
   } else {
     empty($("web-daily"), "No visits in this period.");
   }
