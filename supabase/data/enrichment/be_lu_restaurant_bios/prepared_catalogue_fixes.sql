@@ -1,7 +1,10 @@
 -- Catalogue corrections found while writing the BE and LU bios
 -- (QA-590 to QA-592). Written 2026-11-30.
 --
--- PREPARED, NOT APPLIED. Needs the product owner's go.
+-- Applied to production 2026-11-30 (product owner: "Yes, apply them"),
+-- one transaction. The CLI printed an empty result and did not return;
+-- it was not rerun. Production was queried instead: all five rows carry
+-- the new values and one updated_at.
 --
 -- Each update is guarded by the value stored on 2026-11-30 and resolves on
 -- restaurant_code AND country_code, never on name. The transaction stops

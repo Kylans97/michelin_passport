@@ -120,8 +120,8 @@ Each finding was checked against production, the venue's site, its
 MICHELIN page and, for addresses, the official register (Flemish
 Adressenregister, geoportail.lu).
 
-- **To correct, in `prepared_catalogue_fixes.sql` (PREPARED, NOT
-  APPLIED):** 't Fornuis to Leeuwenstraat 1 with the register's pin
+- **To correct, in `prepared_catalogue_fixes.sql` (applied
+  2026-11-30, product owner: "Yes, apply them"; read back):** 't Fornuis to Leeuwenstraat 1 with the register's pin
   (QA-590; MICHELIN confirms the move, and the linked site carries the
   stored phone, so it is this restaurant after all; its bio stays blank
   because the site has no text); ¡Toma! to 70bis (QA-591); the website of

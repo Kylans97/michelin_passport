@@ -6,6 +6,29 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-11-30 — BE and LU: 't Fornuis moved, ¡Toma! 70bis, three websites (QA-590–QA-594)
+
+| | |
+|---|---|
+| Applied | 2026-11-30, to production, at the product owner's request ("Pak de catalogusbevindingen ook op", then "Yes, apply them"). One transaction, every update guarded by the value stored that day and required to touch exactly one row |
+| Migration | None. Data SQL only |
+| Data file | `supabase/data/enrichment/be_lu_restaurant_bios/prepared_catalogue_fixes.sql`. Findings and what was checked: that folder's `README.md` |
+
+**Why.** Writing the BE and LU bios meant reading every restaurant's own site, which turned up differences with the catalogue. Each was checked against production, the venue's site, its MICHELIN page and, for addresses, the official register.
+
+**Changed.**
+- 't Fornuis (`rest_0802`, QA-590): Reyndersstraat 24 to Leeuwenstraat 1, 2000 Antwerpen. MICHELIN: "Johan Segers has moved 't Fornuis across the street"; the linked site gives Leeuwenstraat 1 and the stored phone. Pin moved 18 m to the Flemish Adressenregister point (object 336108). First logged in QA-214, which stays open for La Paix. The Google Place ID was not checked.
+- ¡Toma! (`rest_0874`, QA-591): Boulevard de la Sauvenière 70 to 70bis, as the venue and MICHELIN write it. Pin unchanged.
+- Websites (QA-592): Tinèlle to `https://tinelle.be/home/` (the root is a catering page), Fields by René Mathieu to `https://www.airfield.lu/fields-restaurant/` and Fani to `https://fani.lu/` (both where the old URLs redirect).
+
+**Checked after the apply.** All five rows carry the new values with one `updated_at`. The CLI printed an empty result and then did not return; it was not rerun, and production was queried instead.
+
+**Not changed.** Innesto (site 13-15) and Grünewald Chef's Table (site gives the hotel's route d'Echternach entrance, 25 m away) match MICHELIN and the register. Ma langue sourit: address as MICHELIN and geoportail (Oetrange), city row Moutfort as the venue writes it (QA-593, open, the product owner's call). Chef changes, EST after Arenberg, Alter after Altermezzo, Hertog Jan at Botanic (already linked to `hotel_18`) and Carcasse's Knokke-Heist restaurant (no MICHELIN page) needed nothing (QA-594, closed).
+
+**Still open.** QA-593; QA-212 and QA-214 as before.
+
+---
+
 # 2026-11-29 — Benelux address check: 70 Dutch addresses corrected (QA-565–QA-572)
 
 | | |
