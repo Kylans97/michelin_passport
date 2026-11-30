@@ -8,7 +8,7 @@ Benelux?" Same method and rules as the restaurant bios
 (`hotel_detail_screen.dart`), so no app change is needed. A hotel's own
 approved text replaces ours.
 
-**Status: PREPARED 2026-11-30, NOT APPLIED.** Needs the product owner's go.
+**Status: applied to production 2026-11-30** (product owner: "Yes, load them"), one transaction with its checks passing. Read back: 666 starting values in the table (631 before); NL 17 of 18, BE 16 of 18 and LU 2 of 2 open hotels show theirs through `venue_about_current` with `source = 'starting_value'`.
 
 ## Files
 
