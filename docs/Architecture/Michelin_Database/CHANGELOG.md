@@ -37,6 +37,32 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-11-30 — Mantelier Selection: Google Place IDs for 24 restaurants (QA-589)
+
+| | |
+|---|---|
+| Applied | 2026-11-30, to production, at the product owner's request ("Alle 24 toepassen"). One transaction: 23 confirmed IDs, then Restobar Massalia on the product owner's word |
+| Migration | None. Data SQL only |
+| Data file | `supabase/data/enrichment/editorial_selection/prepared_place_ids_20261130.sql`. Evidence: `place_ids_20261130.csv` in the same folder |
+
+**Why.** About 60 Selection restaurants were added on 29 and 30 November, many without a Place ID because no Google lookup was possible at insert time.
+
+**Scope.** Every restaurant with a current `editorial_selections` row (`removed_on` NULL) and `google_place_id` NULL, read from production: 24 rows, `rest_4218` to `rest_4265` in BE, ES, FR, NL, NO and PT.
+
+**Method.** No Places API key. Google Maps searched for name and address around the stored point; the record's feature id converted to a Place ID and opened back through its `place_id` URL, which returned the same record for all 24. Each pin is 0 to 23 m from the stored coordinates, and name and type agree. For La Bulla, Karak, Bar Bordell and Ofício the venue's own Maps link points to the same record. La Bulla's 0 m is circular (its stored point is this pin); the venue's link is the proof.
+
+**Held back, then approved.** Restobar Massalia (`rest_4233`): the Google record is the venue (name, website, pin 13 m from the BAG point for Beukenplein 21) but its address text says number 17, 1092 BA. It was held back in the 2026-11-29 batch for that reason; the product owner approved it here.
+
+**Near-misses.** Wils Bakery Café's own site links the Restaurant Wils pin at number 26 (`rest_0118`); its own Google record at number 24 is a separate one, found by search, not from that link. Fyr: Google's postcode is 1018 NX, the stored one 1018 NW; not changed.
+
+**Before the write.** Step 0 against production: none of the 24 IDs held by another restaurant; all 24 rows NULL and in the Selection. Step 1 checked with `explain`.
+
+**Checked after the apply.** All 24 hold the expected ID; no Selection restaurant is left without one.
+
+**Still open.** QA-589 (Massalia's house number on Google, Fyr's postcode).
+
+---
+
 # 2026-11-30 — Mantelier Selection: Album, Bar Bordell, Veranda (Antwerp), Blossem (Breda), Pikaar (Riethoven), Roze Gastro (Oslo) (QA-588)
 
 | | |

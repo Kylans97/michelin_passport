@@ -87,3 +87,7 @@ Tacite's Instagram (`tacite.amsterdam`) was supplied by the product owner on
 
 `candidates_20261130.csv` and `prepared_insert_20261130.sql`, as `rest_4260` to `rest_4265`, with a new city row Riethoven. **Applied 2026-11-30.** QA-588. Step 0 read against production (only Kommilfoo, a different venue, within 150 m) and step 1 checked with `explain`. Left out: Misera (already `rest_0799`) and Le Pristine (closes after 19 December 2026; the product owner's choice). Bar Bordell is a wine bar, added on the product owner's word. Roze Gastro confirmed by the product owner; pin between Thereses gate 20A and 20B. Album and Pikaar carry MICHELIN cuisines, no award. No Place IDs yet.
 
+
+## 2026-11-30: Place IDs for every Selection restaurant without one
+
+`place_ids_20261130.csv` and `prepared_place_ids_20261130.sql`: 24 restaurants (`rest_4218` to `rest_4265`). **Applied 2026-11-30** on the product owner's word, all 24 including Restobar Massalia (Google writes 17, the venue 21; same record, 13 m). QA-589. Google Maps records 0 to 23 m from the stored point, converted from the feature id and opened back via the place_id URL. Step 0 read against production (no ID already used) and step 1 checked with `explain`. After this, no Selection restaurant lacks a Place ID.

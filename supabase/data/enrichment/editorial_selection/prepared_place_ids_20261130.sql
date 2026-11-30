@@ -5,7 +5,8 @@
 --
 -- Scope, read from production on 2026-11-30: restaurants with a current
 -- editorial_selections row (removed_on is null) and google_place_id null.
--- 24 rows. 23 confirmed (step 1); Restobar Massalia held back (step 2).
+-- 24 rows. 23 confirmed (step 1); Restobar Massalia in step 2, approved
+-- by the product owner despite Google's house number.
 --
 -- Method: Google Maps searched for name + address around the stored
 -- point; the record's feature id converted to a Place ID and opened back
@@ -16,7 +17,8 @@
 -- Each update is keyed on restaurant_code AND country_code and guarded by
 -- google_place_id is null, so it cannot overwrite a value set meanwhile.
 --
--- NOT APPLIED. Run step 0 and read its output first.
+-- APPLIED 2026-11-30, steps 1 and 2, on the product owner's word ("Alle 24
+-- toepassen"). Step 0 read against production first. QA-589.
 
 -- ============================================================
 -- 0. Checks: read before running step 1
@@ -124,14 +126,14 @@ where r.restaurant_code = v.code
   and r.google_place_id is null;
 
 -- ============================================================
--- 2. Restobar Massalia: ONLY on the product owner's word
+-- 2. Restobar Massalia: approved by the product owner on 2026-11-30
 -- ============================================================
 -- The Google record 'Massalia Restobar' (website restobarmassalia.nl) sits
 -- 13 m from the BAG point for Beukenplein 21, but its address text says
 -- Beukenplein 17, 1092 BA; the venue, MICHELIN and BAG say 21, 1092 BB.
 -- Held back in the 2026-11-29 batch for that reason. Expect UPDATE 1.
 --
--- update public.restaurants
--- set google_place_id = 'ChIJl2knMgAJxkcRLbKvpEZt-VM'
--- where restaurant_code = 'rest_4233' and country_code = 'NL'
---   and google_place_id is null;
+update public.restaurants
+set google_place_id = 'ChIJl2knMgAJxkcRLbKvpEZt-VM'
+where restaurant_code = 'rest_4233' and country_code = 'NL'
+  and google_place_id is null;
