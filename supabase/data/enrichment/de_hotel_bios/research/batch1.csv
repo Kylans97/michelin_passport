@@ -1,0 +1,35 @@
+hotel_code,country_code,name,city,address,website_url,linked_restaurants
+hotel_100,DE,Sofitel Frankfurt Opera,Frankfurt am Main,"Hochstraße 44, 60313 Frankfurt am Main",https://www.sofitel-frankfurt.com/,NULL
+hotel_101,DE,Vitalhotel Alter Meierhof,Glücksburg,"Uferstraße 1, 24960 Glücksburg",https://www.alter-meierhof.de/,Meierei Dirk Luther
+hotel_102,DE,Seezeitlodge Hotel & Spa,Gonnesweiler,"Am Bostalsee 1, 66625 Nohfelden",https://www.seezeitlodge-bostalsee.de/,NULL
+hotel_103,DE,Das Achental Resort,Grassau,"Mietenkamer Straße 65, 83224 Grassau",https://www.das-achental.com/,ES:SENZ
+hotel_104,DE,Hotel Louis C. Jacob,Hamburg,"Elbchaussee 401-403, 22609 Hamburg",https://hotel-jacob.de/,NULL
+hotel_105,DE,Luisenhöhe - Gesundheitsresort Schwarzwald,Horben,"Luisenhöhestraße 14, 79289 Horben",https://www.luisenhoehe-hotel.de/,NULL
+hotel_106,DE,Das Kranzbach Hotel & Wellness Retreat,Kranzbach,"In Kranzbach 1, 82493 Krün",https://www.daskranzbach.de/,NULL
+hotel_107,DE,Mandarin Oriental Munich,Munich,"Neuturmstraße 1, 80331 München",https://www.mandarinoriental.com/en/munich/altstadt,NULL
+hotel_108,DE,Rocco Forte Charles Hotel,Munich,"Sophienstraße 28, 80333 München",https://www.roccofortehotels.com/hotels-and-resorts/the-charles-hotel/,NULL
+hotel_109,DE,Rosewood Munich,Munich,"Kardinal-Faulhaber-Straße 1, 80333 München",https://www.rosewoodhotels.com/en/munich,NULL
+hotel_110,DE,Sonnenalp Resort,Ofterschwang,"Sonnenalp 1, 87527 Ofterschwang",https://www.sonnenalp.de/,NULL
+hotel_111,DE,Hotel Gut Steinbach,Reit im Winkl,"Steinbachweg 10, 83242 Reit im Winkl",https://www.gutsteinbach.de/,NULL
+hotel_112,DE,Wellness & Sport Hotel Jagdhof,Röhrnbach,"Putzgartenstraße 2, 94133 Röhrnbach",https://www.jagdhof-roehrnbach.de/,NULL
+hotel_113,DE,Parkhotel Egerner Höfe,Rottach-Egern,"Aribostraße 19-26, 83700 Rottach-Egern",https://www.egerner-hoefe.de/,Gourmetrestaurant Dichter
+hotel_114,DE,Esplanade Saarbrücken,Saarbrücken,"Nauwieserstraße 5, 66111 Saarbrücken",https://www.esplanade-sb.de/,Esplanade
+hotel_115,DE,La Maison,Saarlouis,"Prälat-Subtil-Ring 22, 66740 Saarlouis",https://lamaison-hotel.de/,LOUIS restaurant
+hotel_116,DE,Seesteg Norderney,Norderney,"Damenpfad 36A, 26548 Norderney",https://seesteg-norderney.de/,NULL
+hotel_117,DE,Landhaus Stricker,Sylt,"Boy-Nielsen-Straße 10, 25980 Sylt",https://www.landhaus-stricker.com/de/,BODENDORF'S
+hotel_118,DE,Söl’ring Hof,Sylt,"Am Sandwall 1, 25980 Sylt",https://www.soelring-hof.de/,Söl'ring Hof
+hotel_158,DE,Cortiina Hotel,Munich,"Ledererstraße 8, 80331 München",https://cortiina.com/,NULL
+hotel_159,DE,Hotel Vier Jahreszeiten Kempinski,Munich,"Maximilianstraße 17, 80539 München",https://www.kempinski.com/de/hotel-vier-jahreszeiten,NULL
+hotel_160,DE,Hotel Adlon Kempinski,Berlin,"Unter den Linden 77, 10117 Berlin",https://www.kempinski.com/en/hotel-adlon,Lorenz Adlon Esszimmer
+hotel_161,DE,Bayerischer Hof Munich,Munich,"Promenadeplatz 2-6, 80333 München",https://www.bayerischerhof.de/,Atelier
+hotel_162,DE,Excelsior Hotel Ernst,Cologne,"Trankgasse 1-5, 50667 Köln",https://www.excelsiorhotelernst.com/,taku
+hotel_163,DE,The Mandala Hotel,Berlin,"Potsdamer Straße 3, 10785 Berlin",https://www.themandala.de/,FACIL
+hotel_164,DE,Wilmina Hotel,Berlin,"Kantstraße 79, 10627 Berlin",https://wilmina.com/,NULL
+hotel_165,DE,Château Royal Berlin,Berlin,"Neustädtische Kirchstraße 3, 10117 Berlin",https://www.chateauroyalberlin.com/en,NULL
+hotel_166,DE,Das Stue,Berlin,"Drakestraße 1, 10787 Berlin",https://www.das-stue.com/,NULL
+hotel_167,DE,Hotel Orania.Berlin,Berlin,"Oranienstraße 40, 10999 Berlin",https://orania.berlin/,NULL
+hotel_168,DE,Schloss Eberstein,Gernsbach,"Schloss Eberstein 1, 76593 Gernsbach",https://www.hotel-schloss-eberstein.de/,Werners Restaurant
+hotel_169,DE,AMERON Neuschwanstein Alpsee Resort & Spa,Schwangau,"Alpseestraße 21, 87645 Schwangau",https://www.ameroncollection.com/de/neuschwanstein-alpsee-resort-spa,NULL
+hotel_170,DE,Burg Schwarzenstein,Geisenheim,"Rosengasse 32, 65366 Geisenheim",https://www.burg-schwarzenstein.de/,NULL
+hotel_171,DE,Kloster Hornbach,Hornbach,"Im Klosterbezirk 1, 66500 Hornbach",https://www.kloster-hornbach.de/,NULL
+hotel_172,DE,Gasthof Zufriedenheit,Naumburg,"Steinweg 26, 06618 Naumburg (Saale)",https://gasthof-zufriedenheit.de/,NULL

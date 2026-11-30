@@ -1,0 +1,35 @@
+hotel_code,country_code,name,city,address,website_url,linked_restaurants
+hotel_173,DE,Villa Sonnenhof Boutique Hotel,Bad Reichenhall,"Sonnenstraße 11, 83457 Bayerisch Gmain",https://www.villasonnenhof.de/,NULL
+hotel_174,DE,Hotel Landhaus Wachtelhof,Rotenburg an der Wümme,"Gerberstraße 6, 27356 Rotenburg (Wümme)",https://wachtelhof.de/,NULL
+hotel_175,DE,Althoff Grandhotel Schloss Bensberg,Bensberg,"Kadettenstraße, 51429 Bergisch Gladbach",https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg,Vendôme
+hotel_176,DE,Grand Hotel Heiligendamm,Bad Doberan,"Prof.-Dr.-Vogel-Straße 6, 18209 Bad Doberan",https://www.grandhotel-heiligendamm.de/,Friedrich Franz
+hotel_177,DE,Landhaus Flottbek Boutique Hotel,Hamburg,"Baron-Voght-Straße 179, 22607 Hamburg",https://www.landhaus-flottbek.de/de,NULL
+hotel_178,DE,Villa Mittermeier,Rothenburg ob der Tauber,"Vorm Würzburger Tor 7, 91541 Rothenburg ob der Tauber",https://www.villamittermeier.de/,Mittermeier
+hotel_179,DE,RIVA - Das Hotel am Bodensee,Konstanz,"Seestraße 25, 78464 Konstanz",https://www.hotel-riva.de/,Ophelia
+hotel_180,DE,Hotel München Palace,Munich,"Trogerstraße 21, 81675 München",https://www.hotel-muenchen-palace.de/,NULL
+hotel_181,DE,HOTEL ZOO BERLIN,Berlin,"Kurfürstendamm 25, 10719 Berlin",https://www.hotelzoo.de/,NULL
+hotel_182,DE,Der Birkenhof Spa & Genuss Resort,Neunburg vorm Wald,"Hofenstetten 55, 92431 Neunburg vorm Wald",https://www.der-birkenhof.de/,Obendorfers Eisvogel
+hotel_183,DE,Schlosshotel Münchhausen,Aerzen,"Schwöbber 9, 31855 Aerzen",https://www.schlosshotel-muenchhausen.com/,NULL
+hotel_184,DE,Alpenloge Hotel,Scheidegg,"Kirchenanger 6, 88175 Scheidegg",https://alpenloge.com/,NULL
+hotel_185,DE,Hardenberg Burghotel,Nörten-Hardenberg,"Hinterhaus 11A, 37176 Nörten-Hardenberg",https://www.hardenberg-burghotel.de/de/,NULL
+hotel_197,DE,Hotel Oswald Gourmet & Spa,Kaikenried,"Am Platzl 2, 94244 Teisnach-Kaikenried",https://www.hotel-oswald.de/,Oswald's Gourmetstube
+hotel_198,DE,Hanusel Hof,Hellengerst,"Helingerstraße 5, 87480 Weitnau-Hellengerst",https://www.hanusel-hof.de/,NULL
+hotel_199,DE,Hotel BEI SCHUMANN,Kirschau,"Bautzener Straße 74, 02681 Schirgiswalde-Kirschau",https://www.bei-schumann.de/,NULL
+hotel_200,DE,Hüttenhof - Wellnesshotel & Luxus-Bergchalets,Grainet,"Hobelsberg 23, 94143 Grainet",https://www.huettenhof.de/,NULL
+hotel_201,DE,Chiemgauhof Lakeside Retreat,Übersee,"Julius-Exter-Promenade 21, 83236 Übersee",https://www.chiemgauhof.com/,NULL
+hotel_202,DE,Steigenberger Icon Europäischer Hof Baden Baden,Baden-Baden,"Kaiserallee 2, 76530 Baden-Baden",https://hrewards.com/en/steigenberger-icon-europaeischer-hof-baden-baden,NULL
+hotel_203,DE,HUBERTUS Mountain Refugio Allgäu,Oberallgäu,"Dorf 5, 87538 Balderschwang",https://www.hotel-hubertus.de/,NULL
+hotel_204,DE,Schlosshotel Burg Schlitz,Hohen Demzin,"Burg Schlitz 2, 17166 Hohen Demzin",https://www.burg-schlitz.de/,NULL
+hotel_205,DE,1884 Norderney,Norderney,"Am Weststrand 3-4, 26548 Norderney",https://1884-norderney.de/,NULL
+hotel_206,DE,Hof Galerie,Sylt,"Serkwai 1, 25980 Sylt",https://www.hotelhofgalerie.de/,NULL
+hotel_207,DE,Hotel Deimann,Schmallenberg,"Alte Handelsstraße 5, 57392 Schmallenberg",https://www.deimann.de/,NULL
+hotel_208,DE,Hotel Romantischer Winkel - RoLigio® & Wellness Resort,Bad Sachsa,"Bismarckstraße 23, 37441 Bad Sachsa",https://www.romantischer-winkel.de/,NULL
+hotel_209,DE,Hotel Maximilian's,Augsburg,"Maximilianstraße 40, 86150 Augsburg",https://www.hotelmaximilians.com/,NULL
+hotel_210,DE,Parkhotel Adler,Hinterzarten,"Adlerplatz 3, 79856 Hinterzarten",https://www.parkhoteladler.de/,NULL
+hotel_211,DE,Strandhotel Fischland,Dierhagen,"Ernst-Moritz-Arndt-Straße 6, 18347 Dierhagen",https://www.strandhotel-fischland.de/,NULL
+hotel_212,DE,niXe Boutiquehotel & Spa,Binz,"Strandpromenade 10, 18609 Binz",https://www.nixe-hotel.de/,NULL
+hotel_213,DE,The Wellem,Düsseldorf,"Mühlenstraße 34, 40213 Düsseldorf",https://thewellem.com/,NULL
+hotel_214,DE,Das James,Flensburg,"Fördepromenade 30, 24944 Flensburg",https://www.dasjames.com/,Das Grace
+hotel_215,DE,Strandhaus Spreewald,Lübben,"Ernst-von-Houwald-Damm 16, 15907 Lübben (Spreewald)",https://www.strandhaus-spreewald.de/,NULL
+hotel_216,DE,Maison Messmer,Baden-Baden,"Werderstraße 1, 76530 Baden-Baden",https://maison-messmer-baden-baden.hommage-hotels.com/,NULL
+hotel_217,DE,Do & Co Hotel Munich,Munich,"Filserbräugasse 1, 80331 München",https://www.docohotel.com/munich/en/,NULL

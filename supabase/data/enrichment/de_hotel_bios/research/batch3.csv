@@ -1,0 +1,35 @@
+hotel_code,country_code,name,city,address,website_url,linked_restaurants
+hotel_218,DE,Mauritzhof Hotel Münster,Münster,"Eisenbahnstraße 17, 48143 Münster",https://www.mauritzhof.de/,NULL
+hotel_219,DE,Boutique-Hotel Friesinger,Kressbronn am Bodensee,"Bahnhofstraße 5, 88079 Kressbronn am Bodensee",http://www.boutique-hotel-friesinger.de/,NULL
+hotel_220,DE,Steigenberger Icon Parkhotel Düsseldorf,Düsseldorf,"Königsallee 1A, 40212 Düsseldorf",https://hrewards.com/de/steigenberger-icon-parkhotel-duesseldorf,NULL
+hotel_221,DE,DAS.HOCHGRAT,Oberstaufen,"Rothenfelsstraße 6-8, 87534 Oberstaufen",https://das-hochgrat.de/,NULL
+hotel_222,DE,ROEWERS Privathotel,Ostseebad Sellin,"Wilhelmstraße 34, 18586 Sellin",https://roewers.de/,NULL
+hotel_223,DE,Hotel Exquisit,Oberstdorf,"Lorettostraße 20, 87561 Oberstdorf",https://www.hotel-exquisit.de/,NULL
+hotel_224,DE,Hotel Breitenburg,Breitenburg,"Osterholz 1, 25524 Breitenburg",https://hotel-breitenburg.de/,NULL
+hotel_225,DE,Maximilian,Oberammergau,"Ettaler Straße 5, 82487 Oberammergau",https://www.maximilian-oberammergau.de/,NULL
+hotel_226,DE,JW Marriott Hotel Frankfurt,Frankfurt am Main,"Thurn-und-Taxis-Platz 2, 60313 Frankfurt am Main",https://www.marriott.com/en-us/hotels/frajw-jw-marriott-hotel-frankfurt/overview/,NULL
+hotel_227,DE,"Lieser Castle, Autograph Collection",Lieser,"Moselstraße 33, 54470 Lieser",https://www.schlosslieser.de/,NULL
+hotel_228,DE,Das Graseck Mountain Hideaway & Healthcare,Garmisch-Partenkirchen,"Wildenau 6, 82467 Garmisch-Partenkirchen",https://www.das-graseck.de/,NULL
+hotel_229,DE,Boutiquehotel Blaue Burg Falkenstein,Pfronten,"Auf dem Falkenstein 1, 87629 Pfronten",https://www.blaueburg.com/,NULL
+hotel_23,DE,Hotel Bareiss,Baiersbronn,"Hermine-Bareiss-Weg 1, 72270 Baiersbronn-Mitteltal",https://www.bareiss.com/en/,Restaurant Bareiss
+hotel_230,DE,Staudacherhof,Garmisch-Partenkirchen,"Höllentalstraße 48, 82467 Garmisch-Partenkirchen",https://staudacherhof.de/,NULL
+hotel_231,DE,Kulturhof Stanggass,Berchtesgaden,"Berchtesgadener Straße 111, 83483 Bischofswiesen",https://www.kulturhof.bayern/,NULL
+hotel_232,DE,Haubers Naturresort,Oberstaufen,"Meerau 34, 87534 Oberstaufen",https://www.haubers.de/,NULL
+hotel_233,DE,Das Rübezahl,Schwangau,"Am Ehberg 31, 87645 Schwangau",https://www.hotelruebezahl.de/,NULL
+hotel_234,DE,Gewandhaus Dresden,Dresden,"Ringstraße 1, 01067 Dresden",https://www.gewandhaus-hotel.de/,NULL
+hotel_235,DE,Landhaus Severin*s Morsum Kliff,Sylt,"Nösistig 13, 25980 Sylt",https://www.landhaus-severins.de/,NULL
+hotel_236,DE,Hotel Engel Obertal - Wellness & Genuss Resort,Baiersbronn,"Rechtmurgstraße 28, 72270 Baiersbronn-Obertal",https://www.engel-obertal.de/de,NULL
+hotel_237,DE,"Koenigshof, a Luxury Collection Hotel, Munich",Munich,"Karlsplatz 25, 80335 München",https://www.marriott.com/en-us/hotels/muclk-koenigshof-a-luxury-collection-hotel-munich/overview/,NULL
+hotel_238,DE,Hotel Die Sonne Frankenberg,Frankenberg,"Marktplatz 2, 35066 Frankenberg (Eder)",https://sonne-frankenberg.de/,Philipp Soldan
+hotel_239,DE,Hotel Kronelamm im Schwarzwald,Bad Teinach-Zavelstein,"Marktplatz 1, 75385 Bad Teinach-Zavelstein",https://www.kronelamm-schwarzwald.de/,Gourmetrestaurant Berlins Krone
+hotel_24,DE,Hotel Traube Tonbach,Baiersbronn,"Tonbachstraße 237, 72270 Baiersbronn-Tonbach",https://www.traube-tonbach.de/,1789; Schwarzwaldstube
+hotel_240,DE,Hotel Alpenkönig,Oberstaufen,"Kalzhofer Straße 25, 87534 Oberstaufen",https://hotel-alpenkoenig.de/,NULL
+hotel_241,DE,Hotel Restaurant Spa Torkel,Nonnenhorn,"Seehalde 14, 88149 Nonnenhorn",https://www.hotel-torkel.de/,NULL
+hotel_242,DE,"Roomers Berlin Steinplatz, Autograph Collection",Berlin,"Steinplatz 4, 10623 Berlin",https://www.roomers-hotels.com/berlin/,NULL
+hotel_243,DE,Heidelberg Suites,Heidelberg,"Neuenheimer Landstraße 12, 69120 Heidelberg",https://www.heidelbergsuites.com/,NULL
+hotel_245,DE,BEYOND by Geisel,Munich,"Marienplatz 22, 80331 München",https://www.geisel-privathotels.de/beyond/,NULL
+hotel_246,DE,Werdenfelserei,Garmisch-Partenkirchen,"Alleestraße 28, 82467 Garmisch-Partenkirchen",https://www.werdenfelserei.de/,NULL
+hotel_247,DE,Tortue Hamburg,Hamburg,"Stadthausbrücke 10, 20355 Hamburg",https://tortue.de/,NULL
+hotel_248,DE,Spa & Resort Bachmair Weissach,Rottach-Egern,"Wiesseer Straße 1, 83700 Kreuth",https://bachmair-weissach.com/,NULL
+hotel_249,DE,Hotel / Weingut Meintzinger,Frickenhausen,"Babenbergplatz 4, 97252 Frickenhausen am Main",https://weingut-meintzinger.de/,NULL
+hotel_25,DE,Schloss Elmau Luxury Spa Retreat & Cultural Hideaway,Elmau,"In Elmau 2, 82493 Krün",https://www.schloss-elmau.de/en/,IKIGAI

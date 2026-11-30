@@ -1,0 +1,143 @@
+hotel_code,country_code,name,city,address,website_url,linked_restaurants
+hotel_100,DE,Sofitel Frankfurt Opera,Frankfurt am Main,"Hochstraße 44, 60313 Frankfurt am Main",https://www.sofitel-frankfurt.com/,NULL
+hotel_101,DE,Vitalhotel Alter Meierhof,Glücksburg,"Uferstraße 1, 24960 Glücksburg",https://www.alter-meierhof.de/,Meierei Dirk Luther
+hotel_102,DE,Seezeitlodge Hotel & Spa,Gonnesweiler,"Am Bostalsee 1, 66625 Nohfelden",https://www.seezeitlodge-bostalsee.de/,NULL
+hotel_103,DE,Das Achental Resort,Grassau,"Mietenkamer Straße 65, 83224 Grassau",https://www.das-achental.com/,ES:SENZ
+hotel_104,DE,Hotel Louis C. Jacob,Hamburg,"Elbchaussee 401-403, 22609 Hamburg",https://hotel-jacob.de/,NULL
+hotel_105,DE,Luisenhöhe - Gesundheitsresort Schwarzwald,Horben,"Luisenhöhestraße 14, 79289 Horben",https://www.luisenhoehe-hotel.de/,NULL
+hotel_106,DE,Das Kranzbach Hotel & Wellness Retreat,Kranzbach,"In Kranzbach 1, 82493 Krün",https://www.daskranzbach.de/,NULL
+hotel_107,DE,Mandarin Oriental Munich,Munich,"Neuturmstraße 1, 80331 München",https://www.mandarinoriental.com/en/munich/altstadt,NULL
+hotel_108,DE,Rocco Forte Charles Hotel,Munich,"Sophienstraße 28, 80333 München",https://www.roccofortehotels.com/hotels-and-resorts/the-charles-hotel/,NULL
+hotel_109,DE,Rosewood Munich,Munich,"Kardinal-Faulhaber-Straße 1, 80333 München",https://www.rosewoodhotels.com/en/munich,NULL
+hotel_110,DE,Sonnenalp Resort,Ofterschwang,"Sonnenalp 1, 87527 Ofterschwang",https://www.sonnenalp.de/,NULL
+hotel_111,DE,Hotel Gut Steinbach,Reit im Winkl,"Steinbachweg 10, 83242 Reit im Winkl",https://www.gutsteinbach.de/,NULL
+hotel_112,DE,Wellness & Sport Hotel Jagdhof,Röhrnbach,"Putzgartenstraße 2, 94133 Röhrnbach",https://www.jagdhof-roehrnbach.de/,NULL
+hotel_113,DE,Parkhotel Egerner Höfe,Rottach-Egern,"Aribostraße 19-26, 83700 Rottach-Egern",https://www.egerner-hoefe.de/,Gourmetrestaurant Dichter
+hotel_114,DE,Esplanade Saarbrücken,Saarbrücken,"Nauwieserstraße 5, 66111 Saarbrücken",https://www.esplanade-sb.de/,Esplanade
+hotel_115,DE,La Maison,Saarlouis,"Prälat-Subtil-Ring 22, 66740 Saarlouis",https://lamaison-hotel.de/,LOUIS restaurant
+hotel_116,DE,Seesteg Norderney,Norderney,"Damenpfad 36A, 26548 Norderney",https://seesteg-norderney.de/,NULL
+hotel_117,DE,Landhaus Stricker,Sylt,"Boy-Nielsen-Straße 10, 25980 Sylt",https://www.landhaus-stricker.com/de/,BODENDORF'S
+hotel_118,DE,Söl’ring Hof,Sylt,"Am Sandwall 1, 25980 Sylt",https://www.soelring-hof.de/,Söl'ring Hof
+hotel_158,DE,Cortiina Hotel,Munich,"Ledererstraße 8, 80331 München",https://cortiina.com/,NULL
+hotel_159,DE,Hotel Vier Jahreszeiten Kempinski,Munich,"Maximilianstraße 17, 80539 München",https://www.kempinski.com/de/hotel-vier-jahreszeiten,NULL
+hotel_160,DE,Hotel Adlon Kempinski,Berlin,"Unter den Linden 77, 10117 Berlin",https://www.kempinski.com/en/hotel-adlon,Lorenz Adlon Esszimmer
+hotel_161,DE,Bayerischer Hof Munich,Munich,"Promenadeplatz 2-6, 80333 München",https://www.bayerischerhof.de/,Atelier
+hotel_162,DE,Excelsior Hotel Ernst,Cologne,"Trankgasse 1-5, 50667 Köln",https://www.excelsiorhotelernst.com/,taku
+hotel_163,DE,The Mandala Hotel,Berlin,"Potsdamer Straße 3, 10785 Berlin",https://www.themandala.de/,FACIL
+hotel_164,DE,Wilmina Hotel,Berlin,"Kantstraße 79, 10627 Berlin",https://wilmina.com/,NULL
+hotel_165,DE,Château Royal Berlin,Berlin,"Neustädtische Kirchstraße 3, 10117 Berlin",https://www.chateauroyalberlin.com/en,NULL
+hotel_166,DE,Das Stue,Berlin,"Drakestraße 1, 10787 Berlin",https://www.das-stue.com/,NULL
+hotel_167,DE,Hotel Orania.Berlin,Berlin,"Oranienstraße 40, 10999 Berlin",https://orania.berlin/,NULL
+hotel_168,DE,Schloss Eberstein,Gernsbach,"Schloss Eberstein 1, 76593 Gernsbach",https://www.hotel-schloss-eberstein.de/,Werners Restaurant
+hotel_169,DE,AMERON Neuschwanstein Alpsee Resort & Spa,Schwangau,"Alpseestraße 21, 87645 Schwangau",https://www.ameroncollection.com/de/neuschwanstein-alpsee-resort-spa,NULL
+hotel_170,DE,Burg Schwarzenstein,Geisenheim,"Rosengasse 32, 65366 Geisenheim",https://www.burg-schwarzenstein.de/,NULL
+hotel_171,DE,Kloster Hornbach,Hornbach,"Im Klosterbezirk 1, 66500 Hornbach",https://www.kloster-hornbach.de/,NULL
+hotel_172,DE,Gasthof Zufriedenheit,Naumburg,"Steinweg 26, 06618 Naumburg (Saale)",https://gasthof-zufriedenheit.de/,NULL
+hotel_173,DE,Villa Sonnenhof Boutique Hotel,Bad Reichenhall,"Sonnenstraße 11, 83457 Bayerisch Gmain",https://www.villasonnenhof.de/,NULL
+hotel_174,DE,Hotel Landhaus Wachtelhof,Rotenburg an der Wümme,"Gerberstraße 6, 27356 Rotenburg (Wümme)",https://wachtelhof.de/,NULL
+hotel_175,DE,Althoff Grandhotel Schloss Bensberg,Bensberg,"Kadettenstraße, 51429 Bergisch Gladbach",https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg,Vendôme
+hotel_176,DE,Grand Hotel Heiligendamm,Bad Doberan,"Prof.-Dr.-Vogel-Straße 6, 18209 Bad Doberan",https://www.grandhotel-heiligendamm.de/,Friedrich Franz
+hotel_177,DE,Landhaus Flottbek Boutique Hotel,Hamburg,"Baron-Voght-Straße 179, 22607 Hamburg",https://www.landhaus-flottbek.de/de,NULL
+hotel_178,DE,Villa Mittermeier,Rothenburg ob der Tauber,"Vorm Würzburger Tor 7, 91541 Rothenburg ob der Tauber",https://www.villamittermeier.de/,Mittermeier
+hotel_179,DE,RIVA - Das Hotel am Bodensee,Konstanz,"Seestraße 25, 78464 Konstanz",https://www.hotel-riva.de/,Ophelia
+hotel_180,DE,Hotel München Palace,Munich,"Trogerstraße 21, 81675 München",https://www.hotel-muenchen-palace.de/,NULL
+hotel_181,DE,HOTEL ZOO BERLIN,Berlin,"Kurfürstendamm 25, 10719 Berlin",https://www.hotelzoo.de/,NULL
+hotel_182,DE,Der Birkenhof Spa & Genuss Resort,Neunburg vorm Wald,"Hofenstetten 55, 92431 Neunburg vorm Wald",https://www.der-birkenhof.de/,Obendorfers Eisvogel
+hotel_183,DE,Schlosshotel Münchhausen,Aerzen,"Schwöbber 9, 31855 Aerzen",https://www.schlosshotel-muenchhausen.com/,NULL
+hotel_184,DE,Alpenloge Hotel,Scheidegg,"Kirchenanger 6, 88175 Scheidegg",https://alpenloge.com/,NULL
+hotel_185,DE,Hardenberg Burghotel,Nörten-Hardenberg,"Hinterhaus 11A, 37176 Nörten-Hardenberg",https://www.hardenberg-burghotel.de/de/,NULL
+hotel_197,DE,Hotel Oswald Gourmet & Spa,Kaikenried,"Am Platzl 2, 94244 Teisnach-Kaikenried",https://www.hotel-oswald.de/,Oswald's Gourmetstube
+hotel_198,DE,Hanusel Hof,Hellengerst,"Helingerstraße 5, 87480 Weitnau-Hellengerst",https://www.hanusel-hof.de/,NULL
+hotel_199,DE,Hotel BEI SCHUMANN,Kirschau,"Bautzener Straße 74, 02681 Schirgiswalde-Kirschau",https://www.bei-schumann.de/,NULL
+hotel_200,DE,Hüttenhof - Wellnesshotel & Luxus-Bergchalets,Grainet,"Hobelsberg 23, 94143 Grainet",https://www.huettenhof.de/,NULL
+hotel_201,DE,Chiemgauhof Lakeside Retreat,Übersee,"Julius-Exter-Promenade 21, 83236 Übersee",https://www.chiemgauhof.com/,NULL
+hotel_202,DE,Steigenberger Icon Europäischer Hof Baden Baden,Baden-Baden,"Kaiserallee 2, 76530 Baden-Baden",https://hrewards.com/en/steigenberger-icon-europaeischer-hof-baden-baden,NULL
+hotel_203,DE,HUBERTUS Mountain Refugio Allgäu,Oberallgäu,"Dorf 5, 87538 Balderschwang",https://www.hotel-hubertus.de/,NULL
+hotel_204,DE,Schlosshotel Burg Schlitz,Hohen Demzin,"Burg Schlitz 2, 17166 Hohen Demzin",https://www.burg-schlitz.de/,NULL
+hotel_205,DE,1884 Norderney,Norderney,"Am Weststrand 3-4, 26548 Norderney",https://1884-norderney.de/,NULL
+hotel_206,DE,Hof Galerie,Sylt,"Serkwai 1, 25980 Sylt",https://www.hotelhofgalerie.de/,NULL
+hotel_207,DE,Hotel Deimann,Schmallenberg,"Alte Handelsstraße 5, 57392 Schmallenberg",https://www.deimann.de/,NULL
+hotel_208,DE,Hotel Romantischer Winkel - RoLigio® & Wellness Resort,Bad Sachsa,"Bismarckstraße 23, 37441 Bad Sachsa",https://www.romantischer-winkel.de/,NULL
+hotel_209,DE,Hotel Maximilian's,Augsburg,"Maximilianstraße 40, 86150 Augsburg",https://www.hotelmaximilians.com/,NULL
+hotel_210,DE,Parkhotel Adler,Hinterzarten,"Adlerplatz 3, 79856 Hinterzarten",https://www.parkhoteladler.de/,NULL
+hotel_211,DE,Strandhotel Fischland,Dierhagen,"Ernst-Moritz-Arndt-Straße 6, 18347 Dierhagen",https://www.strandhotel-fischland.de/,NULL
+hotel_212,DE,niXe Boutiquehotel & Spa,Binz,"Strandpromenade 10, 18609 Binz",https://www.nixe-hotel.de/,NULL
+hotel_213,DE,The Wellem,Düsseldorf,"Mühlenstraße 34, 40213 Düsseldorf",https://thewellem.com/,NULL
+hotel_214,DE,Das James,Flensburg,"Fördepromenade 30, 24944 Flensburg",https://www.dasjames.com/,Das Grace
+hotel_215,DE,Strandhaus Spreewald,Lübben,"Ernst-von-Houwald-Damm 16, 15907 Lübben (Spreewald)",https://www.strandhaus-spreewald.de/,NULL
+hotel_216,DE,Maison Messmer,Baden-Baden,"Werderstraße 1, 76530 Baden-Baden",https://maison-messmer-baden-baden.hommage-hotels.com/,NULL
+hotel_217,DE,Do & Co Hotel Munich,Munich,"Filserbräugasse 1, 80331 München",https://www.docohotel.com/munich/en/,NULL
+hotel_218,DE,Mauritzhof Hotel Münster,Münster,"Eisenbahnstraße 17, 48143 Münster",https://www.mauritzhof.de/,NULL
+hotel_219,DE,Boutique-Hotel Friesinger,Kressbronn am Bodensee,"Bahnhofstraße 5, 88079 Kressbronn am Bodensee",http://www.boutique-hotel-friesinger.de/,NULL
+hotel_220,DE,Steigenberger Icon Parkhotel Düsseldorf,Düsseldorf,"Königsallee 1A, 40212 Düsseldorf",https://hrewards.com/de/steigenberger-icon-parkhotel-duesseldorf,NULL
+hotel_221,DE,DAS.HOCHGRAT,Oberstaufen,"Rothenfelsstraße 6-8, 87534 Oberstaufen",https://das-hochgrat.de/,NULL
+hotel_222,DE,ROEWERS Privathotel,Ostseebad Sellin,"Wilhelmstraße 34, 18586 Sellin",https://roewers.de/,NULL
+hotel_223,DE,Hotel Exquisit,Oberstdorf,"Lorettostraße 20, 87561 Oberstdorf",https://www.hotel-exquisit.de/,NULL
+hotel_224,DE,Hotel Breitenburg,Breitenburg,"Osterholz 1, 25524 Breitenburg",https://hotel-breitenburg.de/,NULL
+hotel_225,DE,Maximilian,Oberammergau,"Ettaler Straße 5, 82487 Oberammergau",https://www.maximilian-oberammergau.de/,NULL
+hotel_226,DE,JW Marriott Hotel Frankfurt,Frankfurt am Main,"Thurn-und-Taxis-Platz 2, 60313 Frankfurt am Main",https://www.marriott.com/en-us/hotels/frajw-jw-marriott-hotel-frankfurt/overview/,NULL
+hotel_227,DE,"Lieser Castle, Autograph Collection",Lieser,"Moselstraße 33, 54470 Lieser",https://www.schlosslieser.de/,NULL
+hotel_228,DE,Das Graseck Mountain Hideaway & Healthcare,Garmisch-Partenkirchen,"Wildenau 6, 82467 Garmisch-Partenkirchen",https://www.das-graseck.de/,NULL
+hotel_229,DE,Boutiquehotel Blaue Burg Falkenstein,Pfronten,"Auf dem Falkenstein 1, 87629 Pfronten",https://www.blaueburg.com/,NULL
+hotel_23,DE,Hotel Bareiss,Baiersbronn,"Hermine-Bareiss-Weg 1, 72270 Baiersbronn-Mitteltal",https://www.bareiss.com/en/,Restaurant Bareiss
+hotel_230,DE,Staudacherhof,Garmisch-Partenkirchen,"Höllentalstraße 48, 82467 Garmisch-Partenkirchen",https://staudacherhof.de/,NULL
+hotel_231,DE,Kulturhof Stanggass,Berchtesgaden,"Berchtesgadener Straße 111, 83483 Bischofswiesen",https://www.kulturhof.bayern/,NULL
+hotel_232,DE,Haubers Naturresort,Oberstaufen,"Meerau 34, 87534 Oberstaufen",https://www.haubers.de/,NULL
+hotel_233,DE,Das Rübezahl,Schwangau,"Am Ehberg 31, 87645 Schwangau",https://www.hotelruebezahl.de/,NULL
+hotel_234,DE,Gewandhaus Dresden,Dresden,"Ringstraße 1, 01067 Dresden",https://www.gewandhaus-hotel.de/,NULL
+hotel_235,DE,Landhaus Severin*s Morsum Kliff,Sylt,"Nösistig 13, 25980 Sylt",https://www.landhaus-severins.de/,NULL
+hotel_236,DE,Hotel Engel Obertal - Wellness & Genuss Resort,Baiersbronn,"Rechtmurgstraße 28, 72270 Baiersbronn-Obertal",https://www.engel-obertal.de/de,NULL
+hotel_237,DE,"Koenigshof, a Luxury Collection Hotel, Munich",Munich,"Karlsplatz 25, 80335 München",https://www.marriott.com/en-us/hotels/muclk-koenigshof-a-luxury-collection-hotel-munich/overview/,NULL
+hotel_238,DE,Hotel Die Sonne Frankenberg,Frankenberg,"Marktplatz 2, 35066 Frankenberg (Eder)",https://sonne-frankenberg.de/,Philipp Soldan
+hotel_239,DE,Hotel Kronelamm im Schwarzwald,Bad Teinach-Zavelstein,"Marktplatz 1, 75385 Bad Teinach-Zavelstein",https://www.kronelamm-schwarzwald.de/,Gourmetrestaurant Berlins Krone
+hotel_24,DE,Hotel Traube Tonbach,Baiersbronn,"Tonbachstraße 237, 72270 Baiersbronn-Tonbach",https://www.traube-tonbach.de/,1789; Schwarzwaldstube
+hotel_240,DE,Hotel Alpenkönig,Oberstaufen,"Kalzhofer Straße 25, 87534 Oberstaufen",https://hotel-alpenkoenig.de/,NULL
+hotel_241,DE,Hotel Restaurant Spa Torkel,Nonnenhorn,"Seehalde 14, 88149 Nonnenhorn",https://www.hotel-torkel.de/,NULL
+hotel_242,DE,"Roomers Berlin Steinplatz, Autograph Collection",Berlin,"Steinplatz 4, 10623 Berlin",https://www.roomers-hotels.com/berlin/,NULL
+hotel_243,DE,Heidelberg Suites,Heidelberg,"Neuenheimer Landstraße 12, 69120 Heidelberg",https://www.heidelbergsuites.com/,NULL
+hotel_244,DE,Andaz Munich Schwabinger Tor,Munich,"Leopoldstraße 170, 80804 München",NULL,NULL
+hotel_245,DE,BEYOND by Geisel,Munich,"Marienplatz 22, 80331 München",https://www.geisel-privathotels.de/beyond/,NULL
+hotel_246,DE,Werdenfelserei,Garmisch-Partenkirchen,"Alleestraße 28, 82467 Garmisch-Partenkirchen",https://www.werdenfelserei.de/,NULL
+hotel_247,DE,Tortue Hamburg,Hamburg,"Stadthausbrücke 10, 20355 Hamburg",https://tortue.de/,NULL
+hotel_248,DE,Spa & Resort Bachmair Weissach,Rottach-Egern,"Wiesseer Straße 1, 83700 Kreuth",https://bachmair-weissach.com/,NULL
+hotel_249,DE,Hotel / Weingut Meintzinger,Frickenhausen,"Babenbergplatz 4, 97252 Frickenhausen am Main",https://weingut-meintzinger.de/,NULL
+hotel_25,DE,Schloss Elmau Luxury Spa Retreat & Cultural Hideaway,Elmau,"In Elmau 2, 82493 Krün",https://www.schloss-elmau.de/en/,IKIGAI
+hotel_250,DE,Widmann's Löwen,Königsbronn,"Struthstraße 17, 89551 Königsbronn-Zang",https://www.widmanns-albleben.de/,Ursprung
+hotel_251,DE,Hotel Dollenberg,Bad Peterstal-Griesbach,"Dollenberg 3, 77740 Bad Peterstal-Griesbach",https://www.dollenberg.de/,Le Pavillon
+hotel_252,DE,Hotel PURS,Andernach,"Steinweg 30-32, 56626 Andernach",https://purs.com/,PURS Nordic Japanese
+hotel_253,DE,Hotel Villa Sorgenfrei & Restaurant Atelier Sanssouci,Dresden,"Augustusweg 48, 01445 Radebeul",https://www.hotel-villa-sorgenfrei.de/,Atelier Sanssouci
+hotel_254,DE,Hotel Europäischer Hof Heidelberg,Heidelberg,"Friedrich-Ebert-Anlage 1, 69117 Heidelberg",https://www.europaeischerhof.com/,NULL
+hotel_255,DE,Hotel Rebstock Durbach,Durbach,"Halbgütle 30, 77770 Durbach",https://www.rebstock-durbach.de/,NULL
+hotel_256,DE,The Ritz-Carlton Wolfsburg,Wolfsburg,"Parkstraße 1, 38440 Wolfsburg",https://www.ritzcarlton.com/en/hotels/wfgrz-the-ritz-carlton-wolfsburg/overview/,Aqua
+hotel_257,DE,Hotel Heinzler am See,Immenstaad am Bodensee,"Strandbadstraße 3, 88090 Immenstaad am Bodensee",https://www.heinzleramsee.de/,NULL
+hotel_26,DE,Hotel Vier Jahreszeiten,Hamburg,"Neuer Jungfernstieg 9-14, 20354 Hamburg",https://hvj.de/en/,Restaurant Haerlin
+hotel_27,DE,The Fontenay,Hamburg,"Fontenay 10, 20354 Hamburg",https://www.thefontenay.com/en/,Lakeside
+hotel_2789,DE,Brenners Park-Hotel & Spa,Baden-Baden,"Schillerstraße 4/6, 76530 Baden-Baden",NULL,NULL
+hotel_2790,DE,BUDERSAND Hotel – Golf & Spa - Sylt,Sylt,"Am Kai 3, 25997 Sylt",http://www.budersand.de/,NULL
+hotel_2791,DE,Severin's Resort & Spa,Sylt,"Am Tipkenhoog 18, 25980 Sylt",https://www.severins-sylt.de/?utm_source=gmb&utm_medium=organic&utm_campaign=gmb_traffic,NULL
+hotel_2792,DE,Waldorf Astoria Berlin,Berlin,"Hardenbergstraße 28, 10623 Berlin",NULL,NULL
+hotel_2793,DE,Weissenhaus Private Nature Luxury Resort,Wangels,"Parkallee 1, 23758 Weissenhaus",NULL,NULL
+hotel_2794,DE,Das König Ludwig Inspiration SPA,Schwangau,"Kreuzweg 15, 87645 Schwangau",NULL,NULL
+hotel_2795,DE,Diepeschrather Mühle,Bergisch Gladbach,"Diepeschrath 4, 51469 Bergisch Gladbach",https://www.diepeschrather-muehle.de/dining-drinks/gourmetrestaurant-schote,NULL
+hotel_2796,DE,Hotel Franks,Oberstdorf,"Sachsenweg 11, 87561 Oberstdorf",https://www.hotel-franks.de/?utm_source=mybusiness&utm_medium=organic&utm_campaign=mybusiness&utm_content=website,NULL
+hotel_2797,DE,Hotel Gut Immenhof,Malente,"Rothensande 1, 23714 Malente",NULL,NULL
+hotel_2798,DE,Hotel VILLINO,Lindau,"Mittenbuch 6, 88131 Lindau",NULL,NULL
+hotel_2799,DE,Lifestyle Resort Zum Kurfürsten,Bernkastel-Kues,"Amselweg 1, 54470 Bernkastel-Kues",https://www.zum-kurfuersten.de/,NULL
+hotel_28,DE,Althoff Seehotel Überfahrt,Rottach-Egern,"Überfahrtstraße 10, 83700 Rottach-Egern",https://www.althoffcollection.com/de/althoff-seehotel-ueberfahrt,NULL
+hotel_2800,DE,Romantik Hotel Residenz am See,Meersburg,"Uferpromenade 11, 88709 Meersburg",http://www.hotel-residenz-meersburg.com/,NULL
+hotel_2801,DE,Strandhotel Dünenmeer - Adults only,Dierhagen,"Birkenallee 20, 18347 Dierhagen",http://www.strandhotel-duenenmeer.de/,NULL
+hotel_2802,DE,The Florentin by Althoff Collection,Frankfurt am Main,"Paul-Ehrlich-Straße 9, 60596 Frankfurt",https://www.althoffcollection.com/de/the-florentin,the dune
+hotel_2803,DE,Wald & Schlosshotel Friedrichsruhe,Zweiflingen,"Kärcherstraße 11, 74639 Zweiflingen",NULL,NULL
+hotel_2804,DE,Wellness & Naturresort Reischlhof,Wegscheid,"7 Sperlbrunn, 94110 Wegscheid",https://go.reischlhof.de/wellnesshotel,NULL
+hotel_88,DE,Villa Contessa,Bad Saarow,"Seestraße 18, 15526 Bad Saarow",https://www.villa-contessa.de/,NULL
+hotel_89,DE,Kempinski Hotel Berchtesgaden,Berchtesgaden,"Hintereck 1, 83471 Berchtesgaden",https://www.kempinski.com/de/kempinski-hotel-berchtesgaden,PUR
+hotel_90,DE,Hotel de Rome,Berlin,"Behrenstraße 37, 10117 Berlin",https://www.hotelderomeberlin.com/,NULL
+hotel_91,DE,Patrick Hellmann Schlosshotel,Berlin,"Brahmsstraße 10, 14193 Berlin",https://www.schlosshotelberlin.com/,NULL
+hotel_92,DE,Telegraphenamt,Berlin,"Monbijoustraße 11, 10117 Berlin",https://www.telegraphenamt.com/,NULL
+hotel_93,DE,"The Ritz-Carlton, Berlin",Berlin,"Potsdamer Platz 3, 10785 Berlin",https://www.ritzcarlton.com/en/hotels/berzt-the-ritz-carlton-berlin/overview/,NULL
+hotel_94,DE,Spa & Golf Hotel Weimarer Land,Blankenhain,"Lindenallee 1, 99444 Blankenhain",https://www.golfresort-weimarerland.de/,NULL
+hotel_95,DE,Hotel Ketschauer Hof,Deidesheim,"Ketschauerhofstraße 1, 67146 Deidesheim",https://www.ketschauer-hof.com/,L.A. Jordan
+hotel_96,DE,Der Öschberghof,Donaueschingen,"Golfplatz 1, 78166 Donaueschingen",https://www.oeschberghof.com/,Ösch Noir
+hotel_97,DE,Bülow Palais,Dresden,"Königstraße 14, 01097 Dresden",https://buelow-palais.de/,NULL
+hotel_98,DE,Kempinski Hotel Taschenbergpalais,Dresden,"Taschenberg 3, 01067 Dresden",https://www.kempinski.com/en/hotel-taschenbergpalais,NULL
+hotel_99,DE,Breidenbacher Hof Düsseldorf,Düsseldorf,"Königsallee 11, 40212 Düsseldorf",https://breidenbacherhof.com/,NULL
