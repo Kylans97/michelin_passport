@@ -8,7 +8,7 @@ class NotificationPreferences {
   /// The day before a planned month's bookings open (20261101400000).
   final bool bookingReminders;
 
-  /// A new hottest place, to every member (20261102210000).
+  /// A new hottest place, to every member (20261102240000).
   final bool hottestPlaces;
 
   const NotificationPreferences({

@@ -53,7 +53,7 @@ export interface PreferenceRow {
   push_followed_venue_events: boolean;
   /// Missing on a row read before 20261101400000; treated as on.
   push_booking_reminders?: boolean;
-  /// Missing on a row read before 20261102210000; treated as on.
+  /// Missing on a row read before 20261102240000; treated as on.
   push_hottest_places?: boolean;
 }
 
@@ -95,7 +95,7 @@ export interface GroupInviteContent {
   groupName: string | null;
 }
 
-/// We marked a new hottest place (20261102210000).
+/// We marked a new hottest place (20261102240000).
 export interface HottestPlaceContent {
   restaurantId: string;
   restaurantName: string;

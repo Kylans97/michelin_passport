@@ -722,7 +722,7 @@ class _NotificationRow extends StatelessWidget {
       case AppNotificationType.groupListAdded:
       case AppNotificationType.groupPostChapeau:
         return _group(context);
-      // A new hottest place (20261102210000): opens the restaurant.
+      // A new hottest place (20261102240000): opens the restaurant.
       case AppNotificationType.hottestPlaceAdded:
         final name = n.hottestRestaurantName ?? 'A restaurant';
         final city = n.hottestRestaurantCity;

@@ -32,7 +32,7 @@ class PushRepository {
     final row = await _client
         .from('notification_preferences')
         // Every column, so a server without push_hottest_places
-        // (20261102210000) still reads; the missing one means on. Saving
+        // (20261102240000) still reads; the missing one means on. Saving
         // writes it, so that migration goes live before this build ships.
         .select()
         .eq('user_id', userId)

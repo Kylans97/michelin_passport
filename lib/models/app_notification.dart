@@ -80,7 +80,7 @@ enum AppNotificationType {
   groupListAdded,
   groupPostChapeau,
 
-  // We marked a new hottest place (20261102210000): to every member,
+  // We marked a new hottest place (20261102240000): to every member,
   // pushed unless they turned it off. Only get_notifications_v11.
   hottestPlaceAdded;
 
