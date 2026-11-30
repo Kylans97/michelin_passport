@@ -10,6 +10,7 @@ import '../../models/venue_country.dart';
 // rather than static methods.
 import 'country_lookup.dart' as country_lookup;
 import 'photo_repository.dart' show memberPhotoTransformsEnabled;
+import 'image_type.dart';
 
 /// Long edge of the avatar copy every avatar slot shows (largest: Profile's
 /// ~120 pt circle at 3x). Centre-cropped square, matching MemberAvatar's own
@@ -232,14 +233,15 @@ class ProfileRepository {
   }) async {
     final uniqueId =
         '${DateTime.now().microsecondsSinceEpoch}_${_avatarRandom.nextInt(1 << 32)}';
-    final storagePath = '$userId/$uniqueId.$fileExtension';
-    final contentType = fileExtension == 'jpg' ? 'jpeg' : fileExtension;
+    // Type and extension come from the bytes, not the file name.
+    final image = requireImage(bytes);
+    final storagePath = '$userId/$uniqueId.${image.extension}';
     await _client.storage
         .from(avatarBucket)
         .uploadBinary(
           storagePath,
           bytes,
-          fileOptions: FileOptions(contentType: 'image/$contentType'),
+          fileOptions: FileOptions(contentType: image.contentType),
         );
     return storagePath;
   }

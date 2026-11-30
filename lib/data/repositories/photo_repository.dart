@@ -3,6 +3,7 @@ import 'package:flutter/foundation.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/constants/photo_limits.dart';
 import '../../models/visit_photo.dart';
+import 'image_type.dart';
 
 /// Thrown by [PhotoRepository.uploadAttendancePhoto] when the attendance
 /// already holds [maxEventAttendancePhotos] photos — Events V2 Step 4's
@@ -241,15 +242,16 @@ class PhotoRepository {
   }) async {
     final uniqueId =
         '${DateTime.now().microsecondsSinceEpoch}_${_random.nextInt(1 << 32)}';
-    final storagePath = '$userId/$visitId/$uniqueId.$fileExtension';
-    final contentType = fileExtension == 'jpg' ? 'jpeg' : fileExtension;
+    // Type and extension come from the bytes, not the file name.
+    final image = requireImage(bytes);
+    final storagePath = '$userId/$visitId/$uniqueId.${image.extension}';
 
     await _client.storage
         .from(visitPhotosBucket)
         .uploadBinary(
           storagePath,
           bytes,
-          fileOptions: FileOptions(contentType: 'image/$contentType'),
+          fileOptions: FileOptions(contentType: image.contentType),
         );
 
     try {
@@ -424,15 +426,16 @@ class PhotoRepository {
 
     final uniqueId =
         '${DateTime.now().microsecondsSinceEpoch}_${_random.nextInt(1 << 32)}';
-    final storagePath = '$userId/$attendanceId/$uniqueId.$fileExtension';
-    final contentType = fileExtension == 'jpg' ? 'jpeg' : fileExtension;
+    // Type and extension come from the bytes, not the file name.
+    final image = requireImage(bytes);
+    final storagePath = '$userId/$attendanceId/$uniqueId.${image.extension}';
 
     await _client.storage
         .from(visitPhotosBucket)
         .uploadBinary(
           storagePath,
           bytes,
-          fileOptions: FileOptions(contentType: 'image/$contentType'),
+          fileOptions: FileOptions(contentType: image.contentType),
         );
 
     try {

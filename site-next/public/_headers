@@ -1,2 +1,13 @@
 /.well-known/apple-app-site-association
   Content-Type: application/json
+
+# Baseline security headers for every page (security check 2026-11-30).
+# The CSP only forbids framing, plugins and a foreign <base>; it does not
+# restrict scripts yet, since the pages carry Astro's inline scripts and
+# the Cloudflare beacon. A script-src policy is a separate, tested step.
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: frame-ancestors 'none'; object-src 'none'; base-uri 'self'

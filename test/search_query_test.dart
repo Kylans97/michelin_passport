@@ -165,4 +165,23 @@ void main() {
       expect(filters, ['name.ilike.%Flore%', 'name.ilike.%Amsterdam%']);
     });
   });
+  group('reserved characters stay inside one value', () {
+    test('a comma, bracket or dot is quoted, not read as filter syntax', () {
+      expect(buildIlikeOrFilter('Clarence, Paris', ['name']),
+          'name.ilike."%Clarence, Paris%"');
+      expect(buildIlikeOrFilter('x%,id.not.is.null', ['name', 'city_name']),
+          'name.ilike."%x%,id.not.is.null%",'
+          'city_name.ilike."%x%,id.not.is.null%"');
+      expect(buildIlikeOrFilters('St. Moritz', ['name']),
+          ['name.ilike."%St.%"', 'name.ilike.%Moritz%']);
+    });
+
+    test('quotes and backslashes inside the value are escaped', () {
+      expect(buildIlikeOrFilter(r'a"b\c', ['name']), r'name.ilike."%a\"b\\c%"');
+    });
+
+    test('plain text is unchanged', () {
+      expect(buildIlikeOrFilter("L'Arpège", ['name']), "name.ilike.%L'Arpège%");
+    });
+  });
 }

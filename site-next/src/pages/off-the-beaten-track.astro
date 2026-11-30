@@ -277,9 +277,11 @@ const links = Object.fromEntries(
   const renderTravellers = () => {
     $('travellers').innerHTML = state.travellers.map((t, i) => `
       <div class="traveller">
-        <input type="text" id="tname-${i}" aria-label="Traveller ${i + 1} name" value="${t.name}">
+        <input type="text" id="tname-${i}" aria-label="Traveller ${i + 1} name" >
         <select id="tnat-${i}" aria-label="Traveller ${i + 1} nationality">${NATIONALITIES.map((n) => `<option ${n === t.nat ? 'selected' : ''}>${n}</option>`).join('')}</select>
       </div>`).join('');
+    // The name is set as a property, never written into the markup.
+    state.travellers.forEach((t, i) => { $(`tname-${i}`).value = t.name; });
   };
   $('travellers').addEventListener('input', (e) => { const m = e.target.id.match(/^t(name|nat)-(\d+)$/); if (!m) return;
     state.travellers[+m[2]][m[1] === 'name' ? 'name' : 'nat'] = e.target.value; });

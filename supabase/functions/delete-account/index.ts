@@ -75,7 +75,9 @@ import { createClient } from 'jsr:@supabase/supabase-js@2';
 export interface DeletionAdminClient {
   auth: {
     getUser(jwt: string): Promise<{
-      data: { user: { id: string } | null };
+      data: {
+        user: { id: string; factors?: Array<{ status: string }> | null } | null;
+      };
       error: { message: string } | null;
     }>;
     admin: {
@@ -240,6 +242,22 @@ async function purgeVenuePhotoSubmissions(
   }
 }
 
+/// The `aal` claim of a token that getUser() has already verified, or null
+/// when it can't be read. Only read after verification, never trusted
+/// before it.
+export function tokenAal(jwt: string): string | null {
+  try {
+    const part = jwt.split('.')[1];
+    if (!part) return null;
+    const b64 = part.replace(/-/g, '+').replace(/_/g, '/');
+    const padded = b64 + '='.repeat((4 - (b64.length % 4)) % 4);
+    const claims = JSON.parse(atob(padded));
+    return typeof claims.aal === 'string' ? claims.aal : null;
+  } catch {
+    return null;
+  }
+}
+
 /// Testable core — accepts an injected admin client so tests can supply a
 /// hand-rolled fake (no mocking framework), mirroring the same
 /// constructor-injection pattern the Flutter side of this feature already
@@ -275,6 +293,15 @@ export async function handleRequest(
       return jsonResponse({ error: 'Invalid or expired session' }, 401);
     }
     userId = user.id;
+    // A member who set up two-step sign-in must have passed it in this
+    // session. The app and the site stop a password-only session at the
+    // code screen, but the API would otherwise accept that session here,
+    // so a stolen password alone could delete the account
+    // (security check 2026-11-30).
+    const hasTwoStep = (user.factors ?? []).some((f) => f.status === 'verified');
+    if (hasTwoStep && tokenAal(jwt) !== 'aal2') {
+      return jsonResponse({ error: 'mfa_required' }, 403);
+    }
   } catch (_err) {
     return jsonResponse({ error: 'Invalid or expired session' }, 401);
   }
