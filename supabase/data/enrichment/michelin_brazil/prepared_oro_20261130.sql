@@ -3,7 +3,9 @@
 -- restaurant: https://ororestaurante.com.br/en/"). Written 2026-11-30.
 -- QA-603.
 --
--- NOT APPLIED. Run step 0, read it, then step 1 on the product owner's go.
+-- APPLIED 2026-11-30 on the product owner's go ("Yes add Oro"): step 0
+-- read clean (highest code 4265, nothing within 150 m), step 1 committed,
+-- step 2 read back rest_4266, two stars, current 2026 row, cuisine 308.
 --
 -- Sources, read 2026-11-30:
 --   * MICHELIN: https://guide.michelin.com/en/rio-de-janeiro-region/rio-de-janeiro/restaurant/oro
