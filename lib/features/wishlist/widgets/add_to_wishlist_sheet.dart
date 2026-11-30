@@ -1,3 +1,5 @@
+import '../../reports/widgets/report_missing_listing_sheet.dart';
+import '../../../data/repositories/missing_listing_repository.dart';
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -236,9 +238,11 @@ class _AddToWishlistSheetState extends State<AddToWishlistSheet> {
         limit: 20,
       );
     }
-    return (_vineyardRepo ??= VineyardRepository(Supabase.instance.client))
-        .search(query, limit: 20);
+    return (_vineyardRepo ??= VineyardRepository(
+      Supabase.instance.client,
+    )).search(query, limit: 20);
   }
+
   late final CatalogueLoad<Journey> _loadJourneys =
       widget.loadJourneys ??
       () => JourneyRepository(Supabase.instance.client).getPublishedJourneys();
@@ -585,6 +589,24 @@ class _AddToWishlistSheetState extends State<AddToWishlistSheet> {
                         ],
                         const SizedBox(height: 8),
                         _body(),
+                        // Product owner, 2026-11-30: missing restaurants
+                        // and venues can be reported from the Wishlist.
+                        if (_query.length >= 2 && !_searching)
+                          _MissingVenueLine(
+                            onTap: () => showReportMissingListingSheet(
+                              context,
+                              initialQuery: _query,
+                              initialType: switch (_type) {
+                                WishlistAddType.restaurant =>
+                                  MissingListingSubjectType.restaurant,
+                                WishlistAddType.hotel =>
+                                  MissingListingSubjectType.hotel,
+                                WishlistAddType.event =>
+                                  MissingListingSubjectType.event,
+                                _ => null,
+                              },
+                            ),
+                          ),
                       ],
                     ),
                   ),
@@ -725,4 +747,32 @@ class _AddToWishlistSheetState extends State<AddToWishlistSheet> {
       tooltip: saved ? 'Remove from wishlist' : 'Save to wishlist',
     );
   }
+}
+
+/// "Missing a venue? Let us know" under the search results, so a place
+/// we don't have yet can be reported from the Wishlist.
+class _MissingVenueLine extends StatelessWidget {
+  final VoidCallback onTap;
+  const _MissingVenueLine({required this.onTap});
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(top: 12),
+    child: Center(
+      child: TextButton.icon(
+        onPressed: onTap,
+        style: TextButton.styleFrom(foregroundColor: AppColors.textOnDark),
+        icon: const Icon(Icons.add_location_alt_outlined, size: 18),
+        label: Text(
+          'Missing a venue? Let us know',
+          style: CsFonts.sans(
+            color: AppColors.textOnDark,
+            fontSize: 13.5,
+            decoration: TextDecoration.underline,
+            decorationColor: AppColors.textOnDark.withValues(alpha: 0.5),
+          ),
+        ),
+      ),
+    ),
+  );
 }

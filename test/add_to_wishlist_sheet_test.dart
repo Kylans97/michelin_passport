@@ -258,4 +258,22 @@ void main() {
     await tester.pumpAndSettle();
     expect(added, ['s1']);
   });
+
+  // Product owner, 2026-11-30: missing restaurants and venues can be
+  // reported from the Wishlist.
+  testWidgets('after a search, Missing a venue opens the report with the '
+      'search and the type filled in', (tester) async {
+    await pumpOpener(tester);
+    expect(find.text('Missing a venue? Let us know'), findsNothing);
+
+    await search(tester, 'Restaurant Fyr');
+    expect(find.text('Missing a venue? Let us know'), findsOneWidget);
+
+    await tester.ensureVisible(find.text('Missing a venue? Let us know'));
+    await tester.tap(find.text('Missing a venue? Let us know'));
+    await tester.pumpAndSettle();
+    expect(find.text('Report a missing listing'), findsOneWidget);
+    // The search field underneath, and the report's Name, filled in.
+    expect(find.widgetWithText(TextField, 'Restaurant Fyr'), findsNWidgets(2));
+  });
 }

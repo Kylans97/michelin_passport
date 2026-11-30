@@ -1003,34 +1003,6 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                     // Member lists (20261102100000) and groups
                     // (20261102130000). In a manager's preview they stay
                     // visible but do nothing, like the heart.
-                    secondary: [
-                      VenueSecondaryAction(
-                        icon: Icons.playlist_add_rounded,
-                        label: 'Add to a list',
-                        onTap: widget.isPreview
-                            ? () {}
-                            : () => showAddToMemberListSheet(
-                                context,
-                                entityType: 'restaurant',
-                                entityId: widget.restaurant.id,
-                                venueName: widget.restaurant.name,
-                              ),
-                      ),
-                      VenueSecondaryAction(
-                        icon: Icons.ios_share_rounded,
-                        label: 'Share to a group',
-                        onTap: widget.isPreview
-                            ? () {}
-                            : () => showShareToGroupSheet(
-                                context,
-                                target: GroupShareTarget(
-                                  kind: GroupShareKind.restaurant,
-                                  id: widget.restaurant.id,
-                                  label: widget.restaurant.name,
-                                ),
-                              ),
-                      ),
-                    ],
                   ),
 
                   const SectionDivider(),
@@ -1059,7 +1031,43 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                     ),
                   ),
                   const SizedBox(height: CsSpacing.sm),
-                  SubtleTextAction(label: 'Plan visit', onTap: _openPlanVisit),
+                  // The member's own actions sit with planning (product
+                  // owner, 2026-11-30: "add to list en share to group …
+                  // bij het blok plan your visit … staat denk ik veel
+                  // mooier"), no longer under Directions and Website.
+                  Wrap(
+                    spacing: CsSpacing.lg,
+                    children: [
+                      SubtleTextAction(
+                        label: 'Plan visit',
+                        onTap: _openPlanVisit,
+                      ),
+                      SubtleTextAction(
+                        label: 'Add to a list',
+                        onTap: widget.isPreview
+                            ? () {}
+                            : () => showAddToMemberListSheet(
+                                context,
+                                entityType: 'restaurant',
+                                entityId: widget.restaurant.id,
+                                venueName: widget.restaurant.name,
+                              ),
+                      ),
+                      SubtleTextAction(
+                        label: 'Share to a group',
+                        onTap: widget.isPreview
+                            ? () {}
+                            : () => showShareToGroupSheet(
+                                context,
+                                target: GroupShareTarget(
+                                  kind: GroupShareKind.restaurant,
+                                  id: widget.restaurant.id,
+                                  label: widget.restaurant.name,
+                                ),
+                              ),
+                      ),
+                    ],
+                  ),
 
                   if (isAuthenticated && latestVisit != null) ...[
                     const SectionDivider(),

@@ -231,7 +231,10 @@ class HotelRepository {
                 .order('id', ascending: true)
           : filtered()
                 .order('is_expired', ascending: true)
-                .order('name')
+                // A to Z: `.order()` alone sorts descending, which put
+                // Explore's results at Z first (seen 2026-11-30 once a
+                // type alone could list the whole catalogue).
+                .order('name', ascending: true)
                 .order('id', ascending: true),
     );
     return rows.map(Hotel.fromJson).toList();

@@ -26,6 +26,10 @@ class CsSearchField extends StatefulWidget {
   /// loses focus.
   final bool autocorrect;
 
+  /// Lets a screen know when the field is active (Explore stays in search
+  /// mode while it is, 2026-11-30).
+  final FocusNode? focusNode;
+
   const CsSearchField({
     super.key,
     this.controller,
@@ -34,6 +38,7 @@ class CsSearchField extends StatefulWidget {
     this.surface = CsSurface.dark,
     this.autofocus = false,
     this.autocorrect = true,
+    this.focusNode,
   });
 
   @override
@@ -77,6 +82,7 @@ class _CsSearchFieldState extends State<CsSearchField> {
       height: 52,
       child: TextField(
         controller: _controller,
+        focusNode: widget.focusNode,
         onChanged: widget.onChanged,
         autofocus: widget.autofocus,
         autocorrect: widget.autocorrect,

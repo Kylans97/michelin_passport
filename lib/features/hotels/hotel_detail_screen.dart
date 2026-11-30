@@ -775,34 +775,6 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
                     // Member lists (20261102100000) and groups
                     // (20261102130000). In a manager's preview they stay
                     // visible but do nothing, like the heart.
-                    secondary: [
-                      VenueSecondaryAction(
-                        icon: Icons.playlist_add_rounded,
-                        label: 'Add to a list',
-                        onTap: widget.isPreview
-                            ? () {}
-                            : () => showAddToMemberListSheet(
-                                context,
-                                entityType: 'hotel',
-                                entityId: widget.hotel.id,
-                                venueName: widget.hotel.name,
-                              ),
-                      ),
-                      VenueSecondaryAction(
-                        icon: Icons.ios_share_rounded,
-                        label: 'Share to a group',
-                        onTap: widget.isPreview
-                            ? () {}
-                            : () => showShareToGroupSheet(
-                                context,
-                                target: GroupShareTarget(
-                                  kind: GroupShareKind.hotel,
-                                  id: widget.hotel.id,
-                                  label: widget.hotel.name,
-                                ),
-                              ),
-                      ),
-                    ],
                   ),
 
                   const SectionDivider(),
@@ -820,7 +792,43 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
                     ),
                   ),
                   const SizedBox(height: CsSpacing.sm),
-                  SubtleTextAction(label: 'Plan stay', onTap: _openPlanStay),
+                  // The member's own actions sit with planning (product
+                  // owner, 2026-11-30: "add to list en share to group …
+                  // bij het blok plan your visit … staat denk ik veel
+                  // mooier"), no longer under Directions and Website.
+                  Wrap(
+                    spacing: CsSpacing.lg,
+                    children: [
+                      SubtleTextAction(
+                        label: 'Plan stay',
+                        onTap: _openPlanStay,
+                      ),
+                      SubtleTextAction(
+                        label: 'Add to a list',
+                        onTap: widget.isPreview
+                            ? () {}
+                            : () => showAddToMemberListSheet(
+                                context,
+                                entityType: 'hotel',
+                                entityId: widget.hotel.id,
+                                venueName: widget.hotel.name,
+                              ),
+                      ),
+                      SubtleTextAction(
+                        label: 'Share to a group',
+                        onTap: widget.isPreview
+                            ? () {}
+                            : () => showShareToGroupSheet(
+                                context,
+                                target: GroupShareTarget(
+                                  kind: GroupShareKind.hotel,
+                                  id: widget.hotel.id,
+                                  label: widget.hotel.name,
+                                ),
+                              ),
+                      ),
+                    ],
+                  ),
 
                   if (isAuthenticated && latestStay != null) ...[
                     const SectionDivider(),

@@ -38,14 +38,20 @@ class ExploreSearchResultsView extends StatelessWidget {
   final ExploreSearchResults results;
   final ValueChanged<Event> onTapEvent;
 
+  /// How many of each kind to build (2026-11-30); every section still
+  /// counts all of its results. Null builds all.
+  final int? limit;
+
   const ExploreSearchResultsView({
     super.key,
     required this.results,
     required this.onTapEvent,
+    this.limit,
   });
 
   @override
   Widget build(BuildContext context) {
+    final shown = limit == null ? results : results.take(limit!);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -54,7 +60,7 @@ class ExploreSearchResultsView extends StatelessWidget {
             label: 'RESTAURANTS',
             count: results.restaurants.length,
             children: [
-              for (final restaurant in results.restaurants)
+              for (final restaurant in shown.restaurants)
                 RestaurantTile(
                   restaurant: restaurant,
                   showWorlds50BestRank: true,
@@ -66,7 +72,7 @@ class ExploreSearchResultsView extends StatelessWidget {
             label: 'HOTELS',
             count: results.hotels.length,
             children: [
-              for (final hotel in results.hotels)
+              for (final hotel in shown.hotels)
                 HotelTile(hotel: hotel, showWorlds50BestRank: true),
             ],
           ),
@@ -75,7 +81,7 @@ class ExploreSearchResultsView extends StatelessWidget {
             label: 'EVENTS',
             count: results.events.length,
             children: [
-              for (final event in results.events)
+              for (final event in shown.events)
                 ExploreEventResultTile(
                   event: event,
                   onTap: () => onTapEvent(event),
@@ -87,7 +93,7 @@ class ExploreSearchResultsView extends StatelessWidget {
             label: 'WINE ESTATES',
             count: results.vineyards.length,
             children: [
-              for (final vineyard in results.vineyards)
+              for (final vineyard in shown.vineyards)
                 VineyardTile(vineyard: vineyard),
             ],
           ),
@@ -96,7 +102,7 @@ class ExploreSearchResultsView extends StatelessWidget {
             label: _journeysLabel(results.journeys),
             count: results.journeys.length,
             children: [
-              for (final journey in results.journeys)
+              for (final journey in shown.journeys)
                 JourneyTile(journey: journey),
             ],
           ),
@@ -211,6 +217,26 @@ class ExploreSearchEmptyState extends StatelessWidget {
           ),
         ),
       ],
+    ),
+  );
+}
+
+/// Search mode before anything is typed or chosen (2026-11-30): a short
+/// pointer to the type chips and filters above, which search on their own.
+class ExploreSearchHint extends StatelessWidget {
+  const ExploreSearchHint({super.key});
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 40),
+    child: Text(
+      'Type a name, city or cuisine, or choose Restaurants, Hotels or '
+      'Events above to browse them with a cuisine or a country.',
+      textAlign: TextAlign.center,
+      style: CsTypography.metadata.copyWith(
+        color: AppColors.secondaryOnDark,
+        height: 1.5,
+      ),
     ),
   );
 }

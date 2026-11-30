@@ -35,6 +35,24 @@ class ExploreSearchResults {
     events: [],
   );
 
+  /// At most [n] of each kind: search results are built all at once, so
+  /// Explore shows them in steps (2026-11-30).
+  ExploreSearchResults take(int n) => ExploreSearchResults(
+    restaurants: restaurants.take(n).toList(),
+    hotels: hotels.take(n).toList(),
+    events: events.take(n).toList(),
+    vineyards: vineyards.take(n).toList(),
+    journeys: journeys.take(n).toList(),
+  );
+
+  /// Whether any kind has more than [n].
+  bool hasMoreThan(int n) =>
+      restaurants.length > n ||
+      hotels.length > n ||
+      events.length > n ||
+      vineyards.length > n ||
+      journeys.length > n;
+
   bool get isEmpty =>
       restaurants.isEmpty &&
       hotels.isEmpty &&

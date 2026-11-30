@@ -339,11 +339,16 @@ class MantelierLatestSection extends StatelessWidget {
   /// The member's reason line per restaurant id (personal_ranking.dart).
   final Map<String, String> reasons;
 
+  /// "Missing a venue? Let us know", a card after the last restaurant
+  /// (product owner, 2026-11-30). No card when null.
+  final VoidCallback? onMissingVenue;
+
   const MantelierLatestSection({
     super.key,
     required this.restaurants,
     required this.onTapRestaurant,
     this.reasons = const {},
+    this.onMissingVenue,
   });
 
   @override
@@ -375,20 +380,97 @@ class MantelierLatestSection extends StatelessWidget {
               padding: const EdgeInsets.symmetric(
                 horizontal: CsSpacing.pageHorizontal,
               ),
-              itemCount: restaurants.length,
+              itemCount: restaurants.length + (onMissingVenue == null ? 0 : 1),
               separatorBuilder: (_, _) => const SizedBox(width: CsSpacing.md),
-              itemBuilder: (context, i) => ExploreDiscoveryRestaurantCard(
-                restaurant: restaurants[i],
-                inSelection: true,
-                reason: reasons[restaurants[i].id],
-                onTap: () => onTapRestaurant(restaurants[i]),
-              ),
+              itemBuilder: (context, i) => i == restaurants.length
+                  ? MissingVenueCard(onTap: onMissingVenue!)
+                  : ExploreDiscoveryRestaurantCard(
+                      restaurant: restaurants[i],
+                      inSelection: true,
+                      reason: reasons[restaurants[i].id],
+                      onTap: () => onTapRestaurant(restaurants[i]),
+                    ),
             ),
           ),
         ],
       ),
     );
   }
+}
+
+/// The last card in Mantelier's latest: an invitation to tell us about a
+/// restaurant, hotel or event we don't have yet. The rail's own width and
+/// ivory card, with no photo, so it reads as the end of the row rather
+/// than one more restaurant.
+class MissingVenueCard extends StatelessWidget {
+  final VoidCallback onTap;
+  const MissingVenueCard({super.key, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+    button: true,
+    label: 'Missing a venue? Let us know',
+    excludeSemantics: true,
+    child: Material(
+      color: Colors.transparent,
+      child: InkWell(
+        onTap: onTap,
+        borderRadius: BorderRadius.circular(CsRadius.card),
+        child: Container(
+          width: ExploreDiscoveryRestaurantCard.width,
+          padding: const EdgeInsets.all(CsSpacing.lg),
+          decoration: BoxDecoration(
+            color: AppColors.ivory,
+            borderRadius: BorderRadius.circular(CsRadius.card),
+            border: Border.all(color: AppColors.subtleBorderLight, width: 0.5),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              const Icon(
+                Icons.add_location_alt_outlined,
+                color: AppColors.forestGreen,
+                size: 26,
+              ),
+              const SizedBox(height: CsSpacing.md),
+              Text(
+                'Missing a venue?',
+                style: CsTypography.editorialTitle(
+                  size: 22,
+                ).copyWith(color: AppColors.forestGreen, height: 1.15),
+              ),
+              const SizedBox(height: CsSpacing.sm),
+              Text(
+                'A restaurant, hotel or event we should know about.',
+                style: CsTypography.metadata.copyWith(
+                  color: AppColors.textSecondary,
+                  height: 1.4,
+                ),
+              ),
+              const SizedBox(height: CsSpacing.md),
+              Row(
+                children: [
+                  Text(
+                    'Let us know',
+                    style: CsTypography.bodyMedium.copyWith(
+                      color: AppColors.terracotta,
+                    ),
+                  ),
+                  const SizedBox(width: 4),
+                  const Icon(
+                    Icons.arrow_forward_rounded,
+                    size: 16,
+                    color: AppColors.terracotta,
+                  ),
+                ],
+              ),
+            ],
+          ),
+        ),
+      ),
+    ),
+  );
 }
 
 /// The hotel discovery section — mirrors [WorthTheJourneySection] exactly,

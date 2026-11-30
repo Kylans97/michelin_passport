@@ -1,3 +1,4 @@
+import '../reports/widgets/report_missing_listing_sheet.dart';
 import 'dart:async';
 
 import 'package:flutter/material.dart';
@@ -92,6 +93,15 @@ class ExploreScreen extends StatefulWidget {
 
 class _ExploreScreenState extends State<ExploreScreen> {
   final _searchCtrl = TextEditingController();
+  // Search mode stays open while the field is active, so a type, cuisine
+  // or country can be chosen before (or without) typing (product owner,
+  // 2026-11-30: "ik wil puur kunnen zoeken op restaurants, hotels, events
+  // of juist de combinatie van restaurants met een type keuken zonder dat
+  // ik al letters intyp").
+  final _searchFocus = FocusNode();
+  // How many of each kind the results show; "Show more" adds a step.
+  static const _resultStep = 50;
+  int _shown = _resultStep;
 
   late final _restaurantRepo = RestaurantRepository(Supabase.instance.client);
   late final _hotelRepo = HotelRepository(Supabase.instance.client);
@@ -235,11 +245,57 @@ class _ExploreScreenState extends State<ExploreScreen> {
         (Object _) => const <CuisineFamily>[],
       );
 
-  bool get _isSearching => isExploreSearching(_query);
+  /// A filter that narrows the search on its own, without typed text.
+  bool get _hasSearchFilter =>
+      _searchType != ExploreSearchType.all ||
+      _country != null ||
+      _cuisineFamilies.isNotEmpty ||
+      _restaurantAward != RestaurantAwardFilter.all ||
+      _hotelKeys != HotelKeysFilter.all;
+
+  /// Search mode: typed text, an active field, or a filter set.
+  bool get _isSearching =>
+      isExploreSearching(_query) || _searchFocus.hasFocus || _hasSearchFilter;
+
+  /// Whether there is anything to search on. Without text or a filter the
+  /// whole catalogue would load, so search mode shows a hint instead.
+  bool get _canSearch => isExploreSearching(_query) || _hasSearchFilter;
+
+  @override
+  void initState() {
+    super.initState();
+    _searchFocus.addListener(_onSearchFocusChanged);
+  }
+
+  void _onSearchFocusChanged() {
+    if (mounted) setState(() {});
+  }
+
+  /// Back to the feed: no text, no filters, keyboard down.
+  void _cancelSearch() {
+    _debounce?.cancel();
+    _searchCtrl.clear();
+    _searchFocus.unfocus();
+    setState(() {
+      _query = '';
+      _searchType = ExploreSearchType.all;
+      _country = null;
+      _cuisineFamilies = const {};
+      _restaurantAward = RestaurantAwardFilter.all;
+      _hotelKeys = HotelKeysFilter.all;
+      _searchResults = null;
+      _searchError = false;
+      _shown = _resultStep;
+    });
+    _searchUsageTracked = false;
+    _sentSearchSignals.clear();
+  }
 
   @override
   void dispose() {
     _debounce?.cancel();
+    _searchFocus.removeListener(_onSearchFocusChanged);
+    _searchFocus.dispose();
     _searchCtrl.dispose();
     super.dispose();
   }
@@ -264,13 +320,18 @@ class _ExploreScreenState extends State<ExploreScreen> {
     if (value.trim().isEmpty) {
       _searchUsageTracked = false;
       _sentSearchSignals.clear();
-      return;
+      // With a filter set, clearing the text shows everything it matches.
+      if (!_hasSearchFilter) return;
     }
     _debounce = Timer(const Duration(milliseconds: 300), _runSearch);
   }
 
   Future<void> _runSearch() async {
-    setState(() => _searching = true);
+    if (!_canSearch) return;
+    setState(() {
+      _searching = true;
+      _shown = _resultStep;
+    });
     try {
       final results = await _fetchSearchResults();
       if (!mounted) return;
@@ -490,7 +551,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
       sendExploreSignals([ExploreSignal('filter', 'search_type', type.name)]);
     }
     setState(() => _searchType = type);
-    if (_isSearching) _runSearch();
+    if (_canSearch) _runSearch();
   }
 
   void _onCountryChanged(VenueCountry? country) {
@@ -499,7 +560,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
       sendExploreSignals([ExploreSignal('filter', 'country', country.code)]);
     }
     setState(() => _country = country);
-    if (_isSearching) _runSearch();
+    if (_canSearch) _runSearch();
   }
 
   void _onCuisineFamiliesChanged(Set<String> families) {
@@ -509,7 +570,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
         ExploreSignal('filter', 'cuisine_family', slug),
     ]);
     setState(() => _cuisineFamilies = families);
-    if (_isSearching) _runSearch();
+    if (_canSearch) _runSearch();
   }
 
   void _onRestaurantAwardChanged(RestaurantAwardFilter filter) {
@@ -520,7 +581,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
       ]);
     }
     setState(() => _restaurantAward = filter);
-    if (_isSearching) _runSearch();
+    if (_canSearch) _runSearch();
   }
 
   void _onHotelKeysChanged(HotelKeysFilter filter) {
@@ -529,7 +590,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
       sendExploreSignals([ExploreSignal('filter', 'hotel_keys', filter.name)]);
     }
     setState(() => _hotelKeys = filter);
-    if (_isSearching) _runSearch();
+    if (_canSearch) _runSearch();
   }
 
   // Search results and the discovery feed share these three openers.
@@ -631,10 +692,34 @@ class _ExploreScreenState extends State<ExploreScreen> {
               padding: const EdgeInsets.symmetric(
                 horizontal: CsSpacing.pageHorizontal,
               ),
-              child: CsSearchField(
-                controller: _searchCtrl,
-                hintText: 'Search places, cities & events',
-                onChanged: _onQueryChanged,
+              child: Row(
+                children: [
+                  Expanded(
+                    child: CsSearchField(
+                      controller: _searchCtrl,
+                      focusNode: _searchFocus,
+                      hintText: 'Search places, cities & events',
+                      onChanged: _onQueryChanged,
+                    ),
+                  ),
+                  if (_isSearching)
+                    Padding(
+                      padding: const EdgeInsets.only(left: CsSpacing.sm),
+                      child: TextButton(
+                        onPressed: _cancelSearch,
+                        style: TextButton.styleFrom(
+                          foregroundColor: AppColors.textOnDark,
+                          padding: const EdgeInsets.symmetric(horizontal: 6),
+                        ),
+                        child: Text(
+                          'Cancel',
+                          style: CsTypography.bodyMedium.copyWith(
+                            color: AppColors.textOnDark,
+                          ),
+                        ),
+                      ),
+                    ),
+                ],
               ),
             ),
           ),
@@ -718,6 +803,10 @@ class _ExploreScreenState extends State<ExploreScreen> {
           restaurants: snap.data?.venues ?? const [],
           reasons: snap.data?.reasons ?? const {},
           onTapRestaurant: _openRestaurant,
+          // Product owner, 2026-11-30: "Missing a venue, let us know"
+          // after the last card.
+          onMissingVenue: () =>
+              showReportMissingListingSheet(context, initialQuery: ''),
         ),
       ),
     ),
@@ -966,7 +1055,9 @@ class _ExploreScreenState extends State<ExploreScreen> {
             ),
           ),
         ),
-      if (_searchError && results == null)
+      if (!_canSearch)
+        const SliverToBoxAdapter(child: ExploreSearchHint())
+      else if (_searchError && results == null)
         SliverFillRemaining(
           // hasScrollBody: false — these three branches all render a
           // fixed-height, non-scrolling widget (empty state / error state
@@ -1004,13 +1095,36 @@ class _ExploreScreenState extends State<ExploreScreen> {
           hasScrollBody: false,
           child: ExploreSearchEmptyState(searchTerm: _query),
         )
-      else
+      else ...[
         SliverToBoxAdapter(
           child: ExploreSearchResultsView(
             results: results,
+            limit: _shown,
             onTapEvent: _openEvent,
           ),
         ),
+        if (results.hasMoreThan(_shown))
+          SliverToBoxAdapter(
+            child: Padding(
+              padding: EdgeInsets.only(bottom: floatingNavClearance(context)),
+              child: Center(
+                child: TextButton(
+                  onPressed: () => setState(() => _shown += _resultStep),
+                  child: Text(
+                    'Show more',
+                    style: CsTypography.bodyMedium.copyWith(
+                      color: AppColors.textOnDark,
+                      decoration: TextDecoration.underline,
+                      decorationColor: AppColors.textOnDark.withValues(
+                        alpha: 0.5,
+                      ),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          ),
+      ],
     ];
   }
 
