@@ -37,6 +37,26 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-11-30 — Mantelier Selection: Album, Bar Bordell, Veranda (Antwerp), Blossem (Breda), Pikaar (Riethoven), Roze Gastro (Oslo) (QA-588)
+
+| | |
+|---|---|
+| Applied | 2026-11-30, to production, at the product owner's request ("Kan je de volgende restaurants toevoegen …"), after their answers on Le Pristine, Bar Bordell and Roze Gastro. One statement: a city row, six restaurants, their Selection entries and two cuisines |
+| Migration | None. Data SQL only |
+| Data file | `supabase/data/enrichment/editorial_selection/prepared_insert_20261130.sql`. Evidence: `candidates_20261130.csv` in the same folder |
+
+**Added.** All `editorial_selection`, `michelin_stars` NULL, `selected_on` 2026-11-30: `rest_4260` Album (Vlaamsekaai 6, Antwerp; MICHELIN Modern Cuisine), `rest_4261` Bar Bordell (Oudemansstraat 34, Antwerp), `rest_4262` Veranda (Lange Lobroekstraat 34, 2060 Antwerp), `rest_4263` Blossem (Ettensebaan 10, Breda), `rest_4264` Pikaar (Dorpsstraat 9, Riethoven; MICHELIN Classic French, no star), `rest_4265` Roze Gastro (Thereses gate 20, Oslo). New city row Riethoven (NL). Points: Flemish address register, BAG, Kartverket. No Place IDs.
+
+**Left out.** Misera: already in the catalogue (`rest_0799`, one star). Le Pristine: lost its star in the 2026 guide and closes after 19 December 2026; the product owner chose not to add it.
+
+**Before the write.** Highest code was 4259. No match on phone or website domain; within 150 m only Kommilfoo (`rest_0798`), a different venue. Step 1 was checked with `explain` first.
+
+**Checked after the apply.** All six in `editorial_selections` with `removed_on` NULL; Album and Pikaar carry their MICHELIN cuisine.
+
+**Still open.** QA-588.
+
+---
+
 # 2026-11-29 — Mantelier Selection: Sushi Misaki, Tewatashi Sushi (Amsterdam), Bar Berta, Louise Petit (Rotterdam) (QA-587)
 
 | | |
