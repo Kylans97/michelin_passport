@@ -112,8 +112,8 @@ Product owner: "Yes, follow them up". Each finding was checked against
 production, the venue's site and its MICHELIN page; addresses against
 OpenStreetMap.
 
-- **To correct, in `prepared_catalogue_fixes.sql` (PREPARED, NOT
-  APPLIED):** hotel links for Das Grace (Das James) and the dune (The
+- **To correct, in `prepared_catalogue_fixes.sql` (applied
+  2026-11-30, product owner: "Yes, apply them"; read back):** hotel links for Das Grace (Das James) and the dune (The
   Florentin), both hotels already in `hotels` (QA-595); `property_name`
   for bi:braud (Hotel Maison Meissner) and DiVa (Hotel Gran BelVeder),
   hotels not in `hotels` (QA-596); Dobler's postcode 68165 (QA-597);

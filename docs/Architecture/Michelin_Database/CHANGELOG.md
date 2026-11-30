@@ -6,6 +6,30 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-11-30 — DE: two hotel links, two property names, Dobler's postcode, seven websites (QA-595–QA-602)
+
+| | |
+|---|---|
+| Applied | 2026-11-30, to production, at the product owner's request ("Yes, follow them up", then "Yes, apply them"). One transaction, every statement guarded by the value stored that day and required to touch exactly one row |
+| Migration | None. Data SQL only |
+| Data file | `supabase/data/enrichment/de_restaurant_bios/prepared_catalogue_fixes.sql`. Findings and what was checked: that folder's `README.md` |
+
+**Why.** Writing the German bios meant reading every restaurant's own site. Each difference was checked against production, the venue's site, its MICHELIN page and, for addresses, OpenStreetMap.
+
+**Changed.**
+- Hotel links (QA-595): Das Grace (`rest_1888`) to Das James (`hotel_214`) and the dune (`rest_2089`) to The Florentin (`hotel_2802`), `exact`. Each hotel's own page presents the restaurant as its own; same street address; pins 15 m and 10 m apart.
+- `property_name` (QA-596): bi:braud (`rest_1867`) Hotel Maison Meissner, where it moved (MICHELIN confirms; the stored Kohlgasse 6 was already the new address); DiVa (`rest_1896`) Hotel Gran BelVeder. Neither hotel is in `hotels`.
+- Dobler's (`rest_1897`, QA-597): postcode 68159 to 68165, from the venue's site and OpenStreetMap; MICHELIN writes 68159. Pin unchanged (7 m from the OSM node).
+- Websites (QA-598): GLORIE to its own `https://www.glorie.kitchen/`; DiVa, Ontra's Gourmetstube and Laudensacks from dead pages to the live page on the same site; Goldener Anker from the chef's personal site to `https://www.goldeneranker.info/`; the dune and The Table Kevin Fehling to the domains they redirect to.
+
+**Checked after the apply.** All nine restaurant rows and both link rows carry the new values with one timestamp.
+
+**Not changed.** QA-599 (open, the product owner's call): Im Schiffchen (MICHELIN "Restaurant closed."), Mountain Hub Gourmet (MICHELIN page gone, site temporarily closed) and Berlins Krone (MICHELIN page gone, renamed WEIT. im Kronelamm). QA-600 (open, recheck later): pars, Laudensacks, Schwarz Gourmet, Ente (moving back to Wiesbaden), Esszimmer, Le Moissonnier, OX, elements, Nose & Belly, Nagaya. QA-601: name and address differences that match MICHELIN; Admiral's house number open. QA-602 (closed): chef changes, which have no field.
+
+**Still open.** QA-599, QA-600, QA-601.
+
+---
+
 # 2026-11-30 — BE and LU: 't Fornuis moved, ¡Toma! 70bis, three websites (QA-590–QA-594)
 
 | | |

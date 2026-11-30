@@ -1,7 +1,9 @@
 -- Catalogue corrections found while writing the DE bios (QA-595 to
 -- QA-598). Written 2026-11-30.
 --
--- PREPARED, NOT APPLIED. Needs the product owner's go.
+-- Applied to production 2026-11-30 (product owner: "Yes, apply them"),
+-- one transaction; read back: all nine rows and both links carry the new
+-- values and one timestamp.
 --
 -- Every update is guarded by the value stored on 2026-11-30 and resolves
 -- on restaurant_code AND country_code = 'DE', never on name; every link
