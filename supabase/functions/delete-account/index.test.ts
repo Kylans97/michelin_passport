@@ -22,6 +22,8 @@ function req(opts: { method?: string; authorization?: string } = {}): Request {
 interface FakeOptions {
   validUserId?: string | null;
   getUserError?: string;
+  // Factors on the caller's account; a verified one means two-step is on.
+  factors?: Array<{ status: string }>;
   // Keyed by bucket, then by list() prefix — lets a test give
   // `visit-photos` and `profile-photos` independently different (or
   // identically empty) contents.
@@ -55,7 +57,7 @@ function fakeAdmin(opts: FakeOptions = {}): {
           });
         }
         return Promise.resolve({
-          data: { user: { id: opts.validUserId } },
+          data: { user: { id: opts.validUserId, factors: opts.factors ?? [] } },
           error: null,
         });
       },
@@ -365,6 +367,46 @@ Deno.test('a failed Apple revoke never keeps the account', async () => {
     admin,
     () => Promise.reject(new Error('apple down')),
   );
+  assertEquals(res.status, 200);
+  assertEquals(deleteUserCalls, ['user-1']);
+});
+
+// A token with the given aal claim; the signature is irrelevant here because
+// verification is the fake getUser()'s job.
+function tokenWithAal(aal: string): string {
+  const enc = (o: unknown) =>
+    btoa(JSON.stringify(o)).replace(/=+$/, '').replace(/\+/g, '-').replace(/\//g, '_');
+  return `${enc({ alg: 'HS256' })}.${enc({ sub: 'user-1', aal })}.sig`;
+}
+
+Deno.test('a member with two-step sign-in cannot delete from a password-only (aal1) session', async () => {
+  const { admin, deleteUserCalls, removeCalls } = fakeAdmin({
+    validUserId: 'user-1',
+    factors: [{ status: 'verified' }],
+  });
+  const res = await handleRequest(req({ authorization: `Bearer ${tokenWithAal('aal1')}` }), admin);
+  assertEquals(res.status, 403);
+  assertEquals((await res.json()).error, 'mfa_required');
+  assertEquals(deleteUserCalls.length, 0);
+  assertEquals(removeCalls.length, 0);
+});
+
+Deno.test('a member with two-step sign-in deletes from an aal2 session', async () => {
+  const { admin, deleteUserCalls } = fakeAdmin({
+    validUserId: 'user-1',
+    factors: [{ status: 'verified' }],
+  });
+  const res = await handleRequest(req({ authorization: `Bearer ${tokenWithAal('aal2')}` }), admin);
+  assertEquals(res.status, 200);
+  assertEquals(deleteUserCalls, ['user-1']);
+});
+
+Deno.test('an unverified (abandoned) factor does not require two-step', async () => {
+  const { admin, deleteUserCalls } = fakeAdmin({
+    validUserId: 'user-1',
+    factors: [{ status: 'unverified' }],
+  });
+  const res = await handleRequest(req({ authorization: `Bearer ${tokenWithAal('aal1')}` }), admin);
   assertEquals(res.status, 200);
   assertEquals(deleteUserCalls, ['user-1']);
 });

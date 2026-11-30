@@ -48,9 +48,19 @@ export function storedName(): string | null {
   try { return localStorage.getItem(NAME_KEY); } catch { return null; }
 }
 
-/** A same-site path to return to after signing in, never another host. */
+/** A same-site path to return to after signing in, never another host.
+ *  Resolved with the URL parser itself rather than by looking at the first
+ *  characters: browsers drop tabs and newlines and read backslashes as
+ *  slashes, so `/<TAB>/evil.example` passed a prefix check and still left
+ *  the site. Only a path on this origin comes back. */
 export function safeNext(raw: string | null): string {
-  return raw && raw.startsWith('/') && !raw.startsWith('//') && !raw.startsWith('/\\') ? raw : '/account';
+  if (!raw || !raw.startsWith('/')) return '/account';
+  try {
+    const u = new URL(raw, location.origin);
+    return u.origin === location.origin ? u.pathname + u.search + u.hash : '/account';
+  } catch {
+    return '/account';
+  }
 }
 
 export const signInHref = (next = location.pathname) => `/account/sign-in?next=${encodeURIComponent(next)}`;

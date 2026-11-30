@@ -14,7 +14,21 @@
 String? buildIlikeOrFilter(String query, List<String> fields) {
   final trimmed = query.trim();
   if (trimmed.isEmpty) return null;
-  return fields.map((field) => '$field.ilike.%$trimmed%').join(',');
+  return fields.map((field) => '$field.ilike.${_pattern(trimmed)}').join(',');
+}
+
+/// Characters that mean something in PostgREST's `or=(...)` syntax.
+final _reserved = RegExp(r'[,().:"\\]');
+
+/// The `%text%` pattern for one value. Plain text goes in as it always
+/// has; text holding a comma, bracket, dot, colon, quote or backslash is
+/// wrapped in double quotes with `"` and `\` escaped, so a search like
+/// "Clarence, Paris" or `x%,id.not.is.null` stays one value instead of
+/// adding conditions to the filter (security check 2026-11-30).
+String _pattern(String text) {
+  if (!_reserved.hasMatch(text)) return '%$text%';
+  final escaped = text.replaceAll('\\', r'\\').replaceAll('"', r'\"');
+  return '"%$escaped%"';
 }
 
 /// Splits [query] into words and returns one ilike-or-group per word, each
@@ -42,7 +56,7 @@ List<String> buildIlikeOrFilters(String query, List<String> fields) {
       .where((word) => word.isNotEmpty)
       .map(
         (word) =>
-            fields.map((field) => '$field.ilike.%$word%').join(','),
+            fields.map((field) => '$field.ilike.${_pattern(word)}').join(','),
       )
       .toList();
 }
