@@ -59,6 +59,67 @@ void main() {
     home: Scaffold(backgroundColor: Colors.black, body: child),
   );
 
+  test('the seven new interests have labels; an unknown key is dropped', () {
+    final about = MemberAbout.fromRow({
+      'interests': [
+        'coffee_lover',
+        'creative',
+        'business_travel',
+        'farm_to_table',
+        'organic_food',
+        'food_concepts',
+        'wine_fanatic',
+        'from_a_newer_server',
+      ],
+    });
+    expect(about.interestLabels, [
+      'Wine fanatic',
+      'Creative',
+      'Farm to table',
+      'Organic food',
+      'Food concepts',
+      'Business travel',
+      'Coffee lover',
+    ]);
+  });
+
+  test('the origin line reads either half alone, or nothing', () {
+    expect(
+      MemberAbout.empty.withOrigin({
+        'lives_in': 'Amsterdam',
+        'nationality': 'Dutch',
+      }).originLine,
+      'Lives in Amsterdam · Dutch',
+    );
+    expect(
+      MemberAbout.empty.withOrigin({'lives_in': ' Lisbon '}).originLine,
+      'Lives in Lisbon',
+    );
+    expect(
+      MemberAbout.empty.withOrigin({'nationality': 'Brazilian'}).originLine,
+      'Brazilian',
+    );
+    expect(MemberAbout.empty.withOrigin(null).originLine, isNull);
+    expect(MemberAbout.empty.withOrigin(null).isEmpty, isTrue);
+    expect(
+      MemberAbout.empty.withOrigin({'nationality': 'Dutch'}).isEmpty,
+      isFalse,
+    );
+  });
+
+  testWidgets('where a member lives shows under About', (tester) async {
+    await tester.pumpWidget(
+      dark(
+        const MemberProfileSections(
+          about: MemberAbout(livesIn: 'Amsterdam', nationality: 'Dutch'),
+          favourites: MemberFavourites.empty,
+        ),
+      ),
+    );
+    expect(find.text('ABOUT'), findsOneWidget);
+    expect(find.text('Lives in Amsterdam · Dutch'), findsOneWidget);
+  });
+
   testWidgets(
     'the about sections show what was filled in, nothing when empty',
     (tester) async {
