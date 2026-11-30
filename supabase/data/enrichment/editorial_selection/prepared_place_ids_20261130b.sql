@@ -16,7 +16,9 @@
 -- is already held by a restaurant, or if the update touches other than
 -- 3 rows. Uniqueness is per table: hotels are not checked against.
 --
--- PREPARED, NOT APPLIED. Waiting on the product owner.
+-- APPLIED 2026-11-30 on the product owner's word ("Yes, apply all 23"),
+-- with supabase db query --linked -f; guards passed, read back row by row
+-- against the CSV.
 
 begin;
 

@@ -10,7 +10,7 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 | | |
 |---|---|
-| Applied | Not yet. Prepared 2026-11-30, waiting on the product owner |
+| Applied | 2026-11-30, to production, at the product owner's request ("Yes, apply all 23"). Two guarded transactions (20 Brazil, 3 Amsterdam), each stopping on any count other than expected; read back afterwards, all 23 matching the CSVs and Lasai unchanged |
 | Migration | None. Data SQL only |
 | Data files | `supabase/data/enrichment/michelin_brazil/prepared_place_ids_20261130.sql` with evidence in `place_ids_20261130.csv`; `supabase/data/enrichment/editorial_selection/prepared_place_ids_20261130b.sql` with evidence in `place_ids_20261130b.csv` |
 
