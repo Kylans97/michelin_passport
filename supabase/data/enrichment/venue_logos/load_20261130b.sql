@@ -20,7 +20,9 @@
 -- All read 2026-11-30. Uploaded to catalogue-media under logos/restaurant/
 -- before this runs.
 --
--- PREPARED 2026-11-30, NOT APPLIED. Resolves on restaurant_code, country
+-- APPLIED 2026-11-30 on the product owner's go ("Yes, upload them"):
+-- the three objects uploaded first (each answers 200 as image/png), then
+-- this file; Tacite's hottest place reads the -v2 file. Resolves on restaurant_code, country
 -- code and id together, never on name; stops unless all three resolve.
 
 begin;
