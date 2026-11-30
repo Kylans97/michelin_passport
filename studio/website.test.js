@@ -1,6 +1,6 @@
 // Run: deno test studio/website.test.js
 import { assertEquals } from "jsr:@std/assert@1";
-import { compareText, deviceRows, historyNote, perVisitText, websiteProblem, websiteTiles } from "./website.js";
+import { compareText, historyNote, perVisitText, websiteProblem, websiteTiles } from "./website.js";
 
 Deno.test("comparison in plain words", () => {
   assertEquals(compareText(1180, 1000, 30), "Up 18% on the 30 days before");
@@ -48,11 +48,4 @@ Deno.test("no dashes in what Studio says", () => {
     ...websiteTiles({ days: 30, sign_ins: { sign_ins: 2, members_signed_in: 1 }, website: null }).flatMap((t) => [t[0], t[2]]),
   ].filter(Boolean);
   for (const t of texts) assertEquals(/[–—]| - /.test(t), false, t);
-});
-
-Deno.test("device shares", () => {
-  assertEquals(deviceRows([{ label: "Phone", value: 80 }, { label: "Computer", value: 40 }], 120), [
-    { label: "Phone", value: 80, extra: "67%" },
-    { label: "Computer", value: 40, extra: "33%" },
-  ]);
 });

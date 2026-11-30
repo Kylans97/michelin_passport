@@ -59,12 +59,3 @@ export function historyNote(historyFrom) {
   const date = new Date(historyFrom).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
   return `Cloudflare keeps visits from ${date} onwards, so this period starts there.`;
 }
-
-/** Devices as shares of all visits. */
-export function deviceRows(devices, visits) {
-  return devices.map((d) => ({
-    label: d.label,
-    value: d.value,
-    extra: visits ? `${Math.round((d.value / visits) * 100)}%` : null,
-  }));
-}
