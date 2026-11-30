@@ -6,8 +6,11 @@ restaurant bios in `../nl_restaurant_bios/`: a short description written
 from the organiser's or host venue's own page. It is a starting value
 that the host's own text replaces.
 
-**Status: prepared 2026-11-30, NOT APPLIED.** It needs the product
-owner's go-ahead to run `event_descriptions_load.sql`.
+**Status: applied to production 2026-11-30** on the product owner's go
+("Yes, load them"). `event_descriptions_load.sql` ran as one transaction
+with its checks passing; read back, all 64 descriptions match this file
+exactly, and 4 of production's 98 events remain without a description.
+See `docs/Plannnig/CHANGELOG.md`.
 
 ## Files
 

@@ -1,6 +1,7 @@
 -- Load starting descriptions into events.description for events that have none.
 --
--- PREPARED 2026-11-30, NOT APPLIED. Needs the product owner's go-ahead.
+-- PREPARED 2026-11-30; APPLIED to production 2026-11-30 on the product
+-- owner's go ("Yes, load them"): 64 written, read back and matching.
 -- No migration: the app and the website already read events.description,
 -- and a host venue's own text replaces ours through update_venue_event
 -- (is_event_host_manager), logged in event_edits. Sources and review:
