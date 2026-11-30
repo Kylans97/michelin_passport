@@ -2,6 +2,7 @@
 // inline photos (20261101270000_add_news_sections_and_photos.sql).
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:michelin_passport/core/theme/cs_spacing.dart';
 import 'package:michelin_passport/core/analytics/analytics_service.dart';
 import 'package:michelin_passport/data/repositories/news_repository.dart';
 import 'package:michelin_passport/features/news/news_article_detail_screen.dart';
@@ -162,6 +163,23 @@ void main() {
       expect(find.text('WHY MANTELIER'), findsNothing);
       expect(find.text('INTERVIEWS'), findsNothing);
       expect(find.text('STORIES'), findsOneWidget);
+    });
+
+    testWidgets('the title starts at the page margin, as on Explore and '
+        'Passport', (tester) async {
+      await tester.pumpWidget(
+        MaterialApp(home: NewsScreen(loadArticles: () async => [])),
+      );
+      await tester.pump();
+      expect(tester.getTopLeft(find.text('News')).dx, CsSpacing.pageHorizontal);
+      expect(
+        tester
+            .getTopLeft(
+              find.text('Stories, interviews and the world of Mantelier.'),
+            )
+            .dx,
+        CsSpacing.pageHorizontal,
+      );
     });
   });
 

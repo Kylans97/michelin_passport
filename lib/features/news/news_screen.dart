@@ -73,6 +73,10 @@ class _NewsScreenState extends State<NewsScreen> {
   Widget build(BuildContext context) => ColoredBox(
     color: AppColors.deepGreen,
     child: Column(
+      // Stretch, as Passport's does: without it the header shrinks to its
+      // text and sits centred, so "News" started right of Explore's and
+      // Passport's titles.
+      crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         SafeArea(
           bottom: false,

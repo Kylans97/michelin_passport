@@ -55,9 +55,9 @@ class _MainNavigationState extends State<_MainNavigation> {
 
   static const _tabScreens = [
     AnalyticsScreen.explore,
-    AnalyticsScreen.news,
-    AnalyticsScreen.passport,
     AnalyticsScreen.community,
+    AnalyticsScreen.passport,
+    AnalyticsScreen.news,
     AnalyticsScreen.profile,
   ];
 
@@ -76,10 +76,11 @@ class _MainNavigationState extends State<_MainNavigation> {
 
   // Navigation & Information Architecture V2 — the long-term product
   // structure: five destinations answering five different user questions
-  // (Explore "where can I go", News "what's happening", Passport "where
-  // have I been/want to go" — in the centre since 2026-11-02, as the
-  // heart of the app — Community "what are other people doing",
-  // Profile "my identity and settings"). Rankings and Wishlist are no
+  // (Explore "where can I go", Community "what are other people doing",
+  // Passport "where have I been/want to go" — in the centre since
+  // 2026-11-02, as the heart of the app — News "what's happening",
+  // Profile "my identity and settings"). Community and News swapped
+  // places on 2026-11-30 (product owner). Rankings and Wishlist are no
   // longer their own tabs — both are still fully intact, just re-homed as
   // pushed screens reachable from Passport's own quick-access row (see
   // passport_screen.dart). See docs/Architecture/
@@ -87,9 +88,9 @@ class _MainNavigationState extends State<_MainNavigation> {
   // migration map.
   static const _screens = [
     ExploreScreen(),
-    NewsScreen(),
-    PassportScreen(),
     CommunityScreen(),
+    PassportScreen(),
+    NewsScreen(),
     ProfileScreen(),
   ];
 
@@ -107,17 +108,17 @@ class _MainNavigationState extends State<_MainNavigation> {
       label: 'Explore',
     ),
     FloatingNavDestination(
-      icon: Icons.article_outlined,
-      selectedIcon: Icons.article_rounded,
-      label: 'News',
+      icon: Icons.groups_outlined,
+      selectedIcon: Icons.groups_rounded,
+      label: 'Community',
     ),
     // The centre of the bar, and of the app: its own booklet icon, not
     // Material's book (decided 2026-11-02).
     FloatingNavDestination(iconBuilder: _passportIcon, label: 'Passport'),
     FloatingNavDestination(
-      icon: Icons.groups_outlined,
-      selectedIcon: Icons.groups_rounded,
-      label: 'Community',
+      icon: Icons.article_outlined,
+      selectedIcon: Icons.article_rounded,
+      label: 'News',
     ),
     FloatingNavDestination(
       icon: Icons.person_outline_rounded,
