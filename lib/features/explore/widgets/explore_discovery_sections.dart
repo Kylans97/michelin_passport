@@ -431,23 +431,29 @@ class MissingVenueCard extends StatelessWidget {
             children: [
               AspectRatio(
                 aspectRatio: 4 / 3,
+                // The dark green of the drawings on the cards beside it,
+                // with a light green emblem ringed in ivory (product
+                // owner, 2026-11-30: "dat groene vlak te licht … de
+                // donkere kleur groen … dat embleem in het midden licht
+                // groen met ivoor").
                 child: ColoredBox(
-                  color: AppColors.forestGreen,
+                  color: AppColors.deepGreen,
                   child: Center(
                     child: Container(
-                      width: 68,
-                      height: 68,
+                      width: 72,
+                      height: 72,
                       decoration: BoxDecoration(
                         shape: BoxShape.circle,
+                        color: AppColors.brandGreenLight,
                         border: Border.all(
-                          color: AppColors.ivory.withValues(alpha: 0.55),
-                          width: 0.8,
+                          color: AppColors.ivory.withValues(alpha: 0.7),
+                          width: 1,
                         ),
                       ),
-                      child: Icon(
+                      child: const Icon(
                         Icons.add_location_alt_outlined,
                         size: 28,
-                        color: AppColors.ivory.withValues(alpha: 0.9),
+                        color: AppColors.ivory,
                       ),
                     ),
                   ),
