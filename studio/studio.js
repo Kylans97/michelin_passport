@@ -1,4 +1,4 @@
-// Mantelier Studio — the admin dashboard (phase 1 of
+// Mantelier Studio: the admin dashboard (phase 1 of
 // docs/Architecture/VENUE_INSIGHTS_AND_SUBSCRIPTIONS_PLAN.md).
 //
 // Sign-in is the app account plus a code from an authenticator app.
@@ -12,7 +12,8 @@
 // names are venue-supplied text.
 
 import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/+esm";
-import { deviceRows, historyNote, websiteProblem, websiteTiles } from "./website.js";
+import { change, labelEvery, num, periodWords, share, ticks } from "./format.js";
+import { SMALL, historyNote, websiteProblem, websiteTiles } from "./website.js";
 
 const { supabaseUrl, supabaseAnonKey } = window.STUDIO_CONFIG;
 
@@ -38,9 +39,6 @@ function el(tag, props = {}, ...children) {
   for (const c of children) if (c != null) node.append(c);
   return node;
 }
-
-const fmt = new Intl.NumberFormat("en-GB");
-const num = (n) => (n == null ? "–" : fmt.format(n));
 
 // ---------------------------------------------------------------- sign-in
 
@@ -168,45 +166,512 @@ async function openDashboard() {
   await load();
 }
 
+// ---- the period, one control for Overview and Website
+
+let days = 30;
 let loadedDays = null;
 
-async function load() {
-  const days = Number($("period").value);
-  loadedDays = days;
-  const status = $("status");
-  status.className = "note";
-  status.textContent = "Loading…";
+document.querySelectorAll("#period-control [data-days]").forEach((b) =>
+  b.addEventListener("click", () => {
+    const d = Number(b.dataset.days);
+    if (d === days) return;
+    days = d;
+    document.querySelectorAll("#period-control [data-days]").forEach((x) => {
+      x.classList.toggle("is-on", x === b);
+      x.setAttribute("aria-checked", String(x === b));
+    });
+    if (activeTab === "website") loadWebsite();
+    else load();
+  }),
+);
 
-  const [report, insights, features] = await Promise.all([
-    supabase.rpc("admin_studio_report", { p_days: days }),
+const shortDate = (d) => new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+const stamp = (d) => new Date(d).toLocaleString("en-GB", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" });
+
+// ---- building blocks: headline numbers, lists, charts, tables
+
+const NS = "http://www.w3.org/2000/svg";
+function svg(tag, attrs = {}) {
+  const node = document.createElementNS(NS, tag);
+  for (const [k, v] of Object.entries(attrs)) node.setAttribute(k, v);
+  return node;
+}
+
+function badge(c) {
+  return c ? el("span", { class: `delta ${c.dir}`, text: c.text, title: c.title }) : null;
+}
+
+function empty(target, text) {
+  target.replaceChildren(el("div", { class: "empty" }, el("p", { text })));
+}
+
+/** Grey shapes where a panel's content will be, while it loads. */
+function skeleton(target, kind) {
+  if (kind === "chart") return target.replaceChildren(el("div", { class: "sk sk-chart" }));
+  const widths = [86, 70, 58, 40, 24];
+  target.replaceChildren(el("div", { class: "sk-rows" }, ...widths.map((w) => {
+    const bar = el("div", { class: "sk" });
+    bar.style.width = `${w}%`;
+    return bar;
+  })));
+}
+
+/** Headline numbers: [{ label, value, display, delta, detail, spark }]. */
+function kpis(target, tiles) {
+  target.style.setProperty("--n", tiles.length);
+  target.dataset.n = tiles.length;
+  target.replaceChildren(...tiles.map((t) => {
+    const detail = el("div", { class: "d" }, badge(t.delta), t.detail ? el("span", { text: t.detail }) : null);
+    return el("div", { class: "kpi" },
+      el("div", { class: "k", text: t.label }),
+      el("div", { class: `v${t.small ? " small" : ""}`, text: t.display ?? num(t.value) }),
+      detail.childNodes.length ? detail : null,
+      t.spark?.length > 1 ? el("div", { class: "spark", "aria-hidden": "true" }, sparkline(t.spark)) : null,
+    );
+  }));
+}
+
+function kpiSkeleton(target, count) {
+  target.style.setProperty("--n", count);
+  target.dataset.n = count;
+  target.replaceChildren(...Array.from({ length: count }, () =>
+    el("div", { class: "kpi" }, el("div", { class: "k", text: " " }), el("div", { class: "sk" }))));
+}
+
+/** The quieter numbers under the headline: [{ label, value, extra }]. */
+function strip(target, items) {
+  target.replaceChildren(...items.map((i) =>
+    el("div", {}, el("b", { text: num(i.value) }), el("span", { text: i.label }), i.extra ? el("small", { text: i.extra }) : null)));
+}
+
+/** A number in a panel's corner, with its change: "1,240 searches in 30 days ▲ 12%". */
+function panelStat(id, value, words, delta) {
+  const target = $(id);
+  if (value == null) return target.replaceChildren();
+  target.replaceChildren(...[el("b", { text: num(value) }), words, delta ? el("br") : null, badge(delta)].filter(Boolean));
+}
+
+function sparkline(values) {
+  const W = 200, H = 30;
+  const vs = values.map((v) => v ?? 0);
+  const max = Math.max(...vs), min = Math.min(...vs);
+  const x = (i) => 2 + ((W - 4) * i) / (vs.length - 1);
+  const y = (v) => H - 3 - ((H - 6) * (v - min)) / (max - min || 1);
+  const node = svg("svg", { viewBox: `0 0 ${W} ${H}`, preserveAspectRatio: "none" });
+  node.append(
+    svg("path", {
+      d: vs.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(""),
+      fill: "none", stroke: "var(--bar-soft)", "stroke-width": 1.5, "vector-effect": "non-scaling-stroke",
+    }),
+    svg("circle", { cx: x(vs.length - 1), cy: y(vs[vs.length - 1]), r: 2.5, fill: "var(--green-mid)" }),
+  );
+  return node;
+}
+
+/**
+ * A ranked list with a thin bar per row. Rows: { label, sub, value, extra };
+ * a null value is a group under 5: greyed, no bar. With share, each row
+ * also shows its part of the total. Longer than top: the rest behind
+ * "Show all".
+ */
+function renderBars(target, rows, emptyText = "Nothing in this period.", { share: withShare = false, top = 8 } = {}) {
+  if (!rows.length) return empty(target, emptyText);
+  const max = Math.max(...rows.map((r) => r.value ?? 0), 1);
+  const total = rows.reduce((sum, r) => sum + (r.value ?? 0), 0);
+  const list = el("div", { class: "rank" });
+  const draw = (all) => {
+    const shown = all ? rows : rows.slice(0, top);
+    list.replaceChildren(...shown.map((r) => {
+      const hidden = r.value == null;
+      const label = el("span", { class: "label", title: r.label }, r.label,
+        r.extra ? el("small", { text: ` · ${r.extra}` }) : null,
+        r.sub ? el("span", { class: "path", text: r.sub }) : null);
+      const fill = el("div", { class: "fill" });
+      fill.style.width = `${((r.value ?? 0) / max) * 100}%`;
+      return el("div", { class: `row${hidden ? " hidden" : ""}` },
+        label,
+        el("span", { class: "val", text: hidden ? "fewer than 5" : num(r.value) }),
+        el("span", { class: "pct", text: withShare && !hidden ? share(r.value, total) : "" }),
+        hidden ? null : el("div", { class: "track" }, fill),
+      );
+    }));
+    if (rows.length > top) {
+      const more = el("button", { type: "button", class: "more", text: all ? "Show fewer" : `Show all ${rows.length}` });
+      more.addEventListener("click", () => draw(!all));
+      list.append(more);
+    }
+  };
+  draw(false);
+  target.replaceChildren(list);
+}
+
+// ---- the tooltip, shared by every chart
+
+const tip = $("tip");
+function showTip(node, value, line) {
+  const r = node.getBoundingClientRect();
+  tip.replaceChildren(el("b", { text: value }), line);
+  tip.hidden = false;
+  const half = tip.offsetWidth / 2 + 8;
+  tip.style.left = `${Math.min(Math.max(r.left + r.width / 2, half), window.innerWidth - half)}px`;
+  tip.style.top = `${r.top}px`;
+}
+const hideTip = () => { tip.hidden = true; };
+window.addEventListener("scroll", hideTip, { passive: true });
+
+/** Gridlines and their numbers; returns the y scale. */
+function axes(node, W, H, padL, padB, padT, max) {
+  const marks = ticks(max);
+  const top = marks[marks.length - 1];
+  const y = (v) => padT + (H - padB - padT) * (1 - v / top);
+  for (const t of marks) {
+    node.append(svg("line", { x1: padL, x2: W, y1: y(t), y2: y(t), class: t ? "gridline" : "baseline" }));
+    const text = svg("text", { x: padL - 8, y: y(t) + 3.5, "text-anchor": "end", class: "axis" });
+    text.textContent = num(t);
+    node.append(text);
+  }
+  return y;
+}
+
+/**
+ * Columns, one per row. [label](row, long) names the column; a null value
+ * is a group under 5, drawn as a hairline. With partial, the last column
+ * is the period still running, drawn lighter and named as such.
+ */
+function renderColumns(target, rows, key, label, { W = 560, partial = null, emptyText = "Nothing to show yet." } = {}) {
+  if (!rows.some((r) => r[key] !== 0)) return empty(target, emptyText);
+  const H = 210, padL = 40, padB = 24, padT = 10;
+  const values = rows.map((r) => r[key]);
+  const node = svg("svg", { viewBox: `0 0 ${W} ${H}`, role: "img" });
+  const y = axes(node, W, H, padL, padB, padT, Math.max(...values.map((v) => v ?? 0)));
+  const step = (W - padL) / values.length;
+  const show = labelEvery(values.length);
+  values.forEach((v, i) => {
+    const x = padL + i * step + step * 0.2;
+    const w = step * 0.6;
+    const hidden = v == null;
+    const isPartial = partial && i === values.length - 1;
+    const top = hidden ? H - padB - 2 : Math.min(y(v), H - padB - 2);
+    const col = svg("rect", {
+      x, y: top, width: w, height: H - padB - top, rx: Math.min(3, w / 3),
+      class: `col${hidden ? " hidden" : ""}${isPartial ? " partial" : ""}`,
+    });
+    const hit = svg("rect", { x: padL + i * step, y: padT, width: step, height: H - padB - padT, fill: "transparent" });
+    hit.addEventListener("mouseenter", () => {
+      col.classList.add("is-hot");
+      showTip(col, hidden ? "fewer than 5" : num(v), `${label(rows[i], true)}${isPartial ? " · so far" : ""}`);
+    });
+    hit.addEventListener("mouseleave", () => { col.classList.remove("is-hot"); hideTip(); });
+    node.append(col, hit);
+    if (show(i)) {
+      const text = svg("text", { x: x + w / 2, y: H - 6, "text-anchor": "middle", class: "axis" });
+      text.textContent = label(rows[i], false);
+      node.append(text);
+    }
+  });
+  const last = values[values.length - 1];
+  node.setAttribute("aria-label", `Column chart, ${values.length} columns, the last ${last == null ? "fewer than 5" : num(last)}`);
+  target.className = "chart";
+  const legend = partial
+    ? el("div", { class: "legend" },
+      el("span", {}, swatch("var(--green-mid)"), "Complete"),
+      el("span", {}, swatch("var(--bar-soft)"), partial))
+    : null;
+  target.replaceChildren(...[legend, node].filter(Boolean));
+}
+
+function swatch(color) {
+  const i = el("i");
+  i.style.background = color;
+  return i;
+}
+
+/** A line over a soft area, for a running total; hover shows each point. */
+function renderLine(target, rows, key, label, { W = 560 } = {}) {
+  if (!rows.length) return empty(target, "Nothing to show yet.");
+  const H = 210, padL = 40, padB = 24, padT = 10;
+  const values = rows.map((r) => r[key] ?? 0);
+  const node = svg("svg", { viewBox: `0 0 ${W} ${H}`, role: "img" });
+  const y = axes(node, W, H, padL, padB, padT, Math.max(...values));
+  const x = (i) => padL + 8 + ((W - padL - 16) * i) / Math.max(values.length - 1, 1);
+  const d = values.map((v, i) => `${i ? "L" : "M"}${x(i).toFixed(1)},${y(v).toFixed(1)}`).join("");
+  node.append(
+    svg("path", { d: `${d}L${x(values.length - 1)},${H - padB}L${x(0)},${H - padB}Z`, fill: "var(--green-wash)", opacity: 0.7 }),
+    svg("path", { d, fill: "none", stroke: "var(--green-mid)", "stroke-width": 2, "stroke-linejoin": "round" }),
+    svg("circle", { cx: x(values.length - 1), cy: y(values[values.length - 1]), r: 3.5, fill: "var(--green)" }),
+  );
+  const show = labelEvery(values.length);
+  rows.forEach((r, i) => {
+    if (!show(i)) return;
+    const text = svg("text", { x: x(i), y: H - 6, "text-anchor": "middle", class: "axis" });
+    text.textContent = label(r, false);
+    node.append(text);
+  });
+  const cross = svg("line", { y1: padT, y2: H - padB, stroke: "var(--line)", visibility: "hidden" });
+  const dot = svg("circle", { r: 4, fill: "var(--card)", stroke: "var(--green)", "stroke-width": 2, visibility: "hidden" });
+  const hit = svg("rect", { x: padL, y: padT, width: W - padL, height: H - padB - padT, fill: "transparent" });
+  node.append(cross, dot, hit);
+  hit.addEventListener("mousemove", (e) => {
+    const box = node.getBoundingClientRect();
+    const px = ((e.clientX - box.left) * W) / box.width;
+    const i = Math.max(0, Math.min(values.length - 1, Math.round(((px - padL - 8) / (W - padL - 16)) * (values.length - 1))));
+    for (const [a, v] of [["x1", x(i)], ["x2", x(i)]]) cross.setAttribute(a, v);
+    dot.setAttribute("cx", x(i));
+    dot.setAttribute("cy", y(values[i]));
+    cross.setAttribute("visibility", "visible");
+    dot.setAttribute("visibility", "visible");
+    showTip(dot, num(values[i]), label(rows[i], true));
+  });
+  hit.addEventListener("mouseleave", () => {
+    cross.setAttribute("visibility", "hidden");
+    dot.setAttribute("visibility", "hidden");
+    hideTip();
+  });
+  node.setAttribute("aria-label", `Line chart, from ${num(values[0])} to ${num(values[values.length - 1])}`);
+  target.className = "chart";
+  target.replaceChildren(node);
+}
+
+/**
+ * A table. Columns: { label, value(row), sort?(row) → number, bar? }.
+ * A column with sort gets a header button; bar adds a small bar beside
+ * the number. rank numbers the rows; top hides the rest behind "Show all".
+ */
+function table(target, columns, rows, emptyText, { rank = false, top = Infinity } = {}) {
+  if (!rows.length) return empty(target, emptyText);
+  let order = rows;
+  let sortedBy = null;
+  let all = false;
+  const maxOf = new Map(columns.filter((c) => c.bar).map((c) => [c, Math.max(...rows.map((r) => c.sort(r) ?? 0), 1)]));
+  const tableNode = el("table");
+  const more = el("button", { type: "button", class: "more table-more" });
+  more.addEventListener("click", () => { all = !all; draw(); });
+
+  const draw = () => {
+    const head = el("tr", {}, ...columns.map((c) => {
+      const th = el("th", c === sortedBy ? { class: "sorted", "aria-sort": "descending" } : {});
+      if (!c.sort) {
+        th.textContent = c.label;
+        return th;
+      }
+      const b = el("button", { type: "button", text: `${c.label}${c === sortedBy ? " ↓" : ""}`, title: `Sort by ${c.label.toLowerCase()}` });
+      b.addEventListener("click", () => {
+        sortedBy = c;
+        order = [...rows].sort((a, z) => (c.sort(z) ?? -1) - (c.sort(a) ?? -1));
+        draw();
+      });
+      th.append(b);
+      return th;
+    }));
+    const shown = all ? order : order.slice(0, top);
+    const body = shown.map((row, n) =>
+      el("tr", {}, ...columns.map((c, ci) => {
+        const value = c.value(row);
+        const td = el("td");
+        if (ci === 0 && rank) td.append(el("span", { class: "r", text: String(n + 1) }));
+        if (value instanceof Node) td.append(value);
+        else if (c.bar && typeof value === "number") {
+          const bar = el("i");
+          bar.style.width = `${Math.round((60 * value) / maxOf.get(c))}px`;
+          td.append(el("div", { class: "inline" }, bar, num(value)));
+        } else td.append(typeof value === "number" ? num(value) : value ?? "");
+        if (value === 0) td.classList.add("zero");
+        return td;
+      })),
+    );
+    tableNode.replaceChildren(el("thead", {}, head), el("tbody", {}, ...body));
+    more.textContent = all ? "Show fewer" : `Show all ${rows.length}`;
+    more.hidden = rows.length <= top;
+  };
+  draw();
+  target.replaceChildren(tableNode, more);
+}
+
+/** A name with a grey line under it, for the first cell of a row. */
+function nameCell(name, where) {
+  const cell = document.createDocumentFragment();
+  cell.append(el("span", { class: "name", text: name }), el("span", { class: "where", text: where }));
+  return cell;
+}
+
+const weekLabel = (w, long) => long
+  ? `Week of ${new Date(w.week).toLocaleDateString("en-GB", { day: "numeric", month: "long" })}`
+  : shortDate(w.week);
+
+const monthLabel = (m, long) => new Date(`${m.month}-01`).toLocaleDateString(
+  "en-GB", long ? { month: "long", year: "numeric" } : { month: "short" });
+
+const dayLabel = (d, long) => new Date(`${d.date}T00:00:00Z`).toLocaleDateString(
+  "en-GB", long ? { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" } : { day: "numeric", month: "short", timeZone: "UTC" });
+
+function titleCase(s) {
+  return (s ?? "").replace(/_/g, " ").replace(/^\w/, (c) => c.toUpperCase());
+}
+
+// ---- Overview
+
+const overviewLists = [
+  "screens", "explore", "countries", "ages", "trips", "wine-verdicts", "wine-settings",
+  "vineyards", "journeys", "wishlist-kinds", "sign-in", "friends", "reach", "news",
+  "venues", "events", "top-estates",
+];
+
+let loadRequest = 0;
+
+async function load() {
+  const d = days;
+  const request = ++loadRequest;
+  const status = $("status");
+  status.className = "asof";
+  status.textContent = "Loading…";
+  const page = $("tab-overview");
+  if (loadedDays == null) {
+    kpiSkeleton($("tiles"), 4);
+    kpiSkeleton($("wine-tiles"), 2);
+    skeleton($("chart-members"), "chart");
+    skeleton($("chart-active"), "chart");
+    overviewLists.forEach((id) => skeleton($(id), "rows"));
+  } else {
+    page.classList.add("is-loading");
+  }
+
+  const [report, insights, features, compare] = await Promise.all([
+    supabase.rpc("admin_studio_report", { p_days: d }),
     supabase.rpc("admin_get_member_insights"),
-    supabase.rpc("admin_studio_features_report", { p_days: days }),
+    supabase.rpc("admin_studio_features_report", { p_days: d }),
+    supabase.rpc("admin_studio_compare", { p_days: d }),
     loadCountries(),
   ]);
+  if (request !== loadRequest) return; // a newer period was picked meanwhile
+  page.classList.remove("is-loading");
 
   if (report.error) {
     const msg = report.error.message ?? "";
     if (msg.includes("not_admin")) return show("denied");
     if (msg.includes("mfa_required")) return route();
-    status.className = "note error";
+    status.className = "asof error";
     status.textContent = `Could not load the studio: ${msg}`;
     return;
   }
+  loadedDays = d;
 
   const r = report.data;
-  const when = new Date(r.generated_at).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" });
-  status.textContent = `Last ${r.days} days · as of ${when}`;
+  // The comparison is its own report (20261102170000). Without it, every
+  // number still shows, only without its change.
+  const cmp = compare.error ? null : compare.data;
+  const since = new Date(new Date(r.generated_at).getTime() - r.days * 86400000);
+  status.textContent = [
+    `Last ${periodWords(r.days)}, ${shortDate(since)} to ${shortDate(r.generated_at)}`,
+    cmp ? `compared with the ${periodWords(r.days)} before` : null,
+    `updated ${stamp(r.generated_at)}`,
+  ].filter(Boolean).join(" · ");
 
-  renderTiles(r);
-  renderColumns($("chart-members"), r.weekly, "members_total", weekLabel);
-  renderColumns($("chart-active"), r.weekly, "active_members", weekLabel);
-  renderBars($("screens"), r.screens.map((s) => ({ label: titleCase(s.screen), value: s.opens, extra: `${num(s.members)} members` })));
-  renderExplore(r.explore);
+  const delta = (key) => (cmp ? change(cmp.current[key], cmp.previous[key], r.days) : null);
+  const inPeriod = `in ${periodWords(r.days)}`;
+
+  renderTiles(r, cmp, delta);
+  renderLine($("chart-members"), r.weekly, "members_total", weekLabel);
+  renderColumns($("chart-active"), r.weekly, "active_members", weekLabel,
+    { partial: "This week so far", emptyText: "No member active in these weeks yet." });
+
+  const screenOpens = r.screens.reduce((sum, s) => sum + s.opens, 0);
+  panelStat("screens-stat", screenOpens, `opens ${inPeriod}`, delta("screen_opens"));
+  renderBars($("screens"), r.screens.map((s) => ({ label: titleCase(s.screen), value: s.opens, extra: `${num(s.members)} members` })),
+    "No screens opened in this period.", { share: true, top: 8 });
+
+  const x = r.explore;
+  panelStat("explore-stat", x.searches, `searches ${inPeriod}`, delta("searches"));
+  renderBars($("explore"), x.searches || x.filters ? [
+    { label: "Searches", value: x.searches, extra: `${num(x.search_members)} members` },
+    { label: "Filter changes", value: x.filters, extra: `${num(x.filter_members)} members` },
+  ] : [], "No searches or filters in this period.");
+
+  panelStat("venues-stat", cmp?.current.venue_opens ?? null, `venue opens ${inPeriod}`, delta("venue_opens"));
   renderVenues(r.top_venues);
+  panelStat("events-stat", cmp?.current.event_opens ?? null, `event opens ${inPeriod}`, delta("event_opens"));
   renderEvents(r.top_events);
+
   renderInsights(insights.data ?? []);
-  renderBars($("trips"), r.trip_countries.map((t) => ({ label: countryLabel(t.country), value: t.trips })), "No upcoming trips yet.");
-  renderFeatures(features, r.days);
+  panelStat("trips-stat", cmp?.current.trips_planned ?? null, `trips planned ${inPeriod}`, delta("trips_planned"));
+  renderBars($("trips"), r.trip_countries.map((t) => ({ label: countryLabel(t.country), value: t.trips })),
+    "No upcoming trips yet.", { share: true });
+  renderFeatures(features, r.days, delta, cmp);
+}
+
+function renderTiles(r, cmp, delta) {
+  const o = r.overview;
+  const w = r.weekly;
+  const before = cmp ? `${num(cmp.previous.new_members)} the ${periodWords(r.days)} before` : `in ${periodWords(r.days)}`;
+  kpis($("tiles"), [
+    {
+      label: "Members", value: o.members,
+      delta: cmp ? change(cmp.current.members_at_end, cmp.previous.members_at_end, r.days) : null,
+      detail: `${num(o.members - o.new_members)} at the start`,
+      spark: w.map((x) => x.members_total),
+    },
+    { label: "New members", value: o.new_members, delta: delta("new_members"), detail: before, spark: w.map((x) => x.new_members) },
+    {
+      label: "Active members", value: o.active_members, delta: delta("active_members"),
+      detail: o.members ? `${Math.round((100 * o.active_members) / o.members)}% of all members` : null,
+      spark: w.map((x) => x.active_members),
+    },
+    {
+      label: "Visits recorded", value: o.visits_in_period, delta: delta("visits"),
+      detail: `${num(o.visits)} in total`,
+    },
+  ]);
+  const added = (key) => (cmp ? `+${num(cmp.current[key])} in ${periodWords(r.days)}` : null);
+  strip($("strip"), [
+    { label: "Follows", value: o.follows, extra: added("new_follows") },
+    { label: "Wishlist saves", value: o.wishlist, extra: added("wishlist_added") },
+    { label: "Trips planned", value: o.trips, extra: added("trips_planned") },
+    { label: "Venues with a manager", value: o.managed_venues },
+    { label: "Upcoming events", value: o.upcoming_events },
+  ]);
+}
+
+const typeLabel = { restaurant: "Restaurant", hotel: "Hotel", private_chef: "Private chef" };
+
+function renderVenues(rows) {
+  table($("venues"), [
+    { label: "Venue", value: (v) => nameCell(v.name ?? "Unknown venue",
+      [typeLabel[v.venue_type], v.city, v.country].filter(Boolean).join(" · ")) },
+    { label: "Opens", value: (v) => v.opens, sort: (v) => v.opens, bar: true },
+    { label: "Members", value: (v) => v.visitors, sort: (v) => v.visitors },
+    { label: "Website", value: (v) => v.website, sort: (v) => v.website },
+    { label: "Booking", value: (v) => v.booking, sort: (v) => v.booking },
+    { label: "Phone", value: (v) => v.phone, sort: (v) => v.phone },
+    { label: "Directions", value: (v) => v.directions, sort: (v) => v.directions },
+    { label: "New followers", value: (v) => v.follows, sort: (v) => v.follows },
+  ], rows, "No venue activity in this period.", { rank: true, top: 10 });
+}
+
+const longDate = (d) => new Date(d).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" });
+
+function renderEvents(rows) {
+  table($("events"), [
+    { label: "Event", value: (e) => nameCell(e.name,
+      [e.start_date ? longDate(e.start_date) : null, e.city, e.country].filter(Boolean).join(" · ")) },
+    { label: "Opens", value: (e) => e.opens, sort: (e) => e.opens, bar: true },
+    { label: "Interested", value: (e) => e.interested, sort: (e) => e.interested },
+    { label: "Going", value: (e) => e.going, sort: (e) => e.going },
+    { label: "Attended", value: (e) => e.attended, sort: (e) => e.attended },
+  ], rows, "No event activity in this period.", { rank: true, top: 10 });
+}
+
+const ageOrder = ["16-24", "25-34", "35-44", "45-54", "55-64", "65+", "none"];
+
+function renderInsights(rows) {
+  const countries = rows
+    .filter((r) => r.dimension === "country")
+    .sort((a, b) => (b.members ?? 0) - (a.members ?? 0))
+    .map((r) => ({ label: countryLabel(r.bucket), value: r.members }));
+  const ages = rows
+    .filter((r) => r.dimension === "age")
+    .sort((a, b) => ageOrder.indexOf(a.bucket) - ageOrder.indexOf(b.bucket))
+    .map((r) => ({ label: r.bucket === "none" ? "Not given" : r.bucket, value: r.members }));
+  renderBars($("countries"), countries, "No members yet.", { share: true });
+  renderBars($("ages"), ages, "No members yet.", { share: true, top: 10 });
 }
 
 // ------------------------------------------------- since the first report
@@ -221,277 +686,107 @@ const featurePanels = [
   "wishlist-kinds", "sign-in", "friends", "reach", "news",
 ];
 
-function renderFeatures(res, days) {
+function renderFeatures(res, days, delta, cmp) {
   if (res.error || !res.data) {
     const msg = `Could not load: ${res.error?.message ?? "no data"}`;
     $("wine-tiles").replaceChildren();
-    featurePanels.forEach((id) => $(id).replaceChildren(el("p", { class: "empty", text: msg })));
+    $("wine-strip").replaceChildren();
+    featurePanels.forEach((id) => empty($(id), msg));
     return;
   }
+  const inPeriod = `in ${periodWords(days)}`;
   const f = res.data;
   const w = f.wine;
-  const tiles = [
-    ["Wines logged", w.logged_on_visits + w.kept_in_cellar, `${num(w.added_in_period)} in ${days} days`],
-    ["At a visit", w.logged_on_visits, "on a restaurant or hotel visit"],
-    ["In the Cellar", w.kept_in_cellar, "kept without a visit"],
-    ["Members logging wine", w.members, `${num(w.members_in_period)} in ${days} days`],
-    ["With a note", w.with_note, "a line to remember it by"],
-    ["Linked to an estate", w.linked_to_estate, null],
-  ];
-  $("wine-tiles").replaceChildren(
-    ...tiles.map(([k, v, d]) =>
-      el("div", { class: "tile" },
-        el("div", { class: "k", text: k }),
-        el("div", { class: "v", text: num(v) }),
-        d ? el("div", { class: "d", text: d }) : null,
-      ),
-    ),
-  );
   const wines = w.logged_on_visits + w.kept_in_cellar;
+  kpis($("wine-tiles"), [
+    { label: "Wines logged", value: w.added_in_period, delta: delta("wines_added"), detail: `${inPeriod} · ${num(wines)} in total` },
+    { label: "Members logging wine", value: w.members_in_period, delta: delta("wine_members"), detail: `${inPeriod} · ${num(w.members)} in total` },
+  ]);
+  strip($("wine-strip"), [
+    { label: "At a visit", value: w.logged_on_visits },
+    { label: "In the Cellar, without a visit", value: w.kept_in_cellar },
+    { label: "With a note", value: w.with_note },
+    { label: "Linked to an estate", value: w.linked_to_estate },
+  ]);
   renderBars($("wine-verdicts"), wines ? [
     { label: "Would drink again", value: w.again },
     { label: "It was fine", value: w.fine },
     { label: "Not for me", value: w.not_for_me },
     { label: "No verdict", value: w.no_verdict },
-  ] : [], "No wines logged yet.");
+  ] : [], "No wines logged yet.", { share: true });
   renderBars($("wine-settings"), w.kept_in_cellar ? [
     { label: "At home", value: w.cellar_home },
     { label: "At an estate", value: w.cellar_estate },
     { label: "Somewhere else", value: w.cellar_elsewhere },
-  ] : [], "No wines kept without a visit yet.");
+  ] : [], "No wines kept without a visit yet.", { share: true });
+
   const v = f.vineyards;
-  renderBars($("vineyards"), [
-    { label: "Visits", value: v.visits, extra: `${num(v.visits_in_period)} in ${days} days` },
-    { label: "Visitors", value: v.visitors },
+  panelStat("vineyards-stat", v.visits_in_period, `visits ${inPeriod}`, delta("estate_visits"));
+  renderBars($("vineyards"), v.visits || v.wishlist ? [
+    { label: "Visits", value: v.visits },
+    { label: "Members who visited", value: v.visitors },
     { label: "Wishlist saves", value: v.wishlist },
-  ]);
+  ] : [], "No estate visited or saved yet.");
   table($("top-estates"), [
-    { label: "Estate", value: (e) => {
-      const cell = document.createDocumentFragment();
-      cell.append(e.name, el("span", { class: "where", text: [e.region, countryLabel(e.country)].filter(Boolean).join(" · ") }));
-      return cell;
-    } },
-    { label: "Wines", value: (e) => e.wines },
-    { label: "Visits", value: (e) => e.visits },
-    { label: "Wishlist", value: (e) => e.wishlist },
-  ], f.top_estates, "No estate linked, visited or saved yet.");
+    { label: "Estate", value: (e) => nameCell(e.name, [e.region, countryLabel(e.country)].filter(Boolean).join(" · ")) },
+    { label: "Wines", value: (e) => e.wines, sort: (e) => e.wines, bar: true },
+    { label: "Visits", value: (e) => e.visits, sort: (e) => e.visits },
+    { label: "Wishlist", value: (e) => e.wishlist, sort: (e) => e.wishlist },
+  ], f.top_estates, "No estate linked, visited or saved yet.", { rank: true });
 
   const j = f.journeys;
-  renderBars($("journeys"), [
-    { label: "Travels", value: j.travels, extra: `${num(j.travels_in_period)} in ${days} days` },
+  panelStat("journeys-stat", j.travels_in_period, `travelled ${inPeriod}`, delta("journey_travels"));
+  renderBars($("journeys"), j.travels || j.wishlist ? [
+    { label: "Travels", value: j.travels },
     { label: "Travellers", value: j.travellers },
     { label: "Wishlist saves", value: j.wishlist },
     ...j.top.map((t) => ({
       label: t.name, value: t.travels + t.wishlist,
       extra: `${num(t.travels)} travelled, ${num(t.wishlist)} saved`,
     })),
-  ]);
+  ] : [], "No train or ship travelled or saved yet.");
   const kindLabel = { restaurant: "Restaurants", hotel: "Hotels", event: "Events", journey: "Trains and ships", vineyard: "Estates" };
+  panelStat("wishlist-stat", cmp?.current.wishlist_added ?? null, `added ${inPeriod}`, delta("wishlist_added"));
   renderBars($("wishlist-kinds"), Object.entries(f.wishlist)
     .sort((a, b) => b[1] - a[1])
-    .map(([k, n]) => ({ label: kindLabel[k] ?? titleCase(k), value: n })), "No wishlist saves yet.");
+    .map(([k, n]) => ({ label: kindLabel[k] ?? titleCase(k), value: n })), "No wishlist saves yet.", { share: true });
 
   const s = f.sign_in;
-  renderBars($("sign-in"), [
-    { label: "Apple", value: s.apple, extra: `+${num(s.apple_in_period)}` },
-    { label: "Email code", value: s.email_code, extra: `+${num(s.email_code_in_period)}` },
-    { label: "Password", value: s.password, extra: `+${num(s.password_in_period)}` },
-  ]);
+  renderBars($("sign-in"), s.apple + s.email_code + s.password ? [
+    { label: "Apple", value: s.apple, extra: `${num(s.apple_in_period)} new` },
+    { label: "Email code", value: s.email_code, extra: `${num(s.email_code_in_period)} new` },
+    { label: "Password", value: s.password, extra: `${num(s.password_in_period)} new` },
+  ] : [], "No accounts yet.", { share: true });
   const fr = f.friends;
-  renderBars($("friends"), [
-    { label: "Friendships", value: fr.accepted, extra: `${num(fr.accepted_in_period)} in ${days} days` },
+  panelStat("friends-stat", fr.accepted_in_period, `new ${inPeriod}`, delta("friendships"));
+  renderBars($("friends"), fr.accepted || fr.pending ? [
+    { label: "Friendships", value: fr.accepted },
     { label: "Members with a friend", value: fr.members_with_friends },
     { label: "Requests waiting", value: fr.pending },
-  ]);
+  ] : [], "No friendships yet.");
   const b = f.booking, p = f.push;
   renderBars($("reach"), [
     { label: "Booking reminders", value: b.reminders, extra: `${num(b.upcoming)} still to come` },
     { label: "Members with a reminder", value: b.members },
     { label: "Devices for push", value: p.devices, extra: `${num(p.members)} members` },
-    { label: "Seen in this period", value: p.seen_in_period },
+    { label: "Devices seen in this period", value: p.seen_in_period },
   ]);
   const n = f.news;
-  renderBars($("news"), [
-    { label: "Opens", value: n.opens, extra: `${num(n.readers)} readers` },
-    ...n.top.map((a) => ({ label: a.title, value: a.opens, extra: `${num(a.readers)} readers` })),
-  ], "No articles opened in this period.");
+  panelStat("news-stat", n.opens, `opens by ${num(n.readers)} readers`, delta("news_opens"));
+  renderBars($("news"), n.top.map((a) => ({ label: a.title, value: a.opens, extra: `${num(a.readers)} readers` })),
+    "No articles opened in this period.");
 }
 
-$("period").addEventListener("change", () => (activeTab === "website" ? loadWebsite() : load()));
+// ---- the section index follows the scroll
 
-function titleCase(s) {
-  return (s ?? "").replace(/_/g, " ").replace(/^\w/, (c) => c.toUpperCase());
-}
-
-function renderTiles(r) {
-  const o = r.overview;
-  const tiles = [
-    ["Members", o.members, `+${num(o.new_members)} in ${r.days} days`],
-    ["Active members", o.active_members, `in ${r.days} days`],
-    ["Visits recorded", o.visits, `${num(o.visits_in_period)} in ${r.days} days`],
-    ["Follows", o.follows, "restaurants, hotels, chefs"],
-    ["Wishlist saves", o.wishlist, null],
-    ["Trips", o.trips, null],
-    ["Managed venues", o.managed_venues, "with an active manager"],
-    ["Upcoming events", o.upcoming_events, "published"],
-  ];
-  $("tiles").replaceChildren(
-    ...tiles.map(([k, v, d]) =>
-      el("div", { class: "tile" },
-        el("div", { class: "k", text: k }),
-        el("div", { class: "v", text: num(v) }),
-        d ? el("div", { class: "d", text: d }) : null,
-      ),
-    ),
-  );
-}
-
-function renderBars(target, rows, emptyText = "Nothing in this period.") {
-  if (!rows.length) return target.replaceChildren(el("p", { class: "empty", text: emptyText }));
-  const max = Math.max(...rows.map((r) => r.value ?? 0), 1);
-  target.replaceChildren(
-    el("div", { class: "hbars" },
-      ...rows.map((r) => {
-        const fill = el("div", { class: "fill" });
-        fill.style.width = `${((r.value ?? 0) / max) * 100}%`;
-        const numCell = el("span", { class: "num", text: r.value == null ? "fewer than 5" : num(r.value) });
-        if (r.extra) numCell.append(" ", el("small", { text: `· ${r.extra}` }));
-        return el("div", { class: "hbar" },
-          el("span", { class: "label", title: r.label }, r.label, r.sub ? el("span", { class: "path", text: r.sub }) : null),
-          el("div", { class: "track" }, fill),
-          numCell,
-        );
-      }),
-    ),
-  );
-}
-
-// A small column chart in SVG, one column per row. [label] gives each
-// column's axis label and tooltip; a null value is a group under 5 and is
-// drawn as a hairline with "fewer than 5" in its tooltip.
-function renderColumns(target, rows, key, label = (r) => r.week, W = 560) {
-  const H = 200, padL = 36, padB = 24, padT = 10;
-  const values = rows.map((r) => r[key]);
-  const max = Math.max(...values.map((v) => v ?? 0), 1);
-  const step = (W - padL) / Math.max(values.length, 1);
-  const ns = "http://www.w3.org/2000/svg";
-  const svg = document.createElementNS(ns, "svg");
-  svg.setAttribute("viewBox", `0 0 ${W} ${H}`);
-  svg.setAttribute("role", "img");
-
-  const scale = (v) => padT + (H - padB - padT) * (1 - v / max);
-  for (const t of [0, 0.5, 1]) {
-    const y = scale(max * t);
-    const line = document.createElementNS(ns, "line");
-    Object.entries({ x1: padL, x2: W, y1: y, y2: y, class: "gridline" }).forEach(([a, b]) => line.setAttribute(a, b));
-    const text = document.createElementNS(ns, "text");
-    Object.entries({ x: padL - 6, y: y + 3, "text-anchor": "end", class: "axis" }).forEach(([a, b]) => text.setAttribute(a, b));
-    text.textContent = num(Math.round(max * t));
-    svg.append(line, text);
+const indexLinks = [...document.querySelectorAll(".index a")];
+const sectionObserver = new IntersectionObserver((entries) => {
+  for (const e of entries) {
+    if (!e.isIntersecting) continue;
+    indexLinks.forEach((a) => a.classList.toggle("is-on", a.getAttribute("href") === `#${e.target.id}`));
   }
-  values.forEach((v, i) => {
-    const x = padL + i * step + step * 0.18;
-    const hidden = v == null;
-    const y = hidden ? H - padB - 2 : scale(v);
-    const rect = document.createElementNS(ns, "rect");
-    Object.entries({
-      x, y, width: step * 0.64, height: Math.max(H - padB - y, 2), rx: 3,
-      fill: hidden ? "var(--line)" : "var(--bar)",
-    }).forEach(([a, b]) => rect.setAttribute(a, b));
-    const title = document.createElementNS(ns, "title");
-    title.textContent = `${label(rows[i], true)}: ${hidden ? "fewer than 5" : num(v)}`;
-    rect.append(title);
-    svg.append(rect);
-    const every = Math.ceil(values.length / 6);
-    if (i % every === 0 || i === values.length - 1) {
-      const text = document.createElementNS(ns, "text");
-      Object.entries({ x: x + step * 0.32, y: H - 6, "text-anchor": "middle", class: "axis" }).forEach(([a, b]) => text.setAttribute(a, b));
-      text.textContent = label(rows[i], false);
-      svg.append(text);
-    }
-  });
-  target.className = "chart";
-  target.replaceChildren(svg);
-}
-
-const weekLabel = (w, long) => long
-  ? `Week of ${w.week}`
-  : new Date(w.week).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
-
-const monthLabel = (m, long) => new Date(`${m.month}-01`).toLocaleDateString(
-  "en-GB", long ? { month: "long", year: "numeric" } : { month: "short" });
-
-function renderExplore(x) {
-  renderBars($("explore"), [
-    { label: "Searches", value: x.searches, extra: `${num(x.search_members)} members` },
-    { label: "Filter changes", value: x.filters, extra: `${num(x.filter_members)} members` },
-  ]);
-}
-
-function table(target, columns, rows, emptyText) {
-  if (!rows.length) return target.replaceChildren(el("p", { class: "empty", text: emptyText }));
-  const head = el("tr", {}, ...columns.map((c) => el("th", { text: c.label })));
-  const body = rows.map((row) =>
-    el("tr", {}, ...columns.map((c) => {
-      const value = c.value(row);
-      if (value instanceof Node) return el("td", {}, value);
-      const td = el("td", { text: typeof value === "number" ? num(value) : value ?? "" });
-      if (value === 0) td.classList.add("zero");
-      return td;
-    })),
-  );
-  target.replaceChildren(el("table", {}, el("thead", {}, head), el("tbody", {}, ...body)));
-}
-
-const typeLabel = { restaurant: "Restaurant", hotel: "Hotel", private_chef: "Private chef" };
-
-function renderVenues(rows) {
-  table($("venues"), [
-    { label: "Venue", value: (v) => {
-      const cell = document.createDocumentFragment();
-      cell.append(v.name ?? "Unknown venue",
-        el("span", { class: "where", text: [typeLabel[v.venue_type], v.city, v.country].filter(Boolean).join(" · ") }));
-      return cell;
-    } },
-    { label: "Opens", value: (v) => v.opens },
-    { label: "Visitors", value: (v) => v.visitors },
-    { label: "Website", value: (v) => v.website },
-    { label: "Booking", value: (v) => v.booking },
-    { label: "Phone", value: (v) => v.phone },
-    { label: "Directions", value: (v) => v.directions },
-    { label: "New followers", value: (v) => v.follows },
-  ], rows, "No venue activity in this period.");
-}
-
-function renderEvents(rows) {
-  table($("events"), [
-    { label: "Event", value: (e) => {
-      const cell = document.createDocumentFragment();
-      const date = e.start_date ? new Date(e.start_date).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : null;
-      cell.append(e.name, el("span", { class: "where", text: [date, e.city, e.country].filter(Boolean).join(" · ") }));
-      return cell;
-    } },
-    { label: "Opens", value: (e) => e.opens },
-    { label: "Interested", value: (e) => e.interested },
-    { label: "Going", value: (e) => e.going },
-    { label: "Attended", value: (e) => e.attended },
-  ], rows, "No event activity in this period.");
-}
-
-const ageOrder = ["16-24", "25-34", "35-44", "45-54", "55-64", "65+", "none"];
-
-function renderInsights(rows) {
-  const countries = rows
-    .filter((r) => r.dimension === "country")
-    .sort((a, b) => (b.members ?? 0) - (a.members ?? 0))
-    .map((r) => ({ label: countryLabel(r.bucket), value: r.members }));
-  const ages = rows
-    .filter((r) => r.dimension === "age")
-    .sort((a, b) => ageOrder.indexOf(a.bucket) - ageOrder.indexOf(b.bucket))
-    .map((r) => ({ label: r.bucket === "none" ? "Not given" : r.bucket, value: r.members }));
-  renderBars($("countries"), countries, "No members yet.");
-  renderBars($("ages"), ages, "No members yet.");
-}
+}, { rootMargin: "-50px 0px -70% 0px" });
+document.querySelectorAll("#tab-overview section.s").forEach((s) => sectionObserver.observe(s));
 
 // ------------------------------------------------------------- Website
 //
@@ -502,23 +797,33 @@ function renderInsights(rows) {
 // missing, the tab says why and still shows the sign-ins.
 
 let websiteRequest = 0;
+const webPanels = ["web-daily", "web-pages", "web-referrers", "web-countries", "web-devices"];
 
 async function loadWebsite() {
-  const days = Number($("period").value);
+  const d = days;
   const request = ++websiteRequest;
   const status = $("web-status");
-  status.className = "note";
+  status.className = "asof";
   status.textContent = "Loading…";
+  const page = $("tab-website");
+  if (!$("web-tiles").childNodes.length) {
+    kpiSkeleton($("web-tiles"), 4);
+    skeleton($("web-daily"), "chart");
+    webPanels.slice(1).forEach((id) => skeleton($(id), "rows"));
+  } else {
+    page.classList.add("is-loading");
+  }
 
-  const { data, error } = await supabase.functions.invoke("studio-web-analytics", { body: { days } });
+  const { data, error } = await supabase.functions.invoke("studio-web-analytics", { body: { days: d } });
   if (request !== websiteRequest) return; // a newer period was picked meanwhile
+  page.classList.remove("is-loading");
 
   if (error) {
     let code = null;
     try { code = (await error.context?.json?.())?.error ?? null; } catch { /* no body */ }
     if (code === "not_admin") return show("denied");
     if (code === "mfa_required") return route();
-    status.className = "note error";
+    status.className = "asof error";
     status.textContent = "Could not load the website numbers. Try again in a few minutes.";
     return;
   }
@@ -527,41 +832,36 @@ async function loadWebsite() {
 
 function renderWebsite(res) {
   const w = res.website;
-  const when = new Date(res.until).toLocaleString("en-GB", { dateStyle: "medium", timeStyle: "short" });
   const status = $("web-status");
-  status.className = w ? "note" : "note error";
+  status.className = w ? "asof" : "asof error";
   status.textContent = w
-    ? [`Last ${res.days === 365 ? "12 months" : `${res.days} days`} · as of ${when}`, historyNote(w.history_from)].filter(Boolean).join(" · ")
+    ? [`Last ${periodWords(res.days)}`, `updated ${stamp(res.until)}`, historyNote(w.history_from)].filter(Boolean).join(" · ")
     : websiteProblem(res.website_error);
 
-  $("web-tiles").replaceChildren(
-    ...websiteTiles(res).map(([k, v, d]) =>
-      el("div", { class: "tile" },
-        el("div", { class: "k", text: k }),
-        el("div", { class: "v", text: num(v) }),
-        d ? el("div", { class: "d", text: d }) : null,
-      ),
-    ),
-  );
+  // A change in percent only once there are enough visits to mean
+  // something (website.js, SMALL); below that the words say so.
+  const tiles = websiteTiles(res).map(([label, value, detail], i) => {
+    const visits = i === 0 && w && w.visits_before != null && Math.max(w.visits, w.visits_before) >= SMALL;
+    const delta = visits ? change(w.visits, w.visits_before, res.days) : null;
+    return { label, value, delta, detail: delta ? delta.title : detail };
+  });
+  kpis($("web-tiles"), tiles);
 
-  const panels = ["web-daily", "web-pages", "web-referrers", "web-countries", "web-devices"];
   if (!w) {
-    panels.forEach((id) => $(id).replaceChildren(el("p", { class: "empty", text: "No website numbers to show." })));
+    webPanels.forEach((id) => empty($(id), "No website numbers to show."));
     return;
   }
   if (w.daily.some((d) => d.visits > 0)) {
-    renderColumns($("web-daily"), w.daily, "visits", dayLabel, 1120); // full width, so wider
+    renderColumns($("web-daily"), w.daily, "visits", dayLabel, { W: 1120, partial: "Today so far" });
   } else {
-    $("web-daily").replaceChildren(el("p", { class: "empty", text: "No visits in this period." }));
+    empty($("web-daily"), "No visits in this period.");
   }
-  renderBars($("web-pages"), w.pages.map((p) => ({ label: p.label, sub: p.path && p.path !== p.label ? p.path : null, value: p.value })), "No pages opened in this period.");
-  renderBars($("web-referrers"), w.referrers, "No visits in this period.");
-  renderBars($("web-countries"), w.countries, "No visits in this period.");
-  renderBars($("web-devices"), deviceRows(w.devices, w.visits), "No visits in this period.");
+  renderBars($("web-pages"), w.pages.map((p) => ({ label: p.label, sub: p.path && p.path !== p.label ? p.path : null, value: p.value })),
+    "No pages opened in this period.", { top: 10 });
+  renderBars($("web-referrers"), w.referrers, "No visits in this period.", { share: true });
+  renderBars($("web-countries"), w.countries, "No visits in this period.", { share: true });
+  renderBars($("web-devices"), w.devices, "No visits in this period.", { share: true });
 }
-
-const dayLabel = (d, long) => new Date(`${d.date}T00:00:00Z`).toLocaleDateString(
-  "en-GB", long ? { weekday: "long", day: "numeric", month: "long", timeZone: "UTC" } : { day: "numeric", month: "short", timeZone: "UTC" });
 
 // ------------------------------------------------------- Basic and Pro
 //
@@ -578,21 +878,32 @@ let tierVenue = null; // { report, market, insights, search, example }
 let marketCache = null;
 let searchCache = null;
 
+const tabHeads = {
+  overview: ["Overview", "How members use Mantelier"],
+  basic: ["Basic", "What a venue sees on Basic"],
+  pro: ["Pro", "What a venue sees on Pro"],
+  website: ["Website", "Visitors to mantelier.app"],
+};
+
 document.querySelectorAll("[data-tab]").forEach((b) =>
   b.addEventListener("click", () => openTab(b.dataset.tab)),
 );
 
 function openTab(tab) {
   activeTab = tab;
+  hideTip();
   document.querySelectorAll("[data-tab]").forEach((b) =>
     b.classList.toggle("is-active", b.dataset.tab === tab),
   );
   const tiers = tab === "basic" || tab === "pro";
+  $("page-eyebrow").textContent = tabHeads[tab][0];
+  $("page-title").textContent = tabHeads[tab][1];
   $("tab-overview").hidden = tab !== "overview";
   $("tab-tiers").hidden = !tiers;
   $("tab-website").hidden = tab !== "website";
-  // Kept in the layout, only made invisible: removing it narrowed the
-  // right of the bar and slid the tabs sideways on every switch.
+  $("status").hidden = tab !== "overview";
+  $("web-status").hidden = tab !== "website";
+  // Kept in the layout, only made invisible, so the head doesn't jump.
   $("period-control").style.visibility = tiers ? "hidden" : "";
   $("tier-basic").hidden = !tiers;
   $("tier-pro").hidden = tab !== "pro";
@@ -600,7 +911,7 @@ function openTab(tab) {
     loadWebsite();
   } else if (tab === "overview") {
     // The period may have changed while the Website tab was open.
-    if (loadedDays !== Number($("period").value)) load();
+    if (loadedDays !== days) load();
   } else {
     if (!tierVenue) showExample();
     else renderTier();
@@ -625,7 +936,7 @@ async function findVenues(q) {
   const box = $("venue-results");
   box.hidden = false;
   if (error) return box.replaceChildren(el("p", { class: "empty", text: `Search failed: ${error.message}` }));
-  if (!data.length) return box.replaceChildren(el("p", { class: "empty", text: "No venue by that name." }));
+  if (!data.length) return box.replaceChildren(el("p", { class: "fine", text: "No venue by that name." }));
   box.replaceChildren(
     ...data.map((v) => {
       const b = el("button", { type: "button" }, v.name,
@@ -681,11 +992,16 @@ function renderTier() {
   const v = r.venue;
   $("venue-kind").textContent = typeLabel[v.type] ?? "";
   $("venue-name").textContent = v.name;
-  $("venue-meta").textContent = [
+  // Gold only for the stars themselves.
+  const meta = $("venue-meta");
+  meta.replaceChildren();
+  const parts = [
     v.cuisine,
-    v.stars ? `${v.stars} MICHELIN ${v.stars === 1 ? "Star" : "Stars"}` : null,
+    v.stars ? el("span", {}, el("span", { class: "stars", text: "✦".repeat(v.stars), "aria-hidden": "true" }),
+      ` ${v.stars} MICHELIN ${v.stars === 1 ? "Star" : "Stars"}`) : null,
     [v.city, countryLabel(v.country)].filter(Boolean).join(", "),
-  ].filter(Boolean).join(" · ");
+  ].filter(Boolean);
+  parts.forEach((p, i) => meta.append(...(i ? [" · ", p] : [p])));
 
   const since = new Date(tierVenue.insights.tracking_since).toLocaleDateString("en-GB", { day: "numeric", month: "long", year: "numeric" });
   for (const node of document.querySelectorAll(".since")) node.textContent = since;
@@ -701,36 +1017,27 @@ function hiddenNum(n) {
 
 function renderBasic(b) {
   const t = b.totals;
-  const tiles = [
-    ["Visitors", t.visitors_12m, "last 12 months"],
-    ["Followers", t.followers, "in total"],
-    ["Wishlist saves", t.saves, "in total"],
-    ["In Passports", t.visits, "members who recorded a visit"],
-    ["Tapped through", t.tappers_12m, "website, booking, phone, route"],
-    ["Rating", t.rating, t.raters ? `from ${num(t.raters)} members` : "shown from 3 ratings"],
-  ];
-  $("basic-tiles").replaceChildren(
-    ...tiles.map(([k, val, d]) =>
-      el("div", { class: "tile" },
-        el("div", { class: "k", text: k }),
-        el("div", { class: "v", text: val == null ? "–" : k === "Rating" ? String(val) : num(val) }),
-        el("div", { class: "d", text: val == null && k !== "Rating" ? "fewer than 5" : d }),
-      ),
-    ),
-  );
-  renderColumns($("basic-visitors"), b.monthly, "visitors", monthLabel);
-  renderColumns($("basic-followers"), b.monthly, "new_followers", monthLabel);
-  renderColumns($("basic-saves"), b.monthly, "new_saves", monthLabel);
+  const tile = (label, value, detail) => ({ label, value, detail: value == null ? "fewer than 5" : detail });
+  kpis($("basic-tiles"), [
+    tile("Visitors", t.visitors_12m, "last 12 months"),
+    tile("Followers", t.followers, "in total"),
+    tile("Wishlist saves", t.saves, "in total"),
+    tile("In Passports", t.visits, "members who recorded a visit"),
+    tile("Tapped through", t.tappers_12m, "website, booking, phone, route"),
+    {
+      label: "Rating", value: t.rating, display: t.rating == null ? "–" : String(t.rating),
+      detail: t.raters ? `from ${num(t.raters)} members` : "shown from 3 ratings",
+    },
+  ]);
+  const months = { partial: "This month so far", emptyText: "Nothing in the last 12 months yet." };
+  renderColumns($("basic-visitors"), b.monthly, "visitors", monthLabel, months);
+  renderColumns($("basic-followers"), b.monthly, "new_followers", monthLabel, months);
+  renderColumns($("basic-saves"), b.monthly, "new_saves", monthLabel, months);
   const tapNames = { website: "Website", booking: "Booking", phone: "Phone", directions: "Directions" };
   renderBars($("basic-taps"), b.taps.map((x) => ({ label: tapNames[x.destination] ?? x.destination, value: x.people })),
-    "No taps in the last 12 months.");
+    "No taps in the last 12 months.", { share: true });
   table($("basic-events"), [
-    { label: "Event", value: (e) => {
-      const cell = document.createDocumentFragment();
-      const date = e.start_date ? new Date(e.start_date).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : null;
-      cell.append(e.name, el("span", { class: "where", text: [date, e.city].filter(Boolean).join(" · ") }));
-      return cell;
-    } },
+    { label: "Event", value: (e) => nameCell(e.name, [e.start_date ? longDate(e.start_date) : null, e.city].filter(Boolean).join(" · ")) },
     { label: "Viewed", value: (e) => hiddenNum(e.viewers) },
     { label: "Interested", value: (e) => hiddenNum(e.interested) },
     { label: "Going", value: (e) => hiddenNum(e.going) },
@@ -740,10 +1047,7 @@ function renderBasic(b) {
 }
 
 function eventCell(e) {
-  const cell = document.createDocumentFragment();
-  const date = e.start_date ? new Date(e.start_date).toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric" }) : null;
-  cell.append(e.name, el("span", { class: "where", text: date ?? "" }));
-  return cell;
+  return nameCell(e.name, e.start_date ? longDate(e.start_date) : "");
 }
 
 function renderBasicInsights(x) {
@@ -767,7 +1071,7 @@ function renderBasicInsights(x) {
   ], recent, "Nothing seen yet.");
 
   if (x.trips.added_12m == null && x.trips.upcoming == null) {
-    $("basic-trips").replaceChildren(el("p", { class: "empty", text: "Fewer than 5 members so far." }));
+    empty($("basic-trips"), "Fewer than 5 members so far.");
   } else {
     renderBars($("basic-trips"), [
       { label: "Added you to a trip, last 12 months", value: x.trips.added_12m },
@@ -840,7 +1144,7 @@ function renderProScores(s) {
 
 function renderProInsights(x, search) {
   renderBars($("pro-sources"), x.sources.map((s) => ({ label: sourceNames[s.source] ?? s.source, value: s.people })),
-    "No page visits in the last 90 days.");
+    "No page visits in the last 90 days.", { share: true });
   renderBars($("pro-surfaces"), x.seen_surfaces.map((s) => ({ label: surfaceNames[s.surface] ?? s.surface, value: s.people })),
     "Not seen in a list in the last 90 days.");
 
@@ -858,11 +1162,11 @@ function renderProInsights(x, search) {
   ], x.events, "No events at this venue on Mantelier yet.");
 
   if (!x.photos.length) {
-    $("pro-photos").replaceChildren(el("p", { class: "empty", text: "No published photos yet." }));
+    empty($("pro-photos"), "No published photos yet.");
   } else {
     renderBars($("pro-photos"), x.photos.map((ph, i) => ({
       label: i === 0 ? "Photo 1 (cover)" : `Photo ${i + 1}`, value: ph.viewers,
-    })));
+    })), undefined, { top: 12 });
   }
 
   $("pro-searches-sub").textContent = x.searched_by_name == null
@@ -876,24 +1180,22 @@ function renderProInsights(x, search) {
     search.no_results_people == null ? "Not enough searches yet." : `${num(search.no_results_people)} members, with no filter or name in their search.`);
 }
 
-const ageOrderTier = ["16-24", "25-34", "35-44", "45-54", "55-64", "65+", "none"];
-
 function renderPro(r, m, insights, search) {
   const p = r.pro;
   renderBars($("pro-country"), p.audience_country.map((x) => ({ label: countryLabel(x.country), value: x.people })),
-    "No audience yet.");
+    "No audience yet.", { share: true });
   renderBars($("pro-age"),
     [...p.audience_age]
-      .sort((a, b) => ageOrderTier.indexOf(a.age) - ageOrderTier.indexOf(b.age))
+      .sort((a, b) => ageOrder.indexOf(a.age) - ageOrder.indexOf(b.age))
       .map((x) => ({ label: x.age === "none" ? "Not given" : x.age, value: x.people })),
-    "No audience yet.");
+    "No audience yet.", { share: true, top: 10 });
 
   const bm = p.benchmark;
   $("pro-bench-sub").textContent = bm.group === "city"
     ? `Visitors in the last 90 days, next to ${num(bm.peers)} venues in the same city`
     : `Visitors in the last 90 days, next to ${num(bm.peers)} venues in the same country with the same stars`;
   if (bm.median == null) {
-    $("pro-bench").replaceChildren(el("p", { class: "empty", text: "Fewer than 5 similar venues to compare with." }));
+    empty($("pro-bench"), "Fewer than 5 similar venues to compare with.");
   } else {
     renderBars($("pro-bench"), [
       { label: "You", value: bm.you },
@@ -901,33 +1203,33 @@ function renderPro(r, m, insights, search) {
       { label: "Top quarter starts at", value: Math.round(bm.top_quarter) },
     ]);
   }
-  renderColumns($("pro-trips"), p.trips, "city", monthLabel);
+  renderColumns($("pro-trips"), p.trips, "city", monthLabel, { emptyText: "No trips to your city planned yet." });
 
   renderProInsights(insights, search);
   renderProScores(tierVenue.scores);
 
   renderBars($("market-cuisines"), m.cuisines.map((x) => ({ label: x.cuisine, value: x.people })),
-    "Not enough interest yet.");
+    "Not enough interest yet.", { share: true });
   const typeNames = { dinner: "Dinner", lunch: "Lunch", festival: "Festival", gala: "Gala", tasting: "Tasting", brunch: "Brunch", party: "Party" };
   renderBars($("market-events"), [
     ...m.event_types.map((x) => ({ label: typeNames[x.type] ?? titleCase(x.type), value: x.people })),
     ...m.event_tags.map((x) => ({ label: `${x.tag} (tag)`, value: x.people })),
-  ], "Not enough interest yet.");
+  ], "Not enough interest yet.", { top: 12 });
   matrix($("market-where"), m.venue_country, "member_country", "venue_country",
     (c) => countryLabel(c), (c) => countryLabel(c), "Members from", "Not enough interest yet.");
   matrix($("market-cuisine-country"), m.cuisine_country, "member_country", "cuisine",
     (c) => countryLabel(c), (c) => c, "Members from", "Not enough interest yet.", 6);
   renderBars($("market-destinations"), m.destinations.map((x) => ({ label: countryLabel(x.country), value: x.people })),
-    "No upcoming trips yet.");
+    "No upcoming trips yet.", { share: true });
   renderBars($("market-event-countries"), m.event_viewers.map((x) => ({ label: countryLabel(x.country), value: x.people })),
-    "Not enough interest yet.");
+    "Not enough interest yet.", { share: true });
 }
 
 // A small table: rows by [rowKey], columns by [colKey] (the most common
 // [maxCols]), cells shaded by size; hidden groups show "<5".
 function matrix(target, cells, rowKey, colKey, rowLabel, colLabel, corner, emptyText, maxCols = 8) {
   const shown = cells.filter((c) => c.people != null);
-  if (!shown.length) return target.replaceChildren(el("p", { class: "empty", text: emptyText }));
+  if (!shown.length) return empty(target, emptyText);
   const colTotals = {};
   for (const c of shown) colTotals[c[colKey]] = (colTotals[c[colKey]] ?? 0) + c.people;
   const cols = Object.keys(colTotals).sort((a, b) => colTotals[b] - colTotals[a]).slice(0, maxCols);
@@ -944,7 +1246,7 @@ function matrix(target, cells, rowKey, colKey, rowLabel, colLabel, corner, empty
       if (!c) return el("td", { class: "zero", text: "–" });
       if (c.people == null) return el("td", { class: "zero", text: "<5" });
       const td = el("td", { class: "heat", text: num(c.people) });
-      td.style.background = `rgba(35, 71, 61, ${0.08 + 0.42 * (c.people / max)})`;
+      td.style.background = `rgba(35, 71, 61, ${0.06 + 0.36 * (c.people / max)})`;
       return td;
     })),
   );

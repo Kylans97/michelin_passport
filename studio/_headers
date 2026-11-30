@@ -13,6 +13,8 @@
   Cache-Control: no-cache
 /website.js
   Cache-Control: no-cache
+/format.js
+  Cache-Control: no-cache
 /studio.css
   Cache-Control: no-cache
 /config.js
