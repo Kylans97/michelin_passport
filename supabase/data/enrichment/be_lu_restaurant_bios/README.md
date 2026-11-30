@@ -113,3 +113,31 @@ Each is a catalogue question for the Michelin_Database changelog and
   `fani.lu`.
 - **Name spelling:** the site writes "D'Eugénie à Émilie"; the catalogue
   has "d'Eugénie à Emilie".
+
+## Findings followed up (2026-11-30, QA-590 to QA-594)
+
+Each finding was checked against production, the venue's site, its
+MICHELIN page and, for addresses, the official register (Flemish
+Adressenregister, geoportail.lu).
+
+- **To correct, in `prepared_catalogue_fixes.sql` (PREPARED, NOT
+  APPLIED):** 't Fornuis to Leeuwenstraat 1 with the register's pin
+  (QA-590; MICHELIN confirms the move, and the linked site carries the
+  stored phone, so it is this restaurant after all; its bio stays blank
+  because the site has no text); ¡Toma! to 70bis (QA-591); the website of
+  Tinèlle, Fields and Fani to the page the restaurant actually uses
+  (QA-592). Every update is guarded by the value stored that day; each
+  guard was checked read only to match exactly one row.
+- **Not changed (QA-593):** Innesto and Grünewald Chef's Table match
+  MICHELIN and the register; Ma langue sourit's address matches MICHELIN
+  and geoportail (Oetrange) while its city row is Moutfort, the venue's own
+  name for the place: the product owner's call.
+- **Nothing to change (QA-594, closed):** the chef changes (no chef field
+  in the catalogue), EST and Alter (no old rows), Hertog Jan at Botanic
+  (already linked to Botanic Sanctuary, `hotel_18`), Carcasse in
+  Knokke-Heist (no MICHELIN page). The city differences for Vicomté, Les
+  Pieds dans le Plat and Chai Gourmand follow MICHELIN's locality with the
+  correct postcode, and d'Eugénie à Emilie keeps MICHELIN's spelling.
+- **Already logged elsewhere:** five of the eight blanks without a website
+  (La Durée, Ralf Berendsen, Mémoire, Table d'Amis, La Table de Manon) are
+  possibly closed or renamed rows in QA-212; La Paix's move is in QA-214.
