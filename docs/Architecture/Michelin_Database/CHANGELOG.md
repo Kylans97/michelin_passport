@@ -37,6 +37,20 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-11-30 — Mantelier Selection: Bottleshop, KID, Cafe Binnenvisser (Amsterdam) (QA-604)
+
+| | |
+|---|---|
+| Applied | 2026-11-30, to production, at the product owner's request ("Kan je bottleshop, KID en Binnenvisser toevoegen aan de mantelier selection? Alle 3 in Amsterdam") |
+| Migration | None. Data SQL only |
+| Data file | `supabase/data/enrichment/editorial_selection/prepared_insert_20261130b.sql`; values in `candidates_20261130b.csv`, evidence in `candidates_20261130b_evidence.csv` |
+
+**Added.** rest_4286 Bottleshop (Wibautstraat 130), rest_4287 KID (Frederik Hendrikplantsoen 36), rest_4288 Cafe Binnenvisser (Bilderdijkstraat 36), each in the Selection from 2026-11-30 with a bio written from its own site. Address and name as each venue writes them on its own site; pins on the BAG address, which matched street, number and postcode for all three. None is listed by MICHELIN: no cuisine, no award. No duplicate by phone, website or within 150 m. No Place IDs.
+
+**Open (QA-604).** KID's earlier addresses in secondary sources; no phone on KID's or Cafe Binnenvisser's site; Place IDs.
+
+---
+
 # 2026-11-30 — Mantelier Selection: Album, Bar Bordell, Veranda (Antwerp), Blossem (Breda), Pikaar (Riethoven), Roze Gastro (Oslo) (QA-588)
 
 | | |
