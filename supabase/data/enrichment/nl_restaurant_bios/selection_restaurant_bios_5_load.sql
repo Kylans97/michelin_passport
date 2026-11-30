@@ -4,7 +4,8 @@
 -- in Riethoven and Roze Gastro (rest_4265) in Oslo. Source and review
 -- file: selection_restaurant_bios_5.csv.
 --
--- PREPARED 2026-11-30, NOT APPLIED. Needs the product owner's go-ahead.
+-- APPLIED 2026-11-30 on the product owner's go ("Yes, load them"):
+-- 162 starting values after, all six read back.
 -- Earlier loads are in production; this file adds to them.
 --
 -- Same guards as the earlier loads. Each row resolves on restaurant_code

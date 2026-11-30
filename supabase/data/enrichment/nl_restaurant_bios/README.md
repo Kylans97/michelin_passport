@@ -4,7 +4,7 @@ Product owner, 2026-11-29: "starting with the Netherlands, can we write a
 short bio on all the restaurants using text from their own website? When
 restaurants claim their page they can change it."
 
-**Status: applied to production 2026-11-29.** Migration `20261102110000`, then `nl_restaurant_bios_load.sql` (124) and `selection_restaurant_bios_load.sql` (12): 136 starting values; `selection_restaurant_bios_2_load.sql` (3) and `selection_restaurant_bios_3_load.sql` (13): 152; `selection_restaurant_bios_4_load.sql` (4): 156. Each on the product owner's go; see `docs/Plannnig/CHANGELOG.md`.
+**Status: applied to production 2026-11-29.** Migration `20261102110000`, then `nl_restaurant_bios_load.sql` (124) and `selection_restaurant_bios_load.sql` (12): 136 starting values; `selection_restaurant_bios_2_load.sql` (3) and `selection_restaurant_bios_3_load.sql` (13): 152; `selection_restaurant_bios_4_load.sql` (4): 156; `selection_restaurant_bios_5_load.sql` (6, 2026-11-30): 162. Each on the product owner's go; see `docs/Plannnig/CHANGELOG.md`.
 
 ## Files
 
@@ -17,6 +17,7 @@ restaurants claim their page they can change it."
 | `selection_restaurant_bios_2.csv`, `_evidence.csv`, `_load.sql` | Three Selection restaurants added after the first loads went live: InVINcible (Antwerp), Boon & de Koot and Wolf Atelier (Amsterdam). Same columns and the same guards, expected count 3. |
 | `selection_restaurant_bios_3.csv`, `_evidence.csv`, `_load.sql` | Sixteen Selection restaurants added later on 2026-11-29 (rest_4240 to rest_4255, Lisbon, Madrid, Andalusia, Valencia, Amsterdam): 13 written, 3 blank. Same guards, expected count 13. |
 | `selection_restaurant_bios_4.csv`, `_evidence.csv`, `_load.sql` | Sushi Misaki, Tewatashi Sushi (Amsterdam), Bar Berta and Louise Petit (Rotterdam), added on 2026-11-29: all 4 written. Same guards, expected count 4. |
+| `selection_restaurant_bios_5.csv`, `_load.sql` | Album, Bar Bordell, Veranda (Antwerp), Blossem (Breda), Pikaar (Riethoven), Roze Gastro (Oslo), added on 2026-11-30: all 6 written from the research in `../editorial_selection/candidates_20261130.csv` (sources in each row's notes). Same guards, expected count 6. |
 | `../../../migrations/20261102110000_add_venue_about_starting_values.sql` | The table and the updated `venue_about_current` view. It must be applied before either load. |
 
 ## Where the text lives (the design)
