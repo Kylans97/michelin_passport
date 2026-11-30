@@ -399,9 +399,11 @@ class MantelierLatestSection extends StatelessWidget {
 }
 
 /// The last card in Mantelier's latest: an invitation to tell us about a
-/// restaurant, hotel or event we don't have yet. The rail's own width and
-/// ivory card, with no photo, so it reads as the end of the row rather
-/// than one more restaurant.
+/// restaurant, hotel or event we don't have yet. Built like the cards
+/// beside it (product owner, 2026-11-30: "kunnen we die missing a venue
+/// kaart iets mooier maken? Ook combinatie groen / ivoor?"): a green 4:3
+/// panel where their photo sits, with a fine ivory ring and a pin, and
+/// the ivory lower half in the same type as a restaurant's name.
 class MissingVenueCard extends StatelessWidget {
   final VoidCallback onTap;
   const MissingVenueCard({super.key, required this.onTap});
@@ -418,52 +420,72 @@ class MissingVenueCard extends StatelessWidget {
         borderRadius: BorderRadius.circular(CsRadius.card),
         child: Container(
           width: ExploreDiscoveryRestaurantCard.width,
-          padding: const EdgeInsets.all(CsSpacing.lg),
           decoration: BoxDecoration(
             color: AppColors.ivory,
             borderRadius: BorderRadius.circular(CsRadius.card),
             border: Border.all(color: AppColors.subtleBorderLight, width: 0.5),
           ),
+          clipBehavior: Clip.antiAlias,
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
-            mainAxisAlignment: MainAxisAlignment.center,
             children: [
-              const Icon(
-                Icons.add_location_alt_outlined,
-                color: AppColors.forestGreen,
-                size: 26,
-              ),
-              const SizedBox(height: CsSpacing.md),
-              Text(
-                'Missing a venue?',
-                style: CsTypography.editorialTitle(
-                  size: 22,
-                ).copyWith(color: AppColors.forestGreen, height: 1.15),
-              ),
-              const SizedBox(height: CsSpacing.sm),
-              Text(
-                'A restaurant, hotel or event we should know about.',
-                style: CsTypography.metadata.copyWith(
-                  color: AppColors.textSecondary,
-                  height: 1.4,
-                ),
-              ),
-              const SizedBox(height: CsSpacing.md),
-              Row(
-                children: [
-                  Text(
-                    'Let us know',
-                    style: CsTypography.bodyMedium.copyWith(
-                      color: AppColors.terracotta,
+              AspectRatio(
+                aspectRatio: 4 / 3,
+                child: ColoredBox(
+                  color: AppColors.forestGreen,
+                  child: Center(
+                    child: Container(
+                      width: 68,
+                      height: 68,
+                      decoration: BoxDecoration(
+                        shape: BoxShape.circle,
+                        border: Border.all(
+                          color: AppColors.ivory.withValues(alpha: 0.55),
+                          width: 0.8,
+                        ),
+                      ),
+                      child: Icon(
+                        Icons.add_location_alt_outlined,
+                        size: 28,
+                        color: AppColors.ivory.withValues(alpha: 0.9),
+                      ),
                     ),
                   ),
-                  const SizedBox(width: 4),
-                  const Icon(
-                    Icons.arrow_forward_rounded,
-                    size: 16,
-                    color: AppColors.terracotta,
-                  ),
-                ],
+                ),
+              ),
+              Padding(
+                padding: const EdgeInsets.all(CsSpacing.md),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text('Missing a venue?', style: CsTypography.bodyMedium),
+                    const SizedBox(height: 2),
+                    Text(
+                      'A restaurant, hotel or event we should know.',
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: CsTypography.metadata,
+                    ),
+                    const SizedBox(height: CsSpacing.xs),
+                    Row(
+                      children: [
+                        Text(
+                          'Let us know',
+                          style: CsTypography.metadata.copyWith(
+                            color: AppColors.forestGreen,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
+                        const SizedBox(width: 4),
+                        const Icon(
+                          Icons.arrow_forward_rounded,
+                          size: 14,
+                          color: AppColors.forestGreen,
+                        ),
+                      ],
+                    ),
+                  ],
+                ),
               ),
             ],
           ),
