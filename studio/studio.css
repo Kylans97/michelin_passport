@@ -424,3 +424,10 @@ th:last-child { border-top-right-radius: 8px; }
 .row .label { color: var(--ink); }
 .index { background: rgba(244, 240, 231, 0.95); }
 .index a.is-on { color: var(--ink); text-decoration: underline; text-decoration-color: var(--terracotta); text-decoration-thickness: 2px; text-underline-offset: 7px; }
+
+/* A note panel: what Studio cannot count yet. */
+.panel.quiet { background: transparent; box-shadow: none; border-style: dashed; }
+ul.plain { margin: 0; padding-left: 18px; display: grid; gap: 8px; font-size: 15px; color: var(--ink); }
+ul.plain b { font-weight: 600; }
+/* A band whose report could not load shows nothing, not an empty block. */
+.band:has(> .kpis:empty) { display: none; }

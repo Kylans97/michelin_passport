@@ -116,6 +116,9 @@
         <li><a href="#s-wine">Wine</a></li>
         <li><a href="#s-travel">Travel and wishlists</a></li>
         <li><a href="#s-accounts">Accounts and reach</a></li>
+        <li><a href="#s-social">Friends, groups and lists</a></li>
+        <li><a href="#s-links">Sharing and links</a></li>
+        <li><a href="#s-profiles">Profiles and suggestions</a></li>
         <li><a href="#s-news">News</a></li>
       </ol>
     </nav>
@@ -251,8 +254,75 @@
       </div>
     </section>
 
+    <!-- admin_studio_social_report (20261102190000). -->
+    <section class="s" id="s-social">
+      <div class="s-head"><span class="n">08</span><h2>Friends, groups and lists</h2></div>
+      <div class="band">
+        <div class="kpis" id="social-tiles"></div>
+        <div class="strip" id="social-strip"></div>
+      </div>
+      <div class="grid three">
+        <article class="panel">
+          <h3>Groups</h3>
+          <p class="sub">Invites, joins and posts in this period</p>
+          <div id="social-groups"></div>
+        </article>
+        <article class="panel">
+          <h3>Lists by setting</h3>
+          <p class="sub">Every list members made, by who may see it</p>
+          <div id="social-lists"></div>
+        </article>
+        <article class="panel">
+          <h3>Chapeau</h3>
+          <p class="sub">Applause on a friend's visit or event stamp</p>
+          <div id="social-chapeau"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="s" id="s-links">
+      <div class="s-head"><span class="n">09</span><h2>Sharing and links</h2><p>Links members make to share outside the app, and who comes in through them</p></div>
+      <div class="band claret">
+        <div class="kpis" id="links-tiles"></div>
+      </div>
+      <div class="grid two">
+        <article class="panel">
+          <h3>Links made, by kind</h3>
+          <p class="sub">Invite links made in this period</p>
+          <div id="links-kinds"></div>
+        </article>
+        <article class="panel">
+          <h3>Accepted, by kind of link</h3>
+          <p class="sub">People who opened a link and tapped Accept in this period</p>
+          <div id="links-arrivals"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="s" id="s-profiles">
+      <div class="s-head"><span class="n">10</span><h2>Profiles and suggestions</h2></div>
+      <div class="grid two">
+        <article class="panel">
+          <div class="p-head"><div><h3>Channels on profiles</h3><p class="sub">Members with each on their profile today</p></div><p class="p-stat" id="channels-stat"></p></div>
+          <div id="channels"></div>
+        </article>
+        <article class="panel">
+          <div class="p-head"><div><h3>Venues suggested</h3><p class="sub">"Missing a venue" reports in this period, by kind</p></div><p class="p-stat" id="suggestions-stat"></p></div>
+          <div id="suggestions"></div>
+        </article>
+      </div>
+      <article class="panel quiet">
+        <h3>Not measured yet</h3>
+        <p class="sub">These need a small change in the app before Studio can count them.</p>
+        <ul class="plain">
+          <li><b>Hottest Places.</b> A venue opened from Community is recorded, but not which block on Community it came from, and not when Hottest Places is seen.</li>
+          <li><b>Challenges.</b> Opening the Challenges screen is not recorded.</li>
+        </ul>
+      </article>
+    </section>
+
     <section class="s" id="s-news">
-      <div class="s-head"><span class="n">08</span><h2>News</h2></div>
+      <div class="s-head"><span class="n">11</span><h2>News</h2></div>
       <article class="panel">
         <div class="p-head"><div><h3>Articles opened</h3><p class="sub">Opens in this period, most read first</p></div><p class="p-stat" id="news-stat"></p></div>
         <div id="news"></div>
