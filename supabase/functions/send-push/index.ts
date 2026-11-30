@@ -36,7 +36,8 @@ export type PushType =
   | 'invite_link_accepted'
   | 'invite_link_join_request'
   | 'visit_tag_received'
-  | 'group_invite_received';
+  | 'group_invite_received'
+  | 'hottest_place_added';
 export type ApnsEnvironment = 'sandbox' | 'production';
 
 export interface NotificationRow {
@@ -52,6 +53,8 @@ export interface PreferenceRow {
   push_followed_venue_events: boolean;
   /// Missing on a row read before 20261101400000; treated as on.
   push_booking_reminders?: boolean;
+  /// Missing on a row read before 20261102210000; treated as on.
+  push_hottest_places?: boolean;
 }
 
 export interface DeviceRow {
@@ -92,6 +95,13 @@ export interface GroupInviteContent {
   groupName: string | null;
 }
 
+/// We marked a new hottest place (20261102210000).
+export interface HottestPlaceContent {
+  restaurantId: string;
+  restaurantName: string;
+  city: string | null;
+}
+
 export interface BookingReminderContent {
   restaurantName: string;
   plannedMonth: string; // yyyy-mm-01
@@ -114,6 +124,7 @@ export interface PushStore {
   inviteLinkContent(redemptionId: string): Promise<InviteLinkContent | null>;
   visitTagContent(tagId: string): Promise<VisitTagContent | null>;
   groupInviteContent(memberRowId: string): Promise<GroupInviteContent | null>;
+  hottestPlaceContent(hottestPlaceId: string): Promise<HottestPlaceContent | null>;
   deleteDevice(token: string): Promise<void>;
   setDeviceEnvironment(token: string, environment: ApnsEnvironment): Promise<void>;
   /// Records that APNs accepted the push for at least one device
@@ -144,6 +155,7 @@ const PUSH_TYPES: ReadonlySet<string> = new Set([
   'invite_link_join_request',
   'visit_tag_received',
   'group_invite_received',
+  'hottest_place_added',
 ]);
 
 function jsonResponse(body: unknown, status: number): Response {
@@ -160,6 +172,7 @@ function wantsPush(type: PushType, pref: PreferenceRow | undefined): boolean {
   // No row means the defaults, which are on.
   if (!pref) return true;
   if (type === 'booking_window_opening') return pref.push_booking_reminders ?? true;
+  if (type === 'hottest_place_added') return pref.push_hottest_places ?? true;
   // Someone using an invite link is a new friend: the friends toggle.
   return type === 'friend_request_received' ||
       type === 'invite_link_accepted' ||
@@ -232,6 +245,13 @@ export function groupInviteCopy(c: GroupInviteContent): PushCopy {
   };
 }
 
+/// "A new hottest place" / "Tacite, Amsterdam, is our latest Editor's pick."
+/// No sentence-break dash, and nothing that reads as an award.
+export function hottestPlaceCopy(c: HottestPlaceContent): PushCopy {
+  const where = c.city ? `${c.restaurantName}, ${c.city},` : c.restaurantName;
+  return { title: 'A new hottest place', body: `${where} is our latest Editor's pick.` };
+}
+
 export function birthdayCopy(): PushCopy {
   return { title: 'Mantelier', body: 'Happy birthday from all of us at Mantelier.' };
 }
@@ -296,7 +316,11 @@ export function bookingReminderCopy(r: BookingReminderContent): PushCopy {
   return { title: r.restaurantName, body: `Bookings for ${month} open tomorrow at ${when}.` };
 }
 
-function buildPayload(n: NotificationRow, copy: PushCopy): Record<string, unknown> {
+function buildPayload(
+  n: NotificationRow,
+  copy: PushCopy,
+  extra: Record<string, unknown> = {},
+): Record<string, unknown> {
   const alert: Record<string, string> = { body: copy.body };
   if (copy.title) alert.title = copy.title;
   return {
@@ -304,6 +328,7 @@ function buildPayload(n: NotificationRow, copy: PushCopy): Record<string, unknow
     notification_id: n.id,
     type: n.type,
     subject_id: n.subject_id,
+    ...extra,
   };
 }
 
@@ -404,6 +429,7 @@ export async function handleRequest(
   // A fan-out batch is many notifications about one event: resolve each
   // subject's copy once, not once per recipient.
   const eventCache = new Map<string, EventContent | null>();
+  const hottestCache = new Map<string, HottestPlaceContent | null>();
 
   let sent = 0;
   const pushed: string[] = [];
@@ -414,6 +440,8 @@ export async function handleRequest(
     if (!targets || targets.length === 0) continue;
 
     let copy: PushCopy;
+    // Extra payload keys a tap needs (the hottest place's restaurant).
+    let extra: Record<string, unknown> = {};
     if (type === 'friend_request_received') {
       copy = friendRequestCopy(await store.friendRequesterName(n.subject_id));
     } else if (type === 'birthday') {
@@ -446,6 +474,17 @@ export async function handleRequest(
         continue;
       }
       copy = bookingReminderCopy(reminder);
+    } else if (type === 'hottest_place_added') {
+      if (!hottestCache.has(n.subject_id)) {
+        hottestCache.set(n.subject_id, await store.hottestPlaceContent(n.subject_id));
+      }
+      const place = hottestCache.get(n.subject_id);
+      if (!place) {
+        console.error('send-push: hottest place not found for notification', { notificationId: n.id });
+        continue;
+      }
+      copy = hottestPlaceCopy(place);
+      extra = { restaurant_id: place.restaurantId };
     } else {
       if (!eventCache.has(n.subject_id)) {
         eventCache.set(n.subject_id, await store.eventContent(n.subject_id));
@@ -458,7 +497,7 @@ export async function handleRequest(
       copy = followedVenueEventCopy(event, now);
     }
 
-    const payload = buildPayload(n, copy);
+    const payload = buildPayload(n, copy, extra);
     let delivered = false;
     for (const device of targets) {
       try {
@@ -564,7 +603,7 @@ function supabaseStore(): PushStore {
     },
     async loadPreferences(userIds) {
       const { data, error } = await admin.from('notification_preferences')
-        .select('user_id, push_friend_requests, push_followed_venue_events, push_booking_reminders')
+        .select('user_id, push_friend_requests, push_followed_venue_events, push_booking_reminders, push_hottest_places')
         .in('user_id', userIds);
       if (error) fail('preferences lookup', error);
       return (data ?? []) as PreferenceRow[];
@@ -677,6 +716,17 @@ function supabaseStore(): PushStore {
         venueName,
         hotel: v?.entity_type === 'hotel',
       };
+    },
+    async hottestPlaceContent(hottestPlaceId) {
+      const { data: h, error } = await admin.from('hottest_places')
+        .select('restaurant_id, removed_on').eq('id', hottestPlaceId).maybeSingle();
+      // Taken off again before the push went out: nothing to say.
+      if (error || !h || h.removed_on !== null) return null;
+      const { data: r } = await admin.from('restaurants')
+        .select('id, name, status, cities(name)').eq('id', h.restaurant_id).maybeSingle();
+      if (!r || r.status !== 'open') return null;
+      const city = (r as Record<string, unknown>).cities as { name: string } | null;
+      return { restaurantId: r.id as string, restaurantName: r.name as string, city: city?.name ?? null };
     },
     async groupInviteContent(memberRowId) {
       const { data: m, error } = await admin.from('group_members')

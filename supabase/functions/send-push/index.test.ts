@@ -16,6 +16,8 @@ import {
   formatEventDate,
   friendRequestCopy,
   handleRequest,
+  type HottestPlaceContent,
+  hottestPlaceCopy,
   type InviteLinkContent,
   inviteLinkCopy,
   type NotificationRow,
@@ -102,6 +104,12 @@ class FakeStore implements PushStore {
   };
   groupInviteContent(_id: string) {
     return Promise.resolve(this.groupInvite);
+  }
+  hottest: HottestPlaceContent | null = { restaurantId: 'r-tacite', restaurantName: 'Tacite', city: 'Amsterdam' };
+  hottestLookups = 0;
+  hottestPlaceContent(_id: string) {
+    this.hottestLookups++;
+    return Promise.resolve(this.hottest);
   }
   deleteDevice(token: string) {
     this.deleted.push(token);
@@ -544,5 +552,62 @@ Deno.test('group posts, lists and Chapeaus are never pushed', async () => {
   store.devices = [DEVICE];
   const apns = recordingApns();
   await handleRequest(req({ body: { notification_ids: ['p1', 'p2', 'p3'] } }), store, apns.send, SECRET, NOW);
+  assertEquals(apns.sent.length, 0);
+});
+
+Deno.test('hottest place copy names the restaurant and its city, without a dash', () => {
+  assertEquals(hottestPlaceCopy({ restaurantId: 'r', restaurantName: 'Tacite', city: 'Amsterdam' }), {
+    title: 'A new hottest place',
+    body: "Tacite, Amsterdam, is our latest Editor's pick.",
+  });
+  assertEquals(
+    hottestPlaceCopy({ restaurantId: 'r', restaurantName: 'Tacite', city: null }).body,
+    "Tacite is our latest Editor's pick.",
+  );
+});
+
+Deno.test('a new hottest place is pushed to every member, looked up once, with the restaurant id', async () => {
+  const store = new FakeStore();
+  store.notifications = [
+    { id: 'h1', recipient_id: 'u1', type: 'hottest_place_added', subject_id: 'hp1' },
+    { id: 'h2', recipient_id: 'u2', type: 'hottest_place_added', subject_id: 'hp1' },
+  ];
+  store.devices = [DEVICE, { user_id: 'u2', token: 'bb'.repeat(32), apns_environment: 'production' }];
+  const apns = recordingApns();
+  await handleRequest(req({ body: { notification_ids: ['h1', 'h2'] } }), store, apns.send, SECRET, NOW);
+  assertEquals(apns.sent.length, 2);
+  assertEquals(store.hottestLookups, 1);
+  const payload = apns.sent[0].payload as Record<string, unknown>;
+  assertEquals(payload.type, 'hottest_place_added');
+  assertEquals(payload.restaurant_id, 'r-tacite');
+  assertEquals(payload.subject_id, 'hp1');
+  assertEquals(store.pushed.sort(), ['h1', 'h2']);
+});
+
+Deno.test('the hottest places toggle: off sends nothing, missing means on', async () => {
+  const store = new FakeStore();
+  store.notifications = [{ id: 'h1', recipient_id: 'u1', type: 'hottest_place_added', subject_id: 'hp1' }];
+  store.devices = [DEVICE];
+  store.preferences = [{ user_id: 'u1', push_friend_requests: false, push_followed_venue_events: false }];
+  let apns = recordingApns();
+  await handleRequest(req({ body: { notification_ids: ['h1'] } }), store, apns.send, SECRET, NOW);
+  assertEquals(apns.sent.length, 1);
+
+  store.preferences = [{
+    user_id: 'u1', push_friend_requests: true, push_followed_venue_events: true, push_hottest_places: false,
+  }];
+  apns = recordingApns();
+  await handleRequest(req({ body: { notification_ids: ['h1'] } }), store, apns.send, SECRET, NOW);
+  assertEquals(apns.sent.length, 0);
+});
+
+Deno.test('a hottest place taken off before the push is skipped, not sent blank', async () => {
+  const store = new FakeStore();
+  store.notifications = [{ id: 'h1', recipient_id: 'u1', type: 'hottest_place_added', subject_id: 'hp1' }];
+  store.devices = [DEVICE];
+  store.hottest = null;
+  const apns = recordingApns();
+  const res = await handleRequest(req({ body: { notification_ids: ['h1'] } }), store, apns.send, SECRET, NOW);
+  assertEquals(res.status, 200);
   assertEquals(apns.sent.length, 0);
 });
