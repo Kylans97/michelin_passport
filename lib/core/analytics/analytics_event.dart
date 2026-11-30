@@ -246,7 +246,20 @@ enum AnalyticsEvent {
   profileChannelsSaved,
 
   /// A member's YouTube or TikTok opened from their profile.
-  memberChannelOpened;
+  memberChannelOpened,
+
+  // ── Community (20261102190000) ─────────────────────────────────────────
+  // Name only, like the groups events: no ids, no text.
+
+  /// The Hottest Places block shown on Community, once per visit to the
+  /// screen, when it has at least one place to show.
+  hottestPlacesSeen,
+
+  /// A place in the Hottest Places block tapped, before its page opens.
+  hottestPlaceOpened,
+
+  /// The Challenges screen opened, from either of Community's entries.
+  challengesOpened;
 
   /// The canonical `snake_case` wire name — the only place any of these
   /// strings is spelled out. A future provider adapter (or the debug
@@ -321,6 +334,9 @@ enum AnalyticsEvent {
     AnalyticsEvent.memberFavouriteOpened => 'member_favourite_opened',
     AnalyticsEvent.profileChannelsSaved => 'profile_channels_saved',
     AnalyticsEvent.memberChannelOpened => 'member_channel_opened',
+    AnalyticsEvent.hottestPlacesSeen => 'hottest_places_seen',
+    AnalyticsEvent.hottestPlaceOpened => 'hottest_place_opened',
+    AnalyticsEvent.challengesOpened => 'challenges_opened',
   };
 }
 

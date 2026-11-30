@@ -521,7 +521,8 @@ function titleCase(s) {
 const overviewLists = [
   "screens", "explore", "countries", "ages", "trips", "wine-verdicts", "wine-settings",
   "vineyards", "journeys", "wishlist-kinds", "sign-in", "friends", "reach", "news",
-  "venues", "events", "top-estates",
+  "venues", "events", "top-estates", "social-groups", "social-lists", "social-chapeau",
+  "links-kinds", "links-arrivals", "channels", "suggestions", "hottest", "challenges",
 ];
 
 let loadRequest = 0;
@@ -536,6 +537,8 @@ async function load() {
   if (loadedDays == null) {
     kpiSkeleton($("tiles"), 4);
     kpiSkeleton($("wine-tiles"), 2);
+    kpiSkeleton($("social-tiles"), 4);
+    kpiSkeleton($("links-tiles"), 4);
     skeleton($("chart-members"), "chart");
     skeleton($("chart-active"), "chart");
     overviewLists.forEach((id) => skeleton($(id), "rows"));
@@ -543,11 +546,12 @@ async function load() {
     page.classList.add("is-loading");
   }
 
-  const [report, insights, features, compare] = await Promise.all([
+  const [report, insights, features, compare, social] = await Promise.all([
     supabase.rpc("admin_studio_report", { p_days: d }),
     supabase.rpc("admin_get_member_insights"),
     supabase.rpc("admin_studio_features_report", { p_days: d }),
     supabase.rpc("admin_studio_compare", { p_days: d }),
+    supabase.rpc("admin_studio_social_report", { p_days: d }),
     loadCountries(),
   ]);
   if (request !== loadRequest) return; // a newer period was picked meanwhile
@@ -604,6 +608,7 @@ async function load() {
   renderBars($("trips"), r.trip_countries.map((t) => ({ label: countryLabel(t.country), value: t.trips })),
     "No upcoming trips yet.", { share: true });
   renderFeatures(features, r.days, delta, cmp);
+  renderSocial(social, r.days);
 }
 
 function renderTiles(r, cmp, delta) {
@@ -783,6 +788,94 @@ function renderFeatures(res, days, delta, cmp) {
   panelStat("news-stat", n.opens, `opens by ${num(n.readers)} readers`, delta("news_opens"));
   renderBars($("news"), n.top.map((a) => ({ label: a.title, value: a.opens, extra: `${num(a.readers)} readers` })),
     "No articles opened in this period.");
+}
+
+// ------------------------------------------------ friends, links, profiles
+//
+// admin_studio_social_report (20261102190000): friends, groups, lists,
+// Chapeau, profile channels, suggested venues, and invite links made and
+// accepted. If it fails (not applied yet, say), these panels say so and
+// the rest of the overview stands.
+
+const socialPanels = ["social-groups", "social-lists", "social-chapeau", "links-kinds", "links-arrivals", "channels", "suggestions", "hottest", "challenges"];
+const linkKindNames = { friend: "Friend", visit: "A visit", trip: "A trip", venue: "A venue (from its managers)" };
+
+function renderSocial(res, days) {
+  if (res.error || !res.data) {
+    const msg = `Could not load: ${res.error?.message ?? "no data"}`;
+    for (const id of ["social-tiles", "social-strip", "links-tiles", "channels-stat", "suggestions-stat", "hottest-stat", "challenges-stat"]) $(id).replaceChildren();
+    socialPanels.forEach((id) => empty($(id), msg));
+    return;
+  }
+  const s = res.data;
+  const c = s.current, p = s.previous, t = s.totals;
+  const delta = (key) => change(c[key], p[key], days);
+  const inPeriod = `in ${periodWords(days)}`;
+  const by = (n, word) => `by ${num(n)} ${word}${n === 1 ? "" : "s"}`;
+
+  kpis($("social-tiles"), [
+    { label: "Friend requests", value: c.friend_requests, delta: delta("friend_requests"), detail: `${inPeriod}, ${by(c.friend_requesters, "member")}` },
+    { label: "Chapeaus given", value: c.chapeaus, delta: delta("chapeaus"), detail: `${inPeriod}, ${by(c.chapeau_givers, "member")}` },
+    { label: "Groups made", value: c.groups_made, delta: delta("groups_made"), detail: inPeriod },
+    { label: "Lists made", value: c.lists_made, delta: delta("lists_made"), detail: `${inPeriod}, ${by(c.list_makers, "member")}` },
+  ]);
+  strip($("social-strip"), [
+    { label: "Friendships", value: t.friendships, extra: `+${num(c.friendships)} ${inPeriod}` },
+    { label: "Requests waiting", value: t.pending },
+    { label: "Groups", value: t.groups },
+    { label: "Members in a group", value: t.group_members },
+    { label: "Lists", value: t.lists, extra: `${num(t.list_makers)} members` },
+  ]);
+  renderBars($("social-groups"), [
+    { label: "Invites sent", value: c.group_invites },
+    { label: "Joined a group", value: c.group_joins },
+    { label: "Posts shared", value: c.group_posts },
+  ].filter((r) => t.groups), "No groups yet.");
+  renderBars($("social-lists"), t.lists ? [
+    { label: "Private", value: t.lists_private },
+    { label: "Friends", value: t.lists_friends },
+    { label: "Anyone with the link", value: t.lists_link },
+  ] : [], "No lists yet.", { share: true });
+  renderBars($("social-chapeau"), t.chapeaus ? [
+    { label: `Given ${inPeriod}`, value: c.chapeaus, extra: by(c.chapeau_givers, "member") },
+    { label: "Given in total", value: t.chapeaus, extra: by(t.chapeau_givers, "member") },
+  ] : [], "No Chapeau given yet.");
+
+  kpis($("links-tiles"), [
+    { label: "Invite links made", value: c.links_made, delta: delta("links_made"), detail: `${inPeriod}, ${by(c.link_makers, "member")}` },
+    { label: "Lists shared", value: c.lists_shared, delta: delta("lists_shared"), detail: `${inPeriod}, from a list's Share` },
+    { label: "Links accepted", value: c.arrivals, delta: delta("arrivals"), detail: `${inPeriod}, by ${num(c.arrival_members)} ${c.arrival_members === 1 ? "person" : "people"}` },
+    { label: "New members through a link", value: c.arrivals_new, delta: delta("arrivals_new"), detail: "account made at most a day before accepting" },
+  ]);
+  const kindRows = (o) => Object.entries(o).sort((a, b) => b[1] - a[1]).map(([k, n]) => ({ label: linkKindNames[k] ?? titleCase(k), value: n }));
+  renderBars($("links-kinds"), kindRows(s.link_kinds), "No invite links made in this period.", { share: true });
+  renderBars($("links-arrivals"), kindRows(s.arrival_kinds), "No invite links accepted in this period.", { share: true });
+
+  panelStat("channels-stat", t.any_channel, "members with at least one", null);
+  renderBars($("channels"), t.any_channel ? [
+    { label: "Instagram", value: t.instagram },
+    { label: "YouTube", value: t.youtube },
+    { label: "TikTok", value: t.tiktok },
+  ] : [], "No member has added a channel yet.");
+  const kinds = { restaurant: "Restaurants", hotel: "Hotels", event: "Events" };
+  panelStat("suggestions-stat", c.suggestions, `${inPeriod}, ${by(c.suggesters, "member")}`, delta("suggestions"));
+  renderBars($("suggestions"), Object.entries(s.suggestion_kinds).sort((a, b) => b[1] - a[1])
+    .map(([k, n]) => ({ label: kinds[k] ?? titleCase(k), value: n })), "No venues suggested in this period.", { share: true });
+
+  // Members, not taps: the share who went on to open a place is people
+  // who tapped over people who saw it, both counted once each.
+  const tapped = c.hottest_seen_members ? Math.round((100 * c.hottest_openers) / c.hottest_seen_members) : null;
+  panelStat("hottest-stat", c.hottest_seen_members, `members saw it ${inPeriod}`, delta("hottest_seen_members"));
+  renderBars($("hottest"), c.hottest_seen ? [
+    { label: "Members who saw it", value: c.hottest_seen_members, extra: `${num(c.hottest_seen)} visits to Community` },
+    { label: "Members who tapped a place", value: c.hottest_openers, extra: tapped == null ? null : `${tapped}% of those who saw it` },
+    { label: "Places tapped", value: c.hottest_opened },
+  ] : [], "Not recorded yet in this period.");
+  panelStat("challenges-stat", c.challenges_opened, `opens ${inPeriod}`, delta("challenges_opened"));
+  renderBars($("challenges"), c.challenges_opened ? [
+    { label: "Opened", value: c.challenges_opened },
+    { label: "Members who opened it", value: c.challenges_members },
+  ] : [], "Not recorded yet in this period.");
 }
 
 // ---- the section index follows the scroll

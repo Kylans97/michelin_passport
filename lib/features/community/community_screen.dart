@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import '../../core/analytics/analytics_event.dart';
 import '../../core/analytics/analytics_properties.dart';
 import '../../core/analytics/impressions.dart';
+import '../../core/analytics/screen_usage.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/theme/cs_spacing.dart';
 import '../../core/theme/cs_typography.dart';
@@ -258,6 +260,21 @@ class _CommunityTabBodyState extends State<_CommunityTabBody> {
   /// How many picks the hero shows at most.
   static const _hottestShown = 3;
 
+  // Hottest Places counts as seen once per visit to Community, the first
+  // time it has a place to show (it sits at the top of the screen).
+  bool _hottestSeenTracked = false;
+
+  void _trackHottestSeen() {
+    if (_hottestSeenTracked) return;
+    _hottestSeenTracked = true;
+    trackFeatureUsed(AnalyticsEvent.hottestPlacesSeen);
+  }
+
+  void _openHottest(String restaurantId) {
+    trackFeatureUsed(AnalyticsEvent.hottestPlaceOpened);
+    _openRestaurant(restaurantId);
+  }
+
   Future<List<HottestPlace>> _loadHottest() async {
     try {
       final load =
@@ -407,7 +424,7 @@ class _CommunityTabBodyState extends State<_CommunityTabBody> {
                     // Product owner, 2026-11-30: "hottest places should say
                     // Editor's pick".
                     caption: "Editor's pick",
-                    onTap: () => _openRestaurant(pick.restaurantId),
+                    onTap: () => _openHottest(pick.restaurantId),
                   )
               else if (ranking.isNotEmpty)
                 _HottestPlacesRestaurantCard(
@@ -420,7 +437,7 @@ class _CommunityTabBodyState extends State<_CommunityTabBody> {
                   imageFraming: ranking.first.imageFraming,
                   caption: 'Highest rated by the community',
                   rating: ranking.first.communityRating,
-                  onTap: () => _openRestaurant(ranking.first.restaurantId),
+                  onTap: () => _openHottest(ranking.first.restaurantId),
                 ),
             ];
             if (cards.isEmpty) {
@@ -428,6 +445,7 @@ class _CommunityTabBodyState extends State<_CommunityTabBody> {
               // rather than show a heading over nothing.
               return const SizedBox.shrink();
             }
+            _trackHottestSeen();
             return Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
