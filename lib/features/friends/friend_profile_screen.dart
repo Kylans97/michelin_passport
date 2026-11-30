@@ -5,6 +5,8 @@ import '../../data/repositories/member_instagram_repository.dart';
 import '../../data/repositories/member_social_repository.dart';
 import 'member_friends_screen.dart';
 import 'widgets/member_profile_extras.dart';
+import 'widgets/member_profile_hero.dart';
+import '../../data/repositories/member_avatar_repository.dart';
 import '../../core/analytics/analytics_properties.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/theme/cs_spacing.dart';
@@ -186,6 +188,11 @@ class _FriendProfileScreenState extends State<FriendProfileScreen>
   // friends in common (20261101910000, 20261101920000), each loaded on
   // its own so the profile never waits for them.
   MemberAbout _about = MemberAbout.empty;
+  // Favourites (20261102160000) and the photo at full size for the hero
+  // (2026-11-30), each loaded on its own as well.
+  MemberFavourites _favourites = MemberFavourites.empty;
+  MemberChannels _channels = MemberChannels.empty;
+  String? _heroUrl;
   List<ProfileIdentity> _theirFriends = const [];
   List<ProfileIdentity> _inCommon = const [];
   // Constructed eagerly in initState, NOT as a `late final` field
@@ -228,6 +235,23 @@ class _FriendProfileScreenState extends State<FriendProfileScreen>
         })
         .catchError((_) {});
     social
+        .profileExtras(widget.userId)
+        .then((x) {
+          if (mounted) {
+            setState(() {
+              _favourites = x.favourites;
+              _channels = x.channels;
+            });
+          }
+        })
+        .catchError((_) {});
+    MemberAvatarRepository(Supabase.instance.client)
+        .heroUrlFor(widget.userId)
+        .then((u) {
+          if (mounted && u != null) setState(() => _heroUrl = u);
+        })
+        .catchError((_) {});
+    social
         .memberFriends(widget.userId)
         .then((l) {
           if (mounted) setState(() => _theirFriends = l);
@@ -260,14 +284,26 @@ class _FriendProfileScreenState extends State<FriendProfileScreen>
     final count = isFriend ? _theirFriends.length + 1 : null;
     return Column(
       mainAxisSize: MainAxisSize.min,
+      crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        MemberCircleLine(
-          friendCount: count,
-          inCommonNames: [for (final p in _inCommon) p.label],
-          onOpenFriends: () => _openFriends(first, MemberFriendsMode.all),
-          onOpenInCommon: () => _openFriends(first, MemberFriendsMode.inCommon),
+        Transform.translate(
+          offset: const Offset(-4, 0),
+          child: MemberCircleLine(
+            alignment: WrapAlignment.start,
+            friendCount: count,
+            inCommonNames: [for (final p in _inCommon) p.label],
+            onOpenFriends: () => _openFriends(first, MemberFriendsMode.all),
+            onOpenInCommon: () =>
+                _openFriends(first, MemberFriendsMode.inCommon),
+          ),
         ),
-        MemberAboutBlock(about: _about),
+        const SizedBox(height: CsSpacing.lg),
+        MemberProfileSections(
+          about: _about,
+          favourites: _favourites,
+          instagramHandle: _instagram,
+          channels: _channels,
+        ),
       ],
     );
   }
@@ -631,7 +667,7 @@ class _FriendProfileScreenState extends State<FriendProfileScreen>
                 },
                 onBlock: () => _blockUser(_labelFor(identity)),
                 onReport: _reportProfile,
-                instagramHandle: _instagram,
+                heroPhotoUrl: _heroUrl,
                 extras: _extras(_labelFor(identity), isFriend: false),
               );
             }
@@ -651,9 +687,7 @@ class _FriendProfileScreenState extends State<FriendProfileScreen>
                     SliverToBoxAdapter(
                       child: FriendProfileHeaderTop(
                         friendPhoto: data.identity.avatarUrl,
-                        friendLabel: data.friendName,
-                        myPhoto: data.myIdentity?.avatarUrl,
-                        myLabel: data.myIdentity?.label ?? 'You',
+                        heroPhotoUrl: _heroUrl,
                         name: data.friendName,
                         username: data.identity.username,
                         stamps: data.stats.stamps,
@@ -662,7 +696,6 @@ class _FriendProfileScreenState extends State<FriendProfileScreen>
                         onRemoveFriend: _removeFriend,
                         onBlock: () => _blockUser(data.friendName),
                         onReport: _reportProfile,
-                        instagramHandle: _instagram,
                         extras: _extras(data.friendName, isFriend: true),
                       ),
                     ),

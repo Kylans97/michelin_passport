@@ -1,114 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../../core/constants/app_colors.dart';
-import '../../../core/theme/cs_spacing.dart';
 import '../../../core/theme/cs_typography.dart';
-import '../../../data/repositories/member_social_repository.dart';
-
-/// "About you" under a member's name (20261101920000): occupation, bio,
-/// why they're here and their interests. Quiet, centred, nothing when
-/// the member filled in nothing.
-class MemberAboutBlock extends StatelessWidget {
-  final MemberAbout about;
-  final bool onDark;
-
-  /// Centred under a profile's name; left aligned on your own Profile tab.
-  final bool centered;
-
-  const MemberAboutBlock({
-    super.key,
-    required this.about,
-    this.onDark = true,
-    this.centered = true,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    if (about.isEmpty) return const SizedBox.shrink();
-    final main = onDark ? AppColors.textOnDark : AppColors.forestGreen;
-    final soft = onDark ? AppColors.secondaryOnDark : AppColors.taupe;
-    final align = centered ? TextAlign.center : TextAlign.start;
-    return Padding(
-      padding: const EdgeInsets.only(top: CsSpacing.md),
-      child: ConstrainedBox(
-        constraints: const BoxConstraints(maxWidth: 420),
-        child: Column(
-          crossAxisAlignment: centered
-              ? CrossAxisAlignment.center
-              : CrossAxisAlignment.start,
-          children: [
-            if (about.occupation case final occupation?)
-              Text(
-                occupation.toUpperCase(),
-                textAlign: align,
-                style: CsTypography.editorialLabel().copyWith(color: soft),
-              ),
-            if (about.bio case final bio?) ...[
-              if (about.occupation != null) const SizedBox(height: 8),
-              Text(
-                bio,
-                textAlign: align,
-                style: CsTypography.body.copyWith(color: main, height: 1.45),
-              ),
-            ],
-            if (about.hereFor.isNotEmpty) ...[
-              const SizedBox(height: CsSpacing.sm),
-              _LabelledLine(
-                label: 'Here for',
-                values: about.hereForLabels,
-                main: main,
-                soft: soft,
-                align: align,
-              ),
-            ],
-            if (about.interests.isNotEmpty) ...[
-              const SizedBox(height: 6),
-              _LabelledLine(
-                label: 'Into',
-                values: about.interestLabels,
-                main: main,
-                soft: soft,
-                align: align,
-              ),
-            ],
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-class _LabelledLine extends StatelessWidget {
-  final String label;
-  final List<String> values;
-  final Color main;
-  final Color soft;
-  final TextAlign align;
-
-  const _LabelledLine({
-    required this.label,
-    required this.values,
-    required this.main,
-    required this.soft,
-    required this.align,
-  });
-
-  @override
-  Widget build(BuildContext context) => Text.rich(
-    TextSpan(
-      children: [
-        TextSpan(
-          text: '$label  ',
-          style: CsTypography.metadata.copyWith(color: soft),
-        ),
-        TextSpan(
-          text: values.join(' · '),
-          style: CsTypography.metadata.copyWith(color: main),
-        ),
-      ],
-    ),
-    textAlign: align,
-  );
-}
 
 /// "12 friends · 3 in common" under a member's name (20261101910000).
 /// [friendCount] is null when the viewer may not see the full list (not
@@ -119,12 +11,16 @@ class MemberCircleLine extends StatelessWidget {
   final VoidCallback? onOpenFriends;
   final VoidCallback? onOpenInCommon;
 
+  /// Centred by default; left aligned under the profile photo.
+  final WrapAlignment alignment;
+
   const MemberCircleLine({
     super.key,
     this.friendCount,
     this.inCommonNames = const [],
     this.onOpenFriends,
     this.onOpenInCommon,
+    this.alignment = WrapAlignment.center,
   });
 
   static String inCommonText(List<String> names) {
@@ -146,21 +42,29 @@ class MemberCircleLine extends StatelessWidget {
         ),
       );
     }
-    if (inCommonNames.isNotEmpty) {
+    // Beside the count, always on a friend's profile, 0 included
+    // (product owner, 2026-11-30: "naast friends wil ik nog x friends in
+    // common"); a stranger's profile names them, and only when there are.
+    final inCommon = inCommonNames.length;
+    if (friendCount != null && friendCount! > 0) {
       parts.add(
         _Link(
-          text: friendCount == null
-              ? inCommonText(inCommonNames)
-              : '${inCommonNames.length} in common',
-          onTap: onOpenInCommon,
+          text: inCommon == 1
+              ? '1 friend in common'
+              : '$inCommon friends in common',
+          onTap: inCommon == 0 ? null : onOpenInCommon,
         ),
+      );
+    } else if (inCommon > 0) {
+      parts.add(
+        _Link(text: inCommonText(inCommonNames), onTap: onOpenInCommon),
       );
     }
     if (parts.isEmpty) return const SizedBox.shrink();
     return Padding(
       padding: const EdgeInsets.only(top: 6),
       child: Wrap(
-        alignment: WrapAlignment.center,
+        alignment: alignment,
         crossAxisAlignment: WrapCrossAlignment.center,
         children: [
           for (var i = 0; i < parts.length; i++) ...[
@@ -193,11 +97,7 @@ class _Link extends StatelessWidget {
       child: Text(
         text,
         textAlign: TextAlign.center,
-        style: CsTypography.metadata.copyWith(
-          color: AppColors.textOnDark,
-          decoration: onTap == null ? null : TextDecoration.underline,
-          decorationColor: AppColors.textOnDark.withValues(alpha: 0.5),
-        ),
+        style: CsTypography.metadata.copyWith(color: AppColors.textOnDark),
       ),
     ),
   );

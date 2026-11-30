@@ -1,4 +1,5 @@
-// The non-friend profile (redesign 2026-10-31): centred identity, a warm
+// The non-friend profile (redesign 2026-10-31; photo across the top since
+// 2026-11-30): identity, a warm
 // line per relationship, one action, and nothing private.
 
 import 'package:flutter/material.dart';
@@ -44,6 +45,9 @@ void main() {
       find.text('Start enjoying the Mantelier journey together.'),
       findsOneWidget,
     );
+    // Below the photo across the top (2026-11-30): scroll to it first.
+    await tester.ensureVisible(find.text('Add friend'));
+    await tester.pumpAndSettle();
     await tester.tap(find.text('Add friend'));
     expect(sent, 1);
     // Nothing a non-friend may not see.
@@ -72,6 +76,9 @@ void main() {
       findsOneWidget,
     );
     expect(find.text('Decline'), findsOneWidget);
+    // Below the photo across the top (2026-11-30): scroll to it first.
+    await tester.ensureVisible(find.text('Accept'));
+    await tester.pumpAndSettle();
     await tester.tap(find.text('Accept'));
     expect(accepted, 1);
   });

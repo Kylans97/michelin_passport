@@ -5,6 +5,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:michelin_passport/data/repositories/member_social_repository.dart';
 import 'package:michelin_passport/features/friends/add_friend_screen.dart';
 import 'package:michelin_passport/features/friends/member_friends_screen.dart';
+import 'package:michelin_passport/features/friends/widgets/member_profile_hero.dart';
 import 'package:michelin_passport/features/friends/widgets/member_profile_extras.dart';
 import 'package:michelin_passport/models/profile_identity.dart';
 
@@ -58,31 +59,45 @@ void main() {
     home: Scaffold(backgroundColor: Colors.black, body: child),
   );
 
-  testWidgets('the about block shows what was filled in, nothing when empty', (
-    tester,
-  ) async {
-    await tester.pumpWidget(
-      dark(
-        const MemberAboutBlock(
-          about: MemberAbout(
-            bio: 'Chasing dinners across Europe.',
-            occupation: 'Sommelier',
-            hereFor: ['events'],
-            interests: ['wine', 'natural_wine'],
+  testWidgets(
+    'the about sections show what was filled in, nothing when empty',
+    (tester) async {
+      await tester.pumpWidget(
+        dark(
+          const MemberProfileSections(
+            about: MemberAbout(
+              bio: 'Chasing dinners across Europe.',
+              occupation: 'Sommelier',
+              hereFor: ['events'],
+              interests: ['wine', 'natural_wine'],
+            ),
+            favourites: MemberFavourites.empty,
           ),
         ),
-      ),
-    );
-    expect(find.text('SOMMELIER'), findsOneWidget);
-    expect(find.text('Chasing dinners across Europe.'), findsOneWidget);
-    expect(find.textContaining('Gastronomy events'), findsOneWidget);
-    expect(find.textContaining('Wine · Natural wine'), findsOneWidget);
+      );
+      expect(find.text('HERE FOR'), findsOneWidget);
+      expect(find.text('Gastronomy events'), findsOneWidget);
+      expect(find.text('ABOUT'), findsOneWidget);
+      expect(find.text('Sommelier'), findsOneWidget);
+      expect(find.text('Chasing dinners across Europe.'), findsOneWidget);
+      expect(find.text('INTERESTS'), findsOneWidget);
+      expect(find.text('Wine'), findsOneWidget);
+      expect(find.text('Natural wine'), findsOneWidget);
+      expect(find.text('FAVOURITES'), findsNothing);
 
-    await tester.pumpWidget(
-      dark(const MemberAboutBlock(about: MemberAbout.empty)),
-    );
-    expect(find.textContaining('Here for'), findsNothing);
-  });
+      await tester.pumpWidget(
+        dark(
+          const MemberProfileSections(
+            about: MemberAbout.empty,
+            favourites: MemberFavourites.empty,
+            emptyHint: Text('Add a few lines'),
+          ),
+        ),
+      );
+      expect(find.text('HERE FOR'), findsNothing);
+      expect(find.text('Add a few lines'), findsOneWidget);
+    },
+  );
 
   testWidgets('a friend sees the count; a stranger sees who is in common', (
     tester,
@@ -91,7 +106,12 @@ void main() {
       dark(const MemberCircleLine(friendCount: 12, inCommonNames: ['Anna'])),
     );
     expect(find.text('12 friends'), findsOneWidget);
-    expect(find.text('1 in common'), findsOneWidget);
+    expect(find.text('1 friend in common'), findsOneWidget);
+
+    // Beside the count even with none in common.
+    await tester.pumpWidget(dark(const MemberCircleLine(friendCount: 18)));
+    expect(find.text('18 friends'), findsOneWidget);
+    expect(find.text('0 friends in common'), findsOneWidget);
 
     await tester.pumpWidget(
       dark(const MemberCircleLine(inCommonNames: ['Anna', 'Sara'])),

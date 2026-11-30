@@ -232,7 +232,21 @@ enum AnalyticsEvent {
   groupListCreated,
 
   /// A place added to a group's list.
-  groupListEntryAdded;
+  groupListEntryAdded,
+
+  // ── Profile favourites (20261102160000) ────────────────────────────────
+
+  /// A member saved a changed favourite restaurant, hotel or wine.
+  profileFavouritesSaved,
+
+  /// A favourite restaurant or hotel opened from a member's profile.
+  memberFavouriteOpened,
+
+  /// A member saved a changed YouTube or TikTok handle.
+  profileChannelsSaved,
+
+  /// A member's YouTube or TikTok opened from their profile.
+  memberChannelOpened;
 
   /// The canonical `snake_case` wire name — the only place any of these
   /// strings is spelled out. A future provider adapter (or the debug
@@ -303,6 +317,10 @@ enum AnalyticsEvent {
     AnalyticsEvent.groupPostShared => 'group_post_shared',
     AnalyticsEvent.groupListCreated => 'group_list_created',
     AnalyticsEvent.groupListEntryAdded => 'group_list_entry_added',
+    AnalyticsEvent.profileFavouritesSaved => 'profile_favourites_saved',
+    AnalyticsEvent.memberFavouriteOpened => 'member_favourite_opened',
+    AnalyticsEvent.profileChannelsSaved => 'profile_channels_saved',
+    AnalyticsEvent.memberChannelOpened => 'member_channel_opened',
   };
 }
 

@@ -52,8 +52,10 @@ void main() {
         AnalyticsEvent.screenOpened: 'screen_opened',
         AnalyticsEvent.exploreSearchPerformed: 'explore_search_performed',
         AnalyticsEvent.exploreFilterApplied: 'explore_filter_applied',
-        AnalyticsEvent.exploreFriendsVisitOpened: 'explore_friends_visit_opened',
-        AnalyticsEvent.exploreFriendsFavouriteOpened: 'explore_friends_favourite_opened',
+        AnalyticsEvent.exploreFriendsVisitOpened:
+            'explore_friends_visit_opened',
+        AnalyticsEvent.exploreFriendsFavouriteOpened:
+            'explore_friends_favourite_opened',
         AnalyticsEvent.exploreTasteFriendOpened: 'explore_taste_friend_opened',
         AnalyticsEvent.explorePopularOpened: 'explore_popular_opened',
         AnalyticsEvent.exploreMostSavedOpened: 'explore_most_saved_opened',
@@ -74,6 +76,10 @@ void main() {
         AnalyticsEvent.groupPostShared: 'group_post_shared',
         AnalyticsEvent.groupListCreated: 'group_list_created',
         AnalyticsEvent.groupListEntryAdded: 'group_list_entry_added',
+        AnalyticsEvent.profileFavouritesSaved: 'profile_favourites_saved',
+        AnalyticsEvent.memberFavouriteOpened: 'member_favourite_opened',
+        AnalyticsEvent.profileChannelsSaved: 'profile_channels_saved',
+        AnalyticsEvent.memberChannelOpened: 'member_channel_opened',
       };
 
       for (final event in AnalyticsEvent.values) {

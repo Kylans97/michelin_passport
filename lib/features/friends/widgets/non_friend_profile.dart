@@ -1,12 +1,10 @@
 import 'package:flutter/material.dart';
-import 'member_instagram_link.dart';
+import 'member_profile_hero.dart';
 import '../../../core/constants/app_colors.dart';
 import '../../../core/theme/cs_spacing.dart';
 import '../../../core/theme/cs_typography.dart';
 import '../../../core/widgets/cs_primary_button.dart';
-import '../../../core/widgets/editorial_back_button.dart';
 import '../../../models/profile_identity.dart';
-import 'friend_profile_widgets.dart';
 
 /// The profile of someone who is not (yet) a friend — reached from Find
 /// friends, a request or a notification. Redesigned 2026-10-31 (product
@@ -31,12 +29,12 @@ class NonFriendProfile extends StatelessWidget {
   final VoidCallback onBlock;
   final VoidCallback onReport;
 
-  /// Their Instagram handle (20261101900000), for every member who may
-  /// see this profile; nothing when null.
-  final String? instagramHandle;
+  /// Their photo at full size for the hero (2026-11-30); the small
+  /// [ProfileIdentity.avatarUrl] until it loads.
+  final String? heroPhotoUrl;
 
-  /// About fields and the friends line, under the name
-  /// (20261101910000, 20261101920000).
+  /// The friends line and the profile sections (About, Favourites,
+  /// Interests, Online), under the photo.
   final Widget? extras;
 
   const NonFriendProfile({
@@ -48,7 +46,7 @@ class NonFriendProfile extends StatelessWidget {
     required this.onDecline,
     required this.onBlock,
     required this.onReport,
-    this.instagramHandle,
+    this.heroPhotoUrl,
     this.extras,
   });
 
@@ -79,124 +77,82 @@ class NonFriendProfile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final invitation = isSelf ? null : _invitation;
-    return SafeArea(
+    return SingleChildScrollView(
+      padding: const EdgeInsets.only(bottom: CsSpacing.xxl),
       child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
+          MemberProfileHero(
+            photoUrl: heroPhotoUrl ?? identity.avatarUrl,
+            name: _name,
+            line: identity.username == null
+                ? null
+                : '@${identity.username!.toUpperCase()}',
+            leading: HeroRoundButton(
+              icon: Icons.arrow_back_ios_new_rounded,
+              iconSize: 16,
+              semanticLabel: 'Back',
+              onTap: () => Navigator.maybePop(context),
+            ),
+            trailing: isSelf
+                ? null
+                : _OverflowMenu(onBlock: onBlock, onReport: onReport),
+          ),
           Padding(
             padding: const EdgeInsets.fromLTRB(
-              CsSpacing.base,
-              CsSpacing.sm,
-              CsSpacing.base,
+              CsSpacing.pageHorizontal,
+              CsSpacing.lg,
+              CsSpacing.pageHorizontal,
               0,
             ),
-            child: Row(
-              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                const EditorialBackButton(color: AppColors.ivory),
-                if (!isSelf)
-                  _OverflowMenu(onBlock: onBlock, onReport: onReport),
-              ],
-            ),
-          ),
-          Expanded(
-            child: SingleChildScrollView(
-              padding: const EdgeInsets.fromLTRB(
-                CsSpacing.pageHorizontal,
-                CsSpacing.xl,
-                CsSpacing.pageHorizontal,
-                CsSpacing.xxl,
-              ),
-              child: Column(
-                children: [
-                  _Portrait(photoUrl: identity.avatarUrl, label: _name),
-                  const SizedBox(height: CsSpacing.lg),
-                  Text(
-                    _name,
-                    textAlign: TextAlign.center,
-                    style: CsTypography.editorialTitle(
-                      size: 31,
-                    ).copyWith(color: AppColors.textOnDark),
-                  ),
-                  if (identity.username case final username?) ...[
-                    const SizedBox(height: 6),
-                    Text(
-                      '@${username.toUpperCase()}',
-                      textAlign: TextAlign.center,
-                      style: CsTypography.editorialLabel().copyWith(
-                        color: AppColors.secondaryOnDark,
-                      ),
-                    ),
-                  ],
-                  if (instagramHandle != null) ...[
-                    const SizedBox(height: 6),
-                    MemberInstagramLink(handle: instagramHandle!),
-                  ],
-                  ?extras,
-                  const SizedBox(height: CsSpacing.xl),
-                  Container(
+                ?extras,
+                const SizedBox(height: CsSpacing.xl),
+                Center(
+                  child: Container(
                     width: 32,
                     height: 1,
                     color: AppColors.hairlineOnGreen,
                   ),
-                  if (invitation != null) ...[
-                    const SizedBox(height: CsSpacing.xl),
-                    Text(
-                      invitation.$1,
-                      textAlign: TextAlign.center,
-                      style: CsTypography.editorialTitle(
-                        size: 22,
-                        italic: true,
-                      ).copyWith(color: AppColors.textOnDark),
-                    ),
-                    const SizedBox(height: CsSpacing.sm),
-                    Text(
-                      invitation.$2,
-                      textAlign: TextAlign.center,
-                      style: CsTypography.body.copyWith(
-                        color: AppColors.secondaryOnDark,
-                      ),
-                    ),
-                  ],
+                ),
+                if (invitation != null) ...[
                   const SizedBox(height: CsSpacing.xl),
-                  if (!isSelf)
-                    NonFriendAction(
+                  Text(
+                    invitation.$1,
+                    textAlign: TextAlign.center,
+                    style: CsTypography.editorialTitle(
+                      size: 22,
+                      italic: true,
+                    ).copyWith(color: AppColors.textOnDark),
+                  ),
+                  const SizedBox(height: CsSpacing.sm),
+                  Text(
+                    invitation.$2,
+                    textAlign: TextAlign.center,
+                    style: CsTypography.body.copyWith(
+                      color: AppColors.secondaryOnDark,
+                    ),
+                  ),
+                ],
+                const SizedBox(height: CsSpacing.xl),
+                if (!isSelf)
+                  Center(
+                    child: NonFriendAction(
                       status: identity.relationshipStatus,
                       onSendRequest: onSendRequest,
                       onAccept: onAccept,
                       onDecline: onDecline,
                     ),
-                ],
-              ),
+                  ),
+              ],
             ),
           ),
         ],
       ),
     );
   }
-}
-
-/// The member's photo (or initial) in a hairline ivory ring.
-class _Portrait extends StatelessWidget {
-  final String? photoUrl;
-  final String label;
-  const _Portrait({required this.photoUrl, required this.label});
-
-  @override
-  Widget build(BuildContext context) => Container(
-    padding: const EdgeInsets.all(5),
-    decoration: BoxDecoration(
-      shape: BoxShape.circle,
-      border: Border.all(color: AppColors.hairlineOnGreen),
-    ),
-    child: FriendProfileAvatar(
-      photoUrl: photoUrl,
-      label: label,
-      size: 112,
-      ringColor: Colors.transparent,
-      fallbackBackground: AppColors.ivory,
-      fallbackTextColor: AppColors.forestGreen,
-    ),
-  );
 }
 
 /// The one friendship action, by relationship: "Add friend", a quiet
@@ -314,17 +270,18 @@ class _OverflowMenu extends StatelessWidget {
         ),
       ),
     ],
+    // Sits on the member's photo (2026-11-30), so filled, not outlined.
     child: Container(
-      width: 40,
-      height: 40,
+      width: 38,
+      height: 38,
       decoration: BoxDecoration(
         shape: BoxShape.circle,
-        border: Border.all(color: AppColors.hairlineOnGreen),
+        color: AppColors.deepGreen.withValues(alpha: 0.55),
       ),
       alignment: Alignment.center,
       child: const Icon(
         Icons.more_horiz_rounded,
-        color: AppColors.textOnDark,
+        color: AppColors.ivory,
         size: 20,
       ),
     ),

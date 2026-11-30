@@ -6,7 +6,6 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../data/repositories/editor_note_repository.dart';
 import '../../data/repositories/member_instagram_repository.dart';
 import '../../data/repositories/member_social_repository.dart';
-import '../friends/widgets/member_profile_extras.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/theme/cs_spacing.dart';
@@ -17,7 +16,6 @@ import '../../core/widgets/cs_primary_button.dart';
 import '../../core/widgets/cs_picker_field.dart';
 import '../../core/widgets/cs_text_field.dart';
 import '../../core/widgets/floating_nav_bar.dart';
-import '../../core/widgets/member_avatar.dart';
 import '../../data/repositories/auth_repository.dart';
 import '../../data/repositories/event_confirmed_attendance_repository.dart';
 import '../../data/repositories/friendship_repository.dart';
@@ -47,6 +45,11 @@ import 'privacy_settings_screen.dart';
 import '../notifications/notification_settings_screen.dart';
 import '../notifications/push_service.dart';
 import 'widgets/independence_note.dart';
+import 'widgets/favourite_pickers.dart';
+import '../../data/repositories/hotel_repository.dart';
+import '../../data/repositories/restaurant_repository.dart';
+import '../../models/passport_venue.dart';
+import '../friends/widgets/member_profile_hero.dart';
 
 /// My Profile — PROFILE UI REDESIGN V1.
 ///
@@ -91,7 +94,8 @@ class _ProfileScreenState extends State<ProfileScreen> {
   );
 
   late Future<UserProfile> _profileFuture;
-  late Future<String?> _avatarUrlFuture;
+  // The same photo at full stored size, for the hero across the top.
+  late Future<String?> _heroUrlFuture;
   late Future<JourneyMetrics> _journeyFuture;
   late Future<_FriendsSummary> _friendsSummaryFuture;
   late Future<int> _unreadNotificationCountFuture;
@@ -133,6 +137,11 @@ class _ProfileScreenState extends State<ProfileScreen> {
   // Your about fields (20261101920000), shown under your name as other
   // members see them. Best effort; empty hides the block.
   MemberAbout _myAbout = MemberAbout.empty;
+  // Favourites and Instagram (20261102160000, 20261101900000), shown the
+  // same way. Best effort; empty hides the section.
+  MemberFavourites _myFavourites = MemberFavourites.empty;
+  MemberChannels _myChannels = MemberChannels.empty;
+  String? _myInstagram;
 
   @override
   void initState() {
@@ -145,6 +154,23 @@ class _ProfileScreenState extends State<ProfileScreen> {
         .myAbout(_uid)
         .then((a) {
           if (mounted) setState(() => _myAbout = a);
+        })
+        .catchError((_) {});
+    MemberSocialRepository(Supabase.instance.client)
+        .myProfileExtras(_uid)
+        .then((x) {
+          if (mounted) {
+            setState(() {
+              _myFavourites = x.favourites;
+              _myChannels = x.channels;
+            });
+          }
+        })
+        .catchError((_) {});
+    MemberInstagramRepository(Supabase.instance.client)
+        .mine(_uid)
+        .then((h) {
+          if (mounted) setState(() => _myInstagram = h);
         })
         .catchError((_) {});
     setState(() {
@@ -162,8 +188,9 @@ class _ProfileScreenState extends State<ProfileScreen> {
       // profile row itself has loaded. resolveAvatarUrl returns null
       // (no network call) when there's nothing to resolve, so this stays
       // cheap for every member who hasn't set a photo yet.
-      _avatarUrlFuture = _profileFuture.then(
-        (profile) => _profileRepo.resolveAvatarUrl(profile.avatarPath),
+      _heroUrlFuture = _profileFuture.then(
+        (profile) =>
+            _profileRepo.resolveAvatarUrl(profile.avatarPath, fullSize: true),
       );
 
       // Places = restaurants + hotels + confirmed-attendance events
@@ -274,11 +301,15 @@ class _ProfileScreenState extends State<ProfileScreen> {
     // actual current photo immediately rather than always starting on the
     // initials fallback — cheap since resolveAvatarUrl is already loaded
     // or loading by the time any entry point can reach this method.
-    final avatarUrl = await _avatarUrlFuture;
+    // The full-size photo: the sheet previews it as the profile's hero.
+    final avatarUrl = await _heroUrlFuture;
     if (!mounted) return;
     final saved = await showModalBottomSheet<bool>(
       context: context,
       isScrollControlled: true,
+      // Taller since the favourites (2026-11-30): keep it below the
+      // status bar, so it can still be swiped closed.
+      useSafeArea: true,
       backgroundColor: Colors.transparent,
       builder: (_) => _EditProfileSheet(
         userId: _uid,
@@ -361,315 +392,361 @@ class _ProfileScreenState extends State<ProfileScreen> {
             color: AppColors.textOnDark,
             backgroundColor: AppColors.brandGreenLight,
             onRefresh: () async => _load(),
-            child: SafeArea(
-              // Primary Tab Header Consistency Step 1: top padding is
-              // CsSpacing.lg, matching Wishlist's reference title
-              // position. bottom: false, matching every other top-level
-              // tab screen — the floating nav pill isn't part of Scaffold's
-              // own layout anymore (see app.dart), so this list's own
-              // bottom padding is the only thing keeping Sign out/Delete
-              // account clear of it; floatingNavClearance() already folds
-              // in the device's own safe-area inset, so SafeArea handling
-              // it too would double-count that inset.
-              bottom: false,
-              child: ListView(
-                padding: EdgeInsets.fromLTRB(
-                  CsSpacing.pageHorizontal,
-                  CsSpacing.lg,
-                  CsSpacing.pageHorizontal,
-                  floatingNavClearance(context),
+            // The photo runs to the top edge (2026-11-30), so no SafeArea
+            // here: the hero keeps its own buttons clear of the notch. The
+            // floating nav pill isn't part of Scaffold's layout (see
+            // app.dart), so the bottom padding keeps Sign out clear of it;
+            // floatingNavClearance() already folds in the safe-area inset.
+            child: ListView(
+              padding: EdgeInsets.only(bottom: floatingNavClearance(context)),
+              children: [
+                FutureBuilder<String?>(
+                  future: _heroUrlFuture,
+                  builder: (context, avatarSnap) => MemberProfileHero(
+                    photoUrl: avatarSnap.data,
+                    name: user.name,
+                    line: user.username == null
+                        ? null
+                        : '@${user.username!.toUpperCase()}',
+                    onPhotoTap: () => _openChangeAvatar(user),
+                    trailing: HeroPillButton(
+                      icon: Icons.edit_outlined,
+                      label: 'Edit',
+                      onTap: () => _openEditProfile(user),
+                    ),
+                  ),
                 ),
-                children: [
-                  Text(
-                    'Profile',
-                    style: CsTypography.screenTitle.copyWith(
-                      color: AppColors.ivory,
-                    ),
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(
+                    CsSpacing.pageHorizontal,
+                    CsSpacing.lg,
+                    CsSpacing.pageHorizontal,
+                    0,
                   ),
-                  const SizedBox(height: 4),
-                  Text(
-                    'Your place in Mantelier.',
-                    style: CsTypography.metadata.copyWith(
-                      color: AppColors.secondaryOnDark,
-                    ),
-                  ),
-                  const SizedBox(height: CsSpacing.xxl),
-
-                  FutureBuilder<String?>(
-                    future: _avatarUrlFuture,
-                    builder: (context, avatarSnap) => _IdentityHero(
-                      user: user,
-                      avatarUrl: avatarSnap.data,
-                      onEditAvatar: () => _openChangeAvatar(user),
-                    ),
-                  ),
-                  MemberAboutBlock(about: _myAbout, centered: false),
-
-                  if (user.username == null) ...[
-                    const SizedBox(height: CsSpacing.lg),
-                    _ChooseUsernameBanner(onTap: () => _openEditProfile(user)),
-                  ],
-
-                  const SizedBox(height: CsSpacing.xxl),
-                  FutureBuilder<JourneyMetrics>(
-                    future: _journeyFuture,
-                    builder: (context, journeySnap) {
-                      final journey = journeySnap.data;
-                      if (journey == null) {
-                        return const SizedBox(
-                          height: 140,
-                          child: Center(
-                            child: SizedBox(
-                              width: 16,
-                              height: 16,
-                              child: CircularProgressIndicator(
-                                strokeWidth: 1.5,
-                                color: AppColors.secondaryOnDark,
-                              ),
-                            ),
-                          ),
-                        );
-                      }
-                      return JourneyCard(
-                        journey: journey,
-                        memberSince: user.memberSince,
-                      );
-                    },
-                  ),
-
-                  const SizedBox(height: CsSpacing.xxl),
-                  const TripSectionLabelStandIn('SOCIAL'),
-                  const SizedBox(height: CsSpacing.md),
-                  FutureBuilder<_FriendsSummary>(
-                    future: _friendsSummaryFuture,
-                    builder: (context, friendsSnap) {
-                      final summary = friendsSnap.data;
-                      return _FriendsEntryRow(
-                        friendCount: summary?.friendCount,
-                        pendingCount: summary?.pendingCount,
-                        onTap: () => _openFriends(
-                          openRequests: (summary?.pendingCount ?? 0) > 0,
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.stretch,
+                    children: [
+                      MemberProfileSections(
+                        about: _myAbout,
+                        favourites: _myFavourites,
+                        instagramHandle: _myInstagram,
+                        channels: _myChannels,
+                        emptyHint: _AboutEmptyHint(
+                          onTap: () => _openEditProfile(user),
                         ),
-                      );
-                    },
-                  ),
+                      ),
 
-                  const SizedBox(height: CsSpacing.xxl),
-                  const TripSectionLabelStandIn('ACCOUNT'),
-                  const SizedBox(height: CsSpacing.md),
-                  _SettingsRow(
-                    icon: Icons.edit_outlined,
-                    label: 'Edit profile',
-                    onTap: () => _openEditProfile(user),
-                  ),
-                  _SettingsRow(
-                    icon: Icons.key_outlined,
-                    label: 'Ways to sign in',
-                    onTap: _openSignInMethods,
-                  ),
-                  _SettingsRow(
-                    icon: Icons.lock_reset_outlined,
-                    label: 'Change password',
-                    onTap: _openChangePassword,
-                  ),
-                  FutureBuilder<int>(
-                    future: _unreadNotificationCountFuture,
-                    builder: (context, unreadSnap) => _SettingsRow(
-                      icon: Icons.notifications_outlined,
-                      label: 'Notifications',
-                      badgeCount: unreadSnap.data,
-                      onTap: () async {
-                        await Navigator.push(
-                          context,
-                          MaterialPageRoute(
-                            builder: (_) => const NotificationsScreen(),
-                          ),
-                        );
-                        // NotificationsScreen marks everything read on
-                        // open — refresh so the badge reflects that
-                        // immediately on return, not on the next full
-                        // profile reload.
-                        if (mounted) {
-                          setState(() {
-                            _unreadNotificationCountFuture = _notificationsRepo
-                                .getUnreadCount();
-                          });
-                        }
-                      },
-                    ),
-                  ),
-                  _SettingsRow(
-                    icon: Icons.tune_rounded,
-                    label: 'Notification settings',
-                    onTap: _openNotificationSettings,
-                  ),
-                  _SettingsRow(
-                    icon: Icons.lock_outline_rounded,
-                    label: 'Privacy',
-                    onTap: _openPrivacySettings,
-                  ),
-                  _SettingsRow(
-                    icon: Icons.storefront_outlined,
-                    label: 'Claim your venue',
-                    onTap: _openClaimVenue,
-                  ),
-                  // Invisible to the other twelve accounts who manage
-                  // nothing — an empty "My venues" row would be pure
-                  // database-UI noise for everyone but the handful of
-                  // approved managers. FutureBuilder + SizedBox.shrink()
-                  // on empty/error/still-loading, same conditional-row
-                  // technique the Notifications badge above already
-                  // establishes in this exact file (just without a
-                  // badge, since presence/absence IS the signal here).
-                  FutureBuilder<List<ManagedVenue>>(
-                    future: _managedVenuesFuture,
-                    builder: (context, managedSnap) {
-                      final venues = managedSnap.data;
-                      if (venues == null || venues.isEmpty) {
-                        return const SizedBox.shrink();
-                      }
-                      return _SettingsRow(
-                        // Outline-stroke, matching this list's own
-                        // established icon register (see the Sign out
-                        // icon-audit note below) — distinct from Claim
-                        // your venue's storefront_outlined just above so
-                        // the two rows don't read as duplicates.
-                        icon: Icons.dashboard_outlined,
-                        label: 'My venues',
-                        onTap: _openMyVenues,
-                      );
-                    },
-                  ),
-                  FutureBuilder<int?>(
-                    future: _reviewCountFuture,
-                    builder: (context, reviewSnap) {
-                      final waiting = reviewSnap.data;
-                      if (waiting == null) return const SizedBox.shrink();
-                      return Column(
-                        children: [
-                          _SettingsRow(
-                            icon: Icons.fact_check_outlined,
-                            label: 'Review',
-                            badgeCount: waiting,
-                            onTap: _openReview,
-                          ),
-                          // Admins only, like Review: members by country
-                          // and age group, counts only.
-                          _SettingsRow(
-                            icon: Icons.insights_outlined,
-                            label: 'Insights',
-                            onTap: () => Navigator.push(
+                      if (user.username == null) ...[
+                        const SizedBox(height: CsSpacing.lg),
+                        _ChooseUsernameBanner(
+                          onTap: () => _openEditProfile(user),
+                        ),
+                      ],
+
+                      const SizedBox(height: CsSpacing.xxl),
+                      FutureBuilder<JourneyMetrics>(
+                        future: _journeyFuture,
+                        builder: (context, journeySnap) {
+                          final journey = journeySnap.data;
+                          if (journey == null) {
+                            return const SizedBox(
+                              height: 140,
+                              child: Center(
+                                child: SizedBox(
+                                  width: 16,
+                                  height: 16,
+                                  child: CircularProgressIndicator(
+                                    strokeWidth: 1.5,
+                                    color: AppColors.secondaryOnDark,
+                                  ),
+                                ),
+                              ),
+                            );
+                          }
+                          return JourneyCard(
+                            journey: journey,
+                            memberSince: user.memberSince,
+                          );
+                        },
+                      ),
+
+                      const SizedBox(height: CsSpacing.xxl),
+                      const TripSectionLabelStandIn('SOCIAL'),
+                      const SizedBox(height: CsSpacing.md),
+                      FutureBuilder<_FriendsSummary>(
+                        future: _friendsSummaryFuture,
+                        builder: (context, friendsSnap) {
+                          final summary = friendsSnap.data;
+                          return _FriendsEntryRow(
+                            friendCount: summary?.friendCount,
+                            pendingCount: summary?.pendingCount,
+                            onTap: () => _openFriends(
+                              openRequests: (summary?.pendingCount ?? 0) > 0,
+                            ),
+                          );
+                        },
+                      ),
+
+                      const SizedBox(height: CsSpacing.xxl),
+                      const TripSectionLabelStandIn('ACCOUNT'),
+                      const SizedBox(height: CsSpacing.md),
+                      _SettingsRow(
+                        icon: Icons.edit_outlined,
+                        label: 'Edit profile',
+                        onTap: () => _openEditProfile(user),
+                      ),
+                      _SettingsRow(
+                        icon: Icons.key_outlined,
+                        label: 'Ways to sign in',
+                        onTap: _openSignInMethods,
+                      ),
+                      _SettingsRow(
+                        icon: Icons.lock_reset_outlined,
+                        label: 'Change password',
+                        onTap: _openChangePassword,
+                      ),
+                      FutureBuilder<int>(
+                        future: _unreadNotificationCountFuture,
+                        builder: (context, unreadSnap) => _SettingsRow(
+                          icon: Icons.notifications_outlined,
+                          label: 'Notifications',
+                          badgeCount: unreadSnap.data,
+                          onTap: () async {
+                            await Navigator.push(
                               context,
                               MaterialPageRoute(
-                                builder: (_) => MemberInsightsScreen(
-                                  repository: _reviewRepo,
+                                builder: (_) => const NotificationsScreen(),
+                              ),
+                            );
+                            // NotificationsScreen marks everything read on
+                            // open — refresh so the badge reflects that
+                            // immediately on return, not on the next full
+                            // profile reload.
+                            if (mounted) {
+                              setState(() {
+                                _unreadNotificationCountFuture =
+                                    _notificationsRepo.getUnreadCount();
+                              });
+                            }
+                          },
+                        ),
+                      ),
+                      _SettingsRow(
+                        icon: Icons.tune_rounded,
+                        label: 'Notification settings',
+                        onTap: _openNotificationSettings,
+                      ),
+                      _SettingsRow(
+                        icon: Icons.lock_outline_rounded,
+                        label: 'Privacy',
+                        onTap: _openPrivacySettings,
+                      ),
+                      _SettingsRow(
+                        icon: Icons.storefront_outlined,
+                        label: 'Claim your venue',
+                        onTap: _openClaimVenue,
+                      ),
+                      // Invisible to the other twelve accounts who manage
+                      // nothing — an empty "My venues" row would be pure
+                      // database-UI noise for everyone but the handful of
+                      // approved managers. FutureBuilder + SizedBox.shrink()
+                      // on empty/error/still-loading, same conditional-row
+                      // technique the Notifications badge above already
+                      // establishes in this exact file (just without a
+                      // badge, since presence/absence IS the signal here).
+                      FutureBuilder<List<ManagedVenue>>(
+                        future: _managedVenuesFuture,
+                        builder: (context, managedSnap) {
+                          final venues = managedSnap.data;
+                          if (venues == null || venues.isEmpty) {
+                            return const SizedBox.shrink();
+                          }
+                          return _SettingsRow(
+                            // Outline-stroke, matching this list's own
+                            // established icon register (see the Sign out
+                            // icon-audit note below) — distinct from Claim
+                            // your venue's storefront_outlined just above so
+                            // the two rows don't read as duplicates.
+                            icon: Icons.dashboard_outlined,
+                            label: 'My venues',
+                            onTap: _openMyVenues,
+                          );
+                        },
+                      ),
+                      FutureBuilder<int?>(
+                        future: _reviewCountFuture,
+                        builder: (context, reviewSnap) {
+                          final waiting = reviewSnap.data;
+                          if (waiting == null) return const SizedBox.shrink();
+                          return Column(
+                            children: [
+                              _SettingsRow(
+                                icon: Icons.fact_check_outlined,
+                                label: 'Review',
+                                badgeCount: waiting,
+                                onTap: _openReview,
+                              ),
+                              // Admins only, like Review: members by country
+                              // and age group, counts only.
+                              _SettingsRow(
+                                icon: Icons.insights_outlined,
+                                label: 'Insights',
+                                onTap: () => Navigator.push(
+                                  context,
+                                  MaterialPageRoute(
+                                    builder: (_) => MemberInsightsScreen(
+                                      repository: _reviewRepo,
+                                    ),
+                                  ),
+                                ),
+                              ),
+                              // Admins only: the website dashboard, in Safari.
+                              // It has its own sign-in with the code; the app's
+                              // session doesn't carry over, on purpose.
+                              _SettingsRow(
+                                icon: Icons.space_dashboard_outlined,
+                                label: 'Studio',
+                                trailingIcon: Icons.open_in_new_rounded,
+                                onTap: () => _openExternal(
+                                  'https://studio.mantelier.app',
+                                ),
+                              ),
+                            ],
+                          );
+                        },
+                      ),
+
+                      // FINAL VISUAL REFINEMENT — no "ACCOUNT ACTIONS" eyebrow:
+                      // Sign out/Delete account read clearly as their own
+                      // group from generous spacing alone (and Delete
+                      // account's own destructive tint), matching this pass's
+                      // "calmer composition" preference over a label that
+                      // added little beyond what the spacing and color already
+                      // communicate.
+                      const SizedBox(height: CsSpacing.xxl),
+                      _SettingsRow(
+                        // Icon audit: was logout_rounded (solid), the only
+                        // filled icon among this list's otherwise
+                        // outline-stroke icons — normalized to match.
+                        icon: Icons.logout_outlined,
+                        label: 'Sign out',
+                        onTap: _signOut,
+                      ),
+                      // App Store readiness — real, findable, not buried
+                      // behind Privacy/Terms/About/support email. Error-tinted
+                      // (not gold, not the neutral secondaryOnDark other rows
+                      // use) purely as a destructive-action clarity signal —
+                      // not a dark pattern; the row is exactly as large and
+                      // easy to tap as every other row above it.
+                      _SettingsRow(
+                        icon: Icons.delete_outline_rounded,
+                        label: 'Delete account',
+                        color: AppColors.error,
+                        onTap: _openDeleteAccount,
+                      ),
+
+                      // Legal/info footer — deliberately separated from the
+                      // ACCOUNT actions above by extra space rather than its
+                      // own eyebrow label, matching this screen's existing
+                      // "spacing alone signals a new group" convention. The
+                      // open-in-new (not chevron) trailing icon marks these as
+                      // leaving the app, not pushing a route.
+                      const SizedBox(height: CsSpacing.xxl),
+                      _SettingsRow(
+                        icon: Icons.public_rounded,
+                        label: 'Website',
+                        trailingIcon: Icons.open_in_new_rounded,
+                        onTap: () => _openExternal('https://mantelier.app'),
+                      ),
+                      _SettingsRow(
+                        icon: Icons.privacy_tip_outlined,
+                        label: 'Privacy policy',
+                        trailingIcon: Icons.open_in_new_rounded,
+                        onTap: () =>
+                            _openExternal('https://mantelier.app/privacy'),
+                      ),
+                      _SettingsRow(
+                        icon: Icons.gavel_rounded,
+                        label: 'Terms',
+                        trailingIcon: Icons.open_in_new_rounded,
+                        onTap: () =>
+                            _openExternal('https://mantelier.app/terms'),
+                      ),
+                      _SettingsRow(
+                        icon: Icons.help_outline_rounded,
+                        label: 'Support',
+                        trailingIcon: Icons.open_in_new_rounded,
+                        onTap: () =>
+                            _openExternal('https://mantelier.app/support'),
+                      ),
+                      const SizedBox(height: CsSpacing.lg),
+                      const IndependenceNote(),
+                      const SizedBox(height: CsSpacing.md),
+                      FutureBuilder<PackageInfo>(
+                        future: _packageInfoFuture,
+                        builder: (context, infoSnap) {
+                          final info = infoSnap.data;
+                          if (info == null) return const SizedBox.shrink();
+                          return Center(
+                            child: Text(
+                              'Mantelier ${info.version} (${info.buildNumber})',
+                              style: CsTypography.metadata.copyWith(
+                                color: AppColors.secondaryOnDark.withValues(
+                                  alpha: 0.6,
                                 ),
                               ),
                             ),
-                          ),
-                          // Admins only: the website dashboard, in Safari.
-                          // It has its own sign-in with the code; the app's
-                          // session doesn't carry over, on purpose.
-                          _SettingsRow(
-                            icon: Icons.space_dashboard_outlined,
-                            label: 'Studio',
-                            trailingIcon: Icons.open_in_new_rounded,
-                            onTap: () =>
-                                _openExternal('https://studio.mantelier.app'),
-                          ),
-                        ],
-                      );
-                    },
+                          );
+                        },
+                      ),
+                    ],
                   ),
-
-                  // FINAL VISUAL REFINEMENT — no "ACCOUNT ACTIONS" eyebrow:
-                  // Sign out/Delete account read clearly as their own
-                  // group from generous spacing alone (and Delete
-                  // account's own destructive tint), matching this pass's
-                  // "calmer composition" preference over a label that
-                  // added little beyond what the spacing and color already
-                  // communicate.
-                  const SizedBox(height: CsSpacing.xxl),
-                  _SettingsRow(
-                    // Icon audit: was logout_rounded (solid), the only
-                    // filled icon among this list's otherwise
-                    // outline-stroke icons — normalized to match.
-                    icon: Icons.logout_outlined,
-                    label: 'Sign out',
-                    onTap: _signOut,
-                  ),
-                  // App Store readiness — real, findable, not buried
-                  // behind Privacy/Terms/About/support email. Error-tinted
-                  // (not gold, not the neutral secondaryOnDark other rows
-                  // use) purely as a destructive-action clarity signal —
-                  // not a dark pattern; the row is exactly as large and
-                  // easy to tap as every other row above it.
-                  _SettingsRow(
-                    icon: Icons.delete_outline_rounded,
-                    label: 'Delete account',
-                    color: AppColors.error,
-                    onTap: _openDeleteAccount,
-                  ),
-
-                  // Legal/info footer — deliberately separated from the
-                  // ACCOUNT actions above by extra space rather than its
-                  // own eyebrow label, matching this screen's existing
-                  // "spacing alone signals a new group" convention. The
-                  // open-in-new (not chevron) trailing icon marks these as
-                  // leaving the app, not pushing a route.
-                  const SizedBox(height: CsSpacing.xxl),
-                  _SettingsRow(
-                    icon: Icons.public_rounded,
-                    label: 'Website',
-                    trailingIcon: Icons.open_in_new_rounded,
-                    onTap: () => _openExternal('https://mantelier.app'),
-                  ),
-                  _SettingsRow(
-                    icon: Icons.privacy_tip_outlined,
-                    label: 'Privacy policy',
-                    trailingIcon: Icons.open_in_new_rounded,
-                    onTap: () => _openExternal('https://mantelier.app/privacy'),
-                  ),
-                  _SettingsRow(
-                    icon: Icons.gavel_rounded,
-                    label: 'Terms',
-                    trailingIcon: Icons.open_in_new_rounded,
-                    onTap: () => _openExternal('https://mantelier.app/terms'),
-                  ),
-                  _SettingsRow(
-                    icon: Icons.help_outline_rounded,
-                    label: 'Support',
-                    trailingIcon: Icons.open_in_new_rounded,
-                    onTap: () => _openExternal('https://mantelier.app/support'),
-                  ),
-                  const SizedBox(height: CsSpacing.lg),
-                  const IndependenceNote(),
-                  const SizedBox(height: CsSpacing.md),
-                  FutureBuilder<PackageInfo>(
-                    future: _packageInfoFuture,
-                    builder: (context, infoSnap) {
-                      final info = infoSnap.data;
-                      if (info == null) return const SizedBox.shrink();
-                      return Center(
-                        child: Text(
-                          'Mantelier ${info.version} (${info.buildNumber})',
-                          style: CsTypography.metadata.copyWith(
-                            color: AppColors.secondaryOnDark.withValues(
-                              alpha: 0.6,
-                            ),
-                          ),
-                        ),
-                      );
-                    },
-                  ),
-                ],
-              ),
+                ),
+              ],
             ),
           );
         },
       ),
     );
   }
+}
+
+/// Your own profile with nothing about you yet: one quiet invitation.
+class _AboutEmptyHint extends StatelessWidget {
+  final VoidCallback onTap;
+  const _AboutEmptyHint({required this.onTap});
+
+  @override
+  Widget build(BuildContext context) => InkWell(
+    onTap: onTap,
+    borderRadius: BorderRadius.circular(12),
+    child: Container(
+      padding: const EdgeInsets.all(CsSpacing.base),
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(12),
+        border: Border.all(color: AppColors.hairlineOnGreen),
+      ),
+      child: Row(
+        children: [
+          Expanded(
+            child: Text(
+              'Add a few lines about you, your interests and your favourite '
+              'restaurant, hotel and wine.',
+              style: CsTypography.body.copyWith(
+                color: AppColors.secondaryOnDark,
+                height: 1.4,
+              ),
+            ),
+          ),
+          const SizedBox(width: CsSpacing.sm),
+          const Icon(
+            Icons.chevron_right_rounded,
+            color: AppColors.secondaryOnDark,
+          ),
+        ],
+      ),
+    ),
+  );
 }
 
 class _FriendsSummary {
@@ -698,80 +775,6 @@ class TripSectionLabelStandIn extends StatelessWidget {
 }
 
 // ── Identity hero: avatar, name, @username, edit ────────────────────────
-
-/// PROFILE UI REDESIGN V1 — replaces the previous compact `_ProfileHeader`
-/// row. Still a header, not a dashboard card: no background fill, no
-/// border, no gold — an ivory serif identity block on the bare deep-green
-/// canvas, exactly like Explore/Passport's own editorial headers.
-///
-/// FINAL VISUAL REFINEMENT — the standalone trailing pencil this hero
-/// used to show (a second, redundant edit affordance alongside the
-/// avatar's own) is gone. [MemberAvatar]'s own `onEdit` pencil badge is
-/// now the ONLY edit affordance in this hero, and its semantic meaning is
-/// narrowed to exactly what it visually points at: change/add/remove the
-/// photo. General profile editing (name/username) is reached from the
-/// existing "Edit profile" row in the ACCOUNT section below — unchanged
-/// by this pass.
-///
-/// JOURNEY CARD REFINEMENT — the "Member since …" line that used to sit
-/// under @username is gone too: that same date now appears exactly once,
-/// as the join-date stamp on [JourneyCard] below (see
-/// `journey_card.dart`'s `journeyStampLabel`). Judged not to harm this
-/// hero's hierarchy — Name/@username alone is still a complete, clean
-/// identity block, and removing the third line is a genuine declutter,
-/// not a loss.
-class _IdentityHero extends StatelessWidget {
-  final UserProfile user;
-  final String? avatarUrl;
-  final VoidCallback onEditAvatar;
-  const _IdentityHero({
-    required this.user,
-    required this.avatarUrl,
-    required this.onEditAvatar,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    return Row(
-      crossAxisAlignment: CrossAxisAlignment.center,
-      children: [
-        MemberAvatar(
-          avatarUrl: avatarUrl,
-          displayName: user.name,
-          size: 76,
-          onEdit: onEditAvatar,
-        ),
-        const SizedBox(width: CsSpacing.base),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                user.name,
-                maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: CsTypography.placeTitle.copyWith(
-                  color: AppColors.textOnDark,
-                ),
-              ),
-              if (user.username != null) ...[
-                const SizedBox(height: 2),
-                Text(
-                  '@${user.username}',
-                  maxLines: 1,
-                  overflow: TextOverflow.ellipsis,
-                  style: CsTypography.metadata.copyWith(
-                    color: AppColors.secondaryOnDark,
-                  ),
-                ),
-              ],
-            ],
-          ),
-        ),
-      ],
-    );
-  }
-}
 
 class _ChooseUsernameBanner extends StatelessWidget {
   final VoidCallback onTap;
@@ -1016,6 +1019,16 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
   Set<String> _interests = {};
   MemberAbout _initialAbout = MemberAbout.empty;
   late final _socialRepo = MemberSocialRepository(Supabase.instance.client);
+  // Favourites (20261102160000): a restaurant and a hotel from the
+  // catalogue (id and the name shown in the field), and a wine as text.
+  MemberFavourites _initialFavourites = MemberFavourites.empty;
+  ({String id, String name})? _favRestaurant;
+  ({String id, String name})? _favHotel;
+  final _favWineCtrl = TextEditingController();
+  // YouTube and TikTok (20261102160000), beside Instagram.
+  final _youtubeCtrl = TextEditingController();
+  final _tiktokCtrl = TextEditingController();
+  MemberChannels _initialChannels = MemberChannels.empty;
   String? _initialInstagram;
   late final _instagramRepo = MemberInstagramRepository(
     Supabase.instance.client,
@@ -1064,6 +1077,7 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
           });
         })
         .catchError((_) {});
+    _loadFavourites();
     final code = widget.initialHomeCountryCode;
     if (code == null) {
       _countryResolved = true;
@@ -1085,7 +1099,69 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
     _instagramCtrl.dispose();
     _occupationCtrl.dispose();
     _bioCtrl.dispose();
+    _favWineCtrl.dispose();
+    _youtubeCtrl.dispose();
+    _tiktokCtrl.dispose();
     super.dispose();
+  }
+
+  Future<void> _loadFavourites() async {
+    try {
+      final extras = await _socialRepo.myProfileExtras(widget.userId);
+      final f = extras.favourites;
+      final channels = extras.channels;
+      if (!mounted) return;
+      final client = Supabase.instance.client;
+      final restaurant = f.restaurantId == null
+          ? null
+          : await RestaurantRepository(client).getById(f.restaurantId!);
+      final hotel = f.hotelId == null
+          ? null
+          : await HotelRepository(client).getById(f.hotelId!);
+      if (!mounted) return;
+      setState(() {
+        _initialFavourites = f;
+        _initialChannels = channels;
+        if (_youtubeCtrl.text.isEmpty) {
+          _youtubeCtrl.text = channels.youtube ?? '';
+        }
+        if (_tiktokCtrl.text.isEmpty) {
+          _tiktokCtrl.text = channels.tiktok ?? '';
+        }
+        // Untouched while loading only: a pick made meanwhile wins.
+        if (_favRestaurant == null && restaurant != null) {
+          _favRestaurant = (id: restaurant.id, name: restaurant.name);
+        }
+        if (_favHotel == null && hotel != null) {
+          _favHotel = (id: hotel.id, name: hotel.name);
+        }
+        if (_favWineCtrl.text.isEmpty) _favWineCtrl.text = f.wine ?? '';
+      });
+    } catch (_) {
+      // The fields stay empty; saving then writes only what was picked.
+    }
+  }
+
+  Future<void> _pickFavourite({required bool hotel}) async {
+    final picked = await showFavouriteVenuePicker(context, hotels: hotel);
+    if (picked == null || !mounted) return;
+    setState(() {
+      switch (picked) {
+        case RestaurantVenue(:final restaurant):
+          _favRestaurant = (id: restaurant.id, name: restaurant.name);
+        case HotelVenue(hotel: final h):
+          _favHotel = (id: h.id, name: h.name);
+      }
+    });
+  }
+
+  Future<void> _pickWineFromCellar() async {
+    final line = await showFavouriteWineFromCellar(
+      context,
+      userId: widget.userId,
+    );
+    if (line == null || !mounted) return;
+    setState(() => _favWineCtrl.text = line);
   }
 
   // Opens the same canonical photo-edit sheet the identity hero's avatar
@@ -1171,6 +1247,22 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
       setState(() => _error = "That doesn't look like an Instagram handle");
       return;
     }
+    final youtubeText = _youtubeCtrl.text.trim();
+    final youtube = youtubeText.isEmpty
+        ? null
+        : normalizeYoutubeHandle(youtubeText);
+    if (youtubeText.isNotEmpty && youtube == null) {
+      setState(() => _error = "That doesn't look like a YouTube handle");
+      return;
+    }
+    final tiktokText = _tiktokCtrl.text.trim();
+    final tiktok = tiktokText.isEmpty
+        ? null
+        : normalizeTiktokHandle(tiktokText);
+    if (tiktokText.isNotEmpty && tiktok == null) {
+      setState(() => _error = "That doesn't look like a TikTok username");
+      return;
+    }
 
     setState(() {
       _saving = true;
@@ -1210,6 +1302,22 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
           about.interests.join(',') != _initialAbout.interests.join(',')) {
         await _socialRepo.setMyAbout(widget.userId, about);
         trackFeatureUsed(AnalyticsEvent.profileAboutSaved);
+      }
+      final favourites = MemberFavourites(
+        restaurantId: _favRestaurant?.id,
+        hotelId: _favHotel?.id,
+        wine: _favWineCtrl.text.trim().isEmpty
+            ? null
+            : _favWineCtrl.text.trim(),
+      );
+      final channels = MemberChannels(youtube: youtube, tiktok: tiktok);
+      if (channels != _initialChannels) {
+        await _socialRepo.setMyChannels(widget.userId, channels);
+        trackFeatureUsed(AnalyticsEvent.profileChannelsSaved);
+      }
+      if (favourites != _initialFavourites) {
+        await _socialRepo.setMyFavourites(widget.userId, favourites);
+        trackFeatureUsed(AnalyticsEvent.profileFavouritesSaved);
       }
       if (_country?.code != widget.initialHomeCountryCode) {
         await widget.profileRepo.updateHomeCountryCode(
@@ -1283,20 +1391,18 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
                   ),
                 ),
                 const SizedBox(height: CsSpacing.lg),
-                Center(
-                  child: Semantics(
-                    button: true,
-                    label: 'Change profile photo',
-                    child: GestureDetector(
-                      onTap: _changePhoto,
-                      child: MemberAvatar(
-                        avatarUrl: widget.currentAvatarUrl,
-                        displayName: widget.initialDisplayName,
-                        size: 64,
-                        onEdit: _changePhoto,
-                      ),
-                    ),
-                  ),
+                // The photo as it shows across the top of the profile
+                // (product owner, 2026-11-30: "already show that the
+                // picture will be a big hero picture in edit profile").
+                ProfilePhotoPreview(
+                  photoUrl: widget.currentAvatarUrl,
+                  name: widget.initialDisplayName,
+                  onChange: _changePhoto,
+                ),
+                const SizedBox(height: 6),
+                Text(
+                  'Shown large across the top of your profile.',
+                  style: CsTypography.metadata.copyWith(color: AppColors.taupe),
                 ),
                 const SizedBox(height: CsSpacing.lg),
                 CsTextField(label: 'Name', controller: _nameCtrl),
@@ -1309,9 +1415,23 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
                   hintText: 'your.handle',
                   keyboardType: TextInputType.url,
                 ),
+                const SizedBox(height: CsSpacing.lg),
+                CsTextField(
+                  label: 'YouTube',
+                  controller: _youtubeCtrl,
+                  hintText: '@yourchannel',
+                  keyboardType: TextInputType.url,
+                ),
+                const SizedBox(height: CsSpacing.lg),
+                CsTextField(
+                  label: 'TikTok',
+                  controller: _tiktokCtrl,
+                  hintText: '@yourname',
+                  keyboardType: TextInputType.url,
+                ),
                 const SizedBox(height: 6),
                 Text(
-                  'Optional. Members who can see your profile can open it.',
+                  'Optional. Members who can see your profile can open these.',
                   style: CsTypography.metadata.copyWith(color: AppColors.taupe),
                 ),
                 const SizedBox(height: CsSpacing.xl),
@@ -1338,7 +1458,7 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
                 CsTextField(
                   label: 'Bio',
                   controller: _bioCtrl,
-                  hintText: 'A few words about you and the table.',
+                  hintText: 'A few words about you.',
                   textCapitalization: TextCapitalization.sentences,
                   keyboardType: TextInputType.multiline,
                   minLines: 2,
@@ -1362,6 +1482,67 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
                   onChanged: _saving
                       ? null
                       : (v) => setState(() => _interests = v),
+                ),
+                const SizedBox(height: CsSpacing.xl),
+                Text(
+                  'FAVOURITES',
+                  style: CsTypography.eyebrow.copyWith(
+                    color: AppColors.secondaryOnDark,
+                  ),
+                ),
+                const SizedBox(height: 6),
+                Text(
+                  'All optional. Members who can see your profile see these.',
+                  style: CsTypography.metadata.copyWith(color: AppColors.taupe),
+                ),
+                const SizedBox(height: CsSpacing.lg),
+                CsPickerField(
+                  label: 'Favourite restaurant',
+                  value: _favRestaurant?.name,
+                  placeholder: 'Not set (optional)',
+                  onTap: _saving ? null : () => _pickFavourite(hotel: false),
+                  onClear: _saving
+                      ? null
+                      : () => setState(() => _favRestaurant = null),
+                ),
+                const SizedBox(height: CsSpacing.lg),
+                CsPickerField(
+                  label: 'Favourite hotel',
+                  value: _favHotel?.name,
+                  placeholder: 'Not set (optional)',
+                  onTap: _saving ? null : () => _pickFavourite(hotel: true),
+                  onClear: _saving
+                      ? null
+                      : () => setState(() => _favHotel = null),
+                ),
+                const SizedBox(height: CsSpacing.lg),
+                CsTextField(
+                  label: 'Favourite wine',
+                  controller: _favWineCtrl,
+                  hintText: 'Domaine Leflaive, Puligny-Montrachet 2017',
+                  textCapitalization: TextCapitalization.words,
+                  maxLength: memberFavouriteWineMaxLength,
+                ),
+                Align(
+                  alignment: Alignment.centerLeft,
+                  child: TextButton.icon(
+                    onPressed: _saving ? null : _pickWineFromCellar,
+                    style: TextButton.styleFrom(
+                      foregroundColor: AppColors.textOnDark,
+                      padding: EdgeInsets.zero,
+                    ),
+                    icon: const Icon(Icons.wine_bar_outlined, size: 16),
+                    label: Text(
+                      'Choose from your Cellar',
+                      style: CsTypography.metadata.copyWith(
+                        color: AppColors.textOnDark,
+                        decoration: TextDecoration.underline,
+                        decorationColor: AppColors.textOnDark.withValues(
+                          alpha: 0.5,
+                        ),
+                      ),
+                    ),
+                  ),
                 ),
                 const SizedBox(height: CsSpacing.lg),
                 _CountryField(

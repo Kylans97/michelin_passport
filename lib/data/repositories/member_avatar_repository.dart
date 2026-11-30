@@ -78,4 +78,30 @@ class MemberAvatarRepository {
     }
     return result;
   }
+
+  final _heroCache = <String, ({String? url, DateTime at})>{};
+
+  /// [userId]'s photo at full stored size, for the top of their profile
+  /// page; null when there is none the caller may see. Same rule and
+  /// cache life as [urlsFor].
+  Future<String?> heroUrlFor(String userId) async {
+    final now = DateTime.now();
+    final hit = _heroCache[userId];
+    if (hit != null && now.difference(hit.at) < _ttl) return hit.url;
+    try {
+      final rows = await _client.rpc(
+        'get_member_avatar_paths',
+        params: {
+          'p_user_ids': [userId],
+        },
+      );
+      final list = (rows as List).cast<Map<String, dynamic>>();
+      final path = list.isEmpty ? null : list.first['avatar_path'] as String?;
+      final url = await _profiles.resolveAvatarUrl(path, fullSize: true);
+      _heroCache[userId] = (url: url, at: now);
+      return url;
+    } catch (_) {
+      return null;
+    }
+  }
 }

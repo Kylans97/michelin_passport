@@ -3,7 +3,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:michelin_passport/data/repositories/member_instagram_repository.dart';
-import 'package:michelin_passport/features/friends/widgets/friend_profile_header.dart';
+import 'package:michelin_passport/data/repositories/member_social_repository.dart';
+import 'package:michelin_passport/features/friends/widgets/member_profile_hero.dart';
 
 void main() {
   test('a handle is taken from @name, name or a profile link, lower case', () {
@@ -23,32 +24,24 @@ void main() {
     home: Scaffold(
       backgroundColor: Colors.black,
       body: SingleChildScrollView(
-        child: FriendProfileHeaderTop(
-          friendPhoto: null,
-          friendLabel: 'Pieter',
-          myPhoto: null,
-          myLabel: 'You',
-          name: 'Pieter',
-          username: 'pieter',
-          stamps: 3,
-          stars: 4,
-          onBack: () {},
-          onRemoveFriend: () {},
-          onBlock: () {},
-          onReport: () {},
+        child: MemberProfileSections(
+          about: MemberAbout.empty,
+          favourites: MemberFavourites.empty,
           instagramHandle: instagram,
         ),
       ),
     ),
   );
 
-  testWidgets("a friend's Instagram shows under their name", (tester) async {
+  testWidgets("a member's Instagram shows under Online", (tester) async {
     await tester.pumpWidget(header(instagram: 'pieter.eats'));
+    expect(find.text('ONLINE'), findsOneWidget);
     expect(find.text('@pieter.eats'), findsOneWidget);
   });
 
   testWidgets('no handle, no line', (tester) async {
     await tester.pumpWidget(header());
     expect(find.textContaining('pieter.eats'), findsNothing);
+    expect(find.text('ONLINE'), findsNothing);
   });
 }

@@ -347,9 +347,14 @@ class ProfileRepository {
   /// Returns null (never throws) when [avatarPath] is null/empty, so
   /// every call site can write `resolveAvatarUrl(profile.avatarPath)`
   /// unconditionally.
+  ///
+  /// [fullSize] signs the stored file itself (at most 1024 px on its
+  /// longest side, avatar_picker.dart) for the photo across the top of a
+  /// profile page; every other surface keeps the small square.
   Future<String?> resolveAvatarUrl(
     String? avatarPath, {
     int expiresInSeconds = 3600,
+    bool fullSize = false,
   }) async {
     if (avatarPath == null || avatarPath.isEmpty) return null;
     try {
@@ -360,7 +365,7 @@ class ProfileRepository {
             expiresInSeconds,
             // Avatars show at most ~120 pt, as a centred circle crop; the
             // stored file is up to 1024 px.
-            transform: _avatarTransforms
+            transform: _avatarTransforms && !fullSize
                 ? const TransformOptions(
                     width: avatarDisplayEdge,
                     height: avatarDisplayEdge,

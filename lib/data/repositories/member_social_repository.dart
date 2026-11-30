@@ -71,6 +71,103 @@ class MemberAbout {
   ];
 }
 
+const memberFavouriteWineMaxLength = 120;
+
+/// A member's favourites (20261102160000): a restaurant and a hotel from
+/// the catalogue, and a wine as a short line of text.
+class MemberFavourites {
+  final String? restaurantId;
+  final String? hotelId;
+  final String? wine;
+
+  const MemberFavourites({this.restaurantId, this.hotelId, this.wine});
+
+  static const empty = MemberFavourites();
+
+  factory MemberFavourites.fromRow(Map<String, dynamic> row) =>
+      MemberFavourites(
+        restaurantId: row['favourite_restaurant_id'] as String?,
+        hotelId: row['favourite_hotel_id'] as String?,
+        wine: _blankToNull(row['favourite_wine'] as String?),
+      );
+
+  bool get isEmpty => restaurantId == null && hotelId == null && wine == null;
+
+  @override
+  bool operator ==(Object other) =>
+      other is MemberFavourites &&
+      other.restaurantId == restaurantId &&
+      other.hotelId == hotelId &&
+      other.wine == wine;
+
+  @override
+  int get hashCode => Object.hash(restaurantId, hotelId, wine);
+}
+
+/// A member's YouTube and TikTok handles (20261102160000), lower case,
+/// beside the Instagram one (product owner, 2026-11-30: "Dat maakt het
+/// voor creators interessanter om een account aan te maken").
+class MemberChannels {
+  final String? youtube;
+  final String? tiktok;
+
+  const MemberChannels({this.youtube, this.tiktok});
+
+  static const empty = MemberChannels();
+
+  factory MemberChannels.fromRow(Map<String, dynamic> row) => MemberChannels(
+    youtube: _blankToNull(row['youtube_handle'] as String?),
+    tiktok: _blankToNull(row['tiktok_handle'] as String?),
+  );
+
+  bool get isEmpty => youtube == null && tiktok == null;
+
+  @override
+  bool operator ==(Object other) =>
+      other is MemberChannels &&
+      other.youtube == youtube &&
+      other.tiktok == tiktok;
+
+  @override
+  int get hashCode => Object.hash(youtube, tiktok);
+}
+
+final _youtubeHandle = RegExp(r'^[a-z0-9._-]{3,30}$');
+final _tiktokHandle = RegExp(r'^[a-z0-9._]{2,24}$');
+
+/// The handle in "@name", "name" or a profile link on [host], lower case;
+/// null when what's left doesn't match [pattern].
+String? _handleFrom(String input, String host, RegExp pattern) {
+  var t = input.trim();
+  if (t.isEmpty) return null;
+  final lower = t.toLowerCase();
+  if (lower.contains(host)) {
+    final uri = Uri.tryParse(lower.startsWith('http') ? t : 'https://$t');
+    if (uri == null || !uri.host.endsWith(host)) return null;
+    final first = uri.pathSegments.where((p) => p.isNotEmpty).firstOrNull;
+    if (first == null || !first.startsWith('@')) return null;
+    t = first;
+  } else if (t.contains('/') || t.contains(' ')) {
+    return null;
+  }
+  if (t.startsWith('@')) t = t.substring(1);
+  t = t.toLowerCase();
+  return pattern.hasMatch(t) ? t : null;
+}
+
+/// A YouTube handle from "@name", "name" or a youtube.com/@name link.
+String? normalizeYoutubeHandle(String input) =>
+    _handleFrom(input, 'youtube.com', _youtubeHandle);
+
+/// A TikTok username from "@name", "name" or a tiktok.com/@name link.
+String? normalizeTiktokHandle(String input) =>
+    _handleFrom(input, 'tiktok.com', _tiktokHandle);
+
+Uri youtubeChannelUri(String handle) =>
+    Uri.https('www.youtube.com', '/@$handle');
+
+Uri tiktokProfileUri(String handle) => Uri.https('www.tiktok.com', '/@$handle');
+
 String? _blankToNull(String? s) {
   final t = s?.trim();
   return (t == null || t.isEmpty) ? null : t;
@@ -185,6 +282,75 @@ class MemberSocialRepository {
         'occupation': _blankToNull(about.occupation),
         'here_for': about.hereFor,
         'interests': about.interests,
+      })
+      .eq('id', userId);
+
+  /// A member's favourites and channels, for anyone who may see the
+  /// profile. Empty on a server without 20261102160000.
+  Future<({MemberFavourites favourites, MemberChannels channels})>
+  profileExtras(String userId) async {
+    try {
+      final rows = await _client.rpc(
+        'get_member_profile_extras',
+        params: {'p_user_id': userId},
+      );
+      final list = (rows as List).cast<Map<String, dynamic>>();
+      if (list.isEmpty) {
+        return (
+          favourites: MemberFavourites.empty,
+          channels: MemberChannels.empty,
+        );
+      }
+      return (
+        favourites: MemberFavourites.fromRow(list.first),
+        channels: MemberChannels.fromRow(list.first),
+      );
+    } on PostgrestException catch (e) {
+      if (e.code == 'PGRST202') {
+        return (
+          favourites: MemberFavourites.empty,
+          channels: MemberChannels.empty,
+        );
+      }
+      rethrow;
+    }
+  }
+
+  /// Your own favourites and channels, read from your own profile row.
+  Future<({MemberFavourites favourites, MemberChannels channels})>
+  myProfileExtras(String userId) async {
+    try {
+      final row = await _client
+          .from('profiles')
+          .select(
+            'favourite_restaurant_id, favourite_hotel_id, favourite_wine, '
+            'youtube_handle, tiktok_handle',
+          )
+          .eq('id', userId)
+          .maybeSingle();
+      if (row != null) {
+        return (
+          favourites: MemberFavourites.fromRow(row),
+          channels: MemberChannels.fromRow(row),
+        );
+      }
+    } on PostgrestException {
+      // Before the migration: nothing to show.
+    }
+    return (favourites: MemberFavourites.empty, channels: MemberChannels.empty);
+  }
+
+  Future<void> setMyChannels(String userId, MemberChannels c) => _client
+      .from('profiles')
+      .update({'youtube_handle': c.youtube, 'tiktok_handle': c.tiktok})
+      .eq('id', userId);
+
+  Future<void> setMyFavourites(String userId, MemberFavourites f) => _client
+      .from('profiles')
+      .update({
+        'favourite_restaurant_id': f.restaurantId,
+        'favourite_hotel_id': f.hotelId,
+        'favourite_wine': _blankToNull(f.wine),
       })
       .eq('id', userId);
 }
