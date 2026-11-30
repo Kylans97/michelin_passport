@@ -43,7 +43,7 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 |---|---|
 | Applied | 2026-11-30, to production, at the product owner's request ("Yes add Oro and after that add the full Brazil set and also write bio's for all the places in Brazil based on their website") |
 | Migration | None. Data SQL only |
-| Data files | `supabase/data/enrichment/michelin_brazil/`: `prepared_oro_20261130.sql`, `prepared_brazil_20261130.sql`, `brazil_restaurant_bios_load.sql` (with `brazil_restaurant_bios.csv` and `_evidence.csv`), and `lasai_moved_20261130.sql` (prepared, not applied) |
+| Data files | `supabase/data/enrichment/michelin_brazil/`: `prepared_oro_20261130.sql`, `prepared_brazil_20261130.sql`, `brazil_restaurant_bios_load.sql` (with `brazil_restaurant_bios.csv` and `_evidence.csv`), and `lasai_moved_20261130.sql` |
 
 **Why.** The product owner found Oro missing. MICHELIN's own Brazil list (guide.michelin.com/en/br/restaurants/all-starred, read 2026-11-30, every page dateAwarded 2026) has 24 starred restaurants; the catalogue held 4 (Tuju, Evvai, Lasai, Oteque).
 
@@ -53,8 +53,9 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 **Bios.** 20 of the 24 written from the venue's own site (the hotel's own page for Mee and Tangará Jean-Georges), same rules and guards as the NL bios: 628 starting values after. Blank: Oseille, Kan Suke, Fame Osteria (no own website found), Kazuo (site down, HTTP 522).
 
+**Lasai moved.** Rua Conde de Irajá 191, Botafogo, was out of date; its own site and MICHELIN both give Largo dos Leões 35, Humaitá. Address, pin (MICHELIN's), MICHELIN page and website corrected on the product owner's go ("Yes, apply it"); phone unchanged, still on its site.
+
 **Still open (QA-603).**
-- Lasai has moved to Largo dos Leões 35, Humaitá (its own site and MICHELIN agree); the correction is prepared in `lasai_moved_20261130.sql` and waits for the product owner's go.
 - Maní's site carries injected pharmacy spam; its bio uses only the restaurant's own text around it. Worth telling the venue.
 - Kazuo's site was unreachable; retry the bio later.
 

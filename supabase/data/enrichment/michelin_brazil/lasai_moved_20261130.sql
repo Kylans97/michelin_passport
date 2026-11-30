@@ -4,8 +4,9 @@
 -- 22260-210", and MICHELIN's page gives the same street and number with
 -- pin -22.9532398, -43.1964089. Phone unchanged (+55 21 3449-1834 is still
 -- on the site). Also fills the MICHELIN page and website the row lacked.
--- QA-603. NOT APPLIED: waiting for the product owner's go. Resolves on
--- code, country and the old address together.
+-- QA-603. APPLIED 2026-11-30 on the product owner's go ("Yes, apply it");
+-- read back with the new address, pin, MICHELIN page and website. Resolves
+-- on code, country and the old address together.
 
 begin;
 

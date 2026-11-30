@@ -5,7 +5,7 @@
 | `prepared_oro_20261130.sql` | Oro, rest_4266, two stars | Applied 2026-11-30 |
 | `prepared_brazil_20261130.sql` | The other 19 missing starred restaurants, rest_4267 to rest_4285, with award rows, cuisines and Mee's hotel link | Applied 2026-11-30 |
 | `brazil_restaurant_bios.csv`, `_evidence.csv`, `_load.sql` | Bios for the 24 starred restaurants, written from each venue's own site: 20 written, 4 blank (reasons in `notes`) | Load applied 2026-11-30 |
-| `lasai_moved_20261130.sql` | Lasai's new address (Largo dos Leões 35, Humaitá) and pin, plus its MICHELIN page and website | Prepared, not applied |
+| `lasai_moved_20261130.sql` | Lasai's new address (Largo dos Leões 35, Humaitá) and pin, plus its MICHELIN page and website | Applied 2026-11-30 |
 
 Source of the list: guide.michelin.com/en/br/restaurants/all-starred and each
 restaurant's MICHELIN page, read 2026-11-30. Websites as MICHELIN links them;
