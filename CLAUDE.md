@@ -161,6 +161,14 @@ stop and say so rather than working around it.
   descriptive copy we've filled in ourselves is a **starting value, not
   something we own** — a venue's own submission is never a correction to
   defer to, it's the actual source taking over.
+- A venue's **logo** may likewise be a starting value of ours: copied
+  only from the venue's own website (never Instagram, never a third
+  party), stored in `catalogue-media` under `logos/`, never hotlinked,
+  with its source URL in `venue_logo_starting_values`, and shown only
+  while the venue has no approved photo of its own. *Added 2026-11-30,
+  decided by the product owner ("Ja, gebruik het logo van de eigen
+  website"), for Community's Hottest Places;
+  `20261102180000_add_venue_logo_starting_values.sql`.*
 - `venue_about_submissions` holds a venue's own about text, pending
   review; `venue_about_current` is the view resolving the latest
   *approved* one. Verified data is never overwritten by a submission.

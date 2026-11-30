@@ -397,6 +397,55 @@ void main() {
       expect(find.text('Highest rated by the community'), findsNothing);
     });
 
+    // Product owner, 2026-11-30: "gebruik het logo van de eigen website".
+    test('a pick reads its logo', () {
+      final p = HottestPlace.fromJson({
+        'restaurant_id': 'r1',
+        'name': 'Tacite',
+        'logo_url':
+            'https://x.supabase.co/storage/v1/object/public/catalogue-media/logos/restaurant/r1.png',
+      });
+      expect(p.logoUrl, endsWith('logos/restaurant/r1.png'));
+      expect(HottestPlace.fromJson({'restaurant_id': 'r2'}).logoUrl, isNull);
+    });
+
+    testWidgets('a pick without a photo shows its logo; a photo wins', (
+      tester,
+    ) async {
+      await tester.pumpWidget(
+        MaterialApp(
+          home: CommunityScreen(
+            loadHottestPlaces: () async => const [
+              HottestPlace(
+                restaurantId: 'r1',
+                name: 'Tacite',
+                city: 'Amsterdam',
+                countryFlag: '🇳🇱',
+                michelinStars: 0,
+                logoUrl: 'https://example.test/logo.png',
+              ),
+              HottestPlace(
+                restaurantId: 'r2',
+                name: 'Flore',
+                city: 'Amsterdam',
+                countryFlag: '🇳🇱',
+                michelinStars: 2,
+                imageUrl: 'https://example.test/photo.jpg',
+                logoUrl: 'https://example.test/flore-logo.png',
+              ),
+            ],
+            loadCommunityRankings: () async => [ranked],
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      expect(find.byType(HottestPlaceLogo), findsOneWidget);
+      expect(
+        tester.widget<HottestPlaceLogo>(find.byType(HottestPlaceLogo)).url,
+        'https://example.test/logo.png',
+      );
+    });
+
     testWidgets('falls back to the community number one without picks', (
       tester,
     ) async {

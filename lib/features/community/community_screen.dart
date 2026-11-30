@@ -403,6 +403,7 @@ class _CommunityTabBodyState extends State<_CommunityTabBody> {
                     michelinStars: pick.michelinStars,
                     imageUrl: pick.imageUrl,
                     imageFraming: pick.imageFraming,
+                    logoUrl: pick.logoUrl,
                     // Product owner, 2026-11-30: "hottest places should say
                     // Editor's pick".
                     caption: "Editor's pick",
@@ -546,6 +547,9 @@ class _HottestPlacesRestaurantCard extends StatelessWidget {
   final String? imageUrl;
   final PhotoFraming imageFraming;
 
+  /// The venue's logo, shown only without [imageUrl] (20261102180000).
+  final String? logoUrl;
+
   /// Why this place is here, under its name.
   final String caption;
 
@@ -561,6 +565,7 @@ class _HottestPlacesRestaurantCard extends StatelessWidget {
     required this.michelinStars,
     required this.imageUrl,
     required this.imageFraming,
+    this.logoUrl,
     required this.caption,
     this.rating,
     required this.onTap,
@@ -598,11 +603,14 @@ class _HottestPlacesRestaurantCard extends StatelessWidget {
           child: Row(
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
-              VenueThumbnail(
-                imageUrl: imageUrl,
-                framing: imageFraming,
-                size: 64,
-              ),
+              if (imageUrl == null && logoUrl != null)
+                HottestPlaceLogo(url: logoUrl!, size: 64)
+              else
+                VenueThumbnail(
+                  imageUrl: imageUrl,
+                  framing: imageFraming,
+                  size: 64,
+                ),
               const SizedBox(width: CsSpacing.base),
               Expanded(
                 child: Column(
@@ -955,4 +963,30 @@ class _FriendActivityData {
   final List<FriendActivity> activity;
   final Map<String, String> countryNameByCode;
   const _FriendActivityData(this.activity, this.countryNameByCode);
+}
+
+/// A hottest place's logo from its own website (product owner,
+/// 2026-11-30: "gebruik het logo van de eigen website"), on white so a
+/// logo drawn for a white page reads as intended. Falls back to the
+/// placeholder if the image can't load.
+class HottestPlaceLogo extends StatelessWidget {
+  final String url;
+  final double size;
+  const HottestPlaceLogo({super.key, required this.url, this.size = 64});
+
+  @override
+  Widget build(BuildContext context) => ClipRRect(
+    // The corner VenueThumbnail draws beside it elsewhere.
+    borderRadius: BorderRadius.circular(CsRadius.medium),
+    child: Container(
+      width: size,
+      height: size,
+      color: Colors.white,
+      child: Image.network(
+        url,
+        fit: BoxFit.cover,
+        errorBuilder: (_, _, _) => VenueThumbnail(imageUrl: null, size: size),
+      ),
+    ),
+  );
 }
