@@ -9,7 +9,9 @@
 -- catalogue-media bucket as logos/restaurant/d516ceda-bb19-45a8-a64b-53ee218b6aaa.png
 -- before this runs.
 --
--- PREPARED 2026-11-30, NOT APPLIED. Resolves on restaurant_code and
+-- APPLIED 2026-11-30 after migration 20261102180000, on the product
+-- owner's go ("Yes, apply it"); the file was uploaded first and answers
+-- 200 as image/png. Resolves on restaurant_code and
 -- country_code, never on name; stops if that is not exactly one row.
 
 begin;
