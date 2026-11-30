@@ -6,7 +6,9 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/push/push_channel.dart';
 import '../../data/repositories/notifications_repository.dart';
 import '../../data/repositories/push_repository.dart';
+import '../../data/repositories/restaurant_repository.dart';
 import '../events/event_detail_screen.dart';
+import '../restaurants/restaurant_detail_screen.dart';
 import 'notifications_screen.dart';
 import 'push_prompt_sheet.dart';
 import '../../core/analytics/analytics_properties.dart';
@@ -206,10 +208,45 @@ class PushService {
     final route = routeForPush(data);
     if (route == null) return;
     final notificationId = data['notification_id'];
-    if (data['type'] == 'followed_venue_event' && notificationId is String) {
+    if ((data['type'] == 'followed_venue_event' ||
+            data['type'] == 'hottest_place_added') &&
+        notificationId is String) {
       unawaited(_markRead(notificationId).catchError((_) {}));
     }
+    // A new hottest place opens the restaurant itself; the list (its
+    // route) only if the restaurant can't be loaded.
+    final restaurantId = data['restaurant_id'];
+    if (data['type'] == 'hottest_place_added' && restaurantId is String) {
+      unawaited(_openRestaurant(navigator, restaurantId, route));
+      return;
+    }
     navigator.push(route);
+  }
+
+  Future<void> _openRestaurant(
+    NavigatorState navigator,
+    String restaurantId,
+    Route<void> fallback,
+  ) async {
+    try {
+      final restaurant = await RestaurantRepository(
+        Supabase.instance.client,
+      ).getById(restaurantId);
+      if (restaurant != null) {
+        navigator.push(
+          MaterialPageRoute(
+            builder: (_) => RestaurantDetailScreen(
+              restaurant: restaurant,
+              openSource: AnalyticsOpenSource.push,
+            ),
+          ),
+        );
+        return;
+      }
+    } catch (_) {
+      // Fall through to the list, where the row says what it was about.
+    }
+    navigator.push(fallback);
   }
 
   /// Where a tapped push leads. Null for anything unrecognised — a push
@@ -235,6 +272,9 @@ class PushService {
       // A group invite (20261102130000) is answered in its row there; the
       // push carries the invitation's id, not the group's.
       case 'group_invite_received':
+      // A new hottest place opens its restaurant (see _openFromPush); the
+      // list is where it lands if that can't load.
+      case 'hottest_place_added':
         return MaterialPageRoute(builder: (_) => const NotificationsScreen());
       default:
         return null;
@@ -253,6 +293,12 @@ class PushService {
       FollowedVenuePrompt() => current.copyWith(followedVenueEvents: true),
       FriendsPrompt() => current.copyWith(friendRequests: true),
       BookingReminderPrompt() => current.copyWith(bookingReminders: true),
+      // Everything the sheet named.
+      WelcomePrompt() => current.copyWith(
+        hottestPlaces: true,
+        friendRequests: true,
+        followedVenueEvents: true,
+      ),
     };
     if (next != current) await repo.savePreferences(uid, next);
   }

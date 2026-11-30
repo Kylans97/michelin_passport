@@ -28,6 +28,12 @@ class BookingReminderPrompt extends PushPromptReason {
   const BookingReminderPrompt(this.restaurantName);
 }
 
+/// A new member just finished the welcome flow (product owner,
+/// 2026-11-30: ask right away rather than wait for a first follow).
+class WelcomePrompt extends PushPromptReason {
+  const WelcomePrompt();
+}
+
 /// The app's own ask, shown before iOS's one-time prompt so that prompt
 /// only ever appears to someone who has already said yes. Returns true
 /// for "Turn on", false for "Not now", null if dismissed.
@@ -59,6 +65,11 @@ class PushPromptSheet extends StatelessWidget {
       FriendsPrompt() => (
         'Know when friends reach out',
         'We can let you know when someone sends you a friend request.',
+      ),
+      WelcomePrompt() => (
+        'Stay in the loop',
+        'We can let you know when we add a new hottest place, when friends '
+            'reach out and when venues you follow announce an event.',
       ),
       BookingReminderPrompt(:final restaurantName) => (
         'Book $restaurantName in time',

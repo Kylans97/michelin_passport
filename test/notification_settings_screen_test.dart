@@ -32,8 +32,9 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Friend requests'), findsOneWidget);
     expect(find.text('Events from venues you follow'), findsOneWidget);
+    expect(find.text('New hottest places'), findsOneWidget);
     final switches = tester.widgetList<Switch>(find.byType(Switch));
-    expect(switches.map((s) => s.value), [true, true, true]);
+    expect(switches.map((s) => s.value), [true, true, true, true]);
     expect(find.text('Turn on notifications'), findsNothing);
   });
 
@@ -45,7 +46,17 @@ void main() {
     await tester.pumpAndSettle();
     expect(saved, [const NotificationPreferences(followedVenueEvents: false)]);
     final switches = tester.widgetList<Switch>(find.byType(Switch));
-    expect(switches.map((s) => s.value), [true, false, true]);
+    expect(switches.map((s) => s.value), [true, false, true, true]);
+  });
+
+  testWidgets('the hottest places switch saves only that change', (tester) async {
+    final saved = <NotificationPreferences>[];
+    await tester.pumpWidget(_wrap(save: (p) async => saved.add(p)));
+    await tester.pumpAndSettle();
+    await tester.ensureVisible(find.byType(Switch).at(3));
+    await tester.tap(find.byType(Switch).at(3));
+    await tester.pumpAndSettle();
+    expect(saved, [const NotificationPreferences(hottestPlaces: false)]);
   });
 
   testWidgets('a failed save leaves the switch where it was', (tester) async {
@@ -78,7 +89,7 @@ void main() {
     expect(find.text('Turn on notifications'), findsNothing);
     expect(
       tester.widgetList<Switch>(find.byType(Switch)).map((s) => s.value),
-      [false, false, false],
+      [false, false, false, false],
     );
 
     await tester.tap(find.byType(Switch).at(1));
@@ -87,7 +98,7 @@ void main() {
     expect(saved, [const NotificationPreferences()]);
     expect(
       tester.widgetList<Switch>(find.byType(Switch)).map((s) => s.value),
-      [true, true, true],
+      [true, true, true, true],
     );
   });
 

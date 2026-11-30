@@ -78,7 +78,11 @@ enum AppNotificationType {
   groupInviteReceived,
   groupPostAdded,
   groupListAdded,
-  groupPostChapeau;
+  groupPostChapeau,
+
+  // We marked a new hottest place (20261102210000): to every member,
+  // pushed unless they turned it off. Only get_notifications_v11.
+  hottestPlaceAdded;
 
   static AppNotificationType fromWire(String value) => switch (value) {
     'friend_request_received' => AppNotificationType.friendRequestReceived,
@@ -112,6 +116,7 @@ enum AppNotificationType {
     'group_post_added' => AppNotificationType.groupPostAdded,
     'group_list_added' => AppNotificationType.groupListAdded,
     'group_post_chapeau' => AppNotificationType.groupPostChapeau,
+    'hottest_place_added' => AppNotificationType.hottestPlaceAdded,
     _ => throw ArgumentError('Unknown notification type: $value'),
   };
 
@@ -280,6 +285,12 @@ class AppNotification {
   final String? groupSubjectName;
   final String? groupListTitle;
 
+  // A new hottest place (get_notifications_v11): the restaurant it names.
+  // subjectId is the hottest_places row, not the restaurant.
+  final String? hottestRestaurantId;
+  final String? hottestRestaurantName;
+  final String? hottestRestaurantCity;
+
   const AppNotification({
     required this.id,
     required this.type,
@@ -352,6 +363,9 @@ class AppNotification {
     this.groupPostKind,
     this.groupSubjectName,
     this.groupListTitle,
+    this.hottestRestaurantId,
+    this.hottestRestaurantName,
+    this.hottestRestaurantCity,
   });
 
   /// A booking reminder's line: "Bookings for March 2027 at Le Pré
@@ -466,6 +480,9 @@ class AppNotification {
     groupPostKind: row['group_post_kind'] as String?,
     groupSubjectName: row['group_subject_name'] as String?,
     groupListTitle: row['group_list_title'] as String?,
+    hottestRestaurantId: row['hottest_restaurant_id'] as String?,
+    hottestRestaurantName: row['hottest_restaurant_name'] as String?,
+    hottestRestaurantCity: row['hottest_restaurant_city'] as String?,
   );
 
   /// Whether a friend_request_received row should still offer

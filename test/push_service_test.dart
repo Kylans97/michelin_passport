@@ -188,6 +188,29 @@ void main() {
       expect(enabled, isEmpty);
     });
 
+    testWidgets('the welcome ask names what it is for, and a yes turns all of that on', (tester) async {
+      await tester.pumpWidget(
+        MaterialApp(
+          home: Builder(
+            builder: (context) => TextButton(
+              onPressed: () => service.askAfter(context, const WelcomePrompt()),
+              child: const Text('Welcome done'),
+            ),
+          ),
+        ),
+      );
+      await tester.tap(find.text('Welcome done'));
+      await tester.pumpAndSettle();
+      expect(find.text('Stay in the loop'), findsOneWidget);
+      expect(find.textContaining('new hottest place'), findsOneWidget);
+      expect(native.calls, isNot(contains('requestAuthorization')));
+
+      await tester.tap(find.text('Turn on notifications'));
+      await tester.pumpAndSettle();
+      expect(native.calls, contains('requestAuthorization'));
+      expect(enabled.single, isA<WelcomePrompt>());
+    });
+
     testWidgets('shows nothing once iOS has already been answered', (tester) async {
       native.status = 'denied';
       await pumpAsker(tester);
@@ -202,6 +225,10 @@ void main() {
         'subject_id': 'event-1',
       });
       expect(route, isA<MaterialPageRoute<void>>());
+    });
+
+    test('a new hottest place falls back to Notifications', () {
+      expect(PushService.routeForPush({'type': 'hottest_place_added'}), isNotNull);
     });
 
     test('a friend request opens Notifications; anything unknown opens nothing', () {

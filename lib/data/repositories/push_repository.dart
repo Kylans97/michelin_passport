@@ -31,10 +31,10 @@ class PushRepository {
   Future<NotificationPreferences> getPreferences(String userId) async {
     final row = await _client
         .from('notification_preferences')
-        .select(
-          'push_friend_requests, push_followed_venue_events, '
-          'push_booking_reminders',
-        )
+        // Every column, so a server without push_hottest_places
+        // (20261102210000) still reads; the missing one means on. Saving
+        // writes it, so that migration goes live before this build ships.
+        .select()
         .eq('user_id', userId)
         .maybeSingle();
     return row == null

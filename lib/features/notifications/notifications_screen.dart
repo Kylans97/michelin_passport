@@ -722,6 +722,21 @@ class _NotificationRow extends StatelessWidget {
       case AppNotificationType.groupListAdded:
       case AppNotificationType.groupPostChapeau:
         return _group(context);
+      // A new hottest place (20261102210000): opens the restaurant.
+      case AppNotificationType.hottestPlaceAdded:
+        final name = n.hottestRestaurantName ?? 'A restaurant';
+        final city = n.hottestRestaurantCity;
+        return _NotificationTile(
+          unread: _unread,
+          leading: const _IconCircle(Icons.local_fire_department_outlined),
+          title: 'A new hottest place',
+          description: city == null
+              ? "$name is our latest Editor's pick."
+              : "$name, $city, is our latest Editor's pick.",
+          onTap: n.hottestRestaurantId == null
+              ? null
+              : () => _openRestaurant(context, n.hottestRestaurantId!),
+        );
     }
   }
 

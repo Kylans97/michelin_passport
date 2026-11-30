@@ -3,6 +3,8 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/widgets/branded_splash.dart';
 import '../../data/repositories/profile_repository.dart';
 import '../claims/pending_claim.dart';
+import '../notifications/push_prompt_sheet.dart';
+import '../notifications/push_service.dart';
 import 'welcome_flow_screen.dart';
 
 /// Sits between AuthGate and the real app — AuthGate only cares about
@@ -31,6 +33,12 @@ class OnboardingGate extends StatefulWidget {
   /// to [PendingClaim.instance].
   final PendingClaim? pendingClaim;
 
+  /// Offers notifications once the welcome flow is done (product owner,
+  /// 2026-11-30). Test seam; defaults to [PushService.askAfter] with a
+  /// [WelcomePrompt], which shows nothing if iOS was already asked or the
+  /// sheet already answered.
+  final Future<void> Function(BuildContext context)? askForNotifications;
+
   const OnboardingGate({
     super.key,
     required this.userId,
@@ -39,6 +47,7 @@ class OnboardingGate extends StatefulWidget {
     this.markWelcomeSeen,
     this.welcomeGreeting,
     this.pendingClaim,
+    this.askForNotifications,
   });
 
   @override
@@ -119,7 +128,17 @@ class _OnboardingGateState extends State<OnboardingGate> {
 
   Future<void> _onDone() async {
     await _markSeen();
-    if (mounted) setState(() => _needsWelcome = false);
+    if (!mounted) return;
+    setState(() => _needsWelcome = false);
+    // Over the app's first frame, not over the last welcome page.
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      if (!mounted) return;
+      final ask =
+          widget.askForNotifications ??
+          (context) =>
+              PushService.instance.askAfter(context, const WelcomePrompt());
+      ask(context);
+    });
   }
 
   Future<void> _markSeen() async {

@@ -265,6 +265,14 @@ class _NotificationSettingsScreenState extends State<NotificationSettingsScreen>
           busy: _saving,
           onChanged: (v) => _change(prefs.copyWith(bookingReminders: v), v),
         ),
+        const SizedBox(height: CsSpacing.xl),
+        _ToggleRow(
+          title: 'New hottest places',
+          subtitle: 'When we add a restaurant to our Hottest Places.',
+          value: allowed && prefs.hottestPlaces,
+          busy: _saving,
+          onChanged: (v) => _change(prefs.copyWith(hottestPlaces: v), v),
+        ),
         if (_saveError != null) ...[
           const SizedBox(height: CsSpacing.sm),
           Text(_saveError!, style: CsTypography.metadata.copyWith(color: AppColors.error)),

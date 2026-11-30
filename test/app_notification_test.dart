@@ -153,6 +153,25 @@ void main() {
   });
 
   group('AppNotification.fromRow', () {
+    test('maps a new hottest place to its restaurant', () {
+      final n = AppNotification.fromRow({
+        'id': 'n-h',
+        'type': 'hottest_place_added',
+        'subject_type': 'hottest_place',
+        'subject_id': 'hp-1',
+        'is_read': false,
+        'created_at': '2026-11-30T12:00:00Z',
+        'hottest_restaurant_id': 'r-1',
+        'hottest_restaurant_name': 'Tacite',
+        'hottest_restaurant_city': 'Amsterdam',
+      });
+      expect(n.type, AppNotificationType.hottestPlaceAdded);
+      expect(n.subjectId, 'hp-1');
+      expect(n.hottestRestaurantId, 'r-1');
+      expect(n.hottestRestaurantName, 'Tacite');
+      expect(n.hottestRestaurantCity, 'Amsterdam');
+    });
+
     test('maps a friend-request-received row, including the other '
         "person's identity", () {
       final n = AppNotification.fromRow(

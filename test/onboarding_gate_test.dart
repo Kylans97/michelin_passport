@@ -172,6 +172,50 @@ void main() {
       expect(find.byType(WelcomeFlow), findsNothing);
     });
 
+    testWidgets('finishing the welcome flow offers notifications once, over '
+        'the app', (tester) async {
+      var asked = 0;
+      await tester.pumpWidget(
+        _wrap(
+          OnboardingGate(
+            userId: 'user-42',
+            hasSeenWelcome: (id) async => false,
+            markWelcomeSeen: (id) async {},
+            askForNotifications: (_) async => asked++,
+            child: const Text('App'),
+          ),
+        ),
+      );
+      await tester.pump();
+      await tester.pump();
+      expect(asked, 0);
+
+      await tester.tap(find.text('Skip'));
+      await tester.pump();
+      await tester.pump();
+      expect(find.text('App'), findsOneWidget);
+      expect(asked, 1);
+    });
+
+    testWidgets('an account that already saw the welcome flow is not asked '
+        'here', (tester) async {
+      var asked = 0;
+      await tester.pumpWidget(
+        _wrap(
+          OnboardingGate(
+            userId: 'user-1',
+            hasSeenWelcome: (id) async => true,
+            askForNotifications: (_) async => asked++,
+            child: const Text('App'),
+          ),
+        ),
+      );
+      await tester.pump();
+      await tester.pump();
+      expect(find.text('App'), findsOneWidget);
+      expect(asked, 0);
+    });
+
     testWidgets('a fetch failure defaults to "already seen" rather than '
         'permanently blocking app entry behind the splash', (tester) async {
       await tester.pumpWidget(
