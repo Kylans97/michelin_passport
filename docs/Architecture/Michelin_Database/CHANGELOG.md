@@ -6,6 +6,26 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-11-30 — Place IDs for MICHELIN Brazil and three Amsterdam Selection restaurants (QA-603, QA-604)
+
+| | |
+|---|---|
+| Applied | Not yet. Prepared 2026-11-30, waiting on the product owner |
+| Migration | None. Data SQL only |
+| Data files | `supabase/data/enrichment/michelin_brazil/prepared_place_ids_20261130.sql` with evidence in `place_ids_20261130.csv`; `supabase/data/enrichment/editorial_selection/prepared_place_ids_20261130b.sql` with evidence in `place_ids_20261130b.csv` |
+
+**Why.** The 23 restaurants added on 2026-11-30 had no `google_place_id`: rest_4266 Oro to rest_4285 (Brazil, QA-603) and rest_4286 Bottleshop, rest_4287 KID, rest_4288 Cafe Binnenvisser (Amsterdam, QA-604).
+
+**Method.** Google Maps searched for name and address around the stored pin; the record's feature id converted to a Place ID and opened back through its place_id URL to the same record. Proof is the pin already in production, not the name.
+
+**Found.** All 23 confirmed: pins 0 to 42 m from the stored coordinates (median 10 m), name and type agreeing. None is held by another restaurant or by a hotel. The two hotel restaurants resolve to the restaurant, not the hotel: Mee's record is "Restaurante Mee", while Copacabana Palace (hotel_195) holds a different ID; Tangará Jean-Georges has its own record, separate from Palácio Tangará's. San Omakase and Madame Olympe share Rua Conde de Bernadotte 26 and have separate records. Names on Google that differ only by a word: Restaurante Mee, Kuro Restaurante, Restaurante Murakami, Kazuo Restaurante, KID Amsterdam, Café Binnenvisser.
+
+**Lasai (rest_0140), checked, not changed.** Its existing Place ID is Lasai's own long-standing record, but Google already shows it at Av. Vieira Souto 460, 21st floor, Ipanema: 3.8 km from the pin corrected today to Largo dos Leões 35. A search at Largo dos Leões returns the same record. The trip-map location audit of 2026-11-20 recorded MICHELIN and the Sofitel Rio de Janeiro Ipanema announcing Lasai's move there in December 2026. The ID is the right venue and stays; the address and pin will need the move once Lasai reopens there.
+
+**Not changed, noted in the CSV.** Google differs from the stored row on some postcodes (Murakami, Maní, Kan Suke, Jun Sakamoto, Tangará Jean-Georges) and phones (Oro, Murakami, Maní, Ryo Gastronomia, Tangará Jean-Georges); Google is not a source for either. Google lists a phone for KID and Cafe Binnenvisser that neither venue publishes on its own site.
+
+---
+
 # 2026-11-29 — Benelux address check: 70 Dutch addresses corrected (QA-565–QA-572)
 
 | | |
