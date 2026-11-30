@@ -26,7 +26,9 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 **Not changed.** QA-599 (open, the product owner's call): Im Schiffchen (MICHELIN "Restaurant closed."), Mountain Hub Gourmet (MICHELIN page gone, site temporarily closed) and Berlins Krone (MICHELIN page gone, renamed WEIT. im Kronelamm). QA-600 (open, recheck later): pars, Laudensacks, Schwarz Gourmet, Ente (moving back to Wiesbaden), Esszimmer, Le Moissonnier, OX, elements, Nose & Belly, Nagaya. QA-601: name and address differences that match MICHELIN; Admiral's house number open. QA-602 (closed): chef changes, which have no field.
 
-**Still open.** QA-599, QA-600, QA-601.
+**Still open.** QA-599 (Mountain Hub Gourmet, Berlins Krone), QA-600, QA-601.
+
+**Later the same day: Im Schiffchen closed.** Product owner: "Yes, mark it closed". `rest_1950` set to `permanently_closed`, `status_since` NULL (no date stated), with a `status_note` citing its MICHELIN page ("Restaurant closed.") and its site redirecting to Facebook. One guarded statement, `prepared_im_schiffchen_closed.sql` in the same folder; read back. The row is kept.
 
 ---
 

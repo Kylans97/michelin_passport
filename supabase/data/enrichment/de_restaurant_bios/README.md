@@ -123,7 +123,7 @@ OpenStreetMap.
 - **For the product owner (QA-599):** Im Schiffchen (MICHELIN: "Restaurant
   closed."), Mountain Hub Gourmet (MICHELIN page gone, site: temporarily
   closed) and Berlins Krone (MICHELIN page gone, renamed WEIT. im
-  Kronelamm). Status and names stay as they are until decided.
+  Kronelamm). Im Schiffchen marked `permanently_closed` the same day (product owner: "Yes, mark it closed"; `prepared_im_schiffchen_closed.sql`, applied and read back); the other two stay as they are until decided.
 - **To recheck later (QA-600):** pars, Laudensacks, Schwarz Gourmet, Ente
   (moving back to Wiesbaden), Esszimmer, Le Moissonnier, OX, elements, Nose
   & Belly, Nagaya.
