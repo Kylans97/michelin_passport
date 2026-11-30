@@ -8,6 +8,10 @@ The format follows Keep a Changelog.
 
 ## Unreleased
 
+## v1.12.0 (56) — 2026-11-30
+
+The first build after 1.11.0 went live in the App Store (product owner, 2026-11-30: "kan je een nieuwe build maken met alles wat we gedaan hebben?"): profiles with a large photo, favourite restaurant, hotel and wine, YouTube and TikTok; Explore search by type, cuisine or country without typing, and "Missing a venue? Let us know" on Explore and in the Wishlist; editor's notes and hottest places; the venue page's list and group actions under Plan your visit; cuisine search in the Guides and the Mantelier Selection; and the app side of the 30 November security fixes. Migrations `20261102140000`, `20261102150000` and `20261102160000` were applied to production before this build. Schema diff before the bump (replay of all 203 migrations on a scratch stack against `supabase db dump --linked`, plus storage and auth compared directly): only the known noise (EXTRACT quoting, blank pg_net lines, the three platform triggers on `storage.buckets`). Data since 1.11.0 (55), already live and shown by earlier builds too: 6 more Selection restaurants (Album, Bar Bordell, Veranda, Blossem, Pikaar, Roze Gastro) with their bios.
+
 ### Added
 - **Missing a venue? Let us know.** Product owner, 2026-11-30: "bij wishlist toevoegen: ook een optie toevoegen om missende restaurants/venues aan te kunnen melden en na mantelier's latest na het laatste blok een blok met Missing a venue, let us know". Both open the existing missing-listing report (`showReportMissingListingSheet`, so it lands in Review as before; no backend change).
   - Wishlist: in the add sheet (the + on Wishlist), once two or more letters are typed, "Missing a venue? Let us know" sits under the results, with or without matches. The report opens with the search filled in as the name and restaurant, hotel or event already chosen to match the sheet's type.
