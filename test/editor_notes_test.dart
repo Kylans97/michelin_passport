@@ -218,6 +218,7 @@ void main() {
             venueName: 'Parkheuvel',
             repository: notes,
             hottestRepository: hottest,
+            isAdmin: () async => true,
           ),
         ),
       );
@@ -279,6 +280,7 @@ void main() {
             venueName: 'Parkheuvel',
             repository: _FakeNotes(),
             hottestRepository: hottest,
+            isAdmin: () async => true,
           ),
         ),
       );
@@ -287,6 +289,34 @@ void main() {
       await tester.tap(find.byType(Switch));
       await tester.pumpAndSettle();
       expect(hottest.calls, ['set:r1:true']);
+    });
+
+    testWidgets('an editor who is not an admin sees no hottest switch, and '
+        'publishing a note marks nothing', (tester) async {
+      final notes = _FakeNotes();
+      final hottest = _FakeHottest();
+      await tester.pumpWidget(
+        MaterialApp(
+          home: EditorNoteEditorScreen(
+            venueType: 'restaurant',
+            venueId: 'r1',
+            venueName: 'Parkheuvel',
+            repository: notes,
+            hottestRepository: hottest,
+            isAdmin: () async => false,
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      expect(find.text('Hottest place'), findsNothing);
+      expect(find.byType(Switch), findsNothing);
+
+      await tester.enterText(find.byType(TextField), 'On the river.');
+      await tester.pump();
+      await tester.tap(find.text('Publish'));
+      await tester.pumpAndSettle();
+      expect(notes.calls, ['save:restaurant:r1:On the river.:true']);
+      expect(hottest.calls, isEmpty);
     });
   });
 

@@ -8,6 +8,7 @@ import '../../core/widgets/cs_primary_button.dart';
 import '../../core/widgets/editor_note_section.dart';
 import '../../data/repositories/editor_note_repository.dart';
 import '../../data/repositories/hottest_places_repository.dart';
+import '../../data/repositories/review_repository.dart';
 
 /// Where a writer (can_write_editor_notes(): admins today) writes, edits,
 /// publishes or removes the editor's note on one venue (20261102150000).
@@ -16,7 +17,10 @@ import '../../data/repositories/hottest_places_repository.dart';
 ///
 /// For a restaurant it also holds the "Hottest place" mark
 /// (set_hottest_place(), admins only): marking one without a published
-/// note puts it on Review's list of notes to write.
+/// note puts it on Review's list of notes to write. The switch shows for
+/// admins only (product owner, 2026-12-01): an editor (20261102260000)
+/// writes notes but may not mark hottest places, and saving a note never
+/// marks one.
 ///
 /// Pops with true after a save or removal; callers refresh whenever it
 /// closes, since the hottest mark changes without a pop.
@@ -27,6 +31,10 @@ class EditorNoteEditorScreen extends StatefulWidget {
   final EditorNoteRepository? repository;
   final HottestPlacesRepository? hottestRepository;
 
+  /// Whether the signed-in member is an admin (is_admin()); tests pass
+  /// their own. Only admins see the Hottest place switch.
+  final Future<bool> Function()? isAdmin;
+
   const EditorNoteEditorScreen({
     super.key,
     required this.venueType,
@@ -34,6 +42,7 @@ class EditorNoteEditorScreen extends StatefulWidget {
     required this.venueName,
     this.repository,
     this.hottestRepository,
+    this.isAdmin,
   });
 
   static const maxLength = 1200;
@@ -68,6 +77,9 @@ class _EditorNoteEditorScreenState extends State<EditorNoteEditorScreen> {
 
   Future<void> _loadHottest() async {
     try {
+      final isAdmin =
+          widget.isAdmin ?? ReviewRepository(Supabase.instance.client).isAdmin;
+      if (!await isAdmin()) return; // editors: no switch
       final hottest = await _hottestRepo.isHottest(widget.venueId);
       if (mounted) setState(() => _hottest = hottest);
     } catch (_) {
