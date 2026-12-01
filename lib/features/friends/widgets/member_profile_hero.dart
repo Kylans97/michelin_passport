@@ -52,6 +52,11 @@ class MemberProfileHero extends StatelessWidget {
   /// Under the name and line, still over the photo's lower edge.
   final Widget? below;
 
+  /// Whether a photo is on its way while [photoUrl] is still loading, so
+  /// the hero doesn't open compact and then jump tall. Null: whether
+  /// [photoUrl] is set.
+  final bool? hasPhoto;
+
   const MemberProfileHero({
     super.key,
     required this.photoUrl,
@@ -61,6 +66,7 @@ class MemberProfileHero extends StatelessWidget {
     this.trailing,
     this.onPhotoTap,
     this.below,
+    this.hasPhoto,
   });
 
   static double heightFor(BuildContext context) {
@@ -70,8 +76,12 @@ class MemberProfileHero extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final height = heightFor(context);
     final url = photoUrl;
+    // Without a photo, a compact hero (DESIGN.md, 2026-12-02: half the
+    // screen of empty green with a large initial read as unfinished): a
+    // round monogram beside the name, on the page's own green.
+    if (url == null && hasPhoto != true) return _compact(context);
+    final height = heightFor(context);
     return SizedBox(
       height: height,
       child: Stack(
@@ -170,6 +180,86 @@ class MemberProfileHero extends StatelessWidget {
       ),
     );
   }
+}
+
+extension on MemberProfileHero {
+  Widget _compact(BuildContext context) => SafeArea(
+    bottom: false,
+    child: Padding(
+      padding: const EdgeInsets.fromLTRB(
+        CsSpacing.pageHorizontal,
+        CsSpacing.sm,
+        CsSpacing.pageHorizontal,
+        0,
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          SizedBox(
+            height: 38,
+            child: Row(children: [?leading, const Spacer(), ?trailing]),
+          ),
+          const SizedBox(height: CsSpacing.lg),
+          Row(
+            children: [
+              Semantics(
+                button: onPhotoTap != null,
+                label: onPhotoTap != null ? 'Add a profile photo' : name,
+                excludeSemantics: true,
+                child: GestureDetector(
+                  onTap: onPhotoTap,
+                  child: Container(
+                    width: 72,
+                    height: 72,
+                    decoration: BoxDecoration(
+                      shape: BoxShape.circle,
+                      color: AppColors.forestGreen,
+                      border: Border.all(color: AppColors.hairlineOnGreen),
+                    ),
+                    alignment: Alignment.center,
+                    child: Text(
+                      memberInitials(name),
+                      style: CsTypography.editorialTitle(
+                        size: 26,
+                      ).copyWith(color: AppColors.ivory.withValues(alpha: 0.8)),
+                    ),
+                  ),
+                ),
+              ),
+              const SizedBox(width: CsSpacing.base),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      name,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: CsTypography.editorialTitle(
+                        size: 30,
+                      ).copyWith(color: AppColors.ivory, height: 1.08),
+                    ),
+                    if (line case final l? when l.isNotEmpty) ...[
+                      const SizedBox(height: 6),
+                      Text(
+                        l,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: CsTypography.editorialLabel().copyWith(
+                          color: AppColors.ivory.withValues(alpha: 0.86),
+                        ),
+                      ),
+                    ],
+                  ],
+                ),
+              ),
+            ],
+          ),
+          if (below case final b?) ...[const SizedBox(height: CsSpacing.sm), b],
+        ],
+      ),
+    ),
+  );
 }
 
 class _InitialsPanel extends StatelessWidget {

@@ -5,6 +5,10 @@ import '../guides/widgets/guide_cuisine_filter.dart'
     show loadGuideCuisineCatalogue;
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import '../../data/repositories/journey_repository.dart'
+    show JourneyRepository, JourneyTravelEntry;
+import '../../data/repositories/vineyard_repository.dart';
+import '../../models/vineyard_visit.dart';
 import '../../data/repositories/editor_note_repository.dart';
 import '../../data/repositories/member_instagram_repository.dart';
 import '../../data/repositories/member_social_repository.dart';
@@ -46,7 +50,6 @@ import 'journey_card.dart';
 import 'journey_metrics.dart';
 import 'my_venues_screen.dart';
 import 'privacy_settings_screen.dart';
-import '../notifications/notification_settings_screen.dart';
 import '../notifications/push_service.dart';
 import 'widgets/independence_note.dart';
 import 'widgets/favourite_pickers.dart';
@@ -209,14 +212,24 @@ class _ProfileScreenState extends State<ProfileScreen> {
       // combined (see journey_metrics.dart) — just these same two lists,
       // no Trips query needed anymore now the card no longer shows one.
       _journeyFuture =
-          Future.wait([
+          Future.wait<Object>([
             passportVenues,
             _eventAttendanceRepo.loadPassportEventAttendance(_uid),
+            // Estates and journeys never fail the card, as in the
+            // Passport's own loader.
+            VineyardRepository(Supabase.instance.client)
+                .loadPassportVineyardVisits(_uid)
+                .catchError((Object _) => <VineyardVisitEntry>[]),
+            JourneyRepository(Supabase.instance.client)
+                .loadPassportJourneyTravels(_uid)
+                .catchError((Object _) => <JourneyTravelEntry>[]),
           ]).then(
             (results) => computeJourneyMetrics(
               passportVenues: results[0] as List<VenueEntry>,
               confirmedEventAttendance:
                   results[1] as List<EventAttendanceEntry>,
+              vineyardVisits: results[2] as List<VineyardVisitEntry>,
+              journeyTravels: results[3] as List<JourneyTravelEntry>,
             ),
           );
 
@@ -261,11 +274,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
   void _openChangePassword() => Navigator.push(
     context,
     MaterialPageRoute(builder: (_) => const ChangePasswordScreen()),
-  );
-
-  void _openNotificationSettings() => Navigator.push(
-    context,
-    MaterialPageRoute(builder: (_) => const NotificationSettingsScreen()),
   );
 
   void _openPrivacySettings() => Navigator.push(
@@ -357,6 +365,243 @@ class _ProfileScreenState extends State<ProfileScreen> {
     _load();
   }
 
+  /// Settings, behind the gear on the profile (2026-12-02): every row
+  /// that used to sit under the profile itself, in the same order. One
+  /// Notifications row (the inbox, which links to its settings) instead of
+  /// two.
+  void _openSettings(UserProfile user) => Navigator.push(
+    context,
+    MaterialPageRoute(
+      builder: (_) => StatefulBuilder(
+        builder: (context, setLocal) {
+          void refresh() => setLocal(() {});
+          return Scaffold(
+            backgroundColor: AppColors.deepGreen,
+            appBar: AppBar(
+              backgroundColor: AppColors.deepGreen,
+              surfaceTintColor: Colors.transparent,
+              iconTheme: const IconThemeData(color: AppColors.ivory),
+              title: Text(
+                'Settings',
+                style: CsTypography.placeTitle.copyWith(color: AppColors.ivory),
+              ),
+            ),
+            body: ListView(
+              padding: EdgeInsets.fromLTRB(
+                CsSpacing.pageHorizontal,
+                CsSpacing.sm,
+                CsSpacing.pageHorizontal,
+                floatingNavClearance(context),
+              ),
+              children: [
+                _SettingsRow(
+                  icon: Icons.edit_outlined,
+                  label: 'Edit profile',
+                  onTap: () => _openEditProfile(user),
+                ),
+                _SettingsRow(
+                  icon: Icons.key_outlined,
+                  label: 'Ways to sign in',
+                  onTap: _openSignInMethods,
+                ),
+                _SettingsRow(
+                  icon: Icons.lock_reset_outlined,
+                  label: 'Change password',
+                  onTap: _openChangePassword,
+                ),
+                FutureBuilder<int>(
+                  future: _unreadNotificationCountFuture,
+                  builder: (context, unreadSnap) => _SettingsRow(
+                    icon: Icons.notifications_outlined,
+                    label: 'Notifications',
+                    badgeCount: unreadSnap.data,
+                    onTap: () async {
+                      await Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (_) => const NotificationsScreen(),
+                        ),
+                      );
+                      // NotificationsScreen marks everything read on
+                      // open — refresh so the badge reflects that
+                      // immediately on return, not on the next full
+                      // profile reload.
+                      if (mounted) {
+                        setState(() {
+                          _unreadNotificationCountFuture = _notificationsRepo
+                              .getUnreadCount();
+                        });
+                        refresh();
+                      }
+                    },
+                  ),
+                ),
+                _SettingsRow(
+                  icon: Icons.lock_outline_rounded,
+                  label: 'Privacy',
+                  onTap: _openPrivacySettings,
+                ),
+                _SettingsRow(
+                  icon: Icons.storefront_outlined,
+                  label: 'Claim your venue',
+                  onTap: _openClaimVenue,
+                ),
+                // Invisible to the other twelve accounts who manage
+                // nothing — an empty "My venues" row would be pure
+                // database-UI noise for everyone but the handful of
+                // approved managers. FutureBuilder + SizedBox.shrink()
+                // on empty/error/still-loading, same conditional-row
+                // technique the Notifications badge above already
+                // establishes in this exact file (just without a
+                // badge, since presence/absence IS the signal here).
+                FutureBuilder<List<ManagedVenue>>(
+                  future: _managedVenuesFuture,
+                  builder: (context, managedSnap) {
+                    final venues = managedSnap.data;
+                    if (venues == null || venues.isEmpty) {
+                      return const SizedBox.shrink();
+                    }
+                    return _SettingsRow(
+                      // Outline-stroke, matching this list's own
+                      // established icon register (see the Sign out
+                      // icon-audit note below) — distinct from Claim
+                      // your venue's storefront_outlined just above so
+                      // the two rows don't read as duplicates.
+                      icon: Icons.dashboard_outlined,
+                      label: 'My venues',
+                      onTap: _openMyVenues,
+                    );
+                  },
+                ),
+                FutureBuilder<int?>(
+                  future: _reviewCountFuture,
+                  builder: (context, reviewSnap) {
+                    final waiting = reviewSnap.data;
+                    if (waiting == null) return const SizedBox.shrink();
+                    return Column(
+                      children: [
+                        _SettingsRow(
+                          icon: Icons.fact_check_outlined,
+                          label: 'Review',
+                          badgeCount: waiting,
+                          onTap: _openReview,
+                        ),
+                        // Admins only, like Review: members by country
+                        // and age group, counts only.
+                        _SettingsRow(
+                          icon: Icons.insights_outlined,
+                          label: 'Insights',
+                          onTap: () => Navigator.push(
+                            context,
+                            MaterialPageRoute(
+                              builder: (_) =>
+                                  MemberInsightsScreen(repository: _reviewRepo),
+                            ),
+                          ),
+                        ),
+                        // Admins only: the website dashboard, in Safari.
+                        // It has its own sign-in with the code; the app's
+                        // session doesn't carry over, on purpose.
+                        _SettingsRow(
+                          icon: Icons.space_dashboard_outlined,
+                          label: 'Studio',
+                          trailingIcon: Icons.open_in_new_rounded,
+                          onTap: () =>
+                              _openExternal('https://studio.mantelier.app'),
+                        ),
+                      ],
+                    );
+                  },
+                ),
+
+                // FINAL VISUAL REFINEMENT — no "ACCOUNT ACTIONS" eyebrow:
+                // Sign out/Delete account read clearly as their own
+                // group from generous spacing alone (and Delete
+                // account's own destructive tint), matching this pass's
+                // "calmer composition" preference over a label that
+                // added little beyond what the spacing and color already
+                // communicate.
+                const SizedBox(height: CsSpacing.xxl),
+                _SettingsRow(
+                  // Icon audit: was logout_rounded (solid), the only
+                  // filled icon among this list's otherwise
+                  // outline-stroke icons — normalized to match.
+                  icon: Icons.logout_outlined,
+                  label: 'Sign out',
+                  onTap: _signOut,
+                ),
+                // App Store readiness — real, findable, not buried
+                // behind Privacy/Terms/About/support email. Error-tinted
+                // (not gold, not the neutral secondaryOnDark other rows
+                // use) purely as a destructive-action clarity signal —
+                // not a dark pattern; the row is exactly as large and
+                // easy to tap as every other row above it.
+                _SettingsRow(
+                  icon: Icons.delete_outline_rounded,
+                  label: 'Delete account',
+                  color: AppColors.error,
+                  onTap: _openDeleteAccount,
+                ),
+
+                // Legal/info footer — deliberately separated from the
+                // ACCOUNT actions above by extra space rather than its
+                // own eyebrow label, matching this screen's existing
+                // "spacing alone signals a new group" convention. The
+                // open-in-new (not chevron) trailing icon marks these as
+                // leaving the app, not pushing a route.
+                const SizedBox(height: CsSpacing.xxl),
+                _SettingsRow(
+                  icon: Icons.public_rounded,
+                  label: 'Website',
+                  trailingIcon: Icons.open_in_new_rounded,
+                  onTap: () => _openExternal('https://mantelier.app'),
+                ),
+                _SettingsRow(
+                  icon: Icons.privacy_tip_outlined,
+                  label: 'Privacy policy',
+                  trailingIcon: Icons.open_in_new_rounded,
+                  onTap: () => _openExternal('https://mantelier.app/privacy'),
+                ),
+                _SettingsRow(
+                  icon: Icons.gavel_rounded,
+                  label: 'Terms',
+                  trailingIcon: Icons.open_in_new_rounded,
+                  onTap: () => _openExternal('https://mantelier.app/terms'),
+                ),
+                _SettingsRow(
+                  icon: Icons.help_outline_rounded,
+                  label: 'Support',
+                  trailingIcon: Icons.open_in_new_rounded,
+                  onTap: () => _openExternal('https://mantelier.app/support'),
+                ),
+                const SizedBox(height: CsSpacing.lg),
+                const IndependenceNote(),
+                const SizedBox(height: CsSpacing.md),
+                FutureBuilder<PackageInfo>(
+                  future: _packageInfoFuture,
+                  builder: (context, infoSnap) {
+                    final info = infoSnap.data;
+                    if (info == null) return const SizedBox.shrink();
+                    return Center(
+                      child: Text(
+                        'Mantelier ${info.version} (${info.buildNumber})',
+                        style: CsTypography.metadata.copyWith(
+                          color: AppColors.secondaryOnDark.withValues(
+                            alpha: 0.6,
+                          ),
+                        ),
+                      ),
+                    );
+                  },
+                ),
+              ],
+            ),
+          );
+        },
+      ),
+    ),
+  );
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -420,11 +665,28 @@ class _ProfileScreenState extends State<ProfileScreen> {
                     line: user.username == null
                         ? null
                         : '@${user.username!.toUpperCase()}',
+                    hasPhoto: user.avatarPath != null,
                     onPhotoTap: () => _openChangeAvatar(user),
-                    trailing: HeroPillButton(
-                      icon: Icons.edit_outlined,
-                      label: 'Edit',
-                      onTap: () => _openEditProfile(user),
+                    // Settings behind a gear beside Edit (2026-12-02): the
+                    // profile is about the member, not their admin. A
+                    // terracotta dot when notifications wait.
+                    trailing: Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        FutureBuilder<int>(
+                          future: _unreadNotificationCountFuture,
+                          builder: (context, unreadSnap) => _SettingsButton(
+                            unread: (unreadSnap.data ?? 0) > 0,
+                            onTap: () => _openSettings(user),
+                          ),
+                        ),
+                        const SizedBox(width: CsSpacing.sm),
+                        HeroPillButton(
+                          icon: Icons.edit_outlined,
+                          label: 'Edit',
+                          onTap: () => _openEditProfile(user),
+                        ),
+                      ],
                     ),
                   ),
                 ),
@@ -456,36 +718,24 @@ class _ProfileScreenState extends State<ProfileScreen> {
                         ),
                       ],
 
-                      const SizedBox(height: CsSpacing.xxl),
+                      // Your journey as one line of figures, no card
+                      // (DESIGN.md, 2026-12-02), and friends right under
+                      // it without a label of their own.
+                      const SizedBox(height: CsSpacing.xl),
+                      const Divider(
+                        height: 1,
+                        thickness: 1,
+                        color: AppColors.hairlineOnGreen,
+                      ),
+                      const SizedBox(height: CsSpacing.xl),
                       FutureBuilder<JourneyMetrics>(
                         future: _journeyFuture,
-                        builder: (context, journeySnap) {
-                          final journey = journeySnap.data;
-                          if (journey == null) {
-                            return const SizedBox(
-                              height: 140,
-                              child: Center(
-                                child: SizedBox(
-                                  width: 16,
-                                  height: 16,
-                                  child: CircularProgressIndicator(
-                                    strokeWidth: 1.5,
-                                    color: AppColors.secondaryOnDark,
-                                  ),
-                                ),
-                              ),
-                            );
-                          }
-                          return JourneyCard(
-                            journey: journey,
-                            memberSince: user.memberSince,
-                          );
-                        },
+                        builder: (context, journeySnap) => JourneyLine(
+                          journey: journeySnap.data,
+                          memberSince: user.memberSince,
+                        ),
                       ),
-
-                      const SizedBox(height: CsSpacing.xxl),
-                      const TripSectionLabelStandIn('SOCIAL'),
-                      const SizedBox(height: CsSpacing.md),
+                      const SizedBox(height: CsSpacing.lg),
                       FutureBuilder<_FriendsSummary>(
                         future: _friendsSummaryFuture,
                         builder: (context, friendsSnap) {
@@ -495,219 +745,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
                             pendingCount: summary?.pendingCount,
                             onTap: () => _openFriends(
                               openRequests: (summary?.pendingCount ?? 0) > 0,
-                            ),
-                          );
-                        },
-                      ),
-
-                      const SizedBox(height: CsSpacing.xxl),
-                      const TripSectionLabelStandIn('ACCOUNT'),
-                      const SizedBox(height: CsSpacing.md),
-                      _SettingsRow(
-                        icon: Icons.edit_outlined,
-                        label: 'Edit profile',
-                        onTap: () => _openEditProfile(user),
-                      ),
-                      _SettingsRow(
-                        icon: Icons.key_outlined,
-                        label: 'Ways to sign in',
-                        onTap: _openSignInMethods,
-                      ),
-                      _SettingsRow(
-                        icon: Icons.lock_reset_outlined,
-                        label: 'Change password',
-                        onTap: _openChangePassword,
-                      ),
-                      FutureBuilder<int>(
-                        future: _unreadNotificationCountFuture,
-                        builder: (context, unreadSnap) => _SettingsRow(
-                          icon: Icons.notifications_outlined,
-                          label: 'Notifications',
-                          badgeCount: unreadSnap.data,
-                          onTap: () async {
-                            await Navigator.push(
-                              context,
-                              MaterialPageRoute(
-                                builder: (_) => const NotificationsScreen(),
-                              ),
-                            );
-                            // NotificationsScreen marks everything read on
-                            // open — refresh so the badge reflects that
-                            // immediately on return, not on the next full
-                            // profile reload.
-                            if (mounted) {
-                              setState(() {
-                                _unreadNotificationCountFuture =
-                                    _notificationsRepo.getUnreadCount();
-                              });
-                            }
-                          },
-                        ),
-                      ),
-                      _SettingsRow(
-                        icon: Icons.tune_rounded,
-                        label: 'Notification settings',
-                        onTap: _openNotificationSettings,
-                      ),
-                      _SettingsRow(
-                        icon: Icons.lock_outline_rounded,
-                        label: 'Privacy',
-                        onTap: _openPrivacySettings,
-                      ),
-                      _SettingsRow(
-                        icon: Icons.storefront_outlined,
-                        label: 'Claim your venue',
-                        onTap: _openClaimVenue,
-                      ),
-                      // Invisible to the other twelve accounts who manage
-                      // nothing — an empty "My venues" row would be pure
-                      // database-UI noise for everyone but the handful of
-                      // approved managers. FutureBuilder + SizedBox.shrink()
-                      // on empty/error/still-loading, same conditional-row
-                      // technique the Notifications badge above already
-                      // establishes in this exact file (just without a
-                      // badge, since presence/absence IS the signal here).
-                      FutureBuilder<List<ManagedVenue>>(
-                        future: _managedVenuesFuture,
-                        builder: (context, managedSnap) {
-                          final venues = managedSnap.data;
-                          if (venues == null || venues.isEmpty) {
-                            return const SizedBox.shrink();
-                          }
-                          return _SettingsRow(
-                            // Outline-stroke, matching this list's own
-                            // established icon register (see the Sign out
-                            // icon-audit note below) — distinct from Claim
-                            // your venue's storefront_outlined just above so
-                            // the two rows don't read as duplicates.
-                            icon: Icons.dashboard_outlined,
-                            label: 'My venues',
-                            onTap: _openMyVenues,
-                          );
-                        },
-                      ),
-                      FutureBuilder<int?>(
-                        future: _reviewCountFuture,
-                        builder: (context, reviewSnap) {
-                          final waiting = reviewSnap.data;
-                          if (waiting == null) return const SizedBox.shrink();
-                          return Column(
-                            children: [
-                              _SettingsRow(
-                                icon: Icons.fact_check_outlined,
-                                label: 'Review',
-                                badgeCount: waiting,
-                                onTap: _openReview,
-                              ),
-                              // Admins only, like Review: members by country
-                              // and age group, counts only.
-                              _SettingsRow(
-                                icon: Icons.insights_outlined,
-                                label: 'Insights',
-                                onTap: () => Navigator.push(
-                                  context,
-                                  MaterialPageRoute(
-                                    builder: (_) => MemberInsightsScreen(
-                                      repository: _reviewRepo,
-                                    ),
-                                  ),
-                                ),
-                              ),
-                              // Admins only: the website dashboard, in Safari.
-                              // It has its own sign-in with the code; the app's
-                              // session doesn't carry over, on purpose.
-                              _SettingsRow(
-                                icon: Icons.space_dashboard_outlined,
-                                label: 'Studio',
-                                trailingIcon: Icons.open_in_new_rounded,
-                                onTap: () => _openExternal(
-                                  'https://studio.mantelier.app',
-                                ),
-                              ),
-                            ],
-                          );
-                        },
-                      ),
-
-                      // FINAL VISUAL REFINEMENT — no "ACCOUNT ACTIONS" eyebrow:
-                      // Sign out/Delete account read clearly as their own
-                      // group from generous spacing alone (and Delete
-                      // account's own destructive tint), matching this pass's
-                      // "calmer composition" preference over a label that
-                      // added little beyond what the spacing and color already
-                      // communicate.
-                      const SizedBox(height: CsSpacing.xxl),
-                      _SettingsRow(
-                        // Icon audit: was logout_rounded (solid), the only
-                        // filled icon among this list's otherwise
-                        // outline-stroke icons — normalized to match.
-                        icon: Icons.logout_outlined,
-                        label: 'Sign out',
-                        onTap: _signOut,
-                      ),
-                      // App Store readiness — real, findable, not buried
-                      // behind Privacy/Terms/About/support email. Error-tinted
-                      // (not gold, not the neutral secondaryOnDark other rows
-                      // use) purely as a destructive-action clarity signal —
-                      // not a dark pattern; the row is exactly as large and
-                      // easy to tap as every other row above it.
-                      _SettingsRow(
-                        icon: Icons.delete_outline_rounded,
-                        label: 'Delete account',
-                        color: AppColors.error,
-                        onTap: _openDeleteAccount,
-                      ),
-
-                      // Legal/info footer — deliberately separated from the
-                      // ACCOUNT actions above by extra space rather than its
-                      // own eyebrow label, matching this screen's existing
-                      // "spacing alone signals a new group" convention. The
-                      // open-in-new (not chevron) trailing icon marks these as
-                      // leaving the app, not pushing a route.
-                      const SizedBox(height: CsSpacing.xxl),
-                      _SettingsRow(
-                        icon: Icons.public_rounded,
-                        label: 'Website',
-                        trailingIcon: Icons.open_in_new_rounded,
-                        onTap: () => _openExternal('https://mantelier.app'),
-                      ),
-                      _SettingsRow(
-                        icon: Icons.privacy_tip_outlined,
-                        label: 'Privacy policy',
-                        trailingIcon: Icons.open_in_new_rounded,
-                        onTap: () =>
-                            _openExternal('https://mantelier.app/privacy'),
-                      ),
-                      _SettingsRow(
-                        icon: Icons.gavel_rounded,
-                        label: 'Terms',
-                        trailingIcon: Icons.open_in_new_rounded,
-                        onTap: () =>
-                            _openExternal('https://mantelier.app/terms'),
-                      ),
-                      _SettingsRow(
-                        icon: Icons.help_outline_rounded,
-                        label: 'Support',
-                        trailingIcon: Icons.open_in_new_rounded,
-                        onTap: () =>
-                            _openExternal('https://mantelier.app/support'),
-                      ),
-                      const SizedBox(height: CsSpacing.lg),
-                      const IndependenceNote(),
-                      const SizedBox(height: CsSpacing.md),
-                      FutureBuilder<PackageInfo>(
-                        future: _packageInfoFuture,
-                        builder: (context, infoSnap) {
-                          final info = infoSnap.data;
-                          if (info == null) return const SizedBox.shrink();
-                          return Center(
-                            child: Text(
-                              'Mantelier ${info.version} (${info.buildNumber})',
-                              style: CsTypography.metadata.copyWith(
-                                color: AppColors.secondaryOnDark.withValues(
-                                  alpha: 0.6,
-                                ),
-                              ),
                             ),
                           );
                         },
@@ -729,32 +766,29 @@ class _AboutEmptyHint extends StatelessWidget {
   final VoidCallback onTap;
   const _AboutEmptyHint({required this.onTap});
 
+  // One line of text with its link, no box (DESIGN.md, 2026-12-02).
   @override
-  Widget build(BuildContext context) => InkWell(
+  Widget build(BuildContext context) => GestureDetector(
     onTap: onTap,
-    borderRadius: BorderRadius.circular(12),
-    child: Container(
-      padding: const EdgeInsets.all(CsSpacing.base),
-      decoration: BoxDecoration(
-        borderRadius: BorderRadius.circular(12),
-        border: Border.all(color: AppColors.hairlineOnGreen),
-      ),
-      child: Row(
+    behavior: HitTestBehavior.opaque,
+    child: Text.rich(
+      TextSpan(
+        style: CsTypography.body.copyWith(
+          color: AppColors.secondaryOnDark,
+          height: 1.45,
+        ),
         children: [
-          Expanded(
-            child: Text(
-              'Add a few lines about you, your interests and your favourite '
-              'restaurant, hotel and wine.',
-              style: CsTypography.body.copyWith(
-                color: AppColors.secondaryOnDark,
-                height: 1.4,
-              ),
-            ),
+          const TextSpan(
+            text:
+                'Add a few lines about you, your interests and your '
+                'favourite restaurant, hotel and wine. ',
           ),
-          const SizedBox(width: CsSpacing.sm),
-          const Icon(
-            Icons.chevron_right_rounded,
-            color: AppColors.secondaryOnDark,
+          TextSpan(
+            text: 'Edit profile',
+            style: CsTypography.body.copyWith(
+              color: AppColors.terracottaOnDark,
+              fontWeight: FontWeight.w600,
+            ),
           ),
         ],
       ),
@@ -1930,5 +1964,39 @@ class _KeyChip extends StatelessWidget {
         ),
       ),
     ),
+  );
+}
+
+/// The gear on the profile hero, with a small terracotta dot while
+/// notifications wait unread.
+class _SettingsButton extends StatelessWidget {
+  final bool unread;
+  final VoidCallback onTap;
+  const _SettingsButton({required this.unread, required this.onTap});
+
+  @override
+  Widget build(BuildContext context) => Stack(
+    clipBehavior: Clip.none,
+    children: [
+      HeroRoundButton(
+        icon: Icons.settings_outlined,
+        semanticLabel: unread ? 'Settings, notifications waiting' : 'Settings',
+        onTap: onTap,
+      ),
+      if (unread)
+        Positioned(
+          top: 2,
+          right: 2,
+          child: Container(
+            width: 9,
+            height: 9,
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              color: AppColors.terracottaOnDark,
+              border: Border.all(color: AppColors.deepGreen, width: 1.5),
+            ),
+          ),
+        ),
+    ],
   );
 }

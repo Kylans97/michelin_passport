@@ -260,8 +260,30 @@ void main() {
         expect(tester.takeException(), isNull);
         final hero = tester.getRect(find.byType(MemberProfileHero));
         expect(hero.width, size.width);
-        expect(hero.height, inInclusiveRange(320, 480));
+        // Without a photo the hero is compact since 2026-12-02: a round
+        // monogram beside the name, not half a screen of empty green.
+        expect(hero.height, lessThan(220));
       },
     );
   }
+
+  testWidgets('with a photo on its way, the hero is the tall photo hero', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(390, 844);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    await tester.pumpWidget(
+      _dark(
+        const MemberProfileHero(
+          photoUrl: null,
+          hasPhoto: true,
+          name: 'Sophie de Vries',
+        ),
+      ),
+    );
+    final hero = tester.getRect(find.byType(MemberProfileHero));
+    expect(hero.height, inInclusiveRange(320, 480));
+    expect(tester.takeException(), isNull);
+  });
 }

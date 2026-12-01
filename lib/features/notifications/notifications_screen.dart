@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'notification_settings_screen.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../events/event_detail_screen.dart';
@@ -279,6 +280,21 @@ class _NotificationsScreenState extends State<NotificationsScreen> {
         backgroundColor: AppColors.warmWhite,
         surfaceTintColor: Colors.transparent,
         iconTheme: const IconThemeData(color: AppColors.forestGreen),
+        // Notification settings live here since 2026-12-02, one tap from
+        // the notifications themselves, instead of a second row on the
+        // profile.
+        actions: [
+          IconButton(
+            tooltip: 'Notification settings',
+            icon: const Icon(Icons.tune_rounded),
+            onPressed: () => Navigator.push(
+              context,
+              MaterialPageRoute(
+                builder: (_) => const NotificationSettingsScreen(),
+              ),
+            ),
+          ),
+        ],
       ),
       body: FutureBuilder<List<AppNotification>>(
         future: _future,
@@ -852,7 +868,8 @@ class _NotificationRow extends StatelessWidget {
     final n = notification;
     final name = n.chapeauSubjectName;
     final what = switch ((n.subjectType, n.chapeauEntityType)) {
-      ('event_stamp', _) => name == null ? 'your evening' : 'your evening at $name',
+      ('event_stamp', _) =>
+        name == null ? 'your evening' : 'your evening at $name',
       (_, 'hotel') => name == null ? 'your stay' : 'your stay at $name',
       _ => name == null ? 'your visit' : 'your evening at $name',
     };

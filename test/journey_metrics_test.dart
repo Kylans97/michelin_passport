@@ -10,13 +10,17 @@
 
 import 'package:flutter_test/flutter_test.dart';
 import 'package:michelin_passport/data/repositories/event_confirmed_attendance_repository.dart';
+import 'package:michelin_passport/data/repositories/journey_repository.dart';
 import 'package:michelin_passport/features/profile/journey_metrics.dart';
 import 'package:michelin_passport/models/event.dart';
 import 'package:michelin_passport/models/event_confirmed_attendance.dart';
 import 'package:michelin_passport/models/hotel.dart';
+import 'package:michelin_passport/models/journey.dart';
 import 'package:michelin_passport/models/passport_venue.dart';
 import 'package:michelin_passport/models/restaurant.dart';
 import 'package:michelin_passport/models/venue_entry.dart';
+import 'package:michelin_passport/models/vineyard.dart';
+import 'package:michelin_passport/models/vineyard_visit.dart';
 import 'package:michelin_passport/models/visit.dart';
 
 Restaurant _restaurant({
@@ -82,16 +86,18 @@ Event _event({
   createdAt: DateTime.utc(2026, 1, 1),
 );
 
-EventConfirmedAttendance _attendance({required String id, required String eventId}) =>
-    EventConfirmedAttendance(
-      id: id,
-      eventId: eventId,
-      userId: 'u1',
-      confirmedAt: DateTime.utc(2026, 1, 1),
-      visibility: ConfirmedAttendanceVisibility.private,
-      source: EventAttendanceSource.manual,
-      createdAt: DateTime.utc(2026, 1, 1),
-    );
+EventConfirmedAttendance _attendance({
+  required String id,
+  required String eventId,
+}) => EventConfirmedAttendance(
+  id: id,
+  eventId: eventId,
+  userId: 'u1',
+  confirmedAt: DateTime.utc(2026, 1, 1),
+  visibility: ConfirmedAttendanceVisibility.private,
+  source: EventAttendanceSource.manual,
+  createdAt: DateTime.utc(2026, 1, 1),
+);
 
 void main() {
   group('places — aggregate of restaurants + hotels + confirmed events', () {
@@ -231,5 +237,55 @@ void main() {
     );
     expect(metrics.places, 0);
     expect(metrics.countries, 0);
+  });
+
+  // 2026-12-02: the profile counted fewer places and countries than the
+  // Passport for the same member, because the Passport also stamps wine
+  // estates and trains and ships.
+  test('wine estates and journeys count, one place each, with their '
+      'countries', () {
+    final estate = Vineyard.fromMap({
+      'id': 'w1',
+      'vineyard_code': 'w1',
+      'name': 'Estate',
+      'country_code': 'PE',
+    });
+    final journey = Journey.fromMap({
+      'id': 'j1',
+      'journey_code': 'j1',
+      'slug': 'j1',
+      'kind': 'train',
+      'name': 'Train',
+      'operator_code': 'op',
+      'operator_name': 'Operator',
+      'primary_country_code': 'IT',
+    });
+    final metrics = computeJourneyMetrics(
+      passportVenues: const [],
+      confirmedEventAttendance: const [],
+      vineyardVisits: [
+        for (final id in ['v1', 'v2'])
+          VineyardVisitEntry(
+            visit: VineyardVisit(
+              id: id,
+              vineyardId: 'w1',
+              visitedOn: DateTime(2026, 5, 1),
+            ),
+            vineyard: estate,
+          ),
+      ],
+      journeyTravels: [
+        JourneyTravelEntry(
+          travel: JourneyTravel(
+            id: 't1',
+            journeyId: 'j1',
+            departedOn: DateTime(2026, 6, 1),
+          ),
+          journey: journey,
+        ),
+      ],
+    );
+    expect(metrics.places, 2);
+    expect(metrics.countries, 2);
   });
 }
