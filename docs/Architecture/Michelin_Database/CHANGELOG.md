@@ -57,6 +57,18 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-12-01 — Mantelier Selection: R21 (Amsterdam) (QA-605)
+
+| | |
+|---|---|
+| Applied | 2026-12-01, to production, at the product owner's request ("Ik wil het restaurant R21 in Amsterdam toevoegen aan de Mantelier selection") |
+| Migration | None. Data SQL only |
+| Data file | `supabase/data/enrichment/editorial_selection/prepared_insert_20261201_r21.sql`; values in `candidates_20261201_r21.csv`, evidence beside it |
+
+**Added.** rest_4289 R21, Peperstraat 23, 1011 TJ Amsterdam, in the Selection from 2026-12-01, with a bio from its own site and MICHELIN's cuisines (Creative, Seasonal Cuisine; listed without a star, so no award). Pin on the BAG address, exact on street, number and postcode; secondary sources' 1011 TZ is wrong. Phone from its own site, the same as MICHELIN's. No duplicate by phone, website, MICHELIN page or within 150 m. No Place ID.
+
+---
+
 # 2026-11-30 — Mantelier Selection: Bottleshop, KID, Cafe Binnenvisser (Amsterdam) (QA-604)
 
 | | |
