@@ -67,9 +67,7 @@ class _Segment extends StatelessWidget {
           color: selected ? AppColors.terracottaTint : AppColors.surface,
           borderRadius: BorderRadius.circular(12),
           border: Border.all(
-            color: selected
-                ? AppColors.terracottaBorder60
-                : AppColors.cardBorder,
+            color: selected ? AppColors.terracottaBorder60 : AppColors.cardBorder,
             width: selected ? 1.0 : 0.5,
           ),
         ),
