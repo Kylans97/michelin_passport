@@ -206,7 +206,8 @@ void main() {
     expect(
       find.text('Domaine Leflaive, Puligny-Montrachet 2017'),
       findsOneWidget,
-    );
+    ); // Without photos, both get the ivory mark, not the green monogram.
+    expect(find.byType(FavouriteVenueMark), findsNWidgets(2));
   });
 
   testWidgets('a favourite venue that no longer loads simply drops', (

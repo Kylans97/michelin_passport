@@ -27,6 +27,10 @@ const String csMonogramAssetPath = 'assets/branding/mark-ivory-ink.svg';
 const String csMonogramSmallAssetPath =
     'assets/branding/mark-small-ivory-ink.svg';
 
+/// The small mark in green ink, for an ivory ground.
+const String csMonogramSmallGreenAssetPath =
+    'assets/branding/mark-small-green-ink.svg';
+
 /// Below this rendered monogram size (logical px), [CsImagePlaceholder]
 /// switches from [csMonogramAssetPath] to [csMonogramSmallAssetPath].
 const double _csMonogramSmallThreshold = 40;

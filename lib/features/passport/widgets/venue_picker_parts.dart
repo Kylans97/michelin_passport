@@ -156,11 +156,18 @@ class VenuePickerRow extends StatelessWidget {
   final PassportVenue venue;
   final VoidCallback onTap;
   final Widget? trailing;
+
+  /// Shown instead of the monogram when the venue has no photo; the
+  /// profile's favourites pass an ivory mark, since a green placeholder
+  /// disappears on the green profile (product owner, 2026-12-01).
+  final Widget? placeholder;
+
   const VenuePickerRow({
     super.key,
     required this.venue,
     required this.onTap,
     this.trailing,
+    this.placeholder,
   });
 
   @override
@@ -183,12 +190,16 @@ class VenuePickerRow extends StatelessWidget {
       onTap: onTap,
       trailing: trailing,
       title: venuePickerName(venue),
-      thumbnail: VenueThumbnail(
-        imageUrl: venue.cardImageUrl,
-        framing: venue.cardFraming,
-        size: 52,
-        borderRadius: const BorderRadius.all(Radius.circular(4)),
-      ),
+      thumbnail:
+          (venue.cardImageUrl == null || venue.cardImageUrl!.isEmpty) &&
+              placeholder != null
+          ? placeholder!
+          : VenueThumbnail(
+              imageUrl: venue.cardImageUrl,
+              framing: venue.cardFraming,
+              size: 52,
+              borderRadius: const BorderRadius.all(Radius.circular(4)),
+            ),
       detail: Row(
         children: [
           if (award != null) ...[award, const SizedBox(width: 6)],

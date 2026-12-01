@@ -1,9 +1,12 @@
 import 'package:flutter/material.dart';
+import 'package:flutter_svg/flutter_svg.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../../core/analytics/analytics_event.dart';
 import '../../../core/analytics/screen_usage.dart';
 import '../../../core/constants/app_colors.dart';
+import '../../../core/widgets/cs_image_placeholder.dart'
+    show csMonogramSmallGreenAssetPath;
 import '../../../core/theme/cs_fonts.dart';
 import '../../../core/theme/cs_spacing.dart';
 import '../../../core/theme/cs_typography.dart';
@@ -720,6 +723,7 @@ class _MemberFavouritesListState extends State<MemberFavouritesList> {
             label: 'Restaurant',
             child: VenuePickerRow(
               venue: RestaurantVenue(r),
+              placeholder: const FavouriteVenueMark(),
               onTap: () => _open(RestaurantDetailScreen(restaurant: r)),
             ),
           ),
@@ -728,6 +732,7 @@ class _MemberFavouritesListState extends State<MemberFavouritesList> {
             label: 'Hotel',
             child: VenuePickerRow(
               venue: HotelVenue(h),
+              placeholder: const FavouriteVenueMark(),
               onTap: () => _open(HotelDetailScreen(hotel: h)),
             ),
           ),
@@ -786,6 +791,31 @@ class _Labelled extends StatelessWidget {
         ),
         child,
       ],
+    ),
+  );
+}
+
+/// The square beside a favourite restaurant or hotel without a photo:
+/// ivory, with the green Mantelier mark, so it stands out on the green
+/// profile beside the wine's claret square (product owner, 2026-12-01:
+/// the green placeholder "valt best wel weg").
+class FavouriteVenueMark extends StatelessWidget {
+  final double size;
+  const FavouriteVenueMark({super.key, this.size = 52});
+
+  @override
+  Widget build(BuildContext context) => Container(
+    width: size,
+    height: size,
+    decoration: BoxDecoration(
+      color: AppColors.ivory,
+      borderRadius: BorderRadius.circular(4),
+    ),
+    alignment: Alignment.center,
+    child: SvgPicture.asset(
+      csMonogramSmallGreenAssetPath,
+      width: size * 0.46,
+      height: size * 0.46,
     ),
   );
 }
