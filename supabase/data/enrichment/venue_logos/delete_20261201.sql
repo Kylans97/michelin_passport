@@ -14,7 +14,10 @@
 --
 -- The image files in catalogue-media under logos/restaurant/ are not
 -- touched by this file (storage objects are removed through the Storage
--- API, not SQL).
+-- API, not SQL). They were removed separately the same day (product
+-- owner: "Remove the files"): all four objects, with `supabase storage rm`.
+--
+-- APPLIED 2026-12-01: three rows deleted; the table is empty afterwards.
 --
 -- Deletes by venue id, never by name, and stops unless exactly those
 -- three rows go.
