@@ -12,25 +12,28 @@ const memberHereForLabels = <String, String>{
   'plan_travel': 'Planning travel',
 };
 
-/// A member's interests (20261101920000; seven more in 20261102210000,
-/// product owner 2026-11-30). Creative, Farm to table and Organic food
-/// also steer Explore's For you towards those cuisines.
+/// A member's interests (20261101920000; tidied in 20261102300000,
+/// product owner 2026-12-01: "dat is wel heel veel wijn"). Creative, Farm
+/// to table and Organic food also steer Explore's For you. natural_wine,
+/// wine_fanatic and business_travel are still valid on the server for
+/// older builds, but no longer offered or shown.
 const memberInterestLabels = <String, String>{
-  'wine': 'Wine',
-  'natural_wine': 'Natural wine',
-  'wine_fanatic': 'Wine fanatic',
   'fine_dining': 'Fine dining',
+  'wine': 'Wine',
+  'chefs': 'Chefs',
+  'front_of_house': 'Front of house',
+  'private_dining': 'Private dining',
   'creative': 'Creative',
   'farm_to_table': 'Farm to table',
   'organic_food': 'Organic food',
   'food_concepts': 'Food concepts',
-  'events': 'Events',
-  'chefs': 'Chefs',
-  'travel': 'Travel',
-  'business_travel': 'Business travel',
-  'hotels': 'Hotels',
+  'pastry': 'Pastry & desserts',
   'cocktails': 'Cocktails',
   'coffee_lover': 'Coffee lover',
+  'events': 'Events',
+  'hotels': 'Hotels',
+  'travel': 'Travel',
+  'community': 'Community',
 };
 
 const memberBioMaxLength = 160;
@@ -124,8 +127,11 @@ class MemberAbout {
   List<String> get hereForLabels => [
     for (final k in hereFor) memberHereForLabels[k]!,
   ];
+
+  /// Known keys only: a key no longer offered (natural_wine, say) shows
+  /// nothing rather than failing.
   List<String> get interestLabels => [
-    for (final k in interests) memberInterestLabels[k]!,
+    for (final k in interests) ?memberInterestLabels[k],
   ];
 }
 

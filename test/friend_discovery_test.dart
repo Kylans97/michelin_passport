@@ -59,28 +59,36 @@ void main() {
     home: Scaffold(backgroundColor: Colors.black, body: child),
   );
 
-  test('the seven new interests have labels; an unknown key is dropped', () {
+  test('sixteen interests in their order; retired and unknown keys are '
+      'dropped', () {
+    expect(memberInterestLabels.length, 16);
     final about = MemberAbout.fromRow({
       'interests': [
+        'community',
         'coffee_lover',
-        'creative',
-        'business_travel',
-        'farm_to_table',
-        'organic_food',
-        'food_concepts',
+        'pastry',
+        'private_dining',
+        'front_of_house',
+        'wine',
         'wine_fanatic',
+        'natural_wine',
+        'business_travel',
         'from_a_newer_server',
       ],
     });
     expect(about.interestLabels, [
-      'Wine fanatic',
-      'Creative',
-      'Farm to table',
-      'Organic food',
-      'Food concepts',
-      'Business travel',
+      'Wine',
+      'Front of house',
+      'Private dining',
+      'Pastry & desserts',
       'Coffee lover',
+      'Community',
     ]);
+    // Built directly with a retired key, it is skipped rather than failing.
+    expect(
+      const MemberAbout(interests: ['wine', 'natural_wine']).interestLabels,
+      ['Wine'],
+    );
   });
 
   test('the origin line reads either half alone, or nothing', () {
@@ -146,7 +154,7 @@ void main() {
               bio: 'Chasing dinners across Europe.',
               occupation: 'Sommelier',
               hereFor: ['events'],
-              interests: ['wine', 'natural_wine'],
+              interests: ['wine', 'cocktails'],
             ),
             favourites: MemberFavourites.empty,
           ),
@@ -159,7 +167,7 @@ void main() {
       expect(find.text('Chasing dinners across Europe.'), findsOneWidget);
       expect(find.text('INTERESTS'), findsOneWidget);
       expect(find.text('Wine'), findsOneWidget);
-      expect(find.text('Natural wine'), findsOneWidget);
+      expect(find.text('Cocktails'), findsOneWidget);
       expect(find.text('FAVOURITES'), findsNothing);
 
       await tester.pumpWidget(
