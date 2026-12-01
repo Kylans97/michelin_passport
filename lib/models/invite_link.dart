@@ -135,15 +135,17 @@ class InviteLinkPreview {
     final name = sender;
     return switch (kind) {
       InviteLinkKind.venue => venueShareMessage(venueName ?? 'We', url),
+      // Visit and trip (product owner, 2026-12-01): the first name and
+      // plainly what the link is for, nothing more.
       InviteLinkKind.visit =>
-        '$name invited you to Mantelier. We had '
-            '${venueType == 'hotel' ? 'a stay' : 'dinner'} at $venueName on '
-            '${inviteDate(visitedOn!)}. Accept and it goes straight into '
-            'your Passport.\n$url',
+        '$senderFirstName invited you to Mantelier, for your '
+            '${venueType == 'hotel' ? 'stay' : 'dinner'} together at '
+            '$venueName on ${inviteDate(visitedOn!)}. Accept it to keep it '
+            'in your Passport.\n$url',
       InviteLinkKind.trip =>
-        '$name invited you on a trip: $tripTitle, '
-            '${inviteMonths(tripStartDate!, tripEndDate ?? tripStartDate!)}. '
-            'Join on Mantelier.\n$url',
+        '$senderFirstName invited you on a trip on Mantelier: $tripTitle, '
+            '${inviteMonths(tripStartDate!, tripEndDate ?? tripStartDate!)}.'
+            '\n$url',
       _ =>
         '$name invited you to Mantelier. Find unique events, experience '
             'impeccable hospitality, share memories with friends.\n$url',
@@ -187,8 +189,7 @@ class InviteLinkPreview {
 /// What a venue's link says when its manager shares it. It speaks for the
 /// venue: whoever shares it is never named. No dashes in copy.
 String venueShareMessage(String venueName, String url) =>
-    '$venueName invites you to follow them on Mantelier, for their events '
-    'and evenings worth keeping.\n$url';
+    '$venueName invited you to follow them on Mantelier.\n$url';
 
 /// A venue's standing link, for its managers (get_venue_invite_link).
 /// [followedCount] is null under 5: the venue never sees small numbers,

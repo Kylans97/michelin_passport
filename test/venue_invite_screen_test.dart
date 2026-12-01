@@ -164,8 +164,8 @@ void main() {
     final m = venueShareMessage('Hof van Cleve', 'https://mantelier.app/i/t');
     expect(
       m,
-      'Hof van Cleve invites you to follow them on Mantelier, for their '
-      'events and evenings worth keeping.\nhttps://mantelier.app/i/t',
+      'Hof van Cleve invited you to follow them on Mantelier.\n'
+      'https://mantelier.app/i/t',
     );
     expect(m.contains('—'), isFalse);
     expect(m.contains(' - '), isFalse);

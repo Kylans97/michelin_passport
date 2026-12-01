@@ -21,14 +21,20 @@ void main() {
     test('ignores other links and short paths', () {
       expect(inviteTokenFrom('https://mantelier.app/auth/confirm'), isNull);
       expect(inviteTokenFrom('https://mantelier.app/i/abc'), isNull);
-      expect(inviteTokenFrom('https://example.com/i/poqxGYMrR8qmJd9_gAKe6Y'), isNull);
+      expect(
+        inviteTokenFrom('https://example.com/i/poqxGYMrR8qmJd9_gAKe6Y'),
+        isNull,
+      );
       expect(inviteTokenFrom(null), isNull);
     });
   });
 
   group('inviteMonths', () {
     test('one month, two months in a year, across years', () {
-      expect(inviteMonths(DateTime(2027, 5, 8), DateTime(2027, 5, 12)), 'May 2027');
+      expect(
+        inviteMonths(DateTime(2027, 5, 8), DateTime(2027, 5, 12)),
+        'May 2027',
+      );
       expect(
         inviteMonths(DateTime(2027, 5, 28), DateTime(2027, 6, 2)),
         'May to June 2027',
@@ -68,8 +74,8 @@ void main() {
       final message = visit.shareMessage('https://mantelier.app/i/tok');
       expect(
         message,
-        'Elise Laurent invited you to Mantelier. We had dinner at Hof van '
-        'Cleve on 14 November 2026. Accept and it goes straight into your '
+        'Elise invited you to Mantelier, for your dinner together at Hof van '
+        'Cleve on 14 November 2026. Accept it to keep it in your '
         'Passport.\nhttps://mantelier.app/i/tok',
       );
       expect(message.contains('—'), isFalse);
@@ -87,8 +93,8 @@ void main() {
       }, token: 'tok');
       expect(
         trip.shareMessage('u'),
-        'Elise Laurent invited you on a trip: Piemonte in May, May 2027. '
-        'Join on Mantelier.\nu',
+        'Elise invited you on a trip on Mantelier: Piemonte in May, May 2027.'
+        '\nu',
       );
     });
 
