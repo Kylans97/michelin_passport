@@ -36,6 +36,10 @@ AWARD = re.compile(r'michelin|bib gourmand|gault|millau|50 best|\bstarr?ed\b|\bs
 # appended to that row's notes so the change stays visible.
 REVIEW_EDITS = {
 }
+# Review pass: bios withdrawn, with the reason added to the row's notes.
+REVIEW_BLANK = {
+    'hotel_179': 'Review: withdrawn. The site serves curl only a JavaScript challenge, and the bio rested on a summarising fetch whose quotes were not checked against the page.',
+}
 
 rows, evrows, problems = [], [], []
 for t in todo:
@@ -52,6 +56,9 @@ for t in todo:
         continue
     bio = (b['bio'] or '').strip()
     notes = (b.get('notes') or '').strip()
+    if code in REVIEW_BLANK:
+        bio = ''
+        notes = (notes + ' ' if notes else '') + REVIEW_BLANK[code]
     if code in REVIEW_EDITS:
         old, new, why = REVIEW_EDITS[code]
         if old not in bio:
