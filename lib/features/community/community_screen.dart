@@ -616,6 +616,7 @@ class _HottestPlacesRestaurantCard extends StatelessWidget {
                     drawing: HeaderDrawing.hottest(restaurantId),
                     borderRadius: radius,
                     bottomInset: 84,
+                    warm: true,
                   )
                 else
                   VenueThumbnail(

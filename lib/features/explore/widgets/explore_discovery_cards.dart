@@ -182,7 +182,11 @@ class _DiscoveryImage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     if (imageUrl == null || imageUrl!.isEmpty) {
-      return CsHeaderDrawing(drawing: drawing, bottomInset: textBand);
+      return CsHeaderDrawing(
+        drawing: drawing,
+        bottomInset: textBand,
+        warm: true,
+      );
     }
     return FramedImage(
       framing: framing,
@@ -191,8 +195,11 @@ class _DiscoveryImage extends StatelessWidget {
         zoom: framing.zoom,
         fit: BoxFit.cover,
         alignment: alignment,
-        errorBuilder: (_, _, _) =>
-            CsHeaderDrawing(drawing: drawing, bottomInset: textBand),
+        errorBuilder: (_, _, _) => CsHeaderDrawing(
+          drawing: drawing,
+          bottomInset: textBand,
+          warm: true,
+        ),
       ),
     );
   }

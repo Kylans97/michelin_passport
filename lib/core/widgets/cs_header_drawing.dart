@@ -299,6 +299,12 @@ class CsHeaderDrawing extends StatelessWidget {
   /// cards and thumbnails.
   final double bottomInset;
 
+  /// Candle-warm light on a card (2026-12-02, product owner: "Make them
+  /// come alive? As now it's just very very green"): the scene's lamps,
+  /// flames, lit windows and moon glow warm instead of ivory, over a soft
+  /// warm pool of light. Lines stay ivory. Detail heroes leave it off.
+  final bool warm;
+
   /// The text band every detail hero passes as [bottomInset]: about a
   /// name on one or two lines plus an eyebrow or a row of awards.
   static const double heroTextBand = 120;
@@ -312,6 +318,7 @@ class CsHeaderDrawing extends StatelessWidget {
     this.muted = false,
     this.belowToolbar = false,
     this.bottomInset = 0,
+    this.warm = false,
   });
 
   @override
@@ -337,6 +344,7 @@ class CsHeaderDrawing extends StatelessWidget {
                 muted: muted,
                 topInset: topInset,
                 bottomInset: bottomInset,
+                warm: warm && !muted,
               ),
             );
           },
@@ -365,12 +373,20 @@ class HeaderDrawingPainter extends CustomPainter {
   /// the ground plane runs on under the text. 0 for cards and thumbnails.
   final double bottomInset;
 
+  /// See [CsHeaderDrawing.warm].
+  final bool warm;
+
   HeaderDrawingPainter(
     this.variant, {
     this.muted = false,
     this.topInset = 0,
     this.bottomInset = 0,
+    this.warm = false,
   });
+
+  /// Candlelight: from the terracotta family (DESIGN.md), never the gold
+  /// that is kept for stars and Keys.
+  static const Color _warmLight = Color(0xFFE8A878);
 
   static const double _lineWidth = 1.2;
   static const Color _ink = AppColors.textOnDark;
@@ -432,6 +448,23 @@ class HeaderDrawingPainter extends CustomPainter {
 
     final scene = _scenes[variant.scene]!;
     final light = scene.light;
+    if (warm) {
+      // A soft warm pool, low in the room, as if lit from the table.
+      final centre = const Offset(_designWidth / 2, _designHeight * 0.58);
+      canvas.drawRect(
+        const Rect.fromLTWH(
+          -200,
+          -200,
+          _designWidth + 400,
+          _designHeight + 400,
+        ),
+        Paint()
+          ..shader = ui.Gradient.radial(centre, _designWidth * 0.62, [
+            _warmLight.withValues(alpha: 0.16),
+            _warmLight.withValues(alpha: 0),
+          ]),
+      );
+    }
     if (light != null) {
       final placed = switch (variant.light) {
         HeaderDrawingLight.asDrawn => light,
@@ -453,7 +486,10 @@ class HeaderDrawingPainter extends CustomPainter {
         canvas.drawCircle(
           Offset(placed.cx, placed.cy),
           placed.r,
-          fill..color = _ink.withValues(alpha: placed.opacity),
+          fill
+            ..color = warm
+                ? _warmLight.withValues(alpha: placed.opacity * 3)
+                : _ink.withValues(alpha: placed.opacity),
         );
       }
     }
@@ -475,7 +511,11 @@ class HeaderDrawingPainter extends CustomPainter {
       final path = layer.path;
       final fillTone = layer.fill;
       if (fillTone != null) {
-        fill.color = _tone(fillTone).withValues(alpha: layer.fillOpacity);
+        fill.color = warm && fillTone == _Tone.ink
+            ? _warmLight.withValues(
+                alpha: math.min(0.7, layer.fillOpacity * 2.2),
+              )
+            : _tone(fillTone).withValues(alpha: layer.fillOpacity);
         canvas.drawPath(path, fill);
       }
       final lineOpacity = layer.line;
@@ -487,7 +527,9 @@ class HeaderDrawingPainter extends CustomPainter {
     // Inside the mirror, so a lit window stays in its frame.
     final windows = _windows[variant.scene];
     if (windows != null && variant.litWindows.isNotEmpty) {
-      fill.color = _ink.withValues(alpha: 0.14);
+      fill.color = warm
+          ? _warmLight.withValues(alpha: 0.3)
+          : _ink.withValues(alpha: 0.14);
       for (final index in variant.litWindows) {
         canvas.drawRect(windows[index], fill);
       }
@@ -537,7 +579,8 @@ class HeaderDrawingPainter extends CustomPainter {
       old.variant != variant ||
       old.muted != muted ||
       old.topInset != topInset ||
-      old.bottomInset != bottomInset;
+      old.bottomInset != bottomInset ||
+      old.warm != warm;
 }
 
 // ---------------------------------------------------------------------------
