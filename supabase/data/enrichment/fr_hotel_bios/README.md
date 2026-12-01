@@ -64,17 +64,17 @@ Product owner, 2026-12-01: "En daarna graag Frankrijk", then "Hotels first
   still shows an old curfew notice.
 - **Seasonal closures** (not permanent) are noted per row.
 
-## Findings followed up (2026-12-01, QA-603 to QA-606)
+## Findings followed up (2026-12-01, QA-607 to QA-610)
 
 Product owner: "pak gelijk die bevindingen op". Each was checked; none
 could be corrected on the evidence, so nothing in production changed.
 
-- **Hotel des Berges (QA-603, open):** the BAN has both 2 and 4 rue de
+- **Hotel des Berges (QA-607, open):** the BAN has both 2 and 4 rue de
   Collonges au Mont d'Or, about 90 m apart; the stored pin is at 4, the
   hotel page's footer says 2, which may be the Auberge de l'Ill's own
   address. Needs the hotel's word.
-- **Hôtel du Palais (QA-604, open):** the stored site's inner pages all
+- **Hôtel du Palais (QA-608, open):** the stored site's inner pages all
   return 404; no other URL looked up.
-- **Names (QA-605) and restaurants and chefs (QA-606), closed:** the
+- **Names (QA-609) and restaurants and chefs (QA-610), closed:** the
   catalogue follows MICHELIN and has no chef field; recorded for the 2027
   guide.
