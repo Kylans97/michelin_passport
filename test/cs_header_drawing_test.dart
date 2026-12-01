@@ -63,11 +63,20 @@ void main() {
         HeaderDrawingScene.tableSetting,
         HeaderDrawingScene.kitchenPass,
         HeaderDrawingScene.archedRoom,
+        HeaderDrawingScene.chefsCounter,
+        HeaderDrawingScene.wineWall,
+        HeaderDrawingScene.openFire,
+        HeaderDrawingScene.chandelierRoom,
+        HeaderDrawingScene.tableForTwo,
       };
       const hotel = {
         HeaderDrawingScene.facade,
-        HeaderDrawingScene.gardenAllee,
         HeaderDrawingScene.frontDoor,
+        HeaderDrawingScene.grandStaircase,
+        HeaderDrawingScene.poolside,
+        HeaderDrawingScene.balconyView,
+        HeaderDrawingScene.mountainChalet,
+        HeaderDrawingScene.reception,
       };
       const chef = {HeaderDrawingScene.chefBoard, HeaderDrawingScene.chefTable};
       final seenRestaurant = <HeaderDrawingScene>{};
