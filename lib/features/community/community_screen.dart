@@ -8,6 +8,7 @@ import '../../core/constants/app_colors.dart';
 import '../../core/theme/cs_spacing.dart';
 import '../../core/theme/cs_typography.dart';
 import '../../core/widgets/floating_nav_bar.dart';
+import '../../core/widgets/cs_header_drawing.dart';
 import '../../core/widgets/star_row.dart';
 import '../../core/widgets/venue_thumbnail.dart';
 import '../../data/repositories/event_social_repository.dart';
@@ -420,7 +421,6 @@ class _CommunityTabBodyState extends State<_CommunityTabBody> {
                     michelinStars: pick.michelinStars,
                     imageUrl: pick.imageUrl,
                     imageFraming: pick.imageFraming,
-                    logoUrl: pick.logoUrl,
                     // Product owner, 2026-11-30: "hottest places should say
                     // Editor's pick".
                     caption: "Editor's pick",
@@ -451,10 +451,7 @@ class _CommunityTabBodyState extends State<_CommunityTabBody> {
               children: [
                 CommunitySectionTitle('Hottest Places'),
                 const SizedBox(height: CsSpacing.sm),
-                for (var i = 0; i < cards.length; i++) ...[
-                  if (i > 0) const SizedBox(height: CsSpacing.sm),
-                  cards[i],
-                ],
+                _HottestPlacesCarousel(cards: cards),
                 const SizedBox(height: CsSpacing.section),
               ],
             );
@@ -550,12 +547,14 @@ class _SectionLoading extends StatelessWidget {
 
 /// Community's editorial hero: one of our own hottest places
 /// (20261102150000), or, while there are none, the community's
-/// highest-rated restaurant from `restaurant_rankings`. Deliberately not
-/// styled as a generic Material dashboard card: dark-canvas editorial
-/// treatment (VenueThumbnail, serif name, StarRow — gold there is correct,
-/// it's the Michelin-star signal — everything else ivory/secondaryOnDark,
-/// never gold on the rating numeral itself, and never gold for a pick:
-/// it is editorial judgement, not an award).
+/// highest-rated restaurant from `restaurant_rankings`.
+///
+/// An editorial image card (DESIGN.md, 2026-12-01: "more natural, more at
+/// home, high end but not over the top"): the venue's card photo, or
+/// without one its line drawing, full width with no border, and the text
+/// over a soft fade at the bottom. Venue logos are not used: we hold no
+/// rights to them (product owner, 2026-12-01). Gold only in the StarRow,
+/// never for a pick, which is editorial judgement, not an award.
 class _HottestPlacesRestaurantCard extends StatelessWidget {
   final String restaurantId;
   final String name;
@@ -565,10 +564,7 @@ class _HottestPlacesRestaurantCard extends StatelessWidget {
   final String? imageUrl;
   final PhotoFraming imageFraming;
 
-  /// The venue's logo, shown only without [imageUrl] (20261102180000).
-  final String? logoUrl;
-
-  /// Why this place is here, under its name.
+  /// Why this place is here, at the end of the metadata line.
   final String caption;
 
   /// The community rating, for the computed number one only.
@@ -583,7 +579,6 @@ class _HottestPlacesRestaurantCard extends StatelessWidget {
     required this.michelinStars,
     required this.imageUrl,
     required this.imageFraming,
-    this.logoUrl,
     required this.caption,
     this.rating,
     required this.onTap,
@@ -596,104 +591,180 @@ class _HottestPlacesRestaurantCard extends StatelessWidget {
       restaurantId,
       ImpressionSurface.community,
     );
-    return _buildCard(context);
-  }
-
-  Widget _buildCard(BuildContext context) => Semantics(
-    button: true,
-    label: [
-      '$name, $city. $caption',
-      if (rating != null) rating!.toStringAsFixed(1),
-    ].join(', '),
-    excludeSemantics: true,
-    child: Material(
-      color: Colors.transparent,
-      child: InkWell(
+    final radius = BorderRadius.circular(CsRadius.medium);
+    final meta = CsTypography.metadata.copyWith(
+      color: AppColors.textOnDark.withValues(alpha: 0.82),
+    );
+    return Semantics(
+      button: true,
+      label: [
+        '$name, $city. $caption',
+        if (rating != null) rating!.toStringAsFixed(1),
+      ].join(', '),
+      excludeSemantics: true,
+      child: GestureDetector(
         onTap: onTap,
-        borderRadius: BorderRadius.circular(CsRadius.medium),
-        child: Container(
-          padding: const EdgeInsets.all(CsSpacing.base),
-          decoration: BoxDecoration(
-            color: AppColors.brandGreenLight,
-            borderRadius: BorderRadius.circular(CsRadius.medium),
-            border: Border.all(color: AppColors.subtleBorderDark),
-          ),
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.center,
-            children: [
-              if (imageUrl == null && logoUrl != null)
-                HottestPlaceLogo(url: logoUrl!, size: 64)
-              else
-                VenueThumbnail(
-                  imageUrl: imageUrl,
-                  framing: imageFraming,
-                  size: 64,
+        child: AspectRatio(
+          aspectRatio: 4 / 3,
+          child: LayoutBuilder(
+            builder: (context, box) => Stack(
+              fit: StackFit.expand,
+              children: [
+                if (imageUrl == null)
+                  // The scene sits above the name, not behind it.
+                  CsHeaderDrawing(
+                    drawing: HeaderDrawing.hottest(restaurantId),
+                    borderRadius: radius,
+                    bottomInset: 84,
+                  )
+                else
+                  VenueThumbnail(
+                    imageUrl: imageUrl,
+                    framing: imageFraming,
+                    width: box.maxWidth,
+                    height: box.maxHeight,
+                    borderRadius: radius,
+                    drawing: HeaderDrawing.hottest(restaurantId),
+                  ),
+                // A soft fade so the name reads over any photo; no band.
+                DecoratedBox(
+                  decoration: BoxDecoration(
+                    borderRadius: radius,
+                    gradient: LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      stops: const [0.45, 1],
+                      colors: [
+                        AppColors.darkGreen.withValues(alpha: 0),
+                        AppColors.darkGreen.withValues(alpha: 0.88),
+                      ],
+                    ),
+                  ),
                 ),
-              const SizedBox(width: CsSpacing.base),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      'RESTAURANT',
-                      style: CsTypography.eyebrow.copyWith(
-                        color: AppColors.secondaryOnDark,
-                        fontSize: 11,
-                      ),
-                    ),
-                    const SizedBox(height: 4),
-                    Text(
-                      name,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: CsTypography.placeTitle.copyWith(
-                        color: AppColors.textOnDark,
-                      ),
-                    ),
-                    const SizedBox(height: 4),
-                    Row(
-                      children: [
-                        if (michelinStars > 0) ...[
-                          StarRow(count: michelinStars, size: 12),
-                          const SizedBox(width: CsSpacing.xs),
-                        ],
-                        Flexible(
-                          child: Text(
-                            '$countryFlag $city',
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                            style: CsTypography.metadata.copyWith(
-                              color: AppColors.secondaryOnDark,
+                Positioned(
+                  left: CsSpacing.lg,
+                  right: CsSpacing.lg,
+                  bottom: CsSpacing.lg,
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.end,
+                    children: [
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            Text(
+                              name,
+                              maxLines: 2,
+                              overflow: TextOverflow.ellipsis,
+                              style: CsTypography.sectionTitle.copyWith(
+                                color: AppColors.textOnDark,
+                              ),
                             ),
+                            const SizedBox(height: CsSpacing.xs),
+                            Row(
+                              children: [
+                                if (michelinStars > 0) ...[
+                                  StarRow(count: michelinStars, size: 12),
+                                  const SizedBox(width: CsSpacing.sm),
+                                ],
+                                Flexible(
+                                  child: Text(
+                                    '$countryFlag $city  ·  $caption',
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: meta,
+                                  ),
+                                ),
+                              ],
+                            ),
+                          ],
+                        ),
+                      ),
+                      if (rating != null) ...[
+                        const SizedBox(width: CsSpacing.base),
+                        Text(
+                          rating!.toStringAsFixed(1),
+                          style: CsTypography.largeMetric.copyWith(
+                            color: AppColors.ivory,
                           ),
                         ),
                       ],
-                    ),
-                    const SizedBox(height: CsSpacing.xs),
-                    Text(
-                      caption,
-                      style: CsTypography.metadata.copyWith(
-                        color: AppColors.secondaryOnDark,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-              if (rating != null) ...[
-                const SizedBox(width: CsSpacing.sm),
-                Text(
-                  rating!.toStringAsFixed(1),
-                  style: CsTypography.largeMetric.copyWith(
-                    color: AppColors.ivory,
+                    ],
                   ),
                 ),
               ],
-            ],
+            ),
           ),
         ),
       ),
-    ),
-  );
+    );
+  }
+}
+
+/// Several hottest places: one card at a time, swiped sideways, with a
+/// quiet row of dots under it. One place shows just its card.
+class _HottestPlacesCarousel extends StatefulWidget {
+  final List<Widget> cards;
+  const _HottestPlacesCarousel({required this.cards});
+
+  @override
+  State<_HottestPlacesCarousel> createState() => _HottestPlacesCarouselState();
+}
+
+class _HottestPlacesCarouselState extends State<_HottestPlacesCarousel> {
+  final _controller = PageController();
+  int _page = 0;
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    if (widget.cards.length == 1) return widget.cards.single;
+    return LayoutBuilder(
+      builder: (context, box) => Column(
+        children: [
+          SizedBox(
+            height: box.maxWidth * 3 / 4,
+            child: PageView(
+              controller: _controller,
+              onPageChanged: (i) => setState(() => _page = i),
+              children: [
+                for (final card in widget.cards)
+                  Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 1),
+                    child: card,
+                  ),
+              ],
+            ),
+          ),
+          const SizedBox(height: CsSpacing.md),
+          Row(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              for (var i = 0; i < widget.cards.length; i++)
+                AnimatedContainer(
+                  duration: const Duration(milliseconds: 200),
+                  margin: const EdgeInsets.symmetric(horizontal: 3),
+                  width: 5,
+                  height: 5,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: i == _page
+                        ? AppColors.ivory
+                        : AppColors.ivory.withValues(alpha: 0.28),
+                  ),
+                ),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
 }
 
 // ── FRIENDS tab ─────────────────────────────────────────────────────────
@@ -981,30 +1052,4 @@ class _FriendActivityData {
   final List<FriendActivity> activity;
   final Map<String, String> countryNameByCode;
   const _FriendActivityData(this.activity, this.countryNameByCode);
-}
-
-/// A hottest place's logo from its own website (product owner,
-/// 2026-11-30: "gebruik het logo van de eigen website"), on white so a
-/// logo drawn for a white page reads as intended. Falls back to the
-/// placeholder if the image can't load.
-class HottestPlaceLogo extends StatelessWidget {
-  final String url;
-  final double size;
-  const HottestPlaceLogo({super.key, required this.url, this.size = 64});
-
-  @override
-  Widget build(BuildContext context) => ClipRRect(
-    // The corner VenueThumbnail draws beside it elsewhere.
-    borderRadius: BorderRadius.circular(CsRadius.medium),
-    child: Container(
-      width: size,
-      height: size,
-      color: Colors.white,
-      child: Image.network(
-        url,
-        fit: BoxFit.cover,
-        errorBuilder: (_, _, _) => VenueThumbnail(imageUrl: null, size: size),
-      ),
-    ),
-  );
 }

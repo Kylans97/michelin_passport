@@ -373,8 +373,12 @@ void main() {
       // performs): a real pump would let the framework actually build
       // RestaurantDetailScreen, which is Supabase-eager and would crash
       // with no live session. Inspecting observer.pushed/route.builder()
-      // directly never mounts anything.
-      await tester.tap(find.text('Maison Verte').first);
+      // directly never mounts anything. The preview row is the last
+      // "Maison Verte"; the taller Hottest Places card above it
+      // (2026-12-01) pushes it below the test viewport, so scroll first.
+      await tester.ensureVisible(find.text('Maison Verte').last);
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Maison Verte').last);
 
       expect(lookedUpId, 'r1');
       final route = observer.pushed! as MaterialPageRoute<dynamic>;

@@ -43,6 +43,13 @@ enum HeaderDrawingScene {
   train,
   ship,
   sailingYacht,
+  // Hottest Places (product owner, 2026-12-01: drawings instead of venue
+  // logos, which we have no rights to).
+  eveningRoom,
+  barCounter,
+  passAtService,
+  terraceLights,
+  streetFront,
 }
 
 /// Which drawing a subject gets, and the small details that vary with it,
@@ -66,6 +73,10 @@ class HeaderDrawing {
   const HeaderDrawing.restaurant(String id) : this._(id, _restaurantPool);
   const HeaderDrawing.hotel(String id) : this._(id, _hotelPool);
   const HeaderDrawing.privateChef(String id) : this._(id, _chefPool);
+
+  /// A hottest place without its own photo: a busy evening, never a
+  /// specific room (product owner, 2026-12-01).
+  const HeaderDrawing.hottest(String id) : this._(id, _hottestPool);
 
   /// A wine estate: rows over the hills, the house on the ridge, or the
   /// cellar (product owner, 2026-11-20: "all three, alternating").
@@ -112,6 +123,13 @@ class HeaderDrawing {
     HeaderDrawingScene.facade,
     HeaderDrawingScene.gardenAllee,
     HeaderDrawingScene.frontDoor,
+  ];
+  static const _hottestPool = [
+    HeaderDrawingScene.eveningRoom,
+    HeaderDrawingScene.barCounter,
+    HeaderDrawingScene.passAtService,
+    HeaderDrawingScene.terraceLights,
+    HeaderDrawingScene.streetFront,
   ];
   static const _vineyardPool = [
     HeaderDrawingScene.vineyardRows,
@@ -188,6 +206,11 @@ class HeaderDrawing {
   // knife belongs on the right), the board (same), the front door and the
   // façade (symmetric, so mirroring changes nothing).
   static const _mirrorable = {
+    HeaderDrawingScene.eveningRoom,
+    HeaderDrawingScene.barCounter,
+    HeaderDrawingScene.passAtService,
+    HeaderDrawingScene.terraceLights,
+    HeaderDrawingScene.streetFront,
     HeaderDrawingScene.vineyardRows,
     HeaderDrawingScene.vineyardHouse,
     HeaderDrawingScene.vineyardCellar,
@@ -1039,6 +1062,175 @@ final Map<HeaderDrawingScene, _Scene> _scenes = {
     ),
     const _Layer('M194 212Q190 204 196 198Q200 192 196 186', line: 0.16),
   ]),
+  // The four Hottest Places scenes (2026-12-01): an evening at its
+  // busiest, never a particular room.
+  HeaderDrawingScene.eveningRoom: _Scene(
+    [
+      _Layer(_rect(30, 62, 330, 170), fill: _Tone.mid),
+      _Layer(
+        '${_circle(110, 112, 30)} ${_circle(195, 104, 32)} '
+        '${_circle(280, 112, 30)}',
+        fill: _Tone.ink,
+        fillOpacity: 0.06,
+      ),
+      _Layer(_rect(0, 232, 390, 68), fill: _Tone.dark),
+      const _Layer('M30 62H360', line: 0.1),
+      const _Layer('M110 0V84M195 0V76M280 0V84', line: _l),
+      const _Layer(
+        'M98 98L104 84H116L122 98Z M183 90L189 76H201L207 90Z '
+        'M268 98L274 84H286L292 98Z',
+        fill: _Tone.forest,
+        line: _l,
+      ),
+      const _Layer(
+        'M110 196q3-5 0-10q-3 5 0 10Z M195 196q3-5 0-10q-3 5 0 10Z '
+        'M280 196q3-5 0-10q-3 5 0 10Z',
+        fill: _Tone.ink,
+        fillOpacity: 0.35,
+      ),
+      const _Layer(
+        'M86 198H134M110 198V232M100 232H120 '
+        'M171 198H219M195 198V232M185 232H205 '
+        'M256 198H304M280 198V232M270 232H290',
+        line: _l,
+      ),
+      const _Layer(
+        'M70 232V206q0-8 8-8M150 232V206q0-8 8-8M232 232V206q0-8 8-8 '
+        'M320 232V206q0-8-8-8',
+        line: 0.16,
+      ),
+      const _Layer('M0 232H390', line: _l),
+      const _Layer('M30 150H360', line: 0.06),
+    ],
+    hangers: const [110, 195, 280],
+  ),
+  HeaderDrawingScene.barCounter: _Scene([
+    _Layer(_ellipse(195, 96, 150, 46), fill: _Tone.ink, fillOpacity: 0.04),
+    const _Layer('M56 74H334M56 118H334', line: 0.18),
+    _Layer(
+      [
+        for (var x = 70.0; x <= 318; x += 24)
+          'M$x 74v-20h8v20 M${x + 2} 54v-8h4v8',
+      ].join(' '),
+      line: 0.14,
+    ),
+    _Layer(
+      [for (var x = 82.0; x <= 306; x += 32) 'M$x 118v-14h10v14'].join(' '),
+      line: 0.1,
+    ),
+    _Layer(_rect(36, 178, 318, 58), fill: _Tone.mid),
+    const _Layer('M28 178H362M36 186H354', line: _l),
+    const _Layer(
+      'M112 166q0 10 6 11q6-1 6-11Z M118 177V178 '
+      'M182 166q0 10 6 11q6-1 6-11Z M188 177V178 '
+      'M252 166q0 10 6 11q6-1 6-11Z M258 177V178',
+      line: 0.2,
+    ),
+    _Layer(_rect(0, 236, 390, 64), fill: _Tone.dark),
+    const _Layer('M0 236H390', line: _l),
+    const _Layer(
+      'M100 292V256M88 256H112 M195 292V256M183 256H207 '
+      'M290 292V256M278 256H302',
+      line: 0.16,
+    ),
+  ]),
+  HeaderDrawingScene.passAtService: _Scene(
+    [
+      _Layer(
+        '${_ellipse(120, 120, 34, 46)} ${_ellipse(195, 120, 34, 46)} '
+        '${_ellipse(270, 120, 34, 46)}',
+        fill: _Tone.ink,
+        fillOpacity: 0.05,
+      ),
+      const _Layer('M48 36H342', line: 0.18),
+      const _Layer(
+        'M70 36v22h14v-22 M104 36v18h14v-18 M262 36v24h14v-24 '
+        'M300 36v18h14v-18',
+        line: 0.12,
+      ),
+      const _Layer('M120 0V60M195 0V60M270 0V60', line: _l),
+      _Layer(
+        '${_roundRect(102, 60, 36, 10, 3)} ${_roundRect(177, 60, 36, 10, 3)} '
+        '${_roundRect(252, 60, 36, 10, 3)}',
+        fill: _Tone.forest,
+        line: _l,
+      ),
+      _Layer(_rect(40, 168, 310, 10), fill: _Tone.mid, line: _l),
+      _Layer(
+        '${_ellipse(92, 164, 18, 4)} ${_ellipse(144, 164, 18, 4)} '
+        '${_ellipse(196, 164, 18, 4)} ${_ellipse(248, 164, 18, 4)} '
+        '${_ellipse(300, 164, 18, 4)}',
+        line: _l,
+      ),
+      const _Layer(
+        'M86 160q6-8 12 0M138 160q6-10 12 0M190 160q6-8 12 0 '
+        'M242 160q6-10 12 0M294 160q6-8 12 0',
+        line: 0.16,
+      ),
+      _Layer(_rect(0, 178, 390, 122), fill: _Tone.dark),
+      const _Layer('M0 178H390', line: _l),
+      const _Layer('M0 232H390', line: 0.08),
+    ],
+    hangers: const [120, 195, 270],
+  ),
+  HeaderDrawingScene.terraceLights: _Scene([
+    const _Layer('M0 226C120 218 270 218 390 226V300H0Z', fill: _Tone.mid),
+    _Layer(
+      [for (final p in _terraceBulbs) _circle(p.dx, p.dy + 7, 3)].join(' '),
+      fill: _Tone.ink,
+      fillOpacity: 0.32,
+    ),
+    const _Layer('M24 300V64M366 300V64', line: _l),
+    _Layer(
+      'M24 70Q195 140 366 70M24 104Q195 168 366 104 '
+      '${[for (final p in _terraceBulbs) 'M${p.dx} ${p.dy}v4'].join()}',
+      line: 0.18,
+    ),
+    const _Layer(
+      'M100 240H140M120 240V280M110 280H130 '
+      'M250 240H290M270 240V280M260 280H280',
+      line: _l,
+    ),
+    const _Layer(
+      'M88 280V256q0-8 8-8M152 280V256q0-8-8-8 '
+      'M238 280V256q0-8 8-8M302 280V256q0-8-8-8',
+      line: 0.16,
+    ),
+    const _Layer(
+      'M120 234q3-5 0-10q-3 5 0 10Z M270 234q3-5 0-10q-3 5 0 10Z',
+      fill: _Tone.ink,
+      fillOpacity: 0.35,
+    ),
+  ], light: const _Light(318, 40, 16)),
+  // A restaurant's front at night: awning, two lit windows, the door.
+  HeaderDrawingScene.streetFront: _Scene([
+    _Layer(_rect(60, 40, 270, 196), fill: _Tone.mid),
+    _Layer(
+      '${_rect(84, 112, 92, 84)} ${_rect(250, 112, 56, 84)}',
+      fill: _Tone.ink,
+      fillOpacity: 0.07,
+    ),
+    _Layer(_rect(60, 40, 270, 196), line: 0.16),
+    const _Layer('M60 64H330', line: 0.1),
+    _Layer(
+      'M70 84H320L326 100'
+      '${[for (var x = 320.0; x > 70; x -= 25) 'Q${x - 12.5} 110 ${x - 25} 100'].join()}'
+      'L70 84Z',
+      fill: _Tone.forest,
+      line: _l,
+    ),
+    _Layer(
+      '${_rect(84, 112, 92, 84)} ${_rect(250, 112, 56, 84)} '
+      'M130 112V196M84 154H176M278 112V196',
+      line: _l,
+    ),
+    _Layer(_rect(194, 124, 38, 112), fill: _Tone.dark, line: _l),
+    _Layer(_circle(225, 182, 1.6), fill: _Tone.ink, fillOpacity: 0.4),
+    _Layer(_rect(0, 236, 390, 64), fill: _Tone.dark),
+    const _Layer('M0 236H390M0 250H390', line: _l),
+    const _Layer('M350 236V96M350 96q-14 0-14 14', line: _l),
+    _Layer(_roundRect(330, 110, 12, 14, 3), fill: _Tone.forest, line: _l),
+  ], light: const _Light(64, 22, 12)),
   HeaderDrawingScene.party: _Scene([
     const _Layer('${_rooftops}V300H0Z', fill: _Tone.mid),
     _Layer(
@@ -1268,6 +1460,16 @@ const String _rooftops =
     'H260V218H300V228H340V210H360V240H390';
 
 // Where each bulb's drop hangs from the two strings of lights.
+// Bulbs along the terrace's two strings (quadratic curves from the posts).
+final List<Offset> _terraceBulbs = [
+  for (final (y0, cy) in const [(70.0, 140.0), (104.0, 168.0)])
+    for (var i = 1; i < 10; i++)
+      Offset(_q(i / 10, 24, 195, 366), _q(i / 10, y0, cy, y0)),
+];
+
+double _q(double t, double a, double b, double c) =>
+    (1 - t) * (1 - t) * a + 2 * (1 - t) * t * b + t * t * c;
+
 const List<Offset> _bulbs = [
   Offset(58, 91),
   Offset(92, 103),

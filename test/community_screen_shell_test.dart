@@ -56,7 +56,8 @@ void main() {
       await tester.pumpAndSettle();
 
       expect(find.text('Hottest Places'), findsOneWidget);
-      expect(find.text('RESTAURANT'), findsOneWidget);
+      // No eyebrow over the card any more (DESIGN.md, 2026-12-01).
+      expect(find.text('RESTAURANT'), findsNothing);
       // "Maison Verte" now legitimately appears twice: once as the
       // Hottest Places hero, once more as the actual #1 row inside the
       // Community Ranking feature card directly below it (both are
@@ -64,7 +65,10 @@ void main() {
       // top-3 list must include the real #1, not artificially exclude
       // it).
       expect(find.text('Maison Verte'), findsNWidgets(2));
-      expect(find.text('Highest rated by the community'), findsOneWidget);
+      expect(
+        find.textContaining('Highest rated by the community'),
+        findsOneWidget,
+      );
       // Likewise legitimately doubled — the hero's own rating numeral and
       // the ranking card's own #1 row both display the same real 4.8.
       expect(find.text('4.8'), findsNWidgets(2));
@@ -135,6 +139,8 @@ void main() {
       // "Maison Verte" legitimately appears twice now (Hottest Places
       // hero + the Community Ranking card's own #1 row) — .first targets
       // the hero specifically, which sits earlier in the tree.
+      await tester.ensureVisible(find.text('Maison Verte').first);
+      await tester.pumpAndSettle();
       await tester.tap(find.text('Maison Verte').first);
       await tester.pumpAndSettle();
 

@@ -18,6 +18,7 @@ Map<HeaderDrawingScene, HeaderDrawing> _onePerScene() {
       HeaderDrawing.privateChef('c-$i'),
       HeaderDrawing.event('e-$i', EventType.other),
       HeaderDrawing.vineyard('v-$i'),
+      HeaderDrawing.hottest('x-$i'),
       HeaderDrawing.journey('j-$i', JourneyKind.train),
       HeaderDrawing.journey('j-$i', JourneyKind.ship),
       HeaderDrawing.journey(
@@ -270,10 +271,7 @@ void main() {
   test('a hero text band repaints, and every scene paints with it', () {
     final variant = const HeaderDrawing.restaurant('r1').resolve();
     expect(
-      HeaderDrawingPainter(
-        variant,
-        topInset: 115,
-      ).shouldRepaint(
+      HeaderDrawingPainter(variant, topInset: 115).shouldRepaint(
         HeaderDrawingPainter(variant, topInset: 115, bottomInset: 120),
       ),
       isTrue,

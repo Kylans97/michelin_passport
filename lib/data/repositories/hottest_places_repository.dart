@@ -11,9 +11,9 @@ class HottestPlace {
   final String? imageUrl;
   final PhotoFraming imageFraming;
 
-  /// The venue's logo from its own website (20261102180000), a starting
-  /// value shown only while [imageUrl] is null.
-  final String? logoUrl;
+  // `logo_url`, still returned by hottest_places() (20261102180000), is
+  // deliberately not read: venue logos are not used, we hold no rights to
+  // them (product owner, 2026-12-01).
 
   const HottestPlace({
     required this.restaurantId,
@@ -23,7 +23,6 @@ class HottestPlace {
     required this.michelinStars,
     this.imageUrl,
     this.imageFraming = PhotoFraming.center,
-    this.logoUrl,
   });
 
   factory HottestPlace.fromJson(Map<String, dynamic> json) => HottestPlace(
@@ -34,7 +33,6 @@ class HottestPlace {
     michelinStars: (json['michelin_stars'] as int?) ?? 0,
     imageUrl: json['card_photo_url'] as String?,
     imageFraming: PhotoFraming.fromJson(json, prefix: 'card_'),
-    logoUrl: json['logo_url'] as String?,
   );
 }
 

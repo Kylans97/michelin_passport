@@ -166,8 +166,7 @@ void main() {
       expect(find.text('Sommelier'), findsOneWidget);
       expect(find.text('Chasing dinners across Europe.'), findsOneWidget);
       expect(find.text('INTERESTS'), findsOneWidget);
-      expect(find.text('Wine'), findsOneWidget);
-      expect(find.text('Cocktails'), findsOneWidget);
+      expect(find.text('Wine  ·  Cocktails'), findsOneWidget);
       expect(find.text('FAVOURITES'), findsNothing);
 
       await tester.pumpWidget(

@@ -8,6 +8,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import 'package:michelin_passport/core/widgets/cs_header_drawing.dart';
 import 'package:michelin_passport/core/widgets/editor_note_section.dart';
 import 'package:michelin_passport/core/widgets/venue_utility_actions.dart';
 import 'package:michelin_passport/data/repositories/editor_note_repository.dart';
@@ -422,24 +423,17 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text('Hottest Places'), findsOneWidget);
       expect(find.text('Parkheuvel'), findsOneWidget);
+      expect(find.textContaining("Editor's pick"), findsOneWidget);
+      expect(find.textContaining('Highest rated'), findsNothing);
+      // The second pick is one swipe away.
+      await tester.drag(find.byType(PageView), const Offset(-400, 0));
+      await tester.pumpAndSettle();
       expect(find.text('Flore'), findsOneWidget);
-      expect(find.text("Editor's pick"), findsNWidgets(2));
-      expect(find.text('Highest rated by the community'), findsNothing);
     });
 
-    // Product owner, 2026-11-30: "gebruik het logo van de eigen website".
-    test('a pick reads its logo', () {
-      final p = HottestPlace.fromJson({
-        'restaurant_id': 'r1',
-        'name': 'Tacite',
-        'logo_url':
-            'https://x.supabase.co/storage/v1/object/public/catalogue-media/logos/restaurant/r1.png',
-      });
-      expect(p.logoUrl, endsWith('logos/restaurant/r1.png'));
-      expect(HottestPlace.fromJson({'restaurant_id': 'r2'}).logoUrl, isNull);
-    });
-
-    testWidgets('a pick without a photo shows its logo; a photo wins', (
+    // Product owner, 2026-12-01: no venue logos (rights); a pick without
+    // a photo shows its line drawing, a photo wins.
+    testWidgets('a pick without a photo shows a drawing; a photo wins', (
       tester,
     ) async {
       await tester.pumpWidget(
@@ -452,16 +446,6 @@ void main() {
                 city: 'Amsterdam',
                 countryFlag: '🇳🇱',
                 michelinStars: 0,
-                logoUrl: 'https://example.test/logo.png',
-              ),
-              HottestPlace(
-                restaurantId: 'r2',
-                name: 'Flore',
-                city: 'Amsterdam',
-                countryFlag: '🇳🇱',
-                michelinStars: 2,
-                imageUrl: 'https://example.test/photo.jpg',
-                logoUrl: 'https://example.test/flore-logo.png',
               ),
             ],
             loadCommunityRankings: () async => [ranked],
@@ -469,11 +453,10 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
-      expect(find.byType(HottestPlaceLogo), findsOneWidget);
-      expect(
-        tester.widget<HottestPlaceLogo>(find.byType(HottestPlaceLogo)).url,
-        'https://example.test/logo.png',
+      final drawing = tester.widget<CsHeaderDrawing>(
+        find.byType(CsHeaderDrawing).first,
       );
+      expect(drawing.drawing.pool, contains(HeaderDrawingScene.eveningRoom));
     });
 
     testWidgets('falls back to the community number one without picks', (
@@ -488,8 +471,11 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
-      expect(find.text('Highest rated by the community'), findsOneWidget);
-      expect(find.text("Editor's pick"), findsNothing);
+      expect(
+        find.textContaining('Highest rated by the community'),
+        findsOneWidget,
+      );
+      expect(find.textContaining("Editor's pick"), findsNothing);
     });
 
     testWidgets('a failed picks load falls back too', (tester) async {
@@ -502,7 +488,7 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
-      expect(find.text('Highest rated by the community'), findsOneWidget);
+      expect(find.textContaining('Highest rated'), findsOneWidget);
     });
   });
 

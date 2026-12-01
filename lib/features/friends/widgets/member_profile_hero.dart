@@ -439,13 +439,13 @@ class MemberProfileSections extends StatelessWidget {
                 ),
               if (about.bio case final bio?) ...[
                 if (about.occupation != null || about.originLine != null)
-                  const SizedBox(height: 4),
+                  const SizedBox(height: CsSpacing.md),
+                // Their own words, as a quote (DESIGN.md, 2026-12-01).
                 Text(
                   bio,
-                  style: CsTypography.body.copyWith(
-                    color: AppColors.textOnDark,
-                    height: 1.45,
-                  ),
+                  style: CsTypography.editorialLead(
+                    size: 18,
+                  ).copyWith(color: AppColors.textOnDark),
                 ),
               ],
             ],
@@ -471,14 +471,7 @@ class MemberProfileSections extends StatelessWidget {
       if (about.interests.isNotEmpty)
         MemberProfileSection(
           label: 'Interests',
-          child: Wrap(
-            spacing: 8,
-            runSpacing: 8,
-            children: [
-              for (final label in about.interestLabels)
-                _InterestChip(label: label),
-            ],
-          ),
+          child: _ShownList(about.interestLabels),
         ),
       if (about.cuisineFamilies.isNotEmpty)
         MemberProfileSection(
@@ -487,15 +480,9 @@ class MemberProfileSections extends StatelessWidget {
             future: (loadCuisineNames ?? _cuisineNames)(),
             builder: (context, snap) {
               final names = snap.data ?? const <String, String>{};
-              return Wrap(
-                spacing: 8,
-                runSpacing: 8,
-                children: [
-                  for (final slug in about.cuisineFamilies)
-                    if (names[slug] case final name?)
-                      _InterestChip(label: name),
-                ],
-              );
+              return _ShownList([
+                for (final slug in about.cuisineFamilies) ?names[slug],
+              ]);
             },
           ),
         ),
@@ -533,8 +520,17 @@ class MemberProfileSections extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        // Space first, a hairline second (DESIGN.md, 2026-12-01).
         for (var i = 0; i < sections.length; i++) ...[
-          if (i > 0) const SizedBox(height: CsSpacing.xl),
+          if (i > 0) ...[
+            const SizedBox(height: CsSpacing.xl),
+            const Divider(
+              height: 1,
+              thickness: 1,
+              color: AppColors.hairlineOnGreen,
+            ),
+            const SizedBox(height: CsSpacing.xl),
+          ],
           sections[i],
         ],
       ],
@@ -597,7 +593,9 @@ class MemberChannelLink extends StatelessWidget {
   );
 }
 
-/// A small terracotta label over a profile section.
+/// A small, quiet label over a profile section. Secondary ivory rather
+/// than terracotta (DESIGN.md, 2026-12-01): with one on every section,
+/// terracotta stopped being an accent.
 class MemberProfileSection extends StatelessWidget {
   final String label;
   final Widget child;
@@ -614,30 +612,25 @@ class MemberProfileSection extends StatelessWidget {
       Text(
         label.toUpperCase(),
         style: CsTypography.editorialLabel().copyWith(
-          color: AppColors.terracottaOnDark,
+          color: AppColors.secondaryOnDark,
         ),
       ),
-      const SizedBox(height: 8),
+      const SizedBox(height: CsSpacing.md),
       child,
     ],
   );
 }
 
-class _InterestChip extends StatelessWidget {
-  final String label;
-  const _InterestChip({required this.label});
+/// Interests or cuisines, only shown, so a line of text rather than a row
+/// of chips (DESIGN.md, 2026-12-01: chips are for choosing).
+class _ShownList extends StatelessWidget {
+  final List<String> labels;
+  const _ShownList(this.labels);
 
   @override
-  Widget build(BuildContext context) => Container(
-    padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 7),
-    decoration: BoxDecoration(
-      borderRadius: BorderRadius.circular(999),
-      border: Border.all(color: AppColors.hairlineOnGreen),
-    ),
-    child: Text(
-      label,
-      style: CsFonts.sans(color: AppColors.textOnDark, fontSize: 13),
-    ),
+  Widget build(BuildContext context) => Text(
+    labels.join('  ·  '),
+    style: CsTypography.body.copyWith(color: AppColors.textOnDark, height: 1.6),
   );
 }
 
