@@ -258,9 +258,9 @@ void main() {
           ),
         ),
       );
-      expect(find.text('FROM YOUR FRIENDS'), findsNothing);
-      expect(find.text("YOUR FRIENDS' FAVOURITES"), findsNothing);
-      expect(find.text('POPULAR WITH MEMBERS'), findsNothing);
+      expect(find.text('From your friends'), findsNothing);
+      expect(find.text("Your friends' favourites"), findsNothing);
+      expect(find.text('Popular with members'), findsNothing);
       expect(find.byType(ExploreSocialVenueCard), findsNothing);
     });
 
@@ -278,7 +278,7 @@ void main() {
           FromYourFriendsSection(items: [item], onTapVisit: (i) => tapped = i),
         ),
       );
-      expect(find.text('FROM YOUR FRIENDS'), findsOneWidget);
+      expect(find.text('From your friends'), findsOneWidget);
       expect(find.text('Boury'), findsOneWidget);
       expect(find.text('Anna · Nov 2026'), findsOneWidget);
       await tester.tap(find.text('Boury'));
@@ -297,7 +297,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text("YOUR FRIENDS' FAVOURITES"), findsOneWidget);
+      expect(find.text("Your friends' favourites"), findsOneWidget);
       expect(find.text('Loved by Anna & Bas'), findsOneWidget);
       expect(find.textContaining('9.5'), findsNothing);
       await tester.tap(find.text('Hotel h1'));
@@ -314,7 +314,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text('POPULAR WITH MEMBERS'), findsOneWidget);
+      expect(find.text('Popular with members'), findsOneWidget);
       expect(find.text('5 members have been'), findsOneWidget);
       await tester.tap(find.text('Hof van Cleve'));
       expect(tapped, same(r2));
@@ -332,7 +332,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text('FRIENDS WITH YOUR TASTE'), findsOneWidget);
+      expect(find.text('Friends with your taste'), findsOneWidget);
       expect(find.text('6 places in common'), findsOneWidget);
       await tester.tap(find.text('Bas'));
       expect(tapped, same(bas));
@@ -346,7 +346,7 @@ void main() {
           FriendsWithYourTasteSection(matches: const [], onTapFriend: (_) {}),
         ),
       );
-      expect(find.text('FRIENDS WITH YOUR TASTE'), findsNothing);
+      expect(find.text('Friends with your taste'), findsNothing);
     });
 
     for (final scale in [1.0, 1.6, 2.0]) {

@@ -42,9 +42,9 @@ class DiscoverySectionHeader extends StatelessWidget {
       Row(
         crossAxisAlignment: CrossAxisAlignment.center,
         children: [
-          // Scales down rather than truncating: at 320pt (iOS 15's
-          // narrowest iPhones) "WORTH THE JOURNEY" needs 295pt of the 280
-          // available, and a cut-off title reads worse than one 5% smaller.
+          // Sentence case since 2026-12-02 (DESIGN.md: no uppercase
+          // headings); still scales down rather than truncating on the
+          // narrowest phones, since a cut-off title reads worse.
           Expanded(
             child: FittedBox(
               fit: BoxFit.scaleDown,
@@ -148,7 +148,7 @@ class WhatsOnSection extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           DiscoverySectionHeader(
-            title: "WHAT'S ON",
+            title: "What's on",
             subtitle: 'Things worth making plans for.',
             trailing: _ViewAllLink(label: 'View all events', onTap: onViewAll),
           ),
@@ -205,7 +205,7 @@ class FreshFindsSection extends StatelessWidget {
               horizontal: CsSpacing.pageHorizontal,
             ),
             child: const DiscoverySectionHeader(
-              title: 'FRESH FINDS',
+              title: 'Fresh finds',
               subtitle: 'Found by you, added by us.',
             ),
           ),
@@ -233,26 +233,16 @@ class FreshFindsSection extends StatelessWidget {
   }
 }
 
-// Row heights for the card rails: what doesn't scale with text size plus
-// what does, so a card fits a 2-line title and every other line at any text
-// scale, with no empty band under the text at the normal one. They were a
-// fixed 340 and 176, sized for 1.6x, which left a third of every card blank.
-// The scaled parts grew by 4 with the 2026-11-19 type change (metadata went
-// from 14/20 to 14.5/21), caught overflowing at 1.6x and 2.0x.
+// Row height for every card rail: Explore's one image card
+// ([ExploreImageCard], 2026-12-02), whose text sits over the image, so
+// the card only needs to grow a little with the text size: the fixed part
+// is the image, the scaled part the room for a two-line name and two
+// quiet lines at large text sizes.
 double restaurantRailHeight(BuildContext context, {bool withReason = false}) =>
-    186 +
-    MediaQuery.textScalerOf(context).scale(90) +
-    (withReason ? _reasonLineHeight(context) : 0);
+    exploreRailHeight(context);
 
-double _hotelRailHeight(BuildContext context, {bool withReason = false}) =>
-    36 +
-    MediaQuery.textScalerOf(context).scale(80) +
-    (withReason ? _reasonLineHeight(context) : 0);
-
-// The personal reason line (see personal_ranking.dart): its gap plus one
-// metadata line, only on rails where at least one card has a reason.
-double _reasonLineHeight(BuildContext context) =>
-    CsSpacing.xs + MediaQuery.textScalerOf(context).scale(22);
+double exploreRailHeight(BuildContext context) =>
+    200 + MediaQuery.textScalerOf(context).scale(96);
 
 /// The restaurant discovery section — a horizontally-scrolling row of
 /// [ExploreDiscoveryRestaurantCard]s. [restaurants] is expected to already
@@ -290,7 +280,7 @@ class WorthTheJourneySection extends StatelessWidget {
               horizontal: CsSpacing.pageHorizontal,
             ),
             child: const DiscoverySectionHeader(
-              title: 'WORTH THE JOURNEY',
+              title: 'Worth the journey',
               subtitle: 'Tables carrying real distinction.',
             ),
           ),
@@ -365,7 +355,7 @@ class MantelierLatestSection extends StatelessWidget {
               horizontal: CsSpacing.pageHorizontal,
             ),
             child: const DiscoverySectionHeader(
-              title: "MANTELIER'S LATEST",
+              title: "Mantelier's latest",
               subtitle: 'New to our own Selection.',
             ),
           ),
@@ -399,11 +389,10 @@ class MantelierLatestSection extends StatelessWidget {
 }
 
 /// The last card in Mantelier's latest: an invitation to tell us about a
-/// restaurant, hotel or event we don't have yet. Built like the cards
-/// beside it (product owner, 2026-11-30: "kunnen we die missing a venue
-/// kaart iets mooier maken? Ook combinatie groen / ivoor?"): a green 4:3
-/// panel where their photo sits, with a fine ivory ring and a pin, and
-/// the ivory lower half in the same type as a restaurant's name.
+/// restaurant, hotel or event we don't have yet. The same size and shape
+/// as the image cards beside it (2026-12-02): the dark green of the
+/// drawings, a light green emblem ringed in ivory (product owner,
+/// 2026-11-30), and the text at the bottom where a venue's name sits.
 class MissingVenueCard extends StatelessWidget {
   final VoidCallback onTap;
   const MissingVenueCard({super.key, required this.onTap});
@@ -413,98 +402,83 @@ class MissingVenueCard extends StatelessWidget {
     button: true,
     label: 'Missing a venue? Let us know',
     excludeSemantics: true,
-    child: Material(
-      color: Colors.transparent,
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(CsRadius.card),
-        child: Container(
-          width: ExploreDiscoveryRestaurantCard.width,
-          decoration: BoxDecoration(
-            color: AppColors.ivory,
-            borderRadius: BorderRadius.circular(CsRadius.card),
-            border: Border.all(color: AppColors.subtleBorderLight, width: 0.5),
-          ),
-          clipBehavior: Clip.antiAlias,
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              AspectRatio(
-                aspectRatio: 4 / 3,
-                // The dark green of the drawings on the cards beside it,
-                // with a light green emblem ringed in ivory (product
-                // owner, 2026-11-30: "dat groene vlak te licht … de
-                // donkere kleur groen … dat embleem in het midden licht
-                // groen met ivoor").
-                child: ColoredBox(
-                  color: AppColors.deepGreen,
-                  child: Center(
-                    child: Container(
-                      width: 72,
-                      height: 72,
-                      decoration: BoxDecoration(
-                        shape: BoxShape.circle,
-                        color: AppColors.brandGreenLight,
-                        border: Border.all(
-                          color: AppColors.ivory.withValues(alpha: 0.7),
-                          width: 1,
-                        ),
-                      ),
-                      child: const Icon(
-                        Icons.add_location_alt_outlined,
-                        size: 28,
-                        color: AppColors.ivory,
-                      ),
+    child: GestureDetector(
+      onTap: onTap,
+      child: Container(
+        width: ExploreImageCard.width,
+        decoration: BoxDecoration(
+          color: AppColors.deepGreen,
+          borderRadius: BorderRadius.circular(CsRadius.medium),
+          border: Border.all(color: AppColors.subtleBorderDark),
+        ),
+        padding: const EdgeInsets.all(CsSpacing.base),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Expanded(
+              child: Center(
+                child: Container(
+                  width: 72,
+                  height: 72,
+                  decoration: BoxDecoration(
+                    shape: BoxShape.circle,
+                    color: AppColors.brandGreenLight,
+                    border: Border.all(
+                      color: AppColors.ivory.withValues(alpha: 0.7),
                     ),
+                  ),
+                  child: const Icon(
+                    Icons.add_location_alt_outlined,
+                    size: 28,
+                    color: AppColors.ivory,
                   ),
                 ),
               ),
-              Padding(
-                padding: const EdgeInsets.all(CsSpacing.md),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text('Missing a venue?', style: CsTypography.bodyMedium),
-                    const SizedBox(height: 2),
-                    Text(
-                      'A restaurant, hotel or event we should know.',
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                      style: CsTypography.metadata,
-                    ),
-                    const SizedBox(height: CsSpacing.xs),
-                    Row(
-                      children: [
-                        Text(
-                          'Let us know',
-                          style: CsTypography.metadata.copyWith(
-                            color: AppColors.forestGreen,
-                            fontWeight: FontWeight.w600,
-                          ),
-                        ),
-                        const SizedBox(width: 4),
-                        const Icon(
-                          Icons.arrow_forward_rounded,
-                          size: 14,
-                          color: AppColors.forestGreen,
-                        ),
-                      ],
-                    ),
-                  ],
-                ),
+            ),
+            Text(
+              'Missing a venue?',
+              style: CsTypography.placeTitle.copyWith(
+                color: AppColors.textOnDark,
+                height: 1.2,
               ),
-            ],
-          ),
+            ),
+            const SizedBox(height: CsSpacing.xs),
+            Text(
+              'A restaurant, hotel or event we should know.',
+              maxLines: 2,
+              overflow: TextOverflow.ellipsis,
+              style: CsTypography.metadata.copyWith(
+                color: AppColors.secondaryOnDark,
+              ),
+            ),
+            const SizedBox(height: CsSpacing.xs),
+            Row(
+              children: [
+                Text(
+                  'Let us know',
+                  style: CsTypography.metadata.copyWith(
+                    color: AppColors.terracottaOnDark,
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
+                const SizedBox(width: 4),
+                const Icon(
+                  Icons.arrow_forward_rounded,
+                  size: 14,
+                  color: AppColors.terracottaOnDark,
+                ),
+              ],
+            ),
+          ],
         ),
       ),
     ),
   );
 }
 
-/// The hotel discovery section — mirrors [WorthTheJourneySection] exactly,
-/// with [ExploreDiscoveryHotelCard]'s image-left layout giving it a
-/// distinct rhythm from the restaurant row above rather than repeating the
-/// same card shape.
+/// The hotel discovery section: mirrors [WorthTheJourneySection], in the
+/// same image card as every other rail (2026-12-02; it had its own
+/// image-left shape before).
 class StayALittleLongerSection extends StatelessWidget {
   final List<Hotel> hotels;
   final ValueChanged<Hotel> onTapHotel;
@@ -533,17 +507,14 @@ class StayALittleLongerSection extends StatelessWidget {
               horizontal: CsSpacing.pageHorizontal,
             ),
             child: const DiscoverySectionHeader(
-              title: 'STAY A LITTLE LONGER',
+              title: 'Stay a little longer',
               subtitle: 'Hotels worth extending your trip for.',
             ),
           ),
           const SizedBox(height: CsSpacing.base),
           // Same reasoning as WorthTheJourneySection's row height.
           SizedBox(
-            height: _hotelRailHeight(
-              context,
-              withReason: hotels.any((h) => reasons.containsKey(h.id)),
-            ),
+            height: exploreRailHeight(context),
             child: ListView.separated(
               scrollDirection: Axis.horizontal,
               padding: const EdgeInsets.symmetric(

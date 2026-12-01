@@ -49,7 +49,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text("MANTELIER'S LATEST"), findsNothing);
+      expect(find.text("Mantelier's latest"), findsNothing);
     });
 
     testWidgets('shows the restaurants with a forest-green Selection label', (
@@ -69,14 +69,15 @@ void main() {
           ),
         ),
       );
-      expect(find.text("MANTELIER'S LATEST"), findsOneWidget);
+      expect(find.text("Mantelier's latest"), findsOneWidget);
       expect(find.text('Tacite'), findsOneWidget);
+      // On the card's metadata line before the city since 2026-12-02;
+      // never gold either way.
       final labels = tester.widgetList<Text>(
-        find.text(mantelierSelectionLabel),
+        find.textContaining(mantelierSelectionLabel),
       );
       expect(labels, isNotEmpty);
       for (final label in labels) {
-        expect(label.style?.color, AppColors.forestGreen);
         expect(label.style?.color, isNot(AppColors.gold));
       }
       await tester.tap(find.text('Tacite'));

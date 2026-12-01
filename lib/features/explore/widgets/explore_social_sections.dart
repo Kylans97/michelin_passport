@@ -80,7 +80,7 @@ class FromYourFriendsSection extends StatelessWidget {
   Widget build(BuildContext context) {
     if (items.isEmpty) return const SizedBox.shrink();
     return _SocialRail(
-      title: 'FROM YOUR FRIENDS',
+      title: 'From your friends',
       subtitle: 'Where your friends have been lately.',
       cards: [
         for (final item in items)
@@ -111,7 +111,7 @@ class FriendsFavouritesSection extends StatelessWidget {
   Widget build(BuildContext context) {
     if (favourites.isEmpty) return const SizedBox.shrink();
     return _SocialRail(
-      title: "YOUR FRIENDS' FAVOURITES",
+      title: "Your friends' favourites",
       subtitle: 'Places they loved that you have yet to try.',
       cards: [
         for (final favourite in favourites)
@@ -143,7 +143,7 @@ class PopularWithMembersSection extends StatelessWidget {
   Widget build(BuildContext context) {
     if (venues.isEmpty) return const SizedBox.shrink();
     return _SocialRail(
-      title: 'POPULAR WITH MEMBERS',
+      title: 'Popular with members',
       subtitle: 'Where members have been this past year.',
       cards: [
         for (final popular in venues)
@@ -184,7 +184,7 @@ class FriendsWithYourTasteSection extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           const DiscoverySectionHeader(
-            title: 'FRIENDS WITH YOUR TASTE',
+            title: 'Friends with your taste',
             subtitle: 'Friends who have been where you have.',
           ),
           const SizedBox(height: CsSpacing.base),
@@ -243,7 +243,7 @@ class MostSavedSection extends StatelessWidget {
   Widget build(BuildContext context) {
     if (venues.isEmpty) return const SizedBox.shrink();
     return _SocialRail(
-      title: 'MOST SAVED BY MEMBERS',
+      title: 'Most saved by members',
       subtitle: 'The places members are keeping for later.',
       withDetail: venues.any((v) => v.why != null),
       cards: [

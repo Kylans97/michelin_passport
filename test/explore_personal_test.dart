@@ -74,7 +74,7 @@ void main() {
       expect(labels, [
         'For your trip to Lisbon in March',
         'For your trip to Portugal in March',
-        'Like Boury, which you loved',
+        'You loved Boury',
         'Japanese, as you often choose',
         'Modern & creative, from your interests',
         'Japanese, one of your cuisines',
@@ -199,7 +199,7 @@ void main() {
                 ),
                 MantelierLatestSection(
                   restaurants: [_restaurant('r2')],
-                  reasons: const {'r2': 'Like Boury, which you loved'},
+                  reasons: const {'r2': 'You loved Boury'},
                   onTapRestaurant: (_) {},
                 ),
                 StayALittleLongerSection(

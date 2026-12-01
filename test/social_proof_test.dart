@@ -307,7 +307,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text('MOST SAVED BY MEMBERS'), findsOneWidget);
+      expect(find.text('Most saved by members'), findsOneWidget);
       expect(find.text('8 members saved it'), findsOneWidget);
       expect(find.text('A kitchen by the sea.'), findsOneWidget);
       expect(find.text('5 members saved it'), findsOneWidget);
@@ -317,7 +317,7 @@ void main() {
       await tester.pumpWidget(
         _wrap(MostSavedSection(venues: const [], onTapVenue: (_) {})),
       );
-      expect(find.text('MOST SAVED BY MEMBERS'), findsNothing);
+      expect(find.text('Most saved by members'), findsNothing);
     });
 
     for (final scale in [1.0, 1.6, 2.0]) {

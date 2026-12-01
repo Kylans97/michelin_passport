@@ -86,7 +86,9 @@ void main() {
     final height = tester
         .getSize(find.byType(ExploreDiscoveryRestaurantCard))
         .height;
-    expect(height, lessThan(280));
+    // Since 2026-12-02 the text sits over the image, so there is no
+    // panel under it to leave empty: the card is the row's height.
+    expect(height, lessThan(300));
   });
 
   testWidgets('a venue hero keeps the status bar light over its photo', (

@@ -237,7 +237,7 @@ void main() {
           width: 320,
         ),
       );
-      final titleY = tester.getTopLeft(find.text("WHAT'S ON")).dy;
+      final titleY = tester.getTopLeft(find.text("What's on")).dy;
       final subtitleY = tester
           .getTopLeft(find.text('Things worth making plans for.'))
           .dy;
@@ -279,7 +279,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text('WORTH THE JOURNEY'), findsNothing);
+      expect(find.text('Worth the journey'), findsNothing);
     });
 
     testWidgets('long restaurant name/city/country at 320px — no overflow', (
@@ -356,7 +356,7 @@ void main() {
       await tester.pumpWidget(
         _wrap(StayALittleLongerSection(hotels: const [], onTapHotel: (_) {})),
       );
-      expect(find.text('STAY A LITTLE LONGER'), findsNothing);
+      expect(find.text('Stay a little longer'), findsNothing);
     });
 
     testWidgets('long hotel name/city/country at 320px — no overflow', (
@@ -425,20 +425,21 @@ void main() {
             onTapHotel: (h) => tappedHotel = h.name,
             onTapEvent: (e) => tappedEvent = e.name,
           ),
-          // Wide enough that all three 200px cards + separators are laid
+          // Wide enough that all three 220px cards + separators are laid
           // out (and tappable) without needing to scroll the horizontal
-          // row first — 390 (this file's default _wrap width) isn't.
-          width: 700,
+          // row first; 390 (this file's default _wrap width) isn't.
+          width: 760,
         ),
       );
-      expect(find.text('FRESH FINDS'), findsOneWidget);
+      expect(find.text('Fresh finds'), findsOneWidget);
       expect(find.text('Found by you, added by us.'), findsOneWidget);
       expect(find.text('Flore'), findsOneWidget);
       expect(find.text('Hotel Ivy'), findsOneWidget);
       expect(find.text('Winemaker Dinner'), findsOneWidget);
-      expect(find.text('RESTAURANT'), findsOneWidget);
-      expect(find.text('HOTEL'), findsOneWidget);
-      expect(find.text('EVENT'), findsOneWidget);
+      // The kind leads the metadata line (2026-12-02), no eyebrow.
+      expect(find.textContaining('Restaurant  ·'), findsOneWidget);
+      expect(find.textContaining('Hotel  ·'), findsOneWidget);
+      expect(find.textContaining('Event  ·'), findsOneWidget);
 
       await tester.tap(find.text('Flore'));
       expect(tappedRestaurant, 'Flore');
@@ -466,7 +467,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text('FRESH FINDS'), findsNothing);
+      expect(find.text('Fresh finds'), findsNothing);
       expect(find.text('Found by you, added by us.'), findsNothing);
       expect(tester.takeException(), isNull);
     });
