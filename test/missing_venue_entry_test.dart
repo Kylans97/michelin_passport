@@ -3,7 +3,10 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:michelin_passport/features/explore/explore_feed.dart';
 import 'package:michelin_passport/features/explore/widgets/explore_discovery_sections.dart';
+import 'package:michelin_passport/features/explore/widgets/explore_feed_sections.dart';
+import 'package:michelin_passport/models/passport_venue.dart';
 import 'package:michelin_passport/models/restaurant.dart';
 
 Restaurant _r(String id, String name) =>
@@ -11,9 +14,18 @@ Restaurant _r(String id, String name) =>
 
 Widget _host({VoidCallback? onMissingVenue}) => MaterialApp(
   home: Scaffold(
-    body: MantelierLatestSection(
-      restaurants: [_r('r1', 'Tacite')],
-      onTapRestaurant: (_) {},
+    // New at Mantelier since 2026-12-02 (was Mantelier's latest).
+    body: ExploreCardRow(
+      title: 'New at Mantelier',
+      subtitle: 'Just added.',
+      compact: true,
+      items: [
+        ExploreFeedItem.venue(
+          RestaurantVenue(_r('r1', 'Tacite')),
+          source: ExploreFeedSource.selection,
+        ),
+      ],
+      onTap: (_) {},
       onMissingVenue: onMissingVenue,
     ),
   ),
@@ -40,23 +52,6 @@ void main() {
 
   testWidgets('no card without a callback', (tester) async {
     await tester.pumpWidget(_host());
-    expect(find.byType(MissingVenueCard), findsNothing);
-  });
-
-  testWidgets('no row, and so no card, without Selection restaurants', (
-    tester,
-  ) async {
-    await tester.pumpWidget(
-      MaterialApp(
-        home: Scaffold(
-          body: MantelierLatestSection(
-            restaurants: const [],
-            onTapRestaurant: (_) {},
-            onMissingVenue: () {},
-          ),
-        ),
-      ),
-    );
     expect(find.byType(MissingVenueCard), findsNothing);
   });
 }

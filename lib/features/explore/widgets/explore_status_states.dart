@@ -49,7 +49,10 @@ class ExploreErrorState extends StatelessWidget {
         const SizedBox(height: 12),
         TextButton(
           onPressed: onRetry,
-          child: Text('Retry', style: CsFonts.sans(color: AppColors.terracotta)),
+          child: Text(
+            'Retry',
+            style: CsFonts.sans(color: AppColors.terracotta),
+          ),
         ),
       ],
     ),

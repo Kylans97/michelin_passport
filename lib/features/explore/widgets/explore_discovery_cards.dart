@@ -6,9 +6,7 @@ import '../../../core/widgets/cs_header_drawing.dart';
 import '../../../core/widgets/key_row.dart';
 import '../../../core/widgets/star_row.dart';
 import '../../../models/event.dart';
-import '../../../models/hotel.dart';
 import '../../../models/passport_venue.dart';
-import '../../../models/restaurant.dart';
 import '../../events/event_date_format.dart';
 import '../discovery_selectors.dart'
     show FreshFindItem, FreshFindRestaurant, FreshFindHotel, FreshFindEvent;
@@ -238,10 +236,18 @@ class ExploreImageCard extends StatelessWidget {
   final String? reason;
   final VoidCallback onTap;
 
+  /// The card's own width; [width] by default, narrower on New at
+  /// Mantelier's smaller cards.
+  final double cardWidth;
+
   static const double width = 220;
+
+  /// New at Mantelier's smaller cards (2026-12-02).
+  static const double compactWidth = 176;
 
   const ExploreImageCard({
     super.key,
+    this.cardWidth = width,
     required this.imageUrl,
     required this.drawing,
     required this.name,
@@ -268,7 +274,7 @@ class ExploreImageCard extends StatelessWidget {
       child: GestureDetector(
         onTap: onTap,
         child: SizedBox(
-          width: width,
+          width: cardWidth,
           child: ClipRRect(
             borderRadius: radius,
             child: Stack(
@@ -359,109 +365,6 @@ class ExploreImageCard extends StatelessWidget {
   }
 }
 
-/// A restaurant on Explore's rails (Worth the journey, Mantelier's
-/// latest): stars, else its World's 50 Best rank, else "Mantelier
-/// Selection" when [inSelection], on the metadata line. Never gold for
-/// the Selection: editorial judgement, not an award.
-class ExploreDiscoveryRestaurantCard extends StatelessWidget {
-  final Restaurant restaurant;
-  final VoidCallback onTap;
-  final bool inSelection;
-
-  /// Why this card is here for this member ("For your trip to Lisbon in
-  /// March"). Null shows nothing.
-  final String? reason;
-
-  static const double width = ExploreImageCard.width;
-
-  const ExploreDiscoveryRestaurantCard({
-    super.key,
-    required this.restaurant,
-    required this.onTap,
-    this.inSelection = false,
-    this.reason,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    trackImpression(
-      AnalyticsEntityType.restaurant,
-      restaurant.id,
-      ImpressionSurface.explore,
-    );
-    return ExploreImageCard(
-      imageUrl: restaurant.cardImageUrl,
-      framing: restaurant.cardFraming,
-      drawing: HeaderDrawing.restaurant(restaurant.id),
-      name: restaurant.name,
-      location: _locationOf(
-        flagEmoji: restaurant.flagEmoji,
-        cityName: restaurant.cityName,
-      ),
-      award: restaurant.hasMichelinStar
-          ? StarRow(count: restaurant.michelinStars!, size: 12)
-          : null,
-      // On its own line, so the city never gives way to it.
-      note: restaurant.hasMichelinStar
-          ? null
-          : restaurant.isWorlds50Best
-          ? "World's 50 Best #${restaurant.worlds50BestRank}"
-          : inSelection
-          ? mantelierSelectionLabel
-          : null,
-      reason: reason,
-      onTap: onTap,
-    );
-  }
-}
-
-/// A hotel on Stay a little longer: the same card as a restaurant, with
-/// Keys, else its World's 50 Best rank.
-class ExploreDiscoveryHotelCard extends StatelessWidget {
-  final Hotel hotel;
-  final VoidCallback onTap;
-
-  /// Why this card is here for this member; see
-  /// [ExploreDiscoveryRestaurantCard.reason].
-  final String? reason;
-
-  static const double width = ExploreImageCard.width;
-
-  const ExploreDiscoveryHotelCard({
-    super.key,
-    required this.hotel,
-    required this.onTap,
-    this.reason,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    trackImpression(
-      AnalyticsEntityType.hotel,
-      hotel.id,
-      ImpressionSurface.explore,
-    );
-    return ExploreImageCard(
-      imageUrl: hotel.cardImageUrl,
-      framing: hotel.cardFraming,
-      drawing: HeaderDrawing.hotel(hotel.id),
-      name: hotel.name,
-      location: _locationOf(
-        flagEmoji: hotel.flagEmoji,
-        cityName: hotel.cityName,
-      ),
-      award: hotel.hasMichelinKeys
-          ? KeyRow(count: hotel.michelinKeys!, size: 12)
-          : null,
-      note: !hotel.hasMichelinKeys && hotel.isWorlds50Best
-          ? "World's 50 Best #${hotel.worlds50BestRank}"
-          : null,
-      reason: reason,
-      onTap: onTap,
-    );
-  }
-}
-
 /// A Fresh Finds card: one restaurant, hotel or event from a
 /// missing-listing report (see [FreshFindItem]), in the same card as the
 /// rest of Explore, with its kind ("Restaurant", "Hotel", "Event") before
@@ -472,10 +375,14 @@ class ExploreFreshFindCard extends StatelessWidget {
 
   static const double width = ExploreImageCard.width;
 
+  /// See [ExploreImageCard.cardWidth].
+  final double cardWidth;
+
   const ExploreFreshFindCard({
     super.key,
     required this.item,
     required this.onTap,
+    this.cardWidth = ExploreImageCard.width,
   });
 
   String get _kind => switch (item) {
@@ -522,6 +429,7 @@ class ExploreFreshFindCard extends StatelessWidget {
       name: item.name,
       label: _kind,
       location: _locationOf(flagEmoji: item.flagEmoji, cityName: item.cityName),
+      cardWidth: cardWidth,
       onTap: onTap,
     );
   }
@@ -537,7 +445,7 @@ class ExploreFreshFindCard extends StatelessWidget {
 /// Without one, the venue's card photo, else its line drawing.
 class ExploreSocialVenueCard extends StatelessWidget {
   final PassportVenue venue;
-  final String note;
+  final String? note;
   final String? photoUrl;
   final VoidCallback onTap;
 
@@ -546,13 +454,17 @@ class ExploreSocialVenueCard extends StatelessWidget {
 
   static const double width = ExploreImageCard.width;
 
+  /// See [ExploreImageCard.cardWidth].
+  final double cardWidth;
+
   const ExploreSocialVenueCard({
     super.key,
     required this.venue,
-    required this.note,
     required this.onTap,
+    this.note,
     this.photoUrl,
     this.detail,
+    this.cardWidth = ExploreImageCard.width,
   });
 
   @override
@@ -600,6 +512,7 @@ class ExploreSocialVenueCard extends StatelessWidget {
       location: location,
       note: note,
       reason: detail,
+      cardWidth: cardWidth,
       onTap: onTap,
     );
   }

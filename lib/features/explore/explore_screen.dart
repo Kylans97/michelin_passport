@@ -55,7 +55,8 @@ import 'models/explore_search_type.dart';
 import 'personal_ranking.dart';
 import 'widgets/explore_discovery_sections.dart';
 import 'widgets/explore_search_results_view.dart';
-import 'widgets/explore_social_sections.dart';
+import 'explore_feed.dart';
+import 'widgets/explore_feed_sections.dart';
 
 /// Explore — Mantelier's discovery front door. Two mutually exclusive
 /// modes, switched purely by whether the search query is empty (see
@@ -222,7 +223,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
 
   late final Future<PersonalRail<Restaurant>> _latestFuture = () async {
     final latest = [
-      for (final entry in (await _selectionFuture).take(mantelierLatestCount))
+      for (final entry in (await _selectionFuture).take(exploreRowMaximum))
         entry.restaurant,
     ];
     return _forYouRepo
@@ -231,6 +232,72 @@ class _ExploreScreenState extends State<ExploreScreen> {
           (Object _) => PersonalRail(latest, const <String, String>{}),
         );
   }();
+
+  late final Future<ExploreFeed> _feedFuture = () async {
+    final (restaurants, hotels, friends, popular, saved, latest) = await (
+      _worthTheJourneyFuture.catchError(
+        (Object _) => PersonalRail.empty<Restaurant>(),
+      ),
+      _stayFuture.catchError((Object _) => PersonalRail.empty<Hotel>()),
+      _friendsFeedFuture,
+      _popularFuture,
+      _mostSavedFuture,
+      _latestFuture.catchError((Object _) => PersonalRail.empty<Restaurant>()),
+    ).wait;
+    final fresh =
+        await Future.wait<Object>([
+          _freshRestaurantsFuture,
+          _freshHotelsFuture,
+          _discoveryEventsFuture,
+        ]).then<List<FreshFindItem>>(
+          (r) => selectFreshFinds(
+            restaurants: r[0] as List<Restaurant>,
+            hotels: r[1] as List<Hotel>,
+            events: r[2] as List<Event>,
+          ),
+          onError: (Object _) => const <FreshFindItem>[],
+        );
+    return composeExploreFeed(
+      restaurants: restaurants,
+      hotels: hotels,
+      friends: friends,
+      popular: popular,
+      saved: saved,
+      latest: latest,
+      freshFinds: fresh,
+    );
+  }();
+
+  /// Opens a card from the five-row feed, recorded as it was before the
+  /// rows were merged.
+  void _openFeedItem(ExploreFeedItem item) {
+    switch (item.source) {
+      case ExploreFeedSource.friendVisit:
+        trackFeatureUsed(AnalyticsEvent.exploreFriendsVisitOpened);
+        _openFriendVisit(item.visit!);
+        return;
+      case ExploreFeedSource.friendFavourite:
+        trackFeatureUsed(AnalyticsEvent.exploreFriendsFavouriteOpened);
+      case ExploreFeedSource.members:
+        trackFeatureUsed(AnalyticsEvent.explorePopularOpened);
+      case ExploreFeedSource.forYou ||
+          ExploreFeedSource.selection ||
+          ExploreFeedSource.freshFind:
+        break;
+    }
+    switch ((item.venue, item.fresh)) {
+      case (final PassportVenue venue, _):
+        _openVenue(venue);
+      case (_, FreshFindRestaurant(:final restaurant)):
+        _openRestaurant(restaurant);
+      case (_, FreshFindHotel(:final hotel)):
+        _openHotel(hotel);
+      case (_, FreshFindEvent(:final event)):
+        _openEvent(event);
+      default:
+        break;
+    }
+  }
 
   // Search mode's country picker options — doesn't depend on the query or
   // any other filter, only on which countries exist in each catalogue.
@@ -809,131 +876,69 @@ class _ExploreScreenState extends State<ExploreScreen> {
         ),
       ),
     ),
-    // What friends have been up to, right under What's On: the human
-    // factor testers missed (2026-11-29).
+    // The rest of the feed in four rows (product owner, 2026-12-02:
+    // "Yes, cut to five" with What's on): see explore_feed.dart. One
+    // FutureBuilder, so the rows appear together and a venue is shown in
+    // one row only.
     SliverToBoxAdapter(
-      child: FutureBuilder<ExploreFriendsFeed>(
-        future: _friendsFeedFuture,
-        builder: (context, snap) => FromYourFriendsSection(
-          items: snap.data?.recent ?? const [],
-          onTapVisit: (x) {
-            trackFeatureUsed(AnalyticsEvent.exploreFriendsVisitOpened);
-            _openFriendVisit(x);
-          },
-        ),
-      ),
-    ),
-    // Directly below What's On (product owner, 2026-10-28): the newest
-    // restaurants in our own Selection.
-    SliverToBoxAdapter(
-      child: FutureBuilder<PersonalRail<Restaurant>>(
-        future: _latestFuture,
-        builder: (context, snap) => MantelierLatestSection(
-          restaurants: snap.data?.venues ?? const [],
-          reasons: snap.data?.reasons ?? const {},
-          onTapRestaurant: _openRestaurant,
-          // Product owner, 2026-11-30: "Missing a venue, let us know"
-          // after the last card.
-          onMissingVenue: () =>
-              showReportMissingListingSheet(context, initialQuery: ''),
-        ),
-      ),
-    ),
-    // Above Worth the Journey/Stay a Little Longer, deliberately — see
-    // FreshFindsSection's own doc comment. Waits on its restaurant/hotel
-    // candidates and the discovery events via Future.wait so it never
-    // flashes empty then pops in once each future resolves at a different
-    // time.
-    SliverToBoxAdapter(
-      child: FutureBuilder<List<Object>>(
-        future: Future.wait([
-          _freshRestaurantsFuture,
-          _freshHotelsFuture,
-          _discoveryEventsFuture,
-        ]),
+      child: FutureBuilder<ExploreFeed>(
+        future: _feedFuture,
         builder: (context, snap) {
-          final results = snap.data;
-          return FreshFindsSection(
-            items: results == null
-                ? const []
-                : selectFreshFinds(
-                    restaurants: results[0] as List<Restaurant>,
-                    hotels: results[1] as List<Hotel>,
-                    events: results[2] as List<Event>,
+          if (snap.connectionState != ConnectionState.done) {
+            // One quiet mark while the rows load together, so the page
+            // doesn't seem to end under What's on.
+            return const Padding(
+              padding: EdgeInsets.symmetric(vertical: CsSpacing.hero),
+              child: Center(
+                child: SizedBox(
+                  width: 20,
+                  height: 20,
+                  child: CircularProgressIndicator(
+                    color: AppColors.secondaryOnDark,
+                    strokeWidth: 1.5,
                   ),
-            onTapRestaurant: _openRestaurant,
-            onTapHotel: _openHotel,
-            onTapEvent: _openEvent,
+                ),
+              ),
+            );
+          }
+          final feed = snap.data ?? ExploreFeed.empty;
+          return Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              ExploreCardRow(
+                title: 'For you',
+                subtitle: 'Restaurants and hotels worth the journey.',
+                items: feed.forYou,
+                onTap: _openFeedItem,
+              ),
+              ExploreCardRow(
+                title: 'From your friends',
+                subtitle: 'Where they have been and what they loved.',
+                items: feed.friends,
+                onTap: _openFeedItem,
+                footer: TasteMatchesLine(
+                  matches: feed.tasteMatches,
+                  onTapFriend: (x) {
+                    trackFeatureUsed(AnalyticsEvent.exploreTasteFriendOpened);
+                    _openFriendProfile(x);
+                  },
+                ),
+              ),
+              ExploreMembersList(items: feed.members, onTap: _openFeedItem),
+              ExploreCardRow(
+                title: 'New at Mantelier',
+                subtitle: 'Just added to our Selection and the app.',
+                items: feed.fresh,
+                compact: true,
+                onTap: _openFeedItem,
+                // Product owner, 2026-11-30: "Missing a venue, let us
+                // know" after the last card.
+                onMissingVenue: () =>
+                    showReportMissingListingSheet(context, initialQuery: ''),
+              ),
+            ],
           );
         },
-      ),
-    ),
-    SliverToBoxAdapter(
-      child: FutureBuilder<ExploreFriendsFeed>(
-        future: _friendsFeedFuture,
-        builder: (context, snap) => FriendsFavouritesSection(
-          favourites: snap.data?.favourites ?? const [],
-          onTapVenue: (x) {
-            trackFeatureUsed(AnalyticsEvent.exploreFriendsFavouriteOpened);
-            _openVenue(x);
-          },
-        ),
-      ),
-    ),
-    SliverToBoxAdapter(
-      child: FutureBuilder<ExploreFriendsFeed>(
-        future: _friendsFeedFuture,
-        builder: (context, snap) => FriendsWithYourTasteSection(
-          matches: snap.data?.tasteMatches ?? const [],
-          onTapFriend: (x) {
-            trackFeatureUsed(AnalyticsEvent.exploreTasteFriendOpened);
-            _openFriendProfile(x);
-          },
-        ),
-      ),
-    ),
-    SliverToBoxAdapter(
-      child: FutureBuilder<List<PopularVenue>>(
-        future: _popularFuture,
-        builder: (context, snap) => PopularWithMembersSection(
-          venues: snap.data ?? const [],
-          onTapVenue: (x) {
-            trackFeatureUsed(AnalyticsEvent.explorePopularOpened);
-            _openVenue(x);
-          },
-        ),
-      ),
-    ),
-    SliverToBoxAdapter(
-      child: FutureBuilder<List<PopularVenue>>(
-        future: _mostSavedFuture,
-        builder: (context, snap) => MostSavedSection(
-          venues: snap.data ?? const [],
-          onTapVenue: (x) {
-            trackFeatureUsed(AnalyticsEvent.exploreMostSavedOpened);
-            _openVenue(x);
-          },
-        ),
-      ),
-    ),
-    SliverToBoxAdapter(
-      child: FutureBuilder<PersonalRail<Restaurant>>(
-        future: _worthTheJourneyFuture,
-        builder: (context, snap) => WorthTheJourneySection(
-          restaurants: snap.data?.venues ?? const [],
-          reasons: snap.data?.reasons ?? const {},
-          onTapRestaurant: _openRestaurant,
-        ),
-      ),
-    ),
-    SliverToBoxAdapter(
-      child: FutureBuilder<PersonalRail<Hotel>>(
-        future: _stayFuture,
-        builder: (context, snap) => StayALittleLongerSection(
-          hotels: snap.data?.venues ?? const [],
-          reasons: snap.data?.reasons ?? const {},
-          onTapHotel: _openHotel,
-        ),
       ),
     ),
     SliverToBoxAdapter(child: SizedBox(height: floatingNavClearance(context))),

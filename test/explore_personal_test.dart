@@ -3,39 +3,8 @@
 // ranking itself is server side (20261101950000) and tested on a local
 // replay; this covers the copy, the merge into the rails and the cards.
 
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:michelin_passport/features/explore/personal_ranking.dart';
-import 'package:michelin_passport/features/explore/widgets/explore_discovery_sections.dart';
-import 'package:michelin_passport/models/hotel.dart';
-import 'package:michelin_passport/models/restaurant.dart';
-
-Restaurant _restaurant(String id) => Restaurant(
-  id: id,
-  restaurantCode: id,
-  name: 'Restaurant $id',
-  michelinStars: 2,
-  inclusionReason: 'michelin_star',
-  cityName: 'Lisbon',
-  countryCode: 'PT',
-  countryName: 'Portugal',
-  flagEmoji: '🇵🇹',
-  address: '1 Rua de Teste',
-);
-
-Hotel _hotel(String id) => Hotel(
-  id: id,
-  hotelCode: id,
-  name: 'Hotel $id',
-  michelinKeys: 2,
-  cityName: 'Lisbon',
-  countryCode: 'PT',
-  countryName: 'Portugal',
-  flagEmoji: '🇵🇹',
-  address: '1 Rua de Teste',
-  hasMichelinRestaurant: false,
-  restaurantCount: 0,
-);
 
 PersonalPick _pick(String reason, {String? ref, DateTime? date}) =>
     PersonalPick(
@@ -44,16 +13,6 @@ PersonalPick _pick(String reason, {String? ref, DateTime? date}) =>
       reasonRef: ref,
       reasonDate: date,
     );
-
-Widget _wrap(Widget child, {double textScale = 1}) => MaterialApp(
-  home: MediaQuery(
-    data: MediaQueryData(
-      size: const Size(390, 844),
-      textScaler: TextScaler.linear(textScale),
-    ),
-    child: Scaffold(body: SingleChildScrollView(child: child)),
-  ),
-);
 
 void main() {
   group('personalReasonLabel', () {
@@ -157,63 +116,5 @@ void main() {
   });
 
   group('rails with reasons', () {
-    testWidgets('a reason shows under its own card only', (tester) async {
-      await tester.pumpWidget(
-        _wrap(
-          WorthTheJourneySection(
-            restaurants: [_restaurant('r1'), _restaurant('r2')],
-            reasons: const {'r1': 'For your trip to Lisbon in March'},
-            onTapRestaurant: (_) {},
-          ),
-        ),
-      );
-      expect(find.text('For your trip to Lisbon in March'), findsOneWidget);
-      expect(find.textContaining('For your trip'), findsOneWidget);
-    });
-
-    testWidgets('no reasons, no reason line', (tester) async {
-      await tester.pumpWidget(
-        _wrap(
-          StayALittleLongerSection(hotels: [_hotel('h1')], onTapHotel: (_) {}),
-        ),
-      );
-      expect(find.text('Hotel h1'), findsOneWidget);
-      expect(find.textContaining('For your trip'), findsNothing);
-      expect(find.textContaining('Close to home'), findsNothing);
-    });
-
-    for (final scale in [1.0, 1.6, 2.0]) {
-      testWidgets('cards with a reason fit at text scale $scale', (
-        tester,
-      ) async {
-        await tester.pumpWidget(
-          _wrap(
-            Column(
-              children: [
-                WorthTheJourneySection(
-                  restaurants: [_restaurant('r1')],
-                  reasons: const {
-                    'r1': 'Modern & creative, as you often choose',
-                  },
-                  onTapRestaurant: (_) {},
-                ),
-                MantelierLatestSection(
-                  restaurants: [_restaurant('r2')],
-                  reasons: const {'r2': 'You loved Boury'},
-                  onTapRestaurant: (_) {},
-                ),
-                StayALittleLongerSection(
-                  hotels: [_hotel('h1')],
-                  reasons: const {'h1': 'For your trip to Lisbon in March'},
-                  onTapHotel: (_) {},
-                ),
-              ],
-            ),
-            textScale: scale,
-          ),
-        );
-        expect(tester.takeException(), isNull);
-      });
-    }
   });
 }
