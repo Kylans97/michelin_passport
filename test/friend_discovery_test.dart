@@ -107,6 +107,22 @@ void main() {
     );
   });
 
+  testWidgets('picked cuisines show by name under Cuisines', (tester) async {
+    await tester.pumpWidget(
+      dark(
+        MemberProfileSections(
+          about: const MemberAbout(cuisineFamilies: ['japanese', 'unknown']),
+          favourites: MemberFavourites.empty,
+          loadCuisineNames: () async => {'japanese': 'Japanese'},
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('CUISINES'), findsOneWidget);
+    expect(find.text('Japanese'), findsOneWidget);
+    expect(find.text('unknown'), findsNothing);
+  });
+
   testWidgets('where a member lives shows under About', (tester) async {
     await tester.pumpWidget(
       dark(

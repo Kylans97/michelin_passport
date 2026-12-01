@@ -50,6 +50,10 @@ class MemberAbout {
   final String? livesIn;
   final String? nationality;
 
+  /// The cuisine families the member picked (20261102290000), as
+  /// public.cuisine_families slugs; the app shows their names.
+  final List<String> cuisineFamilies;
+
   const MemberAbout({
     this.bio,
     this.occupation,
@@ -57,6 +61,7 @@ class MemberAbout {
     this.interests = const [],
     this.livesIn,
     this.nationality,
+    this.cuisineFamilies = const [],
   });
 
   static const empty = MemberAbout();
@@ -85,6 +90,17 @@ class MemberAbout {
     interests: interests,
     livesIn: _blankToNull(row?['lives_in'] as String?),
     nationality: _blankToNull(row?['nationality'] as String?),
+    cuisineFamilies: cuisineFamilies,
+  );
+
+  MemberAbout withCuisines(List<String> slugs) => MemberAbout(
+    bio: bio,
+    occupation: occupation,
+    hereFor: hereFor,
+    interests: interests,
+    livesIn: livesIn,
+    nationality: nationality,
+    cuisineFamilies: slugs,
   );
 
   bool get isEmpty =>
@@ -93,7 +109,8 @@ class MemberAbout {
       hereFor.isEmpty &&
       interests.isEmpty &&
       livesIn == null &&
-      nationality == null;
+      nationality == null &&
+      cuisineFamilies.isEmpty;
 
   /// "Lives in Amsterdam · Dutch", either half alone, or null.
   String? get originLine {
@@ -209,6 +226,10 @@ Uri youtubeChannelUri(String handle) =>
 
 Uri tiktokProfileUri(String handle) => Uri.https('www.tiktok.com', '/@$handle');
 
+List<String> _slugs(Object? raw) => [
+  for (final s in (raw as List?) ?? const []) s as String,
+];
+
 String? _blankToNull(String? s) {
   final t = s?.trim();
   return (t == null || t.isEmpty) ? null : t;
@@ -296,10 +317,28 @@ class MemberSocialRepository {
       );
       final list = (rows as List).cast<Map<String, dynamic>>();
       if (list.isEmpty) return MemberAbout.empty;
-      return MemberAbout.fromRow(list.first).withOrigin(await _origin(userId));
+      final about = MemberAbout.fromRow(
+        list.first,
+      ).withOrigin(await _origin(userId));
+      return about.withCuisines(await _cuisines(userId));
     } on PostgrestException catch (e) {
       if (e.code == 'PGRST202') return MemberAbout.empty;
       rethrow;
+    }
+  }
+
+  /// A member's picked cuisine families; empty on a server without
+  /// 20261102290000, or when none are picked.
+  Future<List<String>> _cuisines(String userId) async {
+    try {
+      final rows = await _client.rpc(
+        'get_member_cuisine_families',
+        params: {'p_user_id': userId},
+      );
+      final list = (rows as List).cast<Map<String, dynamic>>();
+      return list.isEmpty ? const [] : _slugs(list.first['cuisine_families']);
+    } on PostgrestException {
+      return const [];
     }
   }
 
@@ -327,11 +366,49 @@ class MemberSocialRepository {
           .eq('id', userId)
           .maybeSingle();
       if (row == null) return MemberAbout.empty;
-      return MemberAbout.fromRow(row).withOrigin(await _myOrigin(userId));
+      final about = MemberAbout.fromRow(
+        row,
+      ).withOrigin(await _myOrigin(userId));
+      return about.withCuisines(await _myCuisines(userId));
     } on PostgrestException {
       return MemberAbout.empty;
     }
   }
+
+  Future<List<String>> _myCuisines(String userId) async {
+    try {
+      final row = await _client
+          .from('profiles')
+          .select('cuisine_families')
+          .eq('id', userId)
+          .maybeSingle();
+      return _slugs(row?['cuisine_families']);
+    } on PostgrestException {
+      return const [];
+    }
+  }
+
+  /// The profile step after sign-up (2026-12-01): only the fields it
+  /// asks, so nothing else on the row is touched.
+  Future<void> setMyWelcomeDetails(
+    String userId, {
+    String? livesIn,
+    required List<String> interests,
+    required List<String> cuisineFamilies,
+  }) => _client
+      .from('profiles')
+      .update({
+        'lives_in': _blankToNull(livesIn),
+        'interests': interests,
+        'cuisine_families': cuisineFamilies,
+      })
+      .eq('id', userId);
+
+  /// Saves the picked cuisine families (slugs of public.cuisine_families).
+  Future<void> setMyCuisines(String userId, List<String> slugs) => _client
+      .from('profiles')
+      .update({'cuisine_families': slugs})
+      .eq('id', userId);
 
   Future<Map<String, dynamic>?> _myOrigin(String userId) async {
     try {

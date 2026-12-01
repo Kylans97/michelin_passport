@@ -1,6 +1,8 @@
 import '../../core/analytics/analytics_event.dart';
 import '../../core/analytics/screen_usage.dart';
 import 'package:flutter/material.dart';
+import '../guides/widgets/guide_cuisine_filter.dart'
+    show loadGuideCuisineCatalogue;
 import 'package:package_info_plus/package_info_plus.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../data/repositories/editor_note_repository.dart';
@@ -1031,6 +1033,9 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
   final _nationalityCtrl = TextEditingController();
   Set<String> _hereFor = {};
   Set<String> _interests = {};
+  // Cuisines (20261102290000): family slugs, labelled from the catalogue.
+  Set<String> _cuisines = {};
+  Map<String, String> _cuisineLabels = const {};
   MemberAbout _initialAbout = MemberAbout.empty;
   late final _socialRepo = MemberSocialRepository(Supabase.instance.client);
   // Favourites (20261102160000): a restaurant and a hotel from the
@@ -1097,10 +1102,15 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
             }
             _hereFor = {...a.hereFor};
             _interests = {...a.interests};
+            _cuisines = {...a.cuisineFamilies};
           });
         })
         .catchError((_) {});
     _loadFavourites();
+    loadGuideCuisineCatalogue().then((all) {
+      if (!mounted) return;
+      setState(() => _cuisineLabels = {for (final f in all) f.slug: f.name});
+    });
     _travelRepo
         .myShowTravelPlans(widget.userId)
         .then((v) {
@@ -1344,6 +1354,15 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
         await _socialRepo.setMyAbout(widget.userId, about);
         trackFeatureUsed(AnalyticsEvent.profileAboutSaved);
       }
+      final cuisines = [
+        for (final slug in _cuisineLabels.keys)
+          if (_cuisines.contains(slug)) slug,
+      ];
+      if (_cuisineLabels.isNotEmpty &&
+          cuisines.join(',') != _initialAbout.cuisineFamilies.join(',')) {
+        await _socialRepo.setMyCuisines(widget.userId, cuisines);
+        trackFeatureUsed(AnalyticsEvent.profileAboutSaved);
+      }
       if (about.livesIn != _initialAbout.livesIn ||
           about.nationality != _initialAbout.nationality) {
         await _socialRepo.setMyOrigin(widget.userId, about);
@@ -1549,6 +1568,24 @@ class _EditProfileSheetState extends State<_EditProfileSheet> {
                       ? null
                       : (v) => setState(() => _interests = v),
                 ),
+                if (_cuisineLabels.isNotEmpty) ...[
+                  const SizedBox(height: CsSpacing.lg),
+                  ProfileKeyChips(
+                    label: 'Cuisines you love',
+                    labels: _cuisineLabels,
+                    selected: _cuisines,
+                    onChanged: _saving
+                        ? null
+                        : (v) => setState(() => _cuisines = v),
+                  ),
+                  const SizedBox(height: 6),
+                  Text(
+                    'Places in these cuisines come first in For you.',
+                    style: CsTypography.metadata.copyWith(
+                      color: AppColors.taupe,
+                    ),
+                  ),
+                ],
                 const SizedBox(height: CsSpacing.xl),
                 Text(
                   'FAVOURITES',

@@ -5,6 +5,7 @@ import '../../data/repositories/profile_repository.dart';
 import '../claims/pending_claim.dart';
 import '../notifications/push_prompt_sheet.dart';
 import '../notifications/push_service.dart';
+import 'welcome_profile_step.dart';
 import 'welcome_flow_screen.dart';
 
 /// Sits between AuthGate and the real app — AuthGate only cares about
@@ -39,6 +40,10 @@ class OnboardingGate extends StatefulWidget {
   /// sheet already answered.
   final Future<void> Function(BuildContext context)? askForNotifications;
 
+  /// The profile step after the welcome pages (2026-12-01). Test seam;
+  /// defaults to [WelcomeProfileStep].
+  final Widget Function(VoidCallback onDone)? profileStep;
+
   const OnboardingGate({
     super.key,
     required this.userId,
@@ -48,6 +53,7 @@ class OnboardingGate extends StatefulWidget {
     this.welcomeGreeting,
     this.pendingClaim,
     this.askForNotifications,
+    this.profileStep,
   });
 
   @override
@@ -58,6 +64,8 @@ class _OnboardingGateState extends State<OnboardingGate> {
   // null = still checking (BrandedSplash shown, same "waiting" visual
   // AuthGate uses for its own first-auth-event gap).
   bool? _needsWelcome;
+  // After the welcome pages: the profile step, then the app.
+  bool _profileStep = false;
   WelcomeGreeting _greeting = const WelcomeGreeting();
 
   @override
@@ -79,6 +87,7 @@ class _OnboardingGateState extends State<OnboardingGate> {
     final userId = widget.userId;
     setState(() {
       _needsWelcome = null;
+      _profileStep = false;
       _greeting = const WelcomeGreeting();
     });
     final fetch =
@@ -126,10 +135,20 @@ class _OnboardingGateState extends State<OnboardingGate> {
     }
   }
 
+  // Marked seen as the pages end, so a member who leaves on the profile
+  // step is not shown the pages again.
   Future<void> _onDone() async {
     await _markSeen();
     if (!mounted) return;
-    setState(() => _needsWelcome = false);
+    setState(() => _profileStep = true);
+  }
+
+  void _onProfileDone() {
+    if (!mounted) return;
+    setState(() {
+      _profileStep = false;
+      _needsWelcome = false;
+    });
     // Over the app's first frame, not over the last welcome page.
     WidgetsBinding.instance.addPostFrameCallback((_) {
       if (!mounted) return;
@@ -161,6 +180,14 @@ class _OnboardingGateState extends State<OnboardingGate> {
   @override
   Widget build(BuildContext context) {
     if (_needsWelcome == null) return const BrandedSplash();
+    if (_needsWelcome! && _profileStep) {
+      return widget.profileStep?.call(_onProfileDone) ??
+          WelcomeProfileStep(
+            userId: widget.userId,
+            firstName: _greeting.firstName,
+            onDone: _onProfileDone,
+          );
+    }
     if (_needsWelcome!) {
       return WelcomeFlow(
         onDone: _onDone,

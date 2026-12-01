@@ -11,6 +11,7 @@ import 'package:michelin_passport/data/repositories/profile_repository.dart'
     show WelcomeGreeting;
 import 'package:michelin_passport/features/onboarding/onboarding_gate.dart';
 import 'package:michelin_passport/features/onboarding/welcome_flow_screen.dart';
+import 'package:michelin_passport/features/onboarding/welcome_profile_step.dart';
 
 Widget _wrap(Widget child) => MaterialApp(home: child);
 
@@ -166,6 +167,11 @@ void main() {
       await tester.tap(find.text('Skip'));
       await tester.pump();
       await tester.pump();
+      // Then the profile step (2026-12-01), skipped too.
+      expect(find.byType(WelcomeProfileStep), findsOneWidget);
+      await tester.tap(find.text('Skip for now'));
+      await tester.pump();
+      await tester.pump();
 
       expect(markedFor, ['user-42']);
       expect(find.text('App'), findsOneWidget);
@@ -191,6 +197,11 @@ void main() {
       expect(asked, 0);
 
       await tester.tap(find.text('Skip'));
+      await tester.pump();
+      await tester.pump();
+      // Then the profile step (2026-12-01), skipped too.
+      expect(find.byType(WelcomeProfileStep), findsOneWidget);
+      await tester.tap(find.text('Skip for now'));
       await tester.pump();
       await tester.pump();
       expect(find.text('App'), findsOneWidget);
@@ -253,6 +264,11 @@ void main() {
       await tester.tap(find.text('Skip'));
       await tester.pump();
       await tester.pump();
+      // Then the profile step (2026-12-01), skipped too.
+      expect(find.byType(WelcomeProfileStep), findsOneWidget);
+      await tester.tap(find.text('Skip for now'));
+      await tester.pump();
+      await tester.pump();
 
       expect(find.text('App'), findsOneWidget);
       expect(tester.takeException(), isNull);
@@ -282,6 +298,103 @@ void main() {
       await tester.pump();
       expect(find.byType(WelcomeFlow), findsOneWidget);
       expect(checkedIds, ['user-1', 'user-2']);
+    });
+  });
+
+  group('WelcomeProfileStep', () {
+    Future<void> pumpStep(
+      WidgetTester tester, {
+      required VoidCallback onDone,
+      required WelcomeDetailsSaver save,
+    }) async {
+      tester.view.physicalSize = const Size(1170, 2532);
+      tester.view.devicePixelRatio = 3;
+      addTearDown(tester.view.reset);
+      await tester.pumpWidget(
+        _wrap(
+          WelcomeProfileStep(
+            userId: 'user-1',
+            firstName: 'Kylan',
+            onDone: onDone,
+            save: save,
+            loadCuisineNames: () async => {
+              'japanese': 'Japanese',
+              'seasonal-farm': 'Seasonal & farm-to-table',
+            },
+            pickPhoto: (_) async => true,
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+    }
+
+    testWidgets('saves where you live, interests and cuisines, then goes on', (
+      tester,
+    ) async {
+      var done = 0;
+      Map<String, Object?>? saved;
+      await pumpStep(
+        tester,
+        onDone: () => done++,
+        save: ({livesIn, required interests, required cuisineFamilies}) async {
+          saved = {
+            'livesIn': livesIn,
+            'interests': interests,
+            'cuisines': cuisineFamilies,
+          };
+        },
+      );
+      expect(find.text('Make it yours'), findsOneWidget);
+      expect(
+        find.text('So friends recognise you when you send a request.'),
+        findsOneWidget,
+      );
+      await tester.tap(find.text('Add a photo'));
+      await tester.pumpAndSettle();
+      expect(find.text('Photo added'), findsOneWidget);
+
+      await tester.enterText(find.byType(TextField).first, 'Amsterdam');
+      await tester.scrollUntilVisible(
+        find.text('Fine dining'),
+        200,
+        scrollable: find.byType(Scrollable).first,
+      );
+      await tester.tap(find.text('Fine dining'));
+      await tester.scrollUntilVisible(
+        find.text('Japanese'),
+        200,
+        scrollable: find.byType(Scrollable).first,
+      );
+      await tester.tap(find.text('Japanese'));
+      await tester.pump();
+      await tester.tap(find.text('Continue'));
+      await tester.pumpAndSettle();
+
+      expect(saved, {
+        'livesIn': 'Amsterdam',
+        'interests': ['fine_dining'],
+        'cuisines': ['japanese'],
+      });
+      expect(done, 1);
+    });
+
+    testWidgets('Continue with nothing chosen saves nothing; Skip for now '
+        'goes on', (tester) async {
+      var done = 0;
+      var saves = 0;
+      await pumpStep(
+        tester,
+        onDone: () => done++,
+        save: ({livesIn, required interests, required cuisineFamilies}) async =>
+            saves++,
+      );
+      await tester.tap(find.text('Continue'));
+      await tester.pump();
+      expect(saves, 0);
+      expect(done, 1);
+      await tester.tap(find.text('Skip for now'));
+      await tester.pump();
+      expect(done, 2);
     });
   });
 }

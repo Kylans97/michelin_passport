@@ -19,6 +19,8 @@ import '../../passport/widgets/venue_picker_parts.dart';
 import '../../restaurants/restaurant_detail_screen.dart';
 import 'member_instagram_link.dart';
 import 'member_travel_plans.dart';
+import '../../guides/widgets/guide_cuisine_filter.dart'
+    show loadGuideCuisineCatalogue;
 
 /// The top of a member's profile (product owner, 2026-11-30: "de profiel
 /// pagina van users in deze stijl … Met zo'n grote foto bovenaan"): the
@@ -378,6 +380,10 @@ class MemberProfileSections extends StatelessWidget {
   final Future<Restaurant?> Function(String id)? loadRestaurant;
   final Future<Hotel?> Function(String id)? loadHotel;
 
+  /// The cuisine families' names by slug, for the Cuisines section
+  /// (20261102290000); tests pass their own.
+  final Future<Map<String, String>> Function()? loadCuisineNames;
+
   const MemberProfileSections({
     super.key,
     required this.about,
@@ -389,6 +395,7 @@ class MemberProfileSections extends StatelessWidget {
     this.emptyHint,
     this.loadRestaurant,
     this.loadHotel,
+    this.loadCuisineNames,
   });
 
   @override
@@ -468,6 +475,25 @@ class MemberProfileSections extends StatelessWidget {
               for (final label in about.interestLabels)
                 _InterestChip(label: label),
             ],
+          ),
+        ),
+      if (about.cuisineFamilies.isNotEmpty)
+        MemberProfileSection(
+          label: 'Cuisines',
+          child: FutureBuilder<Map<String, String>>(
+            future: (loadCuisineNames ?? _cuisineNames)(),
+            builder: (context, snap) {
+              final names = snap.data ?? const <String, String>{};
+              return Wrap(
+                spacing: 8,
+                runSpacing: 8,
+                children: [
+                  for (final slug in about.cuisineFamilies)
+                    if (names[slug] case final name?)
+                      _InterestChip(label: name),
+                ],
+              );
+            },
           ),
         ),
       if (instagramHandle != null || !channels.isEmpty)
@@ -784,3 +810,9 @@ class FavouriteWineMark extends StatelessWidget {
     ),
   );
 }
+
+/// Every cuisine family's name by slug, read once per run (shared with
+/// the guides); empty when it can't be read.
+Future<Map<String, String>> _cuisineNames() async => {
+  for (final f in await loadGuideCuisineCatalogue()) f.slug: f.name,
+};

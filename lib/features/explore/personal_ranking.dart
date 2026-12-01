@@ -76,6 +76,7 @@ String? personalReasonLabel(PersonalPick pick, {required String countryName}) {
     'loved' when ref != null => 'Like $ref, which you loved',
     'cuisine' when ref != null => '$ref, as you often choose',
     'interest' when ref != null => '$ref, from your interests',
+    'favourite_cuisine' when ref != null => '$ref, one of your cuisines',
     'home' => 'Close to home',
     'country' when countryName.isNotEmpty =>
       'In $countryName, where you often travel',

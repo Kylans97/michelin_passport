@@ -67,6 +67,7 @@ void main() {
         label(_pick('loved', ref: 'Boury')),
         label(_pick('cuisine', ref: 'Japanese')),
         label(_pick('interest', ref: 'Modern & creative')),
+        label(_pick('favourite_cuisine', ref: 'Japanese')),
         label(_pick('home', ref: 'NL')),
         label(_pick('country', ref: 'PT')),
       ];
@@ -76,6 +77,7 @@ void main() {
         'Like Boury, which you loved',
         'Japanese, as you often choose',
         'Modern & creative, from your interests',
+        'Japanese, one of your cuisines',
         'Close to home',
         'In Portugal, where you often travel',
       ]);
