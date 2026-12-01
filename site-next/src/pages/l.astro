@@ -13,10 +13,15 @@
 // Following and saving a copy happen in the app only.
 import Base from '../layouts/Base.astro';
 import Mark from '../components/Mark.astro';
-import { APP_STORE_LINK } from '../config';
+import { APP_STORE_LINK, APP_STORE_URL } from '../config';
+// Apple's Smart App Banner: in Safari, "Open" for someone with the app,
+// "Get" for someone without (product owner and Joelle, 2026-12-01: a list
+// link opened the website first). The id is the one in APP_STORE_URL.
+const appStoreId = APP_STORE_URL?.match(/id(\d+)/)?.[1] ?? null;
 import '../styles/account.css';
 ---
-<Base title="A list on Mantelier" description="A list of favourite restaurants and hotels, shared by a Mantelier member." noindex>
+<Base title="A list shared with you" description="A list of favourite restaurants and hotels, shared by a Mantelier member." noindex>
+  {appStoreId && <meta slot="head" name="apple-itunes-app" content={`app-id=${appStoreId}`} data-app-banner />}
   <section class="list-page">
     <div class="wrap list-wrap" aria-live="polite">
       <div class="loading" data-loading>
@@ -36,7 +41,8 @@ import '../styles/account.css';
           <p class="cta-title">Keep this list</p>
           <p class="help">In the Mantelier app you can follow it, save a copy of your own and make lists of your favourites.</p>
           {APP_STORE_LINK && <a class="button" href={APP_STORE_LINK}>Get Mantelier on the App Store</a>}
-          <p class="help small">Already have the app? Tap the link in your message again and it opens there.</p>
+          <a class="button quiet" href="#" data-open-app hidden>Open in the app</a>
+          <p class="help small">Already have the app? Open the list there with the button above.</p>
         </aside>
       </article>
 
@@ -185,6 +191,23 @@ import '../styles/account.css';
 
   async function load() {
     const token = location.pathname.split('/').filter(Boolean)[1] || '';
+    // With the app installed: open this list in it. The app's own scheme,
+    // since a mantelier.app link tapped on mantelier.app stays in Safari.
+    // The banner gets the list's address too, so its Open lands on it.
+    if (/^[A-Za-z0-9_-]{22}$/.test(token)) {
+      const open = document.querySelector('[data-open-app]');
+      if (open) {
+        open.setAttribute('href', 'mantelier://l/' + token);
+        open.hidden = false;
+      }
+      const banner = document.querySelector('meta[data-app-banner]');
+      if (banner) {
+        banner.setAttribute(
+          'content',
+          banner.getAttribute('content') + ', app-argument=' + location.href,
+        );
+      }
+    }
     if (!/^[A-Za-z0-9_-]{22}$/.test(token)) {
       closed('This list is not available', 'Ask whoever sent it for a new link.');
       return;

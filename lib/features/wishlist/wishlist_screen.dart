@@ -5,6 +5,7 @@ import '../../core/analytics/impressions.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/theme/cs_spacing.dart';
 import '../../core/theme/cs_typography.dart';
+import '../../core/widgets/cs_filter_chip.dart';
 import '../../core/widgets/cs_primary_button.dart' show CsSecondaryButton;
 import '../../core/widgets/floating_nav_bar.dart';
 import '../../data/repositories/country_lookup.dart';
@@ -66,6 +67,10 @@ class _WishlistBodyState extends State<WishlistBody> {
   );
 
   WishlistView _view = WishlistView.everything;
+
+  // Wishlists (product owner, 2026-12-01): the tab holds your wishlist and
+  // your own lists, chosen at the top, instead of lists behind an icon.
+  bool _showLists = false;
 
   List<PassportVenue>? _venues; // null until the first load completes.
   // Restaurant id -> the member's month and when it opens.
@@ -238,11 +243,6 @@ class _WishlistBodyState extends State<WishlistBody> {
     if (picked != null && mounted) setState(() => _view = picked);
   }
 
-  void _openLists() => Navigator.push(
-    context,
-    MaterialPageRoute<void>(builder: (_) => const MemberListsScreen()),
-  );
-
   void _openExploreEvents() => Navigator.push(
     context,
     MaterialPageRoute(builder: (_) => const EventsScreen()),
@@ -266,7 +266,44 @@ class _WishlistBodyState extends State<WishlistBody> {
   }
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => ColoredBox(
+    color: AppColors.deepGreen,
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Padding(
+          padding: const EdgeInsets.fromLTRB(
+            CsSpacing.pageHorizontal,
+            0,
+            CsSpacing.pageHorizontal,
+            CsSpacing.sm,
+          ),
+          child: Row(
+            children: [
+              CsFilterChip(
+                label: 'Wishlist',
+                selected: !_showLists,
+                onTap: () => setState(() => _showLists = false),
+              ),
+              const SizedBox(width: CsSpacing.sm),
+              CsFilterChip(
+                label: 'Your lists',
+                selected: _showLists,
+                onTap: () => setState(() => _showLists = true),
+              ),
+            ],
+          ),
+        ),
+        Expanded(
+          child: _showLists
+              ? const MemberListsScreen(embedded: true)
+              : _wishlist(context),
+        ),
+      ],
+    ),
+  );
+
+  Widget _wishlist(BuildContext context) {
     final contents = _contents;
     return ColoredBox(
       color: AppColors.deepGreen,
@@ -297,17 +334,6 @@ class _WishlistBodyState extends State<WishlistBody> {
                           onTap: _loading || _loadError ? null : _openSelector,
                         ),
                       ),
-                    ),
-                    // Member lists (20261102100000): the member's own
-                    // lists of favourites, next to the wishlist.
-                    IconButton(
-                      onPressed: _openLists,
-                      icon: const Icon(
-                        Icons.format_list_bulleted_rounded,
-                        size: 24,
-                      ),
-                      color: AppColors.textOnDark,
-                      tooltip: 'Your lists',
                     ),
                     if (!_loading && !_loadError)
                       IconButton(
@@ -371,10 +397,7 @@ class _WishlistBodyState extends State<WishlistBody> {
   };
 
   List<Widget> _placeSlivers(WishlistContents contents) {
-    final groups = groupWishlistByPlace(
-      contents,
-      countryNames: _countryNames,
-    );
+    final groups = groupWishlistByPlace(contents, countryNames: _countryNames);
     if (groups.isEmpty) {
       return const [
         SliverFillRemaining(

@@ -133,7 +133,7 @@ void main() {
       final h = _Harness();
       await tester.pumpWidget(h.wrap());
 
-      await _tapTab(tester, 'WISHLIST');
+      await _tapTab(tester, 'WISHLISTS');
       await tester.pump();
 
       expect(find.text('Passport'), findsOneWidget); // header persists
@@ -142,7 +142,7 @@ void main() {
         findsOneWidget,
       );
       expect(find.text('PASSPORT'), findsOneWidget); // tab bar persists
-      expect(find.text('WISHLIST'), findsOneWidget);
+      expect(find.text('WISHLISTS'), findsOneWidget);
       expect(_activeIndex(tester), 2);
       expect(h.wishlistInits.value, 1);
 
@@ -215,11 +215,11 @@ void main() {
 
       for (final label in [
         'CELLAR',
-        'WISHLIST',
+        'WISHLISTS',
         'RANKING',
         'TRIPS',
         'PASSPORT',
-        'WISHLIST',
+        'WISHLISTS',
         'PASSPORT',
       ]) {
         await _tapTab(tester, label);
@@ -256,14 +256,14 @@ void main() {
 
       expect(styleOf('PASSPORT').style?.color, AppColors.ivory);
       expect(styleOf('PASSPORT').style?.fontWeight, FontWeight.w600);
-      expect(styleOf('WISHLIST').style?.color, AppColors.secondaryOnDark);
-      expect(styleOf('WISHLIST').style?.fontWeight, FontWeight.w500);
+      expect(styleOf('WISHLISTS').style?.color, AppColors.secondaryOnDark);
+      expect(styleOf('WISHLISTS').style?.fontWeight, FontWeight.w500);
 
-      await _tapTab(tester, 'WISHLIST');
+      await _tapTab(tester, 'WISHLISTS');
       await tester.pump();
 
-      expect(styleOf('WISHLIST').style?.color, AppColors.ivory);
-      expect(styleOf('WISHLIST').style?.fontWeight, FontWeight.w600);
+      expect(styleOf('WISHLISTS').style?.color, AppColors.ivory);
+      expect(styleOf('WISHLISTS').style?.fontWeight, FontWeight.w600);
       expect(styleOf('PASSPORT').style?.color, AppColors.secondaryOnDark);
       expect(styleOf('PASSPORT').style?.fontWeight, FontWeight.w500);
     });
@@ -274,7 +274,7 @@ void main() {
         final h = _Harness();
         await tester.pumpWidget(h.wrap(width: width));
 
-        final labels = ['PASSPORT', 'CELLAR', 'WISHLIST', 'RANKING', 'TRIPS'];
+        final labels = ['PASSPORT', 'CELLAR', 'WISHLISTS', 'RANKING', 'TRIPS'];
         for (final label in labels) {
           expect(find.text(label), findsOneWidget, reason: label);
         }

@@ -143,7 +143,8 @@ class _ExploreScreenState extends State<ExploreScreen> {
   // catalogue: the whole of both was about 1 MB per mount (2026-10-30). The
   // selectors below still make the final pick, so what shows is unchanged.
   late final Future<List<Event>> _discoveryEventsFuture = _eventsRepo
-      .loadEvents(from: DateTime.now());
+      .loadEvents(from: DateTime.now())
+      .then(eventsNotEnded);
   late final Future<List<Restaurant>> _discoveryRestaurantsFuture =
       _restaurantRepo.getDiscoveryCandidates();
   late final Future<List<Hotel>> _discoveryHotelsFuture = _hotelRepo
@@ -531,9 +532,14 @@ class _ExploreScreenState extends State<ExploreScreen> {
           events: const [],
         );
       case ExploreSearchType.events:
-        final events = await _eventsRepo.loadEvents(
-          query: query,
-          countryCode: _country?.code,
+        // Upcoming and ongoing only (product owner, 2026-12-01): a search
+        // never brings up an event that has ended.
+        final events = eventsNotEnded(
+          await _eventsRepo.loadEvents(
+            query: query,
+            countryCode: _country?.code,
+            from: DateTime.now(),
+          ),
         );
         return ExploreSearchResults(
           restaurants: const [],
@@ -549,10 +555,13 @@ class _ExploreScreenState extends State<ExploreScreen> {
           query,
           countryCode: _country?.code,
         );
-        final eventsFuture = _eventsRepo.loadEvents(
-          query: query,
-          countryCode: _country?.code,
-        );
+        final eventsFuture = _eventsRepo
+            .loadEvents(
+              query: query,
+              countryCode: _country?.code,
+              from: DateTime.now(),
+            )
+            .then(eventsNotEnded);
         final vineyardsFuture = _matchingVineyards(query);
         final journeysFuture = _matchingJourneys(query);
         return ExploreSearchResults(

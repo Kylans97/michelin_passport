@@ -17,7 +17,11 @@ import 'widgets/member_list_tile.dart';
 /// Your lists: the member's own lists of favourite restaurants and
 /// hotels, then the lists they follow. Opened from the Wishlist.
 class MemberListsScreen extends StatefulWidget {
-  const MemberListsScreen({super.key, this.repository});
+  const MemberListsScreen({super.key, this.repository, this.embedded = false});
+
+  /// As Passport's Lists tab (2026-12-01): no back button, no page title
+  /// (the tab bar names it), and no safe area of its own.
+  final bool embedded;
 
   final MemberListRepository? repository;
 
@@ -105,7 +109,54 @@ class _MemberListsScreenState extends State<MemberListsScreen> {
   }
 
   @override
-  Widget build(BuildContext context) => Scaffold(
+  Widget build(BuildContext context) {
+    if (widget.embedded) return _embedded(context);
+    return _page(context);
+  }
+
+  /// Passport's Lists tab: the intro with a New list button, then the
+  /// lists, as on the page.
+  Widget _embedded(BuildContext context) => RefreshIndicator(
+    color: AppColors.textOnDark,
+    backgroundColor: AppColors.forestGreen,
+    onRefresh: _load,
+    child: ListView(
+      padding: EdgeInsets.only(bottom: floatingNavClearance(context)),
+      children: [
+        Padding(
+          padding: const EdgeInsets.fromLTRB(
+            CsSpacing.pageHorizontal,
+            0,
+            CsSpacing.sm,
+            CsSpacing.lg,
+          ),
+          child: Row(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Expanded(
+                child: Text(
+                  'Your favourite restaurants and hotels, for yourself, your '
+                  'friends, or anyone you send the link to.',
+                  style: CsTypography.body.copyWith(
+                    color: AppColors.secondaryOnDark,
+                  ),
+                ),
+              ),
+              IconButton(
+                tooltip: 'New list',
+                onPressed: _mine == null ? null : _create,
+                icon: const Icon(Icons.add_rounded, size: 26),
+                color: AppColors.textOnDark,
+              ),
+            ],
+          ),
+        ),
+        ..._body(),
+      ],
+    ),
+  );
+
+  Widget _page(BuildContext context) => Scaffold(
     backgroundColor: AppColors.deepGreen,
     body: SafeArea(
       bottom: false,

@@ -67,6 +67,25 @@ const publishedEventsOnly = 'published';
 /// never a second comparator. Extracted as a standalone pure function,
 /// matching [eventBrowseWindowBounds]'s own precedent, so this filter/
 /// sort logic is unit-testable without a live SupabaseClient.
+/// [events] without the ones that have already ended, by each event's own
+/// end in its own timezone ([eventHasEnded]), order kept. loadEvents'
+/// `from` bound keeps a day's slack on the date column, so a list that
+/// must not show past events filters with this as well (product owner,
+/// 2026-12-01: Explore and its event search showed ended events).
+List<Event> eventsNotEnded(List<Event> events, {DateTime? now}) {
+  final effectiveNow = now ?? DateTime.now();
+  return [
+    for (final event in events)
+      if (!eventHasEnded(
+        endAt: event.endAt,
+        endDate: event.endDate,
+        timezone: event.timezone,
+        now: effectiveNow,
+      ))
+        event,
+  ];
+}
+
 List<Event> upcomingHostedEvents(List<Event> events, {DateTime? now}) {
   final effectiveNow = now ?? DateTime.now();
   final filtered = events.where((event) {
@@ -158,7 +177,10 @@ class EventsRepository {
     // Published only, explicitly: RLS also lets admins and an event's own
     // submitter read unpublished rows (20261018130000), and those must
     // never reach a discovery list. See [publishedEventsOnly].
-    var builder = _client.from('events').select().eq('moderation_status', publishedEventsOnly);
+    var builder = _client
+        .from('events')
+        .select()
+        .eq('moderation_status', publishedEventsOnly);
     // name/city/venue_name — the textual fields a person would actually
     // type. No country_name here: events only stores country_code (no
     // denormalized name column, unlike restaurants_full/hotels_full), so a

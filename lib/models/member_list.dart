@@ -42,7 +42,9 @@ String memberListUrl(String token) => 'https://mantelier.app/l/$token';
 String? memberListTokenFrom(String? text) {
   if (text == null) return null;
   final match = RegExp(
-    r'mantelier\.app/l/([A-Za-z0-9_-]{16,64})',
+    // mantelier.app/l/<token>, or mantelier://l/<token> from the list
+    // page's Open in the app button (2026-12-01).
+    r'(?:mantelier\.app/|mantelier://)l/([A-Za-z0-9_-]{16,64})',
   ).firstMatch(text);
   return match?.group(1);
 }
@@ -286,9 +288,16 @@ class MemberListDetail {
   );
 
   /// The text that goes with the link in the share sheet.
+  /// The text sent with a list's link (product owner and Joelle,
+  /// 2026-12-01: "[naam] wants to share a list with you on Mantelier").
+  /// The maker's first name only; without a name, the same sentence
+  /// without it.
   String shareMessage(String url) {
     final count = entries.length;
     final places = count == 1 ? '1 place' : '$count places';
-    return '$title, $places on Mantelier: $url';
+    final first = ownerName?.trim().split(RegExp(r'\s+')).first ?? '';
+    final who = first.isEmpty ? 'A Mantelier member' : first;
+    return '$who wants to share a list with you on Mantelier: '
+        '$title ($places)\n$url';
   }
 }

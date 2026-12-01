@@ -44,6 +44,45 @@ DateTime _utc(DateTime d) =>
     DateTime.utc(d.year, d.month, d.day, d.hour, d.minute, d.second);
 
 void main() {
+  group('eventsNotEnded (Explore and its event search)', () {
+    test('drops ended events, keeps ongoing and upcoming, order kept', () {
+      final now = DateTime.utc(2026, 12, 1, 12);
+      final endedYesterday = _event(
+        id: 'ended',
+        startDate: DateTime(2026, 11, 29),
+        endDate: DateTime(2026, 11, 30),
+      );
+      final endedThisMorning = _event(
+        id: 'morning',
+        startAt: DateTime.utc(2026, 12, 1, 8),
+        endAt: DateTime.utc(2026, 12, 1, 10),
+      );
+      final ongoing = _event(
+        id: 'ongoing',
+        startDate: DateTime(2026, 11, 28),
+        endDate: DateTime(2026, 12, 3),
+      );
+      final today = _event(
+        id: 'today',
+        startDate: DateTime(2026, 12, 1),
+        endDate: DateTime(2026, 12, 1),
+      );
+      final later = _event(
+        id: 'later',
+        startDate: DateTime(2027, 3, 1),
+        endDate: DateTime(2027, 3, 1),
+      );
+      final result = eventsNotEnded([
+        later,
+        endedYesterday,
+        ongoing,
+        endedThisMorning,
+        today,
+      ], now: now);
+      expect(result.map((e) => e.id), ['later', 'ongoing', 'today']);
+    });
+  });
+
   group('upcomingHostedEvents — lifecycle exclusion', () {
     test('an exact-instant Event that has already ended is excluded', () {
       final ended = _event(

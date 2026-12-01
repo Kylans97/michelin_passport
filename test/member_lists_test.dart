@@ -163,6 +163,12 @@ void main() {
         isNull,
       );
       expect(memberListTokenFrom(null), isNull);
+      // The list page's Open in the app button uses the app's own scheme.
+      expect(
+        memberListTokenFrom('mantelier://l/abcdefghijklmnopqrstuv'),
+        'abcdefghijklmnopqrstuv',
+      );
+      expect(memberListTokenFrom('mantelier://i/abcdefghijklmnop'), isNull);
       expect(
         memberListUrl('abcdefghijklmnopqrstuv'),
         'https://mantelier.app/l/abcdefghijklmnopqrstuv',
@@ -179,7 +185,8 @@ void main() {
       final message = d.shareMessage(memberListUrl(d.shareToken!));
       expect(
         message,
-        'Antwerp favourites, 2 places on Mantelier: '
+        '${d.ownerName!.split(' ').first} wants to share a list with you on '
+        'Mantelier: Antwerp favourites (2 places)\n'
         'https://mantelier.app/l/abcdefghijklmnopqrstuv',
       );
       expect(message.contains(' - '), isFalse);

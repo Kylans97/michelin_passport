@@ -267,7 +267,7 @@ class _PassportLocalTabBar extends StatelessWidget {
   static const _labels = {
     PassportSubsection.passport: 'Passport',
     PassportSubsection.cellar: 'Cellar',
-    PassportSubsection.wishlist: 'Wishlist',
+    PassportSubsection.wishlist: 'Wishlists',
     PassportSubsection.ranking: 'Ranking',
     PassportSubsection.trips: 'Trips',
   };
