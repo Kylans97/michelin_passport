@@ -4,7 +4,7 @@ Product owner, 2026-12-01: "En daarna graag Frankrijk", then "Hotels first
 (221)". Same method, rules and table as the Benelux and German hotels
 (`../benelux_hotel_bios/`, `../de_hotel_bios/`).
 
-**Status: PREPARED 2026-12-01, NOT APPLIED.** Needs the product owner's go.
+**Status: applied to production 2026-12-01** (product owner: "jaa laad ze"), one transaction with its checks passing. Read back: 1004 starting values in the table (800 before); 204 of the 221 open FR hotels show theirs through `venue_about_current` with `source = 'starting_value'`.
 
 ## Files
 
