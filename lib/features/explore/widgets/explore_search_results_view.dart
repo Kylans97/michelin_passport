@@ -230,8 +230,8 @@ class ExploreSearchHint extends StatelessWidget {
   Widget build(BuildContext context) => Padding(
     padding: const EdgeInsets.symmetric(horizontal: 40, vertical: 40),
     child: Text(
-      'Type a name, city or cuisine, or choose Restaurants, Hotels or '
-      'Events above to browse them with a cuisine or a country.',
+      'Type a name, city or cuisine, or choose a type above, such as '
+      'Restaurants or Wine estates, to browse them by cuisine or country.',
       textAlign: TextAlign.center,
       style: CsTypography.metadata.copyWith(
         color: AppColors.secondaryOnDark,

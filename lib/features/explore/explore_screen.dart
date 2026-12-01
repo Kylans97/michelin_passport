@@ -445,8 +445,28 @@ class _ExploreScreenState extends State<ExploreScreen> {
             return const <Journey>[];
           });
 
+  // Every estate, loaded once, for a search with a filter but no text
+  // (tester feedback, 2026-12-01: Wine estates showed nothing until
+  // something was typed, while restaurants and hotels list everything).
+  Future<List<Vineyard>>? _allVineyards;
+
   Future<List<Vineyard>> _matchingVineyards(String query) async {
     _loadVineyardCountries();
+    if (!isExploreSearching(query)) {
+      final all = await (_allVineyards ??= _vineyardRepo.getAll().catchError((
+        Object _,
+      ) {
+        _allVineyards = null; // try again on the next search
+        return const <Vineyard>[];
+      }));
+      final country = _country?.code;
+      return country == null
+          ? all
+          : [
+              for (final v in all)
+                if (v.countryCode == country) v,
+            ];
+    }
     return _vineyardRepo
         .searchByNameOrPlace(query, countryCode: _country?.code)
         .catchError((Object _) => const <Vineyard>[]);

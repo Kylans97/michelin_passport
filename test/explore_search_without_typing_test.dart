@@ -38,7 +38,9 @@ void main() {
       const MaterialApp(home: Scaffold(body: ExploreSearchHint())),
     );
     expect(
-      find.textContaining('choose Restaurants, Hotels or Events'),
+      find.textContaining(
+        'choose a type above, such as Restaurants or Wine estates',
+      ),
       findsOneWidget,
     );
   });
