@@ -5,7 +5,7 @@ Product owner, 2026-11-30: "Yes, Germany's hotels" (after the Benelux hotels,
 get more tokens") and resumed on 2026-12-01 ("kan je hiermee doorgaan?").
 Same method, rules and table as the Benelux hotels.
 
-**Status: PREPARED 2026-12-01, NOT APPLIED.** Needs the product owner's go.
+**Status: applied to production 2026-12-01** (product owner: "Yes, load them"), one transaction with its checks passing. Read back: 798 starting values in the table (667 before); 131 of the 142 open DE hotels show theirs through `venue_about_current` with `source = 'starting_value'`.
 
 ## Files
 
