@@ -57,6 +57,20 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-12-01 — Mantelier Selection: Vis aan de Schelde and Toet (Amsterdam) (QA-606)
+
+| | |
+|---|---|
+| Applied | 2026-12-01, to production, at the product owner's request ("Ik wil vis aan de schelde uit Amsterdam ook toevoegen aan de Mantelier selection", "En Toet ook in Amsterdam") |
+| Migration | None. Data SQL only |
+| Data file | `supabase/data/enrichment/editorial_selection/prepared_insert_20261201_vis_toet.sql`; values in `candidates_20261201_visaandeschelde.csv` and `candidates_20261201_toet.csv`, evidence beside each |
+
+**Added.** rest_4290 Vis aan de Schelde, Scheldeplein 4, 1078 GR Amsterdam (Fish and Seafood), and rest_4291 Toet, Europaplein 67, 1078 GW Amsterdam (Mediterranean Cuisine, Modern Cuisine), both in the Selection from 2026-12-01 with bios from their own sites. Both listed by MICHELIN without a star: cuisines from MICHELIN, no award. Pins on the BAG address, exact on street, number and postcode. Phones from their own sites. No duplicate by phone, website, MICHELIN page or within 150 m. No Place IDs.
+
+**Notes (QA-606).** The venue writes both Visaandeschelde and Vis aan de Schelde; stored as the latter. Toet's own site calls it a bistro with French influences; its postcode comes from the BAG and MICHELIN.
+
+---
+
 # 2026-12-01 — Mantelier Selection: R21 (Amsterdam) (QA-605)
 
 | | |
