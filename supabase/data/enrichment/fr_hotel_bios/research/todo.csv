@@ -1,0 +1,222 @@
+hotel_code,country_code,name,city,address,website_url,linked_restaurants
+hotel_2001,FR,"Airelles Château de Versailles, Le Grand Contrôle",Versailles,"12 rue de l’Indépendance Américaine, 78000 Versailles",https://airelles.com/en/destination/chateau-de-versailles-hotel,Ducasse au Château de Versailles - Le Grand Contrôle
+hotel_2002,FR,"Airelles Gordes, La Bastide",Gordes,"61 rue de la Combe, 84220 Gordes",https://airelles.com/en/destination/gordes-hotel,NULL
+hotel_2003,FR,Baumanière,Les Baux-de-Provence,"D27, Mas de Baumanière, 13520 Les Baux de Provence",https://www.baumaniere.com/,L'Oustau de Baumanière
+hotel_2004,FR,Château de la Chèvre d'Or,Èze,"Rue du Barri, 06360 Eze",https://www.chevredor.com/,La Chèvre d'Or
+hotel_2005,FR,Cheval Blanc Courchevel,Courchevel,"Le Jardin Alpin, 73121 Courchevel",https://www.chevalblanc.com/en/maison/courchevel/,Le 1947 à Cheval Blanc
+hotel_2006,FR,Domaine Les Crayères,Reims,"64 boulevard Henry Vasnier, 51100 Reims",https://lescrayeres.com/,Le Parc Les Crayères
+hotel_2007,FR,"Four Seasons Hotel George V, Paris",Paris,"31 avenue George V, 75008 Paris",https://www.fourseasons.com/paris/,Le Cinq; Le George
+hotel_2008,FR,Four Seasons Resort Megève,Megève,"373 chemin des Follières, Mont d'Arbois, 74120 Megève",https://www.fourseasons.com/megeve/,NULL
+hotel_2009,FR,"Grand-Hôtel du Cap-Ferrat, A Four Seasons Hotel",Saint-Jean-Cap-Ferrat,"71 Boulevard Du General De Gaulle, 06230 St Jean Cap-Ferrat",https://www.fourseasons.com/capferrat/,Le Cap
+hotel_2010,FR,Hôtel & Spa du Castellet,Le Castellet,"3001 route des Hauts-du-Camp, 83330 Le Castellet",https://www.hotelducastellet.net/,La Table du Castellet
+hotel_2011,FR,La Réserve Ramatuelle,Ramatuelle,"736 Chemin des Crêtes, 83350 Ramatuelle",https://www.lareserve-ramatuelle.com/,La Voile - La Réserve Ramatuelle
+hotel_2012,FR,Le Couvent des Minimes,Mane,"Chemin des Jeux de Mai, 04300 Mane",https://www.couventdesminimes-hotelspa.com/,Le Feuillée - Le Couvent des Minimes
+hotel_2013,FR,Le K2 Palace,Courchevel,"238 route des Clarines, 73120 Courchevel",https://www.lek2palace.com/en/,NULL
+hotel_2014,FR,"Le Meurice, Dorchester Collection",Paris,"228 rue de Rivoli, 75001 Paris",https://www.dorchestercollection.com/paris/le-meurice,Restaurant Le Meurice Alain Ducasse
+hotel_2015,FR,Les Sources de Caudalie,Martillac,"Chemin de Smith Haut Lafitte, 33650 Martillac",https://www.sources-hotels.com/bordeaux/en/,La Grand'Vigne - Les Sources de Caudalie
+hotel_2016,FR,Maison Villeroy,Paris,"33 rue Jean Goujon, 75008 Paris",https://voiledor.com/en/property/maison-villeroy/,Trente-Trois
+hotel_2017,FR,Royal Champagne,Champillon,"9 rue de la République, 51160 Champillon",https://royalchampagne.com/,Le Royal
+hotel_2018,FR,Saint James Paris,Paris,"5 place du Chancelier Adenauer, 75116 Paris",https://www.saint-james-paris.com/,Bellefeuille - Saint James Paris
+hotel_2019,FR,Villa La Coste,Le Puy-Sainte-Réparade,"2750 Route de la Cride, 13610 Le Puy-Sainte-Réparade",https://www.villalacoste.com/en/,NULL
+hotel_2020,FR,"Airelles Saint-Tropez, Château de la Messardière",Saint-Tropez,"2 Rte de Tahiti, 83990 Saint-Tropez",https://airelles.com/en/destination/chateau-de-la-messardiere-hotel,NULL
+hotel_2021,FR,Aman Le Melezin,Courchevel,"310 rue de Bellecôte, 73120 Courchevel",https://www.aman.com/resorts/aman-le-melezin,NULL
+hotel_2022,FR,Bvlgari Hôtel Paris,Paris,"30 avenue George V, 75008 Paris",https://www.bulgarihotels.com/en_US/paris,NULL
+hotel_2023,FR,Castelbrac,Dinard,"17 avenue George V, 35800 Dinard",https://www.castelbrac.com/,Pourquoi Pas
+hotel_2024,FR,Château de la Gaude,Aix-en-Provence,"3913 route des Pinchinats, 13100 Aix-en-Provence",https://chateaudelagaude.com/en/,Le Art - Château de la Gaude
+hotel_2025,FR,Chateau de Montcaud,Sabran,"Château de Montcaud, 30200 Sabran",https://www.chateaudemontcaud.com/en,Le Cèdre de Montcaud
+hotel_2026,FR,Château du Grand-Lucé,Le Grand-Lucé,"7 place du Château, 72150 Le Grand Lucé",https://chateaugrandluce.com/,NULL
+hotel_2027,FR,Château Eza,Èze,"Rue de la Pise, 06360 Eze",https://www.chateaueza.com/,Château Eza
+hotel_2028,FR,Château Lafaurie Peyraguey,Bommes,"Peyraguey, Lieu-dit, 33210 Bommes",https://www.lafauriepeyragueylalique.com/,Lalique
+hotel_2029,FR,Château Richeux - Les Maisons de Bricourt,Saint-Méloir-des-Ondes,"Le Buot, 35350 Saint-Méloir-des-Ondes",https://www.maisons-de-bricourt.com/en/page/chateau-richeux,Le Coquillage
+hotel_2030,FR,Cheval Blanc St-Tropez,Saint-Tropez,"Plage de la Bouillabaisse, 83990 Saint-Tropez",https://www.chevalblanc.com/en/maison/st-tropez/,La Vague d'Or - Cheval Blanc St-Tropez
+hotel_2031,FR,Coquillade - Provence,Gargas,"Rte du Perrotet, 84400 Gargas",https://coquillade.fr/en/hotel.html,NULL
+hotel_2032,FR,Domaine des Étangs - Auberge Collection,Massignac,"Domaine des Étangs, 16310 Massignac",https://auberge.com/domaine-des-etangs/,Dyades au Domaine des Étangs
+hotel_2033,FR,Domaine Le Mouflon D'Or,Zonza,"Pian Di Santo, 20124 Zonza",https://www.lemouflondor.com/,NULL
+hotel_2034,FR,Hotel du Palais,Biarritz,"1 avenue de l'Impératrice, 64200 Biarritz",https://www.hotel-du-palais.com/,NULL
+hotel_2035,FR,J.K. Place Paris,Paris,"82 rue de Lille, 75007 Paris",https://www.jkplaces.com/jkparis/,NULL
+hotel_2036,FR,La Cheneaudière,Colroy-la-Roche,"3 rue du Vieux Moulin, 67420 Colroy-la-Roche",https://www.cheneaudiere.com/,La Cheneaudière - Le Feuillage
+hotel_2037,FR,La Ferme Saint-Siméon,Honfleur,"20 Rte Adolphe Marais, 14600 Honfleur",https://www.fermesaintsimeon.fr/,NULL
+hotel_2038,FR,La Mirande,Avignon,"4 place de l'Amirande, 84000 Avignon",https://www.la-mirande.fr/en/,NULL
+hotel_2039,FR,L'Apogée Courchevel,Courchevel,"Jardin Alpin, 5 Rue Emile Allais, 73120 Courchevel",https://www.oetkerhotels.com/hotels/lapogee-courchevel/,NULL
+hotel_2040,FR,La Réserve de Beaulieu,Beaulieu-sur-Mer,"5 boulevard du Maréchal Leclerc, 06310 Beaulieu-sur-Mer",https://www.reservebeaulieu.com/,Le Restaurant des Rois - La Réserve de Beaulieu
+hotel_2041,FR,Le Domaine de Beaulieu,Busnes,"1098 rue de Lillers, 62350 Busnes",https://www.ledomainedebeaulieu.fr/en/,La Table de Christophe Dufossé
+hotel_2042,FR,Le Domaine du Mas de Pierre,Saint-Paul-de-Vence,"2320 Rte des Serres, 06570 Saint Paul de Vence",https://www.lemasdepierre.com/,La Table de Pierre
+hotel_2043,FR,Le K2 Chogori,Val-d'Isère,"143 avenue du Prariond, 73150 Val d'Isere",https://lek2chogori.com/,NULL
+hotel_2044,FR,Le Negresco,Nice,"37 promenade des Anglais, 06000 Nice",https://www.lenegresco.com/,Le Chantecler
+hotel_2045,FR,Le Royal Monceau - Raffles Paris,Paris,"37 avenue Hoche, 75008 Paris",https://www.raffles.com/paris/,Il Carpaccio
+hotel_2046,FR,Les Prés d’Eugenie,Eugénie-les-Bains,"334 Rue René Vielle, 40320 Eugénie-les-Bains",https://lespresdeugenie.com/,Les Prés d'Eugénie - Michel Guérard
+hotel_2047,FR,Les Roches Blanches,Cassis,"9 avenue des Calanques, 13260 Cassis",https://www.roches-blanches-cassis.com/,NULL
+hotel_2048,FR,Les Sources de Cheverny,Cheverny,"23 route de Fougère, 41700 Cheverny",https://www.sources-hotels.com/valdeloire/en/,Le Favori - Les Sources de Cheverny
+hotel_2049,FR,Les Sources de Vougeot,Gilly-lès-Cîteaux,"2 Place du Château, Château de Gilly, 21640 Gilly-lès-Cîteaux",https://www.sources-hotels.com/bourgogne/,NULL
+hotel_2050,FR,Lily of The Valley,La Croix-Valmer,"Colline Saint-Michel, Boulevard Abel Faivre, Quartier de Gigaro, 83420 La Croix-Valmer",https://www.lilyofthevalley.com/,NULL
+hotel_2051,FR,"Mandarin Oriental Lutetia, Paris",Paris,"45 boulevard Raspail, 75006 Paris",https://www.mandarinoriental.com/en/paris/lutetia,NULL
+hotel_2052,FR,Nolinski Paris - Evok Collection,Paris,"16 avenue de l'Opéra, 75001 Paris",https://www.evokcollection.com/nolinski-paris/,NULL
+hotel_2053,FR,Rosewood Courchevel Le Jardin Alpin,Courchevel,"38 Sentier du Jardin Alpin, 73120 Courchevel",https://www.rosewoodhotels.com/en/courchevel,NULL
+hotel_2054,FR,The Peninsula Paris,Paris,"19 Avenue Kléber, 75116 Paris",https://www.peninsula.com/en/paris/5-star-luxury-hotel-16th-arrondissement,L'Oiseau Blanc
+hotel_2055,FR,Troisgros,Ouches,"728 Rte de Villerest, 42115 Ouches",https://www.troisgros.fr/en/,Troisgros - Le Bois sans Feuilles
+hotel_2056,FR,Airelles Courchevel,Courchevel,"Rue du Jardin Alpin, 73120 Courchevel",https://airelles.com/en/destination/courchevel-hotel,NULL
+hotel_2057,FR,Airelles Val d'Isère,Val-d'Isère,"145 Rue de la Poste, 73150 Val d'Isere",https://airelles.com/en/destination/val-d-isere-hotel,NULL
+hotel_2058,FR,Altapura,Val-Thorens,"Rue du Bouchet, 73440 Val Thorens",https://www.altapura.fr/,NULL
+hotel_2059,FR,Anne de Bretagne,La Plaine-sur-Mer,"163 boulevard de la Tara, 44770 La Plaine-sur-Mer",https://www.annedebretagne.com/,Anne de Bretagne
+hotel_2060,FR,Arev St. Tropez,Saint-Tropez,"8 Chemin des Vendanges, 83990 Saint-Tropez",https://www.arevcollection.com/,NULL
+hotel_2061,FR,Armancette,Saint-Gervais-les-Bains,"4088 route de Saint-Nicolas, 74170 Saint-Gervais-les-Bains",https://almae-collection.com/armancette/,La Table d'Armante
+hotel_2062,FR,Auberge du Jeu de Paume,Chantilly,"4 rue du Connétable, 60500 Chantilly",https://aubergedujeudepaumechantilly.fr/,NULL
+hotel_2063,FR,Auberge du Père Bise,Talloires-Montmin,"303 route du Port, 74290 Talloires",https://www.perebise.com/en/,Jean Sulpice
+hotel_2064,FR,Auberge La Fenière,Cadenet,"1680 Rte de Lourmarin, 84160 Cadenet",https://aubergelafeniere.com/,NULL
+hotel_2065,FR,Au Cœur du Village,La Clusaz,"26 montée du Château, 74220 La Clusaz",https://www.hotel-aucoeurduvillage.fr/,Le Cin5 - Au Cœur du Village
+hotel_2066,FR,Balzac,Paris,"6 Rue Balzac, 75008, Paris",https://www.hotelbalzac.paris/,NULL
+hotel_2067,FR,Brach Paris - Evok Collection,Paris,"1-7 rue Jean Richepin, 75016 Paris",https://www.evokcollection.com/brach-paris/,NULL
+hotel_2068,FR,"Brindos, Lac & Château",Anglet,"1 Allée du Château, 64600 Anglet",https://brindos-cotebasque.fr/,NULL
+hotel_2069,FR,"Capelongue, Beaumier Hotel",Bonnieux,"550, chemin des Cabanes, 84480 Bonnieux",https://www.beaumier.com/en/properties/capelongue-hotel/,NULL
+hotel_2070,FR,Casadelmar,Porto-Vecchio,"Route de Palombaggia, 20137 Porto Vecchio",https://www.casadelmar.fr/,Casadelmar
+hotel_2071,FR,Chais Monnet,Cognac,"50 avenue Paul Firino Martell, 16100 Cognac",https://www.chaismonnethotel.com/,NULL
+hotel_2072,FR,Château de Berne,Flayosc,"Chemin des Imberts, 83780 Flayosc",https://www.chateauberne.com/,NULL
+hotel_2073,FR,Château de Fonscolombe,Le Puy-Sainte-Réparade,"Route de Saint-Canadet, 13610 Le Puy-Sainte-Réparade",https://2lcollection.com/en/chateau-de-fonscolombe.html,La Table de l'Orangerie - Château de Fonscolombe
+hotel_2074,FR,Chateau De Germigney,Port-Lesney,"31 Rue Edgar Faure, 39600 Port-Lesney",https://chateaudegermigney.com/en/,NULL
+hotel_2075,FR,Chateau de la Resle,Montigny-la-Resle,"La Resle, 89230 Montigny la Resle",https://chateaudelaresle.com/,NULL
+hotel_2076,FR,Chateau de la Treyne,Lacave,"La Treyne, 46200 Lacave",https://www.chateaudelatreyne.com/en/dordogne-hotel,NULL
+hotel_2077,FR,Château de Maubreuil,Carquefou,"Allée de Maubreuil, 44470 Carquefou",https://www.chateaudemaubreuil.com/,NULL
+hotel_2078,FR,Château de Mercuès,Mercuès,"Rue du Château, 46090 Mercuès",https://chateaudemercues.com/,NULL
+hotel_2079,FR,Château des Fleurs,Paris,"19, Rue Vernet, 75008 Paris",https://www.chateaudesfleurs.paris/en,NULL
+hotel_2080,FR,Château de Théoule,Théoule-sur-Mer,"55 avenue de Lérins, 06590 Théoule-sur-Mer",https://www.chateau-de-theoule.com/,NULL
+hotel_2081,FR,Château de Valmer,La Croix-Valmer,"81 boulevard de Gigaro, 83420 La Croix-Valmer",https://www.chateauvalmer.com/,La Palmeraie - Château de Valmer
+hotel_2082,FR,Château de Vault de Lugny,Vault-de-Lugny,"11 rue du Château, 89200 Vault-de-Lugny",https://lugny.fr/,NULL
+hotel_2083,FR,Château du Palanquey,Sainte-Colombe,"2 lieu-dit Palanquey, 33350 Sainte-Colombe",https://www.chateaudupalanquey.com/,NULL
+hotel_2084,FR,Château Louise de La Vallière,Reugny,"Château de La Vallière, 37380 Reugny",https://www.chateaulouise.com/,NULL
+hotel_2085,FR,Château Saint-Martin,Vence,"2490 Av. des Templiers, 06140 Vence",https://www.oetkerhotels.com/hotels/chateau-saint-martin/,NULL
+hotel_2086,FR,Château & Village Castigno,Assignan,"9 avenue de Saint-Chinian, 34360 Assignan",https://villagecastigno.com/en/,NULL
+hotel_2087,FR,Château Voltaire,Paris,"55-57 rue Saint-Roch, 75001 Paris",https://www.chateauvoltaire.com/,NULL
+hotel_2088,FR,Cheval Blanc Lembach,Lembach,"4 Rue de Wissembourg, 67510 Lembach",https://www.cheval-blanc-lembach.fr/,NULL
+hotel_2089,FR,Clos Vauban,Langres,"1 Place du Colonel de Grouchy, 52200 Langres",https://closvauban.com/,Bulle d'Osier
+hotel_2090,FR,COMO Le Montrachet,Puligny-Montrachet,"10 place du Pasquier de la Fontaine, 21190 Puligny-Montrachet",https://www.comohotels.com/france/como-le-montrachet,NULL
+hotel_2091,FR,Crillon le Brave,Crillon-le-Brave,"Place de l'Église, 84410 Crillon le Brave",https://www.crillonlebrave.com/,NULL
+hotel_2092,FR,Domaine de Biar,Lavérune,"Chemin du Mas de Biar, 34880 Lavérune",https://www.domainedebiar.com/en,NULL
+hotel_2093,FR,Domaine de Fontenille - Fontenille Collection,Lauris,"Rte de Roquefraiche, 84360 Lauris",https://www.domainedefontenille.fontenille-collection.com/,NULL
+hotel_2094,FR,Domaine de Locguénolé,Kervignac,"Le Hingair, Route de Port Louis, 56700 Kervignac",https://www.domaine-locguenole.com/,NULL
+hotel_2095,FR,Domaine de Manville,Les Baux-de-Provence,"D27, 13520 Les Baux de Provence",https://www.domainedemanville.fr/,L'Aupiho - Domaine de Manville
+hotel_2096,FR,Domaine de Murtoli (L'Hôtel de la Ferme),Sartène,"Vallée de l'Ortolo, 20100 Sartène",https://www.murtoli.com/,NULL
+hotel_2097,FR,Domaine de Primard - Fontenille Collection,Guainville,"Route départementale 16, 28260 Guainville",https://www.domainedeprimard.fontenille-collection.com/,NULL
+hotel_2098,FR,Domaine de Rochevilaine,Billiers,"Pointe de Pen Lan, 56190 Billiers",https://www.domainerochevilaine.com/,NULL
+hotel_2099,FR,Domaine de Rymska,Saint-Jean-de-Trézy,"1 rue du Château de la Fosse, 71490 Saint-Jean-de-Trézy",https://www.domaine-rymska.com/,NULL
+hotel_2100,FR,Domaine des Andéols,Saint-Saturnin-lès-Apt,"Les Andéols, 84490 Saint-Saturnin-lès-Apt",https://www.andeols.com/en/,NULL
+hotel_2101,FR,Domaine de Verchant,Castelnau-le-Lez,"1 boulevard Philippe Lamour, 34170 Castelnau-le-Lez",https://www.domainedeverchant.com/,NULL
+hotel_2102,FR,Domaine La Ferme HI Bride,Villelaure,"Route d'Ansouis, 84530 Villelaure",https://domainelafermehibride.com/,NULL
+hotel_2103,FR,Dominique Colonna,Corte,"Lieu-dit Restonica, 20250 Corte",https://www.dominique-colonna.com/,NULL
+hotel_2104,FR,Fleur de Loire,Blois,"26 Quai Villebois Mareuil, 41000 Blois",https://fleurdeloire.com/en/,Christophe Hay - Fleur de Loire
+hotel_2105,FR,Flocons de Sel,Megève,"1775 route du Leutaz, 74120 Megève",https://www.floconsdesel.com/,Flocons de Sel
+hotel_2106,FR,Fontevraud l'Ermitage,Fontevraud-l'Abbaye,"38 rue Saint-Jean-de-l’Habit, Le Prieuré St-Lazare, 49590 Fontevraud-l'Abbaye",https://www.fontevraud.fr/fontevraud-lermitage/,Fontevraud L'Ermitage
+hotel_2107,FR,Georges Blanc,Vonnas,"Place du Marché, 01540 Vonnas",https://www.georgesblanc.com/en/accommodation/5-star-georges-blanc-hotel.html,Georges Blanc
+hotel_2108,FR,Grand Hotel de Cala Rossa,Lecci,"Route de Cala Rossa, 20137 Lecci",https://www.hotel-calarossa.com/,NULL
+hotel_2109,FR,Grand Hotel de Courtoisville,Saint-Malo,"9 Rue Michelet, 35400 Saint-Malo",https://www.hotel-saint-malo-courtoisville.com/en,NULL
+hotel_2110,FR,Grand Hôtel du Palais Royal,Paris,"4 rue de Valois, 75001 Paris",https://www.grandhoteldupalaisroyal.com/,NULL
+hotel_2111,FR,Grand Powers,Paris,"52 rue François 1er, 75008 Paris",https://www.hotelgrandpowersparis.com/,NULL
+hotel_2112,FR,Grands Boulevards Experimental,Paris,"17 boulevard Poissonnière, 75002 Paris",https://www.experimentalgroup.com/paris/grands-boulevards-experimental,NULL
+hotel_2113,FR,Ha(a)ïtza,Pyla-sur-Mer,"1 avenue Louis Gaume, 33115 Pyla sur Mer",https://haaitza.com/en/,Le Skiff Club
+hotel_2114,FR,Hostellerie Cèdre,Beaune,"10 Bd Maréchal Foch, 21200 Beaune",https://www.beauvallon.com/en/cedre-beaune,NULL
+hotel_2115,FR,Hostellerie de Levernois,Levernois,"Rue Du Golf, 21200 Levernois",https://www.levernois.com/,NULL
+hotel_2116,FR,Hôtel de la Plage,Plonévez-Porzay,"Sainte-Anne la Palud, 29550 Plonévez-Porzay",https://www.plage.com/en/,NULL
+hotel_2117,FR,Hotel de Pavie,Saint-Émilion,"Place du Clocher, 33330 Saint-Émilion",https://hoteldepavie.com/,La Table de Pavie
+hotel_2118,FR,Hotel des Berges,Illhaeusern,"4 rue de Collonges-au-Mont-d'Or, 68970 Illhaeusern",https://www.auberge-de-l-ill.com/en/hotel.html,Auberge de l'Ill
+hotel_2119,FR,Hôtel de Tourrel,Saint-Rémy-de-Provence,"5 rue Carnot, 13210 Saint Remy de Provence",https://www.detourrel.com/,NULL
+hotel_2120,FR,Hôtel Restaurant Origines par Adrien Descouls,Le Broc,"Rue du Clos de la Chaux, 63500 Le Broc",https://www.restaurant-origines.fr/fr/,NULL
+hotel_2121,FR,Hotel Sainte Victoire Vauvenargues,Vauvenargues,"33 avenue des Maquisards, 13126 Vauvenargues",https://www.hotelsaintevictoire.com/en/,NULL
+hotel_2122,FR,InterContinental Lyon - Hotel Dieu,Lyon,"20 quai Jules Courmont, 69002 Lyon",https://lyon.intercontinental.com/,NULL
+hotel_2123,FR,La Bastide de Marie,Ménerbes,"64 Chem. des Peirelles, Quatier de la Verrerie, 84560 Menerbes",https://www.labastidedemarie.com/,NULL
+hotel_2124,FR,La Bastide de Moustiers,Moustiers-Sainte-Marie,"511 Chem. de Quinson, 04360 Moustiers Sainte-Marie",https://www.bastide-moustiers.com/,NULL
+hotel_2125,FR,La Bonne Étape,Château-Arnoux-Saint-Auban,"Chem. du Lac, 04160 Château-Arnoux-Saint-Auban",https://bonneetape.com/en/,NULL
+hotel_2126,FR,La Bouitte,Saint-Martin-de-Belleville,"Hameau de Saint-Marcel, 73440 Saint-Martin-de-Belleville",https://www.la-bouitte.com/,René et Maxime Meilleur
+hotel_2127,FR,La Chartreuse du Bignac,Saint-Nexans,"1883 Rte du Bignac, 24520 Saint-Nexans",https://abignac.com/,NULL
+hotel_2128,FR,La Co(o)rniche,Pyla-sur-Mer,"46 avenue Louis Gaume, 33115 Pyla sur Mer",https://lacoorniche.com/,NULL
+hotel_2129,FR,La Dimora Hôtel & SPA,Oletta," Route de Saint-Florent, 20232 Oletta",https://www.ladimora.fr/,NULL
+hotel_2130,FR,La Fantaisie,Paris,"24 Rue Cadet, 75009 Paris",https://www.lafantaisie.com/,NULL
+hotel_2131,FR,La Grée des Landes,Cournon,"Les Tablettes-Cournon, 56200 Cournon",https://www.lagreedeslandes.com/en/,NULL
+hotel_2132,FR,La Grenouillère,La Madelaine-sous-Montreuil,"19 rue de la Grenouillère, 62170 La Madelaine-sous-Montreuil",https://www.lagrenouillere.fr/,La Grenouillère
+hotel_2133,FR,La Maison des Têtes,Colmar,"19 rue des Têtes, 68000 Colmar",https://www.maisondestetes.com/en/,NULL
+hotel_2134,FR,La Maison d'Estournel,Saint-Estèphe,"Rte de Poumeys, «Leyssac», 33180 Saint-Estephe",https://lamaison-estournel.com/,NULL
+hotel_2135,FR,La Maison d'Uzès,Uzès,"18 rue du Docteur Blanchard, 30700 Uzès",https://www.lamaisonduzes.fr/,NULL
+hotel_2136,FR,La Nauve,Cognac,"12 Rue de la Nauve, 16100 Cognac",https://almae-collection.com/lanauve/en/,Notes
+hotel_2137,FR,La Ponche,Saint-Tropez,"5 Rue des Remparts, 83990 Saint-Tropez",https://laponche.com/,NULL
+hotel_2138,FR,L'Auberge Basque,Saint-Pée-sur-Nivelle,"745 vieille route de Saint-Pée D307, 64310 Saint-Pée-sur-Nivelle",https://www.aubergebasque.com/en/,La Table de Cédric Béchade - L'Auberge Basque
+hotel_2139,FR,La Villa Calvi,Calvi,"Chemin de Notre-Dame de la Serra, 20260 Calvi",https://www.lavilla.fr/,NULL
+hotel_2140,FR,Le Ballu,Paris,"30 rue Ballu, 75009 Paris",https://leballu-paris.com/,NULL
+hotel_2141,FR,Le Brittany,Roscoff,"Boulevard Sainte-Barbe, 29680 Roscoff",https://www.hotel-brittany.com/,NULL
+hotel_2142,FR,Le Burgundy,Paris,"6-8 rue Duphot, 75001 Paris",https://www.leburgundy.com/,Le Baudelaire
+hotel_2143,FR,Le Chambard,Kaysersberg,"9-13 rue du Général de Gaulle, 68240 Kaysersberg",https://www.lechambard.fr/,La Table d'Olivier Nasti
+hotel_2144,FR,Le Clair de la Plume,Grignan,"2 Pl. du Mail, 26230 Grignan",https://www.clairplume.com/,NULL
+hotel_2145,FR,Le Clos des Sens,Annecy,"13 rue Jean Mermoz, 74940 Annecy",https://closdessens.com/,Le Clos des Sens
+hotel_2146,FR,Le Domaine de la Klauss,Montenach,"2 impasse du Klaussberg, 57480 Montenach",https://www.domainedelaklauss.com/,NULL
+hotel_2147,FR,Le Grand Mazarin,Paris,"17 Rue de la Verrerie, 75004 Paris",https://www.legrandmazarin.com/,NULL
+hotel_2148,FR,Le Hameau Albert 1er,Chamonix Mont-Blanc,"38 route du Bouchet, 74402 Chamonix",https://www.hameaualbert.fr/en/,Albert 1er
+hotel_2149,FR,Le K2 Altitude,Courchevel,"356 rue de l'Altiport, 73120 Courchevel",https://www.lek2altitude.com/en/,L'Altitude
+hotel_2150,FR,Le K2 Djola,Courchevel,"79 rue de Plantret, Saint-Bon-Tarentaise, 73120 Courchevel",https://www.lek2djola.com/en/,NULL
+hotel_2151,FR,Le Kaila,Méribel,"124 Rue des Jeux Olympiques, 73550 Méribel",https://www.lekaila.com/,NULL
+hotel_2152,FR,Le Mas les Eydins,Bonnieux,"Chemin du Four, 84480 Bonnieux",https://www.leseydins.com/en,La Table des Amis
+hotel_2153,FR,Le Moulin de l'Abbaye,Brantôme,"1 route de Bourdeilles, 24310 Brantôme",https://www.moulinabbaye.com/,NULL
+hotel_2154,FR,Le Pavillon De La Reine,Paris,"28 place des Vosges, 75003 Paris",https://www.pavillon-de-la-reine.com/,Anne
+hotel_2155,FR,Le Petit Nice,Marseille,"156 Cor Président John Fitzgerald Kennedy, Corniche J.F. Kennedy, 13007 Marseille",https://www.passedat.fr/en/5-star-boutique-hotel-restaurant-marseille,Le Petit Nice
+hotel_2156,FR,Le Phébus,Joucas,"220 route de Murs, 84220 Joucas",https://www.lephebus.com/,La Table de Xavier Mathieu
+hotel_2157,FR,Le Prieuré,Villeneuve-lès-Avignon,"7 Place du Chapitre, 30400 Villeneuve-lès-Avignon",https://www.leprieure.com/,NULL
+hotel_2158,FR,Le Relais Bernard Loiseau,Saulieu,"2 rue d'Argentine, 21210 Saulieu",https://www.bernard-loiseau.com/en/bernardloiseau.html,La Côte d'Or
+hotel_2159,FR,Les Bains,Paris,"7 rue du Bourg-l'Abbé, 75003 Paris",https://www.lesbains-paris.com/,NULL
+hotel_2160,FR,Les Barmes de l'Ours,Val-d'Isère,"Chemin des Carats, 73150 Val d'Isere",https://www.hotellesbarmes.com/,La Table de l'Ours
+hotel_2161,FR,Les Fermes de Marie,Megève,"163 Chem. des Épis, 74120 Megève",https://www.fermesdemarie.com/en,NULL
+hotel_2162,FR,Les Frères Ibarboure,Bidart,"Chemin Ttalienea, 64210 Bidart",https://freresibarboure.com/en,NULL
+hotel_2163,FR,Les Haras,Strasbourg,"23 rue des Glacières, 67000 Strasbourg",https://les-haras-hotel.com/,NULL
+hotel_2164,FR,Les Hauts de Loire,Veuzain-sur-Loire,"79 rue Gilbert Navard, 41150 Veuzain-sur-Loire",https://www.hautsdeloire.com/en,NULL
+hotel_2165,FR,Les Hortensias du Lac - Fontenille Collection,Soorts-Hossegor,"1578 avenue du Tour du Lac, 40150 Soorts-Hossegor",https://www.leshortensiasdulac.fontenille-collection.com/en/,NULL
+hotel_2166,FR,Les Lodges Sainte-Victoire,Le Tholonet,"2250 route Cézanne, 13100 Le Tholonet",https://www.leslodgessaintevictoire.com/en/,NULL
+hotel_2167,FR,Les Lumières Versailles,Versailles,"5 rue Colbert, 78000 Versailles",https://2lcollection.com/en/les-lumieres.html,NULL
+hotel_2168,FR,Les Pins de Cesar,Saint-Jouin-Bruneval,"1 chemin des Échos, 76280 Saint-Jouin-Bruneval",https://www.lespinsdecesar.com/,NULL
+hotel_2169,FR,Les Regalia,Zonza,"Lieu-dit Pinarello, 20124 Zonza",https://www.lesregalia.com/,NULL
+hotel_2170,FR,Les Roches,Le Lavandou,"1 Avenue des 3 Dauphins, 83980 Le Lavandou",https://www.hotellesroches.com/,L'Oursin - Hôtel Les Roches
+hotel_2171,FR,Le Vieux Castillon,Castillon-du-Gard,"10 rue Turion Sabatier, 30210 Castillon-du-Gard",https://www.vieuxcastillon.fr/,NULL
+hotel_2172,FR,Le Vieux Logis,Trémolat,"Le Bourg, 24510 Trémolat",https://www.vieux-logis.com/,NULL
+hotel_2173,FR,Logis de la Cadène,Saint-Émilion,"3 place du Marché au Bois, 33330 Saint-Émilion",https://www.logisdelacadene.fr/,Logis de la Cadène
+hotel_2174,FR,Loire Valley Lodges,Esvres-sur-Indre,"All. de la Duporterie, 37320 Esvres-sur-Indre",https://loirevalleylodges.com/en/home/,NULL
+hotel_2175,FR,Madame Rêve,Paris,"48 rue du Louvre, 75001 Paris",https://madamereve.com/en/,NULL
+hotel_2176,FR,Maison Albar - Le Victoria,Nice,"6 Av. de Suède, 06000 Nice",https://maison-albar-hotels-le-victoria.com/en/,NULL
+hotel_2177,FR,Maison Albar - L’Imperator,Nîmes,"15 rue Gaston Boissier, 30900 Nîmes",https://www.maison-albar-hotels-l-imperator.com/en/,Duende
+hotel_2178,FR,Maison Aribert,Uriage-les-Bains,"280 allée du Jeune Bayard, 38410 Saint-Martin-d'Uriage",https://maisonaribert.com/,Maison Aribert
+hotel_2179,FR,Maison Barrière Vendôme,Paris,"17 Rue du Mont Thabor, 75001 Paris",https://www.hotelsbarriere.com/en/maison-barriere-vendome,NULL
+hotel_2180,FR,Maison Bouvier - Les Suites,Tignes,"Val Claret, 73320 Tignes",https://maison-bouvier.com/hotel-tignes-savoie/,NULL
+hotel_2181,FR,Maison Douce Époque - Deauville,Benerville-sur-Mer,"Le Caniset, Chemin du Tocq, 14910 Benerville-sur-Mer",https://www.maisondouceepoque.com/en/,NULL
+hotel_2182,FR,Maison Maubreuil,Nantes,"6 Rue du Roi Albert, 44000 Nantes",https://www.maisonmaubreuil.com/,NULL
+hotel_2183,FR,Maison Proust,Paris,"26 Rue de Picardie, 75003 Paris",https://www.maison-proust.com/en/maison-proust/,NULL
+hotel_2184,FR,Maison Soclo,Toulouse,"34 bis rue Valade, 31000 Toulouse",https://www.soclo.fr/,NULL
+hotel_2185,FR,Manoir de Lan-Kerellec,Trébeurden,"Allée centrale de Lan Kérellec, 22560 Trébeurden",https://lankerellec.com/,Manoir de Lan-Kerellec
+hotel_2186,FR,Marinca,Olmeto,"Domaine Vetricella, 20113 Olmeto",https://www.hotel-marinca.com/,NULL
+hotel_2187,FR,Monsieur George,Paris,"17 rue Washington, 75008 Paris",https://www.monsieurgeorge.com/,NULL
+hotel_2188,FR,Norman,Paris,"9 -11 Rue Balzac, 75008 Paris",https://www.hotelnorman.com/,NULL
+hotel_2189,FR,Pic,Valence,"285 avenue Victor Hugo, 26000 Valence",https://www.anne-sophie-pic.com/en/hotel-pic,Pic
+hotel_2190,FR,Providence,Paris,"90 rue René Boulanger, 75010 Paris",https://hotelprovidenceparis.com/,NULL
+hotel_2191,FR,Pulitzer Paris,Paris,"23 rue du Faubourg Montmartre, 75009 Paris",https://www.hotelpulitzer.com/,NULL
+hotel_2192,FR,Relais Christine,Paris,"3 rue Christine, 75006 Paris",https://www.relais-christine.com/,NULL
+hotel_2193,FR,Relais de la Poste,Magescq,"24 avenue de Maremne, 40140 Magescq",https://www.relaisposte.com/,Relais de la Poste
+hotel_2194,FR,Richer De Belleval,Montpellier,"Place de la Carnougue, 34000 Montpellier",https://www.hotel-richerdebelleval.com/,NULL
+hotel_2195,FR,Royal - Evian Resort,Évian-les-Bains,"960 avenue du Léman, 74500 Evian-les-Bains",https://hotel-royal.evianresort.com/en,Les Fresques - Hôtel Royal
+hotel_2196,FR,Royal Hainaut,Valenciennes,"6 place de l'Hôpital Général, 59300 Valenciennes",https://royalhainaut.com/,NULL
+hotel_2197,FR,Royal-Riviera,Saint-Jean-Cap-Ferrat,"3 avenue Jean Monnet, 06230 St Jean Cap-Ferrat",https://www.royal-riviera.com/,NULL
+hotel_2198,FR,"SAX Paris, LXR Hotels & Resorts",Paris,"55 Avenue De Saxe, 75007 Paris",https://www.hilton.com/en/hotels/paretol-sax-paris/,NULL
+hotel_2199,FR,Shangri-La Paris,Paris,"10 avenue d'Iéna, 75116 Paris",https://www.shangri-la.com/paris/shangrila/,NULL
+hotel_2200,FR,Soho House Paris,Paris,"45 Rue la Bruyère, 75009 Paris",https://www.sohohouse.com/houses/soho-house-paris,NULL
+hotel_2201,FR,Terre Blanche,Tourrettes,"3100 route de Bagnols-en-Forêt, 83440 Tourrettes",https://www.terre-blanche.com/,NULL
+hotel_2202,FR,Toile Blanche,Saint-Paul-de-Vence,"826, Chemin de la Pounchounière, 06570 Saint Paul de Vence",https://www.toileblanche.com/,NULL
+hotel_2203,FR,Version Maquis Citadelle,Bonifacio,"Quartier Padurella, 20169 Bonifacio",https://www.versionmaquis.com/hotel-spa-citadelle-5,NULL
+hotel_2204,FR,Villa-des-Prés,Paris,"29 Rue de Buci, 75006 Paris",https://www.villadespres.com/,NULL
+hotel_2205,FR,Villa Florentine,Lyon,"25-27 montée Saint-Barthélémy, 69005 Lyon",https://www.beauvallon.com/villa-florentine-lyon,NULL
+hotel_2206,FR,Villa Gallici,Aix-en-Provence,"18 avenue de la Violette, 13100 Aix-en-Provence",https://www.villagallici.com/en/,NULL
+hotel_2207,FR,Villa Grand Voile Christopher Coutanceau,La Rochelle,"12 Rue de la Cloche, 17000 La Rochelle",https://christophercoutanceau.com/fr/hotel-la-villa-grand-voile.html,Christopher Coutanceau
+hotel_2208,FR,Villa Haute Guais,Dinard,"17 Avenue de la Vicomte, 35800 Dinard",https://www.villahauteguais.com/,NULL
+hotel_2209,FR,Villa Maïa,Lyon,"8 rue du Professeur Pierre Marion, 69005 Lyon",https://www.villa-maia.com/,NULL
+hotel_2210,FR,Villa René Lalique,Wingen-sur-Moder,"18 Rue Bellevue, 67290 Wingen-sur-Moder",https://villarenelalique.com/en/,Villa René Lalique
+hotel_2211,FR,Zannier Le Chalet,Megève,"367 route du Crêt, 74120 Megève",https://www.zannierhotels.com/hotels/le-chalet-winter/,NULL
+hotel_707,FR,Cheval Blanc Paris,Paris,"8 Quai du Louvre, Paris",https://www.chevalblanc.com/en/maison/paris/,Hakuba; Plénitude; Le Tout-Paris
+hotel_708,FR,Hôtel de Crillon,Paris,"10 Place de la Concorde, Paris",https://www.rosewoodhotels.com/en/hotel-de-crillon,NULL
+hotel_709,FR,Hôtel du Cap-Eden-Roc,Antibes,"165 Boulevard John Fitzgerald Kennedy, Cap d'Antibes, Antibes",https://www.hotel-du-cap-eden-roc.com,Louroc - Hôtel du Cap-Eden-Roc
+hotel_710,FR,Hôtel du Couvent,Nice,"1 Rue Honoré Ugo, Nice",https://www.hotelducouvent.com,NULL
+hotel_711,FR,La Réserve Paris,Paris,"42 Avenue Gabriel (fronts 1 Rue du Cirque), Paris",https://www.lareserve-paris.com,Le Gabriel - La Reserve Paris
+hotel_712,FR,Le Bristol Paris,Paris,"112 Rue du Faubourg Saint-Honoré, Paris",https://www.oetkercollection.com/hotels/le-bristol-paris/,Épicure
+hotel_713,FR,Plaza Athénée,Paris,"25 Avenue Montaigne, Paris",https://www.dorchestercollection.com/en/paris/hotel-plaza-athenee/,La Grande Table du Plaza Athénée
+hotel_714,FR,The Maybourne Riviera,Roquebrune-Cap-Martin,"1551 Route de la Turbie, Roquebrune-Cap-Martin",https://www.maybourne.com/en/hotels/the-maybourne-riviera,NULL
+hotel_791,FR,Ritz Paris,Paris,"15 Pl. Vendôme, 75001 Paris, France",https://www.ritzparis.com/en-GB,Espadon
+hotel_793,FR,Carlton Cannes,Cannes,"58 Bd de la Croisette, 06400 Cannes, France",https://carltoncannes.com/en/,NULL
