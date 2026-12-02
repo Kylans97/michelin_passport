@@ -6,6 +6,20 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-12-02 — Instagram for 57 restaurants
+
+| | |
+|---|---|
+| Applied | 2026-12-02, to production, at the product owner's request ("Kan je die instagram handle optie bouwen voor hotels, restaurants en events?"). Migration first (ledger 221/221), then one guarded transaction; read back: 57 rows in `venue_instagram_current`, all `source = starting_value` |
+| Migration | `20261102380000_add_instagram_starting_values.sql`: `venue_instagram_starting_values` (restaurant, hotel or event), shown by `venue_instagram_current` only while the venue has never had a handle approved |
+| Data files | `supabase/data/enrichment/instagram/`: `venue_instagram_20261202.csv` (each handle, its source file and how it was matched), `build_instagram_import_20261202.py`, `prepared_instagram_starting_values_20261202.sql` |
+
+**Sources.** Every handle comes from the venue's own website. 53 were recorded during the Selection additions of 22 November to 2 December (`editorial_selection/candidates_*.csv`) and matched to production by code, Place ID, phone or website within the country, never by name; all 53 matched exactly one restaurant, with no conflicting handles. The 4 Antwerp handles were read with Firecrawl on 2026-12-02, and 3 of them independently agree with earlier candidate files. `source_url` is the venue's own site; `read_on` is the date of the file it came from.
+
+**Not yet:** no hotel or event handles have been collected.
+
+---
+
 # 2026-12-02 — First Belgian prices: Album and Veranda (Antwerp); Album's hours (QA-610)
 
 | | |
