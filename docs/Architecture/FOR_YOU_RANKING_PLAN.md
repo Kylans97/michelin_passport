@@ -1,6 +1,6 @@
 # For you: a ranking that stays within reach
 
-Status: proposal, 2 December 2026. Nothing built or applied.
+Status: built and applied 2 December 2026 (`20261102360000_for_you_within_reach.sql`), with the three choices below at their defaults: 40 / 120 / 300 km, no "Worth the journey" card yet, unchanged copy. One change from this plan after testing on the product owner's account: a visit abroad counts toward reach only in a country the member returns to, since a one-off visit is a past trip.
 
 ## Why
 
