@@ -42,11 +42,15 @@ class ExploreSearchResultsView extends StatelessWidget {
   /// counts all of its results. Null builds all.
   final int? limit;
 
+  /// Restaurants in our Selection; see [RestaurantTile.inSelection].
+  final Set<String> selectionIds;
+
   const ExploreSearchResultsView({
     super.key,
     required this.results,
     required this.onTapEvent,
     this.limit,
+    this.selectionIds = const {},
   });
 
   @override
@@ -64,6 +68,7 @@ class ExploreSearchResultsView extends StatelessWidget {
                 RestaurantTile(
                   restaurant: restaurant,
                   showWorlds50BestRank: true,
+                  inSelection: selectionIds.contains(restaurant.id),
                 ),
             ],
           ),

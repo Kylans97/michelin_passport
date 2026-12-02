@@ -341,7 +341,19 @@ class _ExploreScreenState extends State<ExploreScreen> {
     super.initState();
     _searchFocus.addListener(_onSearchFocusChanged);
     _loadWineEventIds(() => EventTagRepository(Supabase.instance.client));
+    _selectionFuture.then((entries) {
+      if (!mounted || entries.isEmpty) return;
+      setState(() {
+        _selectionIds = {for (final e in entries) e.restaurant.id};
+      });
+    });
   }
+
+  /// Restaurants currently in our Selection, so a search result without a
+  /// star says "Mantelier Selection" the way New at Mantelier's cards do
+  /// (product owner, 2026-12-02). Empty until loaded: the line is then
+  /// simply not there.
+  Set<String> _selectionIds = const {};
 
   /// Events tagged Wine or Winemaker, for their claret card ground
   /// (2026-12-02). Empty until loaded, or if the lookup fails: the cards
@@ -1182,6 +1194,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
           child: ExploreSearchResultsView(
             results: results,
             limit: _shown,
+            selectionIds: _selectionIds,
             onTapEvent: _openEvent,
           ),
         ),

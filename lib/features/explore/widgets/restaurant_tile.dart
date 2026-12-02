@@ -11,6 +11,7 @@ import '../../restaurants/restaurant_detail_screen.dart';
 import '../../../core/analytics/analytics_properties.dart';
 import '../../../core/analytics/impressions.dart';
 import '../../../core/theme/cs_fonts.dart';
+import 'explore_discovery_cards.dart' show mantelierSelectionLabel;
 
 // A discovery card, not a database row: a photo-ready thumbnail leads,
 // with the award context folded into the text content rather than a
@@ -24,10 +25,17 @@ class RestaurantTile extends StatelessWidget {
   // World's 50 Best ranked. Never duplicates what's already shown.
   final bool showWorlds50BestRank;
 
+  /// In our Selection right now (editorial_selections, removed_on null).
+  /// Shown as a quiet "Mantelier Selection" line, never gold, and only
+  /// when there are no stars to say it already, as on New at Mantelier's
+  /// cards (product owner, 2026-12-02).
+  final bool inSelection;
+
   const RestaurantTile({
     super.key,
     required this.restaurant,
     this.showWorlds50BestRank = false,
+    this.inSelection = false,
   });
 
   String get _locationLabel {
@@ -115,6 +123,15 @@ class RestaurantTile extends StatelessWidget {
                         ),
                     ],
                   ),
+                  if (inSelection && !restaurant.hasMichelinStar) ...[
+                    const SizedBox(height: 4),
+                    Text(
+                      mantelierSelectionLabel,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: AppTypography.metadata.copyWith(fontSize: 11.5),
+                    ),
+                  ],
                   if (hasHotel) ...[
                     const SizedBox(height: 4),
                     Row(
