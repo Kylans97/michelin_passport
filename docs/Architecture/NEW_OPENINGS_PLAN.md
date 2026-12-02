@@ -1,6 +1,6 @@
 # New openings: restaurants that opened in the last year
 
-Status: **built 2026-12-02, not applied** (migration `20261102350000_add_restaurant_opened_on.sql`, data `supabase/data/enrichment/new_openings/`, the mark on the restaurant page). Written 2026-12-02 at the product owner's
+Status: **live since 2026-12-02** (migration `20261102350000_add_restaurant_opened_on.sql`, data `supabase/data/enrichment/new_openings/`, the mark on the restaurant page). Written 2026-12-02 at the product owner's
 request: "een stap voor Michelin en andere lijsten zijn, een soort newest
 finds waar alleen maar restaurants in staan die in het afgelopen jaar
 geopend zijn. Hier zouden we ook op de website mooie lijsten kunnen maken

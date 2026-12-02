@@ -6,6 +6,22 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-12-02 — Opening dates for the Selection; Fresh find
+
+| | |
+|---|---|
+| Applied | 2026-12-02, to production, at the product owner's request ("Yes, apply"). Migration first (ledger 218/218), then one guarded transaction; read back: 30 restaurants dated, 6 in `restaurants_new_openings` |
+| Migration | `20261102350000_add_restaurant_opened_on.sql`: `opened_on`, `opened_on_precision`, `opened_on_source_url`, `opened_on_verified_on` on `restaurants`, and the view `restaurants_new_openings` |
+| Data files | `supabase/data/enrichment/new_openings/`: the research for all 62 Selection restaurants, the 30 rows imported and why |
+
+**Sources.** The venue's own site or announcement, then chef or group, then press that states the date. Never Google's "opened in", a first review or an article's date. Dates nobody confirmed stay blank. Four dates the research held as unclear were confirmed by the product owner (Élan November 2026, Sushi Oodo September 2026, Tacite April 2026, Dame aan de Kade January 2026), stored at month precision.
+
+**Fresh find today:** Dame aan de Kade, Tacite, Sushi Oodo, Élan, Enoteca Capri, Parea. A restaurant leaves the list by itself twelve months after it opened.
+
+**Found on the way, not changed:** Pikaar reopened in Riethoven after its starred Hilvarenbeek restaurant closed on 24 August 2025 (its award data should be checked); albumantwerpen.be shows unrelated content; Roze Gastro's site shows "opening soon".
+
+---
+
 # 2026-12-02 — Selection: Jus & Pepper, Bar Bet (Utrecht), Bistro LOF (Leersum) (QA-609)
 
 | | |

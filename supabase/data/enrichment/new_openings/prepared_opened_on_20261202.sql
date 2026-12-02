@@ -1,4 +1,6 @@
--- APPLY ONLY AFTER migration 20261102350000. Written 2026-12-02.
+-- APPLIED to production 2026-12-02 after migration 20261102350000, with the
+-- product owner's approval ("Yes, apply"); read back: 30 dates, 6 Fresh finds.
+-- Written 2026-12-02.
 --
 -- Opening dates for 30 Mantelier Selection restaurants: every date the
 -- research of 2026-12-02 confirmed from an acceptable source (own site or
