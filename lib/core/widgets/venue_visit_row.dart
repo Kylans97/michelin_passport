@@ -47,15 +47,11 @@ class VenueVisitRow extends StatelessWidget {
       color: Colors.transparent,
       child: InkWell(
         onTap: onTap,
-        borderRadius: BorderRadius.circular(CsRadius.medium),
-        child: Container(
-          width: double.infinity,
-          padding: const EdgeInsets.all(CsSpacing.base),
-          decoration: BoxDecoration(
-            color: AppColors.warmWhite,
-            borderRadius: BorderRadius.circular(CsRadius.medium),
-            border: Border.all(color: AppColors.subtleBorderLight),
-          ),
+        // A plain row since 2026-12-02, hairlines between visits from the
+        // card around it, not a bordered box each (DESIGN.md: borders
+        // separate, they don't box).
+        child: Padding(
+          padding: const EdgeInsets.symmetric(vertical: CsSpacing.md),
           child: Row(
             children: [
               Expanded(
@@ -116,25 +112,14 @@ class VenueVisitStatusRow extends StatelessWidget {
   });
 
   @override
-  Widget build(BuildContext context) => Container(
+  // A line of text since 2026-12-02, not a bordered box: an empty or
+  // loading state is a sentence, not a block. [icon] is kept for the
+  // callers but no longer drawn.
+  Widget build(BuildContext context) => SizedBox(
     width: double.infinity,
-    padding: const EdgeInsets.all(CsSpacing.base),
-    decoration: BoxDecoration(
-      color: AppColors.warmWhite,
-      borderRadius: BorderRadius.circular(CsRadius.medium),
-      border: Border.all(color: AppColors.subtleBorderLight),
-    ),
-    child: Row(
-      children: [
-        Icon(icon, color: AppColors.taupe, size: 18),
-        const SizedBox(width: CsSpacing.sm),
-        Expanded(
-          child: Text(
-            message,
-            style: CsTypography.metadata.copyWith(color: AppColors.taupe),
-          ),
-        ),
-      ],
+    child: Text(
+      message,
+      style: CsTypography.metadata.copyWith(color: AppColors.taupe),
     ),
   );
 }

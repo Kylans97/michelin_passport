@@ -50,7 +50,7 @@ import 'widgets/event_friends_going_section.dart';
 import 'widgets/event_friends_interested_section.dart';
 import 'widgets/event_intent_controls.dart';
 import 'widgets/event_meta_section.dart';
-import 'widgets/event_section_heading.dart';
+import '../../core/widgets/detail_section_heading.dart';
 import '../../core/widgets/app_network_image.dart';
 import '../../core/theme/cs_fonts.dart';
 
@@ -1140,7 +1140,7 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
                     VenueAboutSection(
                       text: event.description,
                       heading: 'About',
-                      headingStyle: eventSectionHeadingStyle,
+                      headingStyle: detailSectionHeadingStyle,
                     ),
                   ],
 
@@ -1154,7 +1154,7 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
 
                   if (_venues.hotels.isNotEmpty) ...[
                     const SectionDivider(),
-                    const EventSectionHeading('Hotels'),
+                    const DetailSectionHeading('Hotels'),
                     const SizedBox(height: CsSpacing.md),
                     for (var i = 0; i < _venues.hotels.length; i++) ...[
                       if (i > 0) const SizedBox(height: 10),
@@ -1169,7 +1169,7 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
                   // host or hold the evening.
                   if (_vineyards.isNotEmpty) ...[
                     const SectionDivider(),
-                    const EventSectionHeading('Wine estates'),
+                    const DetailSectionHeading('Wine estates'),
                     const SizedBox(height: CsSpacing.md),
                     for (var i = 0; i < _vineyards.length; i++) ...[
                       if (i > 0) const SizedBox(height: 10),
@@ -1191,7 +1191,7 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
                   // variable definitions).
                   if (hasLocationSection) ...[
                     const SectionDivider(),
-                    const EventSectionHeading('Location'),
+                    const DetailSectionHeading('Location'),
                     const SizedBox(height: CsSpacing.md),
                     Text(
                       event.address!,

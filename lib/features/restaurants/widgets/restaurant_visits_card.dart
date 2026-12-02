@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../../core/constants/app_colors.dart';
 import '../../../core/widgets/venue_visit_row.dart';
 import '../../../models/restaurant.dart';
 import '../../../models/visit.dart';
@@ -55,7 +56,12 @@ class RestaurantVisitsCard extends StatelessWidget {
     return Column(
       children: [
         for (var i = 0; i < visits.length; i++) ...[
-          if (i > 0) const SizedBox(height: 10),
+          if (i > 0)
+            const Divider(
+              height: 1,
+              thickness: 0.5,
+              color: AppColors.subtleBorderLight,
+            ),
           VenueVisitRow(
             date: visits[i].visitedOn,
             rating: visits[i].rating,

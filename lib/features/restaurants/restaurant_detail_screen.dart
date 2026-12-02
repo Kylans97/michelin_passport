@@ -1,3 +1,5 @@
+import '../../core/widgets/detail_section_heading.dart';
+import '../../core/widgets/venue_address_lines.dart';
 import 'dart:async';
 import 'package:flutter/material.dart';
 import '../editor_notes/venue_editor_note.dart';
@@ -58,7 +60,6 @@ import '../passport/widgets/add_visit_flow.dart';
 import 'award_history_screen.dart';
 import 'widgets/award_history_action.dart';
 import 'widgets/restaurant_hero.dart';
-import 'widgets/restaurant_info_card.dart';
 import 'widgets/restaurant_visits_card.dart';
 import '../notifications/push_service.dart';
 import '../friends/widgets/venue_friends_been_row.dart';
@@ -983,9 +984,26 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
 
                   const SectionDivider(),
 
+                  // Our own editorial voice (20261102150000), never mixed
+                  // with the venue's own About. Since 2026-12-02 it opens
+                  // the page, straight after the introduction: it is why a
+                  // member would go, so it comes before the practical part.
+                  VenueEditorNote(
+                    venueType: 'restaurant',
+                    venueId: widget.restaurant.id,
+                    venueName: widget.restaurant.name,
+                    allowEdit: !widget.isPreview,
+                    leadingDivider: false,
+                    trailingDivider: true,
+                  ),
+
                   // ── Venue utilities — Directions/Website/Call only.
                   // Wishlist lives solely in the hero; there is no second
                   // Wishlist control here (UI Consistency Step 1E).
+                  VenueAddressLines(
+                    address: restaurant.address,
+                    phone: restaurant.phone,
+                  ),
                   VenueUtilityActions(
                     onOpenMaps: _openMaps,
                     onOpenInstagram: _instagramHandle == null
@@ -1003,47 +1021,19 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                     // Member lists (20261102100000) and groups
                     // (20261102130000). In a manager's preview they stay
                     // visible but do nothing, like the heart.
-                  ),
-
-                  const SectionDivider(),
-
-                  if (VenueOpeningHoursSection.hasContent(
-                    _openingHours,
-                    _closures,
-                  )) ...[
-                    VenueOpeningHoursSection(
-                      hours: _openingHours,
-                      closures: _closures,
-                    ),
-                    const SectionDivider(),
-                  ],
-
-                  // ── Planning — a distinct intent from recording a visit
-                  // that already happened: creates a planned_venues row
-                  // (future intention / trip planning), never a visits
-                  // row. Kept in its own compact section rather than
-                  // beneath the utility row, where it previously read as
-                  // a disconnected, loose action.
-                  Text(
-                    'PLAN YOUR VISIT',
-                    style: CsTypography.eyebrow.copyWith(
-                      color: AppColors.taupe,
-                    ),
-                  ),
-                  const SizedBox(height: CsSpacing.sm),
-                  // The member's own actions sit with planning (product
-                  // owner, 2026-11-30: "add to list en share to group …
-                  // bij het blok plan your visit … staat denk ik veel
-                  // mooier"), no longer under Directions and Website.
-                  Wrap(
-                    spacing: CsSpacing.lg,
-                    children: [
-                      SubtleTextAction(
+                    //
+                    // Plan, list and share as one quiet row under Directions
+                    // and Call (2026-12-02), instead of a PLAN YOUR VISIT
+                    // label over three loose links.
+                    secondary: [
+                      VenueSecondaryAction(
+                        icon: Icons.event_note_outlined,
                         label: 'Plan visit',
                         onTap: _openPlanVisit,
                       ),
-                      SubtleTextAction(
-                        label: 'Add to a list',
+                      VenueSecondaryAction(
+                        icon: Icons.bookmark_add_outlined,
+                        label: 'Add to list',
                         onTap: widget.isPreview
                             ? () {}
                             : () => showAddToMemberListSheet(
@@ -1053,8 +1043,10 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                                 venueName: widget.restaurant.name,
                               ),
                       ),
-                      SubtleTextAction(
-                        label: 'Share to a group',
+                      VenueSecondaryAction(
+                        icon: Icons.ios_share_rounded,
+                        label: 'Share',
+                        semanticsLabel: 'Share to a group',
                         onTap: widget.isPreview
                             ? () {}
                             : () => showShareToGroupSheet(
@@ -1069,12 +1061,63 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                     ],
                   ),
 
-                  if (isAuthenticated && latestVisit != null) ...[
+                  if (VenueOpeningHoursSection.hasContent(
+                    _openingHours,
+                    _closures,
+                  )) ...[
                     const SectionDivider(),
-                    VenueScoreHeader(
-                      noun: 'visit',
-                      date: latestVisit.visitedOn,
+                    VenueOpeningHoursSection(
+                      hours: _openingHours,
+                      closures: _closures,
                     ),
+                  ],
+
+                  // ── Planning — a distinct intent from recording a visit
+                  // that already happened: creates a planned_venues row
+                  // (future intention / trip planning), never a visits
+                  // row. Kept in its own compact section rather than
+                  // beneath the utility row, where it previously read as
+                  // a disconnected, loose action.
+                  if (aboutText != null) ...[
+                    const SectionDivider(),
+                    VenueAboutSection(
+                      text: aboutText,
+                      heading: 'About',
+                      headingStyle: detailSectionHeadingStyle,
+                    ),
+                  ],
+
+                  if (_team.isNotEmpty) ...[
+                    const SectionDivider(),
+                    VenueTeamSection(members: _team, venueType: 'restaurant'),
+                  ],
+
+                  if (_signatureDish case final dish?) ...[
+                    const SectionDivider(),
+                    VenueSignatureDishSection(dish: dish),
+                  ],
+
+                  const SectionDivider(),
+
+                  // ── History — recording a visit that already happened.
+                  // "Add another visit"/"Add your first visit" lives here,
+                  // beside the history it belongs to, never as a large
+                  // top-of-screen CTA competing with venue navigation.
+                  Row(
+                    crossAxisAlignment: CrossAxisAlignment.center,
+                    children: [
+                      Expanded(child: DetailSectionHeading('Your visits')),
+                      SubtleTextAction(
+                        label: _isVisited
+                            ? 'Add another visit'
+                            : 'Add your first visit',
+                        onTap: _openAddVisitSheet,
+                      ),
+                    ],
+                  ),
+                  // Your own score sits with your visits since 2026-12-02,
+                  // not in a SCORES block of its own near the top.
+                  if (isAuthenticated && latestVisit != null) ...[
                     const SizedBox(height: CsSpacing.md),
                     VenueOverallScore(
                       overall: latestVisit.rating,
@@ -1102,56 +1145,6 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                       ],
                     ),
                   ],
-
-                  // Our own editorial voice (20261102150000), above the
-                  // venue's own About and never mixed with it.
-                  VenueEditorNote(
-                    venueType: 'restaurant',
-                    venueId: widget.restaurant.id,
-                    venueName: widget.restaurant.name,
-                    allowEdit: !widget.isPreview,
-                  ),
-
-                  if (aboutText != null) ...[
-                    const SectionDivider(),
-                    VenueAboutSection(text: aboutText),
-                  ],
-
-                  if (_team.isNotEmpty) ...[
-                    const SectionDivider(),
-                    VenueTeamSection(members: _team, venueType: 'restaurant'),
-                  ],
-
-                  if (_signatureDish case final dish?) ...[
-                    const SectionDivider(),
-                    VenueSignatureDishSection(dish: dish),
-                  ],
-
-                  const SectionDivider(),
-
-                  // ── History — recording a visit that already happened.
-                  // "Add another visit"/"Add your first visit" lives here,
-                  // beside the history it belongs to, never as a large
-                  // top-of-screen CTA competing with venue navigation.
-                  Row(
-                    crossAxisAlignment: CrossAxisAlignment.center,
-                    children: [
-                      Expanded(
-                        child: Text(
-                          'YOUR VISITS',
-                          style: CsTypography.eyebrow.copyWith(
-                            color: AppColors.taupe,
-                          ),
-                        ),
-                      ),
-                      SubtleTextAction(
-                        label: _isVisited
-                            ? 'Add another visit'
-                            : 'Add your first visit',
-                        onTap: _openAddVisitSheet,
-                      ),
-                    ],
-                  ),
                   const SizedBox(height: CsSpacing.md),
                   RestaurantVisitsCard(
                     isAuthenticated: isAuthenticated,
@@ -1162,14 +1155,9 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                     onReturn: _refreshVisits,
                   ),
 
+                  // Your photos under your visits, without a label of
+                  // their own; nothing shows when there are none.
                   if (latestVisit != null) ...[
-                    const SectionDivider(),
-                    Text(
-                      'PERSONAL PHOTOS',
-                      style: CsTypography.eyebrow.copyWith(
-                        color: AppColors.taupe,
-                      ),
-                    ),
                     const SizedBox(height: CsSpacing.md),
                     PersonalPhotosPreview(latestVisitId: latestVisit.id),
                   ],
@@ -1205,12 +1193,7 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
 
                   if (hasHotelBadge) ...[
                     const SectionDivider(),
-                    Text(
-                      'AT THIS HOTEL',
-                      style: CsTypography.eyebrow.copyWith(
-                        color: AppColors.taupe,
-                      ),
-                    ),
+                    const DetailSectionHeading('At this hotel'),
                     const SizedBox(height: CsSpacing.md),
                     LinkedVenueRow(
                       name: restaurant.hotelName!,
@@ -1231,11 +1214,6 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                       events: _hostedEvents,
                       onTapEvent: _openEvent,
                     ),
-                  ],
-
-                  if (restaurant.address.isNotEmpty) ...[
-                    const SectionDivider(),
-                    RestaurantInfoCard(restaurant: restaurant),
                   ],
                 ],
               ),

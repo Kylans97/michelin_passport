@@ -9,6 +9,7 @@ import '../../models/published_venue_photo.dart';
 import '../constants/app_colors.dart';
 import '../theme/cs_spacing.dart';
 import '../theme/cs_typography.dart';
+import 'collapsed_app_bar_title.dart';
 import 'editorial_back_button.dart';
 import 'framed_image.dart';
 import 'follow_toggle_button.dart';
@@ -305,11 +306,15 @@ class _VenueDetailHeroState extends State<VenueDetailHero> {
             ),
           ),
       ],
-      title: Text(
-        title,
-        maxLines: 1,
-        overflow: TextOverflow.ellipsis,
-        style: CsTypography.bodyMedium.copyWith(color: AppColors.textOnDark),
+      // Only once the hero's own large name has scrolled away
+      // (2026-12-02): never the name twice on one screen.
+      title: CollapsedAppBarTitle(
+        child: Text(
+          title,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+          style: CsTypography.bodyMedium.copyWith(color: AppColors.textOnDark),
+        ),
       ),
       flexibleSpace: FlexibleSpaceBar(
         collapseMode: CollapseMode.parallax,
@@ -620,24 +625,24 @@ class VenueHeroBadge extends StatelessWidget {
   const VenueHeroBadge({super.key, required this.icon, required this.label});
 
   @override
-  Widget build(BuildContext context) => Container(
-    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 5),
-    decoration: BoxDecoration(
-      color: Colors.white.withValues(alpha: 0.1),
-      borderRadius: BorderRadius.circular(CsRadius.pill),
-      border: Border.all(
-        color: AppColors.textOnDark.withValues(alpha: 0.25),
-        width: 0.5,
-      ),
-    ),
+  // Plain text with its small icon since 2026-12-02, no pill around it:
+  // it is only shown, nothing is chosen (DESIGN.md, Chips).
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.symmetric(vertical: 2),
     child: Row(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Icon(icon, size: 12, color: AppColors.textOnDark),
-        const SizedBox(width: 5),
-        Text(
-          label,
-          style: CsTypography.smallLabel.copyWith(color: AppColors.textOnDark),
+        Icon(icon, size: 13, color: AppColors.secondaryOnDark),
+        const SizedBox(width: 6),
+        Flexible(
+          child: Text(
+            label,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+            style: CsTypography.metadata.copyWith(
+              color: AppColors.textOnDark.withValues(alpha: 0.88),
+            ),
+          ),
         ),
       ],
     ),

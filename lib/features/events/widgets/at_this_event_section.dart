@@ -3,7 +3,7 @@ import '../../../core/constants/app_colors.dart';
 import '../../../core/theme/cs_spacing.dart';
 import '../../../models/restaurant.dart';
 import 'event_participant_row.dart';
-import 'event_section_heading.dart';
+import '../../../core/widgets/detail_section_heading.dart';
 
 /// Events Recognition V2 — is a canonical [Restaurant] eligible to appear
 /// in [AtThisEventSection]? True when it currently holds at least one
@@ -139,7 +139,7 @@ class AtThisEventSection extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        const EventSectionHeading('At this event'),
+        const DetailSectionHeading('At this event'),
         const SizedBox(height: CsSpacing.md),
         for (var i = 0; i < recognized.length; i++) ...[
           if (i > 0)

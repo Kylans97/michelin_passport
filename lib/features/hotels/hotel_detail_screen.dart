@@ -1,3 +1,5 @@
+import '../../core/widgets/detail_section_heading.dart';
+import '../../core/widgets/venue_address_lines.dart';
 import 'dart:async';
 import 'package:flutter/material.dart';
 import '../editor_notes/venue_editor_note.dart';
@@ -49,7 +51,6 @@ import '../restaurants/widgets/award_history_action.dart';
 import '../passport/widgets/add_visit_flow.dart';
 import 'award_history_screen.dart';
 import 'widgets/hotel_hero.dart';
-import 'widgets/hotel_info_card.dart';
 import 'widgets/hotel_restaurants_card.dart';
 import 'widgets/hotel_stays_card.dart';
 import '../notifications/push_service.dart';
@@ -755,9 +756,23 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
 
                   const SectionDivider(),
 
+                  // Our own editorial voice (20261102150000), never mixed
+                  // with the venue's own About. Since 2026-12-02 it opens
+                  // the page, straight after the introduction: it is why a
+                  // member would go, so it comes before the practical part.
+                  VenueEditorNote(
+                    venueType: 'hotel',
+                    venueId: widget.hotel.id,
+                    venueName: widget.hotel.name,
+                    allowEdit: !widget.isPreview,
+                    leadingDivider: false,
+                    trailingDivider: true,
+                  ),
+
                   // ── Venue utilities — Directions/Website/Call only.
                   // Wishlist lives solely in the hero; there is no second
                   // Wishlist control here (UI Consistency Step 1E).
+                  VenueAddressLines(address: hotel.address, phone: hotel.phone),
                   VenueUtilityActions(
                     onOpenMaps: _openMaps,
                     onOpenInstagram: _instagramHandle == null
@@ -775,36 +790,19 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
                     // Member lists (20261102100000) and groups
                     // (20261102130000). In a manager's preview they stay
                     // visible but do nothing, like the heart.
-                  ),
-
-                  const SectionDivider(),
-
-                  // ── Planning — a distinct intent from recording a stay
-                  // that already happened: creates a planned_venues row
-                  // (future intention / trip planning), never a visits
-                  // row. Kept in its own compact section rather than
-                  // beneath the utility row, where it previously read as
-                  // a disconnected, loose action.
-                  Text(
-                    'PLAN YOUR STAY',
-                    style: CsTypography.eyebrow.copyWith(
-                      color: AppColors.taupe,
-                    ),
-                  ),
-                  const SizedBox(height: CsSpacing.sm),
-                  // The member's own actions sit with planning (product
-                  // owner, 2026-11-30: "add to list en share to group …
-                  // bij het blok plan your visit … staat denk ik veel
-                  // mooier"), no longer under Directions and Website.
-                  Wrap(
-                    spacing: CsSpacing.lg,
-                    children: [
-                      SubtleTextAction(
+                    //
+                    // Plan, list and share as one quiet row under Directions
+                    // and Call (2026-12-02), instead of a PLAN YOUR STAY
+                    // label over three loose links.
+                    secondary: [
+                      VenueSecondaryAction(
+                        icon: Icons.event_note_outlined,
                         label: 'Plan stay',
                         onTap: _openPlanStay,
                       ),
-                      SubtleTextAction(
-                        label: 'Add to a list',
+                      VenueSecondaryAction(
+                        icon: Icons.bookmark_add_outlined,
+                        label: 'Add to list',
                         onTap: widget.isPreview
                             ? () {}
                             : () => showAddToMemberListSheet(
@@ -814,8 +812,10 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
                                 venueName: widget.hotel.name,
                               ),
                       ),
-                      SubtleTextAction(
-                        label: 'Share to a group',
+                      VenueSecondaryAction(
+                        icon: Icons.ios_share_rounded,
+                        label: 'Share',
+                        semanticsLabel: 'Share to a group',
                         onTap: widget.isPreview
                             ? () {}
                             : () => showShareToGroupSheet(
@@ -830,9 +830,52 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
                     ],
                   ),
 
-                  if (isAuthenticated && latestStay != null) ...[
+                  // ── Planning — a distinct intent from recording a stay
+                  // that already happened: creates a planned_venues row
+                  // (future intention / trip planning), never a visits
+                  // row. Kept in its own compact section rather than
+                  // beneath the utility row, where it previously read as
+                  // a disconnected, loose action.
+                  if (aboutText != null) ...[
                     const SectionDivider(),
-                    VenueScoreHeader(noun: 'stay', date: latestStay.visitedOn),
+                    VenueAboutSection(
+                      text: aboutText,
+                      heading: 'About',
+                      headingStyle: detailSectionHeadingStyle,
+                    ),
+                  ],
+
+                  if (_team.isNotEmpty) ...[
+                    const SectionDivider(),
+                    VenueTeamSection(members: _team, venueType: 'hotel'),
+                  ],
+
+                  if (_signatureDish case final dish?) ...[
+                    const SectionDivider(),
+                    VenueSignatureDishSection(dish: dish),
+                  ],
+
+                  const SectionDivider(),
+
+                  // ── History — recording a stay that already happened.
+                  // "Add another stay"/"Add your first stay" lives here,
+                  // beside the history it belongs to, never as a large
+                  // top-of-screen CTA competing with venue navigation.
+                  Row(
+                    crossAxisAlignment: CrossAxisAlignment.center,
+                    children: [
+                      Expanded(child: DetailSectionHeading('Your stays')),
+                      SubtleTextAction(
+                        label: _stays.isNotEmpty
+                            ? 'Add another stay'
+                            : 'Add your first stay',
+                        onTap: _openAddStaySheet,
+                      ),
+                    ],
+                  ),
+                  // Your own score sits with your stays since 2026-12-02,
+                  // not in a SCORES block of its own near the top.
+                  if (isAuthenticated && latestStay != null) ...[
                     const SizedBox(height: CsSpacing.md),
                     VenueOverallScore(
                       overall: latestStay.rating,
@@ -856,56 +899,6 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
                       ],
                     ),
                   ],
-
-                  // Our own editorial voice (20261102150000), above the
-                  // venue's own About and never mixed with it.
-                  VenueEditorNote(
-                    venueType: 'hotel',
-                    venueId: widget.hotel.id,
-                    venueName: widget.hotel.name,
-                    allowEdit: !widget.isPreview,
-                  ),
-
-                  if (aboutText != null) ...[
-                    const SectionDivider(),
-                    VenueAboutSection(text: aboutText),
-                  ],
-
-                  if (_team.isNotEmpty) ...[
-                    const SectionDivider(),
-                    VenueTeamSection(members: _team, venueType: 'hotel'),
-                  ],
-
-                  if (_signatureDish case final dish?) ...[
-                    const SectionDivider(),
-                    VenueSignatureDishSection(dish: dish),
-                  ],
-
-                  const SectionDivider(),
-
-                  // ── History — recording a stay that already happened.
-                  // "Add another stay"/"Add your first stay" lives here,
-                  // beside the history it belongs to, never as a large
-                  // top-of-screen CTA competing with venue navigation.
-                  Row(
-                    crossAxisAlignment: CrossAxisAlignment.center,
-                    children: [
-                      Expanded(
-                        child: Text(
-                          'YOUR STAYS',
-                          style: CsTypography.eyebrow.copyWith(
-                            color: AppColors.taupe,
-                          ),
-                        ),
-                      ),
-                      SubtleTextAction(
-                        label: _stays.isNotEmpty
-                            ? 'Add another stay'
-                            : 'Add your first stay',
-                        onTap: _openAddStaySheet,
-                      ),
-                    ],
-                  ),
                   const SizedBox(height: CsSpacing.md),
                   HotelStaysCard(
                     isAuthenticated: isAuthenticated,
@@ -916,14 +909,9 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
                     onReturn: _refreshStays,
                   ),
 
+                  // Your photos under your stays, without a label of
+                  // their own; nothing shows when there are none.
                   if (latestStay != null) ...[
-                    const SectionDivider(),
-                    Text(
-                      'PERSONAL PHOTOS',
-                      style: CsTypography.eyebrow.copyWith(
-                        color: AppColors.taupe,
-                      ),
-                    ),
                     const SizedBox(height: CsSpacing.md),
                     PersonalPhotosPreview(latestVisitId: latestStay.id),
                   ],
@@ -959,12 +947,7 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
 
                   if (hotel.hasMichelinRestaurant) ...[
                     const SectionDivider(),
-                    Text(
-                      'DINING',
-                      style: CsTypography.eyebrow.copyWith(
-                        color: AppColors.taupe,
-                      ),
-                    ),
+                    const DetailSectionHeading('Dining'),
                     const SizedBox(height: CsSpacing.md),
                     HotelRestaurantsCard(future: _linkedRestaurantsFuture),
                   ],
@@ -977,11 +960,6 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
                       events: _hostedEvents,
                       onTapEvent: _openEvent,
                     ),
-                  ],
-
-                  if (hotel.address.isNotEmpty) ...[
-                    const SectionDivider(),
-                    HotelInfoCard(hotel: hotel),
                   ],
                 ],
               ),

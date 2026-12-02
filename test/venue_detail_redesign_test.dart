@@ -22,6 +22,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:michelin_passport/core/widgets/venue_address_lines.dart';
 import 'package:michelin_passport/core/constants/app_colors.dart';
 import 'package:michelin_passport/core/widgets/follow_toggle_button.dart';
 import 'package:michelin_passport/core/widgets/key_row.dart';
@@ -35,10 +36,8 @@ import 'package:michelin_passport/core/widgets/venue_score_strip.dart';
 import 'package:michelin_passport/core/widgets/venue_utility_actions.dart';
 import 'package:michelin_passport/core/widgets/venue_visit_row.dart';
 import 'package:michelin_passport/features/hotels/widgets/hotel_hero.dart';
-import 'package:michelin_passport/features/hotels/widgets/hotel_info_card.dart';
 import 'package:michelin_passport/features/hotels/widgets/hotel_stays_card.dart';
 import 'package:michelin_passport/features/restaurants/widgets/restaurant_hero.dart';
-import 'package:michelin_passport/features/restaurants/widgets/restaurant_info_card.dart';
 import 'package:michelin_passport/features/restaurants/widgets/restaurant_visits_card.dart';
 import 'package:michelin_passport/models/hotel.dart';
 import 'package:michelin_passport/models/published_venue_photo.dart';
@@ -375,70 +374,65 @@ void main() {
       },
     );
 
-    testWidgets(
-      'tapping the left chevron goes back to the previous page',
-      (tester) async {
-        await tester.pumpWidget(
-          _wrapSliver(
-            VenueDetailHero(
-              title: 'Venue',
-              imageUrls: const [
-                'https://example.com/restaurants/test/0.jpg',
-                'https://example.com/restaurants/test/1.jpg',
-              ],
-              isWishlisted: false,
-              wishlistSaving: false,
-              onTapWishlist: () {},
-            ),
+    testWidgets('tapping the left chevron goes back to the previous page', (
+      tester,
+    ) async {
+      await tester.pumpWidget(
+        _wrapSliver(
+          VenueDetailHero(
+            title: 'Venue',
+            imageUrls: const [
+              'https://example.com/restaurants/test/0.jpg',
+              'https://example.com/restaurants/test/1.jpg',
+            ],
+            isWishlisted: false,
+            wishlistSaving: false,
+            onTapWishlist: () {},
           ),
-        );
-        await tester.pumpAndSettle();
+        ),
+      );
+      await tester.pumpAndSettle();
 
-        // Get to photo 2 first via the right chevron, exactly as a person
-        // would, then use the left chevron to come back.
-        await tester.tap(find.byIcon(Icons.chevron_right_rounded));
-        await tester.pumpAndSettle();
-        await tester.tap(find.byIcon(Icons.chevron_left_rounded));
-        await tester.pumpAndSettle();
+      // Get to photo 2 first via the right chevron, exactly as a person
+      // would, then use the left chevron to come back.
+      await tester.tap(find.byIcon(Icons.chevron_right_rounded));
+      await tester.pumpAndSettle();
+      await tester.tap(find.byIcon(Icons.chevron_left_rounded));
+      await tester.pumpAndSettle();
 
-        final pageView = tester.widget<PageView>(find.byType(PageView));
-        expect(pageView.controller!.page, 0);
-        expect(find.byIcon(Icons.chevron_left_rounded), findsNothing);
-        expect(find.byIcon(Icons.chevron_right_rounded), findsOneWidget);
-      },
-    );
+      final pageView = tester.widget<PageView>(find.byType(PageView));
+      expect(pageView.controller!.page, 0);
+      expect(find.byIcon(Icons.chevron_left_rounded), findsNothing);
+      expect(find.byIcon(Icons.chevron_right_rounded), findsOneWidget);
+    });
 
-    testWidgets(
-      'the chevron tap target is comfortably larger than its glyph',
-      (tester) async {
-        await tester.pumpWidget(
-          _wrapSliver(
-            VenueDetailHero(
-              title: 'Venue',
-              imageUrls: const [
-                'https://example.com/restaurants/test/0.jpg',
-                'https://example.com/restaurants/test/1.jpg',
-              ],
-              isWishlisted: false,
-              wishlistSaving: false,
-              onTapWishlist: () {},
-            ),
+    testWidgets('the chevron tap target is comfortably larger than its glyph', (
+      tester,
+    ) async {
+      await tester.pumpWidget(
+        _wrapSliver(
+          VenueDetailHero(
+            title: 'Venue',
+            imageUrls: const [
+              'https://example.com/restaurants/test/0.jpg',
+              'https://example.com/restaurants/test/1.jpg',
+            ],
+            isWishlisted: false,
+            wishlistSaving: false,
+            onTapWishlist: () {},
           ),
-        );
-        await tester.pumpAndSettle();
+        ),
+      );
+      await tester.pumpAndSettle();
 
-        final glyphFinder = find.byIcon(Icons.chevron_right_rounded);
-        final tapTargetSize = tester.getSize(
-          find.ancestor(
-            of: glyphFinder,
-            matching: find.byType(GestureDetector),
-          ),
-        );
-        final glyphSize = tester.getSize(glyphFinder);
-        expect(tapTargetSize.width, greaterThan(glyphSize.width * 1.5));
-        expect(tapTargetSize.height, greaterThan(glyphSize.height * 1.5));
-      },
-    );
+      final glyphFinder = find.byIcon(Icons.chevron_right_rounded);
+      final tapTargetSize = tester.getSize(
+        find.ancestor(of: glyphFinder, matching: find.byType(GestureDetector)),
+      );
+      final glyphSize = tester.getSize(glyphFinder);
+      expect(tapTargetSize.width, greaterThan(glyphSize.width * 1.5));
+      expect(tapTargetSize.height, greaterThan(glyphSize.height * 1.5));
+    });
 
     testWidgets(
       'the SingleChildScrollView text overlay no longer absorbs pointer '
@@ -1035,9 +1029,7 @@ void main() {
 
   group('VenueUtilityActions — utility action row (Step 1D §7-11)', () {
     testWidgets('only Directions when nothing else is available — no dead '
-        'Call button, and Share is never offered at all', (
-      tester,
-    ) async {
+        'Call button, and Share is never offered at all', (tester) async {
       await tester.pumpWidget(_wrap(VenueUtilityActions(onOpenMaps: () {})));
       expect(find.text('Directions'), findsOneWidget);
       expect(find.text('Website'), findsNothing);
@@ -1189,7 +1181,8 @@ void main() {
       expect(find.textContaining('Overall'), findsNothing);
     });
 
-    testWidgets('status row shows icon and message', (tester) async {
+    // A line of text since 2026-12-02, no box and no icon.
+    testWidgets('status row shows its message as plain text', (tester) async {
       await tester.pumpWidget(
         _wrap(
           const VenueVisitStatusRow(
@@ -1198,7 +1191,7 @@ void main() {
           ),
         ),
       );
-      expect(find.byIcon(Icons.lock_outline_rounded), findsOneWidget);
+      expect(find.byIcon(Icons.lock_outline_rounded), findsNothing);
       expect(find.text('Sign in to save visits.'), findsOneWidget);
     });
   });
@@ -1352,75 +1345,37 @@ void main() {
     });
   });
 
-  group('RestaurantInfoCard / HotelInfoCard — no duplicate city/country '
-      '(§4, §11)', () {
-    testWidgets('RestaurantInfoCard shows only the address, never '
-        'city/country (already shown once, under the hero)', (tester) async {
-      final restaurant = _restaurant(address: '112 Rue du Faubourg');
+  // Venue page pass (2026-12-02): address and phone moved from a
+  // PRACTICAL INFORMATION block at the foot of the page to VenueAddressLines,
+  // right above Directions and Call. The old cards are gone.
+  group('VenueAddressLines', () {
+    testWidgets('shows only the address and phone, never city/country '
+        '(already shown once, under the hero)', (tester) async {
       await tester.pumpWidget(
-        _wrap(RestaurantInfoCard(restaurant: restaurant)),
-      );
-      expect(find.text('112 Rue du Faubourg'), findsOneWidget);
-      expect(find.textContaining('Paris'), findsNothing);
-      expect(find.textContaining('France'), findsNothing);
-    });
-
-    testWidgets('RestaurantInfoCard renders nothing for an empty address', (
-      tester,
-    ) async {
-      await tester.pumpWidget(
-        _wrap(RestaurantInfoCard(restaurant: _restaurant(address: ''))),
-      );
-      expect(find.byType(Icon), findsNothing);
-    });
-
-    testWidgets(
-      'Restaurant Enrichment Step 1D: heading is PRACTICAL INFORMATION, '
-      'not LOCATION, now that phone can appear alongside the address',
-      (tester) async {
-        await tester.pumpWidget(
-          _wrap(RestaurantInfoCard(restaurant: _restaurant())),
-        );
-        expect(find.text('PRACTICAL INFORMATION'), findsOneWidget);
-        expect(find.text('LOCATION'), findsNothing);
-      },
-    );
-
-    testWidgets('shows the phone number when present, alongside the '
-        'address', (tester) async {
-      final restaurant = _restaurant(
-        address: 'Heuvellaan 21, 3016 GL Rotterdam',
-        phone: '+31 (0)10 436 07 66',
-      );
-      await tester.pumpWidget(
-        _wrap(RestaurantInfoCard(restaurant: restaurant)),
+        _wrap(
+          const VenueAddressLines(
+            address: 'Heuvellaan 21, 3016 GL Rotterdam',
+            phone: '+31 (0)10 436 07 66',
+          ),
+        ),
       );
       expect(find.text('Heuvellaan 21, 3016 GL Rotterdam'), findsOneWidget);
       expect(find.text('+31 (0)10 436 07 66'), findsOneWidget);
+      expect(find.text('PRACTICAL INFORMATION'), findsNothing);
     });
 
-    testWidgets('no phone line at all when phone is null', (tester) async {
-      await tester.pumpWidget(
-        _wrap(RestaurantInfoCard(restaurant: _restaurant(phone: null))),
-      );
-      // Exactly two Text widgets: the eyebrow heading and the address —
-      // no third line rendered for an absent phone.
-      expect(find.byType(Text), findsNWidgets(2));
+    testWidgets('no phone line when phone is null or blank', (tester) async {
+      for (final phone in [null, '   ']) {
+        await tester.pumpWidget(
+          _wrap(VenueAddressLines(address: '1-5-6 Otemachi', phone: phone)),
+        );
+        expect(find.byType(Text), findsOneWidget);
+      }
     });
 
-    testWidgets('a blank/whitespace-only phone is treated the same as '
-        'absent', (tester) async {
-      await tester.pumpWidget(
-        _wrap(RestaurantInfoCard(restaurant: _restaurant(phone: '   '))),
-      );
-      expect(find.byType(Text), findsNWidgets(2));
-    });
-
-    testWidgets('HotelInfoCard shows only the address', (tester) async {
-      final hotel = _hotel(address: '1-5-6 Otemachi');
-      await tester.pumpWidget(_wrap(HotelInfoCard(hotel: hotel)));
-      expect(find.text('1-5-6 Otemachi'), findsOneWidget);
-      expect(find.textContaining('Paris'), findsNothing);
+    testWidgets('renders nothing without address or phone', (tester) async {
+      await tester.pumpWidget(_wrap(const VenueAddressLines(address: '')));
+      expect(find.byType(Text), findsNothing);
     });
   });
 
@@ -1627,7 +1582,6 @@ void main() {
       );
     }
   });
-
 
   group('VenueAboutSection — conditional seam (§19-21, §36)', () {
     testWidgets('renders nothing when no data exists — never a "No '

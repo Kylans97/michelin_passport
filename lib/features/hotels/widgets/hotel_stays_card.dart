@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import '../../../core/constants/app_colors.dart';
 import '../../../core/widgets/venue_visit_row.dart';
 import '../../../models/hotel.dart';
 import '../../../models/visit.dart';
@@ -55,7 +56,12 @@ class HotelStaysCard extends StatelessWidget {
     return Column(
       children: [
         for (var i = 0; i < stays.length; i++) ...[
-          if (i > 0) const SizedBox(height: 10),
+          if (i > 0)
+            const Divider(
+              height: 1,
+              thickness: 0.5,
+              color: AppColors.subtleBorderLight,
+            ),
           VenueVisitRow(
             date: stays[i].visitedOn,
             rating: stays[i].rating,
@@ -63,8 +69,7 @@ class HotelStaysCard extends StatelessWidget {
               await Navigator.push(
                 context,
                 MaterialPageRoute(
-                  builder: (_) =>
-                      StayDetailScreen(
+                  builder: (_) => StayDetailScreen(
                     hotel: hotel,
                     stay: stays[i],
                     // Already on this hotel's page.

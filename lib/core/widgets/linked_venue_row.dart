@@ -7,7 +7,7 @@ import '../theme/cs_typography.dart';
 /// hotel's linked restaurants (DINING), or a restaurant's own related
 /// hotel (AT THIS HOTEL). The shared, Cs-token-based twin of the
 /// near-identical `_LinkedRestaurantRow` (HotelRestaurantsCard) and the
-/// hotel-link row previously buried inside `RestaurantInfoCard`. Tapping
+/// hotel-link row previously buried inside the old `RestaurantInfoCard`. Tapping
 /// opens the existing canonical RestaurantDetailScreen/HotelDetailScreen —
 /// unchanged, never a new detail screen.
 ///

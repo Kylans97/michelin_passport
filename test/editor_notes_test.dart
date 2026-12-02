@@ -134,6 +134,29 @@ void main() {
       expect(find.text("Write an editor's note"), findsOneWidget);
       expect(find.text("EDITOR'S NOTE"), findsNothing);
     });
+
+    // 2026-12-02: the note opens the venue page, so a long one folds.
+    testWidgets('a short note shows whole, without Read more', (tester) async {
+      await tester.pumpWidget(
+        _page(const EditorNoteSection(text: 'Go for the langoustine.')),
+      );
+      expect(find.text('Read more'), findsNothing);
+    });
+
+    testWidgets('a long note folds to five lines and opens on Read more', (
+      tester,
+    ) async {
+      final long = List.filled(
+        40,
+        'A memorable evening by the canal.',
+      ).join(' ');
+      await tester.pumpWidget(_page(EditorNoteSection(text: long)));
+      expect(tester.widget<Text>(find.text(long)).maxLines, 5);
+      await tester.tap(find.text('Read more'));
+      await tester.pump();
+      expect(tester.widget<Text>(find.text(long)).maxLines, isNull);
+      expect(find.text('Show less'), findsOneWidget);
+    });
   });
 
   group('VenueEditorNote', () {

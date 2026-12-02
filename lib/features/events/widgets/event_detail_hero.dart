@@ -4,6 +4,7 @@ import '../../../core/constants/app_colors.dart';
 import '../../../core/theme/cs_spacing.dart';
 import '../../../core/theme/cs_typography.dart';
 import '../../../core/widgets/cs_header_drawing.dart' show HeaderDrawingPalette;
+import '../../../core/widgets/collapsed_app_bar_title.dart';
 import '../../../core/widgets/editorial_back_button.dart';
 
 /// The current-generation hero for Event Detail (Events UI Consistency
@@ -76,6 +77,9 @@ import '../../../core/widgets/editorial_back_button.dart';
 /// [eventTypeLabel] showing, because a real photo benefits from the same
 /// legibility treatment once Event photography exists.
 class EventDetailHero extends StatelessWidget {
+  Widget _toolbarTitle(Widget text) =>
+      titleInToolbar ? text : CollapsedAppBarTitle(child: text);
+
   final String? title;
   final String? eventTypeLabel;
   final String? cityCountryLine;
@@ -95,8 +99,10 @@ class EventDetailHero extends StatelessWidget {
   /// the card and its page read as one (2026-12-02).
   final HeaderDrawingPalette palette;
 
-  /// Whether [title] also shows in the toolbar. Real Event Detail usage
-  /// (2026-12-02) puts the name on the hero only, once.
+  /// Whether [title] also shows in the toolbar while the hero is open.
+  /// Real Event Detail usage (2026-12-02) passes false: the toolbar then
+  /// shows the name only once the hero has scrolled away, so the name is
+  /// never on screen twice.
   final bool titleInToolbar;
 
   const EventDetailHero({
@@ -151,14 +157,16 @@ class EventDetailHero extends StatelessWidget {
                 ),
               ),
             ],
-      title: title == null || !titleInToolbar
+      title: title == null
           ? null
-          : Text(
-              title!,
-              maxLines: 1,
-              overflow: TextOverflow.ellipsis,
-              style: CsTypography.bodyMedium.copyWith(
-                color: AppColors.textOnDark,
+          : _toolbarTitle(
+              Text(
+                title!,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+                style: CsTypography.bodyMedium.copyWith(
+                  color: AppColors.textOnDark,
+                ),
               ),
             ),
       flexibleSpace: FlexibleSpaceBar(
