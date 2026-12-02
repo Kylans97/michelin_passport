@@ -140,3 +140,43 @@ read these tables yet (a separate step).
   `guide_coverage`. Never in gold.
 - La Liste: permission request drafted in
   `docs/Architecture/guide_inventory/LA_LISTE_PERMISSION_REQUEST.md`, not sent.
+
+---
+
+## Latin America's 50 Best 2026 (prepared 2026-12-02, not applied)
+
+The 2026 list was announced on 1 December 2026; both list pages on
+the50.com declare `<meta name="list-year" content="2026">` (read
+2026-12-02). The coverage note still said "The 2026 list follows on 1
+December 2026".
+
+| File | What it is |
+|---|---|
+| `_source/official_latin_america_2026.csv` | The 100 entries as read from the list page: rank, name, city, venue page (1-50 only). |
+| `latin_america_2026_matches.csv` | Every entry with its match status, catalogue code + country, basis and note. |
+| `prepared_latin_america_2026_import.sql` | 28 `guide_awards` rows for 2026, 1 new link, a 2026 coverage row, and the 2025 note corrected. One transaction with guards. |
+
+| Entries | In catalogue, ranked | Not in catalogue | Held back |
+|---|---|---|---|
+| 100 | **28** (20 of 1-50, 8 of 51-100) | 71 | 1 (D.O.M., QA-607) |
+
+Matching as before: the 1-50 venue page's website, phone or address
+against the catalogue row; for 51-100, the 2025 match of the same
+restaurant (`prior_rank_row`) or a discovery page address (La Once Mil).
+Lookups returning a wrong record: 0. All 28 rows are `status = open`.
+
+Against 2025: Le Chique dropped off the list; La Once Mil is new to it.
+The 2025 rows stay as history; `guide_awards_current` reads 2026.
+`announced_on` stays NULL, since no page gives the date.
+
+Local test (2026-12-02): full replay of all migrations with `supabase
+start` on a scratch copy, fixture of the 29 restaurants and the 2025 rows
+exported read-only from production. Run 1 committed and every check
+passed: 28 rows for 2026, 28 for 2025 untouched, 29 links, the view
+returns 28 with Kjolle first, and the (rank, code, country, list) set read
+back is identical to the CSV. Run 2 was refused by the guard.
+
+To apply (after approval):
+`supabase db query --linked --file supabase/data/enrichment/regional_50_best/prepared_latin_america_2026_import.sql`,
+then read back the counts and log it in the Michelin_Database CHANGELOG
+with QA-607.
