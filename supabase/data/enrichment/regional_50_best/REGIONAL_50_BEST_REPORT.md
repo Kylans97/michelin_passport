@@ -143,7 +143,7 @@ read these tables yet (a separate step).
 
 ---
 
-## Latin America's 50 Best 2026 (prepared 2026-12-02, not applied)
+## Latin America's 50 Best 2026 (APPLIED to production 2026-12-02)
 
 The 2026 list was announced on 1 December 2026; both list pages on
 the50.com declare `<meta name="list-year" content="2026">` (read
@@ -180,3 +180,5 @@ To apply (after approval):
 `supabase db query --linked --file supabase/data/enrichment/regional_50_best/prepared_latin_america_2026_import.sql`,
 then read back the counts and log it in the Michelin_Database CHANGELOG
 with QA-607.
+
+Applied 2026-12-02 with the product owner's approval and read back: 28 / 28 / 29 links / 28 current, identical to the CSV.

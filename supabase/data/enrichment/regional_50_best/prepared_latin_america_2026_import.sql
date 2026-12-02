@@ -1,4 +1,5 @@
--- PREPARED, NOT APPLIED. Written 2026-12-02 (branch claude/events-calm).
+-- APPLIED to production 2026-12-02 with the product owner's approval.
+-- Written 2026-12-02 (branch claude/events-calm).
 --
 -- Latin America's 50 Best Restaurants 2026, read from the publisher's own
 -- site on 2026-12-02 (both list pages declare <meta name="list-year"

@@ -6,6 +6,26 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-12-02 — Latin America's 50 Best 2026 (QA-607)
+
+| | |
+|---|---|
+| Applied | 2026-12-02, to production, at the product owner's request ("Yes, both"). One guarded transaction; read back afterwards: 28 rows for 2026 identical to the CSV, 28 rows for 2025 untouched, 29 links, `guide_awards_current` returning 28 |
+| Migration | None. Data SQL only |
+| Data files | `supabase/data/enrichment/regional_50_best/prepared_latin_america_2026_import.sql`, with every entry, its match status and basis in `latin_america_2026_matches.csv` and the list as read in `_source/official_latin_america_2026.csv` |
+
+**Why.** The 2026 list was announced on 1 December 2026, while the site and app still showed the 2025 edition with the note "The 2026 list follows on 1 December 2026".
+
+**Source.** the50.com only, read 2026-12-02; both list pages declare `list-year` 2026. No page gives the announcement date, so `announced_on` stays NULL.
+
+**Found.** 28 of the 100 entries are in the catalogue (20 of 1-50, 8 of 51-100), matched on the venue page's website, phone or address, on the 2025 match of the same restaurant, or (La Once Mil) on its discovery page address. Lookups returning a wrong record: 0. Le Chique dropped off the list; La Once Mil is new to it. 71 entries are not in the catalogue and were not added.
+
+**Held back, QA-607.** D.O.M. (rank 76): no publisher page with an address or website, and a name match alone is not accepted.
+
+**Changed.** The 2025 coverage note now reads "Shown for the 28 restaurants of the 100 that were in our catalogue."; the 2026 row is `partial`, saying one more is still being checked.
+
+---
+
 # 2026-11-30 — Place IDs for MICHELIN Brazil and three Amsterdam Selection restaurants (QA-603, QA-604)
 
 | | |
