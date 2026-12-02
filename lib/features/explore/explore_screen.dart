@@ -14,8 +14,6 @@ import '../../core/theme/cs_spacing.dart';
 import '../../core/theme/cs_surface_context.dart';
 import '../../core/theme/cs_typography.dart';
 import '../../core/widgets/country_filter_control.dart';
-import '../../core/widgets/cuisine_filter_control.dart';
-import '../../core/widgets/price_filter_control.dart';
 import '../../core/widgets/cs_filter_chip.dart';
 import '../../core/widgets/cs_search_field.dart';
 import '../../core/widgets/floating_nav_bar.dart';
@@ -57,6 +55,7 @@ import 'models/explore_search_results.dart';
 import 'models/explore_search_type.dart';
 import 'personal_ranking.dart';
 import 'widgets/explore_discovery_sections.dart';
+import 'widgets/explore_filter_sheet.dart';
 import 'widgets/explore_search_results_view.dart';
 import 'explore_feed.dart';
 import 'widgets/explore_feed_sections.dart';
@@ -690,30 +689,49 @@ class _ExploreScreenState extends State<ExploreScreen> {
     if (_canSearch) _runSearch();
   }
 
-  void _onCuisineFamiliesChanged(Set<String> families) {
+  /// What the Filters pill counts: the dimensions its sheet sets for the
+  /// current type.
+  int get _sheetFilterCount => switch (_searchType) {
+    ExploreSearchType.restaurants => RestaurantFilterChoice(
+      award: _restaurantAward,
+      priceBands: _priceBands,
+      cuisineFamilies: _cuisineFamilies,
+    ).activeCount,
+    ExploreSearchType.hotels => _hotelKeys == HotelKeysFilter.all ? 0 : 1,
+    _ => 0,
+  };
+
+  Future<void> _openFilters() async {
+    if (_searchType == ExploreSearchType.hotels) {
+      final keys = await showHotelFilterSheet(context, committed: _hotelKeys);
+      if (keys != null && keys != _hotelKeys) _onHotelKeysChanged(keys);
+      return;
+    }
+    final families = await _cuisineFamiliesFuture;
+    if (!mounted) return;
+    final choice = await showRestaurantFilterSheet(
+      context,
+      committed: RestaurantFilterChoice(
+        award: _restaurantAward,
+        priceBands: _priceBands,
+        cuisineFamilies: _cuisineFamilies,
+      ),
+      families: families,
+    );
+    if (choice == null) return;
     _usage.track(AnalyticsEvent.exploreFilterApplied);
     sendExploreSignals([
-      for (final slug in families.difference(_cuisineFamilies))
+      if (choice.award != _restaurantAward &&
+          choice.award != RestaurantAwardFilter.all)
+        ExploreSignal('filter', 'restaurant_award', choice.award.name),
+      for (final slug in choice.cuisineFamilies.difference(_cuisineFamilies))
         ExploreSignal('filter', 'cuisine_family', slug),
     ]);
-    setState(() => _cuisineFamilies = families);
-    if (_canSearch) _runSearch();
-  }
-
-  void _onPriceBandsChanged(Set<int> bands) {
-    _usage.track(AnalyticsEvent.exploreFilterApplied);
-    setState(() => _priceBands = bands);
-    if (_canSearch) _runSearch();
-  }
-
-  void _onRestaurantAwardChanged(RestaurantAwardFilter filter) {
-    _usage.track(AnalyticsEvent.exploreFilterApplied);
-    if (filter != RestaurantAwardFilter.all) {
-      sendExploreSignals([
-        ExploreSignal('filter', 'restaurant_award', filter.name),
-      ]);
-    }
-    setState(() => _restaurantAward = filter);
+    setState(() {
+      _restaurantAward = choice.award;
+      _priceBands = choice.priceBands;
+      _cuisineFamilies = choice.cuisineFamilies;
+    });
     if (_canSearch) _runSearch();
   }
 
@@ -1058,14 +1076,12 @@ class _ExploreScreenState extends State<ExploreScreen> {
                     onChanged: _onCountryChanged,
                     surface: CsSurface.dark,
                   );
-                  if (_searchType != ExploreSearchType.restaurants) {
-                    return Align(
-                      alignment: Alignment.centerLeft,
-                      child: countryControl,
-                    );
-                  }
-                  // Restaurants: cuisine sits beside country as a second
-                  // compact control, not another chip row.
+                  // Country, then one Filters pill for everything that
+                  // refines further (2026-12-02): restaurants' award,
+                  // price and cuisine, hotels' Keys. Never a chip row.
+                  final hasSheet =
+                      _searchType == ExploreSearchType.restaurants ||
+                      _searchType == ExploreSearchType.hotels;
                   return Align(
                     alignment: Alignment.centerLeft,
                     child: Wrap(
@@ -1073,18 +1089,11 @@ class _ExploreScreenState extends State<ExploreScreen> {
                       runSpacing: CsSpacing.sm,
                       children: [
                         countryControl,
-                        FutureBuilder<List<CuisineFamily>>(
-                          future: _cuisineFamiliesFuture,
-                          builder: (context, snap) => CuisineFilterControl(
-                            selected: _cuisineFamilies,
-                            families: snap.data ?? const [],
-                            onChanged: _onCuisineFamiliesChanged,
+                        if (hasSheet)
+                          ExploreFiltersPill(
+                            activeCount: _sheetFilterCount,
+                            onTap: _openFilters,
                           ),
-                        ),
-                        PriceFilterControl(
-                          selected: _priceBands,
-                          onChanged: _onPriceBandsChanged,
-                        ),
                       ],
                     ),
                   );
@@ -1092,10 +1101,6 @@ class _ExploreScreenState extends State<ExploreScreen> {
               ),
         ),
       ),
-      if (_searchType == ExploreSearchType.restaurants)
-        SliverToBoxAdapter(child: _awardFilterRow())
-      else if (_searchType == ExploreSearchType.hotels)
-        SliverToBoxAdapter(child: _keysFilterRow()),
       if (results != null)
         SliverToBoxAdapter(
           child: Padding(
@@ -1203,55 +1208,6 @@ class _ExploreScreenState extends State<ExploreScreen> {
       ],
     ];
   }
-
-  Widget _awardFilterRow() => Padding(
-    padding: const EdgeInsets.fromLTRB(
-      CsSpacing.pageHorizontal,
-      CsSpacing.sm,
-      CsSpacing.pageHorizontal,
-      0,
-    ),
-    child: SingleChildScrollView(
-      scrollDirection: Axis.horizontal,
-      child: Row(
-        children: [
-          for (var i = 0; i < RestaurantAwardFilter.values.length; i++) ...[
-            if (i > 0) const SizedBox(width: CsSpacing.sm),
-            CsFilterChip(
-              label: RestaurantAwardFilter.values[i].label,
-              selected: _restaurantAward == RestaurantAwardFilter.values[i],
-              onTap: () =>
-                  _onRestaurantAwardChanged(RestaurantAwardFilter.values[i]),
-            ),
-          ],
-        ],
-      ),
-    ),
-  );
-
-  Widget _keysFilterRow() => Padding(
-    padding: const EdgeInsets.fromLTRB(
-      CsSpacing.pageHorizontal,
-      CsSpacing.sm,
-      CsSpacing.pageHorizontal,
-      0,
-    ),
-    child: SingleChildScrollView(
-      scrollDirection: Axis.horizontal,
-      child: Row(
-        children: [
-          for (var i = 0; i < HotelKeysFilter.values.length; i++) ...[
-            if (i > 0) const SizedBox(width: CsSpacing.sm),
-            CsFilterChip(
-              label: HotelKeysFilter.values[i].label,
-              selected: _hotelKeys == HotelKeysFilter.values[i],
-              onTap: () => _onHotelKeysChanged(HotelKeysFilter.values[i]),
-            ),
-          ],
-        ],
-      ),
-    ),
-  );
 }
 
 // ── Editorial header ────────────────────────────────────────────────────

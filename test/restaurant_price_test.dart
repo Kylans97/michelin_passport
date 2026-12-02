@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:michelin_passport/core/widgets/price_filter_control.dart';
 import 'package:michelin_passport/core/widgets/venue_price_section.dart';
 import 'package:michelin_passport/models/restaurant_price.dart';
 
@@ -46,7 +45,9 @@ void main() {
     tester,
   ) async {
     await tester.pumpWidget(
-      MaterialApp(home: Scaffold(body: VenuePriceSection(price: _band()))),
+      MaterialApp(
+        home: Scaffold(body: VenuePriceSection(price: _band())),
+      ),
     );
     expect(find.text('PRICE'), findsOneWidget);
     expect(find.text('Menus from €105 · €€'), findsOneWidget);
@@ -63,35 +64,5 @@ void main() {
       ),
     );
     expect(find.text('Menus from CHF 120'), findsOneWidget);
-  });
-
-  test('the filter trigger summarises its choice', () {
-    expect(PriceFilterControl.labelFor({}), 'Any price');
-    expect(PriceFilterControl.labelFor({2}), '€€');
-    expect(PriceFilterControl.labelFor({3, 1}), '€ +1');
-  });
-
-  testWidgets('the sheet returns the ticked categories', (tester) async {
-    Set<int>? picked;
-    await tester.pumpWidget(
-      MaterialApp(
-        home: Scaffold(
-          body: Builder(
-            builder: (context) => PriceFilterControl(
-              selected: const {},
-              onChanged: (v) => picked = v,
-            ),
-          ),
-        ),
-      ),
-    );
-    await tester.tap(find.text('Any price'));
-    await tester.pumpAndSettle();
-    expect(find.text('€125 to €199'), findsOneWidget);
-    await tester.tap(find.text('€€€'));
-    await tester.pump();
-    await tester.tap(find.text('Show restaurants'));
-    await tester.pumpAndSettle();
-    expect(picked, {3});
   });
 }
