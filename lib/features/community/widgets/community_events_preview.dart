@@ -61,7 +61,14 @@ class CommunityEventsPreview extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         for (var i = 0; i < preview.length; i++) ...[
-          if (i > 0) const SizedBox(height: CsSpacing.sm),
+          // Rows with hairlines between them, no box around each
+          // (DESIGN.md, 2026-12-02).
+          if (i > 0)
+            const Divider(
+              height: 1,
+              thickness: 1,
+              color: AppColors.hairlineOnGreen,
+            ),
           _EventPreviewRow(
             event: preview[i],
             goingCount: goingCounts[preview[i].id],
@@ -120,14 +127,8 @@ class _EventPreviewRow extends StatelessWidget {
         color: Colors.transparent,
         child: InkWell(
           onTap: onTap,
-          borderRadius: BorderRadius.circular(CsRadius.medium),
-          child: Container(
-            padding: const EdgeInsets.all(CsSpacing.md),
-            decoration: BoxDecoration(
-              color: AppColors.brandGreenLight,
-              borderRadius: BorderRadius.circular(CsRadius.medium),
-              border: Border.all(color: AppColors.subtleBorderDark),
-            ),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(vertical: CsSpacing.md),
             child: Row(
               crossAxisAlignment: CrossAxisAlignment.center,
               children: [

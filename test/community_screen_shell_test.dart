@@ -107,7 +107,7 @@ void main() {
       expect(find.text('Hottest Places'), findsNothing);
       // Community Ranking is an unconditional sibling
       // — a Hottest Places failure must never take them down too.
-      expect(find.text('Community Ranking'), findsOneWidget);
+      expect(find.text('Community ranking'), findsOneWidget);
     });
 
     testWidgets('tapping the hero looks up the exact tapped restaurant '
@@ -172,8 +172,8 @@ void main() {
       final pageTitle = tester.widget<Text>(find.text('Community'));
       final sectionTitles = [
         tester.widget<Text>(find.text('Hottest Places')),
-        tester.widget<Text>(find.text('Community Ranking')),
-        tester.widget<Text>(find.text('Upcoming Events')),
+        tester.widget<Text>(find.text('Community ranking')),
+        tester.widget<Text>(find.text('Upcoming events')),
       ];
 
       for (final title in sectionTitles) {
@@ -196,7 +196,7 @@ void main() {
         'restaurants', (tester) async {
       await tester.pumpWidget(_wrap(loadCommunityRankings: () async => []));
       await tester.pumpAndSettle();
-      expect(find.text('Community Ranking'), findsOneWidget);
+      expect(find.text('Community ranking'), findsOneWidget);
       expect(
         find.text('See how the community rates every restaurant.'),
         findsNothing,
@@ -271,9 +271,9 @@ void main() {
         ),
         findsWidgets,
       );
-      // Exactly one ivory feature-card surface exists on this fixture
-      // (Community Ranking) — Hottest Places/Upcoming Events/Dining
-      // Together all stay on the dark canvas, never converted to ivory.
+      // No ivory card surfaces at all since 2026-12-02: the Community
+      // ranking moved from an ivory card onto the green as a numbered
+      // list, like everything else on this tab.
       expect(
         find.byWidgetPredicate(
           (w) =>
@@ -281,7 +281,7 @@ void main() {
               w.decoration is BoxDecoration &&
               (w.decoration! as BoxDecoration).color == AppColors.ivory,
         ),
-        findsOneWidget,
+        findsNothing,
       );
     });
   });
@@ -314,8 +314,8 @@ void main() {
       final texts = [
         'Community',
         'Connect, follow and explore together.',
-        'Community Ranking',
-        'Upcoming Events',
+        'Community ranking',
+        'Upcoming events',
         if (withCard) 'Hottest Places',
       ];
       for (final t in texts) {

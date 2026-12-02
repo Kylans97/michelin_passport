@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../../core/constants/app_colors.dart';
 import '../../../core/theme/cs_spacing.dart';
 import '../../../core/theme/cs_typography.dart';
+import '../../../core/widgets/cs_header_drawing.dart';
 import '../../../core/widgets/venue_thumbnail.dart';
 import '../../../models/friendship.dart';
 import '../../../models/passport_venue.dart';
@@ -168,7 +169,11 @@ class EventWithFriendsRow extends StatelessWidget {
       item.friendsLine,
     ].join('\n');
     return _FriendsRow(
-      leading: VenueThumbnail(imageUrl: event.imageUrl, size: 56),
+      leading: VenueThumbnail(
+        imageUrl: event.imageUrl,
+        drawing: HeaderDrawing.event(event.id, event.eventType),
+        size: 56,
+      ),
       title: event.name,
       meta: meta,
       note: item.mineLine,
@@ -200,6 +205,12 @@ class LovedByFriendsRow extends StatelessWidget {
       leading: VenueThumbnail(
         imageUrl: venue.cardImageUrl,
         framing: venue.cardFraming,
+        drawing: switch (venue) {
+          RestaurantVenue(:final restaurant) => HeaderDrawing.restaurant(
+            restaurant.id,
+          ),
+          HotelVenue(:final hotel) => HeaderDrawing.hotel(hotel.id),
+        },
         size: 56,
       ),
       title: venue.name,

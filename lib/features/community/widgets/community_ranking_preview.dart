@@ -4,7 +4,9 @@ import '../../../core/analytics/impressions.dart';
 import '../../../core/constants/app_colors.dart';
 import '../../../core/theme/cs_spacing.dart';
 import '../../../core/theme/cs_typography.dart';
+import '../../../core/widgets/cs_header_drawing.dart';
 import '../../../core/widgets/star_row.dart';
+import '../../../core/widgets/venue_thumbnail.dart';
 import '../../../models/ranking_entry.dart';
 import 'community_shared.dart';
 
@@ -40,34 +42,34 @@ class CommunityRankingPreview extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final preview = entries.take(3).toList();
-    return CommunityIvoryCard(
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          if (preview.isEmpty)
-            Text(
-              'No restaurants have qualified yet.',
-              style: CsTypography.bodyMedium.copyWith(
-                color: AppColors.forestGreen,
+    // On the page's own green, as a short numbered list with hairlines
+    // (DESIGN.md, 2026-12-02): it was a bright ivory card, the loudest
+    // block on Community. Same shape as Explore's Popular with members.
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        if (preview.isEmpty)
+          Text(
+            'No restaurants have qualified yet.',
+            style: CsTypography.body.copyWith(color: AppColors.secondaryOnDark),
+          )
+        else
+          for (var i = 0; i < preview.length; i++) ...[
+            if (i > 0)
+              const Divider(
+                height: 1,
+                thickness: 1,
+                color: AppColors.hairlineOnGreen,
               ),
-            )
-          else
-            for (var i = 0; i < preview.length; i++) ...[
-              if (i > 0) const SizedBox(height: CsSpacing.sm),
-              _RankingPreviewRow(
-                rank: i + 1,
-                entry: preview[i],
-                onTap: () => onTapEntry(preview[i]),
-              ),
-            ],
-          const SizedBox(height: CsSpacing.md),
-          CommunityActionLink(
-            label: 'See full ranking',
-            onTap: onSeeFullRanking,
-            light: true,
-          ),
-        ],
-      ),
+            _RankingPreviewRow(
+              rank: i + 1,
+              entry: preview[i],
+              onTap: () => onTapEntry(preview[i]),
+            ),
+          ],
+        const SizedBox(height: CsSpacing.md),
+        CommunityActionLink(label: 'See full ranking', onTap: onSeeFullRanking),
+      ],
     );
   }
 }
@@ -103,22 +105,26 @@ class _RankingPreviewRow extends StatelessWidget {
       color: Colors.transparent,
       child: InkWell(
         onTap: onTap,
-        borderRadius: BorderRadius.circular(CsRadius.small),
         child: Padding(
-          padding: const EdgeInsets.symmetric(vertical: CsSpacing.xs),
+          padding: const EdgeInsets.symmetric(vertical: CsSpacing.md),
           child: Row(
-            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               SizedBox(
-                width: 22,
+                width: 28,
                 child: Text(
                   '$rank',
-                  style: CsTypography.bodyMedium.copyWith(
-                    color: AppColors.taupe,
+                  style: CsTypography.placeTitle.copyWith(
+                    color: AppColors.secondaryOnDark,
                   ),
                 ),
               ),
-              const SizedBox(width: CsSpacing.sm),
+              VenueThumbnail(
+                imageUrl: entry.imageUrl,
+                framing: entry.imageFraming,
+                drawing: HeaderDrawing.restaurant(entry.restaurantId),
+                size: 52,
+              ),
+              const SizedBox(width: CsSpacing.md),
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -127,15 +133,17 @@ class _RankingPreviewRow extends StatelessWidget {
                       entry.name,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
-                      style: CsTypography.bodyMedium.copyWith(
-                        color: AppColors.forestGreen,
+                      style: CsTypography.placeTitle.copyWith(
+                        color: AppColors.textOnDark,
+                        fontSize: 18,
                       ),
                     ),
+                    const SizedBox(height: 2),
                     Row(
                       children: [
                         if (entry.michelinStars > 0) ...[
                           StarRow(count: entry.michelinStars, size: 11),
-                          const SizedBox(width: CsSpacing.xs),
+                          const SizedBox(width: CsSpacing.sm),
                         ],
                         Flexible(
                           child: Text(
@@ -143,7 +151,7 @@ class _RankingPreviewRow extends StatelessWidget {
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: CsTypography.metadata.copyWith(
-                              color: AppColors.taupe,
+                              color: AppColors.secondaryOnDark,
                             ),
                           ),
                         ),
@@ -155,9 +163,7 @@ class _RankingPreviewRow extends StatelessWidget {
               const SizedBox(width: CsSpacing.sm),
               Text(
                 entry.communityRating.toStringAsFixed(1),
-                style: CsTypography.bodyMedium.copyWith(
-                  color: AppColors.forestGreen,
-                ),
+                style: CsTypography.placeTitle.copyWith(color: AppColors.ivory),
               ),
             ],
           ),

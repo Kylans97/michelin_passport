@@ -2,9 +2,11 @@ import 'package:flutter/material.dart';
 import '../../../core/constants/app_colors.dart';
 import '../../../core/theme/cs_spacing.dart';
 import '../../../core/theme/cs_typography.dart';
+import '../../../core/widgets/cs_header_drawing.dart';
 import '../../../core/widgets/venue_thumbnail.dart';
 import '../../../data/repositories/chapeau_repository.dart';
-import '../../../data/repositories/visit_companion_repository.dart' show companionsLine;
+import '../../../data/repositories/visit_companion_repository.dart'
+    show companionsLine;
 import 'chapeau_button.dart';
 import '../../../models/event_attendance.dart';
 import '../../../models/passport_venue.dart';
@@ -66,11 +68,17 @@ String milestoneLabel(
 /// (friend, verb, subject).
 (String, String, String) activitySentence(FriendActivity activity) =>
     switch (activity) {
-      VisitActivity(:final friend, :final venue, :final companions, :final companionsAllKnown) => (
-        friend.label,
-        _visitVerb(venue is HotelVenue, companions, companionsAllKnown),
-        venue.name,
-      ),
+      VisitActivity(
+        :final friend,
+        :final venue,
+        :final companions,
+        :final companionsAllKnown,
+      ) =>
+        (
+          friend.label,
+          _visitVerb(venue is HotelVenue, companions, companionsAllKnown),
+          venue.name,
+        ),
       EventIntentActivity(:final friend, :final event, :final status) => (
         friend.label,
         status == EventIntentStatus.going ? 'is going to' : 'is interested in',
@@ -116,6 +124,25 @@ class FriendActivityRow extends StatelessWidget {
     EventStampActivity(:final event) => event.imageUrl,
   };
 
+  // Without a photo, the place's line drawing (2026-12-02), not the green
+  // monogram, which disappeared on the green page.
+  HeaderDrawing get _drawing => switch (activity) {
+    VisitActivity(:final venue) => switch (venue) {
+      RestaurantVenue(:final restaurant) => HeaderDrawing.restaurant(
+        restaurant.id,
+      ),
+      HotelVenue(:final hotel) => HeaderDrawing.hotel(hotel.id),
+    },
+    EventIntentActivity(:final event) => HeaderDrawing.event(
+      event.id,
+      event.eventType,
+    ),
+    EventStampActivity(:final event) => HeaderDrawing.event(
+      event.id,
+      event.eventType,
+    ),
+  };
+
   void _open(BuildContext context) => switch (activity) {
     VisitActivity(:final venue, :final visit) => openVisitDetail(
       context,
@@ -139,7 +166,10 @@ class FriendActivityRow extends StatelessWidget {
 
     final chapeau = switch (activity) {
       VisitActivity(:final visit) => (ChapeauSubject.visit, visit.id),
-      EventStampActivity(:final stampId?) => (ChapeauSubject.eventStamp, stampId),
+      EventStampActivity(:final stampId?) => (
+        ChapeauSubject.eventStamp,
+        stampId,
+      ),
       _ => null,
     };
 
@@ -214,6 +244,7 @@ class FriendActivityRow extends StatelessWidget {
                 const SizedBox(width: CsSpacing.md),
                 VenueThumbnail(
                   imageUrl: _imageUrl,
+                  drawing: _drawing,
                   size: 48,
                   framing: switch (activity) {
                     VisitActivity(:final venue) => venue.cardFraming,

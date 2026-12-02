@@ -457,7 +457,7 @@ class _CommunityTabBodyState extends State<_CommunityTabBody> {
             );
           },
         ),
-        CommunitySectionTitle('Community Ranking'),
+        CommunitySectionTitle('Community ranking'),
         const SizedBox(height: CsSpacing.sm),
         FutureBuilder<List<CommunityRankingEntry>>(
           future: _rankingsFuture,
@@ -480,7 +480,7 @@ class _CommunityTabBodyState extends State<_CommunityTabBody> {
         // point is ready — reinsert a `CommunitySectionTitle('Trending
         // Now')` + real content block here once a genuine trending
         // signal exists; do not resurrect the old placeholder text.
-        CommunitySectionTitle('Upcoming Events'),
+        CommunitySectionTitle('Upcoming events'),
         const SizedBox(height: CsSpacing.sm),
         FutureBuilder<_EventsWithGoingCounts>(
           future: _eventsFuture,
@@ -897,7 +897,7 @@ class _FriendsTabBodyState extends State<_FriendsTabBody> {
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        CommunitySectionTitle('Your Circle'),
+        CommunitySectionTitle('Your circle'),
         const SizedBox(height: CsSpacing.sm),
         FutureBuilder<List<Friendship>>(
           future: _friendsFuture,
@@ -963,7 +963,7 @@ class _FriendsTabBodyState extends State<_FriendsTabBody> {
           },
         ),
         const SizedBox(height: CsSpacing.section),
-        CommunitySectionTitle("Friends' Activity"),
+        CommunitySectionTitle("Friends' activity"),
         const SizedBox(height: CsSpacing.sm),
         // Derived from what friends already share with you — see
         // FriendActivityRepository. Empty (no friends, or nothing shared

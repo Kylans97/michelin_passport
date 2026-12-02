@@ -131,8 +131,8 @@ void main() {
     testWidgets('Community tab renders by default', (tester) async {
       await tester.pumpWidget(_wrap());
       await tester.pumpAndSettle();
-      expect(find.text('Community Ranking'), findsOneWidget);
-      expect(find.text('Upcoming Events'), findsOneWidget);
+      expect(find.text('Community ranking'), findsOneWidget);
+      expect(find.text('Upcoming events'), findsOneWidget);
       // Trending Now / Recently Discovered have no canonical data source
       // yet — COMMUNITY V1 UI REFINEMENT hides them entirely rather than
       // showing a placeholder.
@@ -150,8 +150,8 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('FRIENDS'));
       await tester.pumpAndSettle();
-      expect(find.text('Your Circle'), findsOneWidget);
-      expect(find.text("Friends' Activity"), findsOneWidget);
+      expect(find.text('Your circle'), findsOneWidget);
+      expect(find.text("Friends' activity"), findsOneWidget);
       expect(find.text('Loved by your friends'), findsOneWidget);
       expect(
         tester.widget<IndexedStack>(find.byType(IndexedStack)).index,
@@ -169,11 +169,11 @@ void main() {
 
       await tester.tap(find.text('FRIENDS'));
       await tester.pumpAndSettle();
-      expect(find.text('Your Circle'), findsOneWidget);
+      expect(find.text('Your circle'), findsOneWidget);
 
       await tester.tap(find.text('COMMUNITY'));
       await tester.pumpAndSettle();
-      expect(find.text('Community Ranking'), findsOneWidget);
+      expect(find.text('Community ranking'), findsOneWidget);
 
       // Only the implicit initial MaterialApp route — switching tabs
       // never registers an additional push.
@@ -189,7 +189,7 @@ void main() {
       await tester.tap(find.text('FRIENDS'));
       await tester.pumpAndSettle();
 
-      expect(find.text('Your Circle'), findsOneWidget);
+      expect(find.text('Your circle'), findsOneWidget);
       expect(find.text('Your circle is still empty.'), findsOneWidget);
       expect(
         find.text(
@@ -199,7 +199,7 @@ void main() {
       );
       expect(find.text('Find friends'), findsOneWidget);
 
-      expect(find.text("Friends' Activity"), findsOneWidget);
+      expect(find.text("Friends' activity"), findsOneWidget);
       expect(
         find.text('Activity from your friends will appear here.'),
         findsOneWidget,
