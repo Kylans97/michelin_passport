@@ -1,0 +1,72 @@
+restaurant_code,source_url,per_person,includes_drinks,evidence,notes
+rest_0001,https://aandepoel.nl/menu-and-wines/,false,false,4 courses €149 (including dessert) 5 courses €179,
+rest_0009,https://apicius.nl/,false,false,"3-gangen menu | 85,- | 4-gangen menu | 95,-","All-in menu 155,- includes champagne, wine per course, water, coffee"
+rest_0014,https://bolenius-rembrandtpark.nl/menu,false,false,"3 course lunchmenu ... 59,-","Page still shows a Valentine menu (13.02/14.02) heading; regular menus 125,-"
+rest_0021,https://www.centralparkvoorburg.com/alc-en-menu-webversie/,false,false,4 COURSES 85,"PDF; menus ""ENKEL PER TAFEL TE BESTELLEN""; wine pairing priced per glass"
+rest_0023,https://cheval-blanc.nl/menu/,false,false,Supplement gebakken eendenlever · € 15,Menu Deschamps Compleet arrangement includes aperitif and half glass wine per course
+rest_0024,https://choux.nl/en/,false,false,"We serve a 5 course tasting menu at €87,50",
+rest_0026,https://restaurantcodium.nl/menu/,false,false,"5 GANGEN 125,00 6 GANGEN 140,00 7 GANGEN 155,00","Michelin expérience arrangement 290,00 is all-in incl. champagne, wine pairing, water, coffee"
+rest_0027,https://restaurant-create.nl/menu/heart-of-create/,false,false,"12 experiences, €245",
+rest_0030,https://www.bokkedoorns.nl/menukaart/,false,false,Menu Gastronomique 5 gangen – €170,"""p.p."" appears only on Fazant (per 2 personen) € 70 p.p., an à la carte dish"
+rest_0031,https://www.lauswolt.nl/eten-drinken/de-heeren-van-harinxma,false,false,"3-gangen € 89,50 4-gangen € 99,50 5-gangen € 112,00",Wine pairing priced separately
+rest_0033,https://restaurantdekas.com/eng/menu,false,false,Lunch Menu 3 courses: € 55 Menu 4 courses: € 67,
+rest_0034,https://www.krommedissel.nl/menu/,false,false,Menu: 4 gangen € 120 - 5 gangen € 135,
+rest_0037,https://www.librije.com/en/restaurant/librijes-menu/,false,false,8-courses | Three hundred and nineteen euros,Prices written out in words
+rest_0038,https://restaurantdelindenhof.nl/menukaart/,false,false,"8-gangen verrassingsmenu | € 210,-",
+rest_0040,https://denieuwewinkel.com/menukaart/,false,false,Menu Overvloed (265 euro op vrijdag en zaterdag) 215,Drinks pairing listed separately (105)
+rest_0041,https://treeswijkhoeve.nl/nl/menu,false,false,Langoustine | Sakura | Yuzu Kosho € 63.00,Prices seen are à la carte dish prices
+rest_0046,http://www.fgrestaurant.nl/menu-en,false,false,"5-course € 195,- 5-course wine pairing € 99,-",
+rest_0049,https://restaurantgem.com/menu/,false,false,GEM. MENU | EUR 265,Wine pairing 110 separate
+rest_0051,https://www.interscaldes.nl/english,false,false,One hundred and sixty-five euros,Prices written out in words
+rest_0052,https://www.joelia.eu/menu/,false,false,MENU PERSÉVÉRANCE €169,
+rest_0057,https://larsamsterdam.nl/,false,false,Lars Experience: 5 gangen €140 | 6 gangen €160,
+rest_0065,https://www.restaurantmarrees.nl/wp-content/uploads/2026/11/2026-5-Restaurant-MARREES-Website.pdf,false,false,MENU 7 gangen € 165,"PDF; ""p.p."" only on cheese supplement (€ 13.50 p.p.); lunch page €57,50 also without p.p."
+rest_0066,https://de.cdn-website.com/f63db059021044e49c69acfd45d2e7ea/files/uploaded/NL+menu+van+de+chef+november+2026+%284-+5-+6+-+7-gangen%29-7aa73062.pdf,false,false,4 gangen 99 | 5 gangen 112,PDF read fully (short)
+rest_0069,https://mosamsterdam.nl/menus,false,false,"Diner menu ... 4 gangen 105,- 5 gangen 125,-",
+rest_0073,https://novaela.nl/menu/,false,false,"Twee gangen 80,00 euro","Page notes prices incl. btw, valid until March 2027"
+rest_0075,https://odille.nl/#culinair,false,false,4 gangen all-in Honderdvijftig euro,"""per persoon""/""p.p."" only on deposit (30 euro p.p.) and cheese extra; all-in lunch menu includes drinks"
+rest_0079,https://www.parkheuvel.nl/de-kaart/,false,false,Menu 6 gangen | €225 | / €108 matching wines,"""€249,00 p.p."" applies only to a one-off music afternoon event (incl. welcome drink)"
+rest_0084,https://restaurant1857.com/menu/,false,false,5 - gangen * | 115 | 6 - gangen ** | 130,
+rest_0088,https://restaurantcalva.nl/menu/,false,false,Menu De Belevenis 5 gangen inclusief bisque signatuur (100),Wine pairing 5 glazen (60) separate
+rest_0089,https://www.deburgemeester.nl/menu/,false,false,5 gangen € 125 | 6 gangen € 145,
+rest_0090,https://www.restaurant-kasteelheemstede.nl/,false,false,"Alle prijzen zijn vermeld in euro, inclusief btw","""per persoon"" only on deposit (€50) and an add-on dish (€15)"
+rest_0091,https://www.restaurantshoww.com/en/menu,false,false,5-Course €135 / *Supplement Caviar €25,
+rest_0092,https://www.restaurantwolfslaar.com/nl/menu-diner,false,false,Zes-gangen 150,Diner and lunch pages same wording; no € sign
+rest_0099,https://restaurantsinne.nl/menukaart/,false,false,4 gangen menu | €85,"Wine list page: wine arrangements €52/€65/€78, no per-person wording either"
+rest_0100,https://www.restaurantspetters.nl/menu,false,false,"chocolade, honingpollen 155 euro",
+rest_0101,https://www.studio.restaurant/menu,false,false,5 gangen € 110 (alleen tijdens de lunch) 6 gangen * € 125,"""p.p."" only on Spa water (€5 p.p.)"
+rest_0104,https://ganzenest.nl/nl/restaurant/menukaart,false,false,"Zeebaars | Foie | Tarbot | Wagyu | Vijg ... 195,-","Says ""Menu's zijn per tafel"" (per table), not per person"
+rest_0109,https://toutafait.nl/menu/,false,false,6 gangen Jubileum Menu € 125,"All-in variant € 225 includes aperitif, wines, water, coffee"
+rest_0110,https://restaurant-tribeca.com/restaurant/,false,false,5 gangen | € 140 | 6 gangen | € 185,Lunch page also without per-person wording
+rest_0116,https://parcbroekhuizen.nl/eten-drinken/restaurant-voltaire/,false,false,4-gangen verrassingsmenu €135 | 5-gangen menu €155,"""per persoon"" only on €35 deposit"
+rest_0121,https://restaurantzeezout.nl/,false,false,Lunchmenu 3 gangen (vastgesteld menu) € 57.50,
+rest_0123,https://www.zoutencitroen.nl/wp-content/uploads/2026/11/6-11-2026.pdf,false,false,"5-gangen: 110,- 6-gangen: 120,- (*)","PDF; drinks 12,50 per glas separate"
+rest_0152,https://restaurantzenith.nl/menu/,false,false,Verrassingsmenu | 4 gangen | 72.5 | 5 gangen | 92.5,
+rest_0153,https://restaurantjoann.nl/,false,false,Menu Joann | 5 gangen | € 99 6 gangen | € 110,"""per persoon"" only in cancellation/minimum-spend terms; Experience €239 includes wine pairing"
+rest_0783,https://daalderamsterdam.nl,false,false,Menu 6 gangen · €145,
+rest_0784,https://merlet.nl/restaurant-merlet/menu,false,false,Signatuur Menu: 6-gangen inclusief ** | 185 | wijn 90,"All-in Actie 149,00 includes aperitif, 3 glasses wine, water"
+rest_0785,https://restaurantlatour.nl/menu/,false,false,"menu ""where the earth meets the sea"" 140,00",
+rest_0786,https://jansmink.com,false,false,SMINK SURPRISE | 3 gangen € 80 | 4 gangen € 95,"""per persoon"" only on €50 deposit"
+rest_0787,https://restaurant-devlindertuin.nl,false,false,5 gangen menu 95 euro,All-in variants (175/195/215 euro) include wines
+rest_0788,https://restobardewoage.nl/menukaart/,false,false,"Met verse slagroom | 7,50",Bistro à la carte prices only
+rest_0789,https://swarteruijter.nl/restaurant/,false,false,Menu 6 gangen | 135,"""voor 2 personen"" only on Ree Wellington"
+rest_0792,https://degieserwildeman.nl/restaurant/menu/,false,false,"4- gangen menu €100,-","""p.p."" only on Côte de Boeuf (for 2) and chocolate soufflé"
+rest_1396,https://cdn.prod.website-files.com/68de8a8907024ae7f5a7a3be/6aeb3ff06a2c92ae8a1fe458_NEDERLANDS%2004112026.pdf,false,false,** Kerk (5-gangen) 109,PDF (Ambrozijn menu)
+rest_1399,https://www.restaurant-decuijt.nl/wp-content/uploads/2026/10/RDC-4032-Celebration-Menukaart-NL-OKT-V2-web.pdf,false,false,Celebration menu diner € 135,
+rest_1400,https://leepifaan.com/,false,false,5 gangen — €155,
+rest_1401,https://prinsenhof.nl/wp-content/uploads/2026/11/EXP.NASSAU.NED_.pdf,false,false,"3 GANGEN ... 65,00 | 80,00 | 95,00 | 110,00","PDF; menu ""uitsluitend per gezelschap""; WIJN arrangement 115-190 includes wine, water, coffee"
+rest_1403,https://suisralfberendsen.com/,false,false,Sweet treats | € 235,
+rest_1404,https://www.echoput.nl/gastronomie/wild-atelier,false,false,5 gangen: €149 7 gangen: €179,
+rest_1840,https://tacite.nl/tacite-menu,false,false,Naast ons 5-gangen menu van 94 euro,
+rest_4208,https://www.restaurantmontblanc.nl/home,false,false,"Menu Mont Blanc €140,- (6 courses)",
+rest_4218,https://johndory.nl/restaurant/menu,false,false,Prijzen chef's menu: | 4 gangen € 70,Lunch page (3 gangen €50) also without per-person wording
+rest_4221,https://cafe.remouillage.com/,false,false,regular six course menu - €81,Page text very short
+rest_4223,https://www.restaurant-umeno.com/,true,false,Dessert | 115.00 P.P | (From 2p~),
+rest_4231,https://kaagmanenkortekaas.nl/menu-du-chef/,false,false,"6 gangen (€ 89,50), 5 gangen (€ 79,50)",
+rest_4232,https://cafedeklepel.nl/,false,false,"Drie gangen inclusief kaas of dessert: € 54,50","""inclusief"" refers to cheese/dessert, not drinks"
+rest_4235,https://www.restaurantroux.nl/diner,false,false,"3 courses €50,- |4 courses €70,-",
+rest_4239,https://www.wolfatelier.nl/menukaart/,false,false,4-gangen 72 euro | 5-gangen 82 euro*,
+rest_4256,https://sushi-misaki.com/reservations/,false,false,Course Maguro (Tuna) Special Course · €90,"Booking info page; ""per person"" only on €30 deposit"
+rest_4257,https://tewatashi.nl/,false,false,Omakase at €90,
+rest_4289,https://www.r21.amsterdam/our-menu/,false,false,4 courses €68 | pairing €55,
+rest_4290,https://visaandeschelde.nl/het-menu/,false,false,3-GANGEN | 65.00 | 4-GANGEN | 77.50,"""P.P"" only on Fruits de Mer platter (72,50 P.P)"

@@ -1,0 +1,761 @@
+restaurant_code,country,menu_name,price_amount,currency,price_basis,source_url,checked_on,certainty,notes
+rest_0001,NL,CHEF'S MENU 4 courses,149,EUR,4 courses incl. dessert; per person not stated,https://aandepoel.nl/menu-and-wines/,2026-12-02,confirmed,
+rest_0001,NL,CHEF'S MENU 5 courses,179,EUR,5 courses; per person not stated,https://aandepoel.nl/menu-and-wines/,2026-12-02,confirmed,
+rest_0001,NL,CHEFS LUNCHMENU 3 COURSES,99,EUR,lunch; 3 courses; per person not stated,https://aandepoel.nl/menu-and-wines/,2026-12-02,confirmed,
+rest_0001,NL,CHEFS LUNCHMENU 4 COURSES,119,EUR,lunch; 4 courses incl. dessert; per person not stated,https://aandepoel.nl/menu-and-wines/,2026-12-02,confirmed,No wine pairing price published.
+rest_0005,NL,,,,,https://www.alma.nl/fine-dining,2026-12-02,,Fine dining page and homepage list no menus or prices.
+rest_0007,NL,,,,,https://restaurantamarone.nl/,2026-12-02,,"Site names Amarone menu (6 or 7 courses), Prestige menu and à la carte, without prices."
+rest_0009,NL,3-gangen menu,85,EUR,3 courses; per person and lunch/dinner not stated,https://apicius.nl/,2026-12-02,confirmed,"Under heading ""Menu de essentie""."
+rest_0009,NL,4-gangen menu,95,EUR,4 courses; per person and lunch/dinner not stated,https://apicius.nl/,2026-12-02,confirmed,
+rest_0009,NL,5-gangen menu,110,EUR,5 courses; per person and lunch/dinner not stated,https://apicius.nl/,2026-12-02,confirmed,
+rest_0009,NL,All-in menu,155,EUR,"lunch or dinner; 4 courses plus amuse; incl. champagne, a glass of wine per course, water, coffee",https://apicius.nl/,2026-12-02,confirmed,All-in arrangement includes wine; no separate pairing price published.
+rest_0011,NL,Jubileummenu Hommage Au Coin,155,EUR,"per person; 4-gangen All-in menu incl. welcome drink, amuses, four glasses of wine, water, coffee/tea; Thu, Fri, Sun evenings",https://www.aucoin.nl/event/jubileummenu-hommage-in-au-coin-speciale-arrangementen/,2026-12-02,unclear,"Special anniversary arrangement ""vanaf 1 oktober"", year not stated. Regular Diner/Lunch/Vega menus on /menu/ have no prices."
+rest_0012,NL,BLY Menu (lunch),,,lunch; 4 courses,https://belugalovesyou.com/menu/,2026-12-02,unclear,"""4 gangen vanaf 110 euro"" (from price)."
+rest_0012,NL,BLY Menu (diner),,,dinner; 6 courses (Wed-Fri; 7 courses Sat),https://belugalovesyou.com/menu/,2026-12-02,unclear,"""6 gangen vanaf 165 euro"" (from price)."
+rest_0012,NL,Servais Selection,155,EUR,"per person; 4 courses plus aperitif, four wines included",https://belugalovesyou.com/menu/,2026-12-02,confirmed,"""155 euro per persoon""."
+rest_0012,NL,BLY Business,75,EUR,"lunch Wed-Fri; 2 courses, one glass of wine included",https://belugalovesyou.com/menu/,2026-12-02,confirmed,Per person not stated.
+rest_0013,NL,,,,,https://www.bistrodelamer.com/bistrodelamer,2026-12-02,,"À la carte only (dishes roughly 15-88), no set menu or pairing price published."
+rest_0014,NL,3 course lunchmenu,59,EUR,lunch Wed-Fri; 3 courses; per person not stated,https://bolenius-rembrandtpark.nl/menu,2026-12-02,confirmed,Lunch menu changes weekly.
+rest_0014,NL,Dutch Cuisine,125,EUR,dinner and lunch Wed-Sat; 6 items incl. bites; per person not stated,https://bolenius-rembrandtpark.nl/menu,2026-12-02,confirmed,
+rest_0014,NL,Pure Plant,125,EUR,dinner and lunch Wed-Sat; 6 items incl. bites; per person not stated,https://bolenius-rembrandtpark.nl/menu,2026-12-02,confirmed,"Separate Valentine Menu (125, 13/14 Feb, year not stated) not recorded."
+rest_0016,NL,,,,,https://www.restaurantbougainville.com/menu,2026-12-02,,"Menus (World Discovery Experience, Bougainville Botanical Experience, Wine Experience) shown as images; prices not readable in page text. Page says ""All prices are per person""."
+rest_0017,NL,5-gangenmenu (lunch),98,EUR,lunch Sat-Sun; per person; 5 courses,https://www.brassboer.com/thuis/menu/,2026-12-02,confirmed,"""Tijdens de lunch serveren we een 5-gangenmenu voor €98 per persoon""; extension to 6/7 courses unpriced. Brass Boer-menu (dinner) has no published price."
+rest_0018,NL,,,,,https://www.brut172.com/,2026-12-02,,Site renders no text content; no prices found on the venue site.
+rest_0019,NL,3-gangen lunch menu (dagelijks wisselend),62.50,EUR,lunch; per person (p.p.); 3 courses,https://www.restaurantcallas.nl/lunch-1,2026-12-02,confirmed,"Published as ""€62,50 p.p."""
+rest_0019,NL,4-gangen lunch menu (dagelijks wisselend),75,EUR,lunch; per person (p.p.); 4 courses,https://www.restaurantcallas.nl/lunch-1,2026-12-02,confirmed,
+rest_0019,NL,Allure menu (van de diner kaart),99,EUR,per person (p.p.); courses not stated,https://www.restaurantcallas.nl/lunch-1,2026-12-02,confirmed,Listed on the lunch page; dinner page links a PDF not read.
+rest_0019,NL,Prestige menu (van de diner kaart),149,EUR,per person (p.p.); courses not stated,https://www.restaurantcallas.nl/lunch-1,2026-12-02,confirmed,Must be ordered by 13:00 at lunch.
+rest_0021,NL,LUNCHMENU 3 GANGEN,65,EUR,lunch; 3 courses; daily varying; order by 15:00,https://www.centralparkvoorburg.com/alc-en-menu-webversie/,2026-12-02,confirmed,"PDF linked as menu from the restaurant page; file metadata dated 2026-11-06, no date printed."
+rest_0021,NL,LUNCHMENU 4 GANGEN,85,EUR,lunch; 4 courses,https://www.centralparkvoorburg.com/alc-en-menu-webversie/,2026-12-02,confirmed,"PDF linked as menu from the restaurant page; file metadata dated 2026-11-06, no date printed."
+rest_0021,NL,CHEFS MENU 6 GANGEN,119,EUR,6 courses; per table; incl. coffee or tea with friandises,https://www.centralparkvoorburg.com/alc-en-menu-webversie/,2026-12-02,confirmed,"PDF linked as menu from the restaurant page; file metadata dated 2026-11-06, no date printed."
+rest_0021,NL,CHEFS MENU 8 GANGEN,149,EUR,8 courses; per table; incl. coffee or tea with friandises,https://www.centralparkvoorburg.com/alc-en-menu-webversie/,2026-12-02,confirmed,"PDF linked as menu from the restaurant page; file metadata dated 2026-11-06, no date printed."
+rest_0021,NL,MENU PRESTIGE 3 GANGEN,145,EUR,3 courses; per table; incl. coffee or tea,https://www.centralparkvoorburg.com/alc-en-menu-webversie/,2026-12-02,confirmed,"PDF linked as menu from the restaurant page; file metadata dated 2026-11-06, no date printed."
+rest_0021,NL,MENU PRESTIGE 4 GANGEN,165,EUR,4 courses; per table; incl. coffee or tea,https://www.centralparkvoorburg.com/alc-en-menu-webversie/,2026-12-02,confirmed,"PDF linked as menu from the restaurant page; file metadata dated 2026-11-06, no date printed."
+rest_0021,NL,MENU PRESTIGE 5 GANGEN,185,EUR,5 courses; per table; incl. coffee or tea,https://www.centralparkvoorburg.com/alc-en-menu-webversie/,2026-12-02,confirmed,"PDF linked as menu from the restaurant page; file metadata dated 2026-11-06, no date printed."
+rest_0021,NL,MENU PRESTIGE 6 GANGEN,205,EUR,6 courses; per table; incl. coffee or tea,https://www.centralparkvoorburg.com/alc-en-menu-webversie/,2026-12-02,confirmed,"PDF linked as menu from the restaurant page; file metadata dated 2026-11-06, no date printed."
+rest_0021,NL,WIJNARRANGEMENT | WINE PAIRING,15.00,EUR,per glass,https://www.centralparkvoorburg.com/alc-en-menu-webversie/,2026-12-02,confirmed,"PDF linked as menu from the restaurant page; file metadata dated 2026-11-06, no date printed."
+rest_0021,NL,WIJNARRANGEMENT DELUXE | WINE PAIRING DELUXE,27.50,EUR,per glass,https://www.centralparkvoorburg.com/alc-en-menu-webversie/,2026-12-02,confirmed,"PDF linked as menu from the restaurant page; file metadata dated 2026-11-06, no date printed."
+rest_0021,NL,0.0 ARRANGEMENT | 0.0% PAIRING,12.50,EUR,per glass,https://www.centralparkvoorburg.com/alc-en-menu-webversie/,2026-12-02,confirmed,"PDF linked as menu from the restaurant page; file metadata dated 2026-11-06, no date printed."
+rest_0022,NL,,,,,https://www.oostwegelcollection.nl/chateau-neercanne/en/restaurants/chateau-neercanne,2026-12-02,,Restaurant page shows no menu prices; offers page did not render listings.
+rest_0023,NL,Menu Deschamps 4 Gangen,95,EUR,4 courses; per person not stated,https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0023,NL,Menu Deschamps 5 Gangen,115,EUR,5 courses; per person not stated,https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0023,NL,Menu Deschamps 6 Gangen,135,EUR,6 courses; per person not stated,https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0023,NL,Menu Deschamps 7 Gangen,155,EUR,7 courses; per person not stated,https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0023,NL,Menu Deschamps 8 Gangen,170,EUR,8 courses; per person not stated,https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0023,NL,Menu Deschamps 9 Gangen,180,EUR,9 courses; per person not stated,https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0023,NL,Menu Deschamps vegetarisch 4 gangen,90,EUR,"4 courses, vegetarian; per person not stated",https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0023,NL,Compleet 4 gangen,130,EUR,"4 courses incl. sparkling aperitif, amuses, half glass of wine per course, water, coffee/tea; per person not stated",https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0023,NL,Compleet 5 gangen,155,EUR,"5 courses, all-in as Compleet; per person not stated",https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0023,NL,Compleet 6 gangen,180,EUR,"6 courses, all-in as Compleet; per person not stated",https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0023,NL,Compleet 7 gangen,205,EUR,"7 courses, all-in as Compleet; per person not stated",https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0023,NL,Compleet 8 gangen,220,EUR,"8 courses, all-in as Compleet; per person not stated",https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0023,NL,MENU DESCHAMPS 2 GANGEN (midweek),55,EUR,2 courses; Tue-Thu; per person not stated,https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0023,NL,MENU DESCHAMPS 3 GANGEN (midweek),69,EUR,3 courses; Tue-Thu; per person not stated,https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0023,NL,COMPLEET 3 GANGEN (midweek),99,EUR,3 courses all-in; Tue-Thu; per person not stated,https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0023,NL,Wijn per glas (standard),10,EUR,per glass; per person not stated,https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0023,NL,Wijn per glas (superior),30,EUR,per glass; per person not stated,https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0023,NL,Wijn per 1/2 glas (standard),6,EUR,per half glass; per person not stated,https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0023,NL,Wijn per 1/2 glas (superior),17.50,EUR,per half glass; per person not stated,https://cheval-blanc.nl/menu/,2026-12-02,confirmed,
+rest_0024,NL,5 course tasting menu,87.50,EUR,5 courses; Tuesday to Saturday; per person not stated,https://choux.nl/en/,2026-12-02,confirmed,
+rest_0024,NL,3 course Theatre Menu,57.50,EUR,"3 courses; early dinner, table until 20:00",https://choux.nl/en/,2026-12-02,confirmed,No pairing price published.
+rest_0025,NL,Ciel Bleu Menu 6 courses,235,EUR,6 courses,https://irp.cdn-website.com/0191fca8/files/uploaded/CB+Menu+ENG+New+no+gift.pdf,2026-12-02,unclear,"Undated PDF linked from cielbleu.nl; dishes differ from those described on the live /menu page, so it may be outdated."
+rest_0025,NL,Ciel Bleu Menu 8 courses,285,EUR,8 courses,https://irp.cdn-website.com/0191fca8/files/uploaded/CB+Menu+ENG+New+no+gift.pdf,2026-12-02,unclear,"Undated PDF linked from cielbleu.nl; dishes differ from those described on the live /menu page, so it may be outdated."
+rest_0025,NL,8 Courses Ciel Bleu Signature Experience,530,EUR,"8 courses incl. aperitif, pairing, water, coffee or tea",https://irp.cdn-website.com/0191fca8/files/uploaded/CB+Menu+ENG+New+no+gift.pdf,2026-12-02,unclear,"Undated PDF linked from cielbleu.nl; dishes differ from those described on the live /menu page, so it may be outdated."
+rest_0025,NL,Prestige Menu,385,,8 dishes listed,https://irp.cdn-website.com/0191fca8/files/uploaded/CB+Menu+ENG+New+no+gift.pdf,2026-12-02,unclear,"Undated PDF linked from cielbleu.nl; dishes differ from those described on the live /menu page, so it may be outdated. No currency symbol on this page."
+rest_0025,NL,Caviar Menu,525,,6 dishes listed,https://irp.cdn-website.com/0191fca8/files/uploaded/CB+Menu+ENG+New+no+gift.pdf,2026-12-02,unclear,"Undated PDF linked from cielbleu.nl; dishes differ from those described on the live /menu page, so it may be outdated. No currency symbol on this page."
+rest_0026,NL,MENU 5 GANGEN,125.00,,5 courses; per person not stated,https://restaurantcodium.nl/menu/,2026-12-02,confirmed,No currency symbol shown on page.
+rest_0026,NL,MENU 6 GANGEN,140.00,,6 courses; per person not stated,https://restaurantcodium.nl/menu/,2026-12-02,confirmed,No currency symbol shown on page.
+rest_0026,NL,MENU 7 GANGEN,155.00,,7 courses; Saturday evening only; per person not stated,https://restaurantcodium.nl/menu/,2026-12-02,confirmed,No currency symbol shown on page.
+rest_0026,NL,Vegetarisch menu 5 gangen,110.00,,5 courses; per person not stated,https://restaurantcodium.nl/menu/,2026-12-02,confirmed,No currency symbol shown on page.
+rest_0026,NL,Vegetarisch menu 6 gangen,120.00,,6 courses; per person not stated,https://restaurantcodium.nl/menu/,2026-12-02,confirmed,No currency symbol shown on page.
+rest_0026,NL,Vegetarisch menu 7 gangen,130.00,,7 courses; per person not stated,https://restaurantcodium.nl/menu/,2026-12-02,confirmed,No currency symbol shown on page.
+rest_0026,NL,Wijnarrangement,14.00,,per glass; per person not stated,https://restaurantcodium.nl/menu/,2026-12-02,confirmed,No currency symbol shown on page.
+rest_0026,NL,Michelin expérience,290.00,,"7 courses all-inclusive: amuses, aperitif, wine or non-alcoholic arrangement, water, coffee/tea; per person not stated",https://restaurantcodium.nl/menu/,2026-12-02,confirmed,No currency symbol shown on page.
+rest_0026,NL,KERSTMENU 5 GANGEN,125.00,,5 courses; 23-26 December,https://restaurantcodium.nl/menu/,2026-12-02,unclear,"Christmas menu, year not stated; no currency symbol shown."
+rest_0026,NL,KERSTMENU 7 GANGEN,155.00,,7 courses; 23-26 December,https://restaurantcodium.nl/menu/,2026-12-02,unclear,"Christmas menu, year not stated; no currency symbol shown."
+rest_0027,NL,Heart of Create,245,EUR,12 experiences; Friday and Saturday evenings; per person not stated,https://restaurant-create.nl/menu/heart-of-create/,2026-12-02,confirmed,"""Menu pricing valid through December 2026."" No pairing price published; à la carte page not checked for prices."
+rest_0028,NL,,,,,https://cdn.prod.website-files.com/6841a4beb5cabb956f197ea1/6ac7905caac80e4b16fbcd22_All%20menus%20October_2026%20Web.pdf,2026-12-02,,"Prices are only in the linked menu PDF (October 2026), which could not be read reliably as text; numbers seen (e.g. 84, 160, pairing +46/+68) could not be tied to menus. Needs a human look at the PDF."
+rest_0029,NL,Da Vinci 3-gangenmenu,95,EUR,3 courses,https://www.restaurantdavinci.nl/menukaart/,2026-12-02,unclear,"Page is titled ""Archief Menukaart""; no validity date."
+rest_0029,NL,Margo's Meesterlijk Menu 5 gangen,150,EUR,5 courses,https://www.restaurantdavinci.nl/menukaart/,2026-12-02,unclear,"Page is titled ""Archief Menukaart""; no validity date."
+rest_0029,NL,Margo's Meesterlijk Menu 4 gangen,125,EUR,4 courses,https://www.restaurantdavinci.nl/menukaart/,2026-12-02,unclear,"Page is titled ""Archief Menukaart""; no validity date."
+rest_0029,NL,Margo's Meesterlijk Groenten Menu 5 gangen,135,EUR,5 courses,https://www.restaurantdavinci.nl/menukaart/,2026-12-02,unclear,"Page is titled ""Archief Menukaart""; no validity date."
+rest_0029,NL,Margo's Meesterlijk Groenten Menu 4 gangen,120,EUR,4 courses,https://www.restaurantdavinci.nl/menukaart/,2026-12-02,unclear,"Page is titled ""Archief Menukaart""; no validity date."
+rest_0029,NL,Da Vinci Lunchmoment,67.50,EUR,"lunch, weekdays; per person; 2 courses with extras",https://www.restaurantdavinci.nl/menukaart/,2026-12-02,unclear,"Page is titled ""Archief Menukaart""; no validity date."
+rest_0029,NL,Genietarrangement,225,EUR,"4-course menu incl. champagne, wines, water, coffee/tea",https://www.restaurantdavinci.nl/menukaart/,2026-12-02,unclear,"Page is titled ""Archief Menukaart""; no validity date."
+rest_0029,NL,Q-linair arrangement,265,EUR,"5-course menu incl. champagne, wines, water, coffee/tea",https://www.restaurantdavinci.nl/menukaart/,2026-12-02,unclear,"Page is titled ""Archief Menukaart""; no validity date."
+rest_0029,NL,Wijn passend bij Margo's Meesterlijk Menu 4 gangen,70,EUR,"wine pairing, 4 courses",https://www.restaurantdavinci.nl/menukaart/,2026-12-02,unclear,"Page is titled ""Archief Menukaart""; no validity date."
+rest_0029,NL,Halve glazen WIM bij 4 gangen,55,EUR,"half-glass wine pairing, 4 courses",https://www.restaurantdavinci.nl/menukaart/,2026-12-02,unclear,"Page is titled ""Archief Menukaart""; no validity date."
+rest_0029,NL,Wijn passend bij Margo's Meesterlijk Menu 5 gangen,80,EUR,"wine pairing, 5 courses",https://www.restaurantdavinci.nl/menukaart/,2026-12-02,unclear,"Page is titled ""Archief Menukaart""; no validity date."
+rest_0029,NL,Halve glazen WIM bij 5 gangen,65,EUR,"half-glass wine pairing, 5 courses",https://www.restaurantdavinci.nl/menukaart/,2026-12-02,unclear,"Page is titled ""Archief Menukaart""; no validity date."
+rest_0030,NL,Vegetarisch 4 gangen,145,EUR,4 courses; per person and lunch/dinner not stated,https://www.bokkedoorns.nl/menukaart/,2026-12-02,confirmed,No pairing price published.
+rest_0030,NL,Menu Alliance 4 gangen,145,EUR,4 courses; per person and lunch/dinner not stated,https://www.bokkedoorns.nl/menukaart/,2026-12-02,confirmed,No pairing price published.
+rest_0030,NL,Menu Gastronomique 5 gangen,170,EUR,5 courses; per person and lunch/dinner not stated,https://www.bokkedoorns.nl/menukaart/,2026-12-02,confirmed,No pairing price published.
+rest_0030,NL,Menu de Nos Délices 6 gangen,195,EUR,6 courses; per person and lunch/dinner not stated,https://www.bokkedoorns.nl/menukaart/,2026-12-02,confirmed,No pairing price published.
+rest_0030,NL,Menu Bokkedoorns 7 gangen,220,EUR,7 courses; per person and lunch/dinner not stated,https://www.bokkedoorns.nl/menukaart/,2026-12-02,confirmed,No pairing price published.
+rest_0031,NL,3-gangen,89.50,EUR,3 courses; daily changing menu; per person not stated,https://www.lauswolt.nl/eten-drinken/de-heeren-van-harinxma,2026-12-02,confirmed,"Rates ""onder voorbehoud van wijzigingen""."
+rest_0031,NL,3-gangen wijnarrangement,49.50,EUR,wine pairing with 3 courses,https://www.lauswolt.nl/eten-drinken/de-heeren-van-harinxma,2026-12-02,confirmed,
+rest_0031,NL,4-gangen,99.50,EUR,4 courses; daily changing menu; per person not stated,https://www.lauswolt.nl/eten-drinken/de-heeren-van-harinxma,2026-12-02,confirmed,"Rates ""onder voorbehoud van wijzigingen""."
+rest_0031,NL,4-gangen wijnarrangement,61.50,EUR,wine pairing with 4 courses,https://www.lauswolt.nl/eten-drinken/de-heeren-van-harinxma,2026-12-02,confirmed,
+rest_0031,NL,5-gangen,112.00,EUR,5 courses; daily changing menu; per person not stated,https://www.lauswolt.nl/eten-drinken/de-heeren-van-harinxma,2026-12-02,confirmed,"Rates ""onder voorbehoud van wijzigingen""."
+rest_0031,NL,5-gangen wijnarrangement,73.50,EUR,wine pairing with 5 courses,https://www.lauswolt.nl/eten-drinken/de-heeren-van-harinxma,2026-12-02,confirmed,
+rest_0032,NL,,,,,https://www.restaurant-dejuwelier.nl/restaurantdejuwelier,2026-12-02,,"À la carte only per the site (""À LA CARTE RESTAURANT""); no set menu or pairing prices. Dish prices in PDFs not recorded."
+rest_0033,NL,Menu 3 courses,55,EUR,lunch; 3 courses,https://restaurantdekas.com/eng/menu,2026-12-02,confirmed,per person not stated
+rest_0033,NL,Menu 4 courses,67,EUR,lunch; 4 courses,https://restaurantdekas.com/eng/menu,2026-12-02,confirmed,per person not stated
+rest_0033,NL,Menu 5 courses,76,EUR,lunch; 5 courses,https://restaurantdekas.com/eng/menu,2026-12-02,confirmed,per person not stated
+rest_0033,NL,Menu 5 courses,86,EUR,dinner; 5 courses,https://restaurantdekas.com/eng/menu,2026-12-02,confirmed,per person not stated
+rest_0033,NL,Menu 6 courses,95,EUR,dinner; 6 courses,https://restaurantdekas.com/eng/menu,2026-12-02,confirmed,per person not stated
+rest_0034,NL,Jubileum menu 5 gangen,200,EUR,5 courses,https://www.krommedissel.nl/menu/,2026-12-02,confirmed,reserve at least 24h ahead; per person not stated
+rest_0034,NL,Menu De Kromme Dissel 4 gangen,120,EUR,4 courses,https://www.krommedissel.nl/menu/,2026-12-02,confirmed,per person not stated
+rest_0034,NL,Menu De Kromme Dissel 5 gangen,135,EUR,5 courses,https://www.krommedissel.nl/menu/,2026-12-02,confirmed,per person not stated
+rest_0034,NL,Menu De Kromme Dissel 6 gangen,150,EUR,6 courses,https://www.krommedissel.nl/menu/,2026-12-02,confirmed,per person not stated
+rest_0034,NL,Wijnarrangement 4 gangen,52.00,EUR,wine pairing; 4 courses,https://www.krommedissel.nl/menu/,2026-12-02,confirmed,
+rest_0034,NL,Wijnarrangement 5 gangen,65.00,EUR,wine pairing; 5 courses,https://www.krommedissel.nl/menu/,2026-12-02,confirmed,
+rest_0034,NL,Wijnarrangement 6 gangen,78.00,EUR,wine pairing; 6 courses,https://www.krommedissel.nl/menu/,2026-12-02,confirmed,
+rest_0034,NL,Wijnarrangement 7 gangen,91.00,EUR,wine pairing; 7 courses,https://www.krommedissel.nl/menu/,2026-12-02,confirmed,
+rest_0035,NL,3-gangen lunchmenu,80,,lunch; 3 courses,https://krommewatergang.nl/menu/,2026-12-02,unclear,"no currency symbol shown; per person not stated. Dranken arrangement = ""aangepaste wijnen, water & koffie/thee met friandises"""
+rest_0035,NL,3-gangen dranken arrangement,60,,drinks pairing; 3 courses,https://krommewatergang.nl/menu/,2026-12-02,unclear,"no currency symbol shown; per person not stated. Dranken arrangement = ""aangepaste wijnen, water & koffie/thee met friandises"""
+rest_0035,NL,4-gangen menu,100,,4 courses,https://krommewatergang.nl/menu/,2026-12-02,unclear,"no currency symbol shown; per person not stated. Dranken arrangement = ""aangepaste wijnen, water & koffie/thee met friandises"""
+rest_0035,NL,4-gangen dranken arrangement,75,,drinks pairing; 4 courses,https://krommewatergang.nl/menu/,2026-12-02,unclear,"no currency symbol shown; per person not stated. Dranken arrangement = ""aangepaste wijnen, water & koffie/thee met friandises"""
+rest_0035,NL,6-gangen menu,145,,6 courses,https://krommewatergang.nl/menu/,2026-12-02,unclear,"no currency symbol shown; per person not stated. Dranken arrangement = ""aangepaste wijnen, water & koffie/thee met friandises"""
+rest_0035,NL,6-gangen dranken arrangement,105,,drinks pairing; 6 courses,https://krommewatergang.nl/menu/,2026-12-02,unclear,"no currency symbol shown; per person not stated. Dranken arrangement = ""aangepaste wijnen, water & koffie/thee met friandises"""
+rest_0035,NL,7-gangen menu,170,,7 courses,https://krommewatergang.nl/menu/,2026-12-02,unclear,"no currency symbol shown; per person not stated. Dranken arrangement = ""aangepaste wijnen, water & koffie/thee met friandises"""
+rest_0035,NL,7-gangen dranken arrangement,120,,drinks pairing; 7 courses,https://krommewatergang.nl/menu/,2026-12-02,unclear,"no currency symbol shown; per person not stated. Dranken arrangement = ""aangepaste wijnen, water & koffie/thee met friandises"""
+rest_0036,NL,Menu 6 gangen,185,,6 courses,https://deleuf.nl/,2026-12-02,unclear,"prices shown as e.g. ""185,-"" without currency symbol; site notes prices subject to change"
+rest_0036,NL,Menu 5 gangen,155,,5 courses,https://deleuf.nl/,2026-12-02,unclear,"prices shown as e.g. ""185,-"" without currency symbol; site notes prices subject to change"
+rest_0036,NL,Drankenarrangement (6 gangen),90,,drinks pairing; 6 courses,https://deleuf.nl/,2026-12-02,unclear,"prices shown as e.g. ""185,-"" without currency symbol; site notes prices subject to change"
+rest_0036,NL,Prestige wijnarrangement (6 gangen),165,,wine pairing; 6 courses,https://deleuf.nl/,2026-12-02,unclear,"prices shown as e.g. ""185,-"" without currency symbol; site notes prices subject to change"
+rest_0036,NL,Drankenarrangement (5 gangen),75,,drinks pairing; 5 courses,https://deleuf.nl/,2026-12-02,unclear,"prices shown as e.g. ""185,-"" without currency symbol; site notes prices subject to change"
+rest_0036,NL,Prestige wijnarrangement (5 gangen),137.50,,wine pairing; 5 courses,https://deleuf.nl/,2026-12-02,unclear,"prices shown as e.g. ""185,-"" without currency symbol; site notes prices subject to change"
+rest_0036,NL,Winter Arrangement,159,,"per person; 4 courses; incl. sparkling aperitif, 3 glasses wine or alcohol-free, water, coffee/tea; lunch Thu-Sat or dinner Tue/Thu",https://deleuf.nl/,2026-12-02,unclear,"prices shown as e.g. ""185,-"" without currency symbol; site notes prices subject to change"
+rest_0037,NL,Librije's menu,319,EUR,8 courses; lunch and dinner,https://www.librije.com/en/restaurant/librijes-menu/,2026-12-02,confirmed,"price written in words: ""Three hundred and nineteen euros"""
+rest_0037,NL,Librije's Vegetable Menu,299,EUR,8 courses; lunch and dinner,https://www.librije.com/en/restaurant/librijes-menu/,2026-12-02,confirmed,price written in words
+rest_0037,NL,Wine pairing (five wines),155.50,EUR,wine pairing; five wines,https://www.librije.com/en/restaurant/librijes-menu/,2026-12-02,confirmed,"written in words: ""One hundred fifty-five euros and fifty cents"""
+rest_0037,NL,High-End winepairing (five wines),335,EUR,wine pairing; five wines,https://www.librije.com/en/restaurant/librijes-menu/,2026-12-02,confirmed,price written in words
+rest_0038,NL,Lindenhofmenu,170,EUR,4 courses; daily changing,https://restaurantdelindenhof.nl/menukaart/,2026-12-02,confirmed,per person not stated
+rest_0038,NL,Martins Ziel & Zaligheid,210,EUR,8-course surprise menu,https://restaurantdelindenhof.nl/menukaart/,2026-12-02,confirmed,per person not stated
+rest_0038,NL,Chefs Parade,250,EUR,12-course surprise menu,https://restaurantdelindenhof.nl/menukaart/,2026-12-02,confirmed,vegetarian possible; per person not stated
+rest_0039,NL,6 gangen,150,,6 courses; per table,https://www.nederlanden.nl/menu/,2026-12-02,unclear,"shown as ""150,-"" without currency symbol"
+rest_0039,NL,8 gangen,175,,8 courses; per table,https://www.nederlanden.nl/menu/,2026-12-02,unclear,"shown as ""175,-"" without currency symbol"
+rest_0039,NL,menu du chef,75,,per person; 3 courses; lunch and dinner except Saturday evening; order in advance,https://www.nederlanden.nl/menu/,2026-12-02,unclear,"shown as ""á 75,- per persoon"" without currency symbol"
+rest_0040,NL,Menu Overvloed,215,,November-March menu,https://denieuwewinkel.com/menukaart/,2026-12-02,unclear,"bare number, no currency; page says ""(265 euro op vrijdag en zaterdag)""; courses and per-person not stated"
+rest_0040,NL,Menu Overvloed (vrijdag en zaterdag),265,EUR,Friday and Saturday,https://denieuwewinkel.com/menukaart/,2026-12-02,confirmed,"""(265 euro op vrijdag en zaterdag)"""
+rest_0040,NL,Drankenarrangement,105,,drinks pairing,https://denieuwewinkel.com/menukaart/,2026-12-02,unclear,"bare number, no currency"
+rest_0040,NL,Botanisch drankenarrangement (zonder alcohol),105,,non-alcoholic pairing,https://denieuwewinkel.com/menukaart/,2026-12-02,unclear,"bare number, no currency"
+rest_0041,NL,Groentenmenu 6 gangen,190.00,EUR,6 courses,https://treeswijkhoeve.nl/nl/menu,2026-12-02,confirmed,per person not stated
+rest_0041,NL,Alliance menu 6 gangen,215.00,EUR,6 courses,https://treeswijkhoeve.nl/nl/menu,2026-12-02,confirmed,per person not stated
+rest_0043,NL,,,,,,2026-12-02,,no official venue site found; no prices recorded
+rest_0046,NL,5-course,195,EUR,tasting menu; 5 courses,http://www.fgrestaurant.nl/menu-en,2026-12-02,confirmed,"per person not stated; written ""€ 195,-"""
+rest_0046,NL,5-course wine pairing,99,EUR,wine pairing; 5 courses,http://www.fgrestaurant.nl/menu-en,2026-12-02,confirmed,
+rest_0046,NL,6-course,219,EUR,tasting menu; 6 courses,http://www.fgrestaurant.nl/menu-en,2026-12-02,confirmed,"per person not stated; written ""€ 219,-"""
+rest_0046,NL,6-course wine pairing,120,EUR,wine pairing; 6 courses,http://www.fgrestaurant.nl/menu-en,2026-12-02,confirmed,
+rest_0046,NL,7-course,249,EUR,tasting menu; 7 courses,http://www.fgrestaurant.nl/menu-en,2026-12-02,confirmed,"per person not stated; written ""€ 249,-"""
+rest_0046,NL,7-course wine pairing,140,EUR,wine pairing; 7 courses,http://www.fgrestaurant.nl/menu-en,2026-12-02,confirmed,
+rest_0047,NL,Seasonal Menu,250,EUR,per person,https://restaurantflore.com/,2026-12-02,confirmed,"""Our Seasonal Menu (€250 p.p.)""; Omnivore Menu and Herbivore menu each also listed ""250,- p.p."""
+rest_0047,NL,wine pairings,120,EUR,per person; wine pairing,https://restaurantflore.com/,2026-12-02,confirmed,
+rest_0047,NL,juice pairings,90,EUR,per person; non-alcoholic pairing,https://restaurantflore.com/,2026-12-02,confirmed,
+rest_0048,NL,Menu Inspiration,235,,dinner,https://www.restaurantfred.nl/,2026-12-02,unclear,no currency symbol shown; per person not stated
+rest_0048,NL,Inspiration wijnarrangement,110,,wine pairing,https://www.restaurantfred.nl/,2026-12-02,unclear,no currency symbol shown; per person not stated
+rest_0048,NL,Prestige wijnarrangement,250,,wine pairing,https://www.restaurantfred.nl/,2026-12-02,unclear,no currency symbol shown; per person not stated
+rest_0048,NL,3-gangen lunchmenu,99,,lunch; 3 courses,https://www.restaurantfred.nl/,2026-12-02,unclear,no currency symbol shown; per person not stated
+rest_0048,NL,4-gangen lunchmenu,129,,lunch; 4 courses,https://www.restaurantfred.nl/,2026-12-02,unclear,no currency symbol shown; per person not stated
+rest_0048,NL,Menu Inspiration (lunch),225,,lunch,https://www.restaurantfred.nl/,2026-12-02,unclear,no currency symbol shown; per person not stated
+rest_0049,NL,GEM. MENU,265,EUR,six courses,https://restaurantgem.com/menu/,2026-12-02,confirmed,per person not stated
+rest_0049,NL,GEM. PLANT BASED MENU,245,EUR,six courses,https://restaurantgem.com/menu/,2026-12-02,confirmed,per person not stated
+rest_0049,NL,WINE PAIRING,110,,wine pairing,https://restaurantgem.com/menu/,2026-12-02,unclear,pairing prices shown without currency (menus are in EUR)
+rest_0049,NL,PRESTIGE WINE PAIRING,250,,wine pairing,https://restaurantgem.com/menu/,2026-12-02,unclear,pairing prices shown without currency (menus are in EUR)
+rest_0049,NL,0% ALCOHOL PAIRING,85,,non-alcoholic pairing,https://restaurantgem.com/menu/,2026-12-02,unclear,pairing prices shown without currency (menus are in EUR)
+rest_0050,NL,Herbergmenu 4-gangenmenu,79,EUR,4 courses; Wed/Thu dinner and Sat/Sun lunch,https://www.herbergonderdelinden.com/menu,2026-12-02,confirmed,per person not stated
+rest_0050,NL,Onder de Lindenmenu 6 gangen,120,EUR,6 courses,https://www.herbergonderdelinden.com/menu,2026-12-02,confirmed,vegetarian version same prices; per person not stated
+rest_0050,NL,Onder de Lindenmenu 7 gangen,137.50,EUR,7 courses,https://www.herbergonderdelinden.com/menu,2026-12-02,confirmed,vegetarian version same prices; per person not stated
+rest_0050,NL,Onder de Lindenmenu 8 gangen,155,EUR,8 courses,https://www.herbergonderdelinden.com/menu,2026-12-02,confirmed,vegetarian version same prices; per person not stated
+rest_0050,NL,Wijnarrangement per glas,12,EUR,wine pairing; per glass,https://www.herbergonderdelinden.com/menu,2026-12-02,confirmed,"per half glass €6,50"
+rest_0050,NL,Kerst Zes gangen,145,EUR,per person; 6 courses; Christmas dinner,https://www.herbergonderdelinden.com/menu,2026-12-02,confirmed,"seasonal Christmas menu; lunch 4 gangen €105, 5 gangen €125"
+rest_0051,NL,Low tide,165,EUR,lunch menu; 6 impressions,https://www.interscaldes.nl/english,2026-12-02,confirmed,price written in words in euros; per person not stated
+rest_0051,NL,High tide,265,EUR,12 impressions,https://www.interscaldes.nl/english,2026-12-02,confirmed,price written in words in euros; per person not stated
+rest_0051,NL,Spring tide,385,EUR,18 impressions,https://www.interscaldes.nl/english,2026-12-02,confirmed,price written in words in euros; per person not stated
+rest_0051,NL,Low tide wine pairing,78,EUR,wine pairing; 4 wines,https://www.interscaldes.nl/english,2026-12-02,confirmed,price written in words in euros; per person not stated
+rest_0051,NL,Low tide Prestige wine pairing,180,EUR,wine pairing; 4 wines,https://www.interscaldes.nl/english,2026-12-02,confirmed,price written in words in euros; per person not stated
+rest_0051,NL,High tide wine pairing,117,EUR,wine pairing; 6 wines,https://www.interscaldes.nl/english,2026-12-02,confirmed,price written in words in euros; per person not stated
+rest_0051,NL,High tide Prestige wine pairing,270,EUR,wine pairing; 6 wines,https://www.interscaldes.nl/english,2026-12-02,confirmed,price written in words in euros; per person not stated
+rest_0051,NL,Spring tide wine pairing,170,EUR,wine pairing; 11 wines,https://www.interscaldes.nl/english,2026-12-02,confirmed,price written in words in euros; per person not stated
+rest_0051,NL,Spring tide Prestige wine pairing,375,EUR,wine pairing; 11 wines,https://www.interscaldes.nl/english,2026-12-02,confirmed,price written in words in euros; per person not stated
+rest_0052,NL,MENU PERSÉVÉRANCE,169,EUR,dinner,https://www.joelia.eu/menu/,2026-12-02,unclear,page shows two different versions of the menu (both €169); per person not stated
+rest_0052,NL,Sommeliers Pairing,75,EUR,wine pairing,https://www.joelia.eu/menu/,2026-12-02,unclear,"one version says €75, other version says ""€15 per glas"""
+rest_0052,NL,Prestige Pairing,150,EUR,wine pairing,https://www.joelia.eu/menu/,2026-12-02,unclear,"one version says €150, other version says ""€30 per glas"""
+rest_0052,NL,3-course Lunch Menu,82.50,EUR,lunch; 3 courses; Tue-Fri,https://www.joelia.eu/menu/,2026-12-02,confirmed,per person not stated
+rest_0052,NL,4-course Lunch Menu,107.50,EUR,lunch; 4 courses; Tue-Fri,https://www.joelia.eu/menu/,2026-12-02,confirmed,per person not stated
+rest_0054,NL,,,,,https://kaatje.nl/,2026-12-02,,"menu shown only as images; no readable prices. Only priced item is hotel package ""Kaatje Arrangement Royaal € 225,00 per persoon"" (overnight + 6-course dinner), not recorded as a menu"
+rest_0055,NL,4-gangen collectie,120,,4 courses; excl. wine pairing,https://www.karelv.nl/eten-drinken/restaurant-karel-5,2026-12-02,unclear,no currency symbol; per person not stated
+rest_0055,NL,wijnarrangement (4-gangen),65,,wine pairing; 4 courses,https://www.karelv.nl/eten-drinken/restaurant-karel-5,2026-12-02,unclear,no currency symbol
+rest_0055,NL,5-gangen collectie,135,,5 courses; excl. wine pairing,https://www.karelv.nl/eten-drinken/restaurant-karel-5,2026-12-02,unclear,no currency symbol; per person not stated
+rest_0055,NL,wijnarrangement (5-gangen),80,,wine pairing; 5 courses,https://www.karelv.nl/eten-drinken/restaurant-karel-5,2026-12-02,unclear,no currency symbol
+rest_0055,NL,6-gangen collectie,150,,6 courses; excl. wine pairing,https://www.karelv.nl/eten-drinken/restaurant-karel-5,2026-12-02,unclear,no currency symbol; per person not stated
+rest_0055,NL,wijnarrangement (6-gangen),95,,wine pairing; 6 courses,https://www.karelv.nl/eten-drinken/restaurant-karel-5,2026-12-02,unclear,no currency symbol
+rest_0056,NL,4 gangen lunchmenu,85.00,EUR,per person; lunch; 4 courses,https://restaurantlaprovence.nl/restaurant/menukaart-la-provence/,2026-12-02,confirmed,
+rest_0056,NL,Seizoensmenu 6 gangen,139.50,EUR,per person; 6 courses,https://restaurantlaprovence.nl/restaurant/menukaart-la-provence/,2026-12-02,confirmed,only menu on Saturday evening
+rest_0057,NL,Lars Experience 5 gangen,140,EUR,dinner; 5 courses,https://larsamsterdam.nl/,2026-12-02,confirmed,per person not stated
+rest_0057,NL,Lars Experience 6 gangen,160,EUR,dinner; 6 courses,https://larsamsterdam.nl/,2026-12-02,confirmed,per person not stated
+rest_0057,NL,Lars Green 5 gangen,115,EUR,dinner; 5 courses,https://larsamsterdam.nl/,2026-12-02,confirmed,per person not stated
+rest_0057,NL,Lars Green 6 gangen,135,EUR,dinner; 6 courses,https://larsamsterdam.nl/,2026-12-02,confirmed,per person not stated
+rest_0057,NL,Lars Exclusive 8 gangen,222,EUR,dinner; 8 courses,https://larsamsterdam.nl/,2026-12-02,confirmed,per person not stated
+rest_0062,NL,Casual Dining 3-gangen,75,EUR,"per person; 3 courses; Thu lunch, Wed/Thu dinner",https://wshs.nl/eat-drink/lizz/,2026-12-02,confirmed,"""€75 per persoon"""
+rest_0062,NL,Fine Dining 4-gangen,105,,4 courses,https://wshs.nl/eat-drink/lizz/,2026-12-02,unclear,"shown as ""105,-"" without currency; per person not stated"
+rest_0062,NL,Fine Dining 5-gangen,125,,5 courses,https://wshs.nl/eat-drink/lizz/,2026-12-02,unclear,"shown as ""125,-"" without currency; per person not stated"
+rest_0062,NL,Fine Dining 6-gangen,145,,6 courses,https://wshs.nl/eat-drink/lizz/,2026-12-02,unclear,"shown as ""145,-"" without currency; per person not stated"
+rest_0062,NL,Fine Dining 7-gangen,170,,7 courses,https://wshs.nl/eat-drink/lizz/,2026-12-02,unclear,"shown as ""170,-"" without currency; per person not stated"
+rest_0063,NL,Essentie,95,,not Fri/Sat,https://restaurantlutum.nl/,2026-12-02,unclear,"no currency symbol; courses and per person not stated; ""Deze prijzen gelden tot 31 december 2026""; pairing names paraphrased (site lists pairing prices beside each menu)"
+rest_0063,NL,Essentie wijnarrangement,64,,wine pairing,https://restaurantlutum.nl/,2026-12-02,unclear,"no currency symbol; courses and per person not stated; ""Deze prijzen gelden tot 31 december 2026""; pairing names paraphrased (site lists pairing prices beside each menu)"
+rest_0063,NL,Essentie alcoholvrij arrangement,52,,non-alcoholic pairing,https://restaurantlutum.nl/,2026-12-02,unclear,"no currency symbol; courses and per person not stated; ""Deze prijzen gelden tot 31 december 2026""; pairing names paraphrased (site lists pairing prices beside each menu)"
+rest_0063,NL,Ontdekking,145,,,https://restaurantlutum.nl/,2026-12-02,unclear,"no currency symbol; courses and per person not stated; ""Deze prijzen gelden tot 31 december 2026""; pairing names paraphrased (site lists pairing prices beside each menu)"
+rest_0063,NL,Ontdekking (lunch),125,,lunch,https://restaurantlutum.nl/,2026-12-02,unclear,"no currency symbol; courses and per person not stated; ""Deze prijzen gelden tot 31 december 2026""; pairing names paraphrased (site lists pairing prices beside each menu)"
+rest_0063,NL,Ontdekking wijnarrangement,85,,wine pairing,https://restaurantlutum.nl/,2026-12-02,unclear,"no currency symbol; courses and per person not stated; ""Deze prijzen gelden tot 31 december 2026""; pairing names paraphrased (site lists pairing prices beside each menu)"
+rest_0063,NL,Ontdekking alcoholvrij arrangement,65,,non-alcoholic pairing,https://restaurantlutum.nl/,2026-12-02,unclear,"no currency symbol; courses and per person not stated; ""Deze prijzen gelden tot 31 december 2026""; pairing names paraphrased (site lists pairing prices beside each menu)"
+rest_0063,NL,Etherisch,165,,,https://restaurantlutum.nl/,2026-12-02,unclear,"no currency symbol; courses and per person not stated; ""Deze prijzen gelden tot 31 december 2026""; pairing names paraphrased (site lists pairing prices beside each menu)"
+rest_0063,NL,Etherisch wijnarrangement,119,,wine pairing,https://restaurantlutum.nl/,2026-12-02,unclear,"no currency symbol; courses and per person not stated; ""Deze prijzen gelden tot 31 december 2026""; pairing names paraphrased (site lists pairing prices beside each menu)"
+rest_0063,NL,Etherisch alcoholvrij arrangement,91,,non-alcoholic pairing,https://restaurantlutum.nl/,2026-12-02,unclear,"no currency symbol; courses and per person not stated; ""Deze prijzen gelden tot 31 december 2026""; pairing names paraphrased (site lists pairing prices beside each menu)"
+rest_0064,NL,Menu lunch & diner 5 gangen,115.00,EUR,lunch and dinner; 5 courses,https://restaurantmaeve.nl/menu-en-wijn/,2026-12-02,confirmed,per person not stated
+rest_0064,NL,Menu lunch & diner 6 gangen,135.00,EUR,lunch and dinner; 6 courses,https://restaurantmaeve.nl/menu-en-wijn/,2026-12-02,confirmed,per person not stated
+rest_0064,NL,Menu lunch & diner 7 gangen,160.00,EUR,lunch and dinner; 7 courses,https://restaurantmaeve.nl/menu-en-wijn/,2026-12-02,confirmed,per person not stated
+rest_0064,NL,Wijnarrangement per glas,14.00,EUR,wine pairing; per glass,https://restaurantmaeve.nl/menu-en-wijn/,2026-12-02,confirmed,"€ 8,50 per proefglas; non-alcoholic € 8,50"
+rest_0064,NL,Weekend lunch deal,150,EUR,per guest; lunch; 4 courses; incl. 4 glazen wijnarrangement (or non-alcoholic),https://restaurantmaeve.nl/menu-en-wijn/,2026-12-02,confirmed,
+rest_0064,NL,Kerstdiner,160,EUR,per person; dinner; 6 courses; 15-26 December,https://restaurantmaeve.nl/menu-en-wijn/,2026-12-02,confirmed,seasonal
+rest_0064,NL,Kerstlunch,135,EUR,"per person; lunch; 5 courses; 18, 19, 25, 26 December",https://restaurantmaeve.nl/menu-en-wijn/,2026-12-02,confirmed,seasonal
+rest_0065,NL,MENU 4 gangen,110,EUR,4 courses,https://www.restaurantmarrees.nl/wp-content/uploads/2026/11/2026-5-Restaurant-MARREES-Website.pdf,2026-12-02,confirmed,Menu PDF (Nov 2026). Per person not stated; no currency sign in PDF.
+rest_0065,NL,MENU 5 gangen,125,EUR,5 courses,https://www.restaurantmarrees.nl/wp-content/uploads/2026/11/2026-5-Restaurant-MARREES-Website.pdf,2026-12-02,confirmed,
+rest_0065,NL,MENU 6 gangen,145,EUR,6 courses,https://www.restaurantmarrees.nl/wp-content/uploads/2026/11/2026-5-Restaurant-MARREES-Website.pdf,2026-12-02,confirmed,
+rest_0065,NL,MENU 7 gangen (Gehele Menu),165,EUR,7 courses,https://www.restaurantmarrees.nl/wp-content/uploads/2026/11/2026-5-Restaurant-MARREES-Website.pdf,2026-12-02,confirmed,
+rest_0065,NL,GROENTE MENU 4 gangen,105,EUR,"4 courses, vegetable menu",https://www.restaurantmarrees.nl/wp-content/uploads/2026/11/2026-5-Restaurant-MARREES-Website.pdf,2026-12-02,confirmed,
+rest_0065,NL,GROENTE MENU 5 gangen,125,EUR,"5 courses, vegetable menu",https://www.restaurantmarrees.nl/wp-content/uploads/2026/11/2026-5-Restaurant-MARREES-Website.pdf,2026-12-02,confirmed,
+rest_0065,NL,GROENTE MENU 6 gangen,140,EUR,"6 courses, vegetable menu",https://www.restaurantmarrees.nl/wp-content/uploads/2026/11/2026-5-Restaurant-MARREES-Website.pdf,2026-12-02,confirmed,
+rest_0065,NL,GROENTE MENU 7 gangen,155,EUR,"7 courses, vegetable menu",https://www.restaurantmarrees.nl/wp-content/uploads/2026/11/2026-5-Restaurant-MARREES-Website.pdf,2026-12-02,confirmed,
+rest_0065,NL,Wijnarrangement 4 glazen,44.00,EUR,"wine pairing, 4 glasses",https://www.restaurantmarrees.nl/wp-content/uploads/2026/11/2026-5-Restaurant-MARREES-Website.pdf,2026-12-02,confirmed,Half glasses 25.00
+rest_0065,NL,Wijnarrangement 5 glazen,55.00,EUR,"wine pairing, 5 glasses",https://www.restaurantmarrees.nl/wp-content/uploads/2026/11/2026-5-Restaurant-MARREES-Website.pdf,2026-12-02,confirmed,Half glasses 30.00
+rest_0065,NL,Wijnarrangement 6 glazen,66.00,EUR,"wine pairing, 6 glasses",https://www.restaurantmarrees.nl/wp-content/uploads/2026/11/2026-5-Restaurant-MARREES-Website.pdf,2026-12-02,confirmed,Half glasses 36.00
+rest_0065,NL,Wijnarrangement 7 glazen,77.00,EUR,"wine pairing, 7 glasses",https://www.restaurantmarrees.nl/wp-content/uploads/2026/11/2026-5-Restaurant-MARREES-Website.pdf,2026-12-02,confirmed,Half glasses 41.00
+rest_0065,NL,3-gangen lunchmenu,"57,50",EUR,"lunch, 3 courses",https://www.restaurantmarrees.nl/lunch/,2026-12-02,confirmed,Per person not stated
+rest_0066,NL,Menu van de Chef 4 gangen,99,EUR,4 courses,https://de.cdn-website.com/f63db059021044e49c69acfd45d2e7ea/files/uploaded/NL+menu+van+de+chef+november+2026+%284-+5-+6+-+7-gangen%29-7aa73062.pdf,2026-12-02,confirmed,"PDF ""november 2026""; no currency sign; per person not stated"
+rest_0066,NL,Menu van de Chef 5 gangen,112,EUR,5 courses,https://de.cdn-website.com/f63db059021044e49c69acfd45d2e7ea/files/uploaded/NL+menu+van+de+chef+november+2026+%284-+5-+6+-+7-gangen%29-7aa73062.pdf,2026-12-02,confirmed,
+rest_0066,NL,Menu van de Chef 6 gangen,135,EUR,6 courses,https://de.cdn-website.com/f63db059021044e49c69acfd45d2e7ea/files/uploaded/NL+menu+van+de+chef+november+2026+%284-+5-+6+-+7-gangen%29-7aa73062.pdf,2026-12-02,confirmed,
+rest_0066,NL,Menu van de Chef 7 gangen,152,EUR,7 courses,https://de.cdn-website.com/f63db059021044e49c69acfd45d2e7ea/files/uploaded/NL+menu+van+de+chef+november+2026+%284-+5-+6+-+7-gangen%29-7aa73062.pdf,2026-12-02,confirmed,
+rest_0066,NL,Menu van de Chef 8 gangen,172,EUR,8 courses,https://de.cdn-website.com/f63db059021044e49c69acfd45d2e7ea/files/uploaded/NL+menu+van+de+chef+november+2026+%284-+5-+6+-+7-gangen%29-7aa73062.pdf,2026-12-02,unclear,"PDF filename says 4-7 gangen but text also lists ""8 gangen 172""; vegetarian PDF not read; no pairing price found"
+rest_0068,NL,Menu du Chef 5 gangen,135,EUR,"dinner, 5 courses",https://www.monarh.nl/menu,2026-12-02,confirmed,Per person not stated
+rest_0068,NL,Menu du Chef 6 gangen,155,EUR,"dinner, 6 courses",https://www.monarh.nl/menu,2026-12-02,confirmed,
+rest_0068,NL,Menu du Chef 7 gangen,175,EUR,"dinner, 7 courses",https://www.monarh.nl/menu,2026-12-02,confirmed,
+rest_0068,NL,Lunchmenu 2 gangen,72,EUR,"lunch, 2 courses",https://www.monarh.nl/menu,2026-12-02,confirmed,
+rest_0068,NL,Lunchmenu 3 gangen,85,EUR,"lunch, 3 courses",https://www.monarh.nl/menu,2026-12-02,confirmed,
+rest_0068,NL,Lunchmenu 4 gangen,109,EUR,"lunch, 4 courses",https://www.monarh.nl/menu,2026-12-02,confirmed,
+rest_0068,NL,Wijnarrangement heel glas,14,EUR,"wine pairing, per glass",https://www.monarh.nl/menu,2026-12-02,unclear,"""Wijnarrangement half glas 9 euro heel glas 14 euro"" - priced per glass, not per pairing; alcoholvrij arrangement ""glas 11 euro"""
+rest_0068,NL,Monarh arrangement,169,EUR,"all-in 4-course dinner, per person, Tue-Thu",https://www.monarh.nl/,2026-12-02,confirmed,"""All-in viergangendiner voor €169,- P.P."""
+rest_0069,NL,Wisselend Lunchmenu 4 gangen,90,EUR,"lunch, 4 courses",https://mosamsterdam.nl/menus,2026-12-02,confirmed,"Per person not stated; 5 gangen 105, 6 gangen 120"
+rest_0069,NL,Wisselend Lunchmenu 5 gangen,105,EUR,"lunch, 5 courses",https://mosamsterdam.nl/menus,2026-12-02,confirmed,
+rest_0069,NL,Wisselend Lunchmenu 6 gangen,120,EUR,"lunch, 6 courses",https://mosamsterdam.nl/menus,2026-12-02,confirmed,
+rest_0069,NL,Diner menu 4 gangen,105,EUR,"dinner, 4 courses",https://mosamsterdam.nl/menus,2026-12-02,confirmed,
+rest_0069,NL,Diner menu 5 gangen,125,EUR,"dinner, 5 courses",https://mosamsterdam.nl/menus,2026-12-02,confirmed,
+rest_0069,NL,Diner menu 6 gangen,140,EUR,"dinner, 6 courses",https://mosamsterdam.nl/menus,2026-12-02,confirmed,
+rest_0069,NL,Vegetarisch menu 4 gangen,105,EUR,4 courses,https://mosamsterdam.nl/menus,2026-12-02,confirmed,
+rest_0069,NL,Vegetarisch menu 5 gangen,120,EUR,5 courses,https://mosamsterdam.nl/menus,2026-12-02,confirmed,
+rest_0069,NL,Vegetarisch menu 6 gangen,130,EUR,6 courses,https://mosamsterdam.nl/menus,2026-12-02,confirmed,
+rest_0070,NL,,,,,https://nami.nl/nami,2026-12-02,,Menu PDF (Oct 2026) is a la carte only (dishes priced individually); no set menu price published
+rest_0072,NL,THE FINAL CHAPTER,195,EUR,,https://noor.nl/?page_id=3341,2026-12-02,unclear,Per person / lunch vs dinner not stated; restaurant closing (final menu)
+rest_0073,NL,Mestizo,210,EUR,"13 impressies, Fri and Sat evening only",https://novaela.nl/menu/,2026-12-02,confirmed,"Prices incl. VAT, valid through March 2027; per person not stated"
+rest_0073,NL,Entre Mares,155,EUR,"9 impressies, all week except Fri/Sat evening",https://novaela.nl/menu/,2026-12-02,confirmed,
+rest_0073,NL,Impresíon 2 gangen,"80,00",EUR,2 courses,https://novaela.nl/menu/,2026-12-02,confirmed,
+rest_0073,NL,Impresíon 3 gangen,"95,00",EUR,3 courses,https://novaela.nl/menu/,2026-12-02,confirmed,
+rest_0073,NL,Wijnarrangement 3 glazen,80,EUR,"wine pairing, 3 glasses (Impresíon)",https://novaela.nl/menu/,2026-12-02,confirmed,
+rest_0073,NL,Wijnarrangement 5 glazen,135,EUR,"wine pairing, 5 glasses (Impresíon)",https://novaela.nl/menu/,2026-12-02,confirmed,
+rest_0074,NL,Taste of O&O,175,EUR,8 courses,https://www.restaurantoeno.nl/menu,2026-12-02,unclear,No currency or per-person label; page layout ambiguous
+rest_0074,NL,"Sake, wijn of non-alcoholisch arrangement",90,EUR,pairing,https://www.restaurantoeno.nl/menu,2026-12-02,unclear,Matched by position on page
+rest_0074,NL,Prestige wine arrangement,180,EUR,wine pairing,https://www.restaurantoeno.nl/menu,2026-12-02,unclear,Matched by position on page
+rest_0075,NL,Uw Keuze 2 gangen,105,EUR,2 courses; not at weekend dinner / holidays,https://odille.nl/#culinair,2026-12-02,confirmed,Per person not stated
+rest_0075,NL,Uw Keuze 3 gangen,135,EUR,3 courses,https://odille.nl/#culinair,2026-12-02,confirmed,
+rest_0075,NL,Uw Keuze 4 gangen,155,EUR,4 courses,https://odille.nl/#culinair,2026-12-02,confirmed,
+rest_0075,NL,Discovery Menu,150,EUR,"4 courses all-in, incl. matching drinks; Thu eve, Fri, Sat, Sun lunch",https://odille.nl/#culinair,2026-12-02,confirmed,"Written as ""Honderdvijftig euro""; Menu Momentum / Garden Roots / Full Experience have no published price"
+rest_0076,NL,All of ONE,165,EUR,"7 courses, per person",https://restaurantone.nl/menu/,2026-12-02,confirmed,
+rest_0076,NL,Taste of ONE,125,EUR,"5 courses, per person",https://restaurantone.nl/menu/,2026-12-02,confirmed,
+rest_0076,NL,Teaser of ONE,85,EUR,"3 courses, per person; Wed/Thu dinner, Fri/Sat lunch",https://restaurantone.nl/menu/,2026-12-02,confirmed,No pairing price published
+rest_0079,NL,Menu 4 gangen,"185,00",EUR,4 courses,https://www.parkheuvel.nl/de-kaart/,2026-12-02,confirmed,Per person not stated
+rest_0079,NL,Menu 5 gangen,"200,00",EUR,5 courses,https://www.parkheuvel.nl/de-kaart/,2026-12-02,confirmed,
+rest_0079,NL,Menu 6 gangen,225,EUR,6 courses,https://www.parkheuvel.nl/de-kaart/,2026-12-02,confirmed,
+rest_0079,NL,Matching wines (4 gangen),72,EUR,wine pairing for 4-course menu,https://www.parkheuvel.nl/de-kaart/,2026-12-02,confirmed,
+rest_0079,NL,Matching wines (5 gangen),90,EUR,wine pairing for 5-course menu,https://www.parkheuvel.nl/de-kaart/,2026-12-02,confirmed,
+rest_0079,NL,Matching wines (6 gangen),108,EUR,wine pairing for 6-course menu,https://www.parkheuvel.nl/de-kaart/,2026-12-02,confirmed,
+rest_0079,NL,Lunchmenu,95,EUR,"lunch, Mon/Thu/Fri afternoon",https://www.parkheuvel.nl/de-kaart/,2026-12-02,unclear,"Marked ""v.a."" (from) price"
+rest_0081,NL,3 gangen lunchmenu,"89,50",EUR,"lunch, 3 courses, per person (Thu/Fri)",https://restaurantperceel.nl/,2026-12-02,confirmed,
+rest_0081,NL,4 gangen lunchmenu,"99,50",EUR,"lunch, 4 courses, per person",https://restaurantperceel.nl/,2026-12-02,confirmed,"6/7/8-course and arrangements without price; wines ""vanaf € 12,50 per glas"""
+rest_0082,NL,Menu Pieters6 Prestige,148,EUR,"6 courses, per person",https://www.pietersrestaurant.nl/menus,2026-12-02,confirmed,
+rest_0082,NL,Menu Pieters4 Surprise,128,EUR,"4 courses, per person",https://www.pietersrestaurant.nl/menus,2026-12-02,confirmed,No pairing price published
+rest_0083,NL,MENU DE CHEF 4 gangen,110,EUR,"4 courses, per person",https://ratatouillefoodandwine.nl/,2026-12-02,confirmed,Groenten menu same prices
+rest_0083,NL,MENU DE CHEF 5 gangen,130,EUR,"5 courses, per person",https://ratatouillefoodandwine.nl/,2026-12-02,confirmed,
+rest_0083,NL,MENU DE CHEF 6 gangen,155,EUR,"6 courses, per person",https://ratatouillefoodandwine.nl/,2026-12-02,confirmed,
+rest_0083,NL,GROENTEN MENU 4 gangen,110,EUR,"4 courses, per person",https://ratatouillefoodandwine.nl/,2026-12-02,confirmed,
+rest_0083,NL,GROENTEN MENU 5 gangen,130,EUR,"5 courses, per person",https://ratatouillefoodandwine.nl/,2026-12-02,confirmed,
+rest_0083,NL,GROENTEN MENU 6 gangen,155,EUR,"6 courses, per person",https://ratatouillefoodandwine.nl/,2026-12-02,confirmed,
+rest_0084,NL,Menu 4 gangen,95,EUR,"lunch only, 4 courses",https://restaurant1857.com/menu/,2026-12-02,confirmed,Per person not stated
+rest_0084,NL,Menu 5 gangen,115,EUR,"Tue-Thu dinner, 5 courses",https://restaurant1857.com/menu/,2026-12-02,confirmed,
+rest_0084,NL,Menu 6 gangen,130,EUR,"dinner, 6 courses",https://restaurant1857.com/menu/,2026-12-02,confirmed,
+rest_0084,NL,Menu 7 gangen,155,EUR,"dinner, 7 courses",https://restaurant1857.com/menu/,2026-12-02,confirmed,
+rest_0084,NL,Groentemenu 4 gangen,80,EUR,"lunch only, 4 courses",https://restaurant1857.com/menu/,2026-12-02,confirmed,
+rest_0084,NL,Groentemenu 5 gangen,100,EUR,"Tue-Thu dinner, 5 courses",https://restaurant1857.com/menu/,2026-12-02,confirmed,
+rest_0084,NL,Groentemenu 6 gangen,115,EUR,"dinner, 6 courses",https://restaurant1857.com/menu/,2026-12-02,confirmed,
+rest_0084,NL,Groentemenu 7 gangen,130,EUR,"dinner, 7 courses",https://restaurant1857.com/menu/,2026-12-02,confirmed,
+rest_0085,NL,3 COURSES OF CHOICE,258,EUR,3 courses,https://www.212.amsterdam/_files/ugd/0d6402_39931dbfc95241edbeb21270e79f38f2.pdf,2026-12-02,unclear,"ENG menu PDF dated 24-11-2026; no currency sign; PDF text not machine-verified (custom font encoding); heading reads ""Menu 268""; 5-course chef menu for groups >4 unpriced"
+rest_0085,NL,4 COURSES OF CHOICE,328,EUR,4 courses,https://www.212.amsterdam/_files/ugd/0d6402_39931dbfc95241edbeb21270e79f38f2.pdf,2026-12-02,unclear,Same caveats as above
+rest_0086,NL,Klein menu,95,EUR,,https://www.restaurantaffect.com/_files/ugd/9b2601_e8b5048c9db64705ba063d5319e04ade.pdf,2026-12-02,unclear,"Undated PDF; second page lists Klein 90 / Groot 115 (meaning of two versions not clear); wine pairing 50, exclusive 100"
+rest_0086,NL,Groot menu,120,EUR,,https://www.restaurantaffect.com/_files/ugd/9b2601_e8b5048c9db64705ba063d5319e04ade.pdf,2026-12-02,unclear,"Wine pairing 75, exclusive 150"
+rest_0086,NL,Wine pairing (Klein menu),50,EUR,wine pairing,https://www.restaurantaffect.com/_files/ugd/9b2601_e8b5048c9db64705ba063d5319e04ade.pdf,2026-12-02,unclear,
+rest_0086,NL,Wine pairing (Groot menu),75,EUR,wine pairing,https://www.restaurantaffect.com/_files/ugd/9b2601_e8b5048c9db64705ba063d5319e04ade.pdf,2026-12-02,unclear,
+rest_0087,NL,Atelier's SIGNATURE menu 6 gangen,145,EUR,"dinner, 6 courses",https://www.restaurantatelier.nl/menus,2026-12-02,confirmed,Per person not stated
+rest_0087,NL,Atelier's SIGNATURE menu 7 gangen,180,EUR,"dinner, 7 courses",https://www.restaurantatelier.nl/menus,2026-12-02,confirmed,
+rest_0087,NL,Atelier's SIGNATURE menu 8 gangen,195,EUR,"dinner, 8 courses",https://www.restaurantatelier.nl/menus,2026-12-02,confirmed,
+rest_0087,NL,Wijnarrangement 6 gangen,75,EUR,"wine pairing, 6 courses",https://www.restaurantatelier.nl/menus,2026-12-02,confirmed,Non-alcoholic 52.50
+rest_0087,NL,Alcoholvrij arrangement 6 gangen,52.50,EUR,"non-alcoholic pairing, 6 courses",https://www.restaurantatelier.nl/menus,2026-12-02,confirmed,
+rest_0087,NL,Wijnarrangement 7 gangen,87.50,EUR,"wine pairing, 7 courses",https://www.restaurantatelier.nl/menus,2026-12-02,confirmed,
+rest_0087,NL,Alcoholvrij arrangement 7 gangen,61.50,EUR,"non-alcoholic pairing, 7 courses",https://www.restaurantatelier.nl/menus,2026-12-02,confirmed,
+rest_0087,NL,All in Flavours Arrangement,145,EUR,"per person, 4 courses incl. aperitif and 3 pairing glasses",https://www.restaurantatelier.nl/menus,2026-12-02,confirmed,
+rest_0087,NL,LUNCH@ATELIER 3 gangen,87.50,EUR,"lunch, 3 courses",https://www.restaurantatelier.nl/menus,2026-12-02,confirmed,"4 gangen 100, 5 gangen 120, 6 gangen 145"
+rest_0087,NL,LUNCH@ATELIER 4 gangen,100,EUR,"lunch, 4 courses",https://www.restaurantatelier.nl/menus,2026-12-02,confirmed,
+rest_0087,NL,LUNCH@ATELIER 5 gangen,120,EUR,"lunch, 5 courses",https://www.restaurantatelier.nl/menus,2026-12-02,confirmed,
+rest_0087,NL,LUNCH@ATELIER 6 gangen,145,EUR,"lunch, 6 courses",https://www.restaurantatelier.nl/menus,2026-12-02,confirmed,
+rest_0088,NL,Menu De Belevenis 5 gangen inclusief bisque signatuur,100,EUR,5 courses,https://restaurantcalva.nl/menu/,2026-12-02,confirmed,Per person not stated
+rest_0088,NL,Wijnarrangement 5 glazen,60,EUR,"wine pairing, 5 glasses",https://restaurantcalva.nl/menu/,2026-12-02,confirmed,5 half glasses or non-alcoholic pairing 45
+rest_0088,NL,Halve glazen / alcoholvrij arrangement,45,EUR,5 half glasses or non-alcoholic pairing,https://restaurantcalva.nl/menu/,2026-12-02,confirmed,
+rest_0089,NL,MENU EXPERTISE 5 gangen,125,EUR,5 courses,https://www.deburgemeester.nl/menu/,2026-12-02,confirmed,Per person not stated
+rest_0089,NL,MENU EXPERTISE 6 gangen,145,EUR,6 courses,https://www.deburgemeester.nl/menu/,2026-12-02,confirmed,
+rest_0089,NL,MENU EXPERTISE 7 gangen,175,EUR,7 courses,https://www.deburgemeester.nl/menu/,2026-12-02,confirmed,
+rest_0089,NL,GROENTE MENU 5 gangen,125,EUR,5 courses,https://www.deburgemeester.nl/menu/,2026-12-02,confirmed,
+rest_0089,NL,GROENTE MENU 6 gangen,145,EUR,6 courses,https://www.deburgemeester.nl/menu/,2026-12-02,confirmed,
+rest_0089,NL,GROENTE MENU 7 gangen,165,EUR,7 courses,https://www.deburgemeester.nl/menu/,2026-12-02,confirmed,
+rest_0089,NL,LUNCH MENU 2-gangen,75,EUR,"lunch, 2 courses",https://www.deburgemeester.nl/menu/,2026-12-02,unclear,"Homepage says 70 (and 3-gangen 80, 4-gangen 90) - conflicts with /menu/ page"
+rest_0089,NL,LUNCH MENU 3-gangen,85,EUR,"lunch, 3 courses",https://www.deburgemeester.nl/menu/,2026-12-02,unclear,Homepage says 80
+rest_0089,NL,LUNCH MENU 4-gangen,95,EUR,"lunch, 4 courses",https://www.deburgemeester.nl/menu/,2026-12-02,unclear,Homepage says 90
+rest_0089,NL,Proeverijmenu 6 gerechten (zaterdagmiddag),110,EUR,"Saturday lunch, 6 dishes",https://www.deburgemeester.nl/menu/,2026-12-02,confirmed,
+rest_0090,NL,Creations Menu 3 Gangen,100,EUR,"lunch only, 3 courses, incl. VAT",https://www.restaurant-kasteelheemstede.nl/,2026-12-02,confirmed,Per person not stated
+rest_0090,NL,Creations Menu 4 Gangen,110,EUR,"lunch only, 4 courses, incl. VAT",https://www.restaurant-kasteelheemstede.nl/,2026-12-02,confirmed,
+rest_0090,NL,Creations Menu 5 Gangen,145,EUR,"5 courses, incl. VAT",https://www.restaurant-kasteelheemstede.nl/,2026-12-02,confirmed,
+rest_0090,NL,Creations Menu 6 Gangen,175,EUR,"6 courses incl. extra surprise dish, incl. VAT",https://www.restaurant-kasteelheemstede.nl/,2026-12-02,confirmed,
+rest_0090,NL,Begeleidende Wijn 6 glazen,90,EUR,"wine pairing, 6 full glasses",https://www.restaurant-kasteelheemstede.nl/,2026-12-02,confirmed,6 half glasses 66
+rest_0090,NL,Begeleidende Wijn 6 halve glazen,66,EUR,"wine pairing, 6 half glasses",https://www.restaurant-kasteelheemstede.nl/,2026-12-02,confirmed,
+rest_0090,NL,Non-Alcoholische Begeleiding,78,EUR,"non-alcoholic pairing, 6 glasses",https://www.restaurant-kasteelheemstede.nl/,2026-12-02,confirmed,
+rest_0091,NL,Tasting Menu 5-Course,135,EUR,5 courses,https://www.restaurantshoww.com/en/menu,2026-12-02,confirmed,Vegetarian 5-course also 135; per person not stated; no pairing price
+rest_0091,NL,Tasting Menu Vegetarian 5-Course,135,EUR,"5 courses, vegetarian",https://www.restaurantshoww.com/en/menu,2026-12-02,confirmed,
+rest_0092,NL,Signature Menu Maarten Camps Vijf-gangen,130,EUR,5 courses,https://www.restaurantwolfslaar.com/nl/menu-diner,2026-12-02,confirmed,No currency sign; per person not stated
+rest_0092,NL,Signature Menu Maarten Camps Zes-gangen,150,EUR,6 courses,https://www.restaurantwolfslaar.com/nl/menu-diner,2026-12-02,confirmed,
+rest_0092,NL,Business Lunch,70,EUR,"lunch, 2 courses within one hour",https://www.restaurantwolfslaar.com/nl/menu-lunch,2026-12-02,confirmed,
+rest_0092,NL,Lunchmenu 3 gangen,85,EUR,"lunch, 3 courses",https://www.restaurantwolfslaar.com/nl/menu-lunch,2026-12-02,confirmed,
+rest_0092,NL,Lunchmenu 4 gangen,95,EUR,"lunch, 4 courses",https://www.restaurantwolfslaar.com/nl/menu-lunch,2026-12-02,confirmed,
+rest_0093,NL,RIJKS TAFEL Vijf gangen,130,EUR,5 courses,https://www.rijksrestaurant.nl/wp-content/uploads/2026/11/18.11-RIJKS®-MENU-website-1.pdf,2026-12-02,unclear,"PDF dated 18.11 (2026); values extracted as ""25 130 80 140"" after labels Vijf gangen / Wijnarrangement / Premium arrangement - mapping by order; RIJKS TUIN same values"
+rest_0093,NL,Wijnarrangement,80,EUR,wine pairing,https://www.rijksrestaurant.nl/wp-content/uploads/2026/11/18.11-RIJKS®-MENU-website-1.pdf,2026-12-02,unclear,see above
+rest_0093,NL,Premium arrangement,140,EUR,premium wine pairing,https://www.rijksrestaurant.nl/wp-content/uploads/2026/11/18.11-RIJKS®-MENU-website-1.pdf,2026-12-02,unclear,see above
+rest_0093,NL,Lunch menu Drie gangen,65,EUR,"lunch, 3 courses",https://www.rijksrestaurant.nl/wp-content/uploads/2026/11/18.11-RIJKS®-MENU-website-1.pdf,2026-12-02,unclear,"extracted text order ""Drie gangen ... 65 25"""
+rest_0094,NL,Signatuur & Innovatie 5 gangen,125,EUR,5 gangen,https://www.rijnzicht.nl/wp-content/uploads/2026.11-Menu-2.pdf,2026-12-02,unclear,"PDF dated 2026.11 in filename; prices written in words (e.g. ""honderdvijfentwintig euro""); per-person not stated; same 5/7-course prices on both menu pages (vegetable and fish/meat versions)"
+rest_0094,NL,Signatuur & Innovatie 7 gangen,149,EUR,7 gangen,https://www.rijnzicht.nl/wp-content/uploads/2026.11-Menu-2.pdf,2026-12-02,unclear,"PDF dated 2026.11 in filename; prices written in words (e.g. ""honderdvijfentwintig euro""); per-person not stated"
+rest_0094,NL,Chef's Selectie 4-gangen menu,85,EUR,4 gangen; not served Friday and Saturday evening,https://www.rijnzicht.nl/wp-content/uploads/2026.11-Menu-2.pdf,2026-12-02,unclear,"PDF dated 2026.11 in filename; prices written in words (e.g. ""honderdvijfentwintig euro""); per-person not stated"
+rest_0095,NL,,,,,https://rongastrobar.nl/wp-content/uploads/2026/10/NL-Menu-RG.pdf,2026-12-02,unclear,Menu PDF (Oct 2026) lists dishes without any prices; no menu prices published. Restaurant plans to close mid-Feb 2027.
+rest_0096,NL,5 gangen all-in luncharrangement,165,EUR,"per person; Saturday lunch; incl. huisaperitief, 5-course surprise menu, bijpassende wijn, water, coffee",https://www.sabero.nl/nl/menukaart,2026-12-02,confirmed,Moving to Eindhoven (Matsu | Chef's Table Sabero) from 1 Feb 2027
+rest_0096,NL,5 gangen menu,155,EUR,per person; dinner,https://www.sabero.nl/nl/menukaart,2026-12-02,confirmed,"""155 euro p.p."""
+rest_0096,NL,6 gangen menu,175,EUR,per person; dinner,https://www.sabero.nl/nl/menukaart,2026-12-02,confirmed,"""175 euro p.p.""; site also mentions a 7-course option without a price"
+rest_0098,NL,,,,,,2026-12-02,unclear,No official website found; no venue-published prices.
+rest_0099,NL,4 gangen menu,85,EUR,4 gangen; lunch & diner arrangementen,https://restaurantsinne.nl/menukaart/,2026-12-02,confirmed,per person not stated
+rest_0099,NL,5 gangen menu,105,EUR,5 gangen; lunch & diner arrangementen,https://restaurantsinne.nl/menukaart/,2026-12-02,confirmed,per person not stated
+rest_0099,NL,6 gangen menu,125,EUR,6 gangen; lunch & diner arrangementen,https://restaurantsinne.nl/menukaart/,2026-12-02,confirmed,per person not stated
+rest_0099,NL,Wijnarrangement 4 gangen menu,52,EUR,wine pairing for 4-course menu,https://restaurantsinne.nl/wijnkaart/,2026-12-02,confirmed,per person not stated
+rest_0099,NL,Wijnarrangement 5 gangen menu,65,EUR,wine pairing for 5-course menu,https://restaurantsinne.nl/wijnkaart/,2026-12-02,confirmed,per person not stated
+rest_0099,NL,Wijnarrangement 6 gangen menu,78,EUR,wine pairing for 6-course menu,https://restaurantsinne.nl/wijnkaart/,2026-12-02,confirmed,per person not stated
+rest_0100,NL,10 expressies,155,EUR,10 courses,https://www.restaurantspetters.nl/menu,2026-12-02,confirmed,"""155 euro""; per person not stated"
+rest_0100,NL,7 expressies,130,EUR,7 courses,https://www.restaurantspetters.nl/menu,2026-12-02,confirmed,"""130 euro""; per person not stated"
+rest_0100,NL,menu taste,77,EUR,"lunch only (""uitsluitend geserveerd tijdens de middag"")",https://www.restaurantspetters.nl/menu,2026-12-02,confirmed,"amuses plus ""drie of vier gangen""; which of taste/introduction has 3 vs 4 courses not stated"
+rest_0100,NL,menu the introduction,97,EUR,"lunch only (""uitsluitend geserveerd tijdens de middag"")",https://www.restaurantspetters.nl/menu,2026-12-02,confirmed,see menu taste note
+rest_0101,NL,5 gangen,110,EUR,5 gangen; alleen tijdens de lunch,https://www.studio.restaurant/menu,2026-12-02,confirmed,per person not stated; water service extra (€5 p.p.)
+rest_0101,NL,6 gangen,125,EUR,6 gangen,https://www.studio.restaurant/menu,2026-12-02,confirmed,per person not stated; water service extra (€5 p.p.)
+rest_0101,NL,7 gangen,140,EUR,7 gangen,https://www.studio.restaurant/menu,2026-12-02,confirmed,per person not stated; water service extra (€5 p.p.)
+rest_0101,NL,8 gangen,155,EUR,8 gangen,https://www.studio.restaurant/menu,2026-12-02,confirmed,per person not stated; water service extra (€5 p.p.)
+rest_0101,NL,Vegetarisch menu 5 gangen,100,EUR,5 gangen vegetarisch; alleen tijdens de lunch,https://www.studio.restaurant/menu,2026-12-02,confirmed,per person not stated; vegetarian only if requested at booking
+rest_0101,NL,Vegetarisch menu 6 gangen,115,EUR,6 gangen vegetarisch,https://www.studio.restaurant/menu,2026-12-02,confirmed,per person not stated; vegetarian only if requested at booking
+rest_0101,NL,Vegetarisch menu 7 gangen,130,EUR,7 gangen vegetarisch,https://www.studio.restaurant/menu,2026-12-02,confirmed,per person not stated; vegetarian only if requested at booking
+rest_0101,NL,Vegetarisch menu 8 gangen,145,EUR,8 gangen vegetarisch,https://www.studio.restaurant/menu,2026-12-02,confirmed,per person not stated; vegetarian only if requested at booking
+rest_0101,NL,Begeleidende wijnen,10.50,EUR,per gang (per course),https://www.studio.restaurant/menu,2026-12-02,confirmed,"published as ""€10,50 per gang""; half glasses €6,50 per gang"
+rest_0103,NL,Menu 't Amsterdammertje 4-gangen,110,EUR,4 gangen,https://www.restaurantamsterdammertje.nl/wp-content/uploads/2026/11/11.-Menukaart-November-2026-NL-1.pdf,2026-12-02,confirmed,Menukaart November 2026 PDF; per person not stated
+rest_0103,NL,Menu 't Amsterdammertje 5-gangen,127.50,EUR,5 gangen,https://www.restaurantamsterdammertje.nl/wp-content/uploads/2026/11/11.-Menukaart-November-2026-NL-1.pdf,2026-12-02,confirmed,Menukaart November 2026 PDF; per person not stated
+rest_0103,NL,Menu 't Amsterdammertje 6-gangen,140,EUR,6 gangen,https://www.restaurantamsterdammertje.nl/wp-content/uploads/2026/11/11.-Menukaart-November-2026-NL-1.pdf,2026-12-02,confirmed,Menukaart November 2026 PDF; per person not stated
+rest_0103,NL,Menu 't Amsterdammertje 7-gangen,150,EUR,7 gangen,https://www.restaurantamsterdammertje.nl/wp-content/uploads/2026/11/11.-Menukaart-November-2026-NL-1.pdf,2026-12-02,confirmed,Menukaart November 2026 PDF; per person not stated
+rest_0103,NL,Menu 't Amsterdammertje 8-gangen,170,EUR,8 gangen,https://www.restaurantamsterdammertje.nl/wp-content/uploads/2026/11/11.-Menukaart-November-2026-NL-1.pdf,2026-12-02,confirmed,Menukaart November 2026 PDF; per person not stated
+rest_0103,NL,World Trip Arrangement 5-gangen,200,EUR,"per person; 5 gangen incl. aperitief, amuses, bijpassende wijnen, mineraalwater, koffie",https://www.restaurantamsterdammertje.nl/arrangementen/,2026-12-02,confirmed,"arrangement price, not menu-only"
+rest_0103,NL,World Trip Arrangement 6-gangen,222.50,EUR,"per person; 6 gangen incl. aperitief, amuses, bijpassende wijnen, mineraalwater, koffie",https://www.restaurantamsterdammertje.nl/arrangementen/,2026-12-02,confirmed,"arrangement price, not menu-only"
+rest_0103,NL,World Trip Arrangement 7-gangen,242.50,EUR,"per person; 7 gangen incl. aperitief, amuses, bijpassende wijnen, mineraalwater, koffie",https://www.restaurantamsterdammertje.nl/arrangementen/,2026-12-02,confirmed,"arrangement price, not menu-only"
+rest_0104,NL,'t Ganzenest menu 4-gangen menu,99,EUR,4 gangen; menus per table,https://ganzenest.nl/nl/restaurant/menukaart,2026-12-02,confirmed,per person not stated
+rest_0104,NL,'t Ganzenest menu 5-gangen menu,125,EUR,5 gangen; menus per table,https://ganzenest.nl/nl/restaurant/menukaart,2026-12-02,confirmed,per person not stated
+rest_0104,NL,'t Ganzenest menu 6-gangen menu,150,EUR,6 gangen; menus per table,https://ganzenest.nl/nl/restaurant/menukaart,2026-12-02,confirmed,per person not stated
+rest_0104,NL,"Lunchmenu 3-gangen (voorgerecht, hoofdgerecht, dessert)",65,EUR,lunch; 3 gangen,https://ganzenest.nl/nl/restaurant/menukaart,2026-12-02,confirmed,per person not stated
+rest_0104,NL,"Lunchmenu 3-gangen (voorgerecht, tussengerecht, hoofdgerecht)",75,EUR,lunch; 3 gangen,https://ganzenest.nl/nl/restaurant/menukaart,2026-12-02,confirmed,per person not stated
+rest_0104,NL,Lunchmenu 4-gangen,85,EUR,lunch; 4 gangen,https://ganzenest.nl/nl/restaurant/menukaart,2026-12-02,confirmed,per person not stated
+rest_0104,NL,Signatuur menu 4-gangen menu,165,EUR,4 gangen,https://ganzenest.nl/nl/restaurant/menukaart,2026-12-02,confirmed,per person not stated
+rest_0104,NL,Signatuur menu 5-gangen menu,195,EUR,5 gangen,https://ganzenest.nl/nl/restaurant/menukaart,2026-12-02,confirmed,per person not stated; extraction showed only 4 and 5 course prices for this menu
+rest_0104,NL,'t Ganzenest wijnarrangement,14,EUR,per glas,https://ganzenest.nl/nl/restaurant/menukaart,2026-12-02,confirmed,"""€ 14,- per glas - € 8,- per half glas""; total pairing price not published"
+rest_0104,NL,Signatuur wijnarrangement,24,EUR,per glas,https://ganzenest.nl/nl/restaurant/menukaart,2026-12-02,confirmed,"""€ 24 per glas - € 13 per half glas""; total pairing price not published"
+rest_0105,NL,Herfstmenu 4 gangen,85,EUR,4 gangen,https://www.raedthuys-duiven.nl/menu.php,2026-12-02,unclear,"no currency symbol printed beside menu prices; published as ""85,00""; per person not stated"
+rest_0105,NL,Herfstmenu 5 gangen,95,EUR,5 gangen,https://www.raedthuys-duiven.nl/menu.php,2026-12-02,unclear,"no currency symbol printed beside menu prices; published as ""95,00""; per person not stated"
+rest_0105,NL,Herfstmenu 9 gangen,135,EUR,9 gangen,https://www.raedthuys-duiven.nl/menu.php,2026-12-02,unclear,"no currency symbol printed beside menu prices; published as ""135,00""; per person not stated"
+rest_0105,NL,Herfstmenu uitgebreid met Kaviaar 10 gangen,157.50,EUR,10 gangen,https://www.raedthuys-duiven.nl/menu.php,2026-12-02,unclear,"no currency symbol printed beside menu prices; published as ""157,50"""
+rest_0105,NL,Wijnarrangement 4 gangen,39,EUR,wine pairing 4 gangen,https://www.raedthuys-duiven.nl/menu.php,2026-12-02,unclear,"no currency symbol printed beside menu prices; published as ""39,00""; section heading name not captured"
+rest_0105,NL,Wijnarrangement 5 gangen,48.75,EUR,wine pairing 5 gangen,https://www.raedthuys-duiven.nl/menu.php,2026-12-02,unclear,"no currency symbol printed beside menu prices; published as ""48,75""; section heading name not captured"
+rest_0105,NL,Wijnarrangement 6 gangen,58.50,EUR,wine pairing 6 gangen,https://www.raedthuys-duiven.nl/menu.php,2026-12-02,unclear,"no currency symbol printed beside menu prices; published as ""58,50""; section heading name not captured"
+rest_0105,NL,Wijnarrangement 10 gangen [Bij iedere 2 gangen 1 glas wijn],59,EUR,10 gangen; 1 glass per 2 courses,https://www.raedthuys-duiven.nl/menu.php,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0105,NL,Grand Cru wijnarrangement 4 gangen,77,EUR,wine pairing 4 gangen,https://www.raedthuys-duiven.nl/menu.php,2026-12-02,unclear,"no currency symbol printed beside menu prices; published as ""77,00"""
+rest_0105,NL,Grand Cru wijnarrangement 5 gangen,96.25,EUR,wine pairing 5 gangen,https://www.raedthuys-duiven.nl/menu.php,2026-12-02,unclear,"no currency symbol printed beside menu prices; published as ""96,25"""
+rest_0105,NL,Grand Cru wijnarrangement 6 gangen,115.50,EUR,wine pairing 6 gangen,https://www.raedthuys-duiven.nl/menu.php,2026-12-02,unclear,"no currency symbol printed beside menu prices; published as ""115,50"""
+rest_0105,NL,Grand Cru wijnarrangement 9 gangen,173.25,EUR,wine pairing 9 gangen,https://www.raedthuys-duiven.nl/menu.php,2026-12-02,unclear,"no currency symbol printed beside menu prices; published as ""173,25"""
+rest_0106,NL,Tante Koosje menu 4-gangen menu,115,EUR,4 gangen; December 2026 menu,https://www.tante-koosje.nl/menu/tante-koosje/,2026-12-02,unclear,no currency symbol printed beside menu prices; per person not stated
+rest_0106,NL,Tante Koosje menu 5-gangen menu,130,EUR,5 gangen; December 2026 menu,https://www.tante-koosje.nl/menu/tante-koosje/,2026-12-02,unclear,no currency symbol printed beside menu prices; per person not stated
+rest_0106,NL,Tante Koosje menu 6-gangen menu,145,EUR,6 gangen; December 2026 menu,https://www.tante-koosje.nl/menu/tante-koosje/,2026-12-02,unclear,no currency symbol printed beside menu prices; per person not stated
+rest_0106,NL,Tante Koosje menu 7-gangen menu,160,EUR,7 gangen; December 2026 menu,https://www.tante-koosje.nl/menu/tante-koosje/,2026-12-02,unclear,no currency symbol printed beside menu prices; per person not stated
+rest_0106,NL,Wijnarrangement 4 gangen (heel glas),57.50,EUR,"wine pairing 4 gangen, full glasses",https://www.tante-koosje.nl/menu/tante-koosje/,2026-12-02,unclear,no currency symbol printed beside menu prices; half glass 32.50; alcohol-free option mentioned
+rest_0106,NL,Wijnarrangement 5 gangen (heel glas),67.50,EUR,"wine pairing 5 gangen, full glasses",https://www.tante-koosje.nl/menu/tante-koosje/,2026-12-02,unclear,no currency symbol printed beside menu prices; half glass 37.50; alcohol-free option mentioned
+rest_0106,NL,Wijnarrangement 6 gangen (heel glas),75.00,EUR,"wine pairing 6 gangen, full glasses",https://www.tante-koosje.nl/menu/tante-koosje/,2026-12-02,unclear,no currency symbol printed beside menu prices; half glass 42.50; alcohol-free option mentioned
+rest_0106,NL,Wijnarrangement 7 gangen (heel glas),82.50,EUR,"wine pairing 7 gangen, full glasses",https://www.tante-koosje.nl/menu/tante-koosje/,2026-12-02,unclear,no currency symbol printed beside menu prices; half glass 45.00; alcohol-free option mentioned
+rest_0106,NL,Vegetarisch menu 4-gangen menu,97.50,EUR,4 gangen; December 2026 menu,https://www.tante-koosje.nl/menu/vegetarisch/,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0106,NL,Vegetarisch menu 5-gangen menu,112.50,EUR,5 gangen; December 2026 menu,https://www.tante-koosje.nl/menu/vegetarisch/,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0106,NL,Vegetarisch menu 6-gangen menu,125,EUR,6 gangen; December 2026 menu,https://www.tante-koosje.nl/menu/vegetarisch/,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0106,NL,Vegetarisch menu 7-gangen menu,140,EUR,7 gangen; December 2026 menu,https://www.tante-koosje.nl/menu/vegetarisch/,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0107,NL,Chef's menu 5 gangen,95,EUR,5 gangen,https://restaurantthemillen.nl/wp-content/uploads/2026/11/ALC-EN-MENU-NOV-2026-NL.png,2026-12-02,unclear,no currency symbol printed beside menu prices; menu image dated Nov 2026 while page header says December 2026
+rest_0107,NL,Chef's menu 6 gangen,105,EUR,6 gangen,https://restaurantthemillen.nl/wp-content/uploads/2026/11/ALC-EN-MENU-NOV-2026-NL.png,2026-12-02,unclear,no currency symbol printed beside menu prices; menu image dated Nov 2026 while page header says December 2026
+rest_0107,NL,Chef's menu 8 gangen,125,EUR,8 gangen,https://restaurantthemillen.nl/wp-content/uploads/2026/11/ALC-EN-MENU-NOV-2026-NL.png,2026-12-02,unclear,no currency symbol printed beside menu prices; menu image dated Nov 2026 while page header says December 2026
+rest_0107,NL,Lunchmenu 3 gangen,58,EUR,lunch; 3 gangen,https://restaurantthemillen.nl/wp-content/uploads/2026/11/ALC-EN-MENU-NOV-2026-NL.png,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0107,NL,Lunchmenu 4 gangen,75,EUR,lunch; 4 gangen,https://restaurantthemillen.nl/wp-content/uploads/2026/11/ALC-EN-MENU-NOV-2026-NL.png,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0107,NL,4 gangen verrassings lunchmenu,69.50,EUR,per person; lunch incl. bruisend aperitief,https://restaurantthemillen.nl/speciallunchdeal/,2026-12-02,confirmed,"""€ 69.50 p.p."""
+rest_0108,NL,,,,,https://www.restaurantthewhiteroom.com/,2026-12-02,unclear,Restaurant officially closed per its own site; no prices.
+rest_0109,NL,6 gangen Jubileum Menu,125,EUR,6 gangen,https://toutafait.nl/menu/,2026-12-02,confirmed,special 25-year MICHELIN jubilee menu; per person not stated
+rest_0109,NL,6 gangen Jubileum Menu All-in,225,EUR,"6 gangen incl. aperitief, bijpassende wijnen, tafelwater en koffie",https://toutafait.nl/menu/,2026-12-02,confirmed,per person not stated
+rest_0109,NL,Vega Menu 6 gangen,105,EUR,6 gangen vegetarian,https://toutafait.nl/menu/,2026-12-02,confirmed,per person not stated
+rest_0110,NL,Tribeca - The Decennium edition 6 gangen,185,EUR,6 gangen; dinner,https://restaurant-tribeca.com/restaurant/,2026-12-02,confirmed,per person not stated
+rest_0110,NL,Tribeca - The Decennium edition 8 gangen,235,EUR,8 gangen; dinner,https://restaurant-tribeca.com/restaurant/,2026-12-02,confirmed,per person not stated
+rest_0110,NL,Tribeca - The Decennium edition 5 gangen (lunch),140,EUR,5 gangen; lunch,https://restaurant-tribeca.com/lunch/,2026-12-02,confirmed,lunch page also lists 6 gangen € 185
+rest_0111,NL,3-gangen lunchmenu,75,EUR,per person (pp); Saturday lunch,https://triptyque.nl/menukaart/,2026-12-02,unclear,"published as ""75.- pp"" without currency symbol"
+rest_0111,NL,4-gangen lunchmenu,100,EUR,per person (pp); Saturday lunch,https://triptyque.nl/menukaart/,2026-12-02,unclear,"published as ""100.- pp"" without currency symbol"
+rest_0111,NL,5-gangen lunchmenu,125,EUR,per person (pp); Saturday lunch,https://triptyque.nl/menukaart/,2026-12-02,unclear,"published as ""125.- pp"" without currency symbol"
+rest_0111,NL,Menu Triptyque,125,EUR,,https://triptyque.nl/wp-content/uploads/2026/11/Menu-website-1-5.pdf,2026-12-02,unclear,"PDF (Nov 2026) shows ""125 | 150*""; * marks ""Klassiekers"" dishes, meaning of the two prices not stated; no currency symbol"
+rest_0111,NL,Menu Triptyque (met Klassiekers*),150,EUR,,https://triptyque.nl/wp-content/uploads/2026/11/Menu-website-1-5.pdf,2026-12-02,unclear,see previous row
+rest_0111,NL,Alcoholvrij arrangement,75,EUR,pairing; lower of two published prices,https://triptyque.nl/wp-content/uploads/2026/11/Menu-website-1-5.pdf,2026-12-02,unclear,"published as ""75 | 90"" matching the 125 | 150* menu columns"
+rest_0111,NL,Alcoholvrij arrangement (Klassiekers*),90,EUR,pairing; higher of two published prices,https://triptyque.nl/wp-content/uploads/2026/11/Menu-website-1-5.pdf,2026-12-02,unclear,"published as ""75 | 90"""
+rest_0111,NL,Nederlands arrangement,75,EUR,pairing; lower of two published prices,https://triptyque.nl/wp-content/uploads/2026/11/Menu-website-1-5.pdf,2026-12-02,unclear,"published as ""75 | 90"" matching the 125 | 150* menu columns"
+rest_0111,NL,Nederlands arrangement (Klassiekers*),90,EUR,pairing; higher of two published prices,https://triptyque.nl/wp-content/uploads/2026/11/Menu-website-1-5.pdf,2026-12-02,unclear,"published as ""75 | 90"""
+rest_0111,NL,Luxe arrangement,100,EUR,pairing; lower of two published prices,https://triptyque.nl/wp-content/uploads/2026/11/Menu-website-1-5.pdf,2026-12-02,unclear,"published as ""100 | 120"" matching the 125 | 150* menu columns"
+rest_0111,NL,Luxe arrangement (Klassiekers*),120,EUR,pairing; higher of two published prices,https://triptyque.nl/wp-content/uploads/2026/11/Menu-website-1-5.pdf,2026-12-02,unclear,"published as ""100 | 120"""
+rest_0113,NL,Menu Carte Blanche 3 gangen,57,EUR,"per persoon; Thu-Sat lunch; incl. 3 amuses, broodservies, tafelwater",https://restaurantversaen.nl/menukaart-van-restaurant-versaen-in-ravenstein/,2026-12-02,confirmed,"""€57 per persoon"""
+rest_0113,NL,Menu Carte Blanche 4 gangen,67,EUR,"per persoon; Tue-Thu dinner; incl. 3 amuses, broodservies, tafelwater",https://restaurantversaen.nl/menukaart-van-restaurant-versaen-in-ravenstein/,2026-12-02,confirmed,"""€67 per persoon"""
+rest_0113,NL,Menu Carte Blanche 7 gangen,95,EUR,"per persoon; Tue-Sat lunch and dinner; incl. 3 amuses, broodservies, tafelwater",https://restaurantversaen.nl/menukaart-van-restaurant-versaen-in-ravenstein/,2026-12-02,confirmed,"""€95 per persoon"""
+rest_0113,NL,4 gangen experience,80,EUR,4 gangen,https://restaurantversaen.nl/menukaart-van-restaurant-versaen-in-ravenstein/,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0113,NL,4 gangen experience all-in,162,EUR,"4 gangen incl. aperitief, water, amuses, brood, bijpassende wijnen (alcohol-free optional)",https://restaurantversaen.nl/menukaart-van-restaurant-versaen-in-ravenstein/,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0113,NL,5 gangen experience,90,EUR,5 gangen,https://restaurantversaen.nl/menukaart-van-restaurant-versaen-in-ravenstein/,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0113,NL,5 gangen experience all-in,184,EUR,"5 gangen incl. aperitief, water, amuses, brood, bijpassende wijnen (alcohol-free optional)",https://restaurantversaen.nl/menukaart-van-restaurant-versaen-in-ravenstein/,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0113,NL,6 gangen experience,100,EUR,6 gangen,https://restaurantversaen.nl/menukaart-van-restaurant-versaen-in-ravenstein/,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0113,NL,6 gangen experience all-in,208,EUR,"6 gangen incl. aperitief, water, amuses, brood, bijpassende wijnen (alcohol-free optional)",https://restaurantversaen.nl/menukaart-van-restaurant-versaen-in-ravenstein/,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0113,NL,7 gangen experience,110,EUR,7 gangen,https://restaurantversaen.nl/menukaart-van-restaurant-versaen-in-ravenstein/,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0113,NL,7 gangen experience all-in,199,EUR,"7 gangen incl. aperitief, water, amuses, brood, bijpassende wijnen (alcohol-free optional)",https://restaurantversaen.nl/menukaart-van-restaurant-versaen-in-ravenstein/,2026-12-02,unclear,no currency symbol printed beside menu prices; 7-course all-in (199) printed lower than 6-course all-in (208) as published
+rest_0113,NL,Wijnarrangement,12,EUR,per glas,https://restaurantversaen.nl/menukaart-van-restaurant-versaen-in-ravenstein/,2026-12-02,unclear,"""Per glas 12,-""; 0% per glas 9,-; Prestige wijnarrangement per glas 20,-"
+rest_0114,NL,Chef's Signature Menu,280.00,EUR,7 dishes listed,https://www.vinkeles.com/menu/,2026-12-02,unclear,no currency symbol printed beside menu prices; course count not stated; Wagyu supplement 65.00
+rest_0114,NL,Vegetable Menu,185.00,EUR,7 dishes listed,https://www.vinkeles.com/menu/,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0114,NL,Accompanying wines 6 glasses,126.00,EUR,6 glasses,https://www.vinkeles.com/menu/,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0114,NL,Coravin selection 6 glasses,395.00,EUR,6 glasses,https://www.vinkeles.com/menu/,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0115,NL,,,,,https://www.vistawillemstad.nl/,2026-12-02,unclear,Official site refused connection 2026-12-02; no venue-published prices could be read.
+rest_0116,NL,4-gangen verrassingsmenu,135,EUR,"4 gangen; served ""van woensdag tot en met de lunch op zaterdag""",https://parcbroekhuizen.nl/eten-drinken/restaurant-voltaire/,2026-12-02,confirmed,per person not stated
+rest_0116,NL,5-gangen menu,155,EUR,5 gangen,https://parcbroekhuizen.nl/eten-drinken/restaurant-voltaire/,2026-12-02,confirmed,per person not stated
+rest_0116,NL,"6-gangen menu, menu Voltaire",175,EUR,6 gangen,https://parcbroekhuizen.nl/eten-drinken/restaurant-voltaire/,2026-12-02,confirmed,"published ""€175*""; Wagyu supplement €60"
+rest_0116,NL,Sommelier Selectie 'Classique' 5-gangen,85,EUR,wine pairing 5 gangen,https://parcbroekhuizen.nl/eten-drinken/restaurant-voltaire/,2026-12-02,confirmed,
+rest_0116,NL,Sommelier Selectie 'Classique' 6-gangen,100,EUR,wine pairing 6 gangen,https://parcbroekhuizen.nl/eten-drinken/restaurant-voltaire/,2026-12-02,confirmed,
+rest_0116,NL,Sommelier Selectie 'Prestige' 5-gangen,210,EUR,wine pairing 5 gangen,https://parcbroekhuizen.nl/eten-drinken/restaurant-voltaire/,2026-12-02,confirmed,
+rest_0116,NL,Sommelier Selectie 'Prestige' 6-gangen,250,EUR,wine pairing 6 gangen,https://parcbroekhuizen.nl/eten-drinken/restaurant-voltaire/,2026-12-02,confirmed,
+rest_0117,NL,Menu Wiesen 3 gangen,69,EUR,3 gangen; enkel mogelijk tijdens lunch,https://www.wiesen-restaurant.nl/menu-wiesen,2026-12-02,unclear,no currency symbol printed beside menu prices; Fri/Sat dinner menu from 5 courses
+rest_0117,NL,Menu Wiesen 4 gangen,89,EUR,4 gangen,https://www.wiesen-restaurant.nl/menu-wiesen,2026-12-02,unclear,no currency symbol printed beside menu prices; Fri/Sat dinner menu from 5 courses
+rest_0117,NL,Menu Wiesen 5 gangen,99,EUR,5 gangen,https://www.wiesen-restaurant.nl/menu-wiesen,2026-12-02,unclear,no currency symbol printed beside menu prices; Fri/Sat dinner menu from 5 courses
+rest_0117,NL,Menu Wiesen 6 gangen,119,EUR,6 gangen,https://www.wiesen-restaurant.nl/menu-wiesen,2026-12-02,unclear,no currency symbol printed beside menu prices; Fri/Sat dinner menu from 5 courses
+rest_0118,NL,Chef's menu,95,EUR,"4 gangen (implied by ""vier of vijf gangen"")",https://www.restaurantwils.nl/media_items/323-13-11-25-wils,2026-12-02,unclear,"PDF filename dated 13-11-25; printed ""95 / 120 *""; no currency symbol"
+rest_0118,NL,Chef's menu (incl. * gerecht),120,EUR,5 gangen (implied),https://www.restaurantwils.nl/media_items/323-13-11-25-wils,2026-12-02,unclear,see previous row
+rest_0118,NL,Wijnarrangement,65,EUR,for 95 menu,https://www.restaurantwils.nl/media_items/323-13-11-25-wils,2026-12-02,unclear,"printed ""65 / 80 *"""
+rest_0118,NL,Wijnarrangement (*),80,EUR,for 120 menu,https://www.restaurantwils.nl/media_items/323-13-11-25-wils,2026-12-02,unclear,"printed ""65 / 80 *"""
+rest_0118,NL,Soft pairing,42,EUR,for 95 menu,https://www.restaurantwils.nl/media_items/323-13-11-25-wils,2026-12-02,unclear,"printed ""42 / 52 *"""
+rest_0118,NL,Soft pairing (*),52,EUR,for 120 menu,https://www.restaurantwils.nl/media_items/323-13-11-25-wils,2026-12-02,unclear,"printed ""42 / 52 *"""
+rest_0119,NL,Kaede Kaiseki,175,EUR,,https://irp.cdn-website.com/8f717bcf/files/uploaded/EN+Kaiseki+November+2026-98eed6d7.pdf,2026-12-02,unclear,no currency symbol printed beside menu prices; Kaiseki November 2026 PDF linked from okura.nl/yamazato; Wagyu upgrade +65
+rest_0119,NL,Icho Kaiseki,235,EUR,,https://irp.cdn-website.com/8f717bcf/files/uploaded/EN+Kaiseki+November+2026-98eed6d7.pdf,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0119,NL,Sommelier's pairing Harmony,160,EUR,,https://irp.cdn-website.com/8f717bcf/files/uploaded/EN+Kaiseki+November+2026-98eed6d7.pdf,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0119,NL,Sommelier's pairing Prestige,260,EUR,,https://irp.cdn-website.com/8f717bcf/files/uploaded/EN+Kaiseki+November+2026-98eed6d7.pdf,2026-12-02,unclear,no currency symbol printed beside menu prices
+rest_0119,NL,Sommelier's pairing Indulgence,450,EUR,,https://irp.cdn-website.com/8f717bcf/files/uploaded/EN+Kaiseki+November+2026-98eed6d7.pdf,2026-12-02,unclear,no currency symbol printed beside menu prices; incl. Dom Perignon and Bourgogne Grand Cru
+rest_0120,NL,4 gangen producto menu,180,EUR,4 gangen,https://zarzo.nl/menu,2026-12-02,unclear,"""honderdtachtig euro""; prices written in words; page shows two versions (one headed ""Donderdag tot en met zondag"", one ""Woensdag tot en met zaterdag"")"
+rest_0120,NL,5 gangen producto menu,200,EUR,5 gangen,https://zarzo.nl/menu,2026-12-02,unclear,"""tweehonderd euro""; prices written in words; page shows two versions (one headed ""Donderdag tot en met zondag"", one ""Woensdag tot en met zaterdag"")"
+rest_0120,NL,6 gangen producto menu,220,EUR,6 gangen,https://zarzo.nl/menu,2026-12-02,unclear,"""tweehonderdtwintig euro""; prices written in words; page shows two versions (one headed ""Donderdag tot en met zondag"", one ""Woensdag tot en met zaterdag"")"
+rest_0120,NL,5 gangen Zarzo menu,140,EUR,"5 gangen; enkel op woensdag, donderdag en zondag",https://zarzo.nl/menu,2026-12-02,unclear,"""honderdveertig euro""; prices written in words; page shows two versions (one headed ""Donderdag tot en met zondag"", one ""Woensdag tot en met zaterdag"")"
+rest_0120,NL,6 gangen Zarzo menu,158,EUR,6 gangen,https://zarzo.nl/menu,2026-12-02,unclear,"""honderdachtenvijftig euro""; prices written in words; page shows two versions (one headed ""Donderdag tot en met zondag"", one ""Woensdag tot en met zaterdag"")"
+rest_0120,NL,7 gangen Zarzo menu,178,EUR,7 gangen,https://zarzo.nl/menu,2026-12-02,unclear,"""honderdachtenzeventig euro""; prices written in words; page shows two versions (one headed ""Donderdag tot en met zondag"", one ""Woensdag tot en met zaterdag"")"
+rest_0121,NL,Lunchmenu 3 gangen (vastgesteld menu),57.50,EUR,"lunch, 3 courses",https://restaurantzeezout.nl/,2026-12-02,confirmed,per person not stated
+rest_0121,NL,3 gangen surprise Lunchmenu,70.00,EUR,"lunch, 3 courses",https://restaurantzeezout.nl/,2026-12-02,confirmed,per person not stated
+rest_0121,NL,4 gangen menu,85.00,EUR,4 courses,https://restaurantzeezout.nl/,2026-12-02,confirmed,per person not stated
+rest_0121,NL,5 gangen menu,95.00,EUR,5 courses,https://restaurantzeezout.nl/,2026-12-02,confirmed,per person not stated
+rest_0121,NL,6 gangenmenu,105.00,EUR,6 courses,https://restaurantzeezout.nl/,2026-12-02,confirmed,per person not stated
+rest_0122,NL,,,,,https://www.zoldering.nl/wijn-menu,2026-12-02,unclear,No set menu; menu PDF is small plates à la carte only (e.g. Ribeye for two 90). No menu price published.
+rest_0123,NL,Seizoensmenu 5-gangen,110,EUR,5 courses,https://www.zoutencitroen.nl/wp-content/uploads/2026/11/6-11-2026.pdf,2026-12-02,confirmed,"From menu PDF linked on /dinerkaart/ and /lunchkaart/, filename dated 6-11-2026; per person not stated"
+rest_0123,NL,Seizoensmenu 6-gangen,120,EUR,6 courses,https://www.zoutencitroen.nl/wp-content/uploads/2026/11/6-11-2026.pdf,2026-12-02,confirmed,"From menu PDF linked on /dinerkaart/ and /lunchkaart/, filename dated 6-11-2026; per person not stated"
+rest_0123,NL,Seizoensmenu 7-gangen,130,EUR,7 courses,https://www.zoutencitroen.nl/wp-content/uploads/2026/11/6-11-2026.pdf,2026-12-02,confirmed,"From menu PDF linked on /dinerkaart/ and /lunchkaart/, filename dated 6-11-2026; per person not stated"
+rest_0123,NL,Bijpassende drank,12.50,EUR,per glass,https://www.zoutencitroen.nl/wp-content/uploads/2026/11/6-11-2026.pdf,2026-12-02,confirmed,"Pairing priced per glass, not per menu"
+rest_0144,NL,,,,,,2026-12-02,unclear,Input status permanently_closed; not researched.
+rest_0146,NL,Meesterkok Menu 4 gerechten,155.00,EUR,4 dishes,https://www.hetnonnetje.nl/,2026-12-02,unclear,From schema.org Menu data embedded in the venue homepage (visible text JS-rendered); per person not stated
+rest_0146,NL,Meesterkok Menu 5 gerechten,175.00,EUR,5 dishes,https://www.hetnonnetje.nl/,2026-12-02,unclear,From schema.org Menu data embedded in the venue homepage (visible text JS-rendered); per person not stated
+rest_0146,NL,Meesterkok Menu 6 gerechten,195.00,EUR,6 dishes,https://www.hetnonnetje.nl/,2026-12-02,unclear,From schema.org Menu data embedded in the venue homepage (visible text JS-rendered); per person not stated
+rest_0146,NL,Botanica Menu 4 gerechten,135.00,EUR,"4 dishes, vegetarian",https://www.hetnonnetje.nl/,2026-12-02,unclear,From schema.org Menu data embedded in the venue homepage (visible text JS-rendered); per person not stated
+rest_0146,NL,Botanica Menu 5 gerechten,155.00,EUR,"5 dishes, vegetarian",https://www.hetnonnetje.nl/,2026-12-02,unclear,From schema.org Menu data embedded in the venue homepage (visible text JS-rendered); per person not stated
+rest_0146,NL,Botanica Menu 6 gerechten,175.00,EUR,"6 dishes, vegetarian",https://www.hetnonnetje.nl/,2026-12-02,unclear,From schema.org Menu data embedded in the venue homepage (visible text JS-rendered); per person not stated
+rest_0146,NL,Botanica Menu 7 gerechten,185.00,EUR,"7 dishes, vegetarian",https://www.hetnonnetje.nl/,2026-12-02,unclear,From schema.org Menu data embedded in the venue homepage (visible text JS-rendered); per person not stated
+rest_0146,NL,Verleiding Menu 2 gerechten,60.00,EUR,"2 dishes, lunch only",https://www.hetnonnetje.nl/,2026-12-02,unclear,From schema.org Menu data embedded in the venue homepage (visible text JS-rendered); per person not stated
+rest_0146,NL,Verleiding Menu 3 gerechten lunch,75.00,EUR,"3 dishes, lunch",https://www.hetnonnetje.nl/,2026-12-02,unclear,From schema.org Menu data embedded in the venue homepage (visible text JS-rendered); per person not stated
+rest_0146,NL,Verleiding Menu 3 gerechten diner,90.00,EUR,"3 dishes, dinner (not Saturday evening)",https://www.hetnonnetje.nl/,2026-12-02,unclear,From schema.org Menu data embedded in the venue homepage (visible text JS-rendered); per person not stated
+rest_0146,NL,Wijnarrangement per glas,16.50,EUR,per glass,https://www.hetnonnetje.nl/,2026-12-02,unclear,"From schema.org Menu data embedded in the venue homepage (visible text JS-rendered); per person not stated; also ""per half glas € 9,50"""
+rest_0146,NL,Alcoholvrij glas,11.00,EUR,"per glass, non-alcoholic",https://www.hetnonnetje.nl/,2026-12-02,unclear,From schema.org Menu data embedded in the venue homepage (visible text JS-rendered); per person not stated
+rest_0149,NL,,,,,,2026-12-02,unclear,Input status permanently_closed; not researched.
+rest_0150,NL,,,,,https://www.oldemarckt.nl/menukaart/,2026-12-02,unclear,No prices published on site (menukaart content not rendered; homepage mentions 4- or 5-gangen wilddiner without price).
+rest_0152,NL,Verrassingsmenu 4 gangen,72.5,,4 courses,https://restaurantzenith.nl/menu/,2026-12-02,confirmed,No currency symbol shown; per person not stated
+rest_0152,NL,Verrassingsmenu 5 gangen,92.5,,5 courses,https://restaurantzenith.nl/menu/,2026-12-02,confirmed,No currency symbol shown; per person not stated
+rest_0152,NL,Verrassingsmenu 6 gangen,105,,6 courses,https://restaurantzenith.nl/menu/,2026-12-02,confirmed,No currency symbol shown; per person not stated
+rest_0152,NL,Zenith's culmination menu,145,,7 courses,https://restaurantzenith.nl/menu/,2026-12-02,confirmed,No currency symbol shown; per person not stated
+rest_0153,NL,Menu Joann 5 gangen,99,EUR,5 courses,https://restaurantjoann.nl/,2026-12-02,confirmed,per person not stated
+rest_0153,NL,Menu Joann 6 gangen,110,EUR,6 courses,https://restaurantjoann.nl/,2026-12-02,confirmed,per person not stated
+rest_0153,NL,Menu Joann 7 gangen,119,EUR,7 courses,https://restaurantjoann.nl/,2026-12-02,confirmed,per person not stated
+rest_0153,NL,Menu Joann Experience,239,EUR,,https://restaurantjoann.nl/,2026-12-02,confirmed,per person not stated
+rest_0153,NL,Touch of Gold 5 gangen,139,EUR,5 courses,https://restaurantjoann.nl/,2026-12-02,confirmed,per person not stated
+rest_0153,NL,Touch of Gold 6 gangen,149,EUR,6 courses,https://restaurantjoann.nl/,2026-12-02,confirmed,per person not stated
+rest_0153,NL,Touch of Gold 7 gangen,159,EUR,7 courses,https://restaurantjoann.nl/,2026-12-02,confirmed,per person not stated
+rest_0153,NL,Touch of Gold Experience,299,EUR,,https://restaurantjoann.nl/,2026-12-02,confirmed,per person not stated
+rest_0153,NL,Koninklijk Groen 5 gangen,99,EUR,"5 courses, vegetarian",https://restaurantjoann.nl/,2026-12-02,confirmed,per person not stated
+rest_0153,NL,Koninklijk Groen 6 gangen,110,EUR,"6 courses, vegetarian",https://restaurantjoann.nl/,2026-12-02,confirmed,per person not stated
+rest_0153,NL,Koninklijk Groen 7 gangen,119,EUR,"7 courses, vegetarian",https://restaurantjoann.nl/,2026-12-02,confirmed,per person not stated
+rest_0153,NL,Koninklijk Groen Experience,239,EUR,", vegetarian",https://restaurantjoann.nl/,2026-12-02,confirmed,per person not stated
+rest_0153,NL,Vleugel 6 gangen,230,EUR,"private dining 9-16 guests, 6 courses",https://restaurantjoann.nl/,2026-12-02,confirmed,Tue-Sat
+rest_0153,NL,Wijnbegeleiding,12,EUR,per glass,https://restaurantjoann.nl/,2026-12-02,confirmed,
+rest_0153,NL,Alcoholvrije begeleiding,10,EUR,per glass,https://restaurantjoann.nl/,2026-12-02,unclear,"""v.a. € 10 per glas"" (from price)"
+rest_0780,NL,BASILIEK LUNCH MENU,75,,"lunch, 8 savoury tasting moments",https://restaurantbasiliek.nl/menukaart/,2026-12-02,confirmed,No currency symbol shown; per person not stated; asterisk on site not explained
+rest_0780,NL,BASILIEK ALL IN LUNCH MENU,150,,"lunch, incl. aperitif, water, wine arrangement, coffee",https://restaurantbasiliek.nl/menukaart/,2026-12-02,unclear,No currency symbol shown; per person not stated; page gives 9 and 11 tasting moments in different places; asterisk on site not explained
+rest_0780,NL,BASILIEK MENU,135,,11 tasting moments,https://restaurantbasiliek.nl/menukaart/,2026-12-02,confirmed,No currency symbol shown; per person not stated
+rest_0780,NL,BASILIEK MENU ALL IN,270,,"11 tasting moments, incl. champagne, water, wine arrangement, coffee",https://restaurantbasiliek.nl/menukaart/,2026-12-02,confirmed,No currency symbol shown; per person not stated; asterisk on site not explained
+rest_0780,NL,BASILIEK IMPRESSIE MENU,95,,9 tasting moments,https://restaurantbasiliek.nl/menukaart/,2026-12-02,confirmed,No currency symbol shown; per person not stated
+rest_0780,NL,BASILIEK IMPRESSIE MENU ALL IN,205,,"9 tasting moments, incl. champagne, water, wine arrangement, coffee",https://restaurantbasiliek.nl/menukaart/,2026-12-02,confirmed,No currency symbol shown; per person not stated
+rest_0780,NL,BASILIEK GROENTEN MENU,135,,"11 tasting moments, vegetable",https://restaurantbasiliek.nl/menukaart/,2026-12-02,confirmed,No currency symbol shown; per person not stated
+rest_0780,NL,BASILIEK GROENTEN MENU ALL IN,270,,"11 tasting moments, incl. champagne, water, wine arrangement, coffee",https://restaurantbasiliek.nl/menukaart/,2026-12-02,confirmed,No currency symbol shown; per person not stated
+rest_0780,NL,BASILIEK GROENTEN IMPRESSIE MENU,95,,"9 tasting moments, vegetable",https://restaurantbasiliek.nl/menukaart/,2026-12-02,confirmed,No currency symbol shown; per person not stated
+rest_0780,NL,BASILIEK GROENTEN IMPRESSIE MENU ALL IN,205,,"9 tasting moments, incl. champagne, water, wine arrangement, coffee",https://restaurantbasiliek.nl/menukaart/,2026-12-02,confirmed,No currency symbol shown; per person not stated
+rest_0780,NL,BASILIEK JUBILEUM MENU,135,,"10 tasting moments, incl. sparkling wine, water, coffee",https://restaurantbasiliek.nl/menukaart/,2026-12-02,confirmed,No currency symbol shown; per person not stated; asterisk on site not explained
+rest_0780,NL,CHEFSTABLE MENU,295,,"12 tasting moments, incl. champagne, water, wine arrangement, coffee",https://restaurantbasiliek.nl/menukaart/,2026-12-02,confirmed,No currency symbol shown; per person not stated
+rest_0780,NL,3 GANGEN KEUZEMENU,125,,3 courses,https://restaurantbasiliek.nl/menukaart/,2026-12-02,confirmed,No currency symbol shown; per person not stated
+rest_0780,NL,4 GANGEN KEUZEMENU,165,,4 courses,https://restaurantbasiliek.nl/menukaart/,2026-12-02,confirmed,No currency symbol shown; per person not stated
+rest_0780,NL,Sunday lunch menu,150,,"per person, lunch, 9 tasting moments, incl. aperitif, water, wine arrangement, coffee",https://restaurantbasiliek.nl/menukaart/,2026-12-02,confirmed,No currency symbol shown
+rest_0780,NL,BASILIEK KERSTLUNCH MENU,160,,"Christmas lunch, 5 courses",https://restaurantbasiliek.nl/menukaart/,2026-12-02,confirmed,No currency symbol shown; per person not stated
+rest_0780,NL,BASILIEK ALL IN KERSTLUNCH,250,,"Christmas lunch, 5 courses, all in",https://restaurantbasiliek.nl/menukaart/,2026-12-02,confirmed,No currency symbol shown; per person not stated; asterisk on site not explained
+rest_0780,NL,BASILIEK KERSTDINER MENU,185,,"Christmas dinner, 6 courses",https://restaurantbasiliek.nl/menukaart/,2026-12-02,confirmed,No currency symbol shown; per person not stated
+rest_0780,NL,BASILIEK ALL IN KERSTDINER,295,,"Christmas dinner, 6 courses, all in",https://restaurantbasiliek.nl/menukaart/,2026-12-02,confirmed,No currency symbol shown; per person not stated; asterisk on site not explained
+rest_0781,NL,,,,,,2026-12-02,unclear,No official website found; no venue-published prices.
+rest_0782,NL,Zheng Banquet lunch 3 Hoofdstukken,48,EUR,"per person, lunch, 3 chapters",https://restaurantzheng.com/zheng-banquet-menu/,2026-12-02,confirmed,
+rest_0782,NL,Zheng Banquet lunch 4 Hoofdstukken,62,EUR,"per person, lunch, 4 chapters",https://restaurantzheng.com/zheng-banquet-menu/,2026-12-02,confirmed,
+rest_0782,NL,Zheng Banquet diner 5 Hoofdstukken,69,EUR,"per person, dinner, 5 chapters",https://restaurantzheng.com/zheng-banquet-menu/,2026-12-02,confirmed,
+rest_0782,NL,Zheng Banquet diner 6 Hoofdstukken,87,EUR,"per person, dinner, 6 chapters",https://restaurantzheng.com/zheng-banquet-menu/,2026-12-02,confirmed,
+rest_0782,NL,Zheng Banquet diner 7 Hoofdstukken,99,EUR,"per person, dinner, 7 chapters",https://restaurantzheng.com/zheng-banquet-menu/,2026-12-02,confirmed,
+rest_0782,NL,Zheng Banquet diner 8 Hoofdstukken,115,EUR,"per person, dinner, 8 chapters",https://restaurantzheng.com/zheng-banquet-menu/,2026-12-02,confirmed,
+rest_0782,NL,Vegetarisch Banquet lunch 3 Hoofdstukken,43,EUR,"per person, lunch, 3 chapters, vegetarian",https://restaurantzheng.com/vegetarisch-banquet/,2026-12-02,unclear,Page lists an asparagus chapter in December; may be out of date
+rest_0782,NL,Vegetarisch Banquet lunch 4 Hoofdstukken,56,EUR,"per person, lunch, 4 chapters, vegetarian",https://restaurantzheng.com/vegetarisch-banquet/,2026-12-02,unclear,Page lists an asparagus chapter in December; may be out of date
+rest_0782,NL,Vegetarisch Banquet diner 5 Hoofdstukken,65,EUR,"per person, dinner, 5 chapters, vegetarian",https://restaurantzheng.com/vegetarisch-banquet/,2026-12-02,unclear,Page lists an asparagus chapter in December; may be out of date
+rest_0782,NL,Vegetarisch Banquet diner 6 Hoofdstukken,77,EUR,"per person, dinner, 6 chapters, vegetarian",https://restaurantzheng.com/vegetarisch-banquet/,2026-12-02,unclear,Page lists an asparagus chapter in December; may be out of date
+rest_0782,NL,Vegetarisch Banquet diner 7 Hoofdstukken,89,EUR,"per person, dinner, 7 chapters, vegetarian",https://restaurantzheng.com/vegetarisch-banquet/,2026-12-02,unclear,Page lists an asparagus chapter in December; may be out of date
+rest_0782,NL,Vegetarisch Banquet diner 8 Hoofdstukken,99,EUR,"per person, dinner, 8 chapters, vegetarian",https://restaurantzheng.com/vegetarisch-banquet/,2026-12-02,unclear,Page lists an asparagus chapter in December; may be out of date
+rest_0782,NL,Thee pairing per glas,5.50,EUR,per glass,https://restaurantzheng.com/zheng-banquet-menu/,2026-12-02,confirmed,
+rest_0782,NL,Wijn pairing per glas,8.75,EUR,per glass,https://restaurantzheng.com/zheng-banquet-menu/,2026-12-02,confirmed,"Half wijn pairing per glas € 5,-"
+rest_0783,NL,Menu 6 gangen,145,EUR,6 courses,https://daalderamsterdam.nl,2026-12-02,confirmed,"per person not stated; wine pairing optional, unpriced"
+rest_0784,NL,Signatuur Menu,185,,6 courses,https://merlet.nl/restaurant-merlet/menu,2026-12-02,confirmed,No currency symbol; per person not stated; same prices for vegetarian version
+rest_0784,NL,Signatuur Menu wijn,90,,wine pairing for 6-course menu,https://merlet.nl/restaurant-merlet/menu,2026-12-02,confirmed,No currency symbol
+rest_0784,NL,Alliance Menu,155,,5 courses,https://merlet.nl/restaurant-merlet/menu,2026-12-02,confirmed,No currency symbol; per person not stated; same prices for vegetarian version
+rest_0784,NL,Alliance Menu wijn,75,,wine pairing for 5-course menu,https://merlet.nl/restaurant-merlet/menu,2026-12-02,confirmed,No currency symbol
+rest_0784,NL,Ontdek Merlet Menu,125,,4 courses,https://merlet.nl/restaurant-merlet/menu,2026-12-02,confirmed,No currency symbol; per person not stated; same prices for vegetarian version
+rest_0784,NL,Ontdek Merlet Menu wijn,60,,wine pairing for 4-course menu,https://merlet.nl/restaurant-merlet/menu,2026-12-02,confirmed,No currency symbol
+rest_0784,NL,Kerstmenu,"210,00",,"Christmas Eve and Christmas Days, 6 courses, start 19:00",https://merlet.nl/restaurant-merlet/menu,2026-12-02,confirmed,No currency symbol
+rest_0784,NL,All-in Actie,"149,00",EUR,"incl. aperitif, amuses, 4 courses, 3 glasses of wine, water, coffee; Tue-Thu",https://merlet.nl/restaurant-merlet/menu,2026-12-02,confirmed,"""149,00 euro"""
+rest_0785,NL,"Diner Xperience menu ""where the earth meets the sea""","140,00",,dinner,https://restaurantlatour.nl/menu/,2026-12-02,confirmed,No currency symbol; per person not stated; lunch and vegetable menus listed without prices
+rest_0786,NL,SMINK SURPRISE 3 gangen,80,EUR,"3 courses; lunch 3-6, dinner 4-8 courses",https://jansmink.com,2026-12-02,confirmed,per person not stated
+rest_0786,NL,SMINK SURPRISE 4 gangen,95,EUR,"4 courses; lunch 3-6, dinner 4-8 courses",https://jansmink.com,2026-12-02,confirmed,per person not stated
+rest_0786,NL,SMINK SURPRISE 5 gangen,110,EUR,"5 courses; lunch 3-6, dinner 4-8 courses",https://jansmink.com,2026-12-02,confirmed,per person not stated
+rest_0786,NL,SMINK SURPRISE 6 gangen,125,EUR,"6 courses; lunch 3-6, dinner 4-8 courses",https://jansmink.com,2026-12-02,confirmed,per person not stated
+rest_0786,NL,SMINK SURPRISE 7 gangen,140,EUR,"7 courses; lunch 3-6, dinner 4-8 courses",https://jansmink.com,2026-12-02,confirmed,per person not stated
+rest_0786,NL,SMINK SURPRISE 8 gangen,155,EUR,"8 courses; lunch 3-6, dinner 4-8 courses",https://jansmink.com,2026-12-02,confirmed,per person not stated
+rest_0786,NL,Wijnarrangement 3 gangen,36,EUR,wine pairing for 3 courses,https://jansmink.com,2026-12-02,confirmed,
+rest_0786,NL,Wijnarrangement 4 gangen,48,EUR,wine pairing for 4 courses,https://jansmink.com,2026-12-02,confirmed,
+rest_0786,NL,Wijnarrangement 5 gangen,60,EUR,wine pairing for 5 courses,https://jansmink.com,2026-12-02,confirmed,
+rest_0786,NL,Wijnarrangement 6 gangen,72,EUR,wine pairing for 6 courses,https://jansmink.com,2026-12-02,confirmed,
+rest_0786,NL,Wijnarrangement 7 gangen,84,EUR,wine pairing for 7 courses,https://jansmink.com,2026-12-02,confirmed,
+rest_0786,NL,Wijnarrangement 8 gangen,96,EUR,wine pairing for 8 courses,https://jansmink.com,2026-12-02,confirmed,
+rest_0786,NL,Kerst bij Smink 5 gangen,125,EUR,"Christmas 23-27 December, 5 courses",https://jansmink.com,2026-12-02,confirmed,per person not stated
+rest_0786,NL,Kerst bij Smink 6 gangen,140,EUR,"Christmas 23-27 December, 6 courses",https://jansmink.com,2026-12-02,confirmed,per person not stated
+rest_0786,NL,Kerst bij Smink 7 gangen,155,EUR,"Christmas 23-27 December, 7 courses",https://jansmink.com,2026-12-02,confirmed,per person not stated
+rest_0786,NL,Kerst bij Smink 8 gangen,170,EUR,"Christmas 23-27 December, 8 courses",https://jansmink.com,2026-12-02,confirmed,per person not stated
+rest_0787,NL,5 gangen menu,95,EUR,5 courses (zonder Kalfswang & Kaas),https://restaurant-devlindertuin.nl,2026-12-02,confirmed,"""euro""; per person not stated"
+rest_0787,NL,6 gangen menu,105,EUR,6 courses (zonder kaas),https://restaurant-devlindertuin.nl,2026-12-02,confirmed,"""euro""; per person not stated"
+rest_0787,NL,7 gangen menu,120,EUR,7 courses,https://restaurant-devlindertuin.nl,2026-12-02,confirmed,"""euro""; per person not stated"
+rest_0787,NL,5 gangen Menu 'All-in',175,EUR,"5 courses incl. Champagne aperitif, matching wines, water, Café Complet",https://restaurant-devlindertuin.nl,2026-12-02,confirmed,per person not stated
+rest_0787,NL,5 gangen Menu 'all-in' halve glazen,155,EUR,5 courses all-in with half glasses,https://restaurant-devlindertuin.nl,2026-12-02,confirmed,per person not stated
+rest_0787,NL,6 gangen Menu 'All-in',195,EUR,"6 courses incl. Champagne aperitif, matching wines, water, Café Complet",https://restaurant-devlindertuin.nl,2026-12-02,confirmed,per person not stated
+rest_0787,NL,6 gangen Menu 'all-in' halve glazen,175,EUR,6 courses all-in with half glasses,https://restaurant-devlindertuin.nl,2026-12-02,confirmed,per person not stated
+rest_0787,NL,7 gangen Menu 'All-in',215,EUR,"7 courses incl. Champagne aperitif, matching wines, water, Café Complet",https://restaurant-devlindertuin.nl,2026-12-02,confirmed,per person not stated
+rest_0787,NL,7 gangen Menu 'all-in' halve glazen,195,EUR,7 courses all-in with half glasses,https://restaurant-devlindertuin.nl,2026-12-02,confirmed,per person not stated
+rest_0788,NL,Menu (Vier gangen aan verrassingen),75,,4 courses,https://restobardewoage.nl/menukaart/,2026-12-02,confirmed,No currency symbol; per person not stated
+rest_0789,NL,Menu Groen 4 gangen,95,,"4 courses, vegetarian",https://swarteruijter.nl/restaurant/,2026-12-02,confirmed,No currency symbol; per person not stated
+rest_0789,NL,Menu Groen 6 gangen,120,,"6 courses, vegetarian",https://swarteruijter.nl/restaurant/,2026-12-02,confirmed,No currency symbol; per person not stated
+rest_0789,NL,Menu 4 gangen,105,,4 courses,https://swarteruijter.nl/restaurant/,2026-12-02,confirmed,No currency symbol; per person not stated
+rest_0789,NL,Menu 6 gangen,135,,6 courses,https://swarteruijter.nl/restaurant/,2026-12-02,confirmed,No currency symbol; per person not stated
+rest_0789,NL,Menu 8 gangen,165,,8 courses,https://swarteruijter.nl/restaurant/,2026-12-02,confirmed,No currency symbol; per person not stated
+rest_0790,NL,5-gangen menu 't Lansink,"119,00",EUR,"per person, 5 courses",https://hotellansink.nl/menu/,2026-12-02,confirmed,
+rest_0790,NL,5-gangen menu 't Lansink (V),"109,00",EUR,"per person, 5 courses, (V)",https://hotellansink.nl/menu/,2026-12-02,confirmed,"""(V)"" not explained on page"
+rest_0790,NL,6-gangen menu 't Lansink,"129,00",EUR,"per person, 6 courses",https://hotellansink.nl/menu/,2026-12-02,confirmed,
+rest_0790,NL,6-gangen menu 't Lansink (V),"119,00",EUR,"per person, 6 courses, (V)",https://hotellansink.nl/menu/,2026-12-02,confirmed,"""(V)"" not explained on page"
+rest_0790,NL,7-gangen menu 't Lansink,"139,00",EUR,"per person, 7 courses",https://hotellansink.nl/menu/,2026-12-02,confirmed,
+rest_0790,NL,7-gangen menu 't Lansink (V),"129,00",EUR,"per person, 7 courses, (V)",https://hotellansink.nl/menu/,2026-12-02,confirmed,"""(V)"" not explained on page"
+rest_0791,NL,Menu Jubileum 6 gangen,"135,00",EUR,"per person, 6 courses, order per table",https://www.bloemenbeek.nl/wp-content/uploads/2026/07/Kaart-juni-2026.pdf,2026-12-02,unclear,"PDF titled June 2026 (summer card), may be outdated; restaurant page names menus Saison/Bloemenbeek/Greenhouse without prices"
+rest_0791,NL,Menu 'Greenhouse' 5-gangen,"95,00",EUR,"per person, 5 courses, vegetarian",https://www.bloemenbeek.nl/wp-content/uploads/2026/07/Kaart-juni-2026.pdf,2026-12-02,unclear,"PDF titled June 2026, may be outdated"
+rest_0791,NL,Menu 'Greenhouse' 4-gangen,"77,50",EUR,"per person, 4 courses, vegetarian",https://www.bloemenbeek.nl/wp-content/uploads/2026/07/Kaart-juni-2026.pdf,2026-12-02,unclear,"PDF titled June 2026, may be outdated"
+rest_0792,NL,4- gangen menu,100,EUR,4 courses,https://degieserwildeman.nl/restaurant/menu/,2026-12-02,confirmed,"""€100,- euro""; per person not stated"
+rest_0792,NL,5- gangen menu,125,EUR,5 courses,https://degieserwildeman.nl/restaurant/menu/,2026-12-02,confirmed,"""€125,- euro""; per person not stated"
+rest_0792,NL,6- gangen menu,150,EUR,6 courses,https://degieserwildeman.nl/restaurant/menu/,2026-12-02,confirmed,"""€150,- euro""; per person not stated"
+rest_0792,NL,7- gangen menu,175,EUR,7 courses,https://degieserwildeman.nl/restaurant/menu/,2026-12-02,confirmed,"""€175,- euro""; per person not stated"
+rest_0793,NL,Moerbei Menu 3 gangen,79,EUR,"3 courses, lunch only",https://www.demoerbeiwarmond.nl/menu/,2026-12-02,confirmed,per person not stated
+rest_0793,NL,Moerbei Menu 4 gangen,99,EUR,4 courses,https://www.demoerbeiwarmond.nl/menu/,2026-12-02,confirmed,per person not stated
+rest_0793,NL,Moerbei Menu 5 gangen,109,EUR,5 courses,https://www.demoerbeiwarmond.nl/menu/,2026-12-02,confirmed,per person not stated
+rest_0793,NL,Moerbei Menu 6 gangen,119,EUR,6 courses,https://www.demoerbeiwarmond.nl/menu/,2026-12-02,confirmed,per person not stated
+rest_0793,NL,Groente Menu 3 gangen,79,EUR,"3 courses, lunch only",https://www.demoerbeiwarmond.nl/menu/,2026-12-02,confirmed,per person not stated
+rest_0793,NL,Groente Menu 4 gangen,99,EUR,4 courses,https://www.demoerbeiwarmond.nl/menu/,2026-12-02,confirmed,per person not stated
+rest_0793,NL,Groente Menu 5 gangen,109,EUR,5 courses,https://www.demoerbeiwarmond.nl/menu/,2026-12-02,confirmed,per person not stated
+rest_0793,NL,Groente Menu 6 gangen,119,EUR,6 courses,https://www.demoerbeiwarmond.nl/menu/,2026-12-02,confirmed,per person not stated
+rest_0793,NL,Kerstlunch,135,EUR,"per person, Christmas lunch",https://www.demoerbeiwarmond.nl/menu/,2026-12-02,confirmed,
+rest_0793,NL,Kerstdiner,150,EUR,"per person, Christmas dinner",https://www.demoerbeiwarmond.nl/menu/,2026-12-02,confirmed,
+rest_0794,NL,Zevengangen Local meets Cosmopolitan menu,190,EUR,"per person, 7 courses, Tue-Sat",https://bijjef.nl/nl/menu,2026-12-02,confirmed,
+rest_0794,NL,Vijfgangenmenu,155,EUR,"per person, 5 courses, Tue-Thu",https://bijjef.nl/nl/menu,2026-12-02,confirmed,
+rest_0794,NL,All-in Local meets Cosmopolitan menu,335,EUR,"per person, groups, incl. champagne reception, 7 courses, wine arrangement, water, coffee",https://bijjef.nl/nl/menu,2026-12-02,confirmed,
+rest_0794,NL,Vijfgangen lunch,155,EUR,"per person, lunch, 5 courses, Saturdays July-August",https://bijjef.nl/nl/menu,2026-12-02,confirmed,
+rest_1396,NL,Kapel (4-gangen),89,,4 courses,https://cdn.prod.website-files.com/68de8a8907024ae7f5a7a3be/6aeb3ff06a2c92ae8a1fe458_NEDERLANDS%2004112026.pdf,2026-12-02,confirmed,"Chef's menu; no currency symbol in PDF; ""Niet op woensdag, donderdag, vrijdag- en zaterdagavond"". PDF dated 04-11-2026 in filename."
+rest_1396,NL,Kerk (5-gangen),109,,5 courses,https://cdn.prod.website-files.com/68de8a8907024ae7f5a7a3be/6aeb3ff06a2c92ae8a1fe458_NEDERLANDS%2004112026.pdf,2026-12-02,confirmed,"No currency symbol; ""Niet op vrijdag- en zaterdagavond""."
+rest_1396,NL,Kathedraal (6-gangen),129,,6 courses,https://cdn.prod.website-files.com/68de8a8907024ae7f5a7a3be/6aeb3ff06a2c92ae8a1fe458_NEDERLANDS%2004112026.pdf,2026-12-02,confirmed,"No currency symbol; ""Niet op vrijdag- en zaterdagmiddag""."
+rest_1396,NL,Kerst 6-gangen menu,169,EUR,"per person; 6 courses incl. aperitief, water en koffie; Christmas only",https://www.restaurantambrozijn.nl/menu,2026-12-02,unclear,"Seasonal Christmas menu (25/12 lunch, 25-26/12 dinner); page also references 2021/2022 Christmas files. Kerstarrangement lunch 24 Dec 5 gangen EUR 85 and 7 gangen EUR 115 also listed. No wine pairing price published."
+rest_1397,NL,VAN STREEK TOT SIGNATUUR,210,,"pp; incl. waterarrangement, koffie of thee",https://restaurantazurite.nl/wp-content/uploads/2026/11/Week-menu-Azurite-december-1.pdf,2026-12-02,confirmed,Week menu December PDF; no currency symbol shown.
+rest_1397,NL,VAN SCHETS TOT MEESTERWERK,249,,"pp; incl. waterarrangement, koffie of thee; Fri & Sat evening",https://restaurantazurite.nl/wp-content/uploads/2026/11/Weekend-menu-Azurite-december-1.pdf,2026-12-02,confirmed,Weekend menu December PDF; site: served exclusively Fri and Sat evening; no currency symbol shown. No pairing price published.
+rest_1398,NL,4 gangen chefs menu,110,,p.p.; 4 courses; per table,https://bijsidney.nl/menu,2026-12-02,confirmed,No currency symbol on page.
+rest_1398,NL,Wijnarrangement (4 gangen),45,,p.p.,https://bijsidney.nl/menu,2026-12-02,confirmed,No currency symbol on page.
+rest_1398,NL,5 gangen chefs menu,125,,p.p.; 5 courses; per table,https://bijsidney.nl/menu,2026-12-02,confirmed,No currency symbol on page.
+rest_1398,NL,Wijnarrangement (5 gangen),55,,p.p.,https://bijsidney.nl/menu,2026-12-02,confirmed,No currency symbol on page.
+rest_1399,NL,Celebration menu diner,135,EUR,dinner,https://www.restaurant-decuijt.nl/wp-content/uploads/2026/10/RDC-4032-Celebration-Menukaart-NL-OKT-V2-web.pdf,2026-12-02,confirmed,Menu PDF Oct 2026. Fri/Sat evening only this menu. No pairing price in menu PDF.
+rest_1399,NL,Celebration menu lunch,105,EUR,"lunch; Wed, Thu & Fri",https://www.restaurant-decuijt.nl/wp-content/uploads/2026/10/RDC-4032-Celebration-Menukaart-NL-OKT-V2-web.pdf,2026-12-02,confirmed,
+rest_1400,NL,Menu Jarno's Suggestie 4 gangen,135,EUR,4 courses (zonder de Wagyu),https://leepifaan.com/,2026-12-02,confirmed,Per person not stated. No pairing price published.
+rest_1400,NL,Menu Jarno's Suggestie 5 gangen,155,EUR,5 courses,https://leepifaan.com/,2026-12-02,confirmed,Per person not stated.
+rest_1401,NL,Experience menu 3 gangen,"65,00",,3 courses; per gezelschap,https://prinsenhof.nl/wp-content/uploads/2026/11/EXP.NASSAU.NED_.pdf,2026-12-02,confirmed,No currency symbol in PDF. 3 en 4 gangen only Tue-Thu.
+rest_1401,NL,Experience menu 4 gangen,"80,00",,4 courses; per gezelschap,https://prinsenhof.nl/wp-content/uploads/2026/11/EXP.NASSAU.NED_.pdf,2026-12-02,confirmed,No currency symbol in PDF. 3 en 4 gangen only Tue-Thu.
+rest_1401,NL,Experience menu 5 gangen,"95,00",,5 courses; per gezelschap,https://prinsenhof.nl/wp-content/uploads/2026/11/EXP.NASSAU.NED_.pdf,2026-12-02,confirmed,No currency symbol in PDF.
+rest_1401,NL,Experience menu 6 gangen,"110,00",,6 courses; per gezelschap,https://prinsenhof.nl/wp-content/uploads/2026/11/EXP.NASSAU.NED_.pdf,2026-12-02,confirmed,No currency symbol in PDF.
+rest_1401,NL,Arrangement 3 gangen wijn,"115,00",,"incl. 3-course menu, wine pairing, table water, coffee/friandises or cheese",https://prinsenhof.nl/wp-content/uploads/2026/11/EXP.NASSAU.NED_.pdf,2026-12-02,confirmed,Bundle price incl. menu (not a pairing-only price); no currency symbol.
+rest_1401,NL,"Arrangement 3 gangen 0,0%","110,00",,"incl. 3-course menu, non-alcoholic pairing, table water, coffee/friandises or cheese",https://prinsenhof.nl/wp-content/uploads/2026/11/EXP.NASSAU.NED_.pdf,2026-12-02,confirmed,Bundle price incl. menu; no currency symbol.
+rest_1401,NL,Arrangement 4 gangen wijn,"140,00",,"incl. 4-course menu, wine pairing, table water, coffee/friandises or cheese",https://prinsenhof.nl/wp-content/uploads/2026/11/EXP.NASSAU.NED_.pdf,2026-12-02,confirmed,Bundle price incl. menu (not a pairing-only price); no currency symbol.
+rest_1401,NL,"Arrangement 4 gangen 0,0%","130,00",,"incl. 4-course menu, non-alcoholic pairing, table water, coffee/friandises or cheese",https://prinsenhof.nl/wp-content/uploads/2026/11/EXP.NASSAU.NED_.pdf,2026-12-02,confirmed,Bundle price incl. menu; no currency symbol.
+rest_1401,NL,Arrangement 5 gangen wijn,"165,00",,"incl. 5-course menu, wine pairing, table water, coffee/friandises or cheese",https://prinsenhof.nl/wp-content/uploads/2026/11/EXP.NASSAU.NED_.pdf,2026-12-02,confirmed,Bundle price incl. menu (not a pairing-only price); no currency symbol.
+rest_1401,NL,"Arrangement 5 gangen 0,0%","150,00",,"incl. 5-course menu, non-alcoholic pairing, table water, coffee/friandises or cheese",https://prinsenhof.nl/wp-content/uploads/2026/11/EXP.NASSAU.NED_.pdf,2026-12-02,confirmed,Bundle price incl. menu; no currency symbol.
+rest_1401,NL,Arrangement 6 gangen wijn,"190,00",,"incl. 6-course menu, wine pairing, table water, coffee/friandises or cheese",https://prinsenhof.nl/wp-content/uploads/2026/11/EXP.NASSAU.NED_.pdf,2026-12-02,confirmed,Bundle price incl. menu (not a pairing-only price); no currency symbol.
+rest_1401,NL,"Arrangement 6 gangen 0,0%","170,00",,"incl. 6-course menu, non-alcoholic pairing, table water, coffee/friandises or cheese",https://prinsenhof.nl/wp-content/uploads/2026/11/EXP.NASSAU.NED_.pdf,2026-12-02,confirmed,Bundle price incl. menu; no currency symbol.
+rest_1402,NL,VOORBEELDMENU 4 gangen,85,EUR,4 courses,https://www.rozewied.nl/menu/,2026-12-02,unclear,"Labelled ""voorbeeldmenu"" (example menu); per person and lunch/dinner not stated; 5/6 course prices carry unexplained asterisks. No pairing price."
+rest_1402,NL,VOORBEELDMENU 5 gangen,95,EUR,5 courses,https://www.rozewied.nl/menu/,2026-12-02,unclear,"Labelled ""voorbeeldmenu"" (example menu); per person and lunch/dinner not stated; 5/6 course prices carry unexplained asterisks. No pairing price."
+rest_1402,NL,VOORBEELDMENU 6 gangen,105,EUR,6 courses,https://www.rozewied.nl/menu/,2026-12-02,unclear,"Labelled ""voorbeeldmenu"" (example menu); per person and lunch/dinner not stated; 5/6 course prices carry unexplained asterisks. No pairing price."
+rest_1403,NL,Je Suis Ralf Berendsen,235,EUR,,https://suisralfberendsen.com/,2026-12-02,confirmed,Per person / lunch-dinner not stated.
+rest_1403,NL,Lunch menu,110,EUR,lunch; dagelijks wisselend,https://suisralfberendsen.com/,2026-12-02,confirmed,
+rest_1403,NL,Aangepaste wijnen,120,EUR,,https://suisralfberendsen.com/,2026-12-02,confirmed,Wine pairing; per person not stated.
+rest_1403,NL,Bob arrangement,90,EUR,,https://suisralfberendsen.com/,2026-12-02,unclear,Content not described.
+rest_1403,NL,Alcoholvrij arrangement,90,EUR,,https://suisralfberendsen.com/,2026-12-02,confirmed,Non-alcoholic pairing; per person not stated.
+rest_1404,NL,5 gangen,149,EUR,5 courses,https://www.echoput.nl/gastronomie/wild-atelier,2026-12-02,confirmed,"Menu labelled Herfst 2026; per person not stated. Veg menu ""Bos & Tuin"" unpriced. No pairing price."
+rest_1404,NL,7 gangen,179,EUR,7 courses,https://www.echoput.nl/gastronomie/wild-atelier,2026-12-02,confirmed,Herfst 2026.
+rest_1840,NL,5-gangen menu,94,EUR,5 courses,https://tacite.nl/tacite-menu,2026-12-02,confirmed,"Written ""94 euro"". No pairing price."
+rest_1840,NL,4-gangen lunchmenu,66,EUR,lunch; 4 courses,https://tacite.nl/tacite-menu,2026-12-02,confirmed,"Written ""66 euro""."
+rest_1841,NL,tasting menu petit,68,,,https://www.petitpecheamsterdam.nl/_files/ugd/2d7d26_c937c58f9ac74bf2b163535e01aa5b2f.pdf,2026-12-02,unclear,"Menu PDF (metadata 2026-11-06); no currency, courses or per-person basis stated."
+rest_1841,NL,tasting menu grand,92,,,https://www.petitpecheamsterdam.nl/_files/ugd/2d7d26_c937c58f9ac74bf2b163535e01aa5b2f.pdf,2026-12-02,unclear,Same PDF; basis not stated.
+rest_4208,NL,Menu Mont Blanc,140,EUR,6 courses,https://www.restaurantmontblanc.nl/home,2026-12-02,confirmed,"Written ""€140,- (6 courses)""; per person not stated. No pairing price."
+rest_4208,NL,Menu Alpage,125,EUR,5 courses,https://www.restaurantmontblanc.nl/home,2026-12-02,confirmed,"Written ""€125,- (5 courses)""."
+rest_4209,NL,,,,,https://troefamsterdam.nl/dinner/,2026-12-02,,"Menu image (20 Nov 2026) is à la carte only, no set menu or pairing price."
+rest_4210,NL,,,,,https://dameaandekade.nl/menu,2026-12-02,,Eetkaart herfst 2026 PDF is à la carte only; no set menu price.
+rest_4211,NL,,,,,https://www.camarat.nl/,2026-12-02,,Site publishes no menu prices.
+rest_4217,NL,Chef Alans aanbevelingen,82.50,,per persoon; 6 gerechten,https://cdn.prod.website-files.com/672b6da2a2095f1e0daa51b0/6b0472af3c1e0afcd3ec0790_19.11.2026%20Menu%20NL.pdf,2026-12-02,confirmed,Menu NL PDF dated 19.11.2026 (linked from onglet.nl/restaurant); no currency symbol. No pairing price.
+rest_4218,NL,Het chef's menu 4 gangen,70,EUR,4 courses,https://johndory.nl/restaurant/menu,2026-12-02,confirmed,Per person not stated. Fri/Sat only 5-7 courses.
+rest_4218,NL,Het chef's menu 5 gangen,80,EUR,5 courses,https://johndory.nl/restaurant/menu,2026-12-02,confirmed,Per person not stated.
+rest_4218,NL,Het chef's menu 6 gangen,90,EUR,6 courses,https://johndory.nl/restaurant/menu,2026-12-02,confirmed,Per person not stated.
+rest_4218,NL,Het chef's menu 7 gangen,99,EUR,7 courses,https://johndory.nl/restaurant/menu,2026-12-02,confirmed,Per person not stated.
+rest_4218,NL,The Saturday Lunch at John Dory 3 gangen,50,EUR,lunch; Saturday; 3 courses,https://johndory.nl/restaurant/lunch,2026-12-02,confirmed,
+rest_4218,NL,The Saturday Lunch at John Dory 4 gangen,60,EUR,lunch; Saturday; 4 courses,https://johndory.nl/restaurant/lunch,2026-12-02,confirmed,
+rest_4219,NL,Menu 3 gangen,45,EUR,3 courses,https://uploads.strikinglycdn.com/files/14868686-48b3-4e8a-88e4-e41fd18b314a/Dutch+Menu+Most+Recent!!.pdf,2026-12-02,unclear,"PDF without date (labelled ""Most Recent""); per person not stated."
+rest_4220,NL,Driegangen-chefsmenu,"49,5",,3 courses,https://www.wilsbakerycafe.nl/media_items/204-06-06-2023-menu-nl,2026-12-02,unclear,Menu PDF URL contains 06-06-2023 but file modified 2026-11-18 and lists autumn dishes; no currency symbol.
+rest_4220,NL,Viergangen-chefsmenu,"62,5",,4 courses,https://www.wilsbakerycafe.nl/media_items/204-06-06-2023-menu-nl,2026-12-02,unclear,Same PDF.
+rest_4221,NL,small four course menu,59,EUR,4 courses,https://cafe.remouillage.com/,2026-12-02,confirmed,Per person not stated.
+rest_4221,NL,regular six course menu,81,EUR,6 courses,https://cafe.remouillage.com/,2026-12-02,confirmed,Per person not stated.
+rest_4222,NL,,,,,https://hatsune-ams.nl/,2026-12-02,,Site content not readable (JavaScript app); no price found.
+rest_4223,NL,Omakase,115.00,,P.P; from 2 persons,https://www.restaurant-umeno.com/,2026-12-02,confirmed,"Written ""115.00 P.P (From 2p~)""; no currency symbol."
+rest_4224,NL,5 gangen,78,EUR,per persoon; dinner,https://restaurantheroine.nl/diner/,2026-12-02,confirmed,"""Prijswijzigingen voorbehouden""; drinks extra."
+rest_4224,NL,7 gangen (chef's menu),100,EUR,per persoon; dinner,https://restaurantheroine.nl/diner/,2026-12-02,confirmed,
+rest_4224,NL,Herfstmenu,60,EUR,per persoon; 4 courses; Sun-Thu until 3 January,https://restaurantheroine.nl/diner/,2026-12-02,confirmed,Seasonal; not 24-26 Dec.
+rest_4224,NL,4 gangen lunch,68,EUR,per persoon; lunch Sat & Sun,https://restaurantheroine.nl/lunch/,2026-12-02,confirmed,
+rest_4224,NL,5 gangen lunch,78,EUR,per persoon; lunch Sat & Sun,https://restaurantheroine.nl/lunch/,2026-12-02,confirmed,No fixed wine arrangement per site.
+rest_4227,NL,,,,,https://sushioodo.com/,2026-12-02,,Site publishes no menu or prices.
+rest_4228,NL,,,,,https://parea.yourhospitalitywebsite.com/upload/files/261116-PAREA-DINER-MENU_EN.pdf,2026-12-02,,No set menu; dinner/lunch menu (PDF dated 16 Nov 2026) is sharing dishes priced individually.
+rest_4229,NL,Teppanyaki,75,,five courses,https://kaiamsterdam.nl/menukaart.pdf,2026-12-02,unclear,"PDF (modified 2026-11-04) shows the five-course teppanyaki menu with ""75"", no currency sign and no per-person wording; no pairing listed."
+rest_4230,NL,,,,,https://restauranttoscanini.nl/wp-content/uploads/menukaart-feb-web.pdf,2026-12-02,,"No set menu; à la carte only (PDF from Feb 2026). Bread and water service ""€ 3 pp""."
+rest_4231,NL,Menu du chef 4 gangen,"69,50",EUR,4 courses; per person not stated,https://kaagmanenkortekaas.nl/menu-du-chef/,2026-12-02,confirmed,"""Je kunt kiezen uit 6 gangen (€ 89,50), 5 gangen (€ 79,50) of 4 gangen (€ 69,50)."" No wine pairing price listed."
+rest_4231,NL,Menu du chef 5 gangen,"79,50",EUR,5 courses; per person not stated,https://kaagmanenkortekaas.nl/menu-du-chef/,2026-12-02,confirmed,"""Je kunt kiezen uit 6 gangen (€ 89,50), 5 gangen (€ 79,50) of 4 gangen (€ 69,50)."" No wine pairing price listed."
+rest_4231,NL,Menu du chef 6 gangen,"89,50",EUR,6 courses; per person not stated,https://kaagmanenkortekaas.nl/menu-du-chef/,2026-12-02,confirmed,"""Je kunt kiezen uit 6 gangen (€ 89,50), 5 gangen (€ 79,50) of 4 gangen (€ 69,50)."" No wine pairing price listed."
+rest_4232,NL,Drie gangen inclusief kaas of dessert,"54,50",EUR,3 courses incl. cheese or dessert; per person not stated,https://cafedeklepel.nl/,2026-12-02,confirmed,
+rest_4232,NL,Vier gangen inclusief kaas en dessert,"64,50",EUR,4 courses incl. cheese and dessert; per person not stated,https://cafedeklepel.nl/,2026-12-02,confirmed,No wine pairing price listed.
+rest_4233,NL,Greek Family Table Experience,50,,"per person (""p.p.""); 3 rounds of sharing dishes, excl. dessert; whole table only, up to 6 people",https://restobarmassalia.yourhospitalitywebsite.com/upload/files/260915-Massalia-diner-A5-NL.pdf,2026-12-02,confirmed,"Dinner PDF dated 15 Sep 2026 linked from /menu; printed ""50 p.p."" without currency sign. Rest of menu à la carte."
+rest_4233,NL,Kerstmenu 5 gangen,65,EUR,5 courses; per person not stated,https://restobarmassalia.yourhospitalitywebsite.com/upload/files/MASSALIA-KERSTMENU.pdf,2026-12-02,unclear,"Seasonal Christmas menu (PDF 2026-12-01). Footer ""5 GANGEN €65 | *6 GANGEN €75"" below both the regular and vega Christmas menus; unclear if it applies to both. Supplements listed separately."
+rest_4233,NL,Kerstmenu 6 gangen,75,EUR,6 courses; per person not stated,https://restobarmassalia.yourhospitalitywebsite.com/upload/files/MASSALIA-KERSTMENU.pdf,2026-12-02,unclear,"Seasonal; ""*"" marks the extra (langoustine ravioli / wilde berggroenten ravioli) course."
+rest_4234,NL,,,,,https://elanamsterdam.nl/menu/,2026-12-02,,"No set menu; ""Onze kaart"" à la carte only, no pairing."
+rest_4235,NL,chefs menu 3 courses,50,EUR,dinner; 3 courses; per person not stated,https://www.restaurantroux.nl/diner,2026-12-02,confirmed,No wine pairing price listed; lunch menu not shown.
+rest_4235,NL,chefs menu 4 courses,70,EUR,dinner; 4 courses; per person not stated,https://www.restaurantroux.nl/diner,2026-12-02,confirmed,
+rest_4235,NL,chefs menu 5 courses,85,EUR,dinner; 5 courses; per person not stated,https://www.restaurantroux.nl/diner,2026-12-02,confirmed,
+rest_4236,NL,,,,,https://enotecacapri.nl/wp-content/uploads/11-11-menukaart-met-digestief-website-1.pdf,2026-12-02,,"No set menu; à la carte only (PDF Nov 2026). Waterservice ""€ 1,50 pp""."
+rest_4238,NL,,,,,https://www.boonendekoot.nl/_files/ugd/c997aa_b64b4b5fab804410ae8c364c18d3b56c.pdf,2026-12-02,,No set menu; Dinerkaart is à la carte only (undated PDF).
+rest_4239,NL,Vaste collectie 4-gangen,72,EUR,4 courses; per person not stated,https://www.wolfatelier.nl/menukaart/,2026-12-02,confirmed,"Printed ""72 euro""."
+rest_4239,NL,Vaste collectie 5-gangen,82,EUR,5 courses; per person not stated,https://www.wolfatelier.nl/menukaart/,2026-12-02,confirmed,"""82 euro*""; * marks the extra dish in the menu."
+rest_4239,NL,Vegetarische collectie 4-gangen,72,EUR,"4 courses, vegetarian; per person not stated",https://www.wolfatelier.nl/menukaart/,2026-12-02,confirmed,
+rest_4239,NL,Vegetarische collectie 5-gangen,82,EUR,"5 courses, vegetarian; per person not stated",https://www.wolfatelier.nl/menukaart/,2026-12-02,confirmed,
+rest_4239,NL,15-gangen,145,EUR,15 courses; per person not stated,https://www.wolfatelier.nl/menukaart/,2026-12-02,confirmed,No wine pairing price on page.
+rest_4255,NL,4 Gangen,60,,4 courses; per person not stated,https://cdn.prod.website-files.com/6789047bbb3dea9421b4cdfb/6978b4e406367c70f54f7261_20260127_Poster%20A2%20PDF.pdf,2026-12-02,unclear,"From poster PDF dated 2026-01-27 linked on /menus; page text says ""set menus ranging from four to six courses"" but shows no prices; no currency sign."
+rest_4255,NL,5 Gangen,70,,5 courses; per person not stated,https://cdn.prod.website-files.com/6789047bbb3dea9421b4cdfb/6978b4e406367c70f54f7261_20260127_Poster%20A2%20PDF.pdf,2026-12-02,unclear,"From poster PDF dated 2026-01-27 linked on /menus; page text says ""set menus ranging from four to six courses"" but shows no prices; no currency sign."
+rest_4255,NL,6 Gangen,80,,6 courses; per person not stated,https://cdn.prod.website-files.com/6789047bbb3dea9421b4cdfb/6978b4e406367c70f54f7261_20260127_Poster%20A2%20PDF.pdf,2026-12-02,unclear,"From poster PDF dated 2026-01-27 linked on /menus; page text says ""set menus ranging from four to six courses"" but shows no prices; no currency sign."
+rest_4256,NL,Maguro (Tuna) Special Course,90,EUR,Amsterdam omakase; per person not stated,https://sushi-misaki.com/reservations/,2026-12-02,confirmed,"No alcohol served, so no pairing. Deposit €30 p.p."
+rest_4257,NL,Omakase,90,EUR,per person not stated,https://tewatashi.nl/,2026-12-02,unclear,"""Omakase at €90""; page does not say whether it covers Sushi Omakase, Wagyu Omakase or both; Premium and Signature have no price."
+rest_4257,NL,Sushi (walk-in),55,EUR,"1 appetizer, 8 pieces of sushi, 1 sushi roll; per person not stated",https://tewatashi.nl/,2026-12-02,confirmed,"Walk-in menu, subject to availability; one course selection per table."
+rest_4257,NL,Wagyu (walk-in),55,EUR,"1 appetizer, 4 pieces of sushi, Wagyu sukiyaki, Udon; per person not stated",https://tewatashi.nl/,2026-12-02,confirmed,Walk-in menu.
+rest_4258,NL,,,,,https://barberta.nl/wp-content/uploads/2026/07/Menu-27-07-26-NL-website.pdf,2026-12-02,,No set menu; tapas à la carte only (PDF dated 27 Jul 2026).
+rest_4259,NL,,,,,https://www.louisepetitrestaurant.com/_files/ugd/f55f5e_1be7c35d452d4c11a7b668d212827dbe.pdf,2026-12-02,,"No set menu; ""ETEN"" PDF (modified 2026-11-26) is à la carte only. Kerst page content not readable."
+rest_4263,NL,BLOSSEM MENU 3 gangen,57,,3 courses; per person not stated,https://restaurantblossem.nl/nl/restaurant,2026-12-02,confirmed,Prices printed without currency sign.
+rest_4263,NL,BLOSSEM MENU 4 gangen,66,,4 courses; per person not stated,https://restaurantblossem.nl/nl/restaurant,2026-12-02,confirmed,Prices printed without currency sign.
+rest_4263,NL,BLOSSEM MENU 5 gangen,76,,5 courses; per person not stated,https://restaurantblossem.nl/nl/restaurant,2026-12-02,confirmed,Prices printed without currency sign.
+rest_4263,NL,WIJNARRANGEMENT 3 gangen,27,,wine pairing with 3-course menu; per person not stated,https://restaurantblossem.nl/nl/restaurant,2026-12-02,confirmed,
+rest_4263,NL,WIJNARRANGEMENT 4 gangen,35,,wine pairing with 4-course menu; per person not stated,https://restaurantblossem.nl/nl/restaurant,2026-12-02,confirmed,
+rest_4263,NL,WIJNARRANGEMENT 5 gangen,43,,wine pairing with 5-course menu; per person not stated,https://restaurantblossem.nl/nl/restaurant,2026-12-02,confirmed,
+rest_4263,NL,BLOSSEM'S SHARED LUNCH TABLE,45.0,,"lunch; per person (""p.p.""); ""Tafeltje vol lunchgerechten""; from 2 persons",https://restaurantblossem.nl/nl/restaurant,2026-12-02,confirmed,
+rest_4263,NL,2-gangen lunch,37.50,,"lunch; 2 courses; per person (""p.p."")",https://restaurantblossem.nl/nl/restaurant,2026-12-02,confirmed,
+rest_4263,NL,Shared diner + glas cava,"47,50",,"per person (""p.p.""); incl. glass of cava; Date Night Donderdag",https://restaurantblossem.nl/nl/restaurant,2026-12-02,confirmed,Thursday only.
+rest_4264,NL,3-gangen keuzemenu,"39,5",EUR,"per person (""p.p.""); 3 courses (voorgerecht, hoofdgerecht, nagerecht) chosen from the card",https://www.restaurantpikaar.nl/menu,2026-12-02,confirmed,"""Dagelijks m.u.v. zaterdagavond en feestdagen""; some dishes carry supplements. No pairing."
+rest_4286,NL,,,,,https://irp.cdn-website.com/af7a0272/files/uploaded/Menu_September_5_2026.pdf,2026-12-02,,"No set menu; food menu (image PDF, Sept 2026) is sharing dishes priced individually."
+rest_4287,NL,,,,,https://drive.google.com/file/d/1XzBNB7ipNBkQDpVYiIMeWJ0PjhndCeUq/view,2026-12-02,,No set menu; Food & Drinks PDF (29-10-2026) is à la carte only.
+rest_4288,NL,menu binnenvisser – 5 courses,,EUR,5 courses,https://binnenvisser.nl/cms/items/menu_category,2026-12-02,unclear,"Price published as ""49/56"" (two figures, meaning not stated); read from the site's own CMS feed behind binnenvisser.nl. No currency sign."
+rest_4289,NL,Chef's menu 4 courses,68,EUR,4 courses; per person not stated,https://www.r21.amsterdam/our-menu/,2026-12-02,confirmed,
+rest_4289,NL,Chef's menu 4 courses pairing,55,EUR,pairing with 4-course menu; per person not stated,https://www.r21.amsterdam/our-menu/,2026-12-02,confirmed,"""4 courses €68 | pairing €55""."
+rest_4289,NL,Chef's menu 5 courses,83,EUR,5 courses; per person not stated,https://www.r21.amsterdam/our-menu/,2026-12-02,confirmed,
+rest_4289,NL,Chef's menu 5 courses pairing,65,EUR,pairing with 5-course menu; per person not stated,https://www.r21.amsterdam/our-menu/,2026-12-02,unclear,"Printed ""pairing €65*""; asterisk not explained on page."
+rest_4289,NL,Chef's menu 6 courses,98,EUR,6 courses; per person not stated,https://www.r21.amsterdam/our-menu/,2026-12-02,confirmed,
+rest_4289,NL,Chef's menu 6 courses pairing,75,EUR,pairing with 6-course menu; per person not stated,https://www.r21.amsterdam/our-menu/,2026-12-02,unclear,"Printed ""pairing €75**""; asterisk not explained on page."
+rest_4290,NL,CHEF'S MENU 3-GANGEN,65.00,,lunch / diner; 3 courses incl. dessert; per person not stated,https://visaandeschelde.nl/het-menu/,2026-12-02,confirmed,No currency sign printed.
+rest_4290,NL,CHEF'S MENU 4-GANGEN,77.50,,lunch / diner; 4 courses incl. dessert; per person not stated,https://visaandeschelde.nl/het-menu/,2026-12-02,confirmed,No currency sign printed.
+rest_4290,NL,CHEF'S MENU 5-GANGEN,90.00,,lunch / diner; 5 courses incl. dessert; per person not stated,https://visaandeschelde.nl/het-menu/,2026-12-02,confirmed,No currency sign printed.
+rest_4290,NL,CHEF'S MENU 6-GANGEN,105.00,,lunch / diner; 6 courses incl. dessert; per person not stated,https://visaandeschelde.nl/het-menu/,2026-12-02,confirmed,No currency sign printed.
+rest_4290,NL,CHEF'S MENU VEGETARISCH 3-GANGEN,65.00,,diner; 3 courses; per person not stated,https://visaandeschelde.nl/het-menu/,2026-12-02,confirmed,
+rest_4290,NL,CHEF'S MENU VEGETARISCH 4-GANGEN,77.50,,diner; 4 courses; per person not stated,https://visaandeschelde.nl/het-menu/,2026-12-02,confirmed,
+rest_4290,NL,CHEF'S MENU VEGETARISCH 5-GANGEN,90.00,,diner; 5 courses; per person not stated,https://visaandeschelde.nl/het-menu/,2026-12-02,confirmed,
+rest_4290,NL,CHEF'S MENU VEGETARISCH 6-GANGEN,105.00,,diner; 6 courses; per person not stated,https://visaandeschelde.nl/het-menu/,2026-12-02,confirmed,
+rest_4290,NL,Wine pairing 3-GLAZEN,30.00,,3 glasses; per person not stated,https://visaandeschelde.nl/het-menu/,2026-12-02,confirmed,"Supplements: cheese instead of dessert + 7,50; extra course instead of dessert + 7,50."
+rest_4290,NL,Wine pairing 4-GLAZEN,40.00,,4 glasses; per person not stated,https://visaandeschelde.nl/het-menu/,2026-12-02,confirmed,
+rest_4290,NL,Wine pairing 5-GLAZEN,50.00,,5 glasses; per person not stated,https://visaandeschelde.nl/het-menu/,2026-12-02,confirmed,
+rest_4290,NL,Wine pairing 6-GLAZEN,60.00,,6 glasses; per person not stated,https://visaandeschelde.nl/het-menu/,2026-12-02,confirmed,
+rest_4291,NL,,,,,https://www.toetamsterdam.nl/wp-content/uploads/2026/11/MENU-18-November-2026.pdf,2026-12-02,,No set menu; menu of 18 November 2026 is à la carte only.

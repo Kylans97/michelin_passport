@@ -15,10 +15,12 @@ import '../../core/theme/cs_surface_context.dart';
 import '../../core/theme/cs_typography.dart';
 import '../../core/widgets/country_filter_control.dart';
 import '../../core/widgets/cuisine_filter_control.dart';
+import '../../core/widgets/price_filter_control.dart';
 import '../../core/widgets/cs_filter_chip.dart';
 import '../../core/widgets/cs_search_field.dart';
 import '../../core/widgets/floating_nav_bar.dart';
 import '../../data/repositories/editorial_selection_repository.dart';
+import '../../data/repositories/restaurant_price_repository.dart';
 import '../../data/repositories/events_repository.dart';
 import '../../data/repositories/explore_for_you_repository.dart';
 import '../../data/repositories/explore_social_repository.dart';
@@ -106,6 +108,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
   int _shown = _resultStep;
 
   late final _restaurantRepo = RestaurantRepository(Supabase.instance.client);
+  late final _priceRepo = RestaurantPriceRepository(Supabase.instance.client);
   late final _hotelRepo = HotelRepository(Supabase.instance.client);
   late final _eventsRepo = EventsRepository(Supabase.instance.client);
   late final _selectionRepo = EditorialSelectionRepository(
@@ -129,6 +132,8 @@ class _ExploreScreenState extends State<ExploreScreen> {
   // Cuisine family slugs; empty means all cuisines. Restaurants only, like
   // the award filter.
   Set<String> _cuisineFamilies = const {};
+  // Price categories (1-4); empty means any price. Restaurants only.
+  Set<int> _priceBands = const {};
 
   // The last successfully loaded search result set, kept on screen (stale)
   // while a new one is in flight — see _runSearch: a keystroke never
@@ -319,6 +324,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
       _searchType != ExploreSearchType.all ||
       _country != null ||
       _cuisineFamilies.isNotEmpty ||
+      _priceBands.isNotEmpty ||
       _restaurantAward != RestaurantAwardFilter.all ||
       _hotelKeys != HotelKeysFilter.all;
 
@@ -369,6 +375,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
       _searchType = ExploreSearchType.all;
       _country = null;
       _cuisineFamilies = const {};
+      _priceBands = const {};
       _restaurantAward = RestaurantAwardFilter.all;
       _hotelKeys = HotelKeysFilter.all;
       _searchResults = null;
@@ -593,8 +600,12 @@ class _ExploreScreenState extends State<ExploreScreen> {
           ),
         );
       case ExploreSearchType.restaurants:
+        final priceIds = _priceBands.isEmpty
+            ? null
+            : await _priceRepo.restaurantIdsInBands(_priceBands);
         final restaurants = await _restaurantRepo.search(
           query,
+          onlyIds: priceIds,
           stars: _restaurantAward.starsParam,
           worlds50BestOnly: _restaurantAward.isWorlds50Best,
           hallOfFameOnly: _restaurantAward.isHallOfFame,
@@ -686,6 +697,12 @@ class _ExploreScreenState extends State<ExploreScreen> {
         ExploreSignal('filter', 'cuisine_family', slug),
     ]);
     setState(() => _cuisineFamilies = families);
+    if (_canSearch) _runSearch();
+  }
+
+  void _onPriceBandsChanged(Set<int> bands) {
+    _usage.track(AnalyticsEvent.exploreFilterApplied);
+    setState(() => _priceBands = bands);
     if (_canSearch) _runSearch();
   }
 
@@ -1063,6 +1080,10 @@ class _ExploreScreenState extends State<ExploreScreen> {
                             families: snap.data ?? const [],
                             onChanged: _onCuisineFamiliesChanged,
                           ),
+                        ),
+                        PriceFilterControl(
+                          selected: _priceBands,
+                          onChanged: _onPriceBandsChanged,
                         ),
                       ],
                     ),

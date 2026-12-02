@@ -223,11 +223,16 @@ class RestaurantRepository {
     bool hallOfFameOnly = false,
     String? countryCode,
     Set<String> cuisineFamilies = const {},
+    List<String>? onlyIds,
   }) async {
+    // The Price filter narrows to restaurants in the chosen categories
+    // (restaurant_price_bands); none in them means no results, not all.
+    if (onlyIds != null && onlyIds.isEmpty) return [];
     PostgrestFilterBuilder<PostgrestList> filtered() {
       var builder = _client
           .from('restaurants_full')
           .select(restaurantFullColumns);
+      if (onlyIds != null) builder = builder.inFilter('id', onlyIds);
 
       // One .or() call per word in [query] — "Flore Amsterdam" must match a
       // venue with "Flore" in one field and "Amsterdam" in another, not just

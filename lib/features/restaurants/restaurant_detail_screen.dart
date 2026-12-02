@@ -23,6 +23,7 @@ import '../../core/widgets/section_divider.dart';
 import '../../core/widgets/subtle_text_action.dart';
 import '../../core/widgets/venue_about_section.dart';
 import '../../core/widgets/venue_opening_hours_section.dart';
+import '../../core/widgets/venue_price_section.dart';
 import '../../core/widgets/venue_team_section.dart';
 import '../../core/widgets/venue_lifecycle_banner.dart';
 import '../../core/widgets/venue_score_strip.dart';
@@ -39,7 +40,9 @@ import '../../data/repositories/planned_trips_repository.dart';
 import '../../data/repositories/restaurant_repository.dart';
 import '../../data/repositories/venue_about_repository.dart';
 import '../../data/repositories/opening_hours_repository.dart';
+import '../../data/repositories/restaurant_price_repository.dart';
 import '../../models/opening_hours.dart';
+import '../../models/restaurant_price.dart';
 import '../../data/repositories/venue_instagram_repository.dart';
 import '../../data/repositories/venue_team_repository.dart';
 import '../../models/venue_team_member.dart';
@@ -198,6 +201,7 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
     Supabase.instance.client,
   );
   late final _hoursRepo = OpeningHoursRepository(Supabase.instance.client);
+  late final _priceRepo = RestaurantPriceRepository(Supabase.instance.client);
   // Events V2 Step 6 — never wired into a constructor param (matching
   // EventDetailScreen's own established seam). SupabaseAnalyticsService
   // persists only its own narrow set (page opens, website/Call/Directions
@@ -267,6 +271,10 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
   OpeningHours _openingHours = OpeningHours.empty;
   List<RestaurantClosure> _closures = const [];
 
+  // The price category, derived on the server from the prices the
+  // restaurant publishes (PRICE_CATEGORIES_PLAN.md); null shows nothing.
+  RestaurantPriceBand? _price;
+
   // The venue's full published-photo set, in display_order — one venue,
   // one query, independent of restaurant_hero.dart's coverImageUrl
   // fallback (see RestaurantHero.photos' own doc comment for why this
@@ -320,6 +328,7 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
     }
     _loadInstagram();
     _loadOpeningHours();
+    _loadPrice();
     if (widget.photosOverride != null) {
       _photos = widget.photosOverride!;
     } else {
@@ -352,6 +361,16 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
       });
     } catch (_) {
       // No hours section on a failed lookup.
+    }
+  }
+
+  Future<void> _loadPrice() async {
+    try {
+      final price = await _priceRepo.loadBand(widget.restaurant.id);
+      if (!mounted) return;
+      setState(() => _price = price);
+    } catch (_) {
+      // No price line on a failed lookup.
     }
   }
 
@@ -1233,6 +1252,10 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                       hours: _openingHours,
                       closures: _closures,
                     ),
+                  ],
+                  if (_price != null) ...[
+                    const SizedBox(height: CsSpacing.lg),
+                    VenuePriceSection(price: _price!),
                   ],
                 ],
               ),

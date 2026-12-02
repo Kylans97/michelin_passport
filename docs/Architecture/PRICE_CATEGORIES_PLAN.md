@@ -1,6 +1,6 @@
 # Price categories for restaurants and hotels
 
-Status: **plan, decided, not built.** Written 2026-12-02 at the product owner's
+Status: **decided; restaurants built, not applied** (see "Built" below). Written 2026-12-02 at the product owner's
 request ("Kan je een plan maken voor de prijs categorieen?"), after
 "Kunnen we de prijzen pakken van de website van de venues? We zouden dat
 straks ook voor hotels kunnen doen natuurlijk. Dat zijn andere prijs range
@@ -193,3 +193,29 @@ and the plan stops there.
 5. **Hotels:** run the 20-hotel pilot first (recommended), or skip hotels
    for now?
 6. **Cards:** no band on cards for now (recommended), or a small one?
+
+## Built 2026-12-02 (not applied to production)
+
+- Migration `20261102340000_add_restaurant_prices.sql`: `restaurant_prices`
+  (restaurants only; hotels wait for the pilot, so the plan's
+  `venue_prices` became restaurant-only), `price_band_scales` with EUR,
+  the derived view `restaurant_price_bands`, and `set_restaurant_prices`
+  (manager only, live at once, revoked from public and anon).
+  `restaurants_full` is left alone: shipped builds read it, and the band
+  is read from its own view.
+- Import: `supabase/data/enrichment/prices/` (builder, input, the per-person
+  recheck, the prepared SQL): 570 prices for 109 Dutch restaurants. 152
+  price rows are left out because the venue's page shows no currency.
+- App: the PRICE line under the opening hours on a restaurant's page, and
+  a Price control beside Country and Cuisine in Explore's restaurant
+  search. No Venue Management section yet (step 4).
+
+**What decision 4 does to the Dutch data.** A second read of the 71 pages
+without per-person wording (2026-12-02) found it on exactly one (Umeno).
+Dutch restaurants simply don't write "p.p." beside a tasting menu. Under
+the decision as taken, 22 restaurants get a band from today's data
+(about 29 with any per-person row, fewer once drinks-inclusive menus and
+lunch-only rows are left out). Whether a menu price may be read as per
+person when the venue doesn't say so is the product owner's call; the
+data keeps `per_person` null either way, so the rule can change in the
+view without touching a row.

@@ -46,6 +46,7 @@ class _FakeRestaurantRepository extends RestaurantRepository {
     bool hallOfFameOnly = false,
     String? countryCode,
     Set<String> cuisineFamilies = const {},
+    List<String>? onlyIds,
   }) async {
     if (!query.toLowerCase().contains('flore')) return [];
     return [
