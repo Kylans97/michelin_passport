@@ -112,6 +112,48 @@ class _MemberFriendsScreenState extends State<MemberFriendsScreen> {
     ];
   }
 
+  /// A member's whole list puts the friends you share first, under "In
+  /// common", then the rest under "Other friends" (2026-12-02), so you
+  /// see who you both know and who you could add. The in-common list, and
+  /// a list with only one kind, has no headings.
+  List<Object> _sections(List<ProfileIdentity> shown) {
+    if (widget.mode != MemberFriendsMode.all) return shown;
+    final shared = [
+      for (final p in shown)
+        if (p.relationshipStatus == RelationshipStatus.accepted) p,
+    ];
+    final others = [
+      for (final p in shown)
+        if (p.relationshipStatus != RelationshipStatus.accepted) p,
+    ];
+    if (shared.isEmpty || others.isEmpty) return shown;
+    return ['In common', ...shared, 'Other friends', ...others];
+  }
+
+  Widget _row(ProfileIdentity p) => InkWell(
+    borderRadius: BorderRadius.circular(12),
+    onTap: () => Navigator.push(
+      context,
+      MaterialPageRoute(builder: (_) => FriendProfileScreen(userId: p.id)),
+    ),
+    child: CommunityIvoryCard(
+      padding: const EdgeInsets.symmetric(
+        horizontal: CsSpacing.md,
+        vertical: CsSpacing.xs,
+      ),
+      child: IdentityRow(
+        label: p.label,
+        username: p.username,
+        avatarUrl: p.avatarUrl,
+        trailing: RelationshipAction(
+          status: p.relationshipStatus,
+          justSent: _sentTo.contains(p.id),
+          onAdd: () => _send(p),
+        ),
+      ),
+    ),
+  );
+
   String get _title => widget.mode == MemberFriendsMode.all
       ? "${widget.ownerName}'s friends"
       : 'Friends in common';
@@ -227,38 +269,19 @@ class _MemberFriendsScreenState extends State<MemberFriendsScreen> {
                       CsSpacing.pageHorizontal,
                       CsSpacing.section,
                     ),
-                    sliver: SliverList.separated(
-                      itemCount: shown.length,
-                      separatorBuilder: (_, _) =>
-                          const SizedBox(height: CsSpacing.sm),
-                      itemBuilder: (context, i) {
-                        final p = shown[i];
-                        return InkWell(
-                          borderRadius: BorderRadius.circular(12),
-                          onTap: () => Navigator.push(
-                            context,
-                            MaterialPageRoute(
-                              builder: (_) => FriendProfileScreen(userId: p.id),
-                            ),
-                          ),
-                          child: CommunityIvoryCard(
-                            padding: const EdgeInsets.symmetric(
-                              horizontal: CsSpacing.md,
-                              vertical: CsSpacing.xs,
-                            ),
-                            child: IdentityRow(
-                              label: p.label,
-                              username: p.username,
-                              avatarUrl: p.avatarUrl,
-                              trailing: RelationshipAction(
-                                status: p.relationshipStatus,
-                                justSent: _sentTo.contains(p.id),
-                                onAdd: () => _send(p),
+                    sliver: SliverList.list(
+                      children: [
+                        for (final item in _sections(shown))
+                          if (item is String)
+                            _SectionHeading(item)
+                          else
+                            Padding(
+                              padding: const EdgeInsets.only(
+                                bottom: CsSpacing.sm,
                               ),
+                              child: _row(item as ProfileIdentity),
                             ),
-                          ),
-                        );
-                      },
+                      ],
                     ),
                   ),
               ],
@@ -268,4 +291,19 @@ class _MemberFriendsScreenState extends State<MemberFriendsScreen> {
       ),
     );
   }
+}
+
+/// "In common" or "Other friends" above their part of the list.
+class _SectionHeading extends StatelessWidget {
+  final String label;
+  const _SectionHeading(this.label);
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.fromLTRB(0, CsSpacing.md, 0, CsSpacing.sm),
+    child: Text(
+      label,
+      style: CsTypography.bodyMedium.copyWith(color: AppColors.ivory),
+    ),
+  );
 }

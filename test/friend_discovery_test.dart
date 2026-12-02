@@ -238,6 +238,61 @@ void main() {
     expect(find.text('Anna'), findsNothing);
   });
 
+  testWidgets("a friend's list puts friends in common first, then the "
+      'rest with a way to add them', (tester) async {
+    final sent = <String>[];
+    await tester.pumpWidget(
+      MaterialApp(
+        home: MemberFriendsScreen(
+          userId: 'pieter',
+          ownerName: 'Pieter',
+          loadFriends: (_) async => [
+            member('b', 'Bram'),
+            member('a', 'Anna', status: RelationshipStatus.accepted),
+            member('c', 'Cleo'),
+            member('d', 'Daan', status: RelationshipStatus.accepted),
+          ],
+          sendFriendRequest: (id) async => sent.add(id),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+
+    double y(String text) => tester.getTopLeft(find.text(text)).dy;
+    expect(find.text('In common'), findsOneWidget);
+    expect(find.text('Other friends'), findsOneWidget);
+    expect(y('In common'), lessThan(y('Anna')));
+    expect(y('Daan'), lessThan(y('Other friends')));
+    expect(y('Other friends'), lessThan(y('Bram')));
+    expect(y('Other friends'), lessThan(y('Cleo')));
+    // Shared friends say so; the others can be added.
+    expect(find.text('Friends'), findsNWidgets(2));
+    expect(find.text('Add'), findsNWidgets(2));
+    expect(find.byIcon(Icons.person_add_alt_rounded), findsNWidgets(2));
+
+    await tester.tap(find.text('Add').first);
+    await tester.pumpAndSettle();
+    expect(sent, ['b']);
+    expect(find.text('Request sent'), findsOneWidget);
+  });
+
+  testWidgets('no headings when nobody, or everybody, is in common', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      MaterialApp(
+        home: MemberFriendsScreen(
+          userId: 'pieter',
+          ownerName: 'Pieter',
+          loadFriends: (_) async => [member('b', 'Bram'), member('c', 'Cleo')],
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('In common'), findsNothing);
+    expect(find.text('Other friends'), findsNothing);
+  });
+
   testWidgets('a short list has no search field', (tester) async {
     await tester.pumpWidget(
       MaterialApp(

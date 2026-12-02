@@ -43,9 +43,13 @@ class RelationshipAction extends StatelessWidget {
         );
       case RelationshipStatus.none:
       case RelationshipStatus.pendingSent:
-        return TextButton(
+        // An icon with the word, so adding someone is easy to find on a
+        // long list (2026-12-02).
+        return TextButton.icon(
           onPressed: onAdd,
-          child: Text(
+          style: TextButton.styleFrom(foregroundColor: AppColors.forestGreen),
+          icon: const Icon(Icons.person_add_alt_rounded, size: 18),
+          label: Text(
             'Add',
             style: CsTypography.metadata.copyWith(
               color: AppColors.forestGreen,
