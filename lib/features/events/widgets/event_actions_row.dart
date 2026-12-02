@@ -1,7 +1,6 @@
 import 'package:flutter/material.dart';
-import '../../../core/constants/app_colors.dart';
 import '../../../core/theme/cs_spacing.dart';
-import '../../../core/theme/cs_typography.dart';
+import '../../../core/widgets/primary_link_button.dart';
 import '../../../core/widgets/venue_utility_actions.dart';
 
 /// Events V2 Time Precision Phase B — Event Detail Hierarchy UX
@@ -86,13 +85,13 @@ class EventActionsRow extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         if (hasTickets)
-          _PrimaryLink(
+          PrimaryLinkButton(
             label: ticketLabel,
             semanticsLabel: '$ticketLabel for $eventName',
             onTap: () => onTapUrl(ticketUrl!),
           )
         else if (hasWebsite)
-          _PrimaryLink(
+          PrimaryLinkButton(
             label: 'Official website',
             semanticsLabel: 'Official website for $eventName',
             onTap: () => onTapUrl(officialUrl!),
@@ -104,62 +103,4 @@ class EventActionsRow extends StatelessWidget {
       ],
     );
   }
-}
-
-class _PrimaryLink extends StatelessWidget {
-  final String label;
-  final String semanticsLabel;
-  final VoidCallback onTap;
-
-  const _PrimaryLink({
-    required this.label,
-    required this.semanticsLabel,
-    required this.onTap,
-  });
-
-  @override
-  Widget build(BuildContext context) => Semantics(
-    label: semanticsLabel,
-    button: true,
-    child: ExcludeSemantics(
-      child: Material(
-        color: AppColors.deepGreen,
-        shape: const StadiumBorder(),
-        clipBehavior: Clip.antiAlias,
-        child: InkWell(
-          onTap: onTap,
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(minHeight: 52),
-            child: Padding(
-              padding: const EdgeInsets.symmetric(
-                horizontal: CsSpacing.lg,
-                vertical: CsSpacing.sm,
-              ),
-              child: Row(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  Flexible(
-                    child: Text(
-                      label,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: CsTypography.bodyMedium.copyWith(
-                        color: AppColors.textOnDark,
-                      ),
-                    ),
-                  ),
-                  const SizedBox(width: CsSpacing.sm),
-                  const Icon(
-                    Icons.north_east_rounded,
-                    color: AppColors.textOnDark,
-                    size: 17,
-                  ),
-                ],
-              ),
-            ),
-          ),
-        ),
-      ),
-    ),
-  );
 }

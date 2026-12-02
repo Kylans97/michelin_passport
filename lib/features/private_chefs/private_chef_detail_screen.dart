@@ -13,6 +13,7 @@ import '../../core/theme/cs_typography.dart';
 import '../../core/widgets/cs_header_drawing.dart';
 import '../../core/widgets/section_divider.dart';
 import '../../core/widgets/detail_section_heading.dart';
+import '../../core/widgets/primary_link_button.dart';
 import '../../core/widgets/venue_about_section.dart';
 import '../../data/repositories/events_repository.dart';
 import '../../data/repositories/follow_repository.dart';
@@ -610,6 +611,26 @@ class _PrivateChefDetailScreenState extends State<PrivateChefDetailScreen> {
     final hasInstagram = (instagramUrl ?? '').isNotEmpty;
     final hasWebsite = (chef.websiteUrl ?? '').trim().isNotEmpty;
 
+    // Request an experience (2026-12-02, product owner: "Contact button
+    // first"): the page's one filled button, at the top, as Tickets is on
+    // an event. Until the in-app request form (Step 3,
+    // private_chef_enquiries) exists it opens the chef's own website,
+    // else their Instagram, and is left out when they have neither: never
+    // a button that leads nowhere.
+    final requestUrl = hasWebsite
+        ? chef.websiteUrl!.trim()
+        : (hasInstagram ? instagramUrl! : null);
+    final requestButton = requestUrl == null
+        ? null
+        : PrimaryLinkButton(
+            label: 'Request an experience',
+            semanticsLabel: 'Request an experience with ${chef.displayName}',
+            onTap: () => _openUrl(
+              requestUrl,
+              trackAs: hasWebsite ? AnalyticsLinkDestination.booking : null,
+            ),
+          );
+
     final sections = <Widget>[
       // Same default 'ABOUT' heading Restaurant/Hotel Detail use — no
       // third label invented for this screen.
@@ -648,13 +669,13 @@ class _PrivateChefDetailScreenState extends State<PrivateChefDetailScreen> {
         ),
     ];
 
-    // Step 3 will add "Request an Experience" here as the final section.
-    // No CTA — disabled or "coming soon" — is rendered in its place now;
-    // see PRIVATE_CHEFS.md's Step 2 documentation for the seam.
-
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
+        if (requestButton != null) ...[
+          requestButton,
+          const SizedBox(height: CsSpacing.xl),
+        ],
         // Our own editorial voice (20261102150000), above ABOUT and never
         // mixed with it or the biography.
         VenueEditorNote(
