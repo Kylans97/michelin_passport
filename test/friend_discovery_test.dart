@@ -141,7 +141,11 @@ void main() {
       ),
     );
     expect(find.text('ABOUT'), findsOneWidget);
-    expect(find.text('Lives in Amsterdam · Dutch'), findsOneWidget);
+    // Each its own line with a quiet icon (2026-12-02).
+    expect(find.text('Lives in Amsterdam'), findsOneWidget);
+    expect(find.text('Dutch'), findsOneWidget);
+    expect(find.byIcon(Icons.location_on_outlined), findsOneWidget);
+    expect(find.byIcon(Icons.flag_outlined), findsOneWidget);
   });
 
   testWidgets(

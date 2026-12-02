@@ -513,23 +513,21 @@ class MemberProfileSections extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
+              // What they do, where they live and where they're from, each
+              // a line in reading type with a quiet icon (2026-12-02): as
+              // grey metadata above the quote they fell away.
               if (about.occupation case final occupation?)
-                Text(
-                  occupation,
-                  style: CsTypography.metadata.copyWith(
-                    color: AppColors.secondaryOnDark,
-                  ),
+                _AboutFact(icon: Icons.work_outline_rounded, text: occupation),
+              if (about.livesIn case final place?)
+                _AboutFact(
+                  icon: Icons.location_on_outlined,
+                  text: 'Lives in $place',
                 ),
-              if (about.originLine case final origin?)
-                Text(
-                  origin,
-                  style: CsTypography.metadata.copyWith(
-                    color: AppColors.secondaryOnDark,
-                  ),
-                ),
+              if (about.nationality case final nationality?)
+                _AboutFact(icon: Icons.flag_outlined, text: nationality),
               if (about.bio case final bio?) ...[
                 if (about.occupation != null || about.originLine != null)
-                  const SizedBox(height: CsSpacing.md),
+                  const SizedBox(height: CsSpacing.lg),
                 // Their own words, as a quote (DESIGN.md, 2026-12-01).
                 Text(
                   bio,
@@ -708,6 +706,37 @@ class MemberProfileSection extends StatelessWidget {
       const SizedBox(height: CsSpacing.md),
       child,
     ],
+  );
+}
+
+/// One fact under About: a quiet icon and the words in reading type.
+class _AboutFact extends StatelessWidget {
+  final IconData icon;
+  final String text;
+  const _AboutFact({required this.icon, required this.text});
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.symmetric(vertical: 3),
+    child: Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Padding(
+          padding: const EdgeInsets.only(top: 2),
+          child: Icon(icon, size: 18, color: AppColors.secondaryOnDark),
+        ),
+        const SizedBox(width: CsSpacing.md),
+        Expanded(
+          child: Text(
+            text,
+            style: CsTypography.body.copyWith(
+              color: AppColors.textOnDark,
+              height: 1.4,
+            ),
+          ),
+        ),
+      ],
+    ),
   );
 }
 
