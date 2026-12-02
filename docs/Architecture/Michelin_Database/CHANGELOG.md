@@ -12,7 +12,7 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 |---|---|
 | Applied | 2026-12-02, to production, at the product owner's request ("ja doe die 38 maar en pas de rest aan waar nodig"). Two guarded transactions; read back afterwards |
 | Migration | None. Data SQL only, into `restaurant_opening_hours` (20261101180000) and `restaurants.status` |
-| Data files | `supabase/data/enrichment/opening_hours/prepared_opening_hours.sql`, `prepared_white_room_closure.sql`; evidence in `nl_opening_hours_candidates.csv`, `selection_opening_hours_candidates.csv`; held back in `review_rows.md` |
+| Data files | `supabase/data/enrichment/opening_hours/prepared_opening_hours.sql`, `prepared_opening_hours_google_agreed.sql`, `prepared_white_room_closure.sql`; evidence in `nl_opening_hours_candidates.csv`, `selection_opening_hours_candidates.csv`; held back in `review_rows.md` |
 
 **Why.** Restaurant pages show opening hours under "Location & contact", and no restaurant had any. Claimed venues already set their own through `set_restaurant_opening_hours` (checks `is_active_venue_manager()`, live without review); what we store is a starting value the venue's own entry replaces.
 
@@ -21,6 +21,10 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 **Applied (QA-611).** Only rows found complete on the venue's own site at high certainty: 38 restaurants (31 NL, 7 Selection outside NL), 281 rows. Just before applying, none of the 38 had hours or an active venue manager; the SQL also skips any restaurant that has hours, so a venue's own entry always wins. `updated_by` is NULL on every row. Read back: 281 of 281 rows match the staged hours exactly.
 
 **Held back.** 26 restaurants with complete hours resting on MICHELIN, inferred closed days or a possible last-seating time (`review_rows.md`), and every `unclear` row (103 NL, 29 Selection).
+
+**Google cross-check and 11 more (QA-611, same day).** The 26 held-back restaurants were opened in Google Maps by their stored Place ID (never by name): 12 agree, 10 have the same days with different times, 2 differ on a day (De Heeren van Harinxma Sunday; Novaela Wednesday, where the owner's own Google post says it opens from Wednesday), 2 have no usable Google hours (De Nederlanden's ID is the hotel listing; Spetters' ID opens "Breskens aan Zee", QA-623). At the product owner's request ("Yes, apply the 11"), the 11 that agree were applied from `prepared_opening_hours_google_agreed.sql`, Noor left out as it is closing: Bolenius Rembrandtpark, Brass Boer Thuis, Brut172, Cheval Blanc, Choux, Parkheuvel, Affect, Showw, Kai, Bar Berta, KID. Precheck: none had hours or an active manager. Read back: 49 restaurants, 363 rows, all matching the staged hours. Evidence: `google_check_review_rows.csv`.
+
+**Still held back.** 15 of those 26 (the 10 with differing times, the 2 differing on a day, the 2 without Google hours, and Noor).
 
 **The White Room (QA-612).** `rest_0108` set `permanently_closed`. Its own site, read 2026-12-02: "Het restaurant is inmiddels officieel gesloten, nu wij ons voorbereiden op een spannend nieuw hoofdstuk." No date given, so `status_since` stays NULL. The star is left until MICHELIN's next Dutch selection records the loss, as for Spectrum.
 
