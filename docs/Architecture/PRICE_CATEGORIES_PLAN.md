@@ -173,10 +173,12 @@ and the plan stops there.
 2. **Thresholds:** €75 / €125 / €200 for restaurants; the hotel scale
    stays provisional until the pilot.
 3. **Show the figure** beside the band: "Menus from €105 · €€".
-4. **"Per person not stated":** kept out of the band until the venue (or
-   a recheck of its own site) confirms it. A price is only per person
-   when the venue says so; never guess. The row is still stored, with
-   `per_person` null.
+4. **"Per person not stated":** first taken as "kept out until the venue
+   confirms it"; **revised the same day** ("Count as per person"), after
+   the recheck found per-person wording on 1 Dutch page in 71: a menu
+   price counts as per person unless the venue says otherwise. The row
+   still stores `per_person` null where the venue is silent; the reading
+   lives in the view. 83 Dutch restaurants get a band, not 20.
 5. **Hotels:** the 20-hotel pilot first; no hotel band before it.
 6. **Cards:** no band on cards for now.
 

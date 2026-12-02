@@ -15,10 +15,17 @@
 -- and no band.
 --
 -- restaurant_price_bands: the band is derived, never stored. Basis: the
--- lowest confirmed dinner menu that the venue states is per person and
--- that does not include drinks, checked in the last 12 months; a lunch
--- menu only when there is no such dinner menu. A stale or uncertain price
--- gives no band.
+-- lowest confirmed dinner menu that is per person and does not include
+-- drinks, checked in the last 12 months; a lunch menu only when there is
+-- no such dinner menu. A stale or uncertain price gives no band.
+--
+-- Per person: decided by the product owner on 2026-12-02 ("Count as per
+-- person"), a menu price counts as per person unless the venue says
+-- otherwise. A recheck of the Dutch sites found the wording on one page
+-- in 71: restaurants don't write "p.p." beside a tasting menu. The row
+-- still keeps per_person null where the venue is silent, so the stored
+-- data says only what the venue said; the reading lives here, in the
+-- view, where it can change without touching a row.
 --
 -- Restaurants only: hotels wait for the pilot in the plan.
 --
@@ -91,7 +98,7 @@ with basis as (
          p.restaurant_id, p.amount, p.currency, p.kind, p.checked_on
     from public.restaurant_prices p
    where p.certainty = 'confirmed'
-     and p.per_person is true
+     and p.per_person is not false
      and p.includes_drinks is not true
      and p.kind in ('dinner_menu', 'lunch_menu')
      and p.checked_on >= current_date - 365
