@@ -329,27 +329,30 @@ void main() {
       expect(tester.takeException(), isNull);
     });
 
-    testWidgets('chevrons: hidden on their own end, shown on both sides in the '
-        'middle, and never wrap around', (tester) async {
-      await tester.pumpWidget(
-        _wrap(PrivateChefHero(displayName: 'Lucas', photos: _photos(3))),
-      );
+    testWidgets(
+      'chevrons: hidden on their own end, shown on both sides in the '
+      'middle, and never wrap around',
+      (tester) async {
+        await tester.pumpWidget(
+          _wrap(PrivateChefHero(displayName: 'Lucas', photos: _photos(3))),
+        );
 
-      // Photo 1 of 3: right only.
-      expect(find.byIcon(Icons.chevron_left_rounded), findsNothing);
-      expect(find.byIcon(Icons.chevron_right_rounded), findsOneWidget);
+        // Photo 1 of 3: right only.
+        expect(find.byIcon(Icons.chevron_left_rounded), findsNothing);
+        expect(find.byIcon(Icons.chevron_right_rounded), findsOneWidget);
 
-      tester.widget<PageView>(find.byType(PageView)).onPageChanged!(1);
-      await tester.pumpAndSettle();
-      expect(find.byIcon(Icons.chevron_left_rounded), findsOneWidget);
-      expect(find.byIcon(Icons.chevron_right_rounded), findsOneWidget);
+        tester.widget<PageView>(find.byType(PageView)).onPageChanged!(1);
+        await tester.pumpAndSettle();
+        expect(find.byIcon(Icons.chevron_left_rounded), findsOneWidget);
+        expect(find.byIcon(Icons.chevron_right_rounded), findsOneWidget);
 
-      // Photo 3 of 3 (the last): left only, right simply gone.
-      tester.widget<PageView>(find.byType(PageView)).onPageChanged!(2);
-      await tester.pumpAndSettle();
-      expect(find.byIcon(Icons.chevron_left_rounded), findsOneWidget);
-      expect(find.byIcon(Icons.chevron_right_rounded), findsNothing);
-    });
+        // Photo 3 of 3 (the last): left only, right simply gone.
+        tester.widget<PageView>(find.byType(PageView)).onPageChanged!(2);
+        await tester.pumpAndSettle();
+        expect(find.byIcon(Icons.chevron_left_rounded), findsOneWidget);
+        expect(find.byIcon(Icons.chevron_right_rounded), findsNothing);
+      },
+    );
 
     testWidgets('tapping the right chevron advances the PageController; '
         'tapping the left one goes back', (tester) async {

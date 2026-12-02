@@ -151,23 +151,26 @@ void main() {
       },
     );
 
-    testWidgets('no cover photo -> large line drawing, not a small circular '
-        'avatar', (tester) async {
-      await tester.pumpWidget(
-        _wrap(
-          PrivateChefDiscoveryCard(
-            chef: _chef,
-            coverImageUrl: null,
-            location: null,
-            onTap: () {},
+    testWidgets(
+      'no cover photo -> large line drawing, not a small circular '
+      'avatar',
+      (tester) async {
+        await tester.pumpWidget(
+          _wrap(
+            PrivateChefDiscoveryCard(
+              chef: _chef,
+              coverImageUrl: null,
+              location: null,
+              onTap: () {},
+            ),
           ),
-        ),
-      );
-      expect(find.byType(CsHeaderDrawing), findsOneWidget);
-      expect(find.byType(ClipOval), findsNothing);
-      final size = tester.getSize(find.byType(CsHeaderDrawing));
-      expect(size.width, greaterThan(120));
-    });
+        );
+        expect(find.byType(CsHeaderDrawing), findsOneWidget);
+        expect(find.byType(ClipOval), findsNothing);
+        final size = tester.getSize(find.byType(CsHeaderDrawing));
+        expect(size.width, greaterThan(120));
+      },
+    );
 
     testWidgets('empty-string cover photo url also falls back to the '
         'placeholder', (tester) async {
