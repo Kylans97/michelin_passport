@@ -1,6 +1,6 @@
 # New openings: restaurants that opened in the last year
 
-Status: **plan, not built.** Written 2026-12-02 at the product owner's
+Status: **decided, not built.** Written 2026-12-02 at the product owner's
 request: "een stap voor Michelin en andere lijsten zijn, een soort newest
 finds waar alleen maar restaurants in staan die in het afgelopen jaar
 geopend zijn. Hier zouden we ook op de website mooie lijsten kunnen maken
@@ -20,14 +20,16 @@ its source, like an address. Being **on the list** is derived from that
 date and today, so a restaurant leaves the list by itself when it turns
 one. Nobody maintains the list by hand.
 
-## A name clash to settle first
+## Name
 
-Explore already has **"Fresh finds"**: restaurants, hotels and events we
-added because a member reported them missing (`missing_listing_report_id`).
-That is "new to Mantelier", not "newly opened". Calling the new list
-"Newest finds" would put two near-identical names on different things.
-Proposed: **"New openings"** as the plain label, "Just opened" as an
-editorial heading on the site. Decision 1.
+**"Fresh find"**, decided by the product owner on 2026-12-02 ("je zou in
+de app iets van een fresh find keurmerk ofzo kunnen zetten op de pagina
+van de venue"). The existing code has a selector called "Fresh Finds"
+(`selectFreshFinds`: venues added because a member reported them
+missing), but members never see that name: its row reads "New at
+Mantelier". So "Fresh find" is free as the visible name. In code the new
+concept is called **new openings** (`restaurants_new_openings`,
+`opened_on`), so the two never get mixed up there.
 
 ## Data
 
@@ -102,7 +104,13 @@ a chosen set of restaurants from the list. Those are our own editorial
 words, like the Selection, so they are ours to publish; they never borrow
 a guide's language or imply an award.
 
-**App (to decide later, decision 5):** options, in rising order of weight:
+**App: a Fresh find mark on the venue page** (product owner,
+2026-12-02). While a restaurant is on the list, its page carries a quiet
+mark near the name and awards: "Fresh find · Opened March 2026". Not
+gold (gold stays for stars and Keys) and not a badge graphic: a line in
+the page's own type, terracotta at most, like the Selection's own mark.
+It disappears by itself when the restaurant turns one. Other places it
+could appear later, in rising order of weight:
 - a card in Guides beside the Mantelier Selection ("New openings");
 - a row in Explore's feed, merged into "New at Mantelier" or beside it;
 - "Opened March 2026" as a quiet line on the restaurant's page while it is
@@ -123,10 +131,13 @@ decision while the data is collected.
 5. A recurring sourcing pass for new candidates (monthly, Benelux first).
 6. App, once its shape is decided.
 
-## Open decisions for the product owner
+## Decisions
 
-1. **Name:** "New openings" (recommended), or another, so it isn't
-   confused with the existing "Fresh finds".
+Product owner, 2026-12-02 ("Ja", with the Fresh find mark): the name is
+Fresh find, the app shows it as a mark on the venue page, and the
+recommendations below were taken.
+
+1. **Name:** Fresh find (see Name).
 2. **Window:** the last 12 months, rolling (recommended), or a calendar
    year ("Opened in 2026")?
 3. **Moves and renames:** does a restaurant that moved to a new address,
@@ -135,4 +146,5 @@ decision while the data is collected.
    not.
 4. **Scope to start:** Benelux first (recommended), then the cities
    members travel to most?
-5. **App:** later, as you said; the data does not depend on it.
+5. **App:** the Fresh find mark on the venue page first; any list or
+   row in Explore later.
