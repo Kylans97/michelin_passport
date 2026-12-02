@@ -6,6 +6,24 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-12-02 — First Belgian prices: Album and Veranda (Antwerp); Album's hours (QA-610)
+
+| | |
+|---|---|
+| Applied | 2026-12-02, to production, at the product owner's request ("Yes, apply"). Two guarded transactions; read back: Album 6 prices, band 2 from 85.00, 7 opening-hour slots; Veranda 6 prices, band 1 from 69.00. Totals now 743 prices, 103 bands |
+| Migration | None. Data SQL only |
+| Data files | `supabase/data/enrichment/prices/be/`: `be_menu_prices_20261202.csv` (every row and its basis, including the two venues with nothing to import), `prepared_be_restaurant_prices_20261202.sql`, `prepared_album_opening_hours_20261202.sql` |
+
+**Sources.** Each venue's own site, read with the Firecrawl connector. Album's address and phone on its site match the catalogue row, as do Veranda's. Album's amounts carry no currency sign and are read as euros: the product owner extended decision 7 of `PRICE_CATEGORIES_PLAN.md` to Belgium the same day ("Yes, count as euros"). Neither venue says per person.
+
+**Left out:** InVINcible (no menu on its site; only an undated meta description names prices) and Bar Bordell (a wine bar; bottle prices only). Veranda has no hours, since its site names days but no times.
+
+**Tested before the write** on a local replay with the two restaurants as fixtures: the same bands, and a second run of either file refused.
+
+**Correction to an earlier note:** "albumantwerpen.be shows unrelated content" (Fresh find entry below) was most likely an outage: the site showed Album correctly today, while its menu page returned 503.
+
+---
+
 # 2026-12-02 — Cuisines for 20 Mantelier Selection restaurants; Omakase
 
 | | |

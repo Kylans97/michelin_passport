@@ -8,6 +8,9 @@ The format follows Keep a Changelog.
 
 ## Unreleased
 
+### Added
+- First Belgian restaurant prices (2026-12-02, applied, data only): Album and Veranda in Antwerp, 12 prices, read with the Firecrawl connector from each venue's own site, plus Album's opening hours. Album lands in €€ (dinner from 85), Veranda in € (69). Bare amounts on a Belgian menu are read as euros, decision 7 of `PRICE_CATEGORIES_PLAN.md` extended by the product owner. Tested on a local replay first; details and what was left out in the Michelin_Database changelog (QA-610). Also prepared, not imported: 57 venue Instagram handles (`supabase/data/enrichment/instagram/`), each from the venue's own site and matched to production by code, Place ID, phone or site, never by name. They wait for an Instagram field on restaurants, which does not exist yet.
+
 ### Changed
 - No more reason lines under cards in Explore (product owner, 2026-12-02: four times "You loved Tacite" under New at Mantelier, a row that is there because places are new; then "ik wil niet de hele tijd dezelfde reden zien" and "For you betekent eigenlijk al dat er een link is"). The ranking still decides the order: personal picks go first in For you, and New at Mantelier is still put in the member's order. Only the line is gone. The reordered rail itself now also keeps only trip reasons (`isTripReason`), so a later return of reason lines cannot put "You loved" under a new place again. Ships with the next build; shipped builds keep showing their lines until then.
 
