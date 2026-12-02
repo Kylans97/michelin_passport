@@ -104,6 +104,14 @@ void main() {
         HeaderDrawingScene.openFire,
         HeaderDrawingScene.chandelierRoom,
         HeaderDrawingScene.tableForTwo,
+        HeaderDrawingScene.cheeseTrolley,
+        HeaderDrawingScene.gardenPergola,
+        HeaderDrawingScene.bistroWindow,
+        HeaderDrawingScene.decanterTable,
+        HeaderDrawingScene.cloche,
+        HeaderDrawingScene.kitchenGarden,
+        HeaderDrawingScene.countryInn,
+        HeaderDrawingScene.longTable,
       };
       const hotel = {
         HeaderDrawingScene.facade,
@@ -113,12 +121,20 @@ void main() {
         HeaderDrawingScene.balconyView,
         HeaderDrawingScene.mountainChalet,
         HeaderDrawingScene.reception,
+        HeaderDrawingScene.lobbyLounge,
+        HeaderDrawingScene.suiteBed,
+        HeaderDrawingScene.seasideVilla,
+        HeaderDrawingScene.chateau,
+        HeaderDrawingScene.courtyard,
+        HeaderDrawingScene.bathtub,
+        HeaderDrawingScene.lakeside,
+        HeaderDrawingScene.cityTower,
       };
       const chef = {HeaderDrawingScene.chefBoard, HeaderDrawingScene.chefTable};
       final seenRestaurant = <HeaderDrawingScene>{};
       final seenHotel = <HeaderDrawingScene>{};
       final seenChef = <HeaderDrawingScene>{};
-      for (var i = 0; i < 200; i++) {
+      for (var i = 0; i < 400; i++) {
         seenRestaurant.add(HeaderDrawing.restaurant('$i').resolve().scene);
         seenHotel.add(HeaderDrawing.hotel('$i').resolve().scene);
         seenChef.add(HeaderDrawing.privateChef('$i').resolve().scene);
@@ -176,10 +192,26 @@ void main() {
     });
 
     test('an event is drawn by its type', () {
+      final seen = <EventType, Set<HeaderDrawingScene>>{};
+      for (var i = 0; i < 300; i++) {
+        for (final type in EventType.values) {
+          (seen[type] ??= {}).add(
+            HeaderDrawing.event('$i', type).resolve().scene,
+          );
+        }
+      }
+      // Every event type has at least three drawings to alternate.
+      for (final type in EventType.values) {
+        expect(seen[type]!.length, greaterThanOrEqualTo(3), reason: '$type');
+      }
       for (var i = 0; i < 50; i++) {
         expect(
           HeaderDrawing.event('$i', EventType.gala).resolve().scene,
-          HeaderDrawingScene.gala,
+          isIn(const [
+            HeaderDrawingScene.gala,
+            HeaderDrawingScene.galaBallroom,
+            HeaderDrawingScene.champagneTower,
+          ]),
         );
         expect(
           HeaderDrawing.event('$i', EventType.dinner).resolve().scene,
@@ -188,6 +220,10 @@ void main() {
             HeaderDrawingScene.tableSetting,
             HeaderDrawingScene.kitchenPass,
             HeaderDrawingScene.archedRoom,
+            HeaderDrawingScene.candelabraDinner,
+            HeaderDrawingScene.longTable,
+            HeaderDrawingScene.decanterTable,
+            HeaderDrawingScene.cloche,
           ]),
         );
       }
@@ -206,10 +242,18 @@ void main() {
       }
     });
 
-    test('among hotels, only the façade has lit windows', () {
+    test('among hotels, only the buildings seen from outside have lit '
+        'windows', () {
+      const outside = {
+        HeaderDrawingScene.facade,
+        HeaderDrawingScene.seasideVilla,
+        HeaderDrawingScene.chateau,
+        HeaderDrawingScene.lakeside,
+        HeaderDrawingScene.cityTower,
+      };
       for (var i = 0; i < 100; i++) {
         final v = HeaderDrawing.hotel('$i').resolve();
-        if (v.scene == HeaderDrawingScene.facade) {
+        if (outside.contains(v.scene)) {
           expect(v.litWindows.length, inInclusiveRange(1, 4));
         } else {
           expect(v.litWindows, isEmpty);
