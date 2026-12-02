@@ -213,9 +213,10 @@ and the plan stops there.
 **What decision 4 does to the Dutch data.** A second read of the 71 pages
 without per-person wording (2026-12-02) found it on exactly one (Umeno).
 Dutch restaurants simply don't write "p.p." beside a tasting menu. Under
-the decision as taken, 22 restaurants get a band from today's data
-(about 29 with any per-person row, fewer once drinks-inclusive menus and
-lunch-only rows are left out). Whether a menu price may be read as per
+the decision as taken, 20 restaurants get a band from today's data
+(29 have a per-person row; drinks-inclusive menus and
+other kinds account for the rest). Read as per person wherever the venue
+doesn't say otherwise, 83 would (13 / 38 / 27 / 5 across the bands). Whether a menu price may be read as per
 person when the venue doesn't say so is the product owner's call; the
 data keeps `per_person` null either way, so the rule can change in the
 view without touching a row.
