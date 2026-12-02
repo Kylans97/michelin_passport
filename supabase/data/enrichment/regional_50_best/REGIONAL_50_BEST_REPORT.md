@@ -182,3 +182,74 @@ then read back the counts and log it in the Michelin_Database CHANGELOG
 with QA-607.
 
 Applied 2026-12-02 with the product owner's approval and read back: 28 / 28 / 29 links / 28 current, identical to the CSV.
+
+---
+
+## The missing regional 50 Best restaurants (prepared 2026-12-02, not applied)
+
+Decided by the product owner on 2026-12-02 ("Yes, new reason"): a
+restaurant ranked on a regional list may enter the catalogue, with
+`inclusion_reason = 'regional_50_best'`. 138 entries were not in the
+catalogue (46 + 3 held Asia, 18 North America, 71 Latin America 2026).
+
+| File | What it is |
+|---|---|
+| `supabase/migrations/20261102330000_add_regional_50_best_inclusion_reason.sql` | Widens `inclusion_reason_valid`; adds 6 countries (PY, VE, BO, CR, GT, PH) and 25 cities. No function. |
+| `prepared_regional_50_best_new_restaurants.sql` | 116 restaurants, their 116 rankings and links, Myojaku's ranking, 3 hotel links, the three coverage notes. One transaction with guards. |
+| `new_restaurants.csv` | Every new row: source page, address, pin and the evidence for it. |
+| `held_back.csv` | The 21 not added and why (QA-608, QA-490). |
+| `_source/own_sites_20261202.csv` | Own-site lookups for the 17 entries the publisher gives no address for. |
+
+| List | Before | Added | After | Held |
+|---|---|---|---|---|
+| Asia 2026 | 51 | 32 + Myoujyaku (= rest_0493 Myojaku) | 84 | 16 |
+| North America 2026 | 32 | 18 | **50, complete** | 0 |
+| Latin America 2026 | 28 | 66 | 94 | 5 + D.O.M. (QA-607) |
+
+**Address, phone, website:** the publisher's own page (venue page for
+1-50, discovery page for 51-100); for 9 entries with no publisher address,
+the restaurant's own site. Phones kept only where they carry the right
+country code. No cuisine, stars, Place ID or descriptive text.
+
+**Pin:** the Google Maps record whose name matches and whose website,
+phone or house number agrees with the publisher (111 rows), or, where
+Google gives no pin (Seoul) or no single place, the OpenStreetMap record
+named for the restaurant at the publisher's house number (5 rows: SAN,
+Alla Prima, Jungsik, Kwonsooksoo at building level, Crizia where OSM and
+Google agree within 30 m). OpenStreetMap on its own proved unreliable:
+9 of 87 name-only hits were schools or other venues kilometres away, so
+it is only ever a second witness. Phayawi's pin rests on the street only.
+
+**Duplicates:** checked by website against the whole catalogue (that is
+how Myoujyaku turned up as Myojaku) and by a 50 m guard in the SQL. Two
+new pins sit near existing rows on purpose: Ms. Maria & Mr. Singh upstairs
+from Gaggan (rest_0298), Selma a few doors from El Chato and Leo.
+
+**Hotels:** linked by address: Côte by Mauro Colagreco to Capella Bangkok
+(hotel_752), Mauka to Palacio Nazarenas (hotel_745), Caleta to Sofitel
+Legend Casco Viejo (hotel_788). property_name for six hotels we do not
+hold. Dōgon carries neither (sources disagree on the hotel's name).
+
+**Cities** follow the list's own names, as in November (Penang, Manila for
+Toyo Eatery in Makati, Wakayama for Villa Aida in Iwade, Montreal rows in
+the existing Montréal).
+
+**Not decided here:** these restaurants earn no Passport stamp under the
+2026-11-29 rule (a star or World's 50 Best), so a visit is kept in the
+Visited list only. `DATABASE_ARCHITECTURE.md` §3.3 still describes the old
+scope; it is the record and is not edited without being asked.
+
+Local test (2026-12-02): full replay of every migration including
+20261102330000; fixture of all 3,721 production restaurants and 2,388
+cities, the three hotels and every regional guide row, read-only.
+Run 1 committed with every guard and post-check: Asia 84, North America
+50, Latin America 94 current; 116 rows in 55 cities, all in
+`restaurants_full`, readable by anon, no city in another country; three
+hotel links; Myojaku ranked 33. Run 2 was refused ("116 codes already
+exist"). A first run had stopped on the city guard (Montreal vs the
+existing Montréal), fixed before the passing run.
+
+To apply (after approval): `supabase db push --linked` (applies
+20261102330000 only), check `supabase migration list --linked`, then
+`supabase db query --linked --file supabase/data/enrichment/regional_50_best/prepared_regional_50_best_new_restaurants.sql`,
+read back the counts, and log it with QA-608.

@@ -1,0 +1,22 @@
+guide_code,edition_year,rank,official_name,official_city,reason
+asia_50_best,2026,6,Meet the Bund,Shanghai,"QA-490, held back in November"
+asia_50_best,2026,8,Gaggan at Louis Vuitton,Bangkok,"Google finds no place of that name; its results are Gaggan (rest_0298) and the Louis Vuitton store, so the pin is not settled"
+asia_50_best,2026,29,102 House,Shanghai,"Google resolves the address to the building (The House of Roosevelt), not the restaurant; mainland China, no second source"
+asia_50_best,2026,43,Bium,Seoul,Google gives no pin in South Korea and OpenStreetMap has no record at the address
+asia_50_best,2026,48,La Bourriche 133,Shanghai,"Google gives the address, not a restaurant record; mainland China, no second source"
+asia_50_best,2026,49,7th Door,Seoul,Google gives no pin in South Korea and OpenStreetMap has no record at the address
+asia_50_best,2026,55,Solbam,Seoul,Google gives no pin in South Korea and OpenStreetMap has no record at the address
+asia_50_best,2026,56,Born and Bred,Seoul,Google gives no pin in South Korea and OpenStreetMap has no record at the address
+asia_50_best,2026,67,Samrub Samrub Thai,Bangkok,Publisher gives 100 Maha Set Road; Google has it at 39/11 Yommarat Alley. Possibly moved
+asia_50_best,2026,69,Co-,Chengdu,"QA-490, held back in November"
+asia_50_best,2026,70,Vea,Hong Kong,"QA-490, held back in November"
+asia_50_best,2026,72,Sushi Saito,Tokyo,"Own source unclear: No official website or Instagram found; 50 Best Discovery page has no website link. Tabelog staff-provided info and 50 Best give 1F Ark Hills South Tower, 1-4-5 Roppongi, Minato-ku (+81 3-3589-4412) but those are not the venue's own source, so left blank."
+asia_50_best,2026,74,Soigné,Seoul,Google gives no pin in South Korea; OpenStreetMap has only the street
+asia_50_best,2026,89,Gēn,Penang,"Own source unclear: Website confirmed (Michelin also links genpenang.com). But own site's address (88 Lebuh Armenian) conflicts with MICHELIN Guide: Unit 6, 8 Gat Lebuh Gereja, George Town 10300. Possible move with stale site; verify before use."
+asia_50_best,2026,92,Respiración,Kanazawa,"Own source unclear: No official website found (50 Best Discovery lists none; only Tabelog/Gurunavi/OMAKASE listings). Third parties give 67 Bakuromachi (石川県金沢市博労町67), tel 076-225-8681; not venue's own source, left blank."
+asia_50_best,2026,99,Fiotto,Busan,"Own source unclear: No website found; Instagram not identified/readable. MICHELIN pages disagree: 2F, 219 Dalmaji-gil 117beonga-gil vs 4F, Jwadongsunhwan-ro 432, Haeundae-gu (one mentions a newly renovated space). Likely a move; current address unverified."
+latin_america_50_best,2026,42,Diacá,Guatemala City,"Google has a Diacá record but nothing on it agrees with the publisher (no website, phone or number)"
+latin_america_50_best,2026,82,La Casa Bistró,Caracas,"Own source unclear: Site confirmed (50 Best links it; Instagram @lacasabistro). Own site contradicts itself: contact text '3ra avenida de los Palos Grandes entre 3ra y 4ta transversal', Wix business location '4ta Avenida ...'. Left blank. No phone on site."
+latin_america_50_best,2026,83,Clon,Lima,"Own source unclear: Site confirmed (50 Best links it; Instagram @clon.rest, bookings via mesa247). Site shows only a map pin (-12.1429, -77.0220, Barranco), no address text; Instagram not readable. Third parties: Av. Almirante Miguel Grau 203A, Barranco, Lima 15065."
+latin_america_50_best,2026,96,La Docena (Polanco),Mexico City,"Own source unclear: 50 Best Discovery links ladocena.com.mx for the Polanco branch, but the site fails (TLS unrecognized-name error / no HTTP response) so nothing could be read. Third parties: Av. Homero 135, Polanco V Secc., Miguel Hidalgo, CDMX 11560, tel 55 5255 2066. Do not confuse with Roma or Guadalajara branches."
+latin_america_50_best,2026,100,Óga,Asunción,"Own source unclear: No website found; no 50 Best Discovery page located. Instagram @oga.paraguay (per La Nación PY) but not readable. Aggregators give only 'Boquerón, Asunción' without number."
