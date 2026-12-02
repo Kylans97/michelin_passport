@@ -1,6 +1,6 @@
 # New openings: restaurants that opened in the last year
 
-Status: **decided, not built.** Written 2026-12-02 at the product owner's
+Status: **built 2026-12-02, not applied** (migration `20261102350000_add_restaurant_opened_on.sql`, data `supabase/data/enrichment/new_openings/`, the mark on the restaurant page). Written 2026-12-02 at the product owner's
 request: "een stap voor Michelin en andere lijsten zijn, een soort newest
 finds waar alleen maar restaurants in staan die in het afgelopen jaar
 geopend zijn. Hier zouden we ook op de website mooie lijsten kunnen maken
@@ -43,8 +43,9 @@ like the address):
 | `opened_on_source_url` | Where the date comes from |
 | `opened_on_verified_on` | When we checked it |
 
-Not world-readable beyond the date and its precision (the source URL is
-ours, as with prices). Never a guess: a blank date is correct, and a
+The source URL is readable with the rest of the restaurant row (the
+catalogue is world-readable at table level); it is a public page, so that
+is harmless. Never a guess: a blank date is correct, and a
 restaurant without one is simply not on the list.
 
 **Which date counts.** The first service for guests (a soft opening

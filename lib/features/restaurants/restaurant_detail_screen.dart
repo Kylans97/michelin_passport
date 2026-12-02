@@ -41,6 +41,7 @@ import '../../data/repositories/restaurant_repository.dart';
 import '../../data/repositories/venue_about_repository.dart';
 import '../../data/repositories/opening_hours_repository.dart';
 import '../../data/repositories/restaurant_price_repository.dart';
+import '../../data/repositories/fresh_find_repository.dart';
 import '../../models/opening_hours.dart';
 import '../../models/restaurant_price.dart';
 import '../../data/repositories/venue_instagram_repository.dart';
@@ -202,6 +203,7 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
   );
   late final _hoursRepo = OpeningHoursRepository(Supabase.instance.client);
   late final _priceRepo = RestaurantPriceRepository(Supabase.instance.client);
+  late final _freshFindRepo = FreshFindRepository(Supabase.instance.client);
   // Events V2 Step 6 — never wired into a constructor param (matching
   // EventDetailScreen's own established seam). SupabaseAnalyticsService
   // persists only its own narrow set (page opens, website/Call/Directions
@@ -275,6 +277,9 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
   // restaurant publishes (PRICE_CATEGORIES_PLAN.md); null shows nothing.
   RestaurantPriceBand? _price;
 
+  // Fresh find: opened in the last twelve months (NEW_OPENINGS_PLAN.md).
+  FreshFind? _freshFind;
+
   // The venue's full published-photo set, in display_order — one venue,
   // one query, independent of restaurant_hero.dart's coverImageUrl
   // fallback (see RestaurantHero.photos' own doc comment for why this
@@ -329,6 +334,7 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
     _loadInstagram();
     _loadOpeningHours();
     _loadPrice();
+    _loadFreshFind();
     if (widget.photosOverride != null) {
       _photos = widget.photosOverride!;
     } else {
@@ -371,6 +377,16 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
       setState(() => _price = price);
     } catch (_) {
       // No price line on a failed lookup.
+    }
+  }
+
+  Future<void> _loadFreshFind() async {
+    try {
+      final find = await _freshFindRepo.load(widget.restaurant.id);
+      if (!mounted) return;
+      setState(() => _freshFind = find);
+    } catch (_) {
+      // No mark on a failed lookup.
     }
   }
 
@@ -995,6 +1011,24 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                       cuisine,
                       style: CsTypography.metadata.copyWith(
                         color: AppColors.taupe,
+                      ),
+                    ),
+                  ],
+                  // Fresh find: one terracotta line in the same quiet type,
+                  // while the restaurant is under a year old. Not an award,
+                  // so never gold and never in the hero.
+                  if (_freshFind case final find?) ...[
+                    const SizedBox(height: CsSpacing.xs),
+                    Semantics(
+                      label: 'Fresh find. ${find.openedLabel}.',
+                      child: ExcludeSemantics(
+                        child: Text(
+                          'Fresh find · ${find.openedLabel}',
+                          style: CsTypography.metadata.copyWith(
+                            color: AppColors.terracotta,
+                            fontWeight: FontWeight.w600,
+                          ),
+                        ),
                       ),
                     ),
                   ],
