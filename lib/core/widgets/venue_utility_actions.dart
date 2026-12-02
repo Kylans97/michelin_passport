@@ -103,7 +103,11 @@ class VenueUtilityActions extends StatelessWidget {
 
 /// One of the member's own actions on a venue or event.
 class VenueSecondaryAction {
-  final IconData icon;
+  final IconData? icon;
+
+  /// Drawn instead of [icon], for a mark Material has no icon for (the
+  /// Instagram glyph on an event page).
+  final Widget? leading;
 
   final String label;
   final VoidCallback onTap;
@@ -113,11 +117,12 @@ class VenueSecondaryAction {
   final String? semanticsLabel;
 
   const VenueSecondaryAction({
-    required this.icon,
+    this.icon,
+    this.leading,
     required this.label,
     required this.onTap,
     this.semanticsLabel,
-  });
+  }) : assert(icon != null || leading != null);
 }
 
 /// The member's own actions as one quiet line: equal halves, icon and
@@ -189,7 +194,8 @@ class _QuietAction extends StatelessWidget {
         child: Row(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            Icon(action.icon, size: 17, color: AppColors.forestGreen),
+            action.leading ??
+                Icon(action.icon, size: 17, color: AppColors.forestGreen),
             const SizedBox(width: CsSpacing.sm),
             Flexible(
               child: Text(

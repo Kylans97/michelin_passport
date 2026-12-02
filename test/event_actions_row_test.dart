@@ -412,6 +412,44 @@ void main() {
       expect(tester.takeException(), isNull);
     });
   });
+
+  testWidgets('an event with its own Instagram shows it as a quiet action '
+      'with the Instagram glyph, beside Share (20261102380000)', (
+    tester,
+  ) async {
+    var tapped = false;
+    await tester.pumpWidget(
+      _wrap(
+        EventActionsRow(
+          ticketUrl: 'https://tickets.example/gala',
+          officialUrl: null,
+          ticketLabel: 'Tickets',
+          eventName: 'Gala',
+          onTapUrl: (_) {},
+          extraActions: [
+            VenueSecondaryAction(
+              leading: const InstagramGlyph(
+                color: AppColors.forestGreen,
+                size: 17,
+              ),
+              label: 'Instagram',
+              onTap: () => tapped = true,
+            ),
+            VenueSecondaryAction(
+              icon: Icons.ios_share_rounded,
+              label: 'Share to a group',
+              onTap: () {},
+            ),
+          ],
+        ),
+      ),
+    );
+    expect(find.text('Instagram'), findsOneWidget);
+    expect(find.byType(InstagramGlyph), findsOneWidget);
+    expect(find.text('Share to a group'), findsOneWidget);
+    await tester.tap(find.text('Instagram'));
+    expect(tapped, isTrue);
+  });
 }
 
 void _noop(String _) {}

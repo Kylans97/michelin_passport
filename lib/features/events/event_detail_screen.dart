@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import '../../core/widgets/venue_utility_actions.dart';
+import '../../data/repositories/venue_instagram_repository.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 import '../../core/analytics/analytics_event.dart';
@@ -241,6 +242,24 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
     );
     _load();
     _loadWine();
+    _loadInstagram();
+  }
+
+  /// The event's own Instagram account, when we know it
+  /// (venue_instagram_starting_values, 20261102380000); null otherwise.
+  String? _instagramHandle;
+
+  Future<void> _loadInstagram() async {
+    try {
+      final handle = await VenueInstagramRepository(
+        Supabase.instance.client,
+      ).loadCurrent(venueType: 'event', venueId: widget.eventId);
+      if (mounted && handle != null) {
+        setState(() => _instagramHandle = handle);
+      }
+    } catch (_) {
+      // No Instagram action on a failed lookup.
+    }
   }
 
   Future<void> _loadWine() async {
@@ -1100,6 +1119,18 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
                     // Groups (20261102130000): share the event with a
                     // group of friends, on purpose.
                     extraActions: [
+                      if (_instagramHandle != null)
+                        VenueSecondaryAction(
+                          leading: const InstagramGlyph(
+                            color: AppColors.forestGreen,
+                            size: 17,
+                          ),
+                          label: 'Instagram',
+                          semanticsLabel: 'Instagram of ${event.name}',
+                          onTap: () => _openUrl(
+                            instagramProfileUri(_instagramHandle!).toString(),
+                          ),
+                        ),
                       VenueSecondaryAction(
                         icon: Icons.ios_share_rounded,
                         label: 'Share to a group',
