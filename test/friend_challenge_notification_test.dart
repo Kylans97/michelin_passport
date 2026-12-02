@@ -42,4 +42,22 @@ void main() {
       'Cleo and 3 others',
     );
   });
+
+  test('a group completion parses with its group and challenge', () {
+    final n = AppNotification.tryFromRow({
+      'id': 'n2',
+      'type': 'group_challenge_completed',
+      'subject_type': 'group_challenge_completion',
+      'subject_id': 'gc1',
+      'is_read': false,
+      'created_at': '2026-12-02T10:00:00Z',
+      'group_id': 'g1',
+      'group_name': 'Tafelronde',
+      'challenge_id': 'c1',
+      'challenge_title': 'Ten stars together',
+    })!;
+    expect(n.type, AppNotificationType.groupChallengeCompleted);
+    expect(n.groupName, 'Tafelronde');
+    expect(n.challengeTitle, 'Ten stars together');
+  });
 }

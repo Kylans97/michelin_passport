@@ -1,6 +1,7 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../models/friendship.dart';
 import '../../models/group.dart';
+import 'challenge_repository.dart';
 import 'friendship_repository.dart';
 import 'photo_repository.dart';
 
@@ -17,6 +18,36 @@ class ShareablePhoto {
   });
 }
 
+/// A challenge the group reaches together (20261102320000): only visits
+/// shared in the group count, by their own date.
+class GroupChallengeProgress {
+  final Challenge challenge;
+  final int progress;
+
+  /// Null when there is nothing to reach (an 'all of' with no venue).
+  final int? target;
+  final DateTime? completedOn;
+
+  const GroupChallengeProgress({
+    required this.challenge,
+    required this.progress,
+    this.target,
+    this.completedOn,
+  });
+
+  bool get completed => completedOn != null;
+
+  factory GroupChallengeProgress.fromRow(Map<String, dynamic> r) =>
+      GroupChallengeProgress(
+        challenge: Challenge.fromRow(r),
+        progress: (r['progress'] as num?)?.toInt() ?? 0,
+        target: (r['target'] as num?)?.toInt(),
+        completedOn: r['completed_on'] == null
+            ? null
+            : DateTime.parse(r['completed_on'] as String),
+      );
+}
+
 /// Groups (supabase/migrations/20261102130000_add_groups.sql). Every
 /// write is a SECURITY DEFINER RPC whose `raise exception` messages are
 /// sentences meant for the screen; reads go through RPCs too, which
@@ -29,6 +60,23 @@ class GroupRepository {
   final SupabaseClient _client;
 
   // ── Groups ───────────────────────────────────────────────────────────
+
+  /// The group's challenges with its progress. Empty on a server without
+  /// group challenges, never an error the screen has to show.
+  Future<List<GroupChallengeProgress>> challenges(String groupId) async {
+    try {
+      final rows = await _client.rpc(
+        'get_group_challenges',
+        params: {'p_group_id': groupId},
+      );
+      return [
+        for (final row in (rows as List).cast<Map<String, dynamic>>())
+          GroupChallengeProgress.fromRow(row),
+      ];
+    } catch (_) {
+      return const [];
+    }
+  }
 
   Future<List<GroupSummary>> myGroups() async {
     final rows = await _client.rpc('get_my_groups');

@@ -10,7 +10,9 @@ import '../../core/widgets/editorial_back_button.dart';
 import '../../core/widgets/floating_nav_bar.dart';
 import '../../data/repositories/chapeau_repository.dart';
 import '../../data/repositories/group_repository.dart';
+import '../../models/booking_window.dart' show monthNames;
 import '../../models/group.dart';
+import '../community/challenges_screen.dart' show ProgressRing;
 import '../friends/friend_profile_screen.dart';
 import '../lists/widgets/member_list_tile.dart';
 import 'edit_group_sheet.dart';
@@ -20,7 +22,7 @@ import 'groups_screen.dart' show GroupMonogram;
 import 'invite_friends_sheet.dart';
 import 'widgets/group_post_card.dart';
 
-enum GroupTab { shared, lists, members }
+enum GroupTab { shared, lists, challenges, members }
 
 /// One group: what its members shared (newest first), its lists, and its
 /// people. Someone invited and not yet in sees the invitation instead,
@@ -66,6 +68,7 @@ class _GroupScreenState extends State<GroupScreen> {
   Map<String, String> _photoUrls = const {};
 
   List<GroupListSummary> _lists = const [];
+  List<GroupChallengeProgress> _challenges = const [];
 
   GroupTab _tab = GroupTab.shared;
 
@@ -93,13 +96,18 @@ class _GroupScreenState extends State<GroupScreen> {
       }
       List<GroupPost> posts = const [];
       List<GroupListSummary> lists = const [];
+      List<GroupChallengeProgress> challenges = const [];
       if (!group.isInvite) {
         final results = await Future.wait([
           _repo.feed(group.id),
           _repo.lists(group.id).catchError((Object _) => <GroupListSummary>[]),
+          _repo
+              .challenges(group.id)
+              .catchError((Object _) => <GroupChallengeProgress>[]),
         ]);
         posts = results[0] as List<GroupPost>;
         lists = results[1] as List<GroupListSummary>;
+        challenges = results[2] as List<GroupChallengeProgress>;
       }
       if (!mounted) return;
       setState(() {
@@ -107,6 +115,7 @@ class _GroupScreenState extends State<GroupScreen> {
         _posts = posts;
         _hasMorePosts = posts.length == GroupRepository.feedPageSize;
         _lists = lists;
+        _challenges = challenges;
         _loading = false;
         _loadError = false;
       });
@@ -417,6 +426,7 @@ class _GroupScreenState extends State<GroupScreen> {
           ...switch (_tab) {
             GroupTab.shared => _sharedTab(),
             GroupTab.lists => _listsTab(),
+            GroupTab.challenges => _challengesTab(),
             GroupTab.members => _membersTab(group),
           },
         ],
@@ -531,6 +541,7 @@ class _GroupScreenState extends State<GroupScreen> {
                 label: switch (t) {
                   GroupTab.shared => 'Shared',
                   GroupTab.lists => 'Lists',
+                  GroupTab.challenges => 'Challenges',
                   GroupTab.members => 'Members',
                 },
                 selected: _tab == t,
@@ -620,6 +631,81 @@ class _GroupScreenState extends State<GroupScreen> {
       ),
     ),
   ];
+
+  // Challenges the group reaches together (20261102320000). Only visits
+  // shared here count, so the line above the list says how to take part.
+  List<Widget> _challengesTab() {
+    final items = [
+      for (final c in _challenges)
+        if (c.target != null) c,
+    ];
+    return [
+      Padding(
+        padding: _pad,
+        child: Text(
+          'Reached together. Every visit shared here counts, by its date.',
+          style: CsTypography.body.copyWith(color: AppColors.secondaryOnDark),
+        ),
+      ),
+      const SizedBox(height: CsSpacing.md),
+      if (items.isEmpty)
+        Padding(
+          padding: _pad,
+          child: Text(
+            'Group challenges will appear here.',
+            style: CsTypography.body.copyWith(color: AppColors.textOnDark),
+          ),
+        )
+      else
+        for (final c in items)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(
+              CsSpacing.pageHorizontal,
+              CsSpacing.sm,
+              CsSpacing.pageHorizontal,
+              CsSpacing.sm,
+            ),
+            child: Row(
+              children: [
+                ProgressRing(progress: c.progress, target: c.target!, size: 52),
+                const SizedBox(width: CsSpacing.md),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        c.challenge.title,
+                        style: CsTypography.bodyMedium.copyWith(
+                          color: AppColors.ivory,
+                        ),
+                      ),
+                      const SizedBox(height: 2),
+                      Text(
+                        c.challenge.description,
+                        style: CsTypography.metadata.copyWith(
+                          color: AppColors.secondaryOnDark,
+                        ),
+                      ),
+                      const SizedBox(height: 2),
+                      Text(
+                        c.completedOn == null
+                            ? c.challenge.periodLabel
+                            : 'Done together on ${c.completedOn!.day} '
+                                  '${monthNames[c.completedOn!.month - 1]}',
+                        style: CsTypography.metadata.copyWith(
+                          color: c.completed
+                              ? AppColors.terracottaOnDark
+                              : AppColors.secondaryOnDark,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
+    ];
+  }
 
   List<Widget> _membersTab(GroupDetail group) => [
     for (final m in group.members)

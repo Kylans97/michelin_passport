@@ -23,6 +23,12 @@ import 'package:michelin_passport/models/group.dart';
 // ── Fakes ────────────────────────────────────────────────────────────────
 
 class _FakeGroups implements GroupRepository {
+  @override
+  Future<List<GroupChallengeProgress>> challenges(String groupId) async =>
+      groupChallenges;
+
+  List<GroupChallengeProgress> groupChallenges = const [];
+
   _FakeGroups({
     this.groups = const [],
     this.detail,
@@ -464,6 +470,67 @@ void main() {
       // The creator may remove the others, never themselves.
       expect(find.byTooltip('Remove'), findsOneWidget);
       expect(find.byTooltip('Withdraw invitation'), findsOneWidget);
+    });
+
+    testWidgets('Challenges shows what the group reaches together', (
+      tester,
+    ) async {
+      final repo = _FakeGroups(detail: _detail())
+        ..groupChallenges = [
+          GroupChallengeProgress.fromRow({
+            'id': 'c1',
+            'slug': 'group-ten-stars-a-month',
+            'title': 'Ten stars together',
+            'description': 'Ten starred restaurants between you.',
+            'cadence': 'month',
+            'period_start': '2026-12-01',
+            'period_end': '2026-12-31',
+            'progress': 9,
+            'target': 10,
+            'completed_on': null,
+          }),
+          GroupChallengeProgress.fromRow({
+            'id': 'c2',
+            'slug': 'group-ten-countries-a-year',
+            'title': 'Ten countries together',
+            'description': 'Ten countries between you.',
+            'cadence': 'year',
+            'period_start': '2026-01-01',
+            'period_end': '2026-12-31',
+            'progress': 10,
+            'target': 10,
+            'completed_on': '2026-11-20',
+          }),
+          // Nothing to reach (no target): never shown.
+          GroupChallengeProgress.fromRow({
+            'id': 'c3',
+            'slug': 'group-every-three-star-benelux',
+            'title': 'Every three-star, together',
+            'description': '',
+            'cadence': 'open',
+            'period_start': '2026-01-01',
+            'period_end': null,
+            'progress': 0,
+            'target': null,
+            'completed_on': null,
+          }),
+        ];
+      await tester.pumpWidget(
+        _app(GroupScreen(groupId: 'g1', repository: repo)),
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Challenges'));
+      await tester.pumpAndSettle();
+
+      expect(
+        find.textContaining('Every visit shared here counts'),
+        findsOneWidget,
+      );
+      expect(find.text('Ten stars together'), findsOneWidget);
+      expect(find.text('9/10'), findsOneWidget);
+      expect(find.text('Until 31 December'), findsOneWidget);
+      expect(find.text('Done together on 20 November'), findsOneWidget);
+      expect(find.text('Every three-star, together'), findsNothing);
     });
 
     testWidgets('nothing shared yet says how to share', (tester) async {

@@ -802,6 +802,25 @@ class _NotificationRow extends StatelessWidget {
             MaterialPageRoute(builder: (_) => const ChallengesScreen()),
           ),
         );
+      // A group reached a challenge together (20261102320000): opens the
+      // group.
+      case AppNotificationType.groupChallengeCompleted:
+        final groupId = n.groupId;
+        return _NotificationTile(
+          unread: _unread,
+          leading: const _IconCircle(Icons.emoji_events_outlined),
+          title: n.groupName ?? 'Your group',
+          description:
+              'Together you completed ${n.challengeTitle ?? 'a challenge'}',
+          onTap: groupId == null
+              ? null
+              : () => Navigator.push(
+                  context,
+                  MaterialPageRoute<void>(
+                    builder: (_) => GroupScreen(groupId: groupId),
+                  ),
+                ),
+        );
     }
   }
 

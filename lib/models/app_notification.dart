@@ -92,7 +92,12 @@ enum AppNotificationType {
   // A friend completed a challenge (20261102310000): in the app only, one
   // per challenge and period, moved to the newest friend who completed it.
   // Only get_notifications_v13.
-  friendChallengeCompleted;
+  friendChallengeCompleted,
+
+  // A group reached a challenge together (20261102320000): to every member
+  // who has not muted the group, in the app only. groupId/groupName and
+  // challengeTitle say which. Only get_notifications_v13.
+  groupChallengeCompleted;
 
   static AppNotificationType fromWire(String value) => switch (value) {
     'friend_request_received' => AppNotificationType.friendRequestReceived,
@@ -130,6 +135,7 @@ enum AppNotificationType {
     'trip_tip_received' => AppNotificationType.tripTipReceived,
     'friend_challenge_completed' =>
       AppNotificationType.friendChallengeCompleted,
+    'group_challenge_completed' => AppNotificationType.groupChallengeCompleted,
     _ => throw ArgumentError('Unknown notification type: $value'),
   };
 
