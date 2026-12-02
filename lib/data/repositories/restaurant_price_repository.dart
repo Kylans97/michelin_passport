@@ -20,6 +20,20 @@ class RestaurantPriceRepository {
     return row == null ? null : RestaurantPriceBand.fromJson(row);
   }
 
+  /// Every confirmed price the restaurant publishes, dinner first, for the
+  /// price sheet. Only the columns anyone may read (not the source URL).
+  Future<List<RestaurantMenuPrice>> loadMenus(String restaurantId) async {
+    final rows = await _client
+        .from('restaurant_prices')
+        .select('kind, menu_name, amount, currency, courses')
+        .eq('restaurant_id', restaurantId)
+        .eq('certainty', 'confirmed');
+    return [
+      for (final r in rows as List)
+        RestaurantMenuPrice.fromJson(r as Map<String, dynamic>),
+    ]..sort(RestaurantMenuPrice.compare);
+  }
+
   /// The ids of every restaurant in any of [bands], for the Price filter.
   /// One query; the list stays small (only priced restaurants have a band).
   Future<List<String>> restaurantIdsInBands(Set<int> bands) async {

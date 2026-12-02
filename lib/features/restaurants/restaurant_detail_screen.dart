@@ -22,8 +22,6 @@ import '../../core/widgets/personal_photos_preview.dart';
 import '../../core/widgets/section_divider.dart';
 import '../../core/widgets/subtle_text_action.dart';
 import '../../core/widgets/venue_about_section.dart';
-import '../../core/widgets/venue_opening_hours_section.dart';
-import '../../core/widgets/venue_price_section.dart';
 import '../../core/widgets/venue_team_section.dart';
 import '../../core/widgets/venue_lifecycle_banner.dart';
 import '../../core/widgets/venue_score_strip.dart';
@@ -44,6 +42,7 @@ import '../../data/repositories/restaurant_price_repository.dart';
 import '../../data/repositories/fresh_find_repository.dart';
 import '../../models/opening_hours.dart';
 import '../../models/restaurant_price.dart';
+import '../../core/widgets/venue_glance.dart';
 import '../../data/repositories/venue_instagram_repository.dart';
 import '../../data/repositories/venue_team_repository.dart';
 import '../../models/venue_team_member.dart';
@@ -1102,6 +1101,25 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                     ],
                   ),
 
+                  // Today's hours and the price, right under the actions
+                  // (2026-12-02): what someone deciding to go looks for
+                  // first. Each opens the whole week, or every menu and what
+                  // the euro signs mean.
+                  if (VenueGlance.hasContent(
+                    _openingHours,
+                    _closures,
+                    _price,
+                  )) ...[
+                    const SizedBox(height: CsSpacing.md),
+                    VenueGlance(
+                      hours: _openingHours,
+                      closures: _closures,
+                      price: _price,
+                      loadMenus: () =>
+                          _priceRepo.loadMenus(widget.restaurant.id),
+                    ),
+                  ],
+
                   // Our own editorial voice (20261102150000), never mixed
                   // with the venue's own About. Since 2026-12-02 it opens
                   // the page, straight after the introduction: it is why a
@@ -1255,8 +1273,9 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                   ],
 
                   // Location & contact, at the foot (2026-12-02): a small
-                  // map, the address and phone, then Directions, Website
-                  // and Call, the hours, and the guides' own pages.
+                  // map, the address and phone, then Directions, Website,
+                  // Instagram and Call. The hours and the price moved up to
+                  // VenueGlance the same day.
                   const SectionDivider(),
                   const DetailSectionHeading('Location & contact'),
                   const SizedBox(height: CsSpacing.md),
@@ -1277,20 +1296,6 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                         : null,
                     onCall: telUri == null ? null : () => _openCall(telUri),
                   ),
-                  if (VenueOpeningHoursSection.hasContent(
-                    _openingHours,
-                    _closures,
-                  )) ...[
-                    const SizedBox(height: CsSpacing.lg),
-                    VenueOpeningHoursSection(
-                      hours: _openingHours,
-                      closures: _closures,
-                    ),
-                  ],
-                  if (_price != null) ...[
-                    const SizedBox(height: CsSpacing.lg),
-                    VenuePriceSection(price: _price!),
-                  ],
                 ],
               ),
             ),

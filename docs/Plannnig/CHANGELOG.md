@@ -9,6 +9,9 @@ The format follows Keep a Changelog.
 ## Unreleased
 
 ### Changed
+- A restaurant's hours and price moved from the foot of its page to just under Been here, Plan, Add to list and Share (product owner, 2026-12-02: "nu komen de opening hours en prijs helemaal onderaan te staan, maar is dat logisch? Dat wil je juist wat sneller zien", and "we zouden ook die 2 euro tekens klikbaar kunnen maken en dat je dan de uitleg krijgt + die menu prijs van 85 euro"). `VenueGlance` shows one quiet line each, "Today 18:00–20:30" (or "Closed today", a closure covering today included) and "€€ · Menus from €85". Tapping the first opens the whole week with upcoming closures; tapping the second opens every confirmed menu the restaurant publishes (dinner first, then lunch and pairings, cheapest first; new `RestaurantPriceRepository.loadMenus`), what each band means with this one marked, and on what basis the band is set. Never gold. Location & contact keeps the map, address, Directions, Website, Instagram and Call; the hours and price no longer repeat there, and `VenuePriceSection` is gone. "Today" is the device's day. Seen in the simulator on Album, both sheets opened.
+
+### Changed
 - Explore's search results say "Mantelier Selection" under a restaurant in our Selection that has no stars, as New at Mantelier's cards already did (product owner, 2026-12-02: "willen we bij explore ook bij Album in dit geval Mantelier selection eronder zetten?"). Membership comes from the Selection list Explore already loads (`editorial_selections`, `removed_on` null), so no extra call; a starred Selection restaurant shows its stars only. In the metadata colour, never gold. Seen in the simulator: searching "Antwerp" shows it under Album and Bar Bordell, not under 't Fornuis (one star).
 
 ### Added

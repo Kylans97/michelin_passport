@@ -45,6 +45,61 @@ class RestaurantPriceBand {
       'As published by the restaurant, ${_months[checkedOn.month - 1]} ${checkedOn.year}';
 }
 
+/// One price a restaurant publishes (restaurant_prices, 20261102340000):
+/// a lunch or dinner menu, a pairing, or something else, as the venue's
+/// own menu states it. Shown in the price sheet on the restaurant's page.
+class RestaurantMenuPrice {
+  /// 'dinner_menu', 'lunch_menu', 'pairing' or 'other'.
+  final String kind;
+  final String? menuName;
+  final double amount;
+  final String currency;
+  final int? courses;
+
+  const RestaurantMenuPrice({
+    required this.kind,
+    required this.amount,
+    required this.currency,
+    this.menuName,
+    this.courses,
+  });
+
+  factory RestaurantMenuPrice.fromJson(Map<String, dynamic> json) =>
+      RestaurantMenuPrice(
+        kind: json['kind'] as String,
+        menuName: json['menu_name'] as String?,
+        amount: (json['amount'] as num).toDouble(),
+        currency: json['currency'] as String,
+        courses: (json['courses'] as num?)?.toInt(),
+      );
+
+  /// The venue's own name for it, else "Dinner, 5 courses" and the like.
+  String get label {
+    final name = menuName?.trim();
+    if (name != null && name.isNotEmpty) return name;
+    final what = switch (kind) {
+      'dinner_menu' => 'Dinner',
+      'lunch_menu' => 'Lunch',
+      'pairing' => 'Pairing',
+      _ => 'Menu',
+    };
+    return courses == null ? what : '$what, $courses courses';
+  }
+
+  String get priceLabel => formatPrice(amount, currency);
+
+  /// Dinner first, then lunch, pairings and the rest; cheapest first.
+  static int compare(RestaurantMenuPrice a, RestaurantMenuPrice b) {
+    int rank(String k) {
+      final i = const ['dinner_menu', 'lunch_menu', 'pairing'].indexOf(k);
+      return i < 0 ? 3 : i;
+    }
+
+    final byKind = rank(a.kind).compareTo(rank(b.kind));
+    return byKind != 0 ? byKind : a.amount.compareTo(b.amount);
+  }
+}
+
 /// The band's options in the Price filter: 1 to 4, shown in euro, the one
 /// scale there is (see price_band_scales).
 const priceBandOptions = [1, 2, 3, 4];
