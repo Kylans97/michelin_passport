@@ -106,10 +106,15 @@ class VenueSecondaryAction {
   final String label;
   final VoidCallback onTap;
 
+  /// What a screen reader says instead of [label], when the label alone
+  /// leaves out what it is for ("Official website for" plus the event name).
+  final String? semanticsLabel;
+
   const VenueSecondaryAction({
     required this.icon,
     required this.label,
     required this.onTap,
+    this.semanticsLabel,
   });
 }
 
@@ -159,7 +164,19 @@ class _QuietAction extends StatelessWidget {
   const _QuietAction({required this.action});
 
   @override
-  Widget build(BuildContext context) => Material(
+  Widget build(BuildContext context) {
+    final semantics = action.semanticsLabel;
+    final row = _row();
+    return semantics == null
+        ? row
+        : Semantics(
+            label: semantics,
+            button: true,
+            child: ExcludeSemantics(child: row),
+          );
+  }
+
+  Widget _row() => Material(
     color: Colors.transparent,
     child: InkWell(
       onTap: action.onTap,

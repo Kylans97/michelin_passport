@@ -12,6 +12,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:michelin_passport/core/constants/app_colors.dart';
+import 'package:michelin_passport/core/widgets/venue_utility_actions.dart';
 import 'package:michelin_passport/features/events/widgets/event_actions_row.dart';
 
 Widget _wrap(Widget child, {double width = 390, double textScale = 1.0}) =>
@@ -172,12 +173,15 @@ void main() {
           width: 390,
         ),
       );
-      final sizedBox = tester
-          .widgetList<SizedBox>(find.byType(SizedBox))
-          .firstWhere((box) => box.width == double.infinity);
-      expect(sizedBox.width, double.infinity);
+      final button = find
+          .ancestor(of: find.text('Tickets'), matching: find.byType(Material))
+          .first;
+      expect(
+        tester.getSize(button).width,
+        tester.getSize(find.byType(EventActionsRow)).width,
+      );
       // A comfortable, consistent tap target — not a tight inline link.
-      expect(sizedBox.height, greaterThanOrEqualTo(44));
+      expect(tester.getSize(button).height, greaterThanOrEqualTo(44));
     });
 
     testWidgets('a restrained hairline separates the two rows when both '
@@ -309,9 +313,10 @@ void main() {
       }
     });
 
-    testWidgets('never renders a filled CTA block — background stays '
-        'transparent, no ColoredBox/Container decoration behind either '
-        'row', (tester) async {
+    // Event page pass (2026-12-02): Tickets is now the one filled
+    // button on the page (it replaced "never a filled CTA block").
+    testWidgets('Tickets is the one filled button, deep green with ivory '
+        'text; Official website stays a quiet action', (tester) async {
       await tester.pumpWidget(
         _wrap(
           EventActionsRow(
@@ -323,19 +328,50 @@ void main() {
           ),
         ),
       );
-      // Scoped to Materials inside EventActionsRow itself — the ancestor
-      // Scaffold also creates its own (non-transparent) Material, which
-      // is irrelevant to this widget's own background.
-      final materials = tester.widgetList<Material>(
-        find.descendant(
-          of: find.byType(EventActionsRow),
-          matching: find.byType(Material),
+      final filled = tester
+          .widgetList<Material>(
+            find.descendant(
+              of: find.byType(EventActionsRow),
+              matching: find.byType(Material),
+            ),
+          )
+          .where((m) => m.color != Colors.transparent)
+          .toList();
+      expect(filled, hasLength(1));
+      expect(filled.single.color, AppColors.deepGreen);
+      expect(
+        tester.widget<Text>(find.text('Tickets')).style?.color,
+        AppColors.textOnDark,
+      );
+    });
+
+    testWidgets('without a ticket link the website takes the button, and '
+        'extra actions sit under it', (tester) async {
+      var shared = false;
+      await tester.pumpWidget(
+        _wrap(
+          EventActionsRow(
+            ticketUrl: null,
+            officialUrl: 'https://example.com/e1',
+            ticketLabel: 'Tickets',
+            eventName: 'Test Event',
+            onTapUrl: (_) {},
+            extraActions: [
+              VenueSecondaryAction(
+                icon: Icons.ios_share_rounded,
+                label: 'Share to a group',
+                onTap: () => shared = true,
+              ),
+            ],
+          ),
         ),
       );
-      expect(materials, isNotEmpty);
-      for (final material in materials) {
-        expect(material.color, Colors.transparent);
-      }
+      expect(
+        tester.widget<Text>(find.text('Official website')).style?.color,
+        AppColors.textOnDark,
+      );
+      await tester.tap(find.text('Share to a group'));
+      expect(shared, isTrue);
     });
 
     testWidgets('320px width with both actions and a long event name — no '

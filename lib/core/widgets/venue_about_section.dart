@@ -33,7 +33,15 @@ import '../theme/cs_typography.dart';
 class VenueAboutSection extends StatelessWidget {
   final String? text;
   final String heading;
-  const VenueAboutSection({super.key, required this.text, this.heading = 'ABOUT'});
+
+  /// Event Detail sets its own sentence-case heading style (2026-12-02).
+  final TextStyle? headingStyle;
+  const VenueAboutSection({
+    super.key,
+    required this.text,
+    this.heading = 'ABOUT',
+    this.headingStyle,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -45,7 +53,9 @@ class VenueAboutSection extends StatelessWidget {
       children: [
         Text(
           heading,
-          style: CsTypography.eyebrow.copyWith(color: AppColors.taupe),
+          style:
+              headingStyle ??
+              CsTypography.eyebrow.copyWith(color: AppColors.taupe),
         ),
         const SizedBox(height: CsSpacing.md),
         Text(

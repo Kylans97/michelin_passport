@@ -49,7 +49,14 @@ import '../event_date_format.dart';
 /// with the date row, without leaving excess empty space either.
 class EventMetaSection extends StatelessWidget {
   final Event event;
-  const EventMetaSection({super.key, required this.event});
+
+  /// Off when the name already sits on the hero (Event Detail, 2026-12-02).
+  final bool showTitle;
+  const EventMetaSection({
+    super.key,
+    required this.event,
+    this.showTitle = true,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -65,8 +72,10 @@ class EventMetaSection extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(event.name, style: CsTypography.placeTitle),
-        const SizedBox(height: CsSpacing.md),
+        if (showTitle) ...[
+          Text(event.name, style: CsTypography.placeTitle),
+          const SizedBox(height: CsSpacing.md),
+        ],
         if (event.isCancelled) ...[
           const _MetaRow(
             icon: Icons.cancel_outlined,

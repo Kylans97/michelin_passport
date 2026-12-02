@@ -651,9 +651,7 @@ void main() {
     ) async {
       await tester.pumpWidget(
         _wrap(
-          EventMetaSection(
-            event: _event(cancelledAt: DateTime(2026, 1, 1)),
-          ),
+          EventMetaSection(event: _event(cancelledAt: DateTime(2026, 1, 1))),
         ),
       );
       expect(find.textContaining('cancelled'), findsOneWidget);
@@ -1171,7 +1169,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text('AT THIS EVENT'), findsNothing);
+      expect(find.text('At this event'), findsNothing);
       expect(find.textContaining('No Michelin'), findsNothing);
       expect(find.byType(SizedBox), findsWidgets);
     });
@@ -1182,7 +1180,7 @@ void main() {
           AtThisEventSection(restaurants: const [], onTapRestaurant: (_) {}),
         ),
       );
-      expect(find.text('AT THIS EVENT'), findsNothing);
+      expect(find.text('At this event'), findsNothing);
     });
 
     testWidgets('1-star, 2-star, and 3-star restaurants each show the '
@@ -1245,7 +1243,7 @@ void main() {
           ),
         ),
       );
-      final title = tester.widget<Text>(find.text('AT THIS EVENT'));
+      final title = tester.widget<Text>(find.text('At this event'));
       expect(title.style?.color, isNot(AppColors.gold));
       final chevron = tester.widget<Icon>(
         find.byIcon(Icons.chevron_right_rounded),
@@ -1668,7 +1666,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text('AT THIS EVENT'), findsOneWidget);
+      expect(find.text('At this event'), findsOneWidget);
       expect(find.textContaining('W50B House'), findsOneWidget);
     });
 
@@ -1688,7 +1686,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text('AT THIS EVENT'), findsOneWidget);
+      expect(find.text('At this event'), findsOneWidget);
       expect(find.textContaining('Legend House'), findsOneWidget);
     });
 

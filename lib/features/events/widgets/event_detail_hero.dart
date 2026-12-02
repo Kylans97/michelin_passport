@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 import '../../../core/constants/app_colors.dart';
 import '../../../core/theme/cs_spacing.dart';
 import '../../../core/theme/cs_typography.dart';
+import '../../../core/widgets/cs_header_drawing.dart' show HeaderDrawingPalette;
 import '../../../core/widgets/editorial_back_button.dart';
 
 /// The current-generation hero for Event Detail (Events UI Consistency
@@ -89,6 +90,15 @@ class EventDetailHero extends StatelessWidget {
   final bool wishlistSaving;
   final VoidCallback? onTapWishlist;
 
+  /// The ground the hero sits on: the same palette as the event's card in
+  /// the list (claret for wine, umber for festivals, green otherwise), so
+  /// the card and its page read as one (2026-12-02).
+  final HeaderDrawingPalette palette;
+
+  /// Whether [title] also shows in the toolbar. Real Event Detail usage
+  /// (2026-12-02) puts the name on the hero only, once.
+  final bool titleInToolbar;
+
   const EventDetailHero({
     super.key,
     this.title,
@@ -100,6 +110,8 @@ class EventDetailHero extends StatelessWidget {
     this.isWishlisted = false,
     this.wishlistSaving = false,
     this.onTapWishlist,
+    this.palette = HeaderDrawingPalette.green,
+    this.titleInToolbar = true,
   });
 
   @override
@@ -109,13 +121,19 @@ class EventDetailHero extends StatelessWidget {
         eventTypeLabel != null ||
         cityCountryLine != null ||
         dateRangeLine != null;
+    final ground = palette == HeaderDrawingPalette.green
+        ? AppColors.deepGreen
+        : palette.tones.$1;
+    final fade = palette == HeaderDrawingPalette.green
+        ? AppColors.brandGreen
+        : palette.fade;
     return SliverAppBar(
       expandedHeight: expandedHeight,
       pinned: true,
       // Light: the theme's default is for its ivory app bars, and left the
       // time and battery dark on this green.
       systemOverlayStyle: SystemUiOverlayStyle.light,
-      backgroundColor: AppColors.deepGreen,
+      backgroundColor: ground,
       foregroundColor: AppColors.textOnDark,
       leadingWidth: 56,
       leading: const Padding(
@@ -133,7 +151,7 @@ class EventDetailHero extends StatelessWidget {
                 ),
               ),
             ],
-      title: title == null
+      title: title == null || !titleInToolbar
           ? null
           : Text(
               title!,
@@ -165,8 +183,8 @@ class EventDetailHero extends StatelessWidget {
                   end: Alignment.bottomCenter,
                   colors: [
                     Colors.transparent,
-                    AppColors.brandGreen.withValues(alpha: 0.4),
-                    AppColors.brandGreen.withValues(alpha: 0.8),
+                    fade.withValues(alpha: 0.4),
+                    fade.withValues(alpha: 0.8),
                   ],
                   stops: const [0.0, 0.7, 1.0],
                 ),

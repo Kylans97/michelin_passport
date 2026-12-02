@@ -17,6 +17,7 @@ import '../../core/widgets/venue_about_section.dart';
 import '../../data/repositories/event_attendance_repository.dart';
 import '../../data/repositories/event_confirmed_attendance_repository.dart';
 import '../../data/repositories/event_social_repository.dart';
+import '../../data/repositories/event_tag_repository.dart';
 import '../../data/repositories/events_repository.dart';
 import '../../data/repositories/friendship_repository.dart';
 import '../../data/repositories/vineyard_repository.dart';
@@ -49,6 +50,7 @@ import 'widgets/event_friends_going_section.dart';
 import 'widgets/event_friends_interested_section.dart';
 import 'widgets/event_intent_controls.dart';
 import 'widgets/event_meta_section.dart';
+import 'widgets/event_section_heading.dart';
 import '../../core/widgets/app_network_image.dart';
 import '../../core/theme/cs_fonts.dart';
 
@@ -173,6 +175,10 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
   // leaves the section out rather than the page in error.
   List<Vineyard> _vineyards = const [];
 
+  /// Tagged Wine or Winemaker: the hero takes the claret ground, the same
+  /// as the event's card in the list (2026-12-02).
+  bool _wine = false;
+
   // null = NONE (no intent recorded) — see event_intent.dart's own header
   // comment for why NONE is represented as a null status rather than a
   // third enum member.
@@ -234,6 +240,20 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
       ),
     );
     _load();
+    _loadWine();
+  }
+
+  Future<void> _loadWine() async {
+    try {
+      final ids = await EventTagRepository(
+        Supabase.instance.client,
+      ).loadEventIdsForTagSlugs(const {'wine', 'winemaker'});
+      if (mounted && ids.contains(widget.eventId)) {
+        setState(() => _wine = true);
+      }
+    } catch (_) {
+      // The green ground is a fine fallback; nothing to tell the member.
+    }
   }
 
   String? get _userId => Supabase.instance.client.auth.currentUser?.id;
@@ -894,9 +914,6 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
       );
     }
 
-    final hasWebsite =
-        event.officialUrl != null && event.officialUrl!.isNotEmpty;
-    final hasTickets = event.ticketUrl != null && event.ticketUrl!.isNotEmpty;
     final hasAddress = event.address != null && event.address!.isNotEmpty;
     // Events V2 Time Precision Phase B — Event Detail Hierarchy UX
     // correction: LOCATION is now location-only (Tickets/Official website
@@ -919,7 +936,8 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
     // No photo, or one that fails to load: the event type's line drawing,
     // seeded by the event's id (CsHeaderDrawing).
     final drawing = CsHeaderDrawing(
-      drawing: HeaderDrawing.event(event.id, event.eventType),
+      drawing: HeaderDrawing.event(event.id, event.eventType, wine: _wine),
+      warm: true,
       belowToolbar: true,
       bottomInset: CsHeaderDrawing.heroTextBand,
     );
@@ -951,6 +969,13 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
           // hero stays otherwise photography-ready (no title/date/venue/
           // admission competing with future Event photography).
           EventDetailHero(
+            title: event.name,
+            titleInToolbar: false,
+            palette: HeaderDrawing.event(
+              event.id,
+              event.eventType,
+              wine: _wine,
+            ).palette,
             eventTypeLabel: heroEventTypeLabel,
             backgroundImage: backgroundImage,
             isWishlisted: _isWishlisted,
@@ -968,70 +993,15 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  EventMetaSection(event: event),
+                  EventMetaSection(event: event, showTitle: false),
 
-                  // Groups (20261102130000): share the event with a
-                  // group of friends, on purpose. The same quiet line the
-                  // venue pages carry under Directions, Website and Call
-                  // (chosen 2026-11-30), rather than a loose text link.
-                  const SizedBox(height: CsSpacing.md),
-                  VenueSecondaryActionsRow(
-                    actions: [
-                      VenueSecondaryAction(
-                        icon: Icons.ios_share_rounded,
-                        label: 'Share to a group',
-                        onTap: () => showShareToGroupSheet(
-                          context,
-                          target: GroupShareTarget(
-                            kind: GroupShareKind.event,
-                            id: event.id,
-                            label: event.name,
-                          ),
-                        ),
-                      ),
-                    ],
-                  ),
-
-                  // Events V2 Time Precision Phase B — Event Detail
-                  // Hierarchy UX correction: ACTIONS moved up from the
-                  // former LOCATION section, directly after Essentials —
-                  // Tickets/Official website are actionable, practical
-                  // information and belong near the top, not buried near
-                  // the bottom of the screen. EventActionsRow itself
-                  // renders nothing when neither URL exists, so no empty
-                  // divider/section appears for an Event with no links.
-                  if (hasWebsite || hasTickets) ...[
-                    const SectionDivider(),
-                    EventActionsRow(
-                      ticketUrl: event.ticketUrl,
-                      officialUrl: event.officialUrl,
-                      ticketLabel: ticketButtonLabel,
-                      eventName: event.name,
-                      onTapUrl: _openUrl,
-                    ),
-                  ],
-
-                  if (attendanceState != AttendanceUiState.none) ...[
-                    const SectionDivider(),
-                    EventAttendanceSection(
-                      state: attendanceState,
-                      attendance: _confirmedAttendance,
-                      eventName: event.name,
-                      busy: _attendanceBusy,
-                      onYes: () => _confirmAttendance(
-                        EventAttendanceSource.postEventPrompt,
-                      ),
-                      onNo: _denyAttendance,
-                      onNotNow: _dismissPromptLocally,
-                      onManualAttend: () =>
-                          _confirmAttendance(EventAttendanceSource.manual),
-                      onEdit: _editAttendanceDetails,
-                      onRemove: _removeAttendance,
-                    ),
-                  ],
-
+                  // Event page pass (2026-12-02): whether you are going
+                  // leads, right under the essentials, with the friends
+                  // who are; then getting in (Tickets as the one filled
+                  // button, Official website and Share to a group quietly
+                  // under it); then the rest.
                   if (canAttend) ...[
-                    const SectionDivider(),
+                    const SizedBox(height: CsSpacing.xl),
                     EventIntentControls(
                       status: _status,
                       busy: _intentBusy,
@@ -1120,10 +1090,58 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
                     ),
                   ],
 
+                  const SizedBox(height: CsSpacing.xl),
+                  EventActionsRow(
+                    ticketUrl: event.ticketUrl,
+                    officialUrl: event.officialUrl,
+                    ticketLabel: ticketButtonLabel,
+                    eventName: event.name,
+                    onTapUrl: _openUrl,
+                    // Groups (20261102130000): share the event with a
+                    // group of friends, on purpose.
+                    extraActions: [
+                      VenueSecondaryAction(
+                        icon: Icons.ios_share_rounded,
+                        label: 'Share to a group',
+                        onTap: () => showShareToGroupSheet(
+                          context,
+                          target: GroupShareTarget(
+                            kind: GroupShareKind.event,
+                            id: event.id,
+                            label: event.name,
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+
+                  if (attendanceState != AttendanceUiState.none) ...[
+                    const SectionDivider(),
+                    EventAttendanceSection(
+                      state: attendanceState,
+                      attendance: _confirmedAttendance,
+                      eventName: event.name,
+                      busy: _attendanceBusy,
+                      onYes: () => _confirmAttendance(
+                        EventAttendanceSource.postEventPrompt,
+                      ),
+                      onNo: _denyAttendance,
+                      onNotNow: _dismissPromptLocally,
+                      onManualAttend: () =>
+                          _confirmAttendance(EventAttendanceSource.manual),
+                      onEdit: _editAttendanceDetails,
+                      onRemove: _removeAttendance,
+                    ),
+                  ],
+
                   if (event.description != null &&
                       event.description!.isNotEmpty) ...[
                     const SectionDivider(),
-                    VenueAboutSection(text: event.description),
+                    VenueAboutSection(
+                      text: event.description,
+                      heading: 'About',
+                      headingStyle: eventSectionHeadingStyle,
+                    ),
                   ],
 
                   if (_venues.restaurants.isNotEmpty) ...[
@@ -1136,12 +1154,7 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
 
                   if (_venues.hotels.isNotEmpty) ...[
                     const SectionDivider(),
-                    Text(
-                      'HOTELS',
-                      style: CsTypography.eyebrow.copyWith(
-                        color: AppColors.taupe,
-                      ),
-                    ),
+                    const EventSectionHeading('Hotels'),
                     const SizedBox(height: CsSpacing.md),
                     for (var i = 0; i < _venues.hotels.length; i++) ...[
                       if (i > 0) const SizedBox(height: 10),
@@ -1156,12 +1169,7 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
                   // host or hold the evening.
                   if (_vineyards.isNotEmpty) ...[
                     const SectionDivider(),
-                    Text(
-                      'WINE ESTATES',
-                      style: CsTypography.eyebrow.copyWith(
-                        color: AppColors.taupe,
-                      ),
-                    ),
+                    const EventSectionHeading('Wine estates'),
                     const SizedBox(height: CsSpacing.md),
                     for (var i = 0; i < _vineyards.length; i++) ...[
                       if (i > 0) const SizedBox(height: 10),
@@ -1183,12 +1191,7 @@ class _EventDetailScreenState extends State<EventDetailScreen> {
                   // variable definitions).
                   if (hasLocationSection) ...[
                     const SectionDivider(),
-                    Text(
-                      'LOCATION',
-                      style: CsTypography.eyebrow.copyWith(
-                        color: AppColors.taupe,
-                      ),
-                    ),
+                    const EventSectionHeading('Location'),
                     const SizedBox(height: CsSpacing.md),
                     Text(
                       event.address!,
