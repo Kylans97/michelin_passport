@@ -1,7 +1,5 @@
 import 'package:flutter/material.dart';
-import '../../../core/constants/app_colors.dart';
-import '../../../core/theme/cs_spacing.dart';
-import '../../../core/theme/cs_typography.dart';
+import '../../../core/widgets/light_list_row.dart';
 import '../../../models/private_chef_education.dart';
 
 /// One education item in Chef Detail's BACKGROUND section — institution
@@ -15,46 +13,17 @@ class PrivateChefEducationRow extends StatelessWidget {
 
   const PrivateChefEducationRow({super.key, required this.education});
 
+  // A row without a picture or chevron (2026-12-02), under the same
+  // hairline as the restaurants above it.
   @override
   Widget build(BuildContext context) {
     final period = (education.periodText ?? '').trim();
-    final hasPeriod = period.isNotEmpty;
-
-    final semanticLabel = [
-      education.institution,
-      education.program,
-      if (hasPeriod) period,
-    ].join(', ');
-
-    return Semantics(
-      label: semanticLabel,
-      child: Padding(
-        padding: const EdgeInsets.symmetric(vertical: CsSpacing.sm),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(
-              education.institution,
-              style: CsTypography.placeTitle.copyWith(
-                fontSize: 15.5,
-                color: AppColors.forestGreen,
-              ),
-            ),
-            const SizedBox(height: 2),
-            Text(
-              education.program,
-              style: CsTypography.metadata.copyWith(color: AppColors.taupe),
-            ),
-            if (hasPeriod) ...[
-              const SizedBox(height: 2),
-              Text(
-                period,
-                style: CsTypography.metadata.copyWith(color: AppColors.taupe),
-              ),
-            ],
-          ],
-        ),
-      ),
+    return LightListRow(
+      title: education.institution,
+      detail: [
+        education.program,
+        if (period.isNotEmpty) period,
+      ].where((s) => s.trim().isNotEmpty).join(' · '),
     );
   }
 }

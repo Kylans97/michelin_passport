@@ -28,7 +28,8 @@ import '../theme/cs_typography.dart';
 /// this row is only ever the practical Directions · Website · Call, plus
 /// Instagram when the venue has an approved account (20261101170000).
 class VenueUtilityActions extends StatelessWidget {
-  final VoidCallback onOpenMaps;
+  /// Null hides Directions (a private chef has no address to go to).
+  final VoidCallback? onOpenMaps;
   final VoidCallback? onOpenWebsite;
   final VoidCallback? onOpenInstagram;
   final VoidCallback? onCall;
@@ -52,13 +53,14 @@ class VenueUtilityActions extends StatelessWidget {
   Widget build(BuildContext context) {
     final primary = Row(
       children: [
-        Expanded(
-          child: _UtilityAction(
-            icon: Icons.directions_rounded,
-            label: 'Directions',
-            onTap: onOpenMaps,
+        if (onOpenMaps != null)
+          Expanded(
+            child: _UtilityAction(
+              icon: Icons.directions_rounded,
+              label: 'Directions',
+              onTap: onOpenMaps!,
+            ),
           ),
-        ),
         if (onOpenWebsite != null)
           Expanded(
             child: _UtilityAction(

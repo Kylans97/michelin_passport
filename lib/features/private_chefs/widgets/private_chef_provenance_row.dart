@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
-import '../../../core/constants/app_colors.dart';
-import '../../../core/theme/cs_spacing.dart';
-import '../../../core/theme/cs_typography.dart';
+import '../../../core/widgets/cs_header_drawing.dart';
+import '../../../core/widgets/light_list_row.dart';
 import '../../../core/widgets/star_row.dart';
+import '../../../core/widgets/venue_thumbnail.dart';
+import '../../../models/photo_framing.dart';
 import '../../../models/private_chef_restaurant_history.dart';
 
 /// One restaurant-background item in Chef Detail's BACKGROUND section
@@ -40,136 +41,36 @@ class PrivateChefProvenanceRow extends StatelessWidget {
     this.onTap,
   });
 
+  // A row like every other list of places on a light page (2026-12-02):
+  // the restaurant's photo or drawing, its name with its stars, the role,
+  // period and city under it, a chevron when it opens the restaurant.
   @override
   Widget build(BuildContext context) {
     final restaurant = history.restaurant;
-    final isCanonical = restaurant != null;
-
-    final roleAndPeriod = [
+    final city = restaurant == null
+        ? ''
+        : [
+            restaurant.cityName.trim(),
+            restaurant.flagEmoji.trim(),
+          ].where((s) => s.isNotEmpty).join(' ');
+    final detail = [
       history.role,
       history.periodText,
+      city,
     ].where((s) => (s ?? '').trim().isNotEmpty).join(' · ');
-    final hasRoleAndPeriod = roleAndPeriod.isNotEmpty;
-
-    final city = restaurant?.cityName.trim() ?? '';
-    final flag = restaurant?.flagEmoji.trim() ?? '';
-    final hasCity = city.isNotEmpty;
-    final hasFlag = flag.isNotEmpty;
-
-    final semanticLabel = isCanonical
-        ? [
-            restaurant.name,
-            if (hasCity) city,
-            if (restaurant.countryName.isNotEmpty) restaurant.countryName,
-            if (restaurant.hasMichelinStar)
-              '${restaurant.michelinStars} Michelin '
-                  '${restaurant.michelinStars == 1 ? 'star' : 'stars'}',
-          ].join(', ')
-        : history.displayName;
-
-    final body = Row(
-      crossAxisAlignment: CrossAxisAlignment.center,
-      children: [
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              if (isCanonical && restaurant.hasMichelinStar)
-                Text.rich(
-                  TextSpan(
-                    children: [
-                      TextSpan(
-                        text: history.displayName,
-                        style: CsTypography.placeTitle.copyWith(
-                          fontSize: 15.5,
-                          color: AppColors.forestGreen,
-                        ),
-                      ),
-                      const WidgetSpan(child: SizedBox(width: CsSpacing.xs)),
-                      WidgetSpan(
-                        alignment: PlaceholderAlignment.middle,
-                        child: StarRow(count: restaurant.michelinStars!),
-                      ),
-                    ],
-                  ),
-                )
-              else
-                Text(
-                  history.displayName,
-                  style: CsTypography.placeTitle.copyWith(
-                    fontSize: 15.5,
-                    color: AppColors.forestGreen,
-                  ),
-                ),
-              if (hasRoleAndPeriod) ...[
-                const SizedBox(height: 2),
-                Text(
-                  roleAndPeriod,
-                  style: CsTypography.metadata.copyWith(color: AppColors.taupe),
-                ),
-              ],
-              if (isCanonical && (hasCity || hasFlag)) ...[
-                const SizedBox(height: 2),
-                Row(
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    if (hasCity)
-                      Flexible(
-                        child: Text(
-                          city,
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                          style: CsTypography.metadata.copyWith(
-                            color: AppColors.taupe,
-                          ),
-                        ),
-                      ),
-                    if (hasCity && hasFlag) const SizedBox(width: CsSpacing.xs),
-                    if (hasFlag)
-                      Text(flag, style: const TextStyle(fontSize: 13)),
-                  ],
-                ),
-              ],
-            ],
-          ),
-        ),
-        if (isCanonical) ...[
-          const SizedBox(width: CsSpacing.sm),
-          const Icon(
-            Icons.arrow_forward_rounded,
-            color: AppColors.taupe,
-            size: 18,
-          ),
-        ],
-      ],
-    );
-
-    if (!isCanonical) {
-      return Semantics(
-        label: semanticLabel,
-        child: Padding(
-          padding: const EdgeInsets.symmetric(vertical: CsSpacing.sm),
-          child: body,
-        ),
-      );
-    }
-
-    return Semantics(
-      button: true,
-      label: semanticLabel,
-      excludeSemantics: true,
-      child: Material(
-        color: Colors.transparent,
-        child: InkWell(
-          onTap: onTap,
-          splashColor: AppColors.forestGreen.withValues(alpha: 0.06),
-          highlightColor: AppColors.forestGreen.withValues(alpha: 0.04),
-          child: Padding(
-            padding: const EdgeInsets.symmetric(vertical: CsSpacing.sm),
-            child: body,
-          ),
-        ),
+    return LightListRow(
+      thumbnail: VenueThumbnail(
+        imageUrl: restaurant?.cardImageUrl,
+        framing: restaurant?.cardFraming ?? PhotoFraming.center,
+        drawing: HeaderDrawing.restaurant(restaurant?.id ?? history.id),
+        size: 52,
       ),
+      title: history.displayName,
+      titleTrailing: (restaurant?.hasMichelinStar ?? false)
+          ? StarRow(count: restaurant!.michelinStars!, size: 12)
+          : null,
+      detail: detail,
+      onTap: restaurant == null ? null : onTap,
     );
   }
 }

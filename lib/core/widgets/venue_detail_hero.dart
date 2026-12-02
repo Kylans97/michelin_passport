@@ -529,17 +529,20 @@ class _ReportPhotoButton extends StatelessWidget {
     label: 'Report this photo',
     excludeSemantics: true,
     child: Material(
-      color: Colors.black.withValues(alpha: 0.24),
+      // Quiet since 2026-12-02: no dark disc, a small faint flag. It is
+      // for the rare visitor who needs it, not a control every visitor
+      // should notice; the tap area stays 44.
+      color: Colors.transparent,
       shape: const CircleBorder(),
       child: InkWell(
         customBorder: const CircleBorder(),
         onTap: onTap,
-        child: const Padding(
-          padding: EdgeInsets.all(9),
+        child: Padding(
+          padding: const EdgeInsets.all(14),
           child: Icon(
             Icons.flag_outlined,
-            color: AppColors.textOnDark,
-            size: 19,
+            color: AppColors.textOnDark.withValues(alpha: 0.6),
+            size: 16,
           ),
         ),
       ),

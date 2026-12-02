@@ -1,9 +1,11 @@
 import 'package:flutter/material.dart';
 import '../../../core/constants/app_colors.dart';
 import '../../../core/theme/cs_spacing.dart';
-import '../../../core/theme/cs_typography.dart';
 import '../../../models/news_article.dart';
-import '../news_screen.dart' show formatNewsDate;
+import '../../../core/widgets/app_network_image.dart';
+import '../../../core/widgets/detail_section_heading.dart';
+import '../../../core/widgets/light_list_row.dart';
+import '../news_screen.dart' show newsMetaLine;
 
 /// "IN THE NEWS" on a private chef's page: the published articles that
 /// link to the chef (news_article_chefs), the reverse of an article's own
@@ -26,80 +28,32 @@ class NewsMentionsSection extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(
-          'IN THE NEWS',
-          style: CsTypography.eyebrow.copyWith(color: AppColors.taupe),
-        ),
-        const SizedBox(height: CsSpacing.md),
-        for (var i = 0; i < articles.length; i++) ...[
-          if (i > 0) const SizedBox(height: CsSpacing.sm),
-          _NewsMentionRow(
-            article: articles[i],
-            onTap: () => onTapArticle(articles[i]),
-          ),
-        ],
-      ],
-    );
-  }
-}
-
-class _NewsMentionRow extends StatelessWidget {
-  final NewsArticle article;
-  final VoidCallback onTap;
-
-  const _NewsMentionRow({required this.article, required this.onTap});
-
-  @override
-  Widget build(BuildContext context) {
-    final date = formatNewsDate(article.publishedAt);
-    return Material(
-      color: Colors.transparent,
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(CsRadius.medium),
-        child: Container(
-          width: double.infinity,
-          padding: const EdgeInsets.all(CsSpacing.base),
-          decoration: BoxDecoration(
-            color: AppColors.warmWhite,
-            borderRadius: BorderRadius.circular(CsRadius.medium),
-            border: Border.all(color: AppColors.subtleBorderLight),
-          ),
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      article.shortTitle,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                      style: CsTypography.bodyMedium.copyWith(
-                        color: AppColors.forestGreen,
+        const DetailSectionHeading('In the news'),
+        const SizedBox(height: CsSpacing.sm),
+        // Rows with the article's photo (2026-12-02; bordered cards before).
+        for (final a in articles)
+          LightListRow(
+            thumbnail: (a.imageUrl ?? '').isEmpty
+                ? null
+                : ClipRRect(
+                    borderRadius: BorderRadius.circular(4),
+                    child: SizedBox(
+                      width: 52,
+                      height: 52,
+                      child: AppNetworkImage(
+                        a.imageUrl!,
+                        fit: BoxFit.cover,
+                        alignment: Alignment(a.alignmentX, a.alignmentY),
+                        errorBuilder: (_, _, _) =>
+                            const ColoredBox(color: AppColors.forestGreen),
                       ),
                     ),
-                    const SizedBox(height: 4),
-                    Text(
-                      article.section == NewsSection.interview
-                          ? 'Interview · $date'
-                          : date,
-                      style: CsTypography.metadata,
-                    ),
-                  ],
-                ),
-              ),
-              const SizedBox(width: CsSpacing.sm),
-              const Icon(
-                Icons.chevron_right_rounded,
-                color: AppColors.taupe,
-                size: 20,
-              ),
-            ],
+                  ),
+            title: a.shortTitle,
+            detail: newsMetaLine(a),
+            onTap: () => onTapArticle(a),
           ),
-        ),
-      ),
+      ],
     );
   }
 }

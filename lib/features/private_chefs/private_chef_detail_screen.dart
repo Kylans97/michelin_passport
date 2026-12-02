@@ -12,6 +12,7 @@ import '../../core/theme/cs_spacing.dart';
 import '../../core/theme/cs_typography.dart';
 import '../../core/widgets/cs_header_drawing.dart';
 import '../../core/widgets/section_divider.dart';
+import '../../core/widgets/detail_section_heading.dart';
 import '../../core/widgets/venue_about_section.dart';
 import '../../data/repositories/events_repository.dart';
 import '../../data/repositories/follow_repository.dart';
@@ -613,7 +614,11 @@ class _PrivateChefDetailScreenState extends State<PrivateChefDetailScreen> {
       // Same default 'ABOUT' heading Restaurant/Hotel Detail use — no
       // third label invented for this screen.
       if (effectiveAboutText != null)
-        VenueAboutSection(text: effectiveAboutText),
+        VenueAboutSection(
+          text: effectiveAboutText,
+          heading: 'About',
+          headingStyle: detailSectionHeadingStyle,
+        ),
       if (hasBackground) _backgroundSection(),
       PrivateChefExperienceSection(chef: chef),
       if (hasInstagram || hasWebsite)
@@ -677,11 +682,8 @@ class _PrivateChefDetailScreenState extends State<PrivateChefDetailScreen> {
   Widget _backgroundSection() => Column(
     crossAxisAlignment: CrossAxisAlignment.start,
     children: [
-      Text(
-        'BACKGROUND',
-        style: CsTypography.eyebrow.copyWith(color: AppColors.taupe),
-      ),
-      const SizedBox(height: CsSpacing.xs),
+      const DetailSectionHeading('Background'),
+      const SizedBox(height: CsSpacing.sm),
       for (final row in _history)
         PrivateChefProvenanceRow(
           history: row,

@@ -124,12 +124,10 @@ void main() {
       tester,
     ) async {
       await tester.pumpWidget(wrap(_bareChef));
-      expect(find.text('THE EXPERIENCE'), findsNothing);
+      expect(find.text('The experience'), findsNothing);
     });
 
-    testWidgets('service area renders as "Available across X."', (
-      tester,
-    ) async {
+    testWidgets('service area renders as the Travels line', (tester) async {
       final chef = PrivateChef(
         id: 'c1',
         slug: 'chef',
@@ -137,11 +135,10 @@ void main() {
         serviceAreaText: 'The Netherlands and Belgium',
       );
       await tester.pumpWidget(wrap(chef));
-      expect(find.text('THE EXPERIENCE'), findsOneWidget);
-      expect(
-        find.text('Available across The Netherlands and Belgium.'),
-        findsOneWidget,
-      );
+      expect(find.text('The experience'), findsOneWidget);
+      // A fact line since 2026-12-02: label and value.
+      expect(find.text('Travels'), findsOneWidget);
+      expect(find.text('The Netherlands and Belgium'), findsOneWidget);
     });
 
     testWidgets('travel_available with no service area shows the fallback '
@@ -153,7 +150,8 @@ void main() {
         travelAvailable: true,
       );
       await tester.pumpWidget(wrap(chef));
-      expect(find.text('Available for travel.'), findsOneWidget);
+      expect(find.text('Travels'), findsOneWidget);
+      expect(find.text('Yes'), findsOneWidget);
     });
 
     testWidgets('wine pairing available with no note', (tester) async {
@@ -164,25 +162,27 @@ void main() {
         winePairingAvailable: true,
       );
       await tester.pumpWidget(wrap(chef));
-      expect(find.text('Wine pairing available.'), findsOneWidget);
+      expect(find.text('Wine'), findsOneWidget);
+      expect(find.text('Pairing available'), findsOneWidget);
     });
 
-    testWidgets('wine pairing available with a note appends it', (
-      tester,
-    ) async {
-      final chef = PrivateChef(
-        id: 'c1',
-        slug: 'chef',
-        displayName: 'Chef',
-        winePairingAvailable: true,
-        wineNote: 'works with a sommelier',
-      );
-      await tester.pumpWidget(wrap(chef));
-      expect(
-        find.text('Wine pairing available — works with a sommelier'),
-        findsOneWidget,
-      );
-    });
+    testWidgets(
+      'wine pairing with a note shows the note as its own paragraph',
+      (tester) async {
+        final chef = PrivateChef(
+          id: 'c1',
+          slug: 'chef',
+          displayName: 'Chef',
+          winePairingAvailable: true,
+          wineNote: 'works with a sommelier',
+        );
+        await tester.pumpWidget(wrap(chef));
+        // The note is the chef's own paragraph, with no dash put before it.
+        expect(find.text('Pairing available'), findsOneWidget);
+        expect(find.text('works with a sommelier'), findsOneWidget);
+        expect(find.textContaining('—'), findsNothing);
+      },
+    );
 
     testWidgets('wine_pairing_available false renders no wine line at all '
         '(omission, not a negative statement)', (tester) async {
@@ -199,10 +199,11 @@ void main() {
     testWidgets('price on request shows the restrained line', (tester) async {
       final chef = PrivateChef(id: 'c1', slug: 'chef', displayName: 'Chef');
       await tester.pumpWidget(wrap(chef));
-      expect(find.text('Price on request.'), findsOneWidget);
+      expect(find.text('Price'), findsOneWidget);
+      expect(find.text('On request'), findsOneWidget);
     });
 
-    testWidgets('languages render as a single sentence', (tester) async {
+    testWidgets('languages render as one line', (tester) async {
       final chef = PrivateChef(
         id: 'c1',
         slug: 'chef',
@@ -210,7 +211,8 @@ void main() {
         languages: ['English', 'Dutch'],
       );
       await tester.pumpWidget(wrap(chef));
-      expect(find.text('Speaks English, Dutch.'), findsOneWidget);
+      expect(find.text('Languages'), findsOneWidget);
+      expect(find.text('English, Dutch'), findsOneWidget);
     });
 
     testWidgets('personalization note renders as its own line verbatim', (

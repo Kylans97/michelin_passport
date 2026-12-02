@@ -22,7 +22,7 @@ void main() {
       await tester.pumpWidget(
         _wrap(PrivateChefConnectSection(onTapInstagram: () => tapped = true)),
       );
-      expect(find.text('CONNECT'), findsOneWidget);
+      expect(find.text('CONNECT'), findsNothing); // no label since 2026-12-02
       expect(find.text('Instagram'), findsOneWidget);
       expect(find.text('Website'), findsNothing);
       await tester.tap(find.text('Instagram'));
@@ -34,7 +34,7 @@ void main() {
       await tester.pumpWidget(
         _wrap(PrivateChefConnectSection(onTapWebsite: () => tapped = true)),
       );
-      expect(find.text('CONNECT'), findsOneWidget);
+      expect(find.text('CONNECT'), findsNothing); // no label since 2026-12-02
       expect(find.text('Website'), findsOneWidget);
       expect(find.text('Instagram'), findsNothing);
       await tester.tap(find.text('Website'));

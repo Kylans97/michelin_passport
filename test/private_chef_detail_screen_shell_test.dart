@@ -213,8 +213,11 @@ void main() {
       // textContaining, not text, is the correct finder here.
       expect(find.textContaining('Parkheuvel'), findsOneWidget);
       expect(find.text('De Rooi Pannen'), findsOneWidget);
-      expect(find.text('THE EXPERIENCE'), findsOneWidget);
-      expect(find.text('CONNECT'), findsOneWidget);
+      expect(find.text('The experience'), findsOneWidget);
+      expect(
+        find.text('Instagram'),
+        findsOneWidget,
+      ); // icon row, no CONNECT label
     });
 
     testWidgets('biography absent -> no ABOUT section, no placeholder copy', (
@@ -225,29 +228,26 @@ void main() {
       expect(find.text('ABOUT'), findsNothing);
     });
 
-    testWidgets(
-      "an approved about-text submission wins over the chef's own "
-      'biography — one ABOUT section, never both at once',
-      (tester) async {
-        await tester.pumpWidget(
-          _shell(
-            _fullChef,
-            const [],
-            const [],
-            false,
-            false,
-            null,
-            "The chef's own words about their cooking.",
-          ),
-        );
-        expect(find.text('ABOUT'), findsOneWidget);
-        expect(
-          find.text("The chef's own words about their cooking."),
-          findsOneWidget,
-        );
-        expect(find.text('A short editorial biography.'), findsNothing);
-      },
-    );
+    testWidgets("an approved about-text submission wins over the chef's own "
+        'biography — one ABOUT section, never both at once', (tester) async {
+      await tester.pumpWidget(
+        _shell(
+          _fullChef,
+          const [],
+          const [],
+          false,
+          false,
+          null,
+          "The chef's own words about their cooking.",
+        ),
+      );
+      expect(find.text('ABOUT'), findsOneWidget);
+      expect(
+        find.text("The chef's own words about their cooking."),
+        findsOneWidget,
+      );
+      expect(find.text('A short editorial biography.'), findsNothing);
+    });
 
     testWidgets(
       'no about-text submission -> the biography still renders as the '

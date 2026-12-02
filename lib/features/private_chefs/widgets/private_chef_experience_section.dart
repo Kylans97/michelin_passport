@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../../../core/constants/app_colors.dart';
 import '../../../core/theme/cs_spacing.dart';
 import '../../../core/theme/cs_typography.dart';
+import '../../../core/widgets/detail_section_heading.dart';
 import '../../../models/private_chef.dart';
 
 /// Formats a guest range per PRIVATE_CHEFS.md's own field-nullability
@@ -59,39 +60,54 @@ class PrivateChefExperienceSection extends StatelessWidget {
     final pricingLine = formatPricingFrom(chef);
     final languages = chef.languages.where((l) => l.trim().isNotEmpty).toList();
 
-    final lines = <String>[
+    // The facts as quiet label and value lines, then the chef's own words
+    // as paragraphs (2026-12-02). Before, every line was a sentence of its
+    // own, and the app put "Wine pairing available —" in front of the
+    // chef's wine note, a dash as a sentence break.
+    final facts = <(String, String)>[
       if (hasServiceArea)
-        'Available across $serviceArea.'
+        ('Travels', serviceArea)
       else if (chef.travelAvailable)
-        'Available for travel.',
-      if (guestRange != null) 'For intimate dinners of $guestRange.',
-      if (hasPersonalization) personalization,
-      if (chef.winePairingAvailable)
-        wineNote.isNotEmpty
-            ? 'Wine pairing available — $wineNote'
-            : 'Wine pairing available.',
+        ('Travels', 'Yes'),
+      if (guestRange != null) ('Guests', guestRange),
+      if (chef.winePairingAvailable) ('Wine', 'Pairing available'),
       if (chef.priceOnRequest)
-        'Price on request.'
+        ('Price', 'On request')
       else if (pricingLine != null)
-        '$pricingLine.',
-      if (languages.isNotEmpty) 'Speaks ${languages.join(', ')}.',
+        ('Price', pricingLine),
+      if (languages.isNotEmpty) ('Languages', languages.join(', ')),
+    ];
+    final paragraphs = [
+      if (hasPersonalization) personalization,
+      if (chef.winePairingAvailable && wineNote.isNotEmpty) wineNote,
     ];
 
-    if (lines.isEmpty) return const SizedBox.shrink();
+    if (facts.isEmpty && paragraphs.isEmpty) return const SizedBox.shrink();
 
+    final label = CsTypography.metadata.copyWith(color: AppColors.taupe);
+    final value = CsTypography.body.copyWith(color: AppColors.textPrimary);
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(
-          'THE EXPERIENCE',
-          style: CsTypography.eyebrow.copyWith(color: AppColors.taupe),
-        ),
+        const DetailSectionHeading('The experience'),
         const SizedBox(height: CsSpacing.md),
-        for (var i = 0; i < lines.length; i++) ...[
-          if (i > 0) const SizedBox(height: CsSpacing.sm),
+        for (final (k, v) in facts)
+          Padding(
+            padding: const EdgeInsets.only(bottom: CsSpacing.sm),
+            child: Row(
+              crossAxisAlignment: CrossAxisAlignment.baseline,
+              textBaseline: TextBaseline.alphabetic,
+              children: [
+                SizedBox(width: 96, child: Text(k, style: label)),
+                Expanded(child: Text(v, style: value)),
+              ],
+            ),
+          ),
+        for (final p in paragraphs) ...[
+          const SizedBox(height: CsSpacing.sm),
           Text(
-            lines[i],
-            style: CsTypography.body.copyWith(color: AppColors.textPrimary),
+            p,
+            style: CsTypography.reading.copyWith(color: AppColors.forestGreen),
           ),
         ],
       ],

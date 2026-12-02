@@ -62,7 +62,7 @@ void main() {
       // (toPlainText() includes the WidgetSpans' placeholder characters)
       // — find.textContaining is the correct finder for this case.
       expect(find.textContaining('Parkheuvel'), findsOneWidget);
-      expect(find.text('Sous Chef · 2019–2022'), findsOneWidget);
+      expect(find.textContaining('Sous Chef · 2019–2022'), findsOneWidget);
     });
 
     testWidgets('renders StarRow beside the restaurant name, matching the '
@@ -89,8 +89,7 @@ void main() {
       await tester.pumpWidget(
         _wrap(PrivateChefProvenanceRow(history: history, onTap: () {})),
       );
-      expect(find.text('Rotterdam'), findsOneWidget);
-      expect(find.text('🇳🇱'), findsOneWidget);
+      expect(find.textContaining('Rotterdam 🇳🇱'), findsOneWidget);
     });
 
     testWidgets('tapping fires onTap (navigates to canonical Restaurant '
@@ -142,7 +141,10 @@ void main() {
         _wrap(PrivateChefProvenanceRow(history: history)),
       );
       expect(find.text('A small regional restaurant'), findsOneWidget);
-      expect(find.text('Head Chef · Several seasons'), findsOneWidget);
+      expect(
+        find.textContaining('Head Chef · Several seasons'),
+        findsOneWidget,
+      );
     });
 
     testWidgets('never shows stars', (tester) async {

@@ -25,7 +25,10 @@ void main() {
         _wrap(const PrivateChefEducationRow(education: _education)),
       );
       expect(find.text('De Rooi Pannen'), findsOneWidget);
-      expect(find.text('Horeca Ondernemend Management'), findsOneWidget);
+      expect(
+        find.textContaining('Horeca Ondernemend Management'),
+        findsOneWidget,
+      );
     });
 
     testWidgets('no period_text -> no period line, no invented dates', (
@@ -51,7 +54,10 @@ void main() {
       await tester.pumpWidget(
         _wrap(const PrivateChefEducationRow(education: withPeriod)),
       );
-      expect(find.text('2015–2017'), findsOneWidget);
+      expect(
+        find.text('Horeca Ondernemend Management · 2015–2017'),
+        findsOneWidget,
+      );
     });
 
     testWidgets('never tappable — no InkWell, no arrow affordance, no '

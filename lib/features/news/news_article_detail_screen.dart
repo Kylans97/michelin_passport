@@ -12,6 +12,7 @@ import '../../core/theme/cs_typography.dart';
 import '../../core/widgets/editorial_back_button.dart';
 import '../../core/widgets/cs_header_drawing.dart';
 import '../../core/widgets/detail_section_heading.dart';
+import '../../core/widgets/light_list_row.dart';
 import '../../core/widgets/venue_thumbnail.dart';
 import '../../data/repositories/news_repository.dart';
 import '../../models/hotel.dart';
@@ -634,7 +635,7 @@ class _MentionedVenuesSection extends StatelessWidget {
   Widget build(BuildContext context) {
     final rows = <Widget>[
       for (final r in venues.restaurants)
-        _LightRow(
+        LightListRow(
           thumbnail: VenueThumbnail(
             imageUrl: r.cardImageUrl,
             framing: r.cardFraming,
@@ -646,7 +647,7 @@ class _MentionedVenuesSection extends StatelessWidget {
           onTap: () => onTapRestaurant(r),
         ),
       for (final h in venues.hotels)
-        _LightRow(
+        LightListRow(
           thumbnail: VenueThumbnail(
             imageUrl: h.cardImageUrl,
             framing: h.cardFraming,
@@ -658,7 +659,7 @@ class _MentionedVenuesSection extends StatelessWidget {
           onTap: () => onTapHotel(h),
         ),
       for (final c in venues.chefs)
-        _LightRow(
+        LightListRow(
           thumbnail: VenueThumbnail(
             imageUrl: venues.chefPhotos[c.id]?.imageUrl ?? c.profileImageUrl,
             framing: switch (venues.chefPhotos[c.id]) {
@@ -698,7 +699,7 @@ class _MoreFromNews extends StatelessWidget {
       const DetailSectionHeading('More from News'),
       const SizedBox(height: CsSpacing.sm),
       for (final a in articles)
-        _LightRow(
+        LightListRow(
           thumbnail: (a.imageUrl ?? '').isEmpty
               ? null
               : ClipRRect(
@@ -720,79 +721,6 @@ class _MoreFromNews extends StatelessWidget {
           onTap: () => onOpen(a),
         ),
     ],
-  );
-}
-
-/// A row on the article's ivory page: thumbnail, serif title, one line of
-/// detail, a quiet chevron, a hairline above.
-class _LightRow extends StatelessWidget {
-  final Widget? thumbnail;
-  final String title;
-  final String detail;
-  final VoidCallback onTap;
-
-  const _LightRow({
-    required this.thumbnail,
-    required this.title,
-    required this.detail,
-    required this.onTap,
-  });
-
-  @override
-  Widget build(BuildContext context) => Semantics(
-    button: true,
-    label: '$title, $detail',
-    excludeSemantics: true,
-    child: Material(
-      type: MaterialType.transparency,
-      child: InkWell(
-        onTap: onTap,
-        child: Container(
-          decoration: const BoxDecoration(
-            border: Border(top: BorderSide(color: AppColors.subtleBorderLight)),
-          ),
-          padding: const EdgeInsets.symmetric(vertical: CsSpacing.md),
-          child: Row(
-            children: [
-              if (thumbnail case final t?) ...[
-                t,
-                const SizedBox(width: CsSpacing.md),
-              ],
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      title,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                      style: CsTypography.placeTitle.copyWith(
-                        fontSize: 17,
-                        color: AppColors.forestGreen,
-                      ),
-                    ),
-                    const SizedBox(height: 2),
-                    Text(
-                      detail,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: CsTypography.metadata.copyWith(
-                        color: AppColors.taupe,
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-              const Icon(
-                Icons.chevron_right_rounded,
-                color: AppColors.taupe,
-                size: 20,
-              ),
-            ],
-          ),
-        ),
-      ),
-    ),
   );
 }
 

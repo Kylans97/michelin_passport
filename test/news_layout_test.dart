@@ -413,7 +413,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text('IN THE NEWS'), findsOneWidget);
+      expect(find.text('In the news'), findsOneWidget);
       expect(find.text('A long title'), findsOneWidget);
       expect(find.textContaining('Interview · '), findsOneWidget);
       await tester.tap(find.text('A long title'));
@@ -428,7 +428,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text('IN THE NEWS'), findsNothing);
+      expect(find.text('In the news'), findsNothing);
     });
   });
 }
