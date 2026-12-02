@@ -1,6 +1,6 @@
 # Price categories for restaurants and hotels
 
-Status: **decided; restaurants built, not applied** (see "Built" below). Written 2026-12-02 at the product owner's
+Status: **restaurants live in production since 2026-12-02** (migration and Dutch prices); the app part ships with the next build. Hotels wait for the pilot. Written 2026-12-02 at the product owner's
 request ("Kan je een plan maken voor de prijs categorieen?"), after
 "Kunnen we de prijzen pakken van de website van de venues? We zouden dat
 straks ook voor hotels kunnen doen natuurlijk. Dat zijn andere prijs range
@@ -196,7 +196,7 @@ and the plan stops there.
    for now?
 6. **Cards:** no band on cards for now (recommended), or a small one?
 
-## Built 2026-12-02 (not applied to production)
+## Built 2026-12-02 (applied the same day)
 
 - Migration `20261102340000_add_restaurant_prices.sql`: `restaurant_prices`
   (restaurants only; hotels wait for the pilot, so the plan's

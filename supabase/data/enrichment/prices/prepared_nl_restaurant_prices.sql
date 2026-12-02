@@ -1,3 +1,5 @@
+-- APPLIED to production 2026-12-02 with the product owner's approval
+-- ("Yes, apply"); read back: 570 prices, 109 restaurants, 83 bands.
 -- Dutch menu prices, collected 2026-12-02 from each venue's own site or
 -- own booking page (nl_menu_prices_20261202.csv), classified by
 -- build_nl_prices_import.py from the venue's own words (nl_prices_import.csv

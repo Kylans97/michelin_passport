@@ -9,6 +9,9 @@ Output: prepared_nl_restaurant_prices.sql and nl_prices_import.csv (every
 
 Run:  python3 -I build_nl_prices_import.py   (from this directory)
 
+Note: the output SQL now carries an APPLIED header added by hand after
+2026-12-02; rerunning the builder would drop it.
+
 Never guesses, never converts. Classification reads only the venue's own
 words as collected (menu name and price basis):
   * kind: pairing (wine, drinks, "arrangement"), lunch_menu (the menu or

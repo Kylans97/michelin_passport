@@ -72,7 +72,7 @@ class PriceFilterControl extends StatelessWidget {
             child: Row(
               mainAxisSize: MainAxisSize.min,
               children: [
-                Icon(Icons.euro_rounded, size: 15, color: color),
+                Icon(Icons.payments_outlined, size: 15, color: color),
                 const SizedBox(width: 6),
                 Text(
                   labelFor(selected),
