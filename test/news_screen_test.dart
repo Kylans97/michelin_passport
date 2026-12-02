@@ -59,9 +59,7 @@ void main() {
     testWidgets('renders the title and subtitle, ivory/secondary, never '
         'gold', (tester) async {
       await tester.pumpWidget(
-        MaterialApp(
-          home: NewsScreen(loadArticles: () async => const []),
-        ),
+        MaterialApp(home: NewsScreen(loadArticles: () async => const [])),
       );
       final title = tester.widget<Text>(find.text('News'));
       expect(title.style?.color, AppColors.ivory);
@@ -76,9 +74,7 @@ void main() {
       tester,
     ) async {
       await tester.pumpWidget(
-        MaterialApp(
-          home: NewsScreen(loadArticles: () async => const []),
-        ),
+        MaterialApp(home: NewsScreen(loadArticles: () async => const [])),
       );
       await tester.pump();
       expect(find.byType(Scaffold), findsNothing);
@@ -93,9 +89,7 @@ void main() {
     testWidgets('no articles -> a quiet empty state, never fabricated '
         'content', (tester) async {
       await tester.pumpWidget(
-        MaterialApp(
-          home: NewsScreen(loadArticles: () async => const []),
-        ),
+        MaterialApp(home: NewsScreen(loadArticles: () async => const [])),
       );
       await tester.pump();
       expect(find.text('No stories yet.'), findsOneWidget);
@@ -104,6 +98,9 @@ void main() {
 
     testWidgets('renders one card per article, title and formatted date, '
         'newest first as returned by the repository', (tester) async {
+      tester.view.physicalSize = const Size(1170, 2532);
+      tester.view.devicePixelRatio = 3;
+      addTearDown(tester.view.reset);
       await tester.pumpWidget(
         MaterialApp(
           home: NewsScreen(
@@ -125,12 +122,13 @@ void main() {
       await tester.pump();
       expect(find.text('First'), findsOneWidget);
       expect(find.text('Second'), findsOneWidget);
+      // The lead shows the date alone, a row "Story · date" (2026-12-02).
       expect(find.text('1 September 2026'), findsOneWidget);
-      expect(find.text('1 August 2026'), findsOneWidget);
+      expect(find.text('Story · 1 August 2026'), findsOneWidget);
     });
 
-    testWidgets('an article with no image renders title+date only — no '
-        'placeholder box, no half card', (tester) async {
+    testWidgets('an article with no image renders title+date only, no '
+        'image or broken placeholder', (tester) async {
       await tester.pumpWidget(
         MaterialApp(
           home: NewsScreen(
@@ -140,17 +138,18 @@ void main() {
       );
       await tester.pump();
       expect(find.byType(Image), findsNothing);
-      expect(find.byType(AspectRatio), findsNothing);
+      expect(find.text('A Story'), findsOneWidget);
       expect(tester.takeException(), isNull);
     });
 
     testWidgets('tapping a card opens NewsArticleDetailScreen for that '
         'exact article', (tester) async {
+      tester.view.physicalSize = const Size(1170, 2532);
+      tester.view.devicePixelRatio = 3;
+      addTearDown(tester.view.reset);
       final article = _article(id: 'a1', title: 'Tap me');
       await tester.pumpWidget(
-        MaterialApp(
-          home: NewsScreen(loadArticles: () async => [article]),
-        ),
+        MaterialApp(home: NewsScreen(loadArticles: () async => [article])),
       );
       await tester.pump();
       await tester.tap(find.text('Tap me'));

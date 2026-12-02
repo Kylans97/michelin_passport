@@ -112,10 +112,11 @@ void main() {
   });
 
   group('NewsScreen', () {
-    testWidgets('Why Mantelier on top, then Interviews, then Stories', (
+    // 2026-12-02: the newest interview or story leads as an image card,
+    // the rest follow under "Earlier", the founder's piece closes the tab.
+    testWidgets('newest piece leads, then Earlier, the founder last', (
       tester,
     ) async {
-      // A phone-tall surface, so the lazily built list builds all three.
       tester.view.physicalSize = const Size(1170, 2532);
       tester.view.devicePixelRatio = 3;
       addTearDown(tester.view.reset);
@@ -123,46 +124,47 @@ void main() {
         MaterialApp(
           home: NewsScreen(
             loadArticles: () async => [
-              _article(id: 's', title: 'A story'),
+              _article(
+                id: 'w',
+                title: 'Why we built it',
+                section: NewsSection.about,
+              ),
               _article(
                 id: 'i',
                 title: 'An interview',
                 section: NewsSection.interview,
               ),
-              _article(
-                id: 'w',
-                title: 'Why we built it',
-                body: 'The reason, first.',
-                section: NewsSection.about,
-              ),
+              _article(id: 's', title: 'A story'),
             ],
           ),
         ),
       );
       await tester.pump();
-      final why = tester.getTopLeft(find.text('WHY MANTELIER')).dy;
-      final interviews = tester.getTopLeft(find.text('INTERVIEWS')).dy;
-      final stories = tester.getTopLeft(find.text('STORIES')).dy;
-      expect(why, lessThan(interviews));
-      expect(interviews, lessThan(stories));
-      expect(find.text('Why we built it'), findsOneWidget);
-      expect(find.text('The reason, first.'), findsOneWidget);
-      expect(find.text('An interview'), findsOneWidget);
-      expect(find.text('A story'), findsOneWidget);
+      expect(find.byType(NewsLeadCard), findsOneWidget);
+      expect(
+        tester.widget<NewsLeadCard>(find.byType(NewsLeadCard)).article.id,
+        'i',
+      );
+      final story = tester.getTopLeft(find.text('A story')).dy;
+      final why = tester.getTopLeft(find.text('Why we built it')).dy;
+      expect(tester.getTopLeft(find.text('Earlier')).dy, lessThan(story));
+      expect(story, lessThan(why));
+      expect(find.text('From the founder · 1 September 2026'), findsOneWidget);
+      expect(find.text('WHY MANTELIER'), findsNothing);
     });
 
-    testWidgets('an empty section is left out entirely', (tester) async {
-      await tester.pumpWidget(
-        MaterialApp(
-          home: NewsScreen(
-            loadArticles: () async => [_article(title: 'Only a story')],
-          ),
-        ),
-      );
-      await tester.pump();
-      expect(find.text('WHY MANTELIER'), findsNothing);
-      expect(find.text('INTERVIEWS'), findsNothing);
-      expect(find.text('STORIES'), findsOneWidget);
+    test('composeNewsFeed and moreNewsAfter', () {
+      final about = _article(id: 'w', section: NewsSection.about);
+      final a = _article(id: 'a');
+      final b = _article(id: 'b', section: NewsSection.interview);
+      final c = _article(id: 'c');
+      final feed = composeNewsFeed([about, a, b, c]);
+      expect(feed.lead?.id, 'a');
+      expect(feed.rest.map((x) => x.id), ['b', 'c']);
+      expect(feed.about?.id, 'w');
+      expect(composeNewsFeed([about]).lead, isNull);
+      expect(moreNewsAfter(a, [about, a, b, c]).map((x) => x.id), ['b', 'c']);
+      expect(moreNewsAfter(c, [about, a, c]).map((x) => x.id), ['a', 'w']);
     });
 
     testWidgets('the title starts at the page margin, as on Explore and '
@@ -201,6 +203,52 @@ void main() {
       );
       await tester.pump();
     }
+
+    // 2026-12-02: one meta line for every kind, and More from News.
+    testWidgets('meta line and More from News, which opens the next piece', (
+      tester,
+    ) async {
+      tester.view.physicalSize = const Size(1170, 2532);
+      tester.view.devicePixelRatio = 3;
+      addTearDown(tester.view.reset);
+      NewsArticle? opened;
+      final next = _article(id: 'n', title: 'Next one');
+      await tester.pumpWidget(
+        MaterialApp(
+          home: Builder(
+            builder: (context) => Scaffold(
+              body: TextButton(
+                onPressed: () => Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (_) => NewsArticleDetailScreen(
+                      article: _article(
+                        title: 'Why',
+                        section: NewsSection.about,
+                      ),
+                      analytics: NoopAnalyticsService(),
+                      loadVenues: () async => _noVenues,
+                      loadPhotos: () async => const [],
+                      moreArticles: [next],
+                      onOpenArticle: (a) => opened = a,
+                    ),
+                  ),
+                ),
+                child: const Text('open'),
+              ),
+            ),
+          ),
+        ),
+      );
+      await tester.tap(find.text('open'));
+      await tester.pumpAndSettle();
+      expect(find.text('FROM THE FOUNDER · 1 SEPTEMBER 2026'), findsOneWidget);
+      await tester.scrollUntilVisible(find.text('Next one'), 300);
+      expect(find.text('More from News'), findsOneWidget);
+      await tester.tap(find.text('Next one'));
+      await tester.pumpAndSettle();
+      expect(opened?.id, 'n');
+    });
 
     testWidgets('an interview shows its questions, quote and photos in place', (
       tester,

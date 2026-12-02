@@ -10,7 +10,9 @@ import '../../core/constants/app_colors.dart';
 import '../../core/theme/cs_spacing.dart';
 import '../../core/theme/cs_typography.dart';
 import '../../core/widgets/editorial_back_button.dart';
-import '../../core/widgets/linked_venue_row.dart';
+import '../../core/widgets/cs_header_drawing.dart';
+import '../../core/widgets/detail_section_heading.dart';
+import '../../core/widgets/venue_thumbnail.dart';
 import '../../data/repositories/news_repository.dart';
 import '../../models/hotel.dart';
 import '../../models/news_article.dart';
@@ -19,7 +21,7 @@ import '../../models/restaurant.dart';
 import '../hotels/hotel_detail_screen.dart';
 import '../private_chefs/private_chef_detail_screen.dart';
 import '../restaurants/restaurant_detail_screen.dart';
-import 'news_screen.dart' show formatNewsDate;
+import 'news_screen.dart' show newsMetaLine;
 import '../../core/widgets/app_network_image.dart';
 
 /// Takes an already-loaded [NewsArticle] — no second fetch-by-id round
@@ -42,12 +44,21 @@ class NewsArticleDetailScreen extends StatefulWidget {
   final Future<NewsArticleVenues> Function()? loadVenues;
   final Future<List<NewsArticlePhoto>> Function()? loadPhotos;
 
+  /// Other pieces to read next, shown as "More from News" at the foot
+  /// (2026-12-02). Empty when opened from outside the News tab.
+  final List<NewsArticle> moreArticles;
+
+  /// Opens one of [moreArticles]; null hides the section.
+  final ValueChanged<NewsArticle>? onOpenArticle;
+
   const NewsArticleDetailScreen({
     super.key,
     required this.article,
     this.analytics,
     this.loadVenues,
     this.loadPhotos,
+    this.moreArticles = const [],
+    this.onOpenArticle,
   });
 
   @override
@@ -189,10 +200,11 @@ class _NewsArticleDetailScreenState extends State<NewsArticleDetailScreen> {
                   return Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
+                      // The kind of piece and its date, the same on every
+                      // article and on the overview (2026-12-02; the
+                      // founder's piece showed a date alone).
                       Text(
-                        isInterview
-                            ? 'INTERVIEW · ${formatNewsDate(article.publishedAt).toUpperCase()}'
-                            : formatNewsDate(article.publishedAt),
+                        newsMetaLine(article).toUpperCase(),
                         style: CsTypography.eyebrow.copyWith(
                           color: AppColors.taupe,
                         ),
@@ -232,8 +244,8 @@ class _NewsArticleDetailScreenState extends State<NewsArticleDetailScreen> {
                             padding: const EdgeInsets.only(top: CsSpacing.md),
                             child: _MentionedVenuesSection(
                               title: isInterview
-                                  ? 'IN THIS INTERVIEW'
-                                  : 'MENTIONED IN THIS ARTICLE',
+                                  ? 'In this interview'
+                                  : 'Mentioned in this article',
                               venues: venues,
                               onTapRestaurant: _openRestaurant,
                               onTapHotel: _openHotel,
@@ -247,6 +259,20 @@ class _NewsArticleDetailScreenState extends State<NewsArticleDetailScreen> {
                         _NewsLinkRow(
                           url: article.linkUrl!,
                           onTap: () => _openUrl(article.linkUrl!),
+                        ),
+                      ],
+                      if (widget.onOpenArticle != null &&
+                          widget.moreArticles.isNotEmpty) ...[
+                        const SizedBox(height: CsSpacing.section),
+                        _MoreFromNews(
+                          articles: widget.moreArticles,
+                          onOpen: (next) {
+                            // Replace rather than stack: reading on from
+                            // article to article shouldn't build a long
+                            // back stack.
+                            Navigator.pop(context);
+                            widget.onOpenArticle!(next);
+                          },
                         ),
                       ],
                     ],
@@ -423,9 +449,7 @@ class _NewsBlockView extends StatelessWidget {
                 ? CsTypography.editorialLead(
                     size: 17.5,
                   ).copyWith(color: AppColors.forestGreen, height: 1.45)
-                : CsTypography.reading.copyWith(
-                    color: AppColors.textPrimary,
-                  ),
+                : CsTypography.reading.copyWith(color: AppColors.textPrimary),
           ),
         );
     }
@@ -602,35 +626,169 @@ class _MentionedVenuesSection extends StatelessWidget {
     required this.onTapChef,
   });
 
+  // Each place as a row with its photo or drawing, its name in the serif
+  // and what it is under it, hairlines between (2026-12-02; a name alone
+  // in a bordered box before).
   @override
   Widget build(BuildContext context) {
     final rows = <Widget>[
-      for (final restaurant in venues.restaurants)
-        LinkedVenueRow(
-          name: restaurant.name,
-          onTap: () => onTapRestaurant(restaurant),
+      for (final r in venues.restaurants)
+        _LightRow(
+          thumbnail: VenueThumbnail(
+            imageUrl: r.cardImageUrl,
+            framing: r.cardFraming,
+            drawing: HeaderDrawing.restaurant(r.id),
+            size: 52,
+          ),
+          title: r.name,
+          detail: ['Restaurant', r.cityName].join(' · '),
+          onTap: () => onTapRestaurant(r),
         ),
-      for (final hotel in venues.hotels)
-        LinkedVenueRow(name: hotel.name, onTap: () => onTapHotel(hotel)),
-      for (final chef in venues.chefs)
-        LinkedVenueRow(name: chef.displayName, onTap: () => onTapChef(chef)),
+      for (final h in venues.hotels)
+        _LightRow(
+          thumbnail: VenueThumbnail(
+            imageUrl: h.cardImageUrl,
+            framing: h.cardFraming,
+            drawing: HeaderDrawing.hotel(h.id),
+            size: 52,
+          ),
+          title: h.name,
+          detail: ['Hotel', h.cityName].join(' · '),
+          onTap: () => onTapHotel(h),
+        ),
+      for (final c in venues.chefs)
+        _LightRow(
+          thumbnail: VenueThumbnail(
+            imageUrl: c.profileImageUrl,
+            drawing: HeaderDrawing.privateChef(c.id),
+            size: 52,
+          ),
+          title: c.displayName,
+          detail: ['Private chef', ?c.homeCity].join(' · '),
+          onTap: () => onTapChef(c),
+        ),
     ];
-
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(
-          title,
-          style: CsTypography.eyebrow.copyWith(color: AppColors.taupe),
-        ),
-        const SizedBox(height: CsSpacing.md),
-        for (var i = 0; i < rows.length; i++) ...[
-          if (i > 0) const SizedBox(height: CsSpacing.sm),
-          rows[i],
-        ],
+        DetailSectionHeading(title),
+        const SizedBox(height: CsSpacing.sm),
+        ...rows,
       ],
     );
   }
+}
+
+/// "More from News": the next pieces to read, as rows.
+class _MoreFromNews extends StatelessWidget {
+  final List<NewsArticle> articles;
+  final ValueChanged<NewsArticle> onOpen;
+
+  const _MoreFromNews({required this.articles, required this.onOpen});
+
+  @override
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.start,
+    children: [
+      const DetailSectionHeading('More from News'),
+      const SizedBox(height: CsSpacing.sm),
+      for (final a in articles)
+        _LightRow(
+          thumbnail: (a.imageUrl ?? '').isEmpty
+              ? null
+              : ClipRRect(
+                  borderRadius: BorderRadius.circular(4),
+                  child: SizedBox(
+                    width: 52,
+                    height: 52,
+                    child: AppNetworkImage(
+                      a.imageUrl!,
+                      fit: BoxFit.cover,
+                      alignment: Alignment(a.alignmentX, a.alignmentY),
+                      errorBuilder: (_, _, _) =>
+                          const ColoredBox(color: AppColors.forestGreen),
+                    ),
+                  ),
+                ),
+          title: a.shortTitle,
+          detail: newsMetaLine(a),
+          onTap: () => onOpen(a),
+        ),
+    ],
+  );
+}
+
+/// A row on the article's ivory page: thumbnail, serif title, one line of
+/// detail, a quiet chevron, a hairline above.
+class _LightRow extends StatelessWidget {
+  final Widget? thumbnail;
+  final String title;
+  final String detail;
+  final VoidCallback onTap;
+
+  const _LightRow({
+    required this.thumbnail,
+    required this.title,
+    required this.detail,
+    required this.onTap,
+  });
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+    button: true,
+    label: '$title, $detail',
+    excludeSemantics: true,
+    child: Material(
+      type: MaterialType.transparency,
+      child: InkWell(
+        onTap: onTap,
+        child: Container(
+          decoration: const BoxDecoration(
+            border: Border(top: BorderSide(color: AppColors.subtleBorderLight)),
+          ),
+          padding: const EdgeInsets.symmetric(vertical: CsSpacing.md),
+          child: Row(
+            children: [
+              if (thumbnail case final t?) ...[
+                t,
+                const SizedBox(width: CsSpacing.md),
+              ],
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      title,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: CsTypography.placeTitle.copyWith(
+                        fontSize: 17,
+                        color: AppColors.forestGreen,
+                      ),
+                    ),
+                    const SizedBox(height: 2),
+                    Text(
+                      detail,
+                      maxLines: 1,
+                      overflow: TextOverflow.ellipsis,
+                      style: CsTypography.metadata.copyWith(
+                        color: AppColors.taupe,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              const Icon(
+                Icons.chevron_right_rounded,
+                color: AppColors.taupe,
+                size: 20,
+              ),
+            ],
+          ),
+        ),
+      ),
+    ),
+  );
 }
 
 /// The one optional outbound link — same 52px tappable-row shape as
