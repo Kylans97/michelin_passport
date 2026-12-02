@@ -63,31 +63,41 @@ class PassportBackCoverPage extends StatelessWidget {
                 children: [
                   const SizedBox(height: 12),
                   CsMastheadLogo(size: 22, tint: AppColors.forestGreen),
-                  const SizedBox(height: 24),
-                  _ViewAllLink(onTap: onViewAll),
-                  const SizedBox(height: 28),
-                  Container(width: 40, height: 1, color: AppColors.hairlineOnPaper),
                   const SizedBox(height: 20),
-                  Text(
-                    'BROWSE BY TYPE',
-                    style: CsFonts.sans(
-                      color: AppColors.textSecondary,
-                      fontSize: 9.5,
-                      fontWeight: FontWeight.w600,
-                      letterSpacing: 9.5 * 0.12,
+                  // A booklet's index page (2026-12-02): every visit, then
+                  // each kind, as serif lines with hairlines between them,
+                  // instead of an underlined link over a cluster of pills.
+                  // Scales down on a small booklet rather than overflow.
+                  Expanded(
+                    child: FittedBox(
+                      fit: BoxFit.scaleDown,
+                      alignment: Alignment.topCenter,
+                      child: SizedBox(
+                        width: size.width - 48,
+                        child: Column(
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            _IndexLine(
+                              label: 'All your visits',
+                              strong: true,
+                              onTap: onViewAll,
+                            ),
+                            for (final type in PassportFilterType.values) ...[
+                              Container(
+                                height: 1,
+                                color: AppColors.hairlineOnPaper,
+                              ),
+                              _IndexLine(
+                                label: type.label,
+                                onTap: () => onFilterTap(type),
+                              ),
+                            ],
+                          ],
+                        ),
+                      ),
                     ),
                   ),
-                  const SizedBox(height: 14),
-                  Wrap(
-                    spacing: 10,
-                    runSpacing: 10,
-                    alignment: WrapAlignment.center,
-                    children: [
-                      for (final type in PassportFilterType.values)
-                        _FilterChip(type: type, onTap: () => onFilterTap(type)),
-                    ],
-                  ),
-                  const Spacer(),
+                  const SizedBox(height: 12),
                   Text(
                     'Thank you for exploring your\ngastronomic journey with Mantelier',
                     textAlign: TextAlign.center,
@@ -126,78 +136,46 @@ class PassportBackCoverPage extends StatelessWidget {
   }
 }
 
-class _ViewAllLink extends StatelessWidget {
+/// One line of the back page's index: a serif label and a quiet chevron.
+class _IndexLine extends StatelessWidget {
+  final String label;
+  final bool strong;
   final VoidCallback onTap;
-  const _ViewAllLink({required this.onTap});
+  const _IndexLine({
+    required this.label,
+    required this.onTap,
+    this.strong = false,
+  });
 
   @override
   Widget build(BuildContext context) => Semantics(
     button: true,
-    label: 'View all visits',
+    label: label,
+    excludeSemantics: true,
     child: Material(
       type: MaterialType.transparency,
       child: InkWell(
         onTap: onTap,
         child: Padding(
-          padding: const EdgeInsets.symmetric(vertical: 6, horizontal: 4),
-          child: ExcludeSemantics(
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Text(
-                  'View all visits',
+          padding: const EdgeInsets.symmetric(vertical: 10),
+          child: Row(
+            children: [
+              Expanded(
+                child: Text(
+                  label,
                   style: CsFonts.serif(
                     color: AppColors.forestGreen,
-                    fontSize: 18,
-                    fontWeight: FontWeight.w600,
-                    decoration: TextDecoration.underline,
-                    decorationColor: AppColors.forestGreen,
+                    fontSize: strong ? 18 : 15.5,
+                    fontWeight: strong ? FontWeight.w600 : FontWeight.w400,
                   ),
                 ),
-                const SizedBox(width: 6),
-                const Icon(
-                  Icons.arrow_forward_rounded,
-                  color: AppColors.forestGreen,
-                  size: 18,
-                ),
-              ],
-            ),
-          ),
-        ),
-      ),
-    ),
-  );
-}
-
-class _FilterChip extends StatelessWidget {
-  final PassportFilterType type;
-  final VoidCallback onTap;
-  const _FilterChip({required this.type, required this.onTap});
-
-  @override
-  Widget build(BuildContext context) => Semantics(
-    button: true,
-    label: type.label,
-    child: Material(
-      type: MaterialType.transparency,
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(20),
-        child: ExcludeSemantics(
-          child: Container(
-            padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
-            decoration: BoxDecoration(
-              border: Border.all(color: AppColors.forestGreen, width: 1),
-              borderRadius: BorderRadius.circular(20),
-            ),
-            child: Text(
-              type.label,
-              style: CsFonts.sans(
-                color: AppColors.forestGreen,
-                fontSize: 12.5,
-                fontWeight: FontWeight.w600,
               ),
-            ),
+              const Icon(
+                Icons.chevron_right_rounded,
+                color: AppColors.textSecondary,
+                size: 18,
+              ),
+            ],
           ),
         ),
       ),
