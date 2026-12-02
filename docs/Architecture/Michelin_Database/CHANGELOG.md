@@ -6,6 +6,20 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-12-02 — Cuisines for 20 Mantelier Selection restaurants; Omakase
+
+| | |
+|---|---|
+| Applied | 2026-12-02, to production, at the product owner's request ("er missen nog best wel een aantal keukens bij mantelier selection restaurants, kan je die toevoegen?"). One guarded transaction; read back: 26 cuisine rows on 20 restaurants, `restaurants.cuisine_id` set where empty |
+| Migration | None. Data SQL only, including one new `cuisines` row |
+| Data files | `supabase/data/enrichment/editorial_selection/cuisines_20261202.csv`, `build_cuisines_20261202.py`, `prepared_cuisines_20261202.sql` |
+
+**Sources.** No MICHELIN page for any of them, so every cuisine is `editorial`: the restaurant's own words (`source_label`) with an independent source that agrees, or, for seven, the owner's approval of the own words alone. **Omakase** is a new cuisine in the Japanese family (owner: "Sushi Oodo is Omakase, the other sushi place too"; Sushi Misaki and Tewatashi Sushi by the follow-up answer; Umeno by its own "Japanese Omakase"). 13 Selection restaurants stay without a cuisine on purpose.
+
+**Found, not changed:** Xanglot and Dynamit have moved (their own sites); John Dory's and Xanglot's MICHELIN pages now return 404.
+
+---
+
 # 2026-12-02 — Opening dates for the Selection; Fresh find
 
 | | |

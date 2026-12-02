@@ -1,0 +1,149 @@
+cuisine_id,cuisine_name,family
+320,African,African
+398,North African,African
+413,Senegalese,African
+323,American,American
+324,American Contemporary,American
+340,Californian,American
+351,Creole,American
+383,Italian-American,American
+399,North American,American
+422,Southern,American
+327,Asian,Asian
+328,Asian Contemporary,Asian
+329,Asian Influences,Asian
+361,Dumplings,Asian
+336,Belgian,Belgian & Dutch
+338,British Contemporary,British & Irish
+349,Creative British,British & Irish
+380,Irish,British & Irish
+394,Modern British,British & Irish
+432,Traditional British,British & Irish
+321,Alpine,Central & Eastern European
+332,Austrian,Central & Eastern European
+369,German,Central & Eastern European
+377,Hungarian,Central & Eastern European
+403,Polish,Central & Eastern European
+409,Russian,Central & Eastern European
+426,Swiss,Central & Eastern European
+335,Beijing Cuisine,Chinese
+161,Cantonese,Chinese
+342,Cantonese Roast Meats,Chinese
+344,Chao Zhou,Chinese
+345,Chinese,Chinese
+346,Chinese Contemporary,Chinese
+358,Dim Sum,Chinese
+359,Dongbei,Chinese
+360,Duck Specialities,Chinese
+367,Fujian,Chinese
+372,Hang Zhou,Chinese
+374,Huaiyang,Chinese
+375,Hui Cuisine,Chinese
+376,Hunanese,Chinese
+386,Jiangsu Cuisine,Chinese
+387,Jiangzhe,Chinese
+396,Ningbo,Chinese
+397,Noodles and Congee,Chinese
+414,Shandong,Chinese
+415,Shanghainese,Chinese
+417,Shun Tak,Chinese
+418,Sichuan,Chinese
+427,Taiwanese,Chinese
+428,Taiwanese contemporary,Chinese
+429,Taizhou,Chinese
+439,Zhejiang,Chinese
+315,Classic Cuisine,Classic & traditional
+317,Country cooking,Classic & traditional
+373,Home Cooking,Classic & traditional
+407,Regional Cuisine,Classic & traditional
+408,Regional European,Classic & traditional
+314,Traditional Cuisine,Classic & traditional
+322,Alsatian,French
+168,Classic French,French
+348,Corsican,French
+350,Creative French,French
+197,French,French
+204,French Contemporary,French
+241,Modern French,French
+406,Provençal,French
+330,Asian and Western,Fusion & international
+213,Fusion,Fusion & international
+219,International,Fusion & international
+382,Italian and Japanese,Fusion & international
+416,Sharing,Fusion & international
+438,World Cuisine,Fusion & international
+333,Barbecue,Grill & meat
+371,Grills,Grill & meat
+316,Meats and Grills,Grill & meat
+404,Pork,Grill & meat
+424,Steakhouse,Grill & meat
+378,Indian,Indian & South Asian
+400,Pakistani,Indian & South Asian
+326,Apulian,Italian
+339,Calabrian,Italian
+341,Campanian,Italian
+353,Cuisine from Abruzzo,Italian
+354,Cuisine from Romagna,Italian
+355,Cuisine from the Aosta Valley,Italian
+356,Cuisine from the Marches,Italian
+362,Emilian,Italian
+223,Italian,Italian
+224,Italian Contemporary,Italian
+390,Ligurian,Italian
+391,Lombardian,Italian
+402,Piedmontese,Italian
+410,Sardinian,Italian
+419,Sicilian,Italian
+434,Tuscan,Italian
+435,Umbrian,Italian
+226,Japanese,Japanese
+384,Japanese Contemporary,Japanese
+385,Japanese Tempura,Japanese
+275,Sushi,Japanese
+278,Tempura,Japanese
+430,Teppanyaki,Japanese
+292,Yakitori,Japanese
+388,Korean,Korean
+233,Korean Contemporary,Korean
+337,Brazilian,Latin American
+347,Colombian,Latin American
+352,Cuban,Latin American
+389,Latin American,Latin American
+237,Mexican,Latin American
+401,Peruvian,Latin American
+421,South American,Latin American
+363,Emirati Cuisine,Mediterranean & Middle Eastern
+370,Greek,Mediterranean & Middle Eastern
+381,Israeli,Mediterranean & Middle Eastern
+392,Mediterranean Cuisine,Mediterranean & Middle Eastern
+393,Middle Eastern,Mediterranean & Middle Eastern
+433,Turkish,Mediterranean & Middle Eastern
+170,Contemporary,Modern & creative
+308,Creative,Modern & creative
+364,European,Modern & creative
+193,European Contemporary,Modern & creative
+379,Innovative,Modern & creative
+395,Modern Cuisine,Modern & creative
+357,Danish,Nordic
+411,Scandinavian,Nordic
+425,Swedish,Nordic
+405,Portuguese,Portuguese
+366,Fish and Seafood,Seafood
+267,Seafood,Seafood
+319,Farm to table,Seasonal & farm-to-table
+318,Organic,Seasonal & farm-to-table
+412,Seasonal Cuisine,Seasonal & farm-to-table
+365,Filipino,Southeast Asian
+420,Singaporean,Southeast Asian
+431,Thai,Southeast Asian
+437,Vietnamese,Southeast Asian
+325,Andalusian,Spanish
+331,Asturian,Spanish
+334,Basque,Spanish
+343,Castilian,Spanish
+162,Catalan,Spanish
+368,Galician,Spanish
+423,Spanish,Spanish
+272,Spanish Contemporary,Spanish
+436,Vegan,Vegetarian & plant-based
+287,Vegetarian,Vegetarian & plant-based
