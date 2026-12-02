@@ -101,3 +101,5 @@ Tacite's Instagram (`tacite.amsterdam`) was supplied by the product owner on
 Found on the way: Xanglot has moved to Carrer de l'Almirall 14 and Dynamit to Calle Dos Aceras 1 (their own sites); the catalogue addresses were not changed here.
 
 Later the same day: **Hatsune** (`rest_4222`) gets Omakase on the owner's word ("Hatsune is also Omakase"), `prepared_cuisine_hatsune_20261202.sql`, applied and read back. 12 Selection restaurants remain without a cuisine.
+
+Then, on the owner's word that own words alone may do ("and if you can pull something from the websites of the rest"): Familjen (Scandinavian), Bono Lisboa (Creative, Contemporary), Fyr (Contemporary) and Bar Bet (Seasonal Cuisine), `prepared_cuisines_20261202b.sql`, applied and read back. Eight stay blank because their own sites describe a format or their produce, not a cuisine: Bar Bordell, Dynamit, Élan (checked by the owner too), La Perla, Oocker, Parea, Remouillage, Sala de Despiece.
