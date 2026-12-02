@@ -16,6 +16,7 @@ import '../../core/widgets/venue_thumbnail.dart';
 import '../../data/repositories/news_repository.dart';
 import '../../models/hotel.dart';
 import '../../models/news_article.dart';
+import '../../models/photo_framing.dart';
 import '../../models/private_chef.dart';
 import '../../models/restaurant.dart';
 import '../hotels/hotel_detail_screen.dart';
@@ -659,7 +660,11 @@ class _MentionedVenuesSection extends StatelessWidget {
       for (final c in venues.chefs)
         _LightRow(
           thumbnail: VenueThumbnail(
-            imageUrl: c.profileImageUrl,
+            imageUrl: venues.chefPhotos[c.id]?.imageUrl ?? c.profileImageUrl,
+            framing: switch (venues.chefPhotos[c.id]) {
+              final p? => p.isCard ? p.cardFraming : p.framing,
+              null => PhotoFraming.center,
+            },
             drawing: HeaderDrawing.privateChef(c.id),
             size: 52,
           ),

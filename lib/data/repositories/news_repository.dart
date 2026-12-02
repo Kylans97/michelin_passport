@@ -4,7 +4,9 @@ import '../../models/news_article.dart';
 import '../../models/private_chef.dart';
 import '../../models/restaurant.dart';
 import 'hotel_repository.dart' show hotelFullColumns;
-import 'private_chef_repository.dart' show privateChefFullColumns;
+import '../../models/private_chef_photo.dart';
+import 'private_chef_repository.dart'
+    show PrivateChefRepository, privateChefFullColumns;
 import 'restaurant_repository.dart' show restaurantFullColumns;
 
 /// News V1. Publishing happens by hand, via the Supabase dashboard as
@@ -145,10 +147,21 @@ class NewsRepository {
                 ],
               );
 
+    // A chef's face lives in private_chef_photos, not profile_image_url
+    // (empty for every chef onboarded through the photo flow), so the row
+    // took the line drawing (2026-12-02, Lucas de Jager). Same lookup the
+    // Private Chefs list uses; a failure just leaves the drawing.
+    final chefPhotosFuture = chefIds.isEmpty
+        ? Future.value(const <String, PrivateChefPhoto>{})
+        : PrivateChefRepository(_client)
+              .getCoverPhotos(chefIds)
+              .catchError((Object _) => const <String, PrivateChefPhoto>{});
+
     return NewsArticleVenues(
       restaurants: await restaurantsFuture,
       hotels: await hotelsFuture,
       chefs: await chefsFuture,
+      chefPhotos: await chefPhotosFuture,
     );
   }
 }
@@ -162,10 +175,15 @@ class NewsArticleVenues {
   final List<Hotel> hotels;
   final List<PrivateChef> chefs;
 
+  /// Each chef's card photo (else cover) by chef id; a chef without one is
+  /// absent.
+  final Map<String, PrivateChefPhoto> chefPhotos;
+
   const NewsArticleVenues({
     required this.restaurants,
     required this.hotels,
     required this.chefs,
+    this.chefPhotos = const {},
   });
 
   bool get isEmpty => restaurants.isEmpty && hotels.isEmpty && chefs.isEmpty;

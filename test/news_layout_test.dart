@@ -8,7 +8,10 @@ import 'package:michelin_passport/data/repositories/news_repository.dart';
 import 'package:michelin_passport/features/news/news_article_detail_screen.dart';
 import 'package:michelin_passport/features/news/news_screen.dart';
 import 'package:michelin_passport/features/news/widgets/news_mentions_section.dart';
+import 'package:michelin_passport/core/widgets/venue_thumbnail.dart';
 import 'package:michelin_passport/models/news_article.dart';
+import 'package:michelin_passport/models/private_chef.dart';
+import 'package:michelin_passport/models/private_chef_photo.dart';
 
 NewsArticle _article({
   String id = 'a1',
@@ -248,6 +251,51 @@ void main() {
       await tester.tap(find.text('Next one'));
       await tester.pumpAndSettle();
       expect(opened?.id, 'n');
+    });
+
+    // 2026-12-02: a chef's face is in private_chef_photos, not
+    // profile_image_url; the mention row showed the line drawing.
+    testWidgets('a mentioned chef shows their photo, not the drawing', (
+      tester,
+    ) async {
+      tester.view.physicalSize = const Size(1170, 2532);
+      tester.view.devicePixelRatio = 3;
+      addTearDown(tester.view.reset);
+      await tester.pumpWidget(
+        MaterialApp(
+          home: NewsArticleDetailScreen(
+            article: _article(section: NewsSection.interview),
+            analytics: NoopAnalyticsService(),
+            loadPhotos: () async => const [],
+            loadVenues: () async => const NewsArticleVenues(
+              restaurants: [],
+              hotels: [],
+              chefs: [
+                PrivateChef(
+                  id: 'c1',
+                  slug: 'lucas',
+                  displayName: 'Lucas de Jager',
+                  homeCity: 'Breda',
+                  travelAvailable: true,
+                  priceOnRequest: true,
+                ),
+              ],
+              chefPhotos: {
+                'c1': PrivateChefPhoto(
+                  id: 'p1',
+                  privateChefId: 'c1',
+                  imageUrl: 'https://example.test/lucas.jpg',
+                ),
+              },
+            ),
+          ),
+        ),
+      );
+      await tester.pump();
+      await tester.scrollUntilVisible(find.text('Lucas de Jager'), 300);
+      expect(find.text('Private chef · Breda'), findsOneWidget);
+      final thumb = tester.widget<VenueThumbnail>(find.byType(VenueThumbnail));
+      expect(thumb.imageUrl, 'https://example.test/lucas.jpg');
     });
 
     testWidgets('an interview shows its questions, quote and photos in place', (
