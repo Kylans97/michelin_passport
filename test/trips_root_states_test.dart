@@ -31,7 +31,7 @@ Widget _header(VoidCallback onCreateTrip) => Row(
   children: [
     const Expanded(
       child: CsSectionTitle(
-        'YOUR TRIPS',
+        'Your trips',
         color: AppColors.textOnDark,
         maxLines: 1,
         overflow: TextOverflow.ellipsis,
@@ -99,7 +99,7 @@ void main() {
         'button, no separate title/subtitle (owned by the shared Passport '
         'header now)', (tester) async {
       await tester.pumpWidget(_wrap(_header(() {})));
-      expect(find.text('YOUR TRIPS'), findsOneWidget);
+      expect(find.text('Your trips'), findsOneWidget);
       expect(find.byIcon(Icons.add_rounded), findsOneWidget);
       expect(find.byType(BackButton), findsNothing);
       expect(tester.takeException(), isNull);
@@ -148,7 +148,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text('YOUR TRIPS'), findsOneWidget);
+      expect(find.text('Your trips'), findsOneWidget);
     });
 
     testWidgets('visible on error', (tester) async {
@@ -164,7 +164,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text('YOUR TRIPS'), findsOneWidget);
+      expect(find.text('Your trips'), findsOneWidget);
     });
 
     testWidgets('visible in the empty state — Create trip in the header is '
@@ -181,7 +181,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text('YOUR TRIPS'), findsOneWidget);
+      expect(find.text('Your trips'), findsOneWidget);
       expect(find.text(_emptyHeadline), findsOneWidget);
       await tester.tap(find.byIcon(Icons.add_rounded));
       expect(headerCtaTapped, isTrue);
@@ -194,7 +194,7 @@ void main() {
           _bodyShell(ListView(children: const [Text('a trip card stand-in')])),
         ),
       );
-      expect(find.text('YOUR TRIPS'), findsOneWidget);
+      expect(find.text('Your trips'), findsOneWidget);
     });
   });
 

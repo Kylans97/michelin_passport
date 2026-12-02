@@ -229,18 +229,16 @@ class _MapButton extends StatelessWidget {
       child: InkWell(
         onTap: onTap,
         borderRadius: BorderRadius.circular(CsRadius.medium),
+        // A plain icon since 2026-12-02, no bordered box: the box made
+        // it the loudest thing in the header.
         child: Container(
           width: 44,
           height: 44,
-          decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(CsRadius.medium),
-            border: Border.all(color: AppColors.subtleBorderDark),
-          ),
           alignment: Alignment.center,
           child: const Icon(
             Icons.public_outlined,
             color: AppColors.textOnDark,
-            size: 20,
+            size: 22,
           ),
         ),
       ),
@@ -333,12 +331,14 @@ class _LocalTabItem extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.symmetric(vertical: 4),
               child: Text(
-                label.toUpperCase(),
+                // Sentence case since 2026-12-02: five uppercase labels
+                // filled the row edge to edge and read as shouting.
+                label,
                 textAlign: TextAlign.center,
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: CsTypography.navigation.copyWith(
-                  fontSize: 13.5,
+                  fontSize: 15,
                   letterSpacing: 0,
                   color: active ? AppColors.ivory : AppColors.secondaryOnDark,
                   fontWeight: active ? FontWeight.w600 : FontWeight.w500,

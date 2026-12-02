@@ -371,74 +371,78 @@ class _CellarBodyState extends State<CellarBody> {
     );
   }
 
-  Widget _label(String text) => Padding(
-    padding: const EdgeInsets.only(top: CsSpacing.xl, bottom: CsSpacing.md),
-    child: Text(
-      text.toUpperCase(),
-      style: CsTypography.eyebrow.copyWith(color: AppColors.secondaryOnDark),
-    ),
-  );
+  // A region, or the unlinked wines, as a serif heading with its count
+  // beside it in quiet sans (2026-12-02), instead of an uppercase label
+  // above every block.
+  Widget _label(String text) {
+    final cut = text.indexOf(' · ');
+    final head = cut < 0 ? text : text.substring(0, cut);
+    final rest = cut < 0 ? null : text.substring(cut + 3);
+    return Padding(
+      padding: const EdgeInsets.only(top: CsSpacing.xl, bottom: CsSpacing.md),
+      child: Text.rich(
+        TextSpan(
+          children: [
+            TextSpan(
+              text: head,
+              style: CsTypography.placeTitle.copyWith(
+                color: AppColors.textOnDark,
+                fontSize: 19,
+              ),
+            ),
+            if (rest != null)
+              TextSpan(
+                text: '   $rest',
+                style: CsTypography.metadata.copyWith(
+                  color: AppColors.secondaryOnDark,
+                ),
+              ),
+          ],
+        ),
+      ),
+    );
+  }
 }
 
+/// The Cellar's figures as one line (2026-12-02), "2 wines · 1 estate ·
+/// 1 region", the numbers in the serif, the way the profile's journey line
+/// reads, instead of three boxed tiles.
 class _CellarStats extends StatelessWidget {
   const _CellarStats({required this.cellar});
 
   final Cellar cellar;
 
   @override
-  Widget build(BuildContext context) => Row(
-    children: [
-      Expanded(
-        child: _Stat(value: cellar.wineCount, unit: 'wines'),
+  Widget build(BuildContext context) {
+    String n(int v, String one, String many) => v == 1 ? one : many;
+    final parts = [
+      (cellar.wineCount, n(cellar.wineCount, 'wine', 'wines')),
+      (cellar.estateCount, n(cellar.estateCount, 'estate', 'estates')),
+      (cellar.regionCount, n(cellar.regionCount, 'region', 'regions')),
+    ];
+    final number = CsTypography.placeTitle.copyWith(
+      color: AppColors.textOnDark,
+      fontSize: 22,
+    );
+    final word = CsTypography.metadata.copyWith(
+      color: AppColors.secondaryOnDark,
+    );
+    return Semantics(
+      label: [for (final p in parts) '${p.$1} ${p.$2}'].join(', '),
+      excludeSemantics: true,
+      child: Text.rich(
+        TextSpan(
+          children: [
+            for (var i = 0; i < parts.length; i++) ...[
+              if (i > 0) TextSpan(text: '   ·   ', style: word),
+              TextSpan(text: '${parts[i].$1}', style: number),
+              TextSpan(text: ' ${parts[i].$2}', style: word),
+            ],
+          ],
+        ),
       ),
-      const SizedBox(width: CsSpacing.sm),
-      Expanded(
-        child: _Stat(value: cellar.estateCount, unit: 'estates'),
-      ),
-      const SizedBox(width: CsSpacing.sm),
-      Expanded(
-        child: _Stat(value: cellar.regionCount, unit: 'regions'),
-      ),
-    ],
-  );
-}
-
-class _Stat extends StatelessWidget {
-  const _Stat({required this.value, required this.unit});
-
-  final int value;
-  final String unit;
-
-  @override
-  Widget build(BuildContext context) => Semantics(
-    label: '$value $unit',
-    excludeSemantics: true,
-    child: Container(
-      padding: const EdgeInsets.all(CsSpacing.md),
-      decoration: BoxDecoration(
-        color: AppColors.greenSurface,
-        borderRadius: BorderRadius.circular(CsRadius.medium),
-        border: Border.all(color: AppColors.subtleBorderDark),
-      ),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.start,
-        children: [
-          Text(
-            '$value',
-            style: CsTypography.largeMetric.copyWith(
-              color: AppColors.textOnDark,
-            ),
-          ),
-          Text(
-            unit,
-            style: CsTypography.metadata.copyWith(
-              color: AppColors.secondaryOnDark,
-            ),
-          ),
-        ],
-      ),
-    ),
-  );
+    );
+  }
 }
 
 class _EstateCard extends StatelessWidget {

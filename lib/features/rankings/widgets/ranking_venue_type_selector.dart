@@ -84,9 +84,11 @@ class _Segment extends StatelessWidget {
         ),
         child: Text(
           label,
-          style: CsFonts.serif(
+          // Sans since 2026-12-02, as the Overall and year controls beside
+          // it: a control, not a name.
+          style: CsFonts.sans(
             color: selected ? AppColors.deepGreen : AppColors.textOnDark,
-            fontSize: 13.5,
+            fontSize: 14.5,
             fontWeight: FontWeight.w600,
           ),
         ),

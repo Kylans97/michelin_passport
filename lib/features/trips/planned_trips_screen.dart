@@ -314,7 +314,7 @@ class _TripsBodyState extends State<TripsBody> {
               0,
             ),
             child: TripSectionHeader(
-              title: 'YOUR TRIPS',
+              title: 'Your trips',
               subtitle: 'Journeys planned around the table.',
               trailing: TripTextAction(label: 'New trip', onTap: _createTrip),
             ),

@@ -94,8 +94,13 @@ int _activeIndex(WidgetTester tester) =>
 // _PassportLocalTabBar's doc comment) means a tab past the visible edge
 // needs scrolling into view before it can be tapped, exactly as a real
 // user would need to scroll it — ensureVisible does that.
+// A tab by its label: since 2026-12-02 the labels are sentence case, so
+// the Passport tab's label is the same text as the page title above it.
+Finder _tab(String label) =>
+    find.descendant(of: find.byType(InkWell), matching: find.text(label)).first;
+
 Future<void> _tapTab(WidgetTester tester, String label) async {
-  final finder = find.text(label);
+  final finder = _tab(label);
   await tester.ensureVisible(finder);
   await tester.pump();
   await tester.tap(finder);
@@ -108,12 +113,12 @@ void main() {
       final h = _Harness();
       await tester.pumpWidget(h.wrap());
 
-      expect(find.text('Passport'), findsOneWidget);
+      expect(find.text('Passport'), findsNWidgets(2)); // title and tab
       expect(
         find.text('Your collection of remarkable places.'),
         findsOneWidget,
       );
-      expect(find.text('PASSPORT'), findsOneWidget);
+      expect(find.text('Passport'), findsNWidgets(2)); // title and tab
       expect(find.text('FAKE PASSPORT BODY'), findsOneWidget);
       expect(_activeIndex(tester), 0);
 
@@ -133,16 +138,22 @@ void main() {
       final h = _Harness();
       await tester.pumpWidget(h.wrap());
 
-      await _tapTab(tester, 'WISHLISTS');
+      await _tapTab(tester, 'Wishlists');
       await tester.pump();
 
-      expect(find.text('Passport'), findsOneWidget); // header persists
+      expect(
+        find.text('Passport'),
+        findsNWidgets(2),
+      ); // title and tab // header persists
       expect(
         find.text('Your collection of remarkable places.'),
         findsOneWidget,
       );
-      expect(find.text('PASSPORT'), findsOneWidget); // tab bar persists
-      expect(find.text('WISHLISTS'), findsOneWidget);
+      expect(
+        find.text('Passport'),
+        findsNWidgets(2),
+      ); // title and tab // tab bar persists
+      expect(find.text('Wishlists'), findsOneWidget);
       expect(_activeIndex(tester), 2);
       expect(h.wishlistInits.value, 1);
 
@@ -161,7 +172,7 @@ void main() {
       final h = _Harness();
       await tester.pumpWidget(h.wrap());
 
-      await _tapTab(tester, 'CELLAR');
+      await _tapTab(tester, 'Cellar');
       await tester.pump();
 
       expect(find.text('FAKE CELLAR BODY'), findsOneWidget);
@@ -177,10 +188,10 @@ void main() {
       final h = _Harness();
       await tester.pumpWidget(h.wrap());
 
-      await _tapTab(tester, 'RANKING');
+      await _tapTab(tester, 'Ranking');
       await tester.pump();
 
-      expect(find.text('Passport'), findsOneWidget);
+      expect(find.text('Passport'), findsNWidgets(2)); // title and tab
       expect(_activeIndex(tester), 3);
       expect(h.rankingInits.value, 1);
       expect(find.byType(BackButton), findsNothing);
@@ -193,10 +204,10 @@ void main() {
       final h = _Harness();
       await tester.pumpWidget(h.wrap());
 
-      await _tapTab(tester, 'TRIPS');
+      await _tapTab(tester, 'Trips');
       await tester.pump();
 
-      expect(find.text('Passport'), findsOneWidget);
+      expect(find.text('Passport'), findsNWidgets(2)); // title and tab
       expect(_activeIndex(tester), 4);
       expect(h.tripsInits.value, 1);
       expect(find.byType(BackButton), findsNothing);
@@ -214,13 +225,13 @@ void main() {
       await tester.pumpWidget(h.wrap());
 
       for (final label in [
-        'CELLAR',
-        'WISHLISTS',
-        'RANKING',
-        'TRIPS',
-        'PASSPORT',
-        'WISHLISTS',
-        'PASSPORT',
+        'Cellar',
+        'Wishlists',
+        'Ranking',
+        'Trips',
+        'Passport',
+        'Wishlists',
+        'Passport',
       ]) {
         await _tapTab(tester, label);
         await tester.pump();
@@ -235,7 +246,10 @@ void main() {
 
       // Ends back on Passport.
       expect(_activeIndex(tester), 0);
-      expect(find.text('Passport'), findsOneWidget); // never duplicated
+      expect(
+        find.text('Passport'),
+        findsNWidgets(2),
+      ); // title and tab // never duplicated
       expect(
         find.text('Your collection of remarkable places.'),
         findsOneWidget,
@@ -252,20 +266,20 @@ void main() {
       final h = _Harness();
       await tester.pumpWidget(h.wrap());
 
-      Text styleOf(String label) => tester.widget<Text>(find.text(label));
+      Text styleOf(String label) => tester.widget<Text>(_tab(label));
 
-      expect(styleOf('PASSPORT').style?.color, AppColors.ivory);
-      expect(styleOf('PASSPORT').style?.fontWeight, FontWeight.w600);
-      expect(styleOf('WISHLISTS').style?.color, AppColors.secondaryOnDark);
-      expect(styleOf('WISHLISTS').style?.fontWeight, FontWeight.w500);
+      expect(styleOf('Passport').style?.color, AppColors.ivory);
+      expect(styleOf('Passport').style?.fontWeight, FontWeight.w600);
+      expect(styleOf('Wishlists').style?.color, AppColors.secondaryOnDark);
+      expect(styleOf('Wishlists').style?.fontWeight, FontWeight.w500);
 
-      await _tapTab(tester, 'WISHLISTS');
+      await _tapTab(tester, 'Wishlists');
       await tester.pump();
 
-      expect(styleOf('WISHLISTS').style?.color, AppColors.ivory);
-      expect(styleOf('WISHLISTS').style?.fontWeight, FontWeight.w600);
-      expect(styleOf('PASSPORT').style?.color, AppColors.secondaryOnDark);
-      expect(styleOf('PASSPORT').style?.fontWeight, FontWeight.w500);
+      expect(styleOf('Wishlists').style?.color, AppColors.ivory);
+      expect(styleOf('Wishlists').style?.fontWeight, FontWeight.w600);
+      expect(styleOf('Passport').style?.color, AppColors.secondaryOnDark);
+      expect(styleOf('Passport').style?.fontWeight, FontWeight.w500);
     });
 
     for (final width in [320.0, 375.0, 390.0, 430.0]) {
@@ -274,13 +288,11 @@ void main() {
         final h = _Harness();
         await tester.pumpWidget(h.wrap(width: width));
 
-        final labels = ['PASSPORT', 'CELLAR', 'WISHLISTS', 'RANKING', 'TRIPS'];
+        final labels = ['Passport', 'Cellar', 'Wishlists', 'Ranking', 'Trips'];
         for (final label in labels) {
-          expect(find.text(label), findsOneWidget, reason: label);
+          expect(_tab(label), findsOneWidget, reason: label);
         }
-        final ys = labels
-            .map((l) => tester.getTopLeft(find.text(l)).dy)
-            .toSet();
+        final ys = labels.map((l) => tester.getTopLeft(_tab(l)).dy).toSet();
         expect(ys.length, 1, reason: 'all five sit on the same row');
         expect(tester.takeException(), isNull);
       });
@@ -291,11 +303,11 @@ void main() {
         'screen width (spaceBetween, not a fixed gap)', (tester) async {
       final h390 = _Harness();
       await tester.pumpWidget(h390.wrap(width: 390));
-      final tripsX390 = tester.getTopLeft(find.text('TRIPS')).dx;
+      final tripsX390 = tester.getTopLeft(find.text('Trips')).dx;
 
       final h430 = _Harness();
       await tester.pumpWidget(h430.wrap(width: 430));
-      final tripsX430 = tester.getTopLeft(find.text('TRIPS')).dx;
+      final tripsX430 = tester.getTopLeft(find.text('Trips')).dx;
 
       expect(
         tripsX430,

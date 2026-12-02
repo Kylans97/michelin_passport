@@ -45,7 +45,7 @@ Widget _wrap(FriendVenueVisit fv) => MaterialApp(
 );
 
 void main() {
-  testWidgets('rated visit: forest-green score, no gold text, no rank', (
+  testWidgets('rated visit: ivory score on the green, no gold, no rank', (
     tester,
   ) async {
     await tester.pumpWidget(_wrap(_fv(rating: 8)));
@@ -53,9 +53,9 @@ void main() {
     expect(find.text('Flore'), findsOneWidget);
     expect(
       tester.widget<Text>(find.text('8.0/10')).style?.color,
-      AppColors.forestGreen,
+      AppColors.ivory,
     );
-    expect(find.text('· Visited 23 Sep'), findsOneWidget);
+    expect(find.text('Visited 23 Sep'), findsOneWidget);
     for (final text in tester.widgetList<Text>(find.byType(Text))) {
       expect(text.style?.color, isNot(AppColors.gold));
     }

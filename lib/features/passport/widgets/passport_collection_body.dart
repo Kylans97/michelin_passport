@@ -364,7 +364,11 @@ class _ErrorState extends StatelessWidget {
   );
 }
 
-/// "Visited · 42 places" above the booklet.
+/// "Restaurants and hotels · 42" above the booklet, opening the list of
+/// them. It said "VISITED · 42 PLACES" until 2026-12-02, which read as the
+/// member's whole count and so disagreed with the booklet's ENTRIES and
+/// the profile's places, both of which also count events, journeys and
+/// wine estates; this list holds restaurants and hotels only.
 class _VisitedLink extends StatelessWidget {
   final int places;
   final VoidCallback onTap;
@@ -373,7 +377,7 @@ class _VisitedLink extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Semantics(
     button: true,
-    label: 'Visited, $places places',
+    label: 'Restaurants and hotels you have visited, $places',
     excludeSemantics: true,
     child: InkWell(
       onTap: onTap,
@@ -387,8 +391,8 @@ class _VisitedLink extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           children: [
             Text(
-              places == 1 ? 'VISITED · 1 PLACE' : 'VISITED · $places PLACES',
-              style: CsTypography.editorialLabel().copyWith(
+              'Restaurants and hotels · $places',
+              style: CsTypography.metadata.copyWith(
                 color: AppColors.textOnDark,
               ),
             ),

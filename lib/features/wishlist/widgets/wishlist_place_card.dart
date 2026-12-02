@@ -2,6 +2,13 @@ import 'package:flutter/material.dart';
 import '../../../core/constants/app_colors.dart';
 import '../../../core/theme/cs_spacing.dart';
 import '../../../core/theme/cs_typography.dart';
+import '../../../core/widgets/cs_header_drawing.dart';
+import '../../../core/widgets/venue_thumbnail.dart';
+import '../../../models/event.dart';
+import '../../../models/journey.dart';
+import '../../../models/passport_venue.dart';
+import '../../../models/photo_framing.dart';
+import '../../../models/vineyard.dart';
 import '../wishlist_view_model.dart';
 import 'wishlist_view_selector.dart' show wishlistViewIcon;
 
@@ -24,24 +31,19 @@ class WishlistPlaceCard extends StatelessWidget {
     final subtitle = group.isOnTheMove
         ? '$summary · they cross borders'
         : [?group.country, summary].join(' · ');
-    return Container(
-      padding: const EdgeInsets.fromLTRB(
-        CsSpacing.base,
-        CsSpacing.base,
-        CsSpacing.base,
-        CsSpacing.sm,
-      ),
-      decoration: BoxDecoration(
-        color: AppColors.forestGreen,
-        borderRadius: BorderRadius.circular(CsRadius.large),
-      ),
+    // No box since 2026-12-02: the place is a heading and its saves are
+    // rows under it with their photo or drawing, hairlines between them,
+    // the way lists of venues read everywhere else (DESIGN.md, Layout).
+    return Padding(
+      padding: const EdgeInsets.only(bottom: CsSpacing.lg),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
             group.title,
-            style: CsTypography.sectionTitle.copyWith(
+            style: CsTypography.placeTitle.copyWith(
               color: AppColors.textOnDark,
+              fontSize: 24,
             ),
           ),
           const SizedBox(height: 2),
@@ -52,8 +54,18 @@ class WishlistPlaceCard extends StatelessWidget {
             ),
           ),
           const SizedBox(height: CsSpacing.sm),
-          for (final item in group.items)
-            _PlaceRow(item: item, onTap: () => onTapItem(item.target)),
+          for (var i = 0; i < group.items.length; i++) ...[
+            if (i > 0)
+              const Divider(
+                height: 1,
+                thickness: 1,
+                color: AppColors.hairlineOnGreen,
+              ),
+            _PlaceRow(
+              item: group.items[i],
+              onTap: () => onTapItem(group.items[i].target),
+            ),
+          ],
         ],
       ),
     );
@@ -76,6 +88,63 @@ class _PlaceRow extends StatelessWidget {
     WishlistView.everything => '',
   };
 
+  /// The place's own card photo, else its line drawing; a small icon
+  /// only for something that has neither (2026-12-02, was always an icon).
+  Widget _thumbnail() {
+    const size = 52.0;
+    const radius = BorderRadius.all(Radius.circular(4));
+    final (url, framing, drawing) = switch (item.target) {
+      final PassportVenue v => (
+        v.cardImageUrl,
+        v.cardFraming,
+        switch (v) {
+          RestaurantVenue(:final restaurant) => HeaderDrawing.restaurant(
+            restaurant.id,
+          ),
+          HotelVenue(:final hotel) => HeaderDrawing.hotel(hotel.id),
+        },
+      ),
+      final Event e => (
+        e.imageUrl,
+        PhotoFraming.center,
+        HeaderDrawing.event(e.id, e.eventType),
+      ),
+      final Vineyard v => (
+        null,
+        PhotoFraming.center,
+        HeaderDrawing.vineyard(v.id),
+      ),
+      final Journey j => (
+        null,
+        PhotoFraming.center,
+        HeaderDrawing.journey(j.id, j.kind, shipType: j.shipType),
+      ),
+      _ => (null, PhotoFraming.center, null),
+    };
+    if (drawing == null) {
+      return Container(
+        width: size,
+        height: size,
+        decoration: const BoxDecoration(
+          color: AppColors.forestGreen,
+          borderRadius: radius,
+        ),
+        child: Icon(
+          wishlistViewIcon(item.kind),
+          size: 18,
+          color: AppColors.textOnDark,
+        ),
+      );
+    }
+    return VenueThumbnail(
+      imageUrl: url,
+      framing: framing,
+      drawing: drawing,
+      size: size,
+      borderRadius: radius,
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final detail = [_kindLabel, ?item.town].join(' · ');
@@ -88,19 +157,7 @@ class _PlaceRow extends StatelessWidget {
           padding: const EdgeInsets.symmetric(vertical: CsSpacing.sm),
           child: Row(
             children: [
-              Container(
-                width: 32,
-                height: 32,
-                decoration: const BoxDecoration(
-                  color: AppColors.deepGreen,
-                  shape: BoxShape.circle,
-                ),
-                child: Icon(
-                  wishlistViewIcon(item.kind),
-                  size: 16,
-                  color: AppColors.textOnDark,
-                ),
-              ),
+              _thumbnail(),
               const SizedBox(width: CsSpacing.md),
               Expanded(
                 child: Column(
@@ -112,7 +169,7 @@ class _PlaceRow extends StatelessWidget {
                       overflow: TextOverflow.ellipsis,
                       style: CsTypography.placeTitle.copyWith(
                         color: AppColors.textOnDark,
-                        fontSize: 16,
+                        fontSize: 17,
                         height: 1.3,
                       ),
                     ),

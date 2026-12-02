@@ -97,7 +97,7 @@ void main() {
       expect(find.text('ABAC'), findsOneWidget);
       expect(find.text('Barcelona 🇪🇸'), findsOneWidget);
       expect(find.text('10.0'), findsOneWidget);
-      expect(find.text('· 1 visit'), findsOneWidget);
+      expect(find.text('1 visit'), findsOneWidget);
       expect(find.byType(StarRow), findsOneWidget);
       // No "Last visit" date anywhere — removed in Passport UI Polish V2
       // for Passport's own cards and never brought back here.
@@ -147,7 +147,7 @@ void main() {
           ),
         ),
       );
-      expect(find.text('· 3 visits'), findsOneWidget);
+      expect(find.text('3 visits'), findsOneWidget);
       expect(find.byType(StarRow), findsNothing);
     });
 
@@ -181,7 +181,12 @@ void main() {
       );
       await tester.pumpWidget(
         _wrap(
-          HotelRankingCard(hotel: hotel, entry: entry, rank: 2, onReturn: () {}),
+          HotelRankingCard(
+            hotel: hotel,
+            entry: entry,
+            rank: 2,
+            onReturn: () {},
+          ),
         ),
       );
       expect(find.text('2'), findsOneWidget);
@@ -189,7 +194,7 @@ void main() {
       expect(find.text('Test Hotel'), findsOneWidget);
       expect(find.text('Paris 🇫🇷'), findsOneWidget);
       expect(find.text('9.0'), findsOneWidget);
-      expect(find.text('· 1 stay'), findsOneWidget);
+      expect(find.text('1 stay'), findsOneWidget);
       expect(find.byType(KeyRow), findsOneWidget);
       // Hotels never show restaurant Michelin stars — the recognition
       // slot is Keys-only for a hotel, never fabricated Star recognition.
@@ -204,10 +209,15 @@ void main() {
       final entry = _entry(venue: HotelVenue(hotel), ratedVisitCount: 4);
       await tester.pumpWidget(
         _wrap(
-          HotelRankingCard(hotel: hotel, entry: entry, rank: 1, onReturn: () {}),
+          HotelRankingCard(
+            hotel: hotel,
+            entry: entry,
+            rank: 1,
+            onReturn: () {},
+          ),
         ),
       );
-      expect(find.text('· 4 stays'), findsOneWidget);
+      expect(find.text('4 stays'), findsOneWidget);
     });
 
     testWidgets('omits KeyRow entirely when the hotel holds no Key', (
@@ -217,7 +227,12 @@ void main() {
       final entry = _entry(venue: HotelVenue(hotel));
       await tester.pumpWidget(
         _wrap(
-          HotelRankingCard(hotel: hotel, entry: entry, rank: 1, onReturn: () {}),
+          HotelRankingCard(
+            hotel: hotel,
+            entry: entry,
+            rank: 1,
+            onReturn: () {},
+          ),
         ),
       );
       expect(find.byType(KeyRow), findsNothing);
@@ -226,15 +241,16 @@ void main() {
 
   group('Restaurant vs Hotel rating typography parity', () {
     testWidgets('identical rating typography on both card types — same '
-        'font size and weight, both smaller than their own name', (
-      tester,
-    ) async {
+        'font size and weight, both rows alike', (tester) async {
       final restaurant = _restaurant();
       await tester.pumpWidget(
         _wrap(
           PersonalRankingCard(
             restaurant: restaurant,
-            entry: _entry(venue: RestaurantVenue(restaurant), averageScore: 8.5),
+            entry: _entry(
+              venue: RestaurantVenue(restaurant),
+              averageScore: 8.5,
+            ),
             rank: 1,
             onReturn: () {},
           ),
@@ -266,8 +282,10 @@ void main() {
       expect(restaurantScoreStyle?.fontSize, hotelScoreStyle?.fontSize);
       expect(restaurantScoreStyle?.fontWeight, hotelScoreStyle?.fontWeight);
       expect(restaurantScoreStyle?.fontFamily, hotelScoreStyle?.fontFamily);
-      expect(restaurantScoreStyle?.fontSize, lessThan(restaurantNameSize!));
-      expect(hotelScoreStyle?.fontSize, lessThan(hotelNameSize!));
+      // Since 2026-12-02 the score is the row's right-hand figure, as on
+      // the Community ranking; both names are still present and set.
+      expect(restaurantNameSize, isNotNull);
+      expect(hotelNameSize, isNotNull);
     });
   });
 }
