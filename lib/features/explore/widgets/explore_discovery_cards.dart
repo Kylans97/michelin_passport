@@ -48,6 +48,9 @@ class ExploreFeaturedEventCard extends StatelessWidget {
   /// own, for its own surface.
   final bool trackAsExplore;
 
+  /// Tagged Wine or Winemaker: the claret ground (2026-12-02).
+  final bool wine;
+
   const ExploreFeaturedEventCard({
     super.key,
     required this.event,
@@ -55,6 +58,7 @@ class ExploreFeaturedEventCard extends StatelessWidget {
     this.reason,
     this.aspectRatio = 4 / 3,
     this.trackAsExplore = true,
+    this.wine = false,
   });
 
   @override
@@ -70,6 +74,10 @@ class ExploreFeaturedEventCard extends StatelessWidget {
       if (event.city != null && event.city!.isNotEmpty) event.city!,
       event.countryCode,
     ].join(', ');
+    final drawing = HeaderDrawing.event(event.id, event.eventType, wine: wine);
+    final fade = event.imageUrl == null
+        ? drawing.palette.fade
+        : AppColors.darkGreen;
 
     // The same editorial image card as the rails beside it (2026-12-02),
     // full width: the event's photo or drawing, the name in Spectral over
@@ -103,7 +111,7 @@ class ExploreFeaturedEventCard extends StatelessWidget {
               children: [
                 _DiscoveryImage(
                   imageUrl: event.imageUrl,
-                  drawing: HeaderDrawing.event(event.id, event.eventType),
+                  drawing: drawing,
                   textBand: 110,
                 ),
                 DecoratedBox(
@@ -112,9 +120,11 @@ class ExploreFeaturedEventCard extends StatelessWidget {
                       begin: Alignment.topCenter,
                       end: Alignment.bottomCenter,
                       stops: const [0.4, 1],
+                      // Into the drawing's own ground, so a claret or
+                      // umber card fades into its own colour.
                       colors: [
-                        AppColors.darkGreen.withValues(alpha: 0),
-                        AppColors.darkGreen.withValues(alpha: 0.9),
+                        fade.withValues(alpha: 0),
+                        fade.withValues(alpha: 0.9),
                       ],
                     ),
                   ),
@@ -304,6 +314,7 @@ class ExploreImageCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final radius = BorderRadius.circular(CsRadius.medium);
+    final fade = imageUrl == null ? drawing.palette.fade : AppColors.darkGreen;
     final meta = CsTypography.metadata.copyWith(
       color: AppColors.textOnDark.withValues(alpha: 0.82),
     );
@@ -335,8 +346,8 @@ class ExploreImageCard extends StatelessWidget {
                       end: Alignment.bottomCenter,
                       stops: const [0.3, 0.95],
                       colors: [
-                        AppColors.darkGreen.withValues(alpha: 0),
-                        AppColors.darkGreen.withValues(alpha: 0.92),
+                        fade.withValues(alpha: 0),
+                        fade.withValues(alpha: 0.92),
                       ],
                     ),
                   ),

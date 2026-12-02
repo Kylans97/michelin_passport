@@ -175,6 +175,24 @@ class _EventsScreenState extends State<EventsScreen> {
   late final Future<List<VenueCountry>> _countriesFuture = _repo.getCountries();
   late final Future<List<EventTag>> _tagsFuture = _tagRepo.loadAllTags();
 
+  /// Events tagged Wine or Winemaker, for their claret card ground
+  /// (2026-12-02). Empty until loaded, or if the lookup fails: the cards
+  /// then simply stay green.
+  Set<String> _wineEventIds = const {};
+
+  void _loadWineEventIds(EventTagRepository Function() repo) {
+    try {
+      repo()
+          .loadEventIdsForTagSlugs(const {'wine', 'winemaker'})
+          .then((ids) {
+            if (mounted) setState(() => _wineEventIds = ids);
+          })
+          .catchError((Object _) {});
+    } catch (_) {
+      // No client (tests without Supabase): the cards stay green.
+    }
+  }
+
   // Events V2 Step 4 — the "Did you make it?" ambient nudge. A separate
   // future from _eventsFuture: this must never block or delay the main
   // discovery list, and a failure here should never surface as an error
@@ -189,6 +207,7 @@ class _EventsScreenState extends State<EventsScreen> {
     super.initState();
     trackScreenOpened(AnalyticsScreen.events);
     _discoveryFuture = _fetchDiscoveryList();
+    _loadWineEventIds(() => _tagRepo);
     _loadPromptEvent();
   }
 
@@ -760,6 +779,7 @@ class _EventsScreenState extends State<EventsScreen> {
                           reason: items[i].primaryReason,
                           aspectRatio: 16 / 10,
                           trackAsExplore: false,
+                          wine: _wineEventIds.contains(items[i].event.id),
                           onTap: () => _openEvent(items[i]),
                         ),
                       );

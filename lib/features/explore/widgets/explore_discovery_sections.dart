@@ -121,11 +121,15 @@ class WhatsOnSection extends StatelessWidget {
   final ValueChanged<Event> onTapEvent;
   final VoidCallback onViewAll;
 
+  /// Events tagged Wine or Winemaker: the claret card ground.
+  final Set<String> wineEventIds;
+
   const WhatsOnSection({
     super.key,
     required this.featuredEvent,
     required this.onTapEvent,
     required this.onViewAll,
+    this.wineEventIds = const {},
   });
 
   @override
@@ -151,6 +155,7 @@ class WhatsOnSection extends StatelessWidget {
           const SizedBox(height: CsSpacing.base),
           ExploreFeaturedEventCard(
             event: event,
+            wine: wineEventIds.contains(event.id),
             onTap: () => onTapEvent(event),
           ),
         ],

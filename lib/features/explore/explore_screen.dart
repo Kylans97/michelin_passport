@@ -3,6 +3,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
+import '../../data/repositories/event_tag_repository.dart';
 import '../../core/analytics/analytics_event.dart';
 import '../../core/analytics/analytics_properties.dart';
 import '../../core/analytics/analytics_service.dart';
@@ -333,6 +334,25 @@ class _ExploreScreenState extends State<ExploreScreen> {
   void initState() {
     super.initState();
     _searchFocus.addListener(_onSearchFocusChanged);
+    _loadWineEventIds(() => EventTagRepository(Supabase.instance.client));
+  }
+
+  /// Events tagged Wine or Winemaker, for their claret card ground
+  /// (2026-12-02). Empty until loaded, or if the lookup fails: the cards
+  /// then simply stay green.
+  Set<String> _wineEventIds = const {};
+
+  void _loadWineEventIds(EventTagRepository Function() repo) {
+    try {
+      repo()
+          .loadEventIdsForTagSlugs(const {'wine', 'winemaker'})
+          .then((ids) {
+            if (mounted) setState(() => _wineEventIds = ids);
+          })
+          .catchError((Object _) {});
+    } catch (_) {
+      // No client (tests without Supabase): the cards stay green.
+    }
   }
 
   void _onSearchFocusChanged() {
@@ -871,6 +891,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
         future: _discoveryEventsFuture,
         builder: (context, snap) => WhatsOnSection(
           featuredEvent: selectFeaturedEvent(snap.data ?? const []),
+          wineEventIds: _wineEventIds,
           onTapEvent: _openEvent,
           onViewAll: _openEventsScreen,
         ),

@@ -301,4 +301,31 @@ void main() {
       }
     }
   });
+
+  // 2026-12-02: a deep ground per kind of event on warm-lit cards.
+  test('events get their ground: claret for wine, umber for festivals', () {
+    expect(
+      HeaderDrawing.event('e', EventType.tasting).palette,
+      HeaderDrawingPalette.claret,
+    );
+    expect(
+      HeaderDrawing.event('e', EventType.dinner, wine: true).palette,
+      HeaderDrawingPalette.claret,
+    );
+    for (final type in [EventType.festival, EventType.gala, EventType.party]) {
+      expect(
+        HeaderDrawing.event('e', type).palette,
+        HeaderDrawingPalette.umber,
+      );
+    }
+    expect(
+      HeaderDrawing.event('e', EventType.dinner).palette,
+      HeaderDrawingPalette.green,
+    );
+    expect(HeaderDrawing.restaurant('r').palette, HeaderDrawingPalette.green);
+    // Never the stars' gold, and each card fades into its own ground.
+    for (final p in HeaderDrawingPalette.values) {
+      expect(p.fade, p.tones.$4);
+    }
+  });
 }

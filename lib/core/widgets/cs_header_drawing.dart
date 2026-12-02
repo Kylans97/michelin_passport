@@ -65,6 +65,48 @@ enum HeaderDrawingScene {
   streetFront,
 }
 
+/// The ground a drawing is painted on, on a warm-lit card (2026-12-02,
+/// product owner: "willen we meer andere kleuren in die kaarten?", then
+/// "Yes, try it"): the house green, or for an event a deep tone that says
+/// what kind of evening it is. Claret belongs to wine (DESIGN.md), umber
+/// is the terracotta family. Lines stay ivory and the light warm; gold is
+/// never used.
+enum HeaderDrawingPalette {
+  green,
+
+  /// Tastings and events tagged Wine or Winemaker.
+  claret,
+
+  /// Festivals, galas and parties.
+  umber;
+
+  /// The tones of this ground, from the background up: ground, mid,
+  /// forest (raised planes), dark (floors and the card's fade).
+  (Color, Color, Color, Color) get tones => switch (this) {
+    green => (
+      AppColors.deepGreen,
+      const Color(0xFF1B3B33),
+      AppColors.forestGreen,
+      AppColors.darkGreen,
+    ),
+    claret => (
+      const Color(0xFF2B1519),
+      const Color(0xFF381C22),
+      const Color(0xFF4C2630),
+      const Color(0xFF1E0E11),
+    ),
+    umber => (
+      const Color(0xFF2C1C15),
+      const Color(0xFF39251C),
+      const Color(0xFF4E3226),
+      const Color(0xFF1F140F),
+    ),
+  };
+
+  /// The colour a card's text fade runs into over this ground.
+  Color get fade => tones.$4;
+}
+
 /// Which drawing a subject gets, and the small details that vary with it,
 /// all derived from [seed] — the venue's or event's id. The same id always
 /// resolves to the same picture on every screen and device; a list of
@@ -81,7 +123,14 @@ class HeaderDrawing {
   final String seed;
   final List<HeaderDrawingScene> pool;
 
-  const HeaderDrawing._(this.seed, this.pool);
+  /// The ground on a warm-lit card; see [HeaderDrawingPalette].
+  final HeaderDrawingPalette palette;
+
+  const HeaderDrawing._(
+    this.seed,
+    this.pool, [
+    this.palette = HeaderDrawingPalette.green,
+  ]);
 
   const HeaderDrawing.restaurant(String id) : this._(id, _restaurantPool);
   const HeaderDrawing.hotel(String id) : this._(id, _hotelPool);
@@ -110,22 +159,35 @@ class HeaderDrawing {
     JourneyKind.ship => const [HeaderDrawingScene.ship],
   });
 
-  factory HeaderDrawing.event(String id, EventType type) => HeaderDrawing._(
-    id,
-    switch (type) {
-      EventType.dinner => _dinnerPool,
-      EventType.lunch => const [
-        HeaderDrawingScene.lunch,
-        HeaderDrawingScene.tableSetting,
-      ],
-      EventType.brunch => const [HeaderDrawingScene.brunch],
-      EventType.festival => const [HeaderDrawingScene.festival],
-      EventType.gala => const [HeaderDrawingScene.gala],
-      EventType.tasting => const [HeaderDrawingScene.tasting],
-      EventType.party => const [HeaderDrawingScene.party],
-      EventType.market || EventType.experience || EventType.other => _eventPool,
-    },
-  );
+  /// [wine]: the event carries the Wine or Winemaker tag, which gives it
+  /// the claret ground on a card, as a tasting has.
+  factory HeaderDrawing.event(String id, EventType type, {bool wine = false}) =>
+      HeaderDrawing._(
+        id,
+        switch (type) {
+          EventType.dinner => _dinnerPool,
+          EventType.lunch => const [
+            HeaderDrawingScene.lunch,
+            HeaderDrawingScene.tableSetting,
+          ],
+          EventType.brunch => const [HeaderDrawingScene.brunch],
+          EventType.festival => const [HeaderDrawingScene.festival],
+          EventType.gala => const [HeaderDrawingScene.gala],
+          EventType.tasting => const [HeaderDrawingScene.tasting],
+          EventType.party => const [HeaderDrawingScene.party],
+          EventType.market ||
+          EventType.experience ||
+          EventType.other => _eventPool,
+        },
+        switch (type) {
+          _ when wine => HeaderDrawingPalette.claret,
+          EventType.tasting => HeaderDrawingPalette.claret,
+          EventType.festival ||
+          EventType.gala ||
+          EventType.party => HeaderDrawingPalette.umber,
+          _ => HeaderDrawingPalette.green,
+        },
+      );
 
   static const _restaurantPool = [
     HeaderDrawingScene.tableSetting,
@@ -254,10 +316,13 @@ class HeaderDrawing {
 
   @override
   bool operator ==(Object other) =>
-      other is HeaderDrawing && other.seed == seed && other.pool == pool;
+      other is HeaderDrawing &&
+      other.seed == seed &&
+      other.pool == pool &&
+      other.palette == palette;
 
   @override
-  int get hashCode => Object.hash(seed, pool);
+  int get hashCode => Object.hash(seed, pool, palette);
 }
 
 /// One id's resolved picture: the scene plus its seeded details.
@@ -368,6 +433,9 @@ class CsHeaderDrawing extends StatelessWidget {
                 topInset: topInset,
                 bottomInset: bottomInset,
                 warm: warm && !muted,
+                palette: warm && !muted
+                    ? drawing.palette
+                    : HeaderDrawingPalette.green,
               ),
             );
           },
@@ -405,7 +473,11 @@ class HeaderDrawingPainter extends CustomPainter {
     this.topInset = 0,
     this.bottomInset = 0,
     this.warm = false,
+    this.palette = HeaderDrawingPalette.green,
   });
+
+  /// See [HeaderDrawing.palette]; only on warm-lit cards.
+  final HeaderDrawingPalette palette;
 
   /// Candlelight: from the terracotta family (DESIGN.md), never the gold
   /// that is kept for stars and Keys.
@@ -415,10 +487,10 @@ class HeaderDrawingPainter extends CustomPainter {
   static const Color _ink = AppColors.textOnDark;
 
   Color _tone(_Tone tone) => switch (tone) {
-    _Tone.ground => muted ? const Color(0xFF3E3B35) : AppColors.deepGreen,
-    _Tone.mid => muted ? const Color(0xFF34322D) : const Color(0xFF1B3B33),
-    _Tone.forest => muted ? const Color(0xFF4A463F) : AppColors.forestGreen,
-    _Tone.dark => muted ? const Color(0xFF26241F) : AppColors.darkGreen,
+    _Tone.ground => muted ? const Color(0xFF3E3B35) : palette.tones.$1,
+    _Tone.mid => muted ? const Color(0xFF34322D) : palette.tones.$2,
+    _Tone.forest => muted ? const Color(0xFF4A463F) : palette.tones.$3,
+    _Tone.dark => muted ? const Color(0xFF26241F) : palette.tones.$4,
     _Tone.ink => _ink,
   };
 
@@ -430,7 +502,7 @@ class HeaderDrawingPainter extends CustomPainter {
     canvas.clipRect(rect);
     canvas.drawRect(
       rect,
-      Paint()..color = muted ? const Color(0xFF3E3B35) : AppColors.deepGreen,
+      Paint()..color = muted ? const Color(0xFF3E3B35) : palette.tones.$1,
     );
 
     final top = topInset.clamp(0.0, size.height / 2);
@@ -606,7 +678,8 @@ class HeaderDrawingPainter extends CustomPainter {
       old.muted != muted ||
       old.topInset != topInset ||
       old.bottomInset != bottomInset ||
-      old.warm != warm;
+      old.warm != warm ||
+      old.palette != palette;
 }
 
 // ---------------------------------------------------------------------------
