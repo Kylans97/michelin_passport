@@ -87,7 +87,12 @@ enum AppNotificationType {
   // A friend suggested a restaurant or hotel for a trip you show on your
   // profile (20261102270000): pushed under the friends toggle. Only
   // get_notifications_v12.
-  tripTipReceived;
+  tripTipReceived,
+
+  // A friend completed a challenge (20261102310000): in the app only, one
+  // per challenge and period, moved to the newest friend who completed it.
+  // Only get_notifications_v13.
+  friendChallengeCompleted;
 
   static AppNotificationType fromWire(String value) => switch (value) {
     'friend_request_received' => AppNotificationType.friendRequestReceived,
@@ -123,6 +128,8 @@ enum AppNotificationType {
     'group_post_chapeau' => AppNotificationType.groupPostChapeau,
     'hottest_place_added' => AppNotificationType.hottestPlaceAdded,
     'trip_tip_received' => AppNotificationType.tripTipReceived,
+    'friend_challenge_completed' =>
+      AppNotificationType.friendChallengeCompleted,
     _ => throw ArgumentError('Unknown notification type: $value'),
   };
 
@@ -304,6 +311,13 @@ class AppNotification {
   final String? tipTripId;
   final String? tipTripTitle;
 
+  // A friend's completed challenge (get_notifications_v13). other* is the
+  // newest friend who completed it; challengeFriendCount counts every
+  // friend who has, in the same period, that friend included.
+  final String? challengeId;
+  final String? challengeTitle;
+  final int? challengeFriendCount;
+
   const AppNotification({
     required this.id,
     required this.type,
@@ -383,6 +397,9 @@ class AppNotification {
     this.tipVenueCity,
     this.tipTripId,
     this.tipTripTitle,
+    this.challengeId,
+    this.challengeTitle,
+    this.challengeFriendCount,
   });
 
   /// A booking reminder's line: "Bookings for March 2027 at Le Pré
@@ -403,9 +420,19 @@ class AppNotification {
         '${on.day} ${monthNames[on.month - 1]} ${on.year}$time.';
   }
 
+  /// A completed challenge's title line: "Cleo", or "Cleo and 2 others"
+  /// when more friends completed it in the same period.
+  String get challengeHeadline {
+    final others = (challengeFriendCount ?? 1) - 1;
+    if (others <= 0) return otherLabel;
+    return '$otherLabel and $others ${others == 1 ? 'other' : 'others'}';
+  }
+
   /// [fromRow], but null for a notification type this build doesn't know.
   static AppNotification? tryFromRow(Map<String, dynamic> row) {
-    if (AppNotificationType.tryFromWire(row['type'] as String) == null) return null;
+    if (AppNotificationType.tryFromWire(row['type'] as String) == null) {
+      return null;
+    }
     return AppNotification.fromRow(row);
   }
 
@@ -504,6 +531,9 @@ class AppNotification {
     tipVenueCity: row['tip_venue_city'] as String?,
     tipTripId: row['tip_trip_id'] as String?,
     tipTripTitle: row['tip_trip_title'] as String?,
+    challengeId: row['challenge_id'] as String?,
+    challengeTitle: row['challenge_title'] as String?,
+    challengeFriendCount: (row['challenge_friend_count'] as num?)?.toInt(),
   );
 
   /// Whether a friend_request_received row should still offer

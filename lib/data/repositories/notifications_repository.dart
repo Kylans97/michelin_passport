@@ -52,6 +52,7 @@ class NotificationsRepository {
   Future<NotificationsPage> getNotifications({int offset = 0}) async {
     final rows = await _rpcWithFallback(
       const [
+        'get_notifications_v13',
         'get_notifications_v12',
         'get_notifications_v11',
         'get_notifications_v10',
@@ -89,6 +90,7 @@ class NotificationsRepository {
 
   Future<int> getUnreadCount() async {
     final result = await _rpcWithFallback(const [
+      'get_unread_notification_count_v13',
       'get_unread_notification_count_v12',
       'get_unread_notification_count_v11',
       'get_unread_notification_count_v10',

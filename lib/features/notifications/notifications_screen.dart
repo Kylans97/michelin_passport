@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'notification_settings_screen.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
+import '../community/challenges_screen.dart';
 import '../events/event_detail_screen.dart';
 import '../../core/analytics/analytics_event.dart';
 import '../../core/analytics/analytics_properties.dart';
@@ -788,6 +789,18 @@ class _NotificationRow extends StatelessWidget {
           onTap: n.tipTripId == null
               ? null
               : () => _openTrip(context, n.tipTripId!),
+        );
+      // A friend completed a challenge (20261102310000): opens Challenges.
+      case AppNotificationType.friendChallengeCompleted:
+        return _NotificationTile(
+          unread: _unread,
+          leading: _avatar,
+          title: n.challengeHeadline,
+          description: 'Completed ${n.challengeTitle ?? 'a challenge'}',
+          onTap: () => Navigator.push(
+            context,
+            MaterialPageRoute(builder: (_) => const ChallengesScreen()),
+          ),
         );
     }
   }
