@@ -123,15 +123,21 @@ class _SettingsRowStandIn extends StatelessWidget {
 // "invisible to users who manage nothing"), so it's tested here as its
 // own reconstructed unit rather than only implied by the rest of the
 // section rendering.
-Widget _myVenuesRow(Future<List<ManagedVenue>> future, {required VoidCallback onTap}) =>
-    FutureBuilder<List<ManagedVenue>>(
-      future: future,
-      builder: (context, snap) {
-        final venues = snap.data;
-        if (venues == null || venues.isEmpty) return const SizedBox.shrink();
-        return _SettingsRowStandIn(icon: Icons.dashboard_outlined, label: 'My venues', onTap: onTap);
-      },
+Widget _myVenuesRow(
+  Future<List<ManagedVenue>> future, {
+  required VoidCallback onTap,
+}) => FutureBuilder<List<ManagedVenue>>(
+  future: future,
+  builder: (context, snap) {
+    final venues = snap.data;
+    if (venues == null || venues.isEmpty) return const SizedBox.shrink();
+    return _SettingsRowStandIn(
+      icon: Icons.dashboard_outlined,
+      label: 'My venues',
+      onTap: onTap,
     );
+  },
+);
 
 Widget _chooseUsernameBanner(VoidCallback onTap) => Material(
   color: Colors.transparent,
@@ -181,7 +187,9 @@ Widget _identityHero({
             name,
             maxLines: 1,
             overflow: TextOverflow.ellipsis,
-            style: CsTypography.placeTitle.copyWith(color: AppColors.textOnDark),
+            style: CsTypography.placeTitle.copyWith(
+              color: AppColors.textOnDark,
+            ),
           ),
           if (username != null) ...[
             const SizedBox(height: 2),
@@ -200,64 +208,12 @@ Widget _identityHero({
   ],
 );
 
-Widget _friendsRowMirror({
-  int? friendCount,
-  int? pendingCount,
-  required VoidCallback onTap,
-}) {
-  final parts = <String>[];
-  if (friendCount != null) {
-    parts.add('$friendCount friend${friendCount == 1 ? '' : 's'}');
-  }
-  if (pendingCount != null && pendingCount > 0) {
-    parts.add('$pendingCount request${pendingCount == 1 ? '' : 's'}');
-  }
-  return Material(
-    color: Colors.transparent,
-    child: InkWell(
-      onTap: onTap,
-      child: Padding(
-        padding: const EdgeInsets.symmetric(
-          vertical: CsSpacing.md,
-          horizontal: CsSpacing.xs,
-        ),
-        child: Row(
-          children: [
-            Expanded(
-              child: Text(
-                'Friends',
-                style: CsTypography.body.copyWith(color: AppColors.textOnDark),
-              ),
-            ),
-            if (parts.isNotEmpty) ...[
-              Text(
-                parts.join(' · '),
-                style: CsTypography.metadata.copyWith(
-                  color: AppColors.secondaryOnDark,
-                ),
-              ),
-              const SizedBox(width: CsSpacing.sm),
-            ],
-            const Icon(
-              Icons.arrow_forward_rounded,
-              color: AppColors.ivory,
-              size: 16,
-            ),
-          ],
-        ),
-      ),
-    ),
-  );
-}
-
 void main() {
   group('ProfileScreen — Sign Out (no ACCOUNT ACTIONS heading)', () {
     testWidgets('is visible immediately, in a plain list, not a submenu', (
       tester,
     ) async {
-      await tester.pumpWidget(
-        _wrap(_accountActionsSection(onSignOut: () {})),
-      );
+      await tester.pumpWidget(_wrap(_accountActionsSection(onSignOut: () {})));
       // No nested Drawer/PopupMenu/second dialog needed to find it — it's
       // found directly, without any prior interaction, and without an
       // "ACCOUNT ACTIONS" eyebrow above it (removed for a calmer
@@ -280,18 +236,14 @@ void main() {
     });
 
     testWidgets('no second/alternate logout control exists', (tester) async {
-      await tester.pumpWidget(
-        _wrap(_accountActionsSection(onSignOut: () {})),
-      );
+      await tester.pumpWidget(_wrap(_accountActionsSection(onSignOut: () {})));
       expect(find.text('Sign out'), findsOneWidget);
       expect(find.textContaining('Log out'), findsNothing);
       expect(find.textContaining('Logout'), findsNothing);
     });
 
     testWidgets('tap target meets the 44px minimum', (tester) async {
-      await tester.pumpWidget(
-        _wrap(_accountActionsSection(onSignOut: () {})),
-      );
+      await tester.pumpWidget(_wrap(_accountActionsSection(onSignOut: () {})));
       final size = tester.getSize(find.widgetWithText(InkWell, 'Sign out'));
       expect(size.height, greaterThanOrEqualTo(44));
     });
@@ -354,9 +306,7 @@ void main() {
     });
 
     testWidgets('name and @username render — no "Member since" line (moved '
-        'to JourneyCard\'s own stamp, never duplicated here)', (
-      tester,
-    ) async {
+        'to JourneyCard\'s own stamp, never duplicated here)', (tester) async {
       await tester.pumpWidget(
         _wrap(
           _identityHero(
@@ -390,107 +340,74 @@ void main() {
     });
   });
 
-  group('ProfileScreen — Friends row (now under SOCIAL)', () {
-    testWidgets('shows the label, friend/request counts, and a restrained '
-        'arrow — never the old leading icon avatar or a card background', (
-      tester,
-    ) async {
-      var tapped = false;
-      await tester.pumpWidget(
-        _wrap(
-          _friendsRowMirror(
-            friendCount: 3,
-            pendingCount: 1,
-            onTap: () => tapped = true,
-          ),
-        ),
-      );
-      expect(find.text('Friends'), findsOneWidget);
-      expect(find.text('3 friends · 1 request'), findsOneWidget);
-      expect(find.byIcon(Icons.people_outline_rounded), findsNothing);
-      expect(find.byIcon(Icons.arrow_forward_rounded), findsOneWidget);
+  // The Friends row at the foot of the page is gone (2026-12-02): friends
+  // are part of the line of figures under your name, covered in
+  // test/journey_card_test.dart against the real JourneyLine.
 
-      await tester.tap(find.text('Friends'));
-      expect(tapped, isTrue);
-    });
-
-    testWidgets('the arrow is ivory, never gold', (tester) async {
-      await tester.pumpWidget(
-        _wrap(_friendsRowMirror(friendCount: 0, pendingCount: 0, onTap: () {})),
-      );
-      final icon = tester.widget<Icon>(
-        find.byIcon(Icons.arrow_forward_rounded),
-      );
-      expect(icon.color, AppColors.ivory);
-      expect(icon.color, isNot(AppColors.gold));
-    });
-
-    testWidgets('tap target meets the 44px minimum', (tester) async {
-      await tester.pumpWidget(
-        _wrap(_friendsRowMirror(friendCount: 0, pendingCount: 0, onTap: () {})),
-      );
-      final size = tester.getSize(find.byType(InkWell));
-      expect(size.height, greaterThanOrEqualTo(44));
-    });
-  });
-
-  group('ProfileScreen — "My venues" entry (read-only manager entry point)', () {
-    testWidgets('a user who manages nothing sees no trace of the row — '
-        'not even a placeholder or a zero state', (tester) async {
-      await tester.pumpWidget(
-        _wrap(_myVenuesRow(Future.value(const []), onTap: () {})),
-      );
-      await tester.pumpAndSettle();
-      expect(find.text('My venues'), findsNothing);
-      expect(find.byIcon(Icons.dashboard_outlined), findsNothing);
-    });
-
-    testWidgets('still loading (future not yet resolved) also shows '
-        'nothing — never a flash of the row before it can be hidden', (
-      tester,
-    ) async {
-      await tester.pumpWidget(
-        _wrap(_myVenuesRow(Completer<List<ManagedVenue>>().future, onTap: () {})),
-      );
-      expect(find.text('My venues'), findsNothing);
-    });
-
-    testWidgets('a failed load is treated the same as managing nothing — '
-        'hidden, not an error row', (tester) async {
-      // A Completer, completed with an error only AFTER pumpWidget —
-      // FutureBuilder's own listener is already attached by then, so
-      // there's no race with Dart's zone-level "unhandled Future error"
-      // check (which a pre-rejected future created before pumpWidget can
-      // lose, since argument evaluation happens before pumpWidget's own
-      // guarded zone is entered). Standard pattern for testing
-      // FutureBuilder's error branch deterministically.
-      final completer = Completer<List<ManagedVenue>>();
-      await tester.pumpWidget(_wrap(_myVenuesRow(completer.future, onTap: () {})));
-      completer.completeError(Exception('boom'));
-      await tester.pumpAndSettle();
-      expect(find.text('My venues'), findsNothing);
-    });
-
-    testWidgets('a manager of at least one venue sees the row, and can tap '
-        'it', (tester) async {
-      var tapped = false;
-      final restaurant = Restaurant.fromJson({
-        'id': 'r1',
-        'name': 'Flore Amsterdam',
-        'city_name': 'Amsterdam',
+  group(
+    'ProfileScreen — "My venues" entry (read-only manager entry point)',
+    () {
+      testWidgets('a user who manages nothing sees no trace of the row — '
+          'not even a placeholder or a zero state', (tester) async {
+        await tester.pumpWidget(
+          _wrap(_myVenuesRow(Future.value(const []), onTap: () {})),
+        );
+        await tester.pumpAndSettle();
+        expect(find.text('My venues'), findsNothing);
+        expect(find.byIcon(Icons.dashboard_outlined), findsNothing);
       });
-      await tester.pumpWidget(
-        _wrap(
-          _myVenuesRow(
-            Future.value([ManagedRestaurant(restaurant)]),
-            onTap: () => tapped = true,
+
+      testWidgets('still loading (future not yet resolved) also shows '
+          'nothing — never a flash of the row before it can be hidden', (
+        tester,
+      ) async {
+        await tester.pumpWidget(
+          _wrap(
+            _myVenuesRow(Completer<List<ManagedVenue>>().future, onTap: () {}),
           ),
-        ),
-      );
-      await tester.pumpAndSettle();
-      expect(find.text('My venues'), findsOneWidget);
-      await tester.tap(find.text('My venues'));
-      expect(tapped, isTrue);
-    });
-  });
+        );
+        expect(find.text('My venues'), findsNothing);
+      });
+
+      testWidgets('a failed load is treated the same as managing nothing — '
+          'hidden, not an error row', (tester) async {
+        // A Completer, completed with an error only AFTER pumpWidget —
+        // FutureBuilder's own listener is already attached by then, so
+        // there's no race with Dart's zone-level "unhandled Future error"
+        // check (which a pre-rejected future created before pumpWidget can
+        // lose, since argument evaluation happens before pumpWidget's own
+        // guarded zone is entered). Standard pattern for testing
+        // FutureBuilder's error branch deterministically.
+        final completer = Completer<List<ManagedVenue>>();
+        await tester.pumpWidget(
+          _wrap(_myVenuesRow(completer.future, onTap: () {})),
+        );
+        completer.completeError(Exception('boom'));
+        await tester.pumpAndSettle();
+        expect(find.text('My venues'), findsNothing);
+      });
+
+      testWidgets('a manager of at least one venue sees the row, and can tap '
+          'it', (tester) async {
+        var tapped = false;
+        final restaurant = Restaurant.fromJson({
+          'id': 'r1',
+          'name': 'Flore Amsterdam',
+          'city_name': 'Amsterdam',
+        });
+        await tester.pumpWidget(
+          _wrap(
+            _myVenuesRow(
+              Future.value([ManagedRestaurant(restaurant)]),
+              onTap: () => tapped = true,
+            ),
+          ),
+        );
+        await tester.pumpAndSettle();
+        expect(find.text('My venues'), findsOneWidget);
+        await tester.tap(find.text('My venues'));
+        expect(tapped, isTrue);
+      });
+    },
+  );
 }

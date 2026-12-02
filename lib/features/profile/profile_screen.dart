@@ -105,6 +105,9 @@ class _ProfileScreenState extends State<ProfileScreen> {
   late Future<String?> _heroUrlFuture;
   late Future<JourneyMetrics> _journeyFuture;
   late Future<_FriendsSummary> _friendsSummaryFuture;
+  // Both, for the line under your name. Either one failing leaves its own
+  // figures out, never the other's.
+  late Future<(JourneyMetrics?, _FriendsSummary?)> _statsFuture;
   late Future<int> _unreadNotificationCountFuture;
   // Drives the "My venues" row's own visibility (see build()) — never
   // shown to the other twelve accounts who manage nothing. Reuses the
@@ -247,6 +250,15 @@ class _ProfileScreenState extends State<ProfileScreen> {
               pendingCount: results[1].length,
             ),
           );
+
+      _statsFuture = Future.wait<Object?>([
+        _journeyFuture
+            .then<JourneyMetrics?>((j) => j)
+            .catchError((Object _) => null),
+        _friendsSummaryFuture
+            .then<_FriendsSummary?>((f) => f)
+            .catchError((Object _) => null),
+      ]).then((r) => (r[0] as JourneyMetrics?, r[1] as _FriendsSummary?));
 
       _unreadNotificationCountFuture = _notificationsRepo.getUnreadCount();
       _managedVenuesFuture = _venueManagerRepo.loadMyManagedVenues();
@@ -700,6 +712,26 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
+                      // Your journey and friends right under your name, as
+                      // one line of figures (2026-12-02); they used to hang
+                      // loose at the foot of the page.
+                      FutureBuilder<(JourneyMetrics?, _FriendsSummary?)>(
+                        future: _statsFuture,
+                        builder: (context, statsSnap) {
+                          final (journey, friends) =
+                              statsSnap.data ?? (null, null);
+                          return JourneyLine(
+                            journey: journey,
+                            memberSince: user.memberSince,
+                            friendCount: friends?.friendCount,
+                            pendingCount: friends?.pendingCount,
+                            onFriendsTap: () => _openFriends(
+                              openRequests: (friends?.pendingCount ?? 0) > 0,
+                            ),
+                          );
+                        },
+                      ),
+                      const SizedBox(height: CsSpacing.xl),
                       MemberProfileSections(
                         about: _myAbout,
                         favourites: _myFavourites,
@@ -717,38 +749,6 @@ class _ProfileScreenState extends State<ProfileScreen> {
                           onTap: () => _openEditProfile(user),
                         ),
                       ],
-
-                      // Your journey as one line of figures, no card
-                      // (DESIGN.md, 2026-12-02), and friends right under
-                      // it without a label of their own.
-                      const SizedBox(height: CsSpacing.xl),
-                      const Divider(
-                        height: 1,
-                        thickness: 1,
-                        color: AppColors.hairlineOnGreen,
-                      ),
-                      const SizedBox(height: CsSpacing.xl),
-                      FutureBuilder<JourneyMetrics>(
-                        future: _journeyFuture,
-                        builder: (context, journeySnap) => JourneyLine(
-                          journey: journeySnap.data,
-                          memberSince: user.memberSince,
-                        ),
-                      ),
-                      const SizedBox(height: CsSpacing.lg),
-                      FutureBuilder<_FriendsSummary>(
-                        future: _friendsSummaryFuture,
-                        builder: (context, friendsSnap) {
-                          final summary = friendsSnap.data;
-                          return _FriendsEntryRow(
-                            friendCount: summary?.friendCount,
-                            pendingCount: summary?.pendingCount,
-                            onTap: () => _openFriends(
-                              openRequests: (summary?.pendingCount ?? 0) > 0,
-                            ),
-                          );
-                        },
-                      ),
                     ],
                   ),
                 ),
@@ -874,73 +874,6 @@ class _ChooseUsernameBanner extends StatelessWidget {
 /// language as Community's `_CommunityActionLink` (no card background, no
 /// leading icon avatar) — so Friends reads as part of Profile's content
 /// rather than a dashboard tile.
-class _FriendsEntryRow extends StatelessWidget {
-  final int? friendCount;
-  final int? pendingCount;
-  final VoidCallback onTap;
-  const _FriendsEntryRow({
-    required this.friendCount,
-    required this.pendingCount,
-    required this.onTap,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    final parts = <String>[];
-    if (friendCount != null) {
-      parts.add('$friendCount friend${friendCount == 1 ? '' : 's'}');
-    }
-    if (pendingCount != null && pendingCount! > 0) {
-      parts.add('$pendingCount request${pendingCount == 1 ? '' : 's'}');
-    }
-
-    return Semantics(
-      button: true,
-      label: 'Friends. ${parts.join(', ')}',
-      excludeSemantics: true,
-      child: Material(
-        color: Colors.transparent,
-        child: InkWell(
-          onTap: onTap,
-          borderRadius: BorderRadius.circular(CsRadius.medium),
-          child: Padding(
-            padding: const EdgeInsets.symmetric(
-              vertical: CsSpacing.md,
-              horizontal: CsSpacing.xs,
-            ),
-            child: Row(
-              children: [
-                Expanded(
-                  child: Text(
-                    'Friends',
-                    style: CsTypography.body.copyWith(
-                      color: AppColors.textOnDark,
-                    ),
-                  ),
-                ),
-                if (parts.isNotEmpty) ...[
-                  Text(
-                    parts.join(' · '),
-                    style: CsTypography.metadata.copyWith(
-                      color: AppColors.secondaryOnDark,
-                    ),
-                  ),
-                  const SizedBox(width: CsSpacing.sm),
-                ],
-                const Icon(
-                  Icons.arrow_forward_rounded,
-                  color: AppColors.ivory,
-                  size: 16,
-                ),
-              ],
-            ),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
 // ── Account settings ──────────────────────────────────────────────────
 
 class _SettingsRow extends StatelessWidget {
