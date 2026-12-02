@@ -6,6 +6,28 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-12-02 — Opening hours for 38 restaurants; The White Room closed (QA-611, QA-612)
+
+| | |
+|---|---|
+| Applied | 2026-12-02, to production, at the product owner's request ("ja doe die 38 maar en pas de rest aan waar nodig"). Two guarded transactions; read back afterwards |
+| Migration | None. Data SQL only, into `restaurant_opening_hours` (20261101180000) and `restaurants.status` |
+| Data files | `supabase/data/enrichment/opening_hours/prepared_opening_hours.sql`, `prepared_white_room_closure.sql`; evidence in `nl_opening_hours_candidates.csv`, `selection_opening_hours_candidates.csv`; held back in `review_rows.md` |
+
+**Why.** Restaurant pages show opening hours under "Location & contact", and no restaurant had any. Claimed venues already set their own through `set_restaurant_opening_hours` (checks `is_active_venue_manager()`, live without review); what we store is a starting value the venue's own entry replaces.
+
+**Method.** All 168 NL restaurants and all 62 current Selection restaurants (191 distinct) were researched on each venue's own site. Matched on `restaurant_code` + `country_code`. Google was not cross-checked: the research tools could not read it reliably. Arrival and seating windows ("ontvangst 18:30–19:30", "vanaf 18:00") were never turned into closing times; those days stay blank. Every day was checked against the RPC's own rules before staging.
+
+**Applied (QA-611).** Only rows found complete on the venue's own site at high certainty: 38 restaurants (31 NL, 7 Selection outside NL), 281 rows. Just before applying, none of the 38 had hours or an active venue manager; the SQL also skips any restaurant that has hours, so a venue's own entry always wins. `updated_by` is NULL on every row. Read back: 281 of 281 rows match the staged hours exactly.
+
+**Held back.** 26 restaurants with complete hours resting on MICHELIN, inferred closed days or a possible last-seating time (`review_rows.md`), and every `unclear` row (103 NL, 29 Selection).
+
+**The White Room (QA-612).** `rest_0108` set `permanently_closed`. Its own site, read 2026-12-02: "Het restaurant is inmiddels officieel gesloten, nu wij ons voorbereiden op een spannend nieuw hoofdstuk." No date given, so `status_since` stays NULL. The star is left until MICHELIN's next Dutch selection records the loss, as for Spectrum.
+
+**Logged, not changed.** Demain (QA-613), Sense (QA-614), Graphite (QA-615): no official site found and MICHELIN's page returns 404, but no source states a closure. Restaurant 212's unexplained "Coming 2027" (QA-616). Album's `website_url` serves a booking-software company's pages (QA-617). Hatsune's address unconfirmed (QA-618). Future changes, not yet made: Noor closes after 10 December 2026 (QA-619), Ron Gastrobar mid-February 2027 (QA-620), Sabero moves to Eindhoven as Restaurant Matsu on 1 February 2027 (QA-621). A public notice for these needs an app change: `status_note` shows only for a temporarily closed venue. NL menu prices staged, no schema (QA-622).
+
+---
+
 # 2026-11-30 — Place IDs for MICHELIN Brazil and three Amsterdam Selection restaurants (QA-603, QA-604)
 
 | | |
