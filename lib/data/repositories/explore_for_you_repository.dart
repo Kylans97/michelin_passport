@@ -79,8 +79,10 @@ class ExploreForYouRepository {
     return _rail(picks, hotels, (h) => h.countryName);
   }
 
-  /// [restaurants], an existing rail, in this member's order, with reason
-  /// lines where one applies. Unchanged when there is nothing personal.
+  /// [restaurants], an existing rail, in this member's order. Only a trip
+  /// reason gets a line: the rail is there for its own reason (New at
+  /// Mantelier: the place is new), so "You loved …" would misstate it.
+  /// Unchanged when there is nothing personal.
   Future<PersonalRail<Restaurant>> reorderRestaurants(
     List<Restaurant> restaurants,
   ) async {
@@ -92,9 +94,14 @@ class ExploreForYouRepository {
     );
     return PersonalRail(
       orderByPicks(restaurants, picks, (r) => r.id),
-      _reasons(picks, {
-        for (final r in restaurants) r.id: r,
-      }, (r) => r.countryName),
+      _reasons(
+        [
+          for (final p in picks)
+            if (isTripReason(p.reason)) p,
+        ],
+        {for (final r in restaurants) r.id: r},
+        (r) => r.countryName,
+      ),
     );
   }
 

@@ -84,6 +84,14 @@ String? personalReasonLabel(PersonalPick pick, {required String countryName}) {
   };
 }
 
+/// Whether [reason] still holds on a rail that exists for another reason.
+/// New at Mantelier is there because a place is new, not because the
+/// member loved a place like it (product owner, 2026-12-02: "die plekken
+/// staan er toch juist omdat ze nieuw zijn en niet omdat ik Tacite top
+/// vond?"). A trip still matters on any card, so only those reasons stay.
+bool isTripReason(String? reason) =>
+    reason == 'trip_tip' || reason == 'trip_city' || reason == 'trip_country';
+
 /// The feed's own [editorial] rail with this member's [personal] picks
 /// put first, each venue once, at most [limit]. With no personal picks
 /// the rail is exactly what it was.

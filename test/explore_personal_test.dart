@@ -64,6 +64,25 @@ void main() {
     });
   });
 
+  test('a rail chosen for another reason keeps only trip reasons', () {
+    // New at Mantelier: a place is there because it is new, so "You loved
+    // Tacite" under it would misstate why (product owner, 2026-12-02).
+    for (final r in ['trip_tip', 'trip_city', 'trip_country']) {
+      expect(isTripReason(r), isTrue, reason: r);
+    }
+    for (final r in [
+      'loved',
+      'cuisine',
+      'favourite_cuisine',
+      'interest',
+      'home',
+      'country',
+      null,
+    ]) {
+      expect(isTripReason(r), isFalse, reason: '$r');
+    }
+  });
+
   group('personalFirst', () {
     String id(String s) => s;
 
@@ -115,6 +134,5 @@ void main() {
     expect(orderByPicks(['a', 'b'], const [], (s) => s), ['a', 'b']);
   });
 
-  group('rails with reasons', () {
-  });
+  group('rails with reasons', () {});
 }

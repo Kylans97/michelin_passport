@@ -127,7 +127,8 @@ void main() {
         'r6',
         'h3',
       ]);
-      expect(feed.forYou.first.reason, 'You loved Tacite');
+      // The pick goes first, but without a reason line (2026-12-02).
+      expect(feed.forYou.first.reason, isNull);
     });
 
     test('a venue shows in one row only: friends win over For you', () {

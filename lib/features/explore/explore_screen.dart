@@ -181,7 +181,8 @@ class _ExploreScreenState extends State<ExploreScreen> {
   // Personal ordering (testers, 2026-11-29; product owner: reorder the
   // existing rails, not a separate section). The member's own picks go
   // first in Worth the Journey and Stay a Little Longer, and Mantelier's
-  // latest is put in their order; each card says why in one quiet line.
+  // latest is put in their order. Since 2026-12-02 no card says why: the
+  // row's name says there is a link (product owner).
   // Without signals, or before 20261101950000 is applied, every rail is
   // exactly the editorial one. What's On keeps its own event ranking and
   // Fresh Finds its chronology.

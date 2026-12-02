@@ -173,7 +173,6 @@ ExploreFeed composeExploreFeed({
         RestaurantVenue(r),
         source: ExploreFeedSource.selection,
         note: r.hasMichelinStar ? null : mantelierSelectionLabel,
-        reason: latest.reasons[r.id],
       ),
     for (final f in freshFinds) ExploreFeedItem.fresh(f),
   ], exploreRowMaximum);
@@ -204,18 +203,19 @@ ExploreFeed composeExploreFeed({
       ),
   ], exploreMembersMaximum);
 
-  // 4. For you: the member's own picks first (they carry a reason), then
-  // the editorial order, two restaurants to each hotel.
+  // 4. For you: the member's own picks first, then the editorial order,
+  // two restaurants to each hotel. No reason line under a card: the row's
+  // name already says there is a link, and the same line again and again
+  // made Explore busy (product owner, 2026-12-02: "For you betekent
+  // eigenlijk al dat er een link is", "het algoritme zijn werk laten doen.
+  // Dat maakt het wat rustiger"). The reasons still decide which picks
+  // are personal and go first.
   ExploreFeedItem restaurant(Restaurant r) => ExploreFeedItem.venue(
     RestaurantVenue(r),
     source: ExploreFeedSource.forYou,
-    reason: restaurants.reasons[r.id],
   );
-  ExploreFeedItem hotel(Hotel h) => ExploreFeedItem.venue(
-    HotelVenue(h),
-    source: ExploreFeedSource.forYou,
-    reason: hotels.reasons[h.id],
-  );
+  ExploreFeedItem hotel(Hotel h) =>
+      ExploreFeedItem.venue(HotelVenue(h), source: ExploreFeedSource.forYou);
   final personal = [
     for (final r in restaurants.venues)
       if (restaurants.reasons.containsKey(r.id)) restaurant(r),
