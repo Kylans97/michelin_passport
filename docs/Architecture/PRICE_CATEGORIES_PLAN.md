@@ -1,11 +1,11 @@
 # Price categories for restaurants and hotels
 
-Status: **plan, not built.** Written 2026-12-02 at the product owner's
+Status: **plan, decided, not built.** Written 2026-12-02 at the product owner's
 request ("Kan je een plan maken voor de prijs categorieen?"), after
 "Kunnen we de prijzen pakken van de website van de venues? We zouden dat
 straks ook voor hotels kunnen doen natuurlijk. Dat zijn andere prijs range
 categorieen dan voor restaurants." Nothing has been created or applied.
-The open decisions are at the end.
+The decisions taken on 2026-12-02 are at the end.
 
 ## The idea in one paragraph
 
@@ -167,7 +167,20 @@ and the plan stops there.
    published rates.
 7. A yearly recheck, because bands disappear after 12 months by design.
 
-## Open decisions for the product owner
+## Decided by the product owner, 2026-12-02 ("Yes, recommended")
+
+1. **Basis:** the lowest full dinner menu per person, drinks excluded.
+2. **Thresholds:** €75 / €125 / €200 for restaurants; the hotel scale
+   stays provisional until the pilot.
+3. **Show the figure** beside the band: "Menus from €105 · €€".
+4. **"Per person not stated":** kept out of the band until the venue (or
+   a recheck of its own site) confirms it. A price is only per person
+   when the venue says so; never guess. The row is still stored, with
+   `per_person` null.
+5. **Hotels:** the 20-hotel pilot first; no hotel band before it.
+6. **Cards:** no band on cards for now.
+
+## The questions as they were put
 
 1. **Basis:** lowest full dinner menu (recommended), or the main / signature
    menu?
