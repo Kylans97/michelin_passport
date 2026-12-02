@@ -8,6 +8,8 @@ The format follows Keep a Changelog.
 
 ## Unreleased
 
+## v1.14.0 (58) — 2026-12-02
+
 ### Changed
 
 - **The guide lists, calmer at the top.** Product owner, 2026-12-02: "kan je de selection pagina's verbeteren zoals bij Mantelier selection?". Every guide list (Mantelier Selection, MICHELIN Guide restaurants and hotels, The World's 50 Best restaurants and hotels and the regional lists, Gault&Millau, Guía Repsol) now opens on the guide's own name as the page title, in its own case, with one quiet line under it ("Restaurants · Chosen by our own editors.") instead of an uppercase name, "Restaurants" in the serif and a third line. The count reads "62 places" in plain metadata instead of a letter-spaced label. On the Selection's own list, each row shows the restaurant's cuisine instead of repeating "Mantelier Selection" on every row; starred places still carry their stars. The lists, filters and search are unchanged. Tests updated in `guide_catalogue_layout_test.dart` and `mantelier_selection_test.dart`; checked in the simulator.
