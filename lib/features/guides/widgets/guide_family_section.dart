@@ -3,7 +3,6 @@ import '../../../core/constants/app_colors.dart';
 import '../../../core/theme/cs_spacing.dart';
 import '../../../core/theme/cs_typography.dart';
 import 'guide_destination_row.dart';
-import 'guide_venue_card.dart';
 
 /// One source family on the Guides landing page — "MICHELIN GUIDE",
 /// "THE WORLD'S 50 BEST", and later "GAULT&MILLAU" (see this class's own
@@ -27,47 +26,40 @@ import 'guide_venue_card.dart';
 /// own Column — nothing here assumes exactly two families, and nothing
 /// here is Michelin/50-Best-specific.
 class GuideFamilySection extends StatelessWidget {
-  final String title;
+  /// Null: the rows stand without a heading of their own.
+  final String? title;
   final List<GuideDestinationRow> destinations;
 
-  const GuideFamilySection({
-    super.key,
-    required this.title,
-    required this.destinations,
-  });
+  const GuideFamilySection({super.key, this.title, required this.destinations});
 
+  // On the green since 2026-12-02: the guide's name as a serif heading
+  // and its lists as rows with hairlines between, instead of an ivory box
+  // per guide with an uppercase title. Seven boxes stacked read as a form;
+  // headings and rows read as a contents page.
   @override
-  Widget build(BuildContext context) => Container(
-    width: double.infinity,
-    padding: const EdgeInsets.fromLTRB(
-      CsSpacing.xl,
-      CsSpacing.xl,
-      CsSpacing.xl,
-      CsSpacing.lg,
-    ),
-    decoration: BoxDecoration(
-      color: AppColors.ivory,
-      borderRadius: BorderRadius.circular(CsRadius.medium),
-    ),
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.start,
+    children: [
+      if (title case final t?) ...[
         Text(
-          title,
-          style: CsTypography.sectionTitle.copyWith(
-            color: AppColors.forestGreen,
+          t,
+          style: CsTypography.placeTitle.copyWith(
+            color: AppColors.textOnDark,
+            fontSize: 24,
           ),
         ),
-        const SizedBox(height: CsSpacing.lg),
-        for (var i = 0; i < destinations.length; i++) ...[
-          if (i > 0)
-            const Padding(
-              padding: EdgeInsets.symmetric(vertical: CsSpacing.sm),
-              child: GuideVenueCardDivider(),
-            ),
-          destinations[i],
-        ],
+        const SizedBox(height: CsSpacing.sm),
       ],
-    ),
+      for (final d in destinations)
+        DecoratedBox(
+          decoration: const BoxDecoration(
+            border: Border(top: BorderSide(color: AppColors.hairlineOnGreen)),
+          ),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(vertical: CsSpacing.xs),
+            child: d,
+          ),
+        ),
+    ],
   );
 }

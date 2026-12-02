@@ -33,7 +33,7 @@ void main() {
         expect(find.byType(Scaffold), findsOneWidget);
         expect(
           find.ancestor(
-            of: find.text('GUIDES'),
+            of: find.text('Guides'),
             matching: find.byType(Scaffold),
           ),
           findsOneWidget,
@@ -42,16 +42,17 @@ void main() {
       },
     );
 
-    testWidgets('renders every family title and destination', (tester) async {
+    testWidgets('renders the guides for the chosen kind', (tester) async {
       await tester.pumpWidget(
         MaterialApp(theme: AppTheme.mantelier, home: const GuidesScreen()),
       );
-      expect(find.text('GUIDES'), findsOneWidget);
-      expect(find.text('MICHELIN GUIDE'), findsOneWidget);
-      expect(find.text("THE WORLD'S 50 BEST"), findsOneWidget);
-      expect(find.text('GAULT&MILLAU'), findsOneWidget);
-      expect(find.text('Restaurants'), findsNWidgets(5));
-      expect(find.text('Hotels'), findsNWidgets(2));
+      // Restaurants is chosen first (2026-12-02): its guides by name.
+      expect(find.text('Guides'), findsOneWidget);
+      expect(find.text('MICHELIN Guide'), findsOneWidget);
+      expect(find.text("The World's 50 Best"), findsOneWidget);
+      expect(find.text('Gault&Millau'), findsOneWidget);
+      expect(find.text('Restaurants'), findsOneWidget); // the choice
+      expect(find.text('Hotels'), findsOneWidget);
     });
   });
 }

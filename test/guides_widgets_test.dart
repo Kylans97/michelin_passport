@@ -5,10 +5,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:michelin_passport/core/constants/app_colors.dart';
-import 'package:michelin_passport/core/theme/cs_spacing.dart';
 import 'package:michelin_passport/features/guides/widgets/guide_destination_row.dart';
 import 'package:michelin_passport/features/guides/widgets/guide_family_section.dart';
-import 'package:michelin_passport/features/guides/widgets/guide_venue_card.dart';
 
 // Step 1A: both widgets now live on GuidesScreen's deep-green canvas
 // (Green Token Consistency Migration: AppColors.deepGreen, not
@@ -156,73 +154,13 @@ void main() {
       expect(tester.takeException(), isNull);
     });
 
-    testWidgets(
-      'renders as an ivory editorial block — no border, no shadow, only a '
-      'modest corner radius (Step 1A: forest-green canvas + ivory blocks)',
-      (tester) async {
-        await tester.pumpWidget(
-          _wrap(
-            GuideFamilySection(
-              title: 'MICHELIN GUIDE',
-              destinations: [
-                GuideDestinationRow(
-                  label: 'Restaurants',
-                  descriptor: 'x',
-                  onTap: () {},
-                ),
-                GuideDestinationRow(
-                  label: 'Hotels',
-                  descriptor: 'y',
-                  onTap: () {},
-                ),
-              ],
-            ),
-          ),
-        );
-        final container = tester.widget<Container>(
-          find.byType(Container).first,
-        );
-        final decoration = container.decoration! as BoxDecoration;
-        expect(decoration.color, AppColors.ivory);
-        expect(decoration.border, isNull);
-        expect(decoration.boxShadow, anyOf(isNull, isEmpty));
-        expect(decoration.borderRadius, BorderRadius.circular(CsRadius.medium));
-      },
-    );
-
-    testWidgets(
-      'shows exactly one internal hairline between two destinations, never '
-      'gold and never a thick forest-green rule (Step 1A)',
-      (tester) async {
-        await tester.pumpWidget(
-          _wrap(
-            GuideFamilySection(
-              title: 'MICHELIN GUIDE',
-              destinations: [
-                GuideDestinationRow(
-                  label: 'Restaurants',
-                  descriptor: 'x',
-                  onTap: () {},
-                ),
-                GuideDestinationRow(
-                  label: 'Hotels',
-                  descriptor: 'y',
-                  onTap: () {},
-                ),
-              ],
-            ),
-          ),
-        );
-        expect(find.byType(GuideVenueCardDivider), findsOneWidget);
-      },
-    );
-
-    testWidgets('a single-destination family (Gault&Millau) shows no internal '
-        'hairline — nothing to separate', (tester) async {
+    // Since 2026-12-02 a heading on the green and rows with hairlines,
+    // not an ivory box.
+    testWidgets('renders on the green: no ivory box', (tester) async {
       await tester.pumpWidget(
         _wrap(
           GuideFamilySection(
-            title: 'GAULT&MILLAU',
+            title: 'MICHELIN Guide',
             destinations: [
               GuideDestinationRow(
                 label: 'Restaurants',
@@ -233,12 +171,42 @@ void main() {
           ),
         ),
       );
-      expect(find.byType(GuideVenueCardDivider), findsNothing);
+      final boxes = tester
+          .widgetList<Container>(find.byType(Container))
+          .where(
+            (c) =>
+                c.decoration is BoxDecoration &&
+                (c.decoration! as BoxDecoration).color == AppColors.ivory,
+          );
+      expect(boxes, isEmpty);
+    });
+
+    testWidgets('a hairline above every row', (tester) async {
+      await tester.pumpWidget(
+        _wrap(
+          GuideFamilySection(
+            title: 'MICHELIN Guide',
+            destinations: [
+              GuideDestinationRow(label: 'A', descriptor: 'x', onTap: () {}),
+              GuideDestinationRow(label: 'B', descriptor: 'y', onTap: () {}),
+            ],
+          ),
+        ),
+      );
+      final hairlines = tester
+          .widgetList<DecoratedBox>(find.byType(DecoratedBox))
+          .where((d) {
+            final dec = d.decoration;
+            return dec is BoxDecoration &&
+                dec.border is Border &&
+                (dec.border! as Border).top.color == AppColors.hairlineOnGreen;
+          });
+      expect(hairlines.length, 2);
     });
 
     testWidgets(
-      'the family title reads larger than each destination label and stays '
-      'forest-green (Step 1A hierarchy: masthead > navigation label)',
+      'the family title reads larger than each destination label and reads '
+      'ivory on the green',
       (tester) async {
         await tester.pumpWidget(
           _wrap(
@@ -265,7 +233,7 @@ void main() {
           titleText.style!.fontSize,
           greaterThan(labelText.style!.fontSize!),
         );
-        expect(titleText.style!.color, AppColors.forestGreen);
+        expect(titleText.style!.color, AppColors.textOnDark);
         expect(titleText.style!.color, isNot(AppColors.gold));
       },
     );

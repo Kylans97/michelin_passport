@@ -2,7 +2,9 @@ import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/constants/app_colors.dart';
 import '../../core/theme/cs_spacing.dart';
+import '../../core/theme/cs_surface_context.dart';
 import '../../core/theme/cs_typography.dart';
+import '../../core/widgets/cs_filter_chip.dart';
 import '../../core/widgets/editorial_back_button.dart';
 import 'fifty_best_hotel_guide_screen.dart';
 import 'fifty_best_restaurant_guide_screen.dart';
@@ -106,8 +108,21 @@ class _GuidesBody extends StatefulWidget {
   State<_GuidesBody> createState() => _GuidesBodyState();
 }
 
+/// What the Guides page shows: one kind of place at a time (product
+/// owner, 2026-12-02: "Misschien moet er wel een keuze komen voor hotels,
+/// wijn, restaurants").
+enum GuideKind {
+  restaurants('Restaurants'),
+  hotels('Hotels'),
+  wine('Wine');
+
+  const GuideKind(this.label);
+  final String label;
+}
+
 class _GuidesBodyState extends State<_GuidesBody> {
   Set<String> _schemes = const {};
+  GuideKind _kind = GuideKind.restaurants;
 
   @override
   void initState() {
@@ -120,12 +135,121 @@ class _GuidesBodyState extends State<_GuidesBody> {
   void _open(BuildContext context, Widget screen) =>
       Navigator.push(context, MaterialPageRoute(builder: (_) => screen));
 
+  GuideDestinationRow _row(String label, String descriptor, Widget screen) =>
+      GuideDestinationRow(
+        surface: CsSurface.dark,
+        label: label,
+        descriptor: descriptor,
+        onTap: () => _open(context, screen),
+      );
+
+  // Since 2026-12-02 each kind lists the guides themselves by name, under
+  // a choice of Restaurants, Hotels and Wine, instead of every guide as an
+  // ivory box with "Restaurants" and "Hotels" rows inside.
+  List<Widget> _sections() => switch (_kind) {
+    GuideKind.restaurants => [
+      GuideFamilySection(
+        destinations: [
+          _row(
+            'Mantelier Selection',
+            'Chosen by our own editors.',
+            const SelectionRestaurantGuideScreen(),
+          ),
+          _row(
+            'MICHELIN Guide',
+            "The world's most celebrated tables.",
+            const MichelinRestaurantGuideScreen(),
+          ),
+          _row(
+            "The World's 50 Best",
+            'The restaurants shaping global dining.',
+            const FiftyBestRestaurantGuideScreen(),
+          ),
+          _row(
+            'Gault&Millau',
+            'Distinctive restaurants recognised by Gault&Millau.',
+            const GaultMillauRestaurantGuideScreen(),
+          ),
+          _row(
+            'Guía Repsol',
+            'Restaurants in Spain awarded Repsol Soles.',
+            const SharedGuideRestaurantScreen(
+              guideCode: 'guia_repsol',
+              source: 'GUÍA REPSOL',
+              title: 'Restaurants',
+              subtitle: 'Restaurants in Spain awarded Repsol Soles.',
+            ),
+          ),
+        ],
+      ),
+      const SizedBox(height: CsSpacing.section),
+      GuideFamilySection(
+        title: 'Regional 50 Best',
+        destinations: [
+          for (final region in _regionalFiftyBest)
+            _row(
+              region.label,
+              region.descriptor,
+              SharedGuideRestaurantScreen(
+                guideCode: region.guideCode,
+                source: "THE WORLD'S 50 BEST",
+                title: region.label,
+                subtitle: region.descriptor,
+              ),
+            ),
+        ],
+      ),
+    ],
+    GuideKind.hotels => [
+      GuideFamilySection(
+        destinations: [
+          _row(
+            'MICHELIN Guide',
+            'Exceptional stays recognised with Michelin Keys.',
+            const MichelinHotelGuideScreen(),
+          ),
+          _row(
+            "The World's 50 Best",
+            "The world's most remarkable stays.",
+            const FiftyBestHotelGuideScreen(),
+          ),
+        ],
+      ),
+    ],
+    GuideKind.wine => [
+      GuideFamilySection(
+        destinations: [
+          _row(
+            "The World's 50 Best",
+            "The World's 50 Best Vineyards, estate by estate.",
+            const VineyardsScreen(),
+          ),
+        ],
+      ),
+      if (_classifications.isNotEmpty) ...[
+        const SizedBox(height: CsSpacing.section),
+        GuideFamilySection(
+          title: 'Bordeaux classifications',
+          destinations: [
+            for (final scheme in _classifications)
+              _row(
+                scheme.label,
+                scheme.descriptor,
+                VineyardsScreen(scheme: scheme),
+              ),
+          ],
+        ),
+      ],
+    ],
+  };
+
+  List<RecognitionScheme> get _classifications => [
+    for (final scheme in bordeauxClassifications)
+      if (_schemes.contains(scheme.code)) scheme,
+  ];
+
   @override
   Widget build(BuildContext context) {
-    final classifications = [
-      for (final scheme in bordeauxClassifications)
-        if (_schemes.contains(scheme.code)) scheme,
-    ];
     return SingleChildScrollView(
       padding: const EdgeInsets.fromLTRB(
         CsSpacing.pageHorizontal,
@@ -137,139 +261,27 @@ class _GuidesBodyState extends State<_GuidesBody> {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           const _GuidesHeader(),
-          // Same rhythm as the gap between two ivory family blocks below
-          // (Step 1A) — one repeated unit of forest-green canvas, so the
-          // page reads as composed rather than using a bespoke one-off gap
-          // just for the header.
-          const SizedBox(height: CsSpacing.section),
-          // Our own Selection first, above the external guides (product
-          // owner, 2026-10-28). The brand name lives only in this label.
-          GuideFamilySection(
-            title: 'MANTELIER SELECTION',
-            destinations: [
-              GuideDestinationRow(
-                label: 'Restaurants',
-                descriptor: 'Chosen by our own editors.',
-                onTap: () =>
-                    _open(context, const SelectionRestaurantGuideScreen()),
-              ),
-            ],
-          ),
-          const SizedBox(height: CsSpacing.section),
-          GuideFamilySection(
-            title: 'MICHELIN GUIDE',
-            destinations: [
-              GuideDestinationRow(
-                label: 'Restaurants',
-                descriptor: "The world's most celebrated tables.",
-                onTap: () =>
-                    _open(context, const MichelinRestaurantGuideScreen()),
-              ),
-              GuideDestinationRow(
-                label: 'Hotels',
-                descriptor: 'Exceptional stays recognised with Michelin Keys.',
-                onTap: () => _open(context, const MichelinHotelGuideScreen()),
-              ),
-            ],
-          ),
-          const SizedBox(height: CsSpacing.section),
-          GuideFamilySection(
-            title: "THE WORLD'S 50 BEST",
-            destinations: [
-              GuideDestinationRow(
-                label: 'Restaurants',
-                descriptor: 'The restaurants shaping global dining.',
-                onTap: () =>
-                    _open(context, const FiftyBestRestaurantGuideScreen()),
-              ),
-              GuideDestinationRow(
-                label: 'Hotels',
-                descriptor: "The world's most remarkable stays.",
-                onTap: () => _open(context, const FiftyBestHotelGuideScreen()),
-              ),
-              // The estates came from The World's 50 Best Vineyards, so
-              // they live here rather than as their own row on Explore
-              // (product owner, 2026-11-20). Only the 50 Best: the
-              // classifications have their own card below (2026-11-25).
-              GuideDestinationRow(
-                label: 'Vineyards',
-                descriptor: "The World's 50 Best Vineyards, estate by estate.",
-                onTap: () => _open(context, const VineyardsScreen()),
-              ),
-              for (final region in _regionalFiftyBest)
-                GuideDestinationRow(
-                  label: region.label,
-                  descriptor: region.descriptor,
-                  onTap: () => _open(
-                    context,
-                    SharedGuideRestaurantScreen(
-                      guideCode: region.guideCode,
-                      source: "THE WORLD'S 50 BEST",
-                      title: region.label,
-                      subtitle: region.descriptor,
-                    ),
-                  ),
+          const SizedBox(height: CsSpacing.xl),
+          Wrap(
+            spacing: CsSpacing.sm,
+            runSpacing: CsSpacing.sm,
+            children: [
+              for (final kind in GuideKind.values)
+                CsFilterChip(
+                  label: kind.label,
+                  selected: kind == _kind,
+                  onTap: () => setState(() => _kind = kind),
                 ),
             ],
           ),
-          // The great Bordeaux classifications, a row per list, each opening
-          // that list's estates in class order (product owner, 2026-11-25).
-          // Shown only once a list has estates.
-          if (classifications.isNotEmpty) ...[
-            const SizedBox(height: CsSpacing.section),
-            GuideFamilySection(
-              title: 'BORDEAUX CLASSIFICATIONS',
-              destinations: [
-                for (final scheme in classifications)
-                  GuideDestinationRow(
-                    label: scheme.label,
-                    descriptor: scheme.descriptor,
-                    onTap: () =>
-                        _open(context, VineyardsScreen(scheme: scheme)),
-                  ),
-              ],
-            ),
-          ],
-          const SizedBox(height: CsSpacing.section),
-          GuideFamilySection(
-            title: 'GAULT&MILLAU',
-            destinations: [
-              GuideDestinationRow(
-                label: 'Restaurants',
-                descriptor:
-                    'Distinctive restaurants recognised by Gault&Millau.',
-                onTap: () =>
-                    _open(context, const GaultMillauRestaurantGuideScreen()),
-              ),
-            ],
-          ),
-          const SizedBox(height: CsSpacing.section),
-          GuideFamilySection(
-            title: 'GUÍA REPSOL',
-            destinations: [
-              GuideDestinationRow(
-                label: 'Restaurants',
-                descriptor: 'Restaurants in Spain awarded Repsol Soles.',
-                onTap: () => _open(
-                  context,
-                  const SharedGuideRestaurantScreen(
-                    guideCode: 'guia_repsol',
-                    source: 'GUÍA REPSOL',
-                    title: 'Restaurants',
-                    subtitle: 'Restaurants in Spain awarded Repsol Soles.',
-                  ),
-                ),
-              ),
-            ],
-          ),
+          const SizedBox(height: CsSpacing.xl),
+          ..._sections(),
         ],
       ),
     );
   }
 }
 
-/// The regional lists from the shared guide tables (guides.guide_code),
-/// shown under The World's 50 Best: the same organisation, a region each.
 const _regionalFiftyBest = [
   (
     guideCode: 'asia_50_best',
@@ -298,7 +310,7 @@ class _GuidesHeader extends StatelessWidget {
     crossAxisAlignment: CrossAxisAlignment.start,
     children: [
       Text(
-        'GUIDES',
+        'Guides',
         style: CsTypography.screenTitle.copyWith(color: AppColors.ivory),
       ),
       const SizedBox(height: CsSpacing.xs),

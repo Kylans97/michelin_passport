@@ -73,6 +73,9 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
+      // Bordeaux sits under Wine since 2026-12-02.
+      await tester.tap(find.text('Wine'));
+      await tester.pumpAndSettle();
     }
 
     testWidgets('shows a row for each list that has estates, in fixed order', (
@@ -84,7 +87,7 @@ void main() {
         200,
         scrollable: find.byType(Scrollable).first,
       );
-      expect(find.text('BORDEAUX CLASSIFICATIONS'), findsOneWidget);
+      expect(find.text('Bordeaux classifications'), findsOneWidget);
       expect(find.text('1855, Médoc'), findsOneWidget);
       expect(find.text('Saint-Émilion'), findsOneWidget);
       expect(find.text('Graves'), findsNothing);
@@ -96,7 +99,7 @@ void main() {
 
     testWidgets('stays away while no list has estates', (tester) async {
       await pump(tester, const {});
-      expect(find.text('BORDEAUX CLASSIFICATIONS'), findsNothing);
+      expect(find.text('Bordeaux classifications'), findsNothing);
     });
   });
 
