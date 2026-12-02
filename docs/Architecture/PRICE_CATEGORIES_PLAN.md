@@ -182,6 +182,12 @@ and the plan stops there.
 5. **Hotels:** the 20-hotel pilot first; no hotel band before it.
 6. **Cards:** no band on cards for now.
 
+7. **Bare amounts** (added 2026-12-02, "Yes, count as euros"): a Dutch
+   venue's own menu that prints amounts without a currency sign is read as
+   euros. The row keeps a note saying the page showed no sign. Only for
+   venues in the Netherlands, where no other currency is possible; anywhere
+   else a missing sign still leaves the row out.
+
 ## The questions as they were put
 
 1. **Basis:** lowest full dinner menu (recommended), or the main / signature
