@@ -185,7 +185,7 @@ Applied 2026-12-02 with the product owner's approval and read back: 28 / 28 / 29
 
 ---
 
-## The missing regional 50 Best restaurants (prepared 2026-12-02, not applied)
+## The missing regional 50 Best restaurants (APPLIED to production 2026-12-02)
 
 Decided by the product owner on 2026-12-02 ("Yes, new reason"): a
 restaurant ranked on a regional list may enter the catalogue, with
@@ -253,3 +253,5 @@ To apply (after approval): `supabase db push --linked` (applies
 20261102330000 only), check `supabase migration list --linked`, then
 `supabase db query --linked --file supabase/data/enrichment/regional_50_best/prepared_regional_50_best_new_restaurants.sql`,
 read back the counts, and log it with QA-608.
+
+Applied 2026-12-02 with the product owner's approval: migration (ledger 216/216), then the import; read back 116 rows, rankings identical to the CSV, Asia 84 / North America 50 / Latin America 94, 3 hotel links, Myojaku 33.

@@ -6,6 +6,28 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-12-02 — The missing regional 50 Best restaurants (QA-608)
+
+| | |
+|---|---|
+| Applied | 2026-12-02, to production, at the product owner's request ("Yes, apply"). Migration first (ledger 216/216, local and remote in agreement), then one guarded transaction; read back afterwards: 116 rows rest_4292 to rest_4407 in 55 cities, their rankings identical to the CSV, 3 hotel links, Myojaku ranked 33 |
+| Migration | `20261102330000_add_regional_50_best_inclusion_reason.sql`: inclusion_reason `regional_50_best`, countries PY, VE, BO, CR, GT, PH, and 25 cities |
+| Data files | `supabase/data/enrichment/regional_50_best/prepared_regional_50_best_new_restaurants.sql`, every row and its evidence in `new_restaurants.csv`, the 21 not added in `held_back.csv` |
+
+**Why.** Decided by the product owner on 2026-12-02 ("Yes, new reason"): a restaurant ranked on Asia's, North America's or Latin America's 50 Best may enter the catalogue on that ranking. Until now 135 ranked restaurants were listed but not added.
+
+**Result.** Asia 2026: 84 of 100 in the catalogue (was 51). North America 2026: all 50 (was 32). Latin America 2026: 94 of 100 (was 28).
+
+**Method.** Address, phone and website from the publisher's own page, or the restaurant's own site for 9 the publisher gives no address for. Pin from the Google Maps record whose name matches and whose website, phone or house number agrees with the publisher (111), or from OpenStreetMap at the publisher's house number where Google gives none (5, mostly Seoul). OpenStreetMap alone was wrong in 9 of 87 name-only hits, so it is only ever a second witness. No cuisine, stars, Place ID or text.
+
+**Found.** Myoujyaku (Asia 33) is rest_0493 Myojaku: same website, missed in November on the spelling. Hotel links by address: Côte by Mauro Colagreco (hotel_752), Mauka (hotel_745), Caleta (hotel_788). Two new pins deliberately near existing rows: Ms. Maria & Mr. Singh above Gaggan, Selma near El Chato.
+
+**Held back, QA-608.** 21 entries, each with its reason in held_back.csv: five Seoul pins, two Shanghai buildings, Gaggan at Louis Vuitton, a possible move (Samrub Samrub Thai), Diacá, eight with no clear own source, and QA-490's three.
+
+**Not changed.** DATABASE_ARCHITECTURE.md §3.3 still describes the earlier scope. Visits to restaurants on a regional list only earn no Passport stamp under the 2026-11-29 rule.
+
+---
+
 # 2026-12-02 — Latin America's 50 Best 2026 (QA-607)
 
 | | |

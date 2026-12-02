@@ -1,4 +1,5 @@
--- PREPARED, NOT APPLIED. Written 2026-12-02 (branch claude/events-calm).
+-- APPLIED to production 2026-12-02 with the product owner's approval.
+-- Written 2026-12-02 (branch claude/events-calm).
 --
 -- Adds 116 restaurants ranked on the regional 50 Best lists that the
 -- catalogue did not have, with their ranking. Decided by the product owner
