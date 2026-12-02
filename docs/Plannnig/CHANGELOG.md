@@ -8,6 +8,9 @@ The format follows Keep a Changelog.
 
 ## Unreleased
 
+### Changed
+- Privacy policy (mantelier.app/privacy), dated 2 December 2026: it now covers what the app gained since 29 November, and challenges, which it had missed since they arrived on 27 November. That means YouTube and TikTok handles, favourites, where you live, nationality and favourite cuisines with who sees them; travel plans shown to friends and their tips; invite links and what their public page shows; challenge standings among friends, completion notices for friends and groups, and group challenges counting only visits shared in the group; Hottest Place and trip-tip pushes; Explore's For you reading cuisines, trip tips and the private home country; and Request an experience opening the chef's own website. Account deletion and Your choices list the new data and the travel plan switches. Website only; no app change.
+
 ## v1.14.0 (59) — 2026-12-02
 
 Same version as (58), which stayed on TestFlight (product owner, 2026-12-02: "die 14 staat alleen op testflight, dus je kan 14 nog gebruiken").
