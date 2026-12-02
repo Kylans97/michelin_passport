@@ -5,6 +5,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:michelin_passport/features/community/widgets/community_local_tab_bar.dart';
 import 'package:michelin_passport/data/repositories/venue_invite_repository.dart';
 import 'package:michelin_passport/features/community/community_screen.dart';
 import 'package:michelin_passport/features/community/friends_activity.dart';
@@ -481,7 +482,12 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
-      await tester.tap(find.text('FRIENDS'));
+      await tester.tap(
+        find.descendant(
+          of: find.byType(CommunityLocalTabBar),
+          matching: find.text('Friends'),
+        ),
+      );
       await tester.pumpAndSettle();
 
       expect(find.text('Plans in motion'), findsOneWidget);

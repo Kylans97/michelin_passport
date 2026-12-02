@@ -26,6 +26,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:michelin_passport/features/community/widgets/community_local_tab_bar.dart';
 import 'package:michelin_passport/core/constants/app_colors.dart';
 import 'package:michelin_passport/features/community/community_screen.dart';
 import 'package:michelin_passport/features/community/community_rankings_screen.dart';
@@ -139,24 +140,23 @@ void main() {
       expect(find.text('Trending Now'), findsNothing);
       expect(find.text('Recently Discovered'), findsNothing);
       expect(find.byType(IndexedStack), findsOneWidget);
-      expect(
-        tester.widget<IndexedStack>(find.byType(IndexedStack)).index,
-        0,
-      );
+      expect(tester.widget<IndexedStack>(find.byType(IndexedStack)).index, 0);
     });
 
     testWidgets('Friends tab renders once selected', (tester) async {
       await tester.pumpWidget(_wrap());
       await tester.pumpAndSettle();
-      await tester.tap(find.text('FRIENDS'));
+      await tester.tap(
+        find.descendant(
+          of: find.byType(CommunityLocalTabBar),
+          matching: find.text('Friends'),
+        ),
+      );
       await tester.pumpAndSettle();
       expect(find.text('Your circle'), findsOneWidget);
       expect(find.text("Friends' activity"), findsOneWidget);
       expect(find.text('Loved by your friends'), findsOneWidget);
-      expect(
-        tester.widget<IndexedStack>(find.byType(IndexedStack)).index,
-        1,
-      );
+      expect(tester.widget<IndexedStack>(find.byType(IndexedStack)).index, 1);
     });
 
     testWidgets('tab switching swaps content back and forth, never pushes '
@@ -167,11 +167,21 @@ void main() {
       await tester.pumpWidget(_wrap(observer: observer));
       await tester.pumpAndSettle();
 
-      await tester.tap(find.text('FRIENDS'));
+      await tester.tap(
+        find.descendant(
+          of: find.byType(CommunityLocalTabBar),
+          matching: find.text('Friends'),
+        ),
+      );
       await tester.pumpAndSettle();
       expect(find.text('Your circle'), findsOneWidget);
 
-      await tester.tap(find.text('COMMUNITY'));
+      await tester.tap(
+        find.descendant(
+          of: find.byType(CommunityLocalTabBar),
+          matching: find.text('Community'),
+        ),
+      );
       await tester.pumpAndSettle();
       expect(find.text('Community ranking'), findsOneWidget);
 
@@ -186,7 +196,12 @@ void main() {
         'never hidden just because they are empty', (tester) async {
       await tester.pumpWidget(_wrap(loadFriends: () async => []));
       await tester.pumpAndSettle();
-      await tester.tap(find.text('FRIENDS'));
+      await tester.tap(
+        find.descendant(
+          of: find.byType(CommunityLocalTabBar),
+          matching: find.text('Friends'),
+        ),
+      );
       await tester.pumpAndSettle();
 
       expect(find.text('Your circle'), findsOneWidget);
@@ -217,7 +232,12 @@ void main() {
     ) async {
       await tester.pumpWidget(_wrap(loadFriends: () async => []));
       await tester.pumpAndSettle();
-      await tester.tap(find.text('FRIENDS'));
+      await tester.tap(
+        find.descendant(
+          of: find.byType(CommunityLocalTabBar),
+          matching: find.text('Friends'),
+        ),
+      );
       await tester.pumpAndSettle();
 
       for (final fakeName in ['Ward', 'Max', 'Ruud']) {
@@ -233,7 +253,12 @@ void main() {
         _wrap(loadFriends: () async => [], observer: observer),
       );
       await tester.pumpAndSettle();
-      await tester.tap(find.text('FRIENDS'));
+      await tester.tap(
+        find.descendant(
+          of: find.byType(CommunityLocalTabBar),
+          matching: find.text('Friends'),
+        ),
+      );
       await tester.pumpAndSettle();
 
       await tester.tap(find.text('Find friends'));
@@ -246,18 +271,18 @@ void main() {
 
   group('FRIENDS tab — populated circle, canonical navigation', () {
     testWidgets('a real friend renders in Your Circle and opens the '
-        'canonical FriendProfileScreen for that exact friend', (
-      tester,
-    ) async {
+        'canonical FriendProfileScreen for that exact friend', (tester) async {
       final observer = _CapturingObserver();
       await tester.pumpWidget(
-        _wrap(
-          loadFriends: () async => [_friendship()],
-          observer: observer,
-        ),
+        _wrap(loadFriends: () async => [_friendship()], observer: observer),
       );
       await tester.pumpAndSettle();
-      await tester.tap(find.text('FRIENDS'));
+      await tester.tap(
+        find.descendant(
+          of: find.byType(CommunityLocalTabBar),
+          matching: find.text('Friends'),
+        ),
+      );
       await tester.pumpAndSettle();
 
       expect(find.text('Your circle is still empty.'), findsNothing);
@@ -281,13 +306,15 @@ void main() {
     testWidgets('"See all" opens the existing FriendsScreen', (tester) async {
       final observer = _CapturingObserver();
       await tester.pumpWidget(
-        _wrap(
-          loadFriends: () async => [_friendship()],
-          observer: observer,
-        ),
+        _wrap(loadFriends: () async => [_friendship()], observer: observer),
       );
       await tester.pumpAndSettle();
-      await tester.tap(find.text('FRIENDS'));
+      await tester.tap(
+        find.descendant(
+          of: find.byType(CommunityLocalTabBar),
+          matching: find.text('Friends'),
+        ),
+      );
       await tester.pumpAndSettle();
 
       // No pump() — see the matching note on the FriendProfileScreen test
@@ -343,10 +370,7 @@ void main() {
         'state, never fake ranking rows', (tester) async {
       await tester.pumpWidget(_wrap(loadCommunityRankings: () async => []));
       await tester.pumpAndSettle();
-      expect(
-        find.text('No restaurants have qualified yet.'),
-        findsOneWidget,
-      );
+      expect(find.text('No restaurants have qualified yet.'), findsOneWidget);
       expect(find.text('See full ranking'), findsOneWidget);
     });
 
@@ -512,7 +536,12 @@ void main() {
         findsWidgets,
       );
 
-      await tester.tap(find.text('FRIENDS'));
+      await tester.tap(
+        find.descendant(
+          of: find.byType(CommunityLocalTabBar),
+          matching: find.text('Friends'),
+        ),
+      );
       await tester.pumpAndSettle();
       expect(
         find.byWidgetPredicate(
@@ -539,7 +568,12 @@ void main() {
 
       await tester.pumpWidget(_wrap(loadFriends: () async => [_friendship()]));
       await tester.pumpAndSettle();
-      await tester.tap(find.text('FRIENDS'));
+      await tester.tap(
+        find.descendant(
+          of: find.byType(CommunityLocalTabBar),
+          matching: find.text('Friends'),
+        ),
+      );
       await tester.pumpAndSettle();
       for (final text in tester.widgetList<Text>(find.byType(Text))) {
         expect(text.style?.color, isNot(AppColors.gold));

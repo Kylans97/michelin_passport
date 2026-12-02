@@ -36,8 +36,8 @@ void main() {
       await tester.pumpWidget(_wrap(CommunityTopTab.community, width: width));
       await tester.pump();
 
-      final communityRect = tester.getRect(find.text('COMMUNITY'));
-      final friendsRect = tester.getRect(find.text('FRIENDS'));
+      final communityRect = tester.getRect(find.text('Community'));
+      final friendsRect = tester.getRect(find.text('Friends'));
 
       // Left-aligned: COMMUNITY starts at the page's own left content
       // margin, same as the header/content below it — not centered, not
@@ -64,8 +64,8 @@ void main() {
       await tester.pumpWidget(_wrap(CommunityTopTab.community, width: width));
       await tester.pump();
 
-      final communityRect = tester.getRect(find.text('COMMUNITY'));
-      final friendsRect = tester.getRect(find.text('FRIENDS'));
+      final communityRect = tester.getRect(find.text('Community'));
+      final friendsRect = tester.getRect(find.text('Friends'));
       final gap = friendsRect.left - communityRect.right;
       expect(gap, closeTo(CsSpacing.xl, 0.5));
 
@@ -83,8 +83,8 @@ void main() {
       await tester.pumpWidget(_wrap(CommunityTopTab.community));
       await tester.pump();
 
-      final communityRect = tester.getRect(find.text('COMMUNITY'));
-      final friendsRect = tester.getRect(find.text('FRIENDS'));
+      final communityRect = tester.getRect(find.text('Community'));
+      final friendsRect = tester.getRect(find.text('Friends'));
 
       expect(friendsRect.right - communityRect.left, lessThan(280));
     });
@@ -96,8 +96,8 @@ void main() {
       await tester.pumpWidget(_wrap(CommunityTopTab.friends));
       await tester.pump();
 
-      final communityRect = tester.getRect(find.text('COMMUNITY'));
-      final friendsRect = tester.getRect(find.text('FRIENDS'));
+      final communityRect = tester.getRect(find.text('Community'));
+      final friendsRect = tester.getRect(find.text('Friends'));
       expect(communityRect.left, CsSpacing.pageHorizontal);
       final gap = friendsRect.left - communityRect.right;
       expect(gap, closeTo(CsSpacing.xl, 0.5));

@@ -9,7 +9,11 @@ The format follows Keep a Changelog.
 ## Unreleased
 
 ### Changed
+- Challenges is a tab of its own in Community, next to Groups, instead of a block on Friends. It has two sections: Personal (your own ring on each running challenge) and Friends (each challenge ranked among you and your friends, then the all-time standings). The Community tabs are now sentence case, like Passport's, so that four fit. A third section with totals across all members is planned in `docs/Architecture/CHALLENGES_MANTELIER_TOTALS_PLAN.md`; it needs a server function first, so nothing was built or applied for it.
 - Restaurant and hotel pages are calmer and read in the order a member uses them. Under the introduction sits one row of personal actions (Been here, Plan, Add to list, Share). The editor's note follows, then About folded at six lines with Read more, then team, signature dish and your visits. The address (without a separate phone line, since Call already dials it), Directions, Website, Call, opening hours moved to a "Location & contact" section at the foot, led by a small map of the venue (MapTiler, tap for directions; hidden without coordinates or a map key). The MICHELIN, World's 50 Best and Gault&Millau links now sit on one line with Award history under the location. New shared widgets: `FoldedText`, `VenueIconActions`, `VenueLocationMap`.
+
+### Fixed
+- Standings said "1 starred restaurants". One now reads singular.
 
 ## v1.14.0 (58) — 2026-12-02
 

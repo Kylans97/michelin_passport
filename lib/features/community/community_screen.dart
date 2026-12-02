@@ -37,6 +37,7 @@ import 'friends_activity.dart';
 import 'friends_activity_screen.dart';
 import 'friends_plans.dart';
 import '../friends/friends_together_data.dart';
+import 'challenges_screen.dart';
 import 'widgets/friends_round_one_sections.dart';
 import '../../data/repositories/group_repository.dart';
 import '../groups/groups_screen.dart';
@@ -44,7 +45,6 @@ import 'widgets/friend_activity_row.dart';
 import 'widgets/community_events_preview.dart';
 import 'widgets/community_local_tab_bar.dart';
 import 'widgets/community_ranking_preview.dart';
-import 'widgets/challenges_preview.dart';
 import 'widgets/community_shared.dart';
 import 'widgets/friends_circle_row.dart';
 
@@ -141,6 +141,7 @@ class _CommunityScreenState extends State<CommunityScreen> {
             embedded: true,
             repository: widget.groupRepository,
           ),
+          CommunityTopTab.challenges => const ChallengesScreen(embedded: true),
           CommunityTopTab.community => _CommunityTabBody(
             loadHottestPlaces: widget.loadHottestPlaces,
             loadCommunityRankings: widget.loadCommunityRankings,
@@ -913,9 +914,6 @@ class _FriendsTabBodyState extends State<_FriendsTabBody> {
             );
           },
         ),
-        // Challenges and standings (20261101870000): nothing at all until
-        // the server has them.
-        const ChallengesPreview(),
         FutureBuilder<(_FriendActivityData, FriendsTabExtras)>(
           future: _roundOneFuture,
           builder: (context, snap) {

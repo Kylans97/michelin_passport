@@ -4,6 +4,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:michelin_passport/features/community/widgets/community_local_tab_bar.dart';
 import 'package:michelin_passport/features/community/community_screen.dart';
 import 'package:michelin_passport/features/community/friends_activity.dart';
 import 'package:michelin_passport/features/community/friends_activity_screen.dart';
@@ -270,7 +271,12 @@ void main() {
     ) async {
       await tester.pumpWidget(wrap(activity(7)));
       await tester.pumpAndSettle();
-      await tester.tap(find.text('FRIENDS'));
+      await tester.tap(
+        find.descendant(
+          of: find.byType(CommunityLocalTabBar),
+          matching: find.text('Friends'),
+        ),
+      );
       await tester.pumpAndSettle();
 
       expect(find.byType(FriendActivityRow), findsNWidgets(5));
@@ -288,7 +294,12 @@ void main() {
     testWidgets('nothing shared keeps the quiet empty line', (tester) async {
       await tester.pumpWidget(wrap(const []));
       await tester.pumpAndSettle();
-      await tester.tap(find.text('FRIENDS'));
+      await tester.tap(
+        find.descendant(
+          of: find.byType(CommunityLocalTabBar),
+          matching: find.text('Friends'),
+        ),
+      );
       await tester.pumpAndSettle();
       expect(
         find.text('Activity from your friends will appear here.'),

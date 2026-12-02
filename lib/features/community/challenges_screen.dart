@@ -7,23 +7,35 @@ import '../../core/constants/app_colors.dart';
 import '../../core/theme/cs_spacing.dart';
 import '../../core/theme/cs_typography.dart';
 import '../../core/widgets/editorial_back_button.dart';
+import '../../core/widgets/floating_nav_bar.dart';
 import '../../data/repositories/challenge_repository.dart';
 import 'widgets/community_shared.dart';
 
-/// Challenges and standings among the member and their friends
-/// (20261101870000): Mantelier's fixed challenges with each one's ranking,
-/// then all-time standings for starred, World's 50 Best and Selection
-/// restaurants. Everyone takes part; only visits shared with friends count.
+/// Challenges and standings (20261101870000), since 2026-12-02 a tab of
+/// its own in Community next to Groups. Two sections:
+/// - **Personal**: each of Mantelier's running challenges with your own
+///   ring and where you are on it.
+/// - **Friends**: the same challenges ranked among you and your friends,
+///   then the all-time standings for starred, World's 50 Best and
+///   Selection restaurants.
+/// Everyone takes part; only visits shared with friends count. A third
+/// section with totals across all members is planned and needs its own
+/// server function first.
 class ChallengesScreen extends StatefulWidget {
   final ChallengeRepository? repository;
 
   /// Open on the standings instead of the challenges.
   final bool scrollToStandings;
 
+  /// Inside Community's tab: no back button or page title of its own, and
+  /// room at the foot for the floating navigation bar.
+  final bool embedded;
+
   const ChallengesScreen({
     super.key,
     this.repository,
     this.scrollToStandings = false,
+    this.embedded = false,
   });
 
   @override
@@ -31,20 +43,47 @@ class ChallengesScreen extends StatefulWidget {
 }
 
 class _ChallengesScreenState extends State<ChallengesScreen> {
-  late final ChallengeRepository _repo =
-      widget.repository ?? ChallengeRepository(Supabase.instance.client);
+  // Null without a Supabase client (a widget test): the tab shows its
+  // empty notes rather than failing.
+  late final ChallengeRepository? _repo = widget.repository ?? _defaultRepo();
+
+  static ChallengeRepository? _defaultRepo() {
+    try {
+      return ChallengeRepository(Supabase.instance.client);
+    } catch (_) {
+      return null;
+    }
+  }
+
   late final Future<List<(Challenge, List<RankingPlace>)>> _challenges =
       _loadChallenges();
   StandingKind _kind = StandingKind.stars;
-  late Future<List<RankingPlace>> _standings = _repo.standings(_kind);
+  late Future<List<RankingPlace>> _standings = _loadStandings(_kind);
   final _standingsKey = GlobalKey();
 
   Future<List<(Challenge, List<RankingPlace>)>> _loadChallenges() async {
-    final list = await _repo.challenges();
-    final rankings = await Future.wait([
-      for (final c in list) _repo.ranking(c.id).catchError((_) => <RankingPlace>[]),
-    ]);
-    return [for (var i = 0; i < list.length; i++) (list[i], rankings[i])];
+    final repo = _repo;
+    if (repo == null) return const [];
+    try {
+      final list = await repo.challenges();
+      final rankings = await Future.wait([
+        for (final c in list)
+          repo.ranking(c.id).catchError((_) => <RankingPlace>[]),
+      ]);
+      return [for (var i = 0; i < list.length; i++) (list[i], rankings[i])];
+    } catch (_) {
+      return const [];
+    }
+  }
+
+  Future<List<RankingPlace>> _loadStandings(StandingKind kind) async {
+    final repo = _repo;
+    if (repo == null) return const [];
+    try {
+      return await repo.standings(kind);
+    } catch (_) {
+      return const [];
+    }
   }
 
   @override
@@ -56,7 +95,10 @@ class _ChallengesScreenState extends State<ChallengesScreen> {
         await _challenges;
         final ctx = _standingsKey.currentContext;
         if (ctx != null && ctx.mounted) {
-          Scrollable.ensureVisible(ctx, duration: const Duration(milliseconds: 300));
+          Scrollable.ensureVisible(
+            ctx,
+            duration: const Duration(milliseconds: 300),
+          );
         }
       });
     }
@@ -64,100 +106,187 @@ class _ChallengesScreenState extends State<ChallengesScreen> {
 
   void _selectKind(StandingKind kind) => setState(() {
     _kind = kind;
-    _standings = _repo.standings(kind);
+    _standings = _loadStandings(kind);
+  });
+
+  void _openRanking(Challenge challenge, List<RankingPlace> places) =>
+      Navigator.push(
+        context,
+        MaterialPageRoute(
+          builder: (_) =>
+              ChallengeRankingScreen(challenge: challenge, places: places),
+        ),
+      );
+
+  List<Widget> _sections() => [
+    Text(
+      'Set by Mantelier, the same for everyone. You and your friends '
+      'take part; only visits you share with friends count.',
+      style: CsTypography.body.copyWith(color: AppColors.secondaryOnDark),
+    ),
+    const SizedBox(height: CsSpacing.xl),
+    FutureBuilder<List<(Challenge, List<RankingPlace>)>>(
+      future: _challenges,
+      builder: (context, snap) {
+        if (snap.connectionState != ConnectionState.done) {
+          return const _Loading();
+        }
+        final items = snap.data ?? const [];
+        final ranked = [
+          for (final item in items)
+            if (item.$2.length > 1) item,
+        ];
+        return Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            // ── Personal
+            CommunitySectionTitle('Personal'),
+            const SizedBox(height: CsSpacing.md),
+            if (items.isEmpty)
+              const CommunityEmptyNote(
+                message: 'New challenges will appear here.',
+              )
+            else
+              for (final (challenge, places) in items)
+                _ChallengeCard(
+                  challenge: challenge,
+                  places: places,
+                  onOpen: () => _openRanking(challenge, places),
+                ),
+            // ── Friends
+            const SizedBox(height: CsSpacing.section),
+            CommunitySectionTitle('Friends'),
+            const SizedBox(height: CsSpacing.xs),
+            Text(
+              'Where you stand among your friends.',
+              style: CsTypography.metadata.copyWith(
+                color: AppColors.secondaryOnDark,
+              ),
+            ),
+            for (final (challenge, places) in ranked)
+              _FriendsChallengeRanking(
+                challenge: challenge,
+                places: places,
+                onOpen: () => _openRanking(challenge, places),
+              ),
+          ],
+        );
+      },
+    ),
+    const SizedBox(height: CsSpacing.xl),
+    Text(
+      'All time',
+      key: _standingsKey,
+      style: CsTypography.bodyMedium.copyWith(color: AppColors.ivory),
+    ),
+    const SizedBox(height: CsSpacing.md),
+    _KindTabs(selected: _kind, onSelect: _selectKind),
+    const SizedBox(height: CsSpacing.sm),
+    FutureBuilder<List<RankingPlace>>(
+      future: _standings,
+      builder: (context, snap) {
+        if (snap.connectionState != ConnectionState.done) {
+          return const _Loading();
+        }
+        final places = snap.data ?? const [];
+        if (places.length < 2) {
+          return const CommunityEmptyNote(
+            message: 'Add friends to see where you stand.',
+          );
+        }
+        return Column(
+          children: [
+            for (final p in places)
+              PlaceRow(place: p, meta: _kind.count(p.value)),
+          ],
+        );
+      },
+    ),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    if (widget.embedded) {
+      return ListView(
+        padding: EdgeInsets.fromLTRB(
+          CsSpacing.pageHorizontal,
+          CsSpacing.lg,
+          CsSpacing.pageHorizontal,
+          floatingNavClearance(context),
+        ),
+        children: _sections(),
+      );
+    }
+    return Scaffold(
+      backgroundColor: AppColors.deepGreen,
+      body: SafeArea(
+        bottom: false,
+        child: ListView(
+          padding: EdgeInsets.fromLTRB(
+            CsSpacing.pageHorizontal,
+            0,
+            CsSpacing.pageHorizontal,
+            CsSpacing.xxl + MediaQuery.paddingOf(context).bottom,
+          ),
+          children: [
+            const Align(
+              alignment: Alignment.centerLeft,
+              child: EditorialBackButton(color: AppColors.ivory),
+            ),
+            const SizedBox(height: CsSpacing.xs),
+            Text(
+              'Challenges',
+              style: CsTypography.screenTitle.copyWith(color: AppColors.ivory),
+            ),
+            const SizedBox(height: CsSpacing.xs),
+            ..._sections(),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// One challenge in the Friends section: its title, the top three and the
+/// way to the full ranking.
+class _FriendsChallengeRanking extends StatelessWidget {
+  final Challenge challenge;
+  final List<RankingPlace> places;
+  final VoidCallback onOpen;
+
+  const _FriendsChallengeRanking({
+    required this.challenge,
+    required this.places,
+    required this.onOpen,
   });
 
   @override
-  Widget build(BuildContext context) => Scaffold(
-    backgroundColor: AppColors.deepGreen,
-    body: SafeArea(
-      bottom: false,
-      child: ListView(
-        padding: EdgeInsets.fromLTRB(
-          CsSpacing.pageHorizontal,
-          0,
-          CsSpacing.pageHorizontal,
-          CsSpacing.xxl + MediaQuery.paddingOf(context).bottom,
-        ),
+  Widget build(BuildContext context) => InkWell(
+    onTap: onOpen,
+    child: Padding(
+      padding: const EdgeInsets.only(top: CsSpacing.lg),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          const Align(
-            alignment: Alignment.centerLeft,
-            child: EditorialBackButton(color: AppColors.ivory),
-          ),
-          const SizedBox(height: CsSpacing.xs),
           Text(
-            'Challenges',
-            style: CsTypography.screenTitle.copyWith(color: AppColors.ivory),
+            challenge.title,
+            style: CsTypography.bodyMedium.copyWith(color: AppColors.ivory),
           ),
-          const SizedBox(height: CsSpacing.xs),
-          Text(
-            'Set by Mantelier, the same for everyone. You and your friends '
-            'take part; only visits you share with friends count.',
-            style: CsTypography.body.copyWith(color: AppColors.secondaryOnDark),
-          ),
-          const SizedBox(height: CsSpacing.lg),
-          FutureBuilder<List<(Challenge, List<RankingPlace>)>>(
-            future: _challenges,
-            builder: (context, snap) {
-              if (snap.connectionState != ConnectionState.done) {
-                return const _Loading();
-              }
-              final items = snap.data ?? const [];
-              if (items.isEmpty) {
-                return const CommunityEmptyNote(
-                  message: 'New challenges will appear here.',
-                );
-              }
-              return Column(
-                children: [
-                  for (final (challenge, places) in items)
-                    _ChallengeCard(
-                      challenge: challenge,
-                      places: places,
-                      onOpen: () => Navigator.push(
-                        context,
-                        MaterialPageRoute(
-                          builder: (_) => ChallengeRankingScreen(
-                            challenge: challenge,
-                            places: places,
-                          ),
-                        ),
-                      ),
-                    ),
-                ],
-              );
-            },
-          ),
-          const SizedBox(height: CsSpacing.section),
-          CommunitySectionTitle('Standings', key: _standingsKey),
-          const SizedBox(height: CsSpacing.xs),
-          Text(
-            'All time, among you and your friends.',
-            style: CsTypography.metadata.copyWith(color: AppColors.secondaryOnDark),
-          ),
-          const SizedBox(height: CsSpacing.md),
-          _KindTabs(selected: _kind, onSelect: _selectKind),
-          const SizedBox(height: CsSpacing.sm),
-          FutureBuilder<List<RankingPlace>>(
-            future: _standings,
-            builder: (context, snap) {
-              if (snap.connectionState != ConnectionState.done) {
-                return const _Loading();
-              }
-              final places = snap.data ?? const [];
-              if (places.length < 2) {
-                return const CommunityEmptyNote(
-                  message: 'Add friends to see where you stand.',
-                );
-              }
-              return Column(
-                children: [
-                  for (final p in places)
-                    PlaceRow(place: p, meta: '${p.value} ${_kind.unit}'),
-                ],
-              );
-            },
-          ),
+          const SizedBox(height: 2),
+          for (final p in places.take(3))
+            PlaceRow(place: p, meta: progressMeta(p), compact: true),
+          if (places.length > 3)
+            Padding(
+              padding: const EdgeInsets.only(top: CsSpacing.xs),
+              child: Text(
+                'Full ranking',
+                style: CsTypography.metadata.copyWith(
+                  color: AppColors.ivory,
+                  decoration: TextDecoration.underline,
+                  decorationColor: AppColors.ivory,
+                ),
+              ),
+            ),
         ],
       ),
     ),
@@ -222,8 +351,18 @@ String progressMeta(RankingPlace p) {
   final done = p.completedOn;
   if (done != null) {
     const months = [
-      'January', 'February', 'March', 'April', 'May', 'June', 'July',
-      'August', 'September', 'October', 'November', 'December',
+      'January',
+      'February',
+      'March',
+      'April',
+      'May',
+      'June',
+      'July',
+      'August',
+      'September',
+      'October',
+      'November',
+      'December',
     ];
     return 'Done on ${done.day} ${months[done.month - 1]}';
   }
@@ -246,12 +385,9 @@ class _ChallengeCard extends StatelessWidget {
     final me = places.where((p) => p.isMe).firstOrNull;
     final target = me?.target ?? places.firstOrNull?.target ?? 1;
     final progress = me?.value ?? 0;
-    final status = me == null
-        ? challenge.periodLabel
-        : me.completed
-        ? '${progressMeta(me)} · ${ordinal(me.rank)} of ${places.length}'
-        : places.length > 1
-        ? '${ordinal(me.rank)} of ${places.length} · ${challenge.periodLabel}'
+    // Personal: your own progress only; the ranking lives under Friends.
+    final status = me != null && me.completed
+        ? progressMeta(me)
         : challenge.periodLabel;
 
     return Padding(
@@ -305,23 +441,6 @@ class _ChallengeCard extends StatelessWidget {
                     ),
                   ],
                 ),
-                if (places.length > 1) ...[
-                  const SizedBox(height: CsSpacing.sm),
-                  for (final p in places.take(3))
-                    PlaceRow(place: p, meta: progressMeta(p), compact: true),
-                  if (places.length > 3)
-                    Padding(
-                      padding: const EdgeInsets.only(top: CsSpacing.xs),
-                      child: Text(
-                        'Full ranking',
-                        style: CsTypography.metadata.copyWith(
-                          color: AppColors.ivory,
-                          decoration: TextDecoration.underline,
-                          decorationColor: AppColors.ivory,
-                        ),
-                      ),
-                    ),
-                ],
               ],
             ),
           ),
@@ -363,7 +482,9 @@ class PlaceRow extends StatelessWidget {
             ),
           ),
           CommunityAvatarCircle(
-            initials: initialsFor(place.isMe ? (place.displayName ?? 'You') : place.label),
+            initials: initialsFor(
+              place.isMe ? (place.displayName ?? 'You') : place.label,
+            ),
             avatarUrl: place.avatarUrl,
             size: compact ? 28 : 40,
           ),
@@ -489,7 +610,9 @@ class _KindTabs extends StatelessWidget {
             child: Text(
               kind.label,
               style: CsTypography.bodyMedium.copyWith(
-                color: kind == selected ? AppColors.ivory : AppColors.secondaryOnDark,
+                color: kind == selected
+                    ? AppColors.ivory
+                    : AppColors.secondaryOnDark,
               ),
             ),
           ),
@@ -505,7 +628,10 @@ class _Loading extends StatelessWidget {
   Widget build(BuildContext context) => const Padding(
     padding: EdgeInsets.all(CsSpacing.xl),
     child: Center(
-      child: CircularProgressIndicator(color: AppColors.ivory, strokeWidth: 1.5),
+      child: CircularProgressIndicator(
+        color: AppColors.ivory,
+        strokeWidth: 1.5,
+      ),
     ),
   );
 }

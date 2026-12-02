@@ -157,7 +157,7 @@ void main() {
         'gold', (tester) async {
       await tester.pumpWidget(_wrap(loadCommunityRankings: () async => []));
       await tester.pumpAndSettle();
-      final title = tester.widget<Text>(find.text('Community'));
+      final title = tester.widget<Text>(find.text('Community').first);
       expect(title.style?.color, AppColors.ivory);
       expect(title.style?.color, isNot(AppColors.gold));
     });
@@ -169,7 +169,7 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      final pageTitle = tester.widget<Text>(find.text('Community'));
+      final pageTitle = tester.widget<Text>(find.text('Community').first);
       final sectionTitles = [
         tester.widget<Text>(find.text('Hottest Places')),
         tester.widget<Text>(find.text('Community ranking')),
@@ -320,7 +320,7 @@ void main() {
       ];
       for (final t in texts) {
         expect(
-          tester.getTopLeft(find.text(t)).dx,
+          tester.getTopLeft(find.text(t).first).dx,
           CsSpacing.pageHorizontal,
           reason: '"$t" at size $size (withCard=$withCard)',
         );

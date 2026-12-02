@@ -40,8 +40,18 @@ class Challenge {
     final end = periodEnd;
     if (end == null) return "Until it's done";
     const months = [
-      'January', 'February', 'March', 'April', 'May', 'June', 'July',
-      'August', 'September', 'October', 'November', 'December',
+      'January',
+      'February',
+      'March',
+      'April',
+      'May',
+      'June',
+      'July',
+      'August',
+      'September',
+      'October',
+      'November',
+      'December',
     ];
     return 'Until ${end.day} ${months[end.month - 1]}';
   }
@@ -123,6 +133,10 @@ enum StandingKind {
 
   /// What the number counts, for a row's meta line.
   final String unit;
+
+  /// "1 starred restaurant", "14 starred restaurants".
+  String count(int n) =>
+      '$n ${n == 1 ? unit.substring(0, unit.length - 1) : unit}';
 }
 
 /// Challenges and standings among the member and their friends. Only
