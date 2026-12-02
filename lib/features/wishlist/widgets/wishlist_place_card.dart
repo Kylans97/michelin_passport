@@ -117,7 +117,12 @@ class _PlaceRow extends StatelessWidget {
       final Journey j => (
         null,
         PhotoFraming.center,
-        HeaderDrawing.journey(j.id, j.kind, shipType: j.shipType),
+        HeaderDrawing.journey(
+          j.id,
+          j.kind,
+          shipType: j.shipType,
+          code: j.journeyCode,
+        ),
       ),
       _ => (null, PhotoFraming.center, null),
     };

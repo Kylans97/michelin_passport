@@ -114,6 +114,7 @@ class JourneyTile extends StatelessWidget {
       journey.id,
       journey.kind,
       shipType: journey.shipType,
+      code: journey.journeyCode,
     ),
     title: journey.name,
     detail: '${journey.kindLabel} · ${journey.operatorName}',

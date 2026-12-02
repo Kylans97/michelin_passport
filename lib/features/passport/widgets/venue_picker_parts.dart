@@ -277,6 +277,7 @@ class JourneyPickerRow extends StatelessWidget {
         journey.id,
         journey.kind,
         shipType: journey.shipType,
+        code: journey.journeyCode,
       ),
       size: 52,
       borderRadius: const BorderRadius.all(Radius.circular(4)),

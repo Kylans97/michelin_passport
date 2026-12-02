@@ -37,6 +37,7 @@ class JourneyDetailHero extends StatelessWidget {
       journey.id,
       journey.kind,
       shipType: journey.shipType,
+      code: journey.journeyCode,
     );
     return ColoredBox(
       color: AppColors.deepGreen,

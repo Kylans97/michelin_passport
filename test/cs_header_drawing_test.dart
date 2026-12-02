@@ -26,6 +26,13 @@ Map<HeaderDrawingScene, HeaderDrawing> _onePerScene() {
         JourneyKind.ship,
         shipType: 'sailing_yacht',
       ),
+      // The journeys' own drawings, reached only by their code.
+      for (final code in _journeyCodes)
+        HeaderDrawing.journey(
+          'j-$i',
+          code.startsWith('train') ? JourneyKind.train : JourneyKind.ship,
+          code: code,
+        ),
     ]) {
       found.putIfAbsent(d.resolve().scene, () => d);
     }
@@ -33,7 +40,36 @@ Map<HeaderDrawingScene, HeaderDrawing> _onePerScene() {
   return found;
 }
 
+// Every journey in the catalogue on 2026-12-02.
+final _journeyCodes = [
+  for (var n = 1; n <= 9; n++) 'train_00$n',
+  for (var n = 1; n <= 11; n++) 'ship_${n.toString().padLeft(3, '0')}',
+];
+
 void main() {
+  test('every catalogued journey has its own drawing, and an unknown one '
+      'falls back to the generic scene', () {
+    final scenes = {
+      for (final code in _journeyCodes)
+        HeaderDrawing.journey(
+          'any',
+          code.startsWith('train') ? JourneyKind.train : JourneyKind.ship,
+          code: code,
+        ).resolve().scene,
+    };
+    expect(scenes.length, 20);
+    expect(scenes.contains(HeaderDrawingScene.train), isFalse);
+    expect(scenes.contains(HeaderDrawingScene.ship), isFalse);
+    expect(
+      HeaderDrawing.journey(
+        'any',
+        JourneyKind.train,
+        code: 'train_999',
+      ).resolve().scene,
+      HeaderDrawingScene.train,
+    );
+  });
+
   group('HeaderDrawing', () {
     test(
       'the seed hash is fixed, so an id keeps its picture across releases',

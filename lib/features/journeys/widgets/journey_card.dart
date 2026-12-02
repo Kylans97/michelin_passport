@@ -27,6 +27,7 @@ class JourneyCard extends StatelessWidget {
           journey.id,
           journey.kind,
           shipType: journey.shipType,
+          code: journey.journeyCode,
         ),
         name: journey.name,
         label: '${journey.kindLabel} · ${journey.operatorName}',
