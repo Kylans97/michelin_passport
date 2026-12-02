@@ -343,7 +343,7 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      await _tap(tester, find.text('Plan visit'));
+      await _tap(tester, find.text('Plan'));
 
       expect(find.byType(BottomSheet), findsNothing);
       expect(find.byType(SnackBar), findsNothing);
@@ -423,7 +423,7 @@ void main() {
       );
       await tester.pumpAndSettle();
 
-      await _tap(tester, find.text('Plan stay'));
+      await _tap(tester, find.text('Plan'));
 
       expect(find.byType(BottomSheet), findsNothing);
       expect(find.byType(SnackBar), findsNothing);

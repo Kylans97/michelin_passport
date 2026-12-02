@@ -1,5 +1,7 @@
 import '../../core/widgets/detail_section_heading.dart';
 import '../../core/widgets/venue_address_lines.dart';
+import '../../core/widgets/venue_location_map.dart';
+import '../../data/repositories/map_repository.dart';
 import 'dart:async';
 import 'package:flutter/material.dart';
 import '../editor_notes/venue_editor_note.dart';
@@ -157,6 +159,19 @@ class RestaurantDetailScreen extends StatefulWidget {
 }
 
 class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
+  // Where the restaurant is, for the small map under Location & contact. Never
+  // throws: no coordinates, or no Supabase (tests), is simply no map.
+  late final Future<(double, double)?> _point = () async {
+    try {
+      final id = widget.restaurant.id;
+      return (await MapRepository(
+        Supabase.instance.client,
+      ).loadRestaurantCoordinates([id]))[id];
+    } catch (_) {
+      return null;
+    }
+  }();
+
   late final _visitedRepo = VisitedRepository(Supabase.instance.client);
   late final _wishlistRepo = WishlistRepository(Supabase.instance.client);
   late final _followRepo = FollowRepository(Supabase.instance.client);
@@ -964,15 +979,19 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                       ),
                     ),
                   ],
-                  if (_hasAwardHistory) ...[
+                  // The award line: history and the guides' own pages,
+                  // side by side, since they speak about the same thing.
+                  if (_hasAwardHistory || guideLinks.hasAny) ...[
                     const SizedBox(height: CsSpacing.sm),
-                    AwardHistoryAction(onTap: _openAwardHistory),
-                  ],
-                  // The venue's own guide pages, as quiet text links with
-                  // the awards rather than in the practical action row.
-                  if (guideLinks.hasAny) ...[
-                    if (!_hasAwardHistory) const SizedBox(height: CsSpacing.sm),
-                    guideLinks,
+                    Wrap(
+                      spacing: CsSpacing.lg,
+                      crossAxisAlignment: WrapCrossAlignment.center,
+                      children: [
+                        if (_hasAwardHistory)
+                          AwardHistoryAction(onTap: _openAwardHistory),
+                        if (guideLinks.hasAny) guideLinks,
+                      ],
+                    ),
                   ],
                   // Friends who've been — faces only, no scores. Personal
                   // state, so left out of the manager's preview.
@@ -982,53 +1001,22 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                       entityId: restaurant.id,
                     ),
 
-                  const SectionDivider(),
-
-                  // Our own editorial voice (20261102150000), never mixed
-                  // with the venue's own About. Since 2026-12-02 it opens
-                  // the page, straight after the introduction: it is why a
-                  // member would go, so it comes before the practical part.
-                  VenueEditorNote(
-                    venueType: 'restaurant',
-                    venueId: widget.restaurant.id,
-                    venueName: widget.restaurant.name,
-                    allowEdit: !widget.isPreview,
-                    leadingDivider: false,
-                    trailingDivider: true,
-                  ),
-
-                  // ── Venue utilities — Directions/Website/Call only.
-                  // Wishlist lives solely in the hero; there is no second
-                  // Wishlist control here (UI Consistency Step 1E).
-                  VenueAddressLines(
-                    address: restaurant.address,
-                    phone: restaurant.phone,
-                  ),
-                  VenueUtilityActions(
-                    onOpenMaps: _openMaps,
-                    onOpenInstagram: _instagramHandle == null
-                        ? null
-                        : () => _openUrl(
-                            instagramProfileUri(_instagramHandle!).toString(),
-                          ),
-                    onOpenWebsite: (hasWebsiteLink && !websiteSuppressed)
-                        ? () => _openUrl(
-                            websiteUrl,
-                            trackAs: AnalyticsLinkDestination.website,
-                          )
-                        : null,
-                    onCall: telUri == null ? null : () => _openCall(telUri),
-                    // Member lists (20261102100000) and groups
-                    // (20261102130000). In a manager's preview they stay
-                    // visible but do nothing, like the heart.
-                    //
-                    // Plan, list and share as one quiet row under Directions
-                    // and Call (2026-12-02), instead of a PLAN YOUR VISIT
-                    // label over three loose links.
-                    secondary: [
+                  // The member's own actions, right under the introduction
+                  // (2026-12-02): been here, plan, list, share. Directions,
+                  // Website and Call moved to Location & contact at the
+                  // foot of the page, where someone on their way looks.
+                  const SizedBox(height: CsSpacing.lg),
+                  VenueIconActions(
+                    actions: [
+                      VenueSecondaryAction(
+                        icon: Icons.check_circle_outline_rounded,
+                        label: 'Been here',
+                        semanticsLabel: 'Add a visit',
+                        onTap: _openAddVisitSheet,
+                      ),
                       VenueSecondaryAction(
                         icon: Icons.event_note_outlined,
-                        label: 'Plan visit',
+                        label: 'Plan',
                         onTap: _openPlanVisit,
                       ),
                       VenueSecondaryAction(
@@ -1061,29 +1049,26 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                     ],
                   ),
 
-                  if (VenueOpeningHoursSection.hasContent(
-                    _openingHours,
-                    _closures,
-                  )) ...[
-                    const SectionDivider(),
-                    VenueOpeningHoursSection(
-                      hours: _openingHours,
-                      closures: _closures,
-                    ),
-                  ],
+                  // Our own editorial voice (20261102150000), never mixed
+                  // with the venue's own About. Since 2026-12-02 it opens
+                  // the page, straight after the introduction: it is why a
+                  // member would go, so it comes before the practical part.
+                  VenueEditorNote(
+                    venueType: 'restaurant',
+                    venueId: widget.restaurant.id,
+                    venueName: widget.restaurant.name,
+                    allowEdit: !widget.isPreview,
+                    leadingDivider: true,
+                    trailingDivider: false,
+                  ),
 
-                  // ── Planning — a distinct intent from recording a visit
-                  // that already happened: creates a planned_venues row
-                  // (future intention / trip planning), never a visits
-                  // row. Kept in its own compact section rather than
-                  // beneath the utility row, where it previously read as
-                  // a disconnected, loose action.
                   if (aboutText != null) ...[
                     const SectionDivider(),
                     VenueAboutSection(
                       text: aboutText,
                       heading: 'About',
                       headingStyle: detailSectionHeadingStyle,
+                      foldLines: 6,
                     ),
                   ],
 
@@ -1213,6 +1198,43 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                     HostedEventsSection(
                       events: _hostedEvents,
                       onTapEvent: _openEvent,
+                    ),
+                  ],
+
+                  // Location & contact, at the foot (2026-12-02): a small
+                  // map, the address and phone, then Directions, Website
+                  // and Call, the hours, and the guides' own pages.
+                  const SectionDivider(),
+                  const DetailSectionHeading('Location & contact'),
+                  const SizedBox(height: CsSpacing.md),
+                  VenueLocationMap(point: _point, onTap: _openMaps),
+                  VenueAddressLines(
+                    address: restaurant.address,
+                    phone: restaurant.phone,
+                  ),
+                  VenueUtilityActions(
+                    onOpenMaps: _openMaps,
+                    onOpenInstagram: _instagramHandle == null
+                        ? null
+                        : () => _openUrl(
+                            instagramProfileUri(_instagramHandle!).toString(),
+                          ),
+                    onOpenWebsite: (hasWebsiteLink && !websiteSuppressed)
+                        ? () => _openUrl(
+                            websiteUrl,
+                            trackAs: AnalyticsLinkDestination.website,
+                          )
+                        : null,
+                    onCall: telUri == null ? null : () => _openCall(telUri),
+                  ),
+                  if (VenueOpeningHoursSection.hasContent(
+                    _openingHours,
+                    _closures,
+                  )) ...[
+                    const SizedBox(height: CsSpacing.lg),
+                    VenueOpeningHoursSection(
+                      hours: _openingHours,
+                      closures: _closures,
                     ),
                   ],
                 ],

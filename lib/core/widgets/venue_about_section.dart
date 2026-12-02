@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../constants/app_colors.dart';
 import '../theme/cs_spacing.dart';
 import '../theme/cs_typography.dart';
+import 'folded_text.dart';
 
 /// The editorial "ABOUT" paragraph seam (UI Consistency Step 1B —
 /// physical-device polish, §19-21). Neither [Restaurant] nor [Hotel] has
@@ -36,11 +37,16 @@ class VenueAboutSection extends StatelessWidget {
 
   /// Event Detail sets its own sentence-case heading style (2026-12-02).
   final TextStyle? headingStyle;
+
+  /// Folds the text to this many lines with "Read more" (venue pages,
+  /// 2026-12-02); null shows it whole.
+  final int? foldLines;
   const VenueAboutSection({
     super.key,
     required this.text,
     this.heading = 'ABOUT',
     this.headingStyle,
+    this.foldLines,
   });
 
   @override
@@ -58,10 +64,17 @@ class VenueAboutSection extends StatelessWidget {
               CsTypography.eyebrow.copyWith(color: AppColors.taupe),
         ),
         const SizedBox(height: CsSpacing.md),
-        Text(
-          copy,
-          style: CsTypography.reading.copyWith(color: AppColors.forestGreen),
-        ),
+        if (foldLines case final lines?)
+          FoldedText(
+            text: copy,
+            lines: lines,
+            style: CsTypography.reading.copyWith(color: AppColors.forestGreen),
+          )
+        else
+          Text(
+            copy,
+            style: CsTypography.reading.copyWith(color: AppColors.forestGreen),
+          ),
       ],
     );
   }

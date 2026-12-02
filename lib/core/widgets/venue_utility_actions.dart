@@ -209,6 +209,28 @@ class _QuietAction extends StatelessWidget {
   );
 }
 
+/// The member's own actions as one row of icons over labels (venue
+/// pages, 2026-12-02): Been here, Plan, Add to list, Share, right under
+/// the introduction. The practical Directions, Website and Call moved to
+/// the foot of the page.
+class VenueIconActions extends StatelessWidget {
+  final List<VenueSecondaryAction> actions;
+  const VenueIconActions({super.key, required this.actions});
+
+  @override
+  Widget build(BuildContext context) => Row(
+    children: [
+      for (final a in actions)
+        Expanded(
+          child: Semantics(
+            label: a.semanticsLabel,
+            child: _UtilityAction(icon: a.icon, label: a.label, onTap: a.onTap),
+          ),
+        ),
+    ],
+  );
+}
+
 class _UtilityAction extends StatelessWidget {
   final IconData? icon;
 

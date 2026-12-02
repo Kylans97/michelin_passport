@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import '../constants/app_colors.dart';
 import '../theme/cs_spacing.dart';
 import '../theme/cs_typography.dart';
+import 'folded_text.dart';
 
 /// Our own editorial voice on a venue page (20261102150000): signed
 /// "Editor's note", set apart from the venue's own About text by a fine
@@ -68,77 +69,16 @@ class EditorNoteSection extends StatelessWidget {
               left: BorderSide(color: AppColors.terracotta, width: 1.5),
             ),
           ),
-          child: _FoldedNote(text: copy),
+          child: FoldedText(
+            text: copy,
+            style: CsTypography.reading.copyWith(
+              color: AppColors.forestGreen,
+              fontStyle: FontStyle.italic,
+            ),
+          ),
         ),
         ?edit,
       ],
-    );
-  }
-}
-
-/// The note itself, folded to its first lines with "Read more" when it is
-/// longer (2026-12-02): it opens the venue page now, above the address
-/// and Directions, so a long note must not push those off the screen.
-class _FoldedNote extends StatefulWidget {
-  final String text;
-  const _FoldedNote({required this.text});
-
-  static const foldedLines = 5;
-
-  @override
-  State<_FoldedNote> createState() => _FoldedNoteState();
-}
-
-class _FoldedNoteState extends State<_FoldedNote> {
-  bool _open = false;
-
-  @override
-  Widget build(BuildContext context) {
-    final style = CsTypography.reading.copyWith(
-      color: AppColors.forestGreen,
-      fontStyle: FontStyle.italic,
-    );
-    return LayoutBuilder(
-      builder: (context, constraints) {
-        final painter = TextPainter(
-          text: TextSpan(text: widget.text, style: style),
-          maxLines: _FoldedNote.foldedLines,
-          textDirection: Directionality.of(context),
-          textScaler: MediaQuery.textScalerOf(context),
-        )..layout(maxWidth: constraints.maxWidth);
-        final folds = painter.didExceedMaxLines;
-        painter.dispose();
-        return Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(
-              widget.text,
-              style: style,
-              maxLines: folds && !_open ? _FoldedNote.foldedLines : null,
-              overflow: folds && !_open
-                  ? TextOverflow.ellipsis
-                  : TextOverflow.visible,
-            ),
-            if (folds)
-              TextButton(
-                onPressed: () => setState(() => _open = !_open),
-                style: TextButton.styleFrom(
-                  foregroundColor: AppColors.forestGreen,
-                  padding: EdgeInsets.zero,
-                  minimumSize: const Size(0, 40),
-                  tapTargetSize: MaterialTapTargetSize.shrinkWrap,
-                ),
-                child: Text(
-                  _open ? 'Show less' : 'Read more',
-                  style: CsTypography.smallLabel.copyWith(
-                    color: AppColors.forestGreen,
-                    fontWeight: FontWeight.w600,
-                  ),
-                ),
-              ),
-          ],
-        );
-      },
     );
   }
 }
