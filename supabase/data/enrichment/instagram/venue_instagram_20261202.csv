@@ -1,0 +1,58 @@
+restaurant_code,name,country_code,instagram_handle,source,matched_on,source_url,checked_on,selection
+rest_4208,Mont Blanc,NL,montblanc_amsterdam,candidates_20261122.csv,place_id,,,true
+rest_4209,Troef,NL,troef.amsterdam,candidates_20261122.csv,place_id,,,true
+rest_4210,Dame aan de Kade,NL,dameaandekade,candidates_20261122.csv,place_id,,,true
+rest_4211,Camarat,NL,camarat.amsterdam,candidates_20261122.csv,place_id,,,true
+rest_4216,Candeal,ES,restaurantecandeal,candidates_20261125.csv,place_id,,,true
+rest_4218,John Dory,NL,johndory_restaurant,candidates_20261129.csv,phone,,,true
+rest_4219,Oocker,NL,oockeramsterdam,candidates_20261129.csv,phone,,,true
+rest_4220,Wils Bakery Café,NL,wilsbakerycafe,candidates_20261129.csv,phone,,,true
+rest_4222,Hatsune,NL,hatsune.nl,candidates_20261129.csv,place_id,,,true
+rest_4223,Umeno,NL,restaurant_umeno,candidates_20261129.csv,place_id,,,true
+rest_4224,Héroine,NL,restaurant_heroine,candidates_20261129.csv,place_id,,,true
+rest_4225,Ofício,PT,oficiolisboa,candidates_20261129.csv,phone,,,true
+rest_4226,Chez Hugo,FR,chezhugo83,candidates_20261129.csv,phone,,,true
+rest_4227,Sushi Oodo,NL,sushioodo,candidates_20261129b.csv,phone,,,true
+rest_4228,Parea,NL,parea.amsterdam,candidates_20261129c.csv,place_id,,,true
+rest_4229,Kai,NL,kai.teppanyaki,candidates_20261129c.csv,place_id,,,true
+rest_4230,Toscanini,NL,toscaninirestaurant,candidates_20261129c.csv,place_id,,,true
+rest_4231,Kaagman & Kortekaas,NL,kaagmanenkortekaas,candidates_20261129c.csv,place_id,,,true
+rest_4232,Café de Klepel,NL,cafe_deklepel,candidates_20261129c.csv,place_id,,,true
+rest_4233,Restobar Massalia,NL,massalia.restobar,candidates_20261129c.csv,phone,,,true
+rest_4235,Roux,NL,roux.amsterdam,candidates_20261129c.csv,place_id,,,true
+rest_4236,Enoteca Capri,NL,capri_enoteca,candidates_20261129c.csv,place_id,,,true
+rest_4237,InVINcible,BE,restaurantinvincible,candidates_20261129d.csv,phone,,,true
+rest_4238,Boon & de Koot,NL,boonendekoot,candidates_20261129d.csv,phone,,,true
+rest_4239,Wolf Atelier,NL,wolfatelier,candidates_20261129d.csv,phone,,,true
+rest_4240,Skizzo,PT,skizzolisboa,candidates_20261129e.csv,place_id,,,true
+rest_4241,Familjen,PT,familjen_lisbon,candidates_20261129e.csv,place_id,,,true
+rest_4242,Da Noi,PT,danoi.lisboa,candidates_20261129e.csv,place_id,,,true
+rest_4243,Bono Lisboa,PT,bono_lisboa,candidates_20261129e.csv,place_id,,,true
+rest_4244,Gioia,ES,gioiaresto,candidates_20261129e.csv,place_id,,,true
+rest_4245,Fismuler,ES,fismuler.madrid,candidates_20261129e.csv,place_id,,,true
+rest_4246,Sala de Despiece,ES,saladedespiece,candidates_20261129e.csv,place_id,,,true
+rest_4247,Tramo,ES,espaciotramo,candidates_20261129e.csv,place_id,,,true
+rest_4248,La Bulla Gastrobar,ES,labulla_gastrobar,candidates_20261129e.csv,phone,,,true
+rest_4249,La Perla,ES,restaurante_la_perla,candidates_20261129e.csv,phone,,,true
+rest_4251,Dynamit,ES,rdynamit,candidates_20261129e.csv,phone,,,true
+rest_4252,Haku,ES,haku_valencia,candidates_20261129e.csv,phone,,,true
+rest_4253,Karak,ES,restaurante.karak,candidates_20261129e.csv,phone,,,true
+rest_4254,Xanglot,ES,xanglot,candidates_20261129e.csv,phone,,,true
+rest_4255,Fyr,NL,fyr_restaurant,candidates_20261129e.csv,phone,,,true
+rest_4256,Sushi Misaki,NL,sushimisaki_nl,candidates_20261129f.csv,place_id,,,true
+rest_4257,Tewatashi Sushi,NL,tewatashi.ams,candidates_20261129f.csv,place_id,,,true
+rest_4259,Louise Petit,NL,louisepetitrestaurant,candidates_20261129f.csv,place_id,,,true
+rest_4260,Album,BE,albumantwerpen,firecrawl scrape 2026-12-02,code,https://albumantwerpen.be/,2026-12-02,true
+rest_4261,Bar Bordell,BE,barbordell,candidates_20261130.csv,phone,,,true
+rest_4262,Veranda,BE,veranda_antwerp,candidates_20261130.csv,phone,,,true
+rest_4263,Blossem,NL,blossem.breda,candidates_20261130.csv,phone,,,true
+rest_4264,Pikaar,NL,restaurantpikaar,candidates_20261130.csv,phone,,,true
+rest_4265,Roze Gastro,NO,rozegastro,candidates_20261130.csv,phone,,,true
+rest_4286,Bottleshop,NL,bottleshop.ams,candidates_20261130b.csv,phone,,,true
+rest_4287,KID,NL,kidamsterdam,candidates_20261130b.csv,website,,,true
+rest_4288,Cafe Binnenvisser,NL,cafebinnenvisser,candidates_20261130b.csv,website,,,true
+rest_4289,R21,NL,r21_amsterdam,candidates_20261201_r21.csv,phone,,,true
+rest_4290,Vis aan de Schelde,NL,visaandeschelde,candidates_20261201_visaandeschelde.csv,phone,,,true
+rest_4291,Toet,NL,toet.amsterdam,candidates_20261201_toet.csv,phone,,,true
+rest_4408,Jus & Pepper,NL,restaurant_jusenpepper,candidates_20261202_utrecht_leersum.csv,code,,,true
+rest_4409,Bar Bet,NL,bar.bet.utrecht,candidates_20261202_utrecht_leersum.csv,code,,,true
