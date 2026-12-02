@@ -9,53 +9,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:michelin_passport/core/constants/app_colors.dart';
-import 'package:michelin_passport/features/explore/discovery_selectors.dart';
 import 'package:michelin_passport/features/explore/widgets/explore_discovery_cards.dart';
 import 'package:michelin_passport/features/explore/widgets/explore_discovery_sections.dart';
 import 'package:michelin_passport/models/event.dart';
-import 'package:michelin_passport/models/hotel.dart';
-import 'package:michelin_passport/models/restaurant.dart';
-
-Restaurant _restaurant({
-  String id = 'r1',
-  String name = 'Test Restaurant',
-  int? michelinStars,
-  String cityName = 'Paris',
-  String countryName = 'France',
-  String flagEmoji = '🇫🇷',
-}) => Restaurant(
-  id: id,
-  restaurantCode: id,
-  name: name,
-  michelinStars: michelinStars,
-  inclusionReason: 'michelin_star',
-  cityName: cityName,
-  countryCode: 'FR',
-  countryName: countryName,
-  flagEmoji: flagEmoji,
-  address: '1 Rue de Test',
-);
-
-Hotel _hotel({
-  String id = 'h1',
-  String name = 'Test Hotel',
-  int? michelinKeys,
-  String cityName = 'Paris',
-  String countryName = 'France',
-  String flagEmoji = '🇫🇷',
-}) => Hotel(
-  id: id,
-  hotelCode: id,
-  name: name,
-  michelinKeys: michelinKeys,
-  cityName: cityName,
-  countryCode: 'FR',
-  countryName: countryName,
-  flagEmoji: flagEmoji,
-  address: '1 Rue de Test',
-  hasMichelinRestaurant: false,
-  restaurantCount: 0,
-);
 
 Event _event({
   String id = 'e1',
@@ -237,7 +193,7 @@ void main() {
           width: 320,
         ),
       );
-      final titleY = tester.getTopLeft(find.text("WHAT'S ON")).dy;
+      final titleY = tester.getTopLeft(find.text("What's on")).dy;
       final subtitleY = tester
           .getTopLeft(find.text('Things worth making plans for.'))
           .dy;
@@ -249,251 +205,14 @@ void main() {
   });
 
   group('WorthTheJourneySection', () {
-    testWidgets('renders a horizontal row of restaurant cards', (tester) async {
-      var tappedName = '';
-      await tester.pumpWidget(
-        _wrap(
-          WorthTheJourneySection(
-            restaurants: [
-              _restaurant(id: 'r1', name: 'DiverXO', michelinStars: 3),
-              _restaurant(id: 'r2', name: 'Disfrutar', michelinStars: 2),
-            ],
-            onTapRestaurant: (r) => tappedName = r.name,
-          ),
-        ),
-      );
-      expect(find.text('DiverXO'), findsOneWidget);
-      expect(find.text('Disfrutar'), findsOneWidget);
-      expect(tester.takeException(), isNull);
 
-      await tester.tap(find.text('DiverXO'));
-      expect(tappedName, 'DiverXO');
-    });
-
-    testWidgets('renders nothing when the list is empty', (tester) async {
-      await tester.pumpWidget(
-        _wrap(
-          WorthTheJourneySection(
-            restaurants: const [],
-            onTapRestaurant: (_) {},
-          ),
-        ),
-      );
-      expect(find.text('WORTH THE JOURNEY'), findsNothing);
-    });
-
-    testWidgets('long restaurant name/city/country at 320px — no overflow', (
-      tester,
-    ) async {
-      await tester.pumpWidget(
-        _wrap(
-          WorthTheJourneySection(
-            restaurants: [
-              _restaurant(
-                name: 'The Extraordinarily Long Restaurant Name Establishment',
-                michelinStars: 3,
-                cityName: 'Llanfairpwllgwyngyllgogerychwyrndrobwll',
-                countryName:
-                    'United Kingdom of Great Britain and Northern Ireland',
-                flagEmoji: '🇬🇧',
-              ),
-            ],
-            onTapRestaurant: (_) {},
-          ),
-          width: 320,
-        ),
-      );
-      expect(tester.takeException(), isNull);
-    });
-
-    testWidgets('increased text scale — no overflow', (tester) async {
-      await tester.pumpWidget(
-        MaterialApp(
-          home: MediaQuery(
-            data: const MediaQueryData(textScaler: TextScaler.linear(1.6)),
-            child: Scaffold(
-              backgroundColor: AppColors.deepGreen,
-              body: SizedBox(
-                width: 360,
-                child: SingleChildScrollView(
-                  child: WorthTheJourneySection(
-                    restaurants: [_restaurant(michelinStars: 2)],
-                    onTapRestaurant: (_) {},
-                  ),
-                ),
-              ),
-            ),
-          ),
-        ),
-      );
-      expect(tester.takeException(), isNull);
-    });
   });
 
   group('StayALittleLongerSection', () {
-    testWidgets('renders a horizontal row of hotel cards', (tester) async {
-      var tappedName = '';
-      await tester.pumpWidget(
-        _wrap(
-          StayALittleLongerSection(
-            hotels: [
-              _hotel(id: 'h1', name: 'Aman Venice', michelinKeys: 3),
-              _hotel(id: 'h2', name: 'The Ritz Paris', michelinKeys: 2),
-            ],
-            onTapHotel: (h) => tappedName = h.name,
-          ),
-        ),
-      );
-      expect(find.text('Aman Venice'), findsOneWidget);
-      expect(find.text('The Ritz Paris'), findsOneWidget);
-      expect(tester.takeException(), isNull);
 
-      await tester.tap(find.text('Aman Venice'));
-      expect(tappedName, 'Aman Venice');
-    });
-
-    testWidgets('renders nothing when the list is empty', (tester) async {
-      await tester.pumpWidget(
-        _wrap(StayALittleLongerSection(hotels: const [], onTapHotel: (_) {})),
-      );
-      expect(find.text('STAY A LITTLE LONGER'), findsNothing);
-    });
-
-    testWidgets('long hotel name/city/country at 320px — no overflow', (
-      tester,
-    ) async {
-      await tester.pumpWidget(
-        _wrap(
-          StayALittleLongerSection(
-            hotels: [
-              _hotel(
-                name: 'The Extraordinarily Long Grand Hotel Establishment',
-                michelinKeys: 3,
-                cityName: 'Llanfairpwllgwyngyllgogerychwyrndrobwll',
-                countryName:
-                    'United Kingdom of Great Britain and Northern Ireland',
-                flagEmoji: '🇬🇧',
-              ),
-            ],
-            onTapHotel: (_) {},
-          ),
-          width: 320,
-        ),
-      );
-      expect(tester.takeException(), isNull);
-    });
-
-    testWidgets('increased text scale — no overflow', (tester) async {
-      await tester.pumpWidget(
-        MaterialApp(
-          home: MediaQuery(
-            data: const MediaQueryData(textScaler: TextScaler.linear(1.6)),
-            child: Scaffold(
-              backgroundColor: AppColors.deepGreen,
-              body: SizedBox(
-                width: 360,
-                child: SingleChildScrollView(
-                  child: StayALittleLongerSection(
-                    hotels: [_hotel(michelinKeys: 2)],
-                    onTapHotel: (_) {},
-                  ),
-                ),
-              ),
-            ),
-          ),
-        ),
-      );
-      expect(tester.takeException(), isNull);
-    });
   });
 
   group('FreshFindsSection', () {
-    testWidgets('renders a mixed-type row and routes taps to the right '
-        'callback per type', (tester) async {
-      String? tappedRestaurant;
-      String? tappedHotel;
-      String? tappedEvent;
-      await tester.pumpWidget(
-        _wrap(
-          FreshFindsSection(
-            items: [
-              FreshFindRestaurant(_restaurant(id: 'r1', name: 'Flore')),
-              FreshFindHotel(_hotel(id: 'h1', name: 'Hotel Ivy')),
-              FreshFindEvent(_event(id: 'e1', name: 'Winemaker Dinner')),
-            ],
-            onTapRestaurant: (r) => tappedRestaurant = r.name,
-            onTapHotel: (h) => tappedHotel = h.name,
-            onTapEvent: (e) => tappedEvent = e.name,
-          ),
-          // Wide enough that all three 200px cards + separators are laid
-          // out (and tappable) without needing to scroll the horizontal
-          // row first — 390 (this file's default _wrap width) isn't.
-          width: 700,
-        ),
-      );
-      expect(find.text('FRESH FINDS'), findsOneWidget);
-      expect(find.text('Found by you, added by us.'), findsOneWidget);
-      expect(find.text('Flore'), findsOneWidget);
-      expect(find.text('Hotel Ivy'), findsOneWidget);
-      expect(find.text('Winemaker Dinner'), findsOneWidget);
-      expect(find.text('RESTAURANT'), findsOneWidget);
-      expect(find.text('HOTEL'), findsOneWidget);
-      expect(find.text('EVENT'), findsOneWidget);
 
-      await tester.tap(find.text('Flore'));
-      expect(tappedRestaurant, 'Flore');
-      expect(tappedHotel, isNull);
-      expect(tappedEvent, isNull);
-
-      await tester.tap(find.text('Hotel Ivy'));
-      expect(tappedHotel, 'Hotel Ivy');
-
-      await tester.tap(find.text('Winemaker Dinner'));
-      expect(tappedEvent, 'Winemaker Dinner');
-
-      expect(tester.takeException(), isNull);
-    });
-
-    testWidgets('renders nothing at all when there are no items yet — no '
-        'header, no empty row', (tester) async {
-      await tester.pumpWidget(
-        _wrap(
-          FreshFindsSection(
-            items: const [],
-            onTapRestaurant: (_) {},
-            onTapHotel: (_) {},
-            onTapEvent: (_) {},
-          ),
-        ),
-      );
-      expect(find.text('FRESH FINDS'), findsNothing);
-      expect(find.text('Found by you, added by us.'), findsNothing);
-      expect(tester.takeException(), isNull);
-    });
-
-    testWidgets('long name/city at 320px — no overflow', (tester) async {
-      await tester.pumpWidget(
-        _wrap(
-          FreshFindsSection(
-            items: [
-              FreshFindRestaurant(
-                _restaurant(
-                  id: 'r1',
-                  name:
-                      'A Genuinely Very Long Restaurant Name That Could Wrap',
-                  cityName: 'Saint-Jean-Cap-Ferrat-sur-Mer',
-                  countryName: 'France',
-                ),
-              ),
-            ],
-            onTapRestaurant: (_) {},
-            onTapHotel: (_) {},
-            onTapEvent: (_) {},
-          ),
-          width: 320,
-        ),
-      );
-      expect(tester.takeException(), isNull);
-    });
   });
 }

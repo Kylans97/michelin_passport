@@ -25,8 +25,21 @@ enum HeaderDrawingScene {
   tableSetting,
   kitchenPass,
   archedRoom,
+  // Restaurants, 2026-12-02 (product owner: "more drawings ... restaurants
+  // more linked to restaurants"), drawn with their light as warm fills.
+  chefsCounter,
+  wineWall,
+  openFire,
+  chandelierRoom,
+  tableForTwo,
+  // Hotels, the same day: "different hotel drawings actually linked to
+  // hotels".
+  grandStaircase,
+  poolside,
+  balconyView,
+  mountainChalet,
+  reception,
   facade,
-  gardenAllee,
   frontDoor,
   chefBoard,
   chefTable,
@@ -118,11 +131,22 @@ class HeaderDrawing {
     HeaderDrawingScene.tableSetting,
     HeaderDrawingScene.kitchenPass,
     HeaderDrawingScene.archedRoom,
+    HeaderDrawingScene.chefsCounter,
+    HeaderDrawingScene.wineWall,
+    HeaderDrawingScene.openFire,
+    HeaderDrawingScene.chandelierRoom,
+    HeaderDrawingScene.tableForTwo,
   ];
+  // The garden allée read as a jetty at card size, not a hotel (product
+  // owner, 2026-12-02), so it was removed.
   static const _hotelPool = [
     HeaderDrawingScene.facade,
-    HeaderDrawingScene.gardenAllee,
     HeaderDrawingScene.frontDoor,
+    HeaderDrawingScene.grandStaircase,
+    HeaderDrawingScene.poolside,
+    HeaderDrawingScene.balconyView,
+    HeaderDrawingScene.mountainChalet,
+    HeaderDrawingScene.reception,
   ];
   static const _hottestPool = [
     HeaderDrawingScene.eveningRoom,
@@ -219,7 +243,6 @@ class HeaderDrawing {
     HeaderDrawingScene.sailingYacht,
     HeaderDrawingScene.kitchenPass,
     HeaderDrawingScene.archedRoom,
-    HeaderDrawingScene.gardenAllee,
     HeaderDrawingScene.chefTable,
     HeaderDrawingScene.dinner,
     HeaderDrawingScene.lunch,
@@ -299,6 +322,12 @@ class CsHeaderDrawing extends StatelessWidget {
   /// cards and thumbnails.
   final double bottomInset;
 
+  /// Candle-warm light on a card (2026-12-02, product owner: "Make them
+  /// come alive? As now it's just very very green"): the scene's lamps,
+  /// flames, lit windows and moon glow warm instead of ivory, over a soft
+  /// warm pool of light. Lines stay ivory. Detail heroes leave it off.
+  final bool warm;
+
   /// The text band every detail hero passes as [bottomInset]: about a
   /// name on one or two lines plus an eyebrow or a row of awards.
   static const double heroTextBand = 120;
@@ -312,6 +341,7 @@ class CsHeaderDrawing extends StatelessWidget {
     this.muted = false,
     this.belowToolbar = false,
     this.bottomInset = 0,
+    this.warm = false,
   });
 
   @override
@@ -337,6 +367,7 @@ class CsHeaderDrawing extends StatelessWidget {
                 muted: muted,
                 topInset: topInset,
                 bottomInset: bottomInset,
+                warm: warm && !muted,
               ),
             );
           },
@@ -365,12 +396,20 @@ class HeaderDrawingPainter extends CustomPainter {
   /// the ground plane runs on under the text. 0 for cards and thumbnails.
   final double bottomInset;
 
+  /// See [CsHeaderDrawing.warm].
+  final bool warm;
+
   HeaderDrawingPainter(
     this.variant, {
     this.muted = false,
     this.topInset = 0,
     this.bottomInset = 0,
+    this.warm = false,
   });
+
+  /// Candlelight: from the terracotta family (DESIGN.md), never the gold
+  /// that is kept for stars and Keys.
+  static const Color _warmLight = Color(0xFFE8A878);
 
   static const double _lineWidth = 1.2;
   static const Color _ink = AppColors.textOnDark;
@@ -432,6 +471,23 @@ class HeaderDrawingPainter extends CustomPainter {
 
     final scene = _scenes[variant.scene]!;
     final light = scene.light;
+    if (warm) {
+      // A soft warm pool, low in the room, as if lit from the table.
+      final centre = const Offset(_designWidth / 2, _designHeight * 0.58);
+      canvas.drawRect(
+        const Rect.fromLTWH(
+          -200,
+          -200,
+          _designWidth + 400,
+          _designHeight + 400,
+        ),
+        Paint()
+          ..shader = ui.Gradient.radial(centre, _designWidth * 0.62, [
+            _warmLight.withValues(alpha: 0.16),
+            _warmLight.withValues(alpha: 0),
+          ]),
+      );
+    }
     if (light != null) {
       final placed = switch (variant.light) {
         HeaderDrawingLight.asDrawn => light,
@@ -453,7 +509,10 @@ class HeaderDrawingPainter extends CustomPainter {
         canvas.drawCircle(
           Offset(placed.cx, placed.cy),
           placed.r,
-          fill..color = _ink.withValues(alpha: placed.opacity),
+          fill
+            ..color = warm
+                ? _warmLight.withValues(alpha: placed.opacity * 3)
+                : _ink.withValues(alpha: placed.opacity),
         );
       }
     }
@@ -475,7 +534,11 @@ class HeaderDrawingPainter extends CustomPainter {
       final path = layer.path;
       final fillTone = layer.fill;
       if (fillTone != null) {
-        fill.color = _tone(fillTone).withValues(alpha: layer.fillOpacity);
+        fill.color = warm && fillTone == _Tone.ink
+            ? _warmLight.withValues(
+                alpha: math.min(0.7, layer.fillOpacity * 2.2),
+              )
+            : _tone(fillTone).withValues(alpha: layer.fillOpacity);
         canvas.drawPath(path, fill);
       }
       final lineOpacity = layer.line;
@@ -487,7 +550,9 @@ class HeaderDrawingPainter extends CustomPainter {
     // Inside the mirror, so a lit window stays in its frame.
     final windows = _windows[variant.scene];
     if (windows != null && variant.litWindows.isNotEmpty) {
-      fill.color = _ink.withValues(alpha: 0.14);
+      fill.color = warm
+          ? _warmLight.withValues(alpha: 0.3)
+          : _ink.withValues(alpha: 0.14);
       for (final index in variant.litWindows) {
         canvas.drawRect(windows[index], fill);
       }
@@ -537,7 +602,8 @@ class HeaderDrawingPainter extends CustomPainter {
       old.variant != variant ||
       old.muted != muted ||
       old.topInset != topInset ||
-      old.bottomInset != bottomInset;
+      old.bottomInset != bottomInset ||
+      old.warm != warm;
 }
 
 // ---------------------------------------------------------------------------
@@ -760,32 +826,6 @@ final Map<HeaderDrawingScene, _Scene> _scenes = {
       line: _l,
     ),
   ], light: const _Light(330, 54, 18)),
-  HeaderDrawingScene.gardenAllee: _Scene([
-    _Layer(_rect(0, 128, 390, 172), fill: _Tone.mid),
-    const _Layer(
-      'M0 150L183 124V130L0 200Z M390 150L207 124V130L390 200Z',
-      fill: _Tone.forest,
-    ),
-    const _Layer('M0 128H390', line: 0.12),
-    const _Layer(
-      'M183 128V110H207V128M183 110A12 10 0 0 1 207 110M195 100V96'
-      'M0 150L183 124M0 200L183 130M390 150L207 124M390 200L207 130'
-      'M120 300L188 130M270 300L202 130',
-      line: _l,
-    ),
-    const _Layer(
-      'M132 270H258M146 236H244M158 206H232M167 182H223M174 164H216'
-      'M180 150H210',
-      line: 0.1,
-    ),
-    const _Layer(
-      'M26 185L40 145L54 185Z M91 162L100 136L109 162Z M140 145L145 130L150 145Z '
-      'M364 185L350 145L336 185Z M299 162L290 136L281 162Z '
-      'M250 145L245 130L240 145Z',
-      fill: _Tone.mid,
-      line: _l,
-    ),
-  ], light: const _Light(304, 58, 16)),
   HeaderDrawingScene.frontDoor: _Scene([
     const _Layer('M140 140A55 55 0 0 1 250 140Z', fill: _Tone.mid),
     _Layer(_rect(140, 140, 110, 132), fill: _Tone.forest),
@@ -1231,6 +1271,397 @@ final Map<HeaderDrawingScene, _Scene> _scenes = {
     const _Layer('M350 236V96M350 96q-14 0-14 14', line: _l),
     _Layer(_roundRect(330, 110, 12, 14, 3), fill: _Tone.forest, line: _l),
   ], light: const _Light(64, 22, 12)),
+  // ---- Restaurants, 2026-12-02 -------------------------------------------
+  // A chef's counter: stools along the bar, pendants pouring warm light.
+  HeaderDrawingScene.chefsCounter: _Scene(
+    [
+      const _Layer(
+        'M98 64L66 178H150L122 64Z M183 64L151 178H235L207 64Z '
+        'M268 64L236 178H320L292 64Z',
+        fill: _Tone.ink,
+        fillOpacity: 0.05,
+      ),
+      _Layer(_rect(40, 92, 310, 4), fill: _Tone.mid),
+      const _Layer('M40 92H350M40 96H350', line: 0.14),
+      _Layer(
+        [
+          for (final x in [56.0, 92.0, 128.0, 262.0, 298.0, 326.0])
+            _roundRect(x, 70, 10, 22, 2),
+        ].join(' '),
+        line: 0.12,
+      ),
+      _Layer(_rect(30, 178, 330, 58), fill: _Tone.mid),
+      const _Layer('M22 178H368M30 186H360', line: _l),
+      const _Layer('M110 0V46M195 0V46M280 0V46', line: _l),
+      const _Layer(
+        'M98 64L104 46H116L122 64Z M183 64L189 46H201L207 64Z '
+        'M268 64L274 46H286L292 64Z',
+        fill: _Tone.forest,
+        line: _l,
+      ),
+      _Layer(
+        '${_ellipse(110, 64, 12, 3)} ${_ellipse(195, 64, 12, 3)} '
+        '${_ellipse(280, 64, 12, 3)}',
+        fill: _Tone.ink,
+        fillOpacity: 0.3,
+      ),
+      _Layer(
+        '${_ellipse(150, 172, 22, 5)} ${_ellipse(240, 172, 22, 5)}',
+        line: _l,
+      ),
+      const _Layer('M140 168q10-12 20 0M230 168q10-12 20 0', line: 0.16),
+      _Layer(_rect(0, 236, 390, 64), fill: _Tone.dark),
+      const _Layer('M0 236H390', line: _l),
+      _Layer(
+        [
+          for (final x in [92.0, 166.0, 240.0, 314.0])
+            '${_ellipse(x, 246, 18, 4)} M$x 250V290M${x - 12} 290H${x + 12}',
+        ].join(' '),
+        line: _l,
+      ),
+    ],
+    hangers: const [110, 195, 280],
+  ),
+  // A wall of bottles in their niches, a small table and two glasses.
+  HeaderDrawingScene.wineWall: _Scene([
+    _Layer(_rect(40, 36, 310, 200), fill: _Tone.mid),
+    _Layer(
+      [
+        for (var row = 0; row < 5; row++)
+          for (var col = 0; col < 9; col++)
+            _rect(52.0 + col * 33, 48.0 + row * 34, 22, 26),
+      ].join(' '),
+      line: 0.1,
+    ),
+    _Layer(
+      [
+        for (var row = 0; row < 5; row++)
+          for (var col = 0; col < 9; col++)
+            if ((row * 7 + col * 3) % 4 != 0)
+              _circle(63.0 + col * 33, 61.0 + row * 34, 5),
+      ].join(' '),
+      line: 0.16,
+    ),
+    _Layer(_rect(40, 36, 310, 200), line: _l),
+    _Layer(_rect(0, 236, 390, 64), fill: _Tone.dark),
+    const _Layer('M0 236H390', line: _l),
+    _Layer(_ellipse(195, 214, 70, 8), fill: _Tone.forest, line: _l),
+    const _Layer('M195 222V266M172 266H218', line: _l),
+    const _Layer(
+      'M168 178c-1 14 2 22 9 24c7-2 10-10 9-24Z '
+      'M204 178c-1 14 2 22 9 24c7-2 10-10 9-24Z',
+      line: _l,
+    ),
+    const _Layer(
+      'M169 192c2 4 5 9 8 10c4-1 7-6 8-10Z M205 192c2 4 5 9 8 10c4-1 7-6 8-10Z',
+      fill: _Tone.ink,
+      fillOpacity: 0.3,
+    ),
+    const _Layer('M177 202V212M213 202V212M170 212H184M206 212H220', line: _l),
+  ]),
+  // An open fire under a hearth, a grill over it, logs stacked beside.
+  HeaderDrawingScene.openFire: _Scene([
+    _Layer(_rect(0, 0, 390, 236), fill: _Tone.mid, fillOpacity: 0.5),
+    const _Layer(
+      'M110 236V120Q110 76 195 76Q280 76 280 120V236Z',
+      fill: _Tone.dark,
+    ),
+    const _Layer(
+      'M96 236V116Q96 62 195 62Q294 62 294 116V236 '
+      'M110 236V120Q110 76 195 76Q280 76 280 120V236 M84 62H306M90 54H300',
+      line: _l,
+    ),
+    const _Layer(
+      'M160 206C150 182 168 170 172 150C182 168 178 178 188 186'
+      'C190 168 198 156 196 136C214 160 222 176 214 198'
+      'C222 190 226 180 226 170C238 190 236 204 228 214Z',
+      fill: _Tone.ink,
+      fillOpacity: 0.32,
+    ),
+    const _Layer(
+      'M176 206C172 192 182 184 184 172C192 186 192 196 198 200'
+      'C202 190 206 184 206 176C214 190 214 202 210 210Z',
+      fill: _Tone.ink,
+      fillOpacity: 0.3,
+    ),
+    const _Layer('M140 176H250M140 176V182M250 176V182', line: _l),
+    _Layer(
+      [for (var x = 150.0; x <= 240; x += 12) 'M$x 172V180'].join(),
+      line: 0.16,
+    ),
+    _Layer(
+      '${_roundRect(150, 212, 90, 10, 5)} ${_roundRect(160, 204, 70, 9, 4)}',
+      fill: _Tone.forest,
+      line: _l,
+    ),
+    _Layer(_rect(0, 236, 390, 64), fill: _Tone.dark),
+    const _Layer('M0 236H390', line: _l),
+    _Layer(
+      [
+        for (final (x, y) in [(318.0, 226.0), (338.0, 226.0), (328.0, 210.0)])
+          _circle(x, y, 10),
+      ].join(' '),
+      fill: _Tone.forest,
+      line: _l,
+    ),
+  ]),
+  // A chandelier over a row of tables, each with its candle.
+  HeaderDrawingScene.chandelierRoom: _Scene(
+    [
+      _Layer(
+        '${_rect(64, 46, 52, 150)} ${_rect(169, 46, 52, 150)} '
+        '${_rect(274, 46, 52, 150)}',
+        fill: _Tone.mid,
+      ),
+      const _Layer(
+        'M64 196V46H116V196M169 196V46H221V196M274 196V46H326V196 '
+        'M90 46V196M195 46V196M300 46V196M64 120H116M169 120H221M274 120H326',
+        line: 0.12,
+      ),
+      const _Layer('M195 0V52', line: _l),
+      const _Layer(
+        'M151 80Q195 104 239 80M163 92Q195 110 227 92M195 52L151 80M195 52L239 80'
+        'M195 52V110',
+        line: _l,
+      ),
+      _Layer(
+        [
+          for (final (x, y) in [
+            (151.0, 80.0),
+            (173.0, 89.0),
+            (195.0, 92.0),
+            (217.0, 89.0),
+            (239.0, 80.0),
+            (163.0, 92.0),
+            (227.0, 92.0),
+          ])
+            'M$x ${y}q3-5 0-10q-3 5 0 10Z',
+        ].join(' '),
+        fill: _Tone.ink,
+        fillOpacity: 0.36,
+      ),
+      _Layer(_rect(0, 228, 390, 72), fill: _Tone.dark),
+      const _Layer('M0 228H390', line: _l),
+      _Layer(
+        [
+          for (final x in [78.0, 195.0, 312.0]) ...[
+            _ellipse(x, 214, 40, 6),
+            'M$x 220V262M${x - 14} 262H${x + 14}',
+          ],
+        ].join(' '),
+        line: _l,
+      ),
+      _Layer(
+        [
+          for (final x in [78.0, 195.0, 312.0]) 'M$x 208q3-6 0-12q-3 6 0 12Z',
+        ].join(' '),
+        fill: _Tone.ink,
+        fillOpacity: 0.36,
+      ),
+    ],
+    hangers: const [195],
+  ),
+  // A table for two by a tall window, the night and its moon outside.
+  HeaderDrawingScene.tableForTwo: _Scene([
+    const _Layer('M120 236V96A75 75 0 0 1 270 96V236Z', fill: _Tone.dark),
+    _Layer(_circle(232, 86, 14), fill: _Tone.ink, fillOpacity: 0.12),
+    const _Layer(
+      'M120 236V96A75 75 0 0 1 270 96V236 M195 21V236M120 140H270',
+      line: _l,
+    ),
+    const _Layer('M106 236V92A89 89 0 0 1 284 92V236', line: 0.1),
+    _Layer(_rect(0, 236, 390, 64), fill: _Tone.mid),
+    const _Layer('M0 236H390', line: _l),
+    _Layer(_ellipse(195, 224, 56, 7), fill: _Tone.forest, line: _l),
+    const _Layer('M195 231V280M178 280H212', line: _l),
+    const _Layer('M195 214V202', line: _l),
+    const _Layer(
+      'M195 200q4-7 0-14q-4 7 0 14Z',
+      fill: _Tone.ink,
+      fillOpacity: 0.42,
+    ),
+    const _Layer(
+      'M164 206c-1 8 1 12 5 13c4-1 6-5 5-13Z M216 206c-1 8 1 12 5 13c4-1 6-5 5-13Z '
+      'M169 219V224M221 219V224',
+      line: _l,
+    ),
+    const _Layer(
+      'M112 290V230q0-12 12-12M278 290V230q0-12-12-12 M100 250H138M252 250H290',
+      line: 0.18,
+    ),
+  ]),
+  // An imperial staircase: one flight up to the landing under a tall
+  // window, the banisters curling out at the foot, a chandelier above.
+  HeaderDrawingScene.grandStaircase: _Scene(
+    [
+      _Layer(_rect(40, 30, 310, 206), fill: _Tone.mid),
+      const _Layer('M165 120V70A30 30 0 0 1 225 70V120Z', fill: _Tone.dark),
+      const _Layer(
+        'M165 120V70A30 30 0 0 1 225 70V120Z M195 40V120M165 88H225',
+        line: _l,
+      ),
+      const _Layer('M150 130L96 236H294L240 130Z', fill: _Tone.forest),
+      const _Layer('M110 130H280M150 130L96 236M240 130L294 236', line: _l),
+      _Layer(
+        [
+          for (var i = 1; i < 8; i++)
+            'M${150 - i * 6.75} ${130 + i * 13.25}H${240 + i * 6.75}',
+        ].join(),
+        line: 0.14,
+      ),
+      const _Layer(
+        'M150 112L96 218Q84 236 66 232M240 112L294 218Q306 236 324 232'
+        'M150 112V130M240 112V130M110 112H150M240 112H280',
+        line: _l,
+      ),
+      _Layer('${_circle(66, 232, 5)} ${_circle(324, 232, 5)}', line: _l),
+      const _Layer(
+        'M195 0V12M171 22Q195 34 219 22M195 12L171 22M195 12L219 22',
+        line: _l,
+      ),
+      _Layer(
+        [
+          for (final x in [171.0, 183.0, 195.0, 207.0, 219.0])
+            'M$x ${x == 195 ? 30 : 24}q2.5-4 0-8q-2.5 4 0 8Z',
+        ].join(' '),
+        fill: _Tone.ink,
+        fillOpacity: 0.36,
+      ),
+      _Layer(_rect(0, 236, 390, 64), fill: _Tone.dark),
+      const _Layer('M0 236H390', line: _l),
+    ],
+    hangers: const [195],
+  ),
+  // A pool at dusk: the water with its ladder, a parasol between two
+  // loungers on the deck in front.
+  HeaderDrawingScene.poolside: _Scene([
+    const _Layer('M0 140Q100 128 200 138T390 134', line: 0.12),
+    _Layer(_rect(0, 150, 390, 150), fill: _Tone.mid),
+    const _Layer('M0 150H390', line: 0.14),
+    _Layer(_roundRect(60, 164, 270, 44, 6), fill: _Tone.forest),
+    _Layer(_roundRect(60, 164, 270, 44, 6), line: _l),
+    const _Layer(
+      'M86 178h26M140 190h34M206 178h30M262 192h28M104 198h18M176 202h22',
+      line: 0.3,
+    ),
+    const _Layer(
+      'M86 178h26M140 190h34M206 178h30M262 192h28',
+      fill: _Tone.ink,
+      fillOpacity: 0.2,
+    ),
+    const _Layer(
+      'M300 150V176M312 150V176M300 156H312M300 164H312M300 150q6-8 12 0',
+      line: _l,
+    ),
+    const _Layer(
+      'M92 252H158L172 232M92 252V262M152 252V262 '
+      'M298 252H232L218 232M298 252V262M238 252V262',
+      line: _l,
+    ),
+    const _Layer('M154 222Q195 196 236 222Z', fill: _Tone.forest, line: _l),
+    const _Layer('M195 210V266M186 266H204', line: _l),
+    _Layer(_rect(0, 266, 390, 34), fill: _Tone.dark),
+    const _Layer('M0 266H390', line: 0.12),
+  ], light: const _Light(282, 70, 16)),
+  // French doors open onto a balcony, hills and water beyond.
+  HeaderDrawingScene.balconyView: _Scene([
+    _Layer(_rect(0, 0, 390, 300), fill: _Tone.mid, fillOpacity: 0.6),
+    _Layer(_rect(100, 40, 190, 210), fill: _Tone.dark),
+    const _Layer(
+      'M100 170Q150 140 200 156T290 146V250H100Z',
+      fill: _Tone.forest,
+    ),
+    const _Layer('M100 196Q190 186 290 196', line: 0.12),
+    _Layer(_circle(236, 92, 13), fill: _Tone.ink, fillOpacity: 0.12),
+    _Layer(_rect(100, 40, 190, 210), line: _l),
+    const _Layer(
+      'M100 40L62 56V266L100 250 M290 40L328 56V266L290 250',
+      fill: _Tone.mid,
+      line: _l,
+    ),
+    const _Layer(
+      'M70 110L94 100M70 170L94 160M320 110L296 100M320 170L296 160',
+      line: 0.14,
+    ),
+    const _Layer('M84 214H306M84 250H306', line: _l),
+    _Layer(
+      [for (var x = 96.0; x <= 296; x += 14) 'M$x 214V250'].join(),
+      line: 0.16,
+    ),
+    _Layer(_rect(0, 266, 390, 34), fill: _Tone.dark),
+    const _Layer('M0 266H390', line: _l),
+  ]),
+  // A chalet below the peaks, its windows lit, pines around it.
+  HeaderDrawingScene.mountainChalet: _Scene([
+    const _Layer(
+      'M0 170L80 70L140 130L210 40L300 130L340 96L390 150V300H0Z',
+      fill: _Tone.mid,
+    ),
+    const _Layer(
+      'M0 170L80 70L140 130L210 40L300 130L340 96L390 150',
+      line: 0.14,
+    ),
+    const _Layer('M66 88L80 70L96 90M196 58L210 40L226 60', line: 0.2),
+    const _Layer('M0 236Q195 212 390 236V300H0Z', fill: _Tone.dark),
+    const _Layer('M140 236V176L195 136L250 176V236Z', fill: _Tone.forest),
+    const _Layer(
+      'M126 186L195 132L264 186M140 236V176M250 236V176M140 236H250',
+      line: _l,
+    ),
+    _Layer(
+      '${_rect(156, 192, 22, 22)} ${_rect(212, 192, 22, 22)} '
+      '${_rect(184, 160, 22, 18)}',
+      fill: _Tone.ink,
+      fillOpacity: 0.16,
+    ),
+    _Layer(
+      '${_rect(156, 192, 22, 22)} ${_rect(212, 192, 22, 22)} '
+      '${_rect(184, 160, 22, 18)} M167 192V214M223 192V214M195 160V178',
+      line: _l,
+    ),
+    const _Layer('M232 152V132H242V160', line: _l),
+    const _Layer(
+      'M58 236L76 184L94 236Z M86 236L100 198L114 236Z '
+      'M296 236L314 180L332 236Z M324 236L338 200L352 236Z',
+      fill: _Tone.mid,
+      line: _l,
+    ),
+  ], light: const _Light(290, 52, 13)),
+  // The reception desk: a rack of keys behind it, the bell, a lamp.
+  HeaderDrawingScene.reception: _Scene([
+    _Layer(_rect(90, 40, 210, 120), fill: _Tone.mid),
+    _Layer(
+      [
+        for (var row = 0; row < 4; row++)
+          for (var col = 0; col < 7; col++)
+            _rect(100.0 + col * 28, 50.0 + row * 27, 22, 21),
+      ].join(' '),
+      line: 0.1,
+    ),
+    _Layer(
+      [
+        for (var row = 0; row < 4; row++)
+          for (var col = 0; col < 7; col++)
+            if ((row * 5 + col * 2) % 3 != 0)
+              'M${111.0 + col * 28} ${54.0 + row * 27}v9 '
+                  '${_circle(111.0 + col * 28, 66.0 + row * 27, 3)}',
+      ].join(' '),
+      line: 0.2,
+    ),
+    _Layer(_rect(90, 40, 210, 120), line: _l),
+    _Layer(_rect(40, 184, 310, 62), fill: _Tone.forest),
+    const _Layer('M30 184H360M40 184V246M350 184V246M40 192H350', line: _l),
+    const _Layer('M150 184q12-14 24 0Z', fill: _Tone.forest, line: _l),
+    const _Layer('M162 170V166', line: _l),
+    const _Layer('M282 184V150M270 150L276 132H288L294 150Z', line: _l),
+    const _Layer(
+      'M270 150L276 132H288L294 150Z',
+      fill: _Tone.ink,
+      fillOpacity: 0.3,
+    ),
+    _Layer(_rect(0, 246, 390, 54), fill: _Tone.dark),
+    const _Layer('M0 246H390', line: _l),
+  ]),
   HeaderDrawingScene.party: _Scene([
     const _Layer('${_rooftops}V300H0Z', fill: _Tone.mid),
     _Layer(

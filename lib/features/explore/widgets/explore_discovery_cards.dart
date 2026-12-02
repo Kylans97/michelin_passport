@@ -6,9 +6,7 @@ import '../../../core/widgets/cs_header_drawing.dart';
 import '../../../core/widgets/key_row.dart';
 import '../../../core/widgets/star_row.dart';
 import '../../../models/event.dart';
-import '../../../models/hotel.dart';
 import '../../../models/passport_venue.dart';
-import '../../../models/restaurant.dart';
 import '../../events/event_date_format.dart';
 import '../discovery_selectors.dart'
     show FreshFindItem, FreshFindRestaurant, FreshFindHotel, FreshFindEvent;
@@ -55,76 +53,102 @@ class ExploreFeaturedEventCard extends StatelessWidget {
       event.countryCode,
     ].join(', ');
 
-    return Material(
-      color: Colors.transparent,
-      child: InkWell(
+    // The same editorial image card as the rails beside it (2026-12-02),
+    // full width: the event's photo or drawing, the name in Spectral over
+    // a soft fade, then the date and place. Its states (cancelled, sold
+    // out, expected, free entry) stay as small labels above the name.
+    final states = [
+      if (event.isCancelled) 'CANCELLED',
+      ...eventStatusLabels(event),
+      if (event.isFreeEntry) 'FREE ENTRY',
+    ];
+    final meta = CsTypography.metadata.copyWith(
+      color: AppColors.textOnDark.withValues(alpha: 0.82),
+    );
+    return Semantics(
+      button: true,
+      label: [
+        event.name,
+        formatEventDateRange(event),
+        location,
+        ...states,
+      ].join(', '),
+      excludeSemantics: true,
+      child: GestureDetector(
         onTap: onTap,
-        borderRadius: BorderRadius.circular(CsRadius.card),
-        child: Container(
-          decoration: BoxDecoration(
-            color: AppColors.ivory,
-            borderRadius: BorderRadius.circular(CsRadius.card),
-            border: Border.all(color: AppColors.subtleBorderLight, width: 0.5),
-          ),
-          clipBehavior: Clip.antiAlias,
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              AspectRatio(
-                aspectRatio: 16 / 9,
-                child: _DiscoveryImage(
+        child: ClipRRect(
+          borderRadius: BorderRadius.circular(CsRadius.medium),
+          child: AspectRatio(
+            aspectRatio: 4 / 3,
+            child: Stack(
+              fit: StackFit.expand,
+              children: [
+                _DiscoveryImage(
                   imageUrl: event.imageUrl,
                   drawing: HeaderDrawing.event(event.id, event.eventType),
+                  textBand: 110,
                 ),
-              ),
-              Padding(
-                padding: const EdgeInsets.all(CsSpacing.cardPadding),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Row(
-                      children: [
-                        Expanded(
-                          child: Text(
-                            event.name,
-                            maxLines: 2,
-                            overflow: TextOverflow.ellipsis,
-                            style: CsTypography.placeTitle,
-                          ),
-                        ),
-                        if (event.isCancelled) ...[
-                          const SizedBox(width: CsSpacing.sm),
-                          const _CancelledBadge(),
-                        ],
+                DecoratedBox(
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      stops: const [0.4, 1],
+                      colors: [
+                        AppColors.darkGreen.withValues(alpha: 0),
+                        AppColors.darkGreen.withValues(alpha: 0.9),
                       ],
                     ),
-                    const SizedBox(height: CsSpacing.xs),
-                    Text(
-                      formatEventDateRange(event),
-                      style: CsTypography.metadata,
-                    ),
-                    const SizedBox(height: 2),
-                    Text(
-                      location,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: CsTypography.metadata,
-                    ),
-                    if (eventStatusLabels(event).isNotEmpty) ...[
-                      const SizedBox(height: CsSpacing.sm),
-                      EventStatusBadges(event: event),
-                    ],
-                    if (event.isFreeEntry) ...[
-                      const SizedBox(height: CsSpacing.sm),
-                      const _FreeEntryBadge(),
-                    ],
-                    // A future attendance line ("8 interested · 3 friends
-                    // going") would be one more Text/Row here — see this
-                    // widget's own doc comment.
-                  ],
+                  ),
                 ),
-              ),
-            ],
+                Positioned(
+                  left: CsSpacing.lg,
+                  right: CsSpacing.lg,
+                  bottom: CsSpacing.lg,
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      if (states.isNotEmpty) ...[
+                        Wrap(
+                          spacing: CsSpacing.md,
+                          children: [
+                            for (final state in states)
+                              Text(
+                                state,
+                                style: CsTypography.editorialLabel().copyWith(
+                                  color: state == 'CANCELLED'
+                                      ? AppColors.terracottaOnDark
+                                      : AppColors.textOnDark,
+                                ),
+                              ),
+                          ],
+                        ),
+                        const SizedBox(height: CsSpacing.sm),
+                      ],
+                      Text(
+                        event.name,
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: CsTypography.sectionTitle.copyWith(
+                          color: AppColors.textOnDark,
+                        ),
+                      ),
+                      const SizedBox(height: CsSpacing.xs),
+                      Text(
+                        [
+                          formatEventDateRange(event),
+                          if (location.isNotEmpty) location,
+                        ].join('  ·  '),
+                        maxLines: 2,
+                        overflow: TextOverflow.ellipsis,
+                        style: meta,
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
           ),
         ),
       ),
@@ -142,16 +166,25 @@ class _DiscoveryImage extends StatelessWidget {
   final String? imageUrl;
   final HeaderDrawing drawing;
   final PhotoFraming framing;
+
+  /// The height of the text over the bottom of the card: a drawing is
+  /// fitted above it, so its subject isn't hidden behind the name.
+  final double textBand;
   const _DiscoveryImage({
     required this.imageUrl,
     required this.drawing,
     this.framing = PhotoFraming.center,
+    this.textBand = 0,
   });
 
   @override
   Widget build(BuildContext context) {
     if (imageUrl == null || imageUrl!.isEmpty) {
-      return CsHeaderDrawing(drawing: drawing);
+      return CsHeaderDrawing(
+        drawing: drawing,
+        bottomInset: textBand,
+        warm: true,
+      );
     }
     return FramedImage(
       framing: framing,
@@ -160,283 +193,171 @@ class _DiscoveryImage extends StatelessWidget {
         zoom: framing.zoom,
         fit: BoxFit.cover,
         alignment: alignment,
-        errorBuilder: (_, _, _) => CsHeaderDrawing(drawing: drawing),
+        errorBuilder: (_, _, _) => CsHeaderDrawing(
+          drawing: drawing,
+          bottomInset: textBand,
+          warm: true,
+        ),
       ),
     );
   }
 }
 
-class _FreeEntryBadge extends StatelessWidget {
-  const _FreeEntryBadge();
-
-  @override
-  Widget build(BuildContext context) => Container(
-    padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-    decoration: BoxDecoration(
-      color: AppColors.deepGreen.withValues(alpha: 0.06),
-      borderRadius: BorderRadius.circular(CsRadius.pill),
-      border: Border.all(color: AppColors.deepGreen.withValues(alpha: 0.25)),
-    ),
-    child: Text(
-      'FREE ENTRY',
-      style: CsTypography.eyebrow.copyWith(
-        color: AppColors.deepGreen,
-        fontSize: 11,
-        letterSpacing: 0.6,
-      ),
-    ),
-  );
-}
-
-class _CancelledBadge extends StatelessWidget {
-  const _CancelledBadge();
-
-  @override
-  Widget build(BuildContext context) => Container(
-    padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 3),
-    decoration: BoxDecoration(
-      color: AppColors.error.withValues(alpha: 0.1),
-      borderRadius: BorderRadius.circular(CsRadius.pill),
-      border: Border.all(color: AppColors.error.withValues(alpha: 0.3)),
-    ),
-    child: Text(
-      'CANCELLED',
-      style: CsTypography.eyebrow.copyWith(
-        color: AppColors.error,
-        fontSize: 11,
-        letterSpacing: 0.6,
-      ),
-    ),
-  );
-}
-
-/// One "Worth the Journey" card — image on top, content below. Fixed width
-/// for a horizontally-scrolling row. Shows only what's essential for a
-/// discovery browse (name, location, Michelin distinction, World's 50 Best
-/// where genuinely relevant) — never a dense catalogue-row treatment.
 /// The Selection's name in the app. The brand name is still being
 /// settled, so it lives in this one constant and never in an identifier
 /// or the database.
 const mantelierSelectionLabel = 'Mantelier Selection';
 
-class ExploreDiscoveryRestaurantCard extends StatelessWidget {
-  final Restaurant restaurant;
+/// Explore's one card (DESIGN.md "Editorial image card", 2026-12-02,
+/// product owner: "Start with Explore" on the proposal for one shape
+/// across the feed): the venue's card photo, or its line drawing, filling
+/// the card, with the text set over a soft fade at the bottom. The name in
+/// Spectral, one line of stars or Keys and the city, then at most two
+/// quiet lines saying why the card is here. No ivory panel, no border,
+/// no empty band under the text.
+class ExploreImageCard extends StatelessWidget {
+  final String? imageUrl;
+  final PhotoFraming framing;
+  final HeaderDrawing drawing;
+  final String name;
+
+  /// Stars, Keys or a rank, before the city on the metadata line.
+  final Widget? award;
+
+  /// A word before the city when the award line has no award to carry,
+  /// e.g. "Mantelier Selection" or "Hotel".
+  final String? label;
+  final String location;
+
+  /// The first quiet line: what this card is about ("3 members saved it").
+  final String? note;
+
+  /// The second, italic line: why it is here for this member.
+  final String? reason;
   final VoidCallback onTap;
 
-  /// In our own editorial Selection — shown as a "Mantelier Selection"
-  /// line when there's no star or World's 50 Best rank to show instead.
-  /// Forest green, never gold: editorial judgement, not an award.
-  final bool inSelection;
+  /// The card's own width; [width] by default, narrower on New at
+  /// Mantelier's smaller cards.
+  final double cardWidth;
 
-  /// Why this card is here for this member ("For your trip to Lisbon in
-  /// March"), one quiet line under everything else. Null shows nothing.
-  final String? reason;
+  static const double width = 220;
 
-  static const double width = 200;
+  /// New at Mantelier's smaller cards (2026-12-02).
+  static const double compactWidth = 176;
 
-  const ExploreDiscoveryRestaurantCard({
+  const ExploreImageCard({
     super.key,
-    required this.restaurant,
+    this.cardWidth = width,
+    required this.imageUrl,
+    required this.drawing,
+    required this.name,
+    required this.location,
     required this.onTap,
-    this.inSelection = false,
+    this.framing = PhotoFraming.center,
+    this.award,
+    this.label,
+    this.note,
     this.reason,
   });
 
   @override
   Widget build(BuildContext context) {
-    trackImpression(
-      AnalyticsEntityType.restaurant,
-      restaurant.id,
-      ImpressionSurface.explore,
+    final radius = BorderRadius.circular(CsRadius.medium);
+    final meta = CsTypography.metadata.copyWith(
+      color: AppColors.textOnDark.withValues(alpha: 0.82),
     );
-    final location = _locationOf(
-      flagEmoji: restaurant.flagEmoji,
-      cityName: restaurant.cityName,
-    );
-
-    return Material(
-      color: Colors.transparent,
-      child: InkWell(
+    final metaText = [?label, if (location.isNotEmpty) location].join('  ·  ');
+    return Semantics(
+      button: true,
+      label: [name, ?label, location, ?note, ?reason].join(', '),
+      excludeSemantics: true,
+      child: GestureDetector(
         onTap: onTap,
-        borderRadius: BorderRadius.circular(CsRadius.card),
-        child: Container(
-          width: width,
-          decoration: BoxDecoration(
-            color: AppColors.ivory,
-            borderRadius: BorderRadius.circular(CsRadius.card),
-            border: Border.all(color: AppColors.subtleBorderLight, width: 0.5),
-          ),
-          clipBehavior: Clip.antiAlias,
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              AspectRatio(
-                aspectRatio: 4 / 3,
-                child: _DiscoveryImage(
-                  imageUrl: restaurant.cardImageUrl,
-                  drawing: HeaderDrawing.restaurant(restaurant.id),
-                  framing: restaurant.cardFraming,
+        child: SizedBox(
+          width: cardWidth,
+          child: ClipRRect(
+            borderRadius: radius,
+            child: Stack(
+              fit: StackFit.expand,
+              children: [
+                _DiscoveryImage(
+                  imageUrl: imageUrl,
+                  drawing: drawing,
+                  framing: framing,
+                  textBand: 96,
                 ),
-              ),
-              Padding(
-                padding: const EdgeInsets.all(CsSpacing.md),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      restaurant.name,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                      style: CsTypography.bodyMedium,
+                // A soft fade so the text reads over any photo; no band.
+                DecoratedBox(
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      stops: const [0.3, 0.95],
+                      colors: [
+                        AppColors.darkGreen.withValues(alpha: 0),
+                        AppColors.darkGreen.withValues(alpha: 0.92),
+                      ],
                     ),
-                    const SizedBox(height: 2),
-                    if (location.isNotEmpty)
-                      Text(
-                        location,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: CsTypography.metadata,
-                      ),
-                    if (restaurant.hasMichelinStar) ...[
-                      const SizedBox(height: CsSpacing.xs),
-                      StarRow(count: restaurant.michelinStars!, size: 12),
-                    ] else if (restaurant.isWorlds50Best) ...[
-                      const SizedBox(height: CsSpacing.xs),
-                      Text(
-                        "World's 50 Best · #${restaurant.worlds50BestRank}",
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: CsTypography.metadata.copyWith(
-                          color: AppColors.mutedBrassOnLight,
-                          fontWeight: FontWeight.w600,
-                        ),
-                      ),
-                    ] else if (inSelection) ...[
-                      const SizedBox(height: CsSpacing.xs),
-                      Text(
-                        mantelierSelectionLabel,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: CsTypography.metadata.copyWith(
-                          color: AppColors.forestGreen,
-                          fontWeight: FontWeight.w600,
-                        ),
-                      ),
-                    ],
-                    if (reason != null) _PersonalReasonLine(reason!),
-                  ],
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-/// One "Stay a Little Longer" card — a horizontal row layout (image left,
-/// content right) rather than "Worth the Journey"'s image-on-top layout,
-/// so the two discovery sections read as visually distinct even though
-/// both are horizontally-scrolling rows of ivory cards.
-class ExploreDiscoveryHotelCard extends StatelessWidget {
-  final Hotel hotel;
-  final VoidCallback onTap;
-
-  /// Why this card is here for this member; see
-  /// [ExploreDiscoveryRestaurantCard.reason].
-  final String? reason;
-
-  static const double width = 240;
-
-  const ExploreDiscoveryHotelCard({
-    super.key,
-    required this.hotel,
-    required this.onTap,
-    this.reason,
-  });
-
-  @override
-  Widget build(BuildContext context) {
-    trackImpression(
-      AnalyticsEntityType.hotel,
-      hotel.id,
-      ImpressionSurface.explore,
-    );
-    final location = _locationOf(
-      flagEmoji: hotel.flagEmoji,
-      cityName: hotel.cityName,
-    );
-
-    return Material(
-      color: Colors.transparent,
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(CsRadius.card),
-        child: Container(
-          width: width,
-          padding: const EdgeInsets.all(CsSpacing.md),
-          decoration: BoxDecoration(
-            color: AppColors.ivory,
-            borderRadius: BorderRadius.circular(CsRadius.card),
-            border: Border.all(color: AppColors.subtleBorderLight, width: 0.5),
-          ),
-          child: Row(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              ClipRRect(
-                borderRadius: const BorderRadius.all(
-                  Radius.circular(CsRadius.medium),
-                ),
-                child: SizedBox(
-                  width: 72,
-                  height: 72,
-                  child: _DiscoveryImage(
-                    imageUrl: hotel.cardImageUrl,
-                    drawing: HeaderDrawing.hotel(hotel.id),
-                    framing: hotel.cardFraming,
                   ),
                 ),
-              ),
-              const SizedBox(width: CsSpacing.sm),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      hotel.name,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                      style: CsTypography.bodyMedium,
-                    ),
-                    const SizedBox(height: 2),
-                    if (location.isNotEmpty)
+                Positioned(
+                  left: CsSpacing.base,
+                  right: CsSpacing.base,
+                  bottom: CsSpacing.base,
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
                       Text(
-                        location,
-                        maxLines: 1,
+                        name,
+                        maxLines: 2,
                         overflow: TextOverflow.ellipsis,
-                        style: CsTypography.metadata,
-                      ),
-                    if (hotel.hasMichelinKeys) ...[
-                      const SizedBox(height: CsSpacing.xs),
-                      KeyRow(count: hotel.michelinKeys!, size: 12),
-                    ] else if (hotel.isWorlds50Best) ...[
-                      const SizedBox(height: CsSpacing.xs),
-                      Text(
-                        "World's 50 Best · #${hotel.worlds50BestRank}",
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: CsTypography.metadata.copyWith(
-                          color: AppColors.mutedBrassOnLight,
-                          fontWeight: FontWeight.w600,
+                        style: CsTypography.placeTitle.copyWith(
+                          color: AppColors.textOnDark,
+                          height: 1.2,
                         ),
                       ),
+                      const SizedBox(height: CsSpacing.xs),
+                      Row(
+                        children: [
+                          if (award case final a?) ...[
+                            a,
+                            if (metaText.isNotEmpty)
+                              const SizedBox(width: CsSpacing.sm),
+                          ],
+                          Flexible(
+                            child: Text(
+                              metaText,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: meta,
+                            ),
+                          ),
+                        ],
+                      ),
+                      if (note case final n?) ...[
+                        const SizedBox(height: 2),
+                        Text(
+                          n,
+                          maxLines: 2,
+                          overflow: TextOverflow.ellipsis,
+                          style: meta.copyWith(color: AppColors.textOnDark),
+                        ),
+                      ],
+                      if (reason case final r?) ...[
+                        const SizedBox(height: 2),
+                        Text(
+                          r,
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                          style: meta.copyWith(fontStyle: FontStyle.italic),
+                        ),
+                      ],
                     ],
-                    if (reason != null) _PersonalReasonLine(reason!),
-                  ],
+                  ),
                 ),
-              ),
-            ],
+              ],
+            ),
           ),
         ),
       ),
@@ -444,37 +365,30 @@ class ExploreDiscoveryHotelCard extends StatelessWidget {
   }
 }
 
-/// A "Fresh Finds" card — one restaurant, hotel, or event, sourced from a
-/// missing-listing report (see [FreshFindItem]/selectFreshFinds in
-/// discovery_selectors.dart). Deliberately its own single compact shape
-/// rather than reusing [ExploreDiscoveryRestaurantCard]/
-/// [ExploreDiscoveryHotelCard]/[ExploreFeaturedEventCard] directly: those
-/// three have different widths/heights/layouts (image-top vs image-left
-/// vs full-width hero), and mixing them in one horizontal row would read
-/// as visually inconsistent — a Fresh Finds row is explicitly a single
-/// feed of "what changed," not three different card languages side by
-/// side. Same width as [ExploreDiscoveryRestaurantCard] so it sits
-/// comfortably in the same kind of horizontal row. Shows a type tag
-/// (RESTAURANT/HOTEL/EVENT) instead of a stars/Keys/rank line — a
-/// freshly-added venue is, by definition, unlikely to have that
-/// recognition yet, and the type tag is what actually varies across a
-/// mixed-type row.
+/// A Fresh Finds card: one restaurant, hotel or event from a
+/// missing-listing report (see [FreshFindItem]), in the same card as the
+/// rest of Explore, with its kind ("Restaurant", "Hotel", "Event") before
+/// the city instead of an eyebrow above the name.
 class ExploreFreshFindCard extends StatelessWidget {
   final FreshFindItem item;
   final VoidCallback onTap;
 
-  static const double width = 200;
+  static const double width = ExploreImageCard.width;
+
+  /// See [ExploreImageCard.cardWidth].
+  final double cardWidth;
 
   const ExploreFreshFindCard({
     super.key,
     required this.item,
     required this.onTap,
+    this.cardWidth = ExploreImageCard.width,
   });
 
-  String get _typeTag => switch (item) {
-    FreshFindRestaurant() => 'RESTAURANT',
-    FreshFindHotel() => 'HOTEL',
-    FreshFindEvent() => 'EVENT',
+  String get _kind => switch (item) {
+    FreshFindRestaurant() => 'Restaurant',
+    FreshFindHotel() => 'Hotel',
+    FreshFindEvent() => 'Event',
   };
 
   @override
@@ -499,125 +413,79 @@ class ExploreFreshFindCard extends StatelessWidget {
           ImpressionSurface.explore,
         );
     }
-    final location = _locationOf(
-      flagEmoji: item.flagEmoji,
-      cityName: item.cityName,
-    );
-
-    return Material(
-      color: Colors.transparent,
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(CsRadius.card),
-        child: Container(
-          width: width,
-          decoration: BoxDecoration(
-            color: AppColors.ivory,
-            borderRadius: BorderRadius.circular(CsRadius.card),
-            border: Border.all(color: AppColors.subtleBorderLight, width: 0.5),
-          ),
-          clipBehavior: Clip.antiAlias,
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              AspectRatio(
-                aspectRatio: 4 / 3,
-                child: _DiscoveryImage(
-                  imageUrl: item.cardImageUrl,
-                  drawing: switch (item) {
-                    FreshFindRestaurant(:final restaurant) =>
-                      HeaderDrawing.restaurant(restaurant.id),
-                    FreshFindHotel(:final hotel) => HeaderDrawing.hotel(
-                      hotel.id,
-                    ),
-                    FreshFindEvent(:final event) => HeaderDrawing.event(
-                      event.id,
-                      event.eventType,
-                    ),
-                  },
-                  framing: item.cardFraming,
-                ),
-              ),
-              Padding(
-                padding: const EdgeInsets.all(CsSpacing.md),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      _typeTag,
-                      style: CsTypography.eyebrow.copyWith(
-                        color: AppColors.mutedBrassOnLight,
-                        fontSize: 11,
-                      ),
-                    ),
-                    const SizedBox(height: 4),
-                    Text(
-                      item.name,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                      style: CsTypography.bodyMedium,
-                    ),
-                    const SizedBox(height: 2),
-                    if (location.isNotEmpty)
-                      Text(
-                        location,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: CsTypography.metadata,
-                      ),
-                  ],
-                ),
-              ),
-            ],
-          ),
+    return ExploreImageCard(
+      imageUrl: item.cardImageUrl,
+      framing: item.cardFraming,
+      drawing: switch (item) {
+        FreshFindRestaurant(:final restaurant) => HeaderDrawing.restaurant(
+          restaurant.id,
         ),
-      ),
+        FreshFindHotel(:final hotel) => HeaderDrawing.hotel(hotel.id),
+        FreshFindEvent(:final event) => HeaderDrawing.event(
+          event.id,
+          event.eventType,
+        ),
+      },
+      name: item.name,
+      label: _kind,
+      location: _locationOf(flagEmoji: item.flagEmoji, cityName: item.cityName),
+      cardWidth: cardWidth,
+      onTap: onTap,
     );
   }
 }
 
 /// One card in Explore's social sections ("From your friends", "Your
-/// friends' favourites", "Popular with members"): the same shape as
-/// [ExploreDiscoveryRestaurantCard], for a restaurant or a hotel, with one
-/// line saying why it is here ([note]) in place of the award line.
+/// friends' favourites", "Popular with members", "Most saved by
+/// members"): the same card, for a restaurant or a hotel, with [note]
+/// saying why it is here.
 ///
 /// [photoUrl] is a friend's own visit photo on "From your friends"; it
 /// stays on this card and never becomes the venue's photo anywhere else.
 /// Without one, the venue's card photo, else its line drawing.
 class ExploreSocialVenueCard extends StatelessWidget {
   final PassportVenue venue;
-  final String note;
+  final String? note;
   final String? photoUrl;
   final VoidCallback onTap;
 
-  /// A second, quiet line under [note]: why it stands out ("Most saved
-  /// by members"). Null shows nothing.
+  /// A second, quiet line under [note]. Null shows nothing.
   final String? detail;
 
-  static const double width = ExploreDiscoveryRestaurantCard.width;
+  static const double width = ExploreImageCard.width;
+
+  /// See [ExploreImageCard.cardWidth].
+  final double cardWidth;
 
   const ExploreSocialVenueCard({
     super.key,
     required this.venue,
-    required this.note,
     required this.onTap,
+    this.note,
     this.photoUrl,
     this.detail,
+    this.cardWidth = ExploreImageCard.width,
   });
 
   @override
   Widget build(BuildContext context) {
-    final (location, drawing) = switch (venue) {
+    final (location, drawing, award) = switch (venue) {
       RestaurantVenue(:final restaurant) => (
         _locationOf(
           flagEmoji: restaurant.flagEmoji,
           cityName: restaurant.cityName,
         ),
         HeaderDrawing.restaurant(restaurant.id),
+        restaurant.hasMichelinStar
+            ? StarRow(count: restaurant.michelinStars!, size: 12)
+            : null,
       ),
       HotelVenue(:final hotel) => (
         _locationOf(flagEmoji: hotel.flagEmoji, cityName: hotel.cityName),
         HeaderDrawing.hotel(hotel.id),
+        hotel.hasMichelinKeys
+            ? KeyRow(count: hotel.michelinKeys!, size: 12)
+            : null,
       ),
     };
     switch (venue) {
@@ -635,91 +503,17 @@ class ExploreSocialVenueCard extends StatelessWidget {
         );
     }
     final ownPhoto = photoUrl;
-
-    return Material(
-      color: Colors.transparent,
-      child: InkWell(
-        onTap: onTap,
-        borderRadius: BorderRadius.circular(CsRadius.card),
-        child: Container(
-          width: width,
-          decoration: BoxDecoration(
-            color: AppColors.ivory,
-            borderRadius: BorderRadius.circular(CsRadius.card),
-            border: Border.all(color: AppColors.subtleBorderLight, width: 0.5),
-          ),
-          clipBehavior: Clip.antiAlias,
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              AspectRatio(
-                aspectRatio: 4 / 3,
-                child: ownPhoto != null
-                    ? _DiscoveryImage(imageUrl: ownPhoto, drawing: drawing)
-                    : _DiscoveryImage(
-                        imageUrl: venue.cardImageUrl,
-                        drawing: drawing,
-                        framing: venue.cardFraming,
-                      ),
-              ),
-              Padding(
-                padding: const EdgeInsets.all(CsSpacing.md),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Text(
-                      venue.name,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                      style: CsTypography.bodyMedium,
-                    ),
-                    const SizedBox(height: 2),
-                    if (location.isNotEmpty)
-                      Text(
-                        location,
-                        maxLines: 1,
-                        overflow: TextOverflow.ellipsis,
-                        style: CsTypography.metadata,
-                      ),
-                    const SizedBox(height: CsSpacing.xs),
-                    Text(
-                      note,
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: CsTypography.metadata.copyWith(
-                        color: AppColors.forestGreen,
-                        fontWeight: FontWeight.w600,
-                      ),
-                    ),
-                    if (detail != null) _PersonalReasonLine(detail!),
-                  ],
-                ),
-              ),
-            ],
-          ),
-        ),
-      ),
+    return ExploreImageCard(
+      imageUrl: ownPhoto ?? venue.cardImageUrl,
+      framing: ownPhoto != null ? PhotoFraming.center : venue.cardFraming,
+      drawing: drawing,
+      name: venue.name,
+      award: award,
+      location: location,
+      note: note,
+      reason: detail,
+      cardWidth: cardWidth,
+      onTap: onTap,
     );
   }
-}
-
-/// The one quiet line saying why a card is here for this member: forest
-/// green, never gold (it is not an award), one line, no badge.
-class _PersonalReasonLine extends StatelessWidget {
-  final String text;
-  const _PersonalReasonLine(this.text);
-
-  @override
-  Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsets.only(top: CsSpacing.xs),
-    child: Text(
-      text,
-      maxLines: 1,
-      overflow: TextOverflow.ellipsis,
-      style: CsTypography.metadata.copyWith(
-        color: AppColors.forestGreen,
-        fontStyle: FontStyle.italic,
-      ),
-    ),
-  );
 }

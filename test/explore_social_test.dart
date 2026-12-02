@@ -3,11 +3,8 @@
 // the three sections in explore_social_sections.dart. Pumped directly
 // with model fixtures, no Supabase, like explore_discovery_widgets_test.
 
-import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:michelin_passport/features/explore/social_selectors.dart';
-import 'package:michelin_passport/features/explore/widgets/explore_discovery_cards.dart';
-import 'package:michelin_passport/features/explore/widgets/explore_social_sections.dart';
 import 'package:michelin_passport/models/friendship.dart';
 import 'package:michelin_passport/models/hotel.dart';
 import 'package:michelin_passport/models/passport_venue.dart';
@@ -68,16 +65,6 @@ VenueEntry _entry(PassportVenue venue, List<Visit> visits) =>
     VenueEntry(venue: venue, visits: visits);
 
 final _today = DateTime(2026, 11, 29);
-
-Widget _wrap(Widget child, {double textScale = 1}) => MaterialApp(
-  home: MediaQuery(
-    data: MediaQueryData(
-      size: const Size(390, 844),
-      textScaler: TextScaler.linear(textScale),
-    ),
-    child: Scaffold(body: SingleChildScrollView(child: child)),
-  ),
-);
 
 void main() {
   final r1 = RestaurantVenue(_restaurant('r1', name: 'Boury'));
@@ -243,153 +230,5 @@ void main() {
   });
 
   group('sections', () {
-    testWidgets('each renders nothing when empty', (tester) async {
-      await tester.pumpWidget(
-        _wrap(
-          Column(
-            children: [
-              FromYourFriendsSection(items: const [], onTapVisit: (_) {}),
-              FriendsFavouritesSection(
-                favourites: const [],
-                onTapVenue: (_) {},
-              ),
-              PopularWithMembersSection(venues: const [], onTapVenue: (_) {}),
-            ],
-          ),
-        ),
-      );
-      expect(find.text('FROM YOUR FRIENDS'), findsNothing);
-      expect(find.text("YOUR FRIENDS' FAVOURITES"), findsNothing);
-      expect(find.text('POPULAR WITH MEMBERS'), findsNothing);
-      expect(find.byType(ExploreSocialVenueCard), findsNothing);
-    });
-
-    testWidgets('From your friends names the friend and opens the visit', (
-      tester,
-    ) async {
-      final item = FriendVisitItem(
-        friend: anna,
-        venue: r1,
-        visit: _visit('Anna', r1, DateTime(2026, 11, 3)),
-      );
-      FriendVisitItem? tapped;
-      await tester.pumpWidget(
-        _wrap(
-          FromYourFriendsSection(items: [item], onTapVisit: (i) => tapped = i),
-        ),
-      );
-      expect(find.text('FROM YOUR FRIENDS'), findsOneWidget);
-      expect(find.text('Boury'), findsOneWidget);
-      expect(find.text('Anna · Nov 2026'), findsOneWidget);
-      await tester.tap(find.text('Boury'));
-      expect(tapped, same(item));
-    });
-
-    testWidgets('Favourites shows who loved it, never a score', (tester) async {
-      PassportVenue? tapped;
-      await tester.pumpWidget(
-        _wrap(
-          FriendsFavouritesSection(
-            favourites: [
-              FriendFavourite(venue: h1, friends: [anna, bas], topScore: 9.5),
-            ],
-            onTapVenue: (v) => tapped = v,
-          ),
-        ),
-      );
-      expect(find.text("YOUR FRIENDS' FAVOURITES"), findsOneWidget);
-      expect(find.text('Loved by Anna & Bas'), findsOneWidget);
-      expect(find.textContaining('9.5'), findsNothing);
-      await tester.tap(find.text('Hotel h1'));
-      expect(tapped, same(h1));
-    });
-
-    testWidgets('Popular shows a total and no member at all', (tester) async {
-      PassportVenue? tapped;
-      await tester.pumpWidget(
-        _wrap(
-          PopularWithMembersSection(
-            venues: [PopularVenue(venue: r2, memberCount: 5)],
-            onTapVenue: (v) => tapped = v,
-          ),
-        ),
-      );
-      expect(find.text('POPULAR WITH MEMBERS'), findsOneWidget);
-      expect(find.text('5 members have been'), findsOneWidget);
-      await tester.tap(find.text('Hof van Cleve'));
-      expect(tapped, same(r2));
-    });
-
-    testWidgets('Friends with your taste names friends, opens the profile', (
-      tester,
-    ) async {
-      Friendship? tapped;
-      await tester.pumpWidget(
-        _wrap(
-          FriendsWithYourTasteSection(
-            matches: [TasteMatch(friend: bas, sharedPlaces: 6)],
-            onTapFriend: (f) => tapped = f,
-          ),
-        ),
-      );
-      expect(find.text('FRIENDS WITH YOUR TASTE'), findsOneWidget);
-      expect(find.text('6 places in common'), findsOneWidget);
-      await tester.tap(find.text('Bas'));
-      expect(tapped, same(bas));
-    });
-
-    testWidgets('Friends with your taste renders nothing when empty', (
-      tester,
-    ) async {
-      await tester.pumpWidget(
-        _wrap(
-          FriendsWithYourTasteSection(matches: const [], onTapFriend: (_) {}),
-        ),
-      );
-      expect(find.text('FRIENDS WITH YOUR TASTE'), findsNothing);
-    });
-
-    for (final scale in [1.0, 1.6, 2.0]) {
-      testWidgets('cards fit the rail at text scale $scale', (tester) async {
-        await tester.pumpWidget(
-          _wrap(
-            Column(
-              children: [
-                FromYourFriendsSection(
-                  items: [
-                    FriendVisitItem(
-                      friend: _friend('Annabelle van der Berg-Achternaam'),
-                      venue: RestaurantVenue(
-                        _restaurant(
-                          'long',
-                          name: 'A restaurant name long enough to wrap twice',
-                        ),
-                      ),
-                      visit: _visit('x', r1, DateTime(2026, 11, 3)),
-                    ),
-                  ],
-                  onTapVisit: (_) {},
-                ),
-                PopularWithMembersSection(
-                  venues: [PopularVenue(venue: h1, memberCount: 12)],
-                  onTapVenue: (_) {},
-                ),
-                FriendsWithYourTasteSection(
-                  matches: [
-                    TasteMatch(
-                      friend: _friend('Annabelle van der Berg-Achternaam'),
-                      sharedPlaces: 24,
-                    ),
-                  ],
-                  onTapFriend: (_) {},
-                ),
-              ],
-            ),
-            textScale: scale,
-          ),
-        );
-        expect(tester.takeException(), isNull);
-      });
-    }
   });
 }

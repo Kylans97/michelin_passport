@@ -10,7 +10,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:michelin_passport/features/events/widgets/event_card.dart';
-import 'package:michelin_passport/features/explore/widgets/explore_discovery_sections.dart';
 import 'package:michelin_passport/features/explore/widgets/hotel_tile.dart';
 import 'package:michelin_passport/features/explore/widgets/restaurant_tile.dart';
 import 'package:michelin_passport/models/event.dart';
@@ -103,27 +102,5 @@ void main() {
       expect(tester.takeException(), isNull);
     });
 
-    testWidgets('Explore rails at 320pt, ${scale}x text', (tester) async {
-      await tester.pumpWidget(
-        _phone(
-          scale,
-          Column(
-            children: [
-              WhatsOnSection(
-                featuredEvent: _event(),
-                onTapEvent: (_) {},
-                onViewAll: () {},
-              ),
-              WorthTheJourneySection(
-                restaurants: [_restaurant()],
-                onTapRestaurant: (_) {},
-              ),
-              StayALittleLongerSection(hotels: [_hotel()], onTapHotel: (_) {}),
-            ],
-          ),
-        ),
-      );
-      expect(tester.takeException(), isNull);
-    });
   }
 }

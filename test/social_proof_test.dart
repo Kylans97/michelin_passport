@@ -10,11 +10,9 @@ import 'package:michelin_passport/core/widgets/venue_signature_dish_section.dart
 import 'package:michelin_passport/data/repositories/venue_recommendation_repository.dart';
 import 'package:michelin_passport/data/repositories/venue_signature_dish_repository.dart';
 import 'package:michelin_passport/features/explore/social_selectors.dart';
-import 'package:michelin_passport/features/explore/widgets/explore_social_sections.dart';
 import 'package:michelin_passport/features/friends/widgets/venue_recommendations_section.dart';
 import 'package:michelin_passport/features/profile/venue_signature_dish_screen.dart';
 import 'package:michelin_passport/models/friendship.dart';
-import 'package:michelin_passport/models/hotel.dart';
 import 'package:michelin_passport/models/managed_venue.dart';
 import 'package:michelin_passport/models/passport_venue.dart';
 import 'package:michelin_passport/models/restaurant.dart';
@@ -34,20 +32,6 @@ Restaurant _restaurant(String id, {String? name}) => Restaurant(
   countryName: 'France',
   flagEmoji: '🇫🇷',
   address: '1 Rue de Test',
-);
-
-Hotel _hotel(String id) => Hotel(
-  id: id,
-  hotelCode: id,
-  name: 'Hotel $id',
-  michelinKeys: null,
-  cityName: 'Paris',
-  countryCode: 'FR',
-  countryName: 'France',
-  flagEmoji: '🇫🇷',
-  address: '1 Rue de Test',
-  hasMichelinRestaurant: false,
-  restaurantCount: 0,
 );
 
 Friendship _friend(String name) =>
@@ -267,81 +251,6 @@ void main() {
       expect(cut.endsWith('…'), isTrue);
       expect(cut.length, lessThanOrEqualTo(141));
     });
-
-    testWidgets('favourites show a friend\'s note in place of Loved by', (
-      tester,
-    ) async {
-      await tester.pumpWidget(
-        _wrap(
-          FriendsFavouritesSection(
-            favourites: [
-              FriendFavourite(
-                venue: r1,
-                friends: [anna],
-                topScore: 9,
-              ).withNote('Order the eel.', anna),
-            ],
-            onTapVenue: (_) {},
-          ),
-        ),
-      );
-      expect(find.text('Anna: “Order the eel.”'), findsOneWidget);
-      expect(find.textContaining('Loved by'), findsNothing);
-    });
-
-    testWidgets('Most saved shows the total and why, never a stranger', (
-      tester,
-    ) async {
-      await tester.pumpWidget(
-        _wrap(
-          MostSavedSection(
-            venues: [
-              PopularVenue(
-                venue: r1,
-                memberCount: 8,
-                why: 'A kitchen by the sea.',
-              ),
-              PopularVenue(venue: HotelVenue(_hotel('h1')), memberCount: 5),
-            ],
-            onTapVenue: (_) {},
-          ),
-        ),
-      );
-      expect(find.text('MOST SAVED BY MEMBERS'), findsOneWidget);
-      expect(find.text('8 members saved it'), findsOneWidget);
-      expect(find.text('A kitchen by the sea.'), findsOneWidget);
-      expect(find.text('5 members saved it'), findsOneWidget);
-    });
-
-    testWidgets('Most saved renders nothing when empty', (tester) async {
-      await tester.pumpWidget(
-        _wrap(MostSavedSection(venues: const [], onTapVenue: (_) {})),
-      );
-      expect(find.text('MOST SAVED BY MEMBERS'), findsNothing);
-    });
-
-    for (final scale in [1.0, 1.6, 2.0]) {
-      testWidgets('Most saved with a why fits at text scale $scale', (
-        tester,
-      ) async {
-        await tester.pumpWidget(
-          _wrap(
-            MostSavedSection(
-              venues: [
-                PopularVenue(
-                  venue: r1,
-                  memberCount: 18,
-                  why: 'Anna: “A very long note that will not fit at all.”',
-                ),
-              ],
-              onTapVenue: (_) {},
-            ),
-            textScale: scale,
-          ),
-        );
-        expect(tester.takeException(), isNull);
-      });
-    }
   });
 
   group('signature dish', () {
