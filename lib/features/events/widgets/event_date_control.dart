@@ -117,15 +117,16 @@ class EventDateControl extends StatelessWidget {
           child: Container(
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
             decoration: BoxDecoration(
+              // On the page's green since 2026-12-02: a quiet outlined
+              // pill, terracotta when it narrows the list.
               color: active
-                  ? AppColors.brandGreen.withValues(alpha: 0.08)
-                  : AppColors.surface,
+                  ? AppColors.terracottaOnDark.withValues(alpha: 0.16)
+                  : Colors.transparent,
               borderRadius: BorderRadius.circular(20),
               border: Border.all(
                 color: active
-                    ? AppColors.brandGreen.withValues(alpha: 0.4)
-                    : AppColors.cardBorder,
-                width: active ? 1.0 : 0.5,
+                    ? AppColors.terracottaOnDark
+                    : AppColors.subtleBorderDark,
               ),
             ),
             child: Row(
@@ -134,9 +135,7 @@ class EventDateControl extends StatelessWidget {
                 Icon(
                   Icons.calendar_today_rounded,
                   size: 14,
-                  color: active
-                      ? AppColors.brandGreen
-                      : AppColors.textSecondary,
+                  color: active ? AppColors.ivory : AppColors.secondaryOnDark,
                 ),
                 const SizedBox(width: 6),
                 Flexible(
@@ -146,8 +145,8 @@ class EventDateControl extends StatelessWidget {
                     overflow: TextOverflow.ellipsis,
                     style: CsFonts.sans(
                       color: active
-                          ? AppColors.brandGreen
-                          : AppColors.textSecondary,
+                          ? AppColors.ivory
+                          : AppColors.secondaryOnDark,
                       fontSize: 13.5,
                       fontWeight: active ? FontWeight.w600 : FontWeight.w500,
                     ),

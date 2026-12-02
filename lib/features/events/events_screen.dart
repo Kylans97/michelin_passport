@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import '../explore/widgets/explore_discovery_cards.dart'
+    show ExploreFeaturedEventCard;
 import 'package:flutter/services.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/analytics/analytics_event.dart';
@@ -39,7 +41,6 @@ import 'location_settings_opener.dart';
 import 'models/event_date_filter.dart';
 import 'widgets/attendance_details_sheet.dart';
 import 'widgets/attendance_prompt_card.dart';
-import 'widgets/event_card.dart';
 import 'widgets/event_date_control.dart';
 import 'widgets/event_filter_sheet.dart';
 import 'widgets/event_location_control.dart';
@@ -590,9 +591,17 @@ class _EventsScreenState extends State<EventsScreen> {
                   // advanced dimensions, which stay invisible until opened.
                   bottom: PreferredSize(
                     preferredSize: const Size.fromHeight(138),
+                    // The page's own green under the title since 2026-12-02
+                    // (it was an ivory band), with a hairline below; the
+                    // search field stays light, as on Explore.
                     child: Container(
-                      color: AppColors.background,
-                      padding: const EdgeInsets.fromLTRB(20, 16, 20, 18),
+                      decoration: const BoxDecoration(
+                        color: AppColors.brandGreen,
+                        border: Border(
+                          bottom: BorderSide(color: AppColors.hairlineOnGreen),
+                        ),
+                      ),
+                      padding: const EdgeInsets.fromLTRB(20, 8, 20, 18),
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
@@ -606,9 +615,19 @@ class _EventsScreenState extends State<EventsScreen> {
                               color: AppColors.textPrimary,
                               fontSize: 14.5,
                             ),
-                            decoration: const InputDecoration(
+                            decoration: InputDecoration(
                               hintText: 'Search events, cities…',
-                              prefixIcon: Icon(Icons.search_rounded),
+                              prefixIcon: const Icon(Icons.search_rounded),
+                              filled: true,
+                              fillColor: AppColors.ivory,
+                              border: OutlineInputBorder(
+                                borderRadius: BorderRadius.circular(12),
+                                borderSide: BorderSide.none,
+                              ),
+                              enabledBorder: OutlineInputBorder(
+                                borderRadius: BorderRadius.circular(12),
+                                borderSide: BorderSide.none,
+                              ),
                             ),
                           ),
                           const SizedBox(height: 12),
@@ -732,9 +751,15 @@ class _EventsScreenState extends State<EventsScreen> {
                           20,
                           i == items.length - 1 ? 100 : 12,
                         ),
-                        child: EventCard(
+                        // The same image card as What's on in Explore
+                        // (2026-12-02), lower, so more than one event
+                        // shows at a time. Order is untouched: the Step 8A
+                        // ranking decides it, never the card.
+                        child: ExploreFeaturedEventCard(
                           event: items[i].event,
                           reason: items[i].primaryReason,
+                          aspectRatio: 16 / 10,
+                          trackAsExplore: false,
                           onTap: () => _openEvent(items[i]),
                         ),
                       );
@@ -773,15 +798,16 @@ class _EventsFiltersButton extends StatelessWidget {
           child: Container(
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
             decoration: BoxDecoration(
+              // On the page's green since 2026-12-02: a quiet outlined
+              // pill, terracotta when it narrows the list.
               color: active
-                  ? AppColors.brandGreen.withValues(alpha: 0.08)
-                  : AppColors.surface,
+                  ? AppColors.terracottaOnDark.withValues(alpha: 0.16)
+                  : Colors.transparent,
               borderRadius: BorderRadius.circular(20),
               border: Border.all(
                 color: active
-                    ? AppColors.brandGreen.withValues(alpha: 0.4)
-                    : AppColors.cardBorder,
-                width: active ? 1.0 : 0.5,
+                    ? AppColors.terracottaOnDark
+                    : AppColors.subtleBorderDark,
               ),
             ),
             child: Row(
@@ -790,17 +816,13 @@ class _EventsFiltersButton extends StatelessWidget {
                 Icon(
                   Icons.tune_rounded,
                   size: 15,
-                  color: active
-                      ? AppColors.brandGreen
-                      : AppColors.textSecondary,
+                  color: active ? AppColors.ivory : AppColors.secondaryOnDark,
                 ),
                 const SizedBox(width: 6),
                 Text(
                   active ? 'Filters · $activeCount' : 'Filters',
                   style: CsFonts.sans(
-                    color: active
-                        ? AppColors.brandGreen
-                        : AppColors.textSecondary,
+                    color: active ? AppColors.ivory : AppColors.secondaryOnDark,
                     fontSize: 13.5,
                     fontWeight: active ? FontWeight.w600 : FontWeight.w500,
                   ),
@@ -834,18 +856,12 @@ class _NoEventsState extends StatelessWidget {
         const SizedBox(height: 16),
         Text(
           'No events found',
-          style: CsFonts.serif(
-            color: AppColors.textSecondary,
-            fontSize: 18,
-          ),
+          style: CsFonts.serif(color: AppColors.textSecondary, fontSize: 18),
         ),
         const SizedBox(height: 8),
         Text(
           'Try a different date range or country.',
-          style: CsFonts.sans(
-            color: AppColors.textSecondary,
-            fontSize: 13.5,
-          ),
+          style: CsFonts.sans(color: AppColors.textSecondary, fontSize: 13.5),
         ),
       ],
     ),
@@ -881,19 +897,13 @@ class _NoFilterResultsState extends StatelessWidget {
         const SizedBox(height: 16),
         Text(
           'Nothing matches right now',
-          style: CsFonts.serif(
-            color: AppColors.textSecondary,
-            fontSize: 18,
-          ),
+          style: CsFonts.serif(color: AppColors.textSecondary, fontSize: 18),
           textAlign: TextAlign.center,
         ),
         const SizedBox(height: 8),
         Text(
           'Try adjusting your search, location, date or filters.',
-          style: CsFonts.sans(
-            color: AppColors.textSecondary,
-            fontSize: 13.5,
-          ),
+          style: CsFonts.sans(color: AppColors.textSecondary, fontSize: 13.5),
           textAlign: TextAlign.center,
         ),
         const SizedBox(height: 16),
@@ -909,10 +919,7 @@ class _NoFilterResultsState extends StatelessWidget {
               showReportMissingListingSheet(context, initialQuery: searchTerm),
           child: Text(
             'Report a missing event',
-            style: CsFonts.sans(
-              color: AppColors.textSecondary,
-              fontSize: 13.5,
-            ),
+            style: CsFonts.sans(color: AppColors.textSecondary, fontSize: 13.5),
           ),
         ),
       ],
@@ -951,10 +958,7 @@ class _DiscoveryFailureState extends StatelessWidget {
         const SizedBox(height: 16),
         Text(
           message,
-          style: CsFonts.serif(
-            color: AppColors.textSecondary,
-            fontSize: 16,
-          ),
+          style: CsFonts.serif(color: AppColors.textSecondary, fontSize: 16),
           textAlign: TextAlign.center,
         ),
         const SizedBox(height: 16),

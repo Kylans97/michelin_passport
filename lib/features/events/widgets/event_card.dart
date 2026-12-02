@@ -150,7 +150,7 @@ class _EventImage extends StatelessWidget {
 /// emoji (§12). Existing Material icons only, chosen to read as a plain
 /// glyph rather than a decoration competing with the title/date/location
 /// above it.
-IconData _iconForReasonType(EventRelevanceReasonType type) => switch (type) {
+IconData eventReasonIcon(EventRelevanceReasonType type) => switch (type) {
   EventRelevanceReasonType.trip => Icons.card_travel,
   EventRelevanceReasonType.friendGoing => Icons.people_alt_outlined,
   EventRelevanceReasonType.followedHost => Icons.bookmark_outline,
@@ -165,11 +165,7 @@ class _RelevanceReasonRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Row(
     children: [
-      Icon(
-        _iconForReasonType(reason.type),
-        size: 13,
-        color: AppColors.brandGreen,
-      ),
+      Icon(eventReasonIcon(reason.type), size: 13, color: AppColors.brandGreen),
       const SizedBox(width: 5),
       Expanded(
         child: Text(

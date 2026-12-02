@@ -15,7 +15,9 @@ import '../../../models/photo_framing.dart';
 import '../../../core/widgets/app_network_image.dart';
 import '../../../core/analytics/analytics_properties.dart';
 import '../../../core/analytics/impressions.dart';
+import '../../events/widgets/event_card.dart' show eventReasonIcon;
 import '../../events/widgets/event_status_badges.dart';
+import '../../../models/event_relevance_reason.dart';
 
 String _locationOf({required String flagEmoji, required String cityName}) =>
     [if (flagEmoji.isNotEmpty) flagEmoji, cityName].join('  ');
@@ -35,19 +37,35 @@ class ExploreFeaturedEventCard extends StatelessWidget {
   final Event event;
   final VoidCallback onTap;
 
+  /// Why this event is high in the Events list ("2 friends going"), one
+  /// quiet line under the date. Null on Explore.
+  final EventRelevanceReason? reason;
+
+  /// 4:3 on Explore; lower on the Events list, so more show at a time.
+  final double aspectRatio;
+
+  /// Explore records the impression itself; the Events list records its
+  /// own, for its own surface.
+  final bool trackAsExplore;
+
   const ExploreFeaturedEventCard({
     super.key,
     required this.event,
     required this.onTap,
+    this.reason,
+    this.aspectRatio = 4 / 3,
+    this.trackAsExplore = true,
   });
 
   @override
   Widget build(BuildContext context) {
-    trackImpression(
-      AnalyticsEntityType.event,
-      event.id,
-      ImpressionSurface.explore,
-    );
+    if (trackAsExplore) {
+      trackImpression(
+        AnalyticsEntityType.event,
+        event.id,
+        ImpressionSurface.explore,
+      );
+    }
     final location = [
       if (event.city != null && event.city!.isNotEmpty) event.city!,
       event.countryCode,
@@ -79,7 +97,7 @@ class ExploreFeaturedEventCard extends StatelessWidget {
         child: ClipRRect(
           borderRadius: BorderRadius.circular(CsRadius.medium),
           child: AspectRatio(
-            aspectRatio: 4 / 3,
+            aspectRatio: aspectRatio,
             child: Stack(
               fit: StackFit.expand,
               children: [
@@ -144,6 +162,29 @@ class ExploreFeaturedEventCard extends StatelessWidget {
                         overflow: TextOverflow.ellipsis,
                         style: meta,
                       ),
+                      if (reason case final why?) ...[
+                        const SizedBox(height: CsSpacing.xs),
+                        Row(
+                          children: [
+                            Icon(
+                              eventReasonIcon(why.type),
+                              size: 13,
+                              color: AppColors.terracottaOnDark,
+                            ),
+                            const SizedBox(width: 6),
+                            Expanded(
+                              child: Text(
+                                why.label,
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: meta.copyWith(
+                                  color: AppColors.textOnDark,
+                                ),
+                              ),
+                            ),
+                          ],
+                        ),
+                      ],
                     ],
                   ),
                 ),

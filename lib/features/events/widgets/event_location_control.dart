@@ -83,15 +83,16 @@ class EventLocationControl extends StatelessWidget {
           child: Container(
             padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
             decoration: BoxDecoration(
+              // On the page's green since 2026-12-02: a quiet outlined
+              // pill, terracotta when it narrows the list.
               color: active
-                  ? AppColors.brandGreen.withValues(alpha: 0.08)
-                  : AppColors.surface,
+                  ? AppColors.terracottaOnDark.withValues(alpha: 0.16)
+                  : Colors.transparent,
               borderRadius: BorderRadius.circular(20),
               border: Border.all(
                 color: active
-                    ? AppColors.brandGreen.withValues(alpha: 0.4)
-                    : AppColors.cardBorder,
-                width: active ? 1.0 : 0.5,
+                    ? AppColors.terracottaOnDark
+                    : AppColors.subtleBorderDark,
               ),
             ),
             child: Row(
@@ -100,9 +101,7 @@ class EventLocationControl extends StatelessWidget {
                 Icon(
                   icon,
                   size: 15,
-                  color: active
-                      ? AppColors.brandGreen
-                      : AppColors.textSecondary,
+                  color: active ? AppColors.ivory : AppColors.secondaryOnDark,
                 ),
                 const SizedBox(width: 6),
                 Flexible(
@@ -111,9 +110,7 @@ class EventLocationControl extends StatelessWidget {
                     maxLines: 1,
                     overflow: TextOverflow.ellipsis,
                     style: CsFonts.sans(
-                      color: active
-                          ? AppColors.brandGreen
-                          : AppColors.textPrimary,
+                      color: active ? AppColors.ivory : AppColors.textOnDark,
                       fontSize: 13.5,
                       fontWeight: active ? FontWeight.w600 : FontWeight.w500,
                     ),
@@ -122,9 +119,7 @@ class EventLocationControl extends StatelessWidget {
                 const SizedBox(width: 2),
                 Icon(
                   Icons.arrow_drop_down_rounded,
-                  color: active
-                      ? AppColors.brandGreen
-                      : AppColors.textSecondary,
+                  color: active ? AppColors.ivory : AppColors.secondaryOnDark,
                   size: 20,
                 ),
               ],

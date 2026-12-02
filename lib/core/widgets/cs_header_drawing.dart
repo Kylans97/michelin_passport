@@ -453,6 +453,26 @@ class HeaderDrawingPainter extends CustomPainter {
     }
     final dx = (area.width - _designWidth * scale) / 2;
     final dy = top > 0 ? top : (area.height - _designHeight * scale) / 2;
+    if (warm) {
+      // A soft warm pool, low in the room, as if lit from the table. On the
+      // whole card, before the scene's own layer, so its faded sides never
+      // show as a lighter box (2026-12-02).
+      canvas.drawRect(
+        rect,
+        Paint()
+          ..shader = ui.Gradient.radial(
+            Offset(
+              dx + _designWidth / 2 * scale,
+              dy + _designHeight * 0.58 * scale,
+            ),
+            math.max(size.width, size.height) * 0.62,
+            [
+              _warmLight.withValues(alpha: 0.16),
+              _warmLight.withValues(alpha: 0),
+            ],
+          ),
+      );
+    }
     if (fadeSides) {
       // Narrower than the hero now: paint the scene in its own layer and
       // fade its left and right edges into the background, so its planes
@@ -471,23 +491,6 @@ class HeaderDrawingPainter extends CustomPainter {
 
     final scene = _scenes[variant.scene]!;
     final light = scene.light;
-    if (warm) {
-      // A soft warm pool, low in the room, as if lit from the table.
-      final centre = const Offset(_designWidth / 2, _designHeight * 0.58);
-      canvas.drawRect(
-        const Rect.fromLTWH(
-          -200,
-          -200,
-          _designWidth + 400,
-          _designHeight + 400,
-        ),
-        Paint()
-          ..shader = ui.Gradient.radial(centre, _designWidth * 0.62, [
-            _warmLight.withValues(alpha: 0.16),
-            _warmLight.withValues(alpha: 0),
-          ]),
-      );
-    }
     if (light != null) {
       final placed = switch (variant.light) {
         HeaderDrawingLight.asDrawn => light,
