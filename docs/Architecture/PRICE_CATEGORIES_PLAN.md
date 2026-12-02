@@ -186,7 +186,10 @@ and the plan stops there.
    venue's own menu that prints amounts without a currency sign is read as
    euros. The row keeps a note saying the page showed no sign. Only for
    venues in the Netherlands, where no other currency is possible; anywhere
-   else a missing sign still leaves the row out.
+   else a missing sign still leaves the row out. **Extended to Belgium**
+   the same day (product owner, "Yes, count as euros", asked about Album in
+   Antwerp): Belgium has no other currency either. Every other country still
+   leaves a row without a sign out.
 
 ## The questions as they were put
 

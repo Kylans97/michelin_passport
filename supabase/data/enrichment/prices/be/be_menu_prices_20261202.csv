@@ -5,7 +5,7 @@ rest_4262,Veranda,lunch_menu,Lunch 4 gangen,69,€,4,,,lunch,https://www.restaur
 rest_4262,Veranda,lunch_menu,Lunch 5 gangen,82,€,5,,,lunch,https://www.restaurantveranda.be/,2026-12-02,confirmed,
 rest_4262,Veranda,dinner_menu,Diner 4 gangen,69,€,4,,,dinner,https://www.restaurantveranda.be/,2026-12-02,confirmed,
 rest_4262,Veranda,dinner_menu,Diner 5 gangen,82,€,5,,,dinner,https://www.restaurantveranda.be/,2026-12-02,confirmed,"page adds ""(Zaterdag na 17:30 uitsluitend)"" under the dinner menus; scope not stated"
-rest_4260,Album,dinner_menu,Dinner 5 courses,85,,5,,false,dinner,https://albumantwerpen.be/pdf-35a1a747,2026-12-02,confirmed,"menu PDF shown as page images on the site; no currency sign (needs decision 7 extended to Belgium); water and bread forfait 4 p.p. extra"
+rest_4260,Album,dinner_menu,Dinner 5 courses,85,,5,,false,dinner,https://albumantwerpen.be/pdf-35a1a747,2026-12-02,confirmed,"menu PDF shown as page images on the site; no currency sign; read as euros (decision 7, extended to Belgium 2026-12-02); water and bread forfait 4 p.p. extra"
 rest_4260,Album,lunch_menu,Lunch 2 courses,55,,2,,false,lunch,https://albumantwerpen.be/pdf-35a1a747,2026-12-02,confirmed,no currency sign
 rest_4260,Album,lunch_menu,Lunch 3 courses,65,,3,,false,lunch,https://albumantwerpen.be/pdf-35a1a747,2026-12-02,confirmed,no currency sign
 rest_4260,Album,lunch_menu,Lunch 4 courses,75,,4,,false,lunch,https://albumantwerpen.be/pdf-35a1a747,2026-12-02,confirmed,no currency sign

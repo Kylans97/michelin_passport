@@ -4,9 +4,10 @@
 -- Bar Bordell publish no menu prices and are left out.
 --
 -- Veranda prints euro signs. Album's menu (two page images of a PDF on its
--- site) prints bare amounts; they are read as euros only if the product
--- owner extends PRICE_CATEGORIES_PLAN.md decision 7 (Dutch menus without a
--- currency sign are read as euros) to Belgium. Neither venue says per
+-- site) prints bare amounts, read as euros: the product owner extended
+-- PRICE_CATEGORIES_PLAN.md decision 7 (Dutch menus without a currency sign
+-- are read as euros) to Belgium on 2026-12-02 ("Yes, count as euros").
+-- Neither venue says per
 -- person, so per_person stays NULL, as for the Dutch imports.
 --
 -- Apply explicitly after review:
