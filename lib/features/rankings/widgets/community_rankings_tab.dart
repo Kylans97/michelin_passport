@@ -6,6 +6,7 @@ import '../../../core/theme/cs_typography.dart';
 import '../../../core/widgets/cs_filter_chip.dart';
 import '../../../core/widgets/cs_primary_button.dart';
 import '../../../core/theme/cs_surface_context.dart';
+import '../../../core/widgets/cs_header_drawing.dart';
 import '../../../core/widgets/key_row.dart';
 import '../../../core/widgets/star_row.dart';
 import '../../../core/widgets/venue_thumbnail.dart';
@@ -13,6 +14,7 @@ import '../../../data/repositories/country_lookup.dart';
 import '../../../data/repositories/hotel_repository.dart';
 import '../../../data/repositories/rankings_repository.dart';
 import '../../../data/repositories/restaurant_repository.dart';
+import '../../../models/event.dart' show EventType;
 import '../../../models/hotel.dart';
 import '../../../models/ranking_entry.dart';
 import '../../../models/restaurant.dart';
@@ -258,8 +260,9 @@ class _CommunityRankingsTabState extends State<CommunityRankingsTab> {
                 CsSpacing.pageHorizontal,
                 100,
               ),
-              itemCount: entries.length,
+              itemCount: entries.length + 1,
               itemBuilder: (_, i) {
+                if (i == entries.length) return const _HowItWorks();
                 final entry = entries[i];
                 trackImpression(
                   switch (entry.kind) {
@@ -530,10 +533,7 @@ class _RankingsMessage extends StatelessWidget {
         children: [
           Icon(icon, color: AppColors.secondaryOnDark, size: 28),
           const SizedBox(height: 12),
-          Text(
-            message,
-            style: CsFonts.sans(color: AppColors.secondaryOnDark),
-          ),
+          Text(message, style: CsFonts.sans(color: AppColors.secondaryOnDark)),
           if (onRetry != null)
             TextButton(
               onPressed: onRetry,
@@ -617,29 +617,27 @@ class _RankRow extends StatelessWidget {
                 width: 28,
                 child: Text(
                   '$rank',
-                  style: CsTypography.editorialTitle(
-                    size: 22,
-                  ).copyWith(color: AppColors.ivory),
+                  style: CsTypography.placeTitle.copyWith(
+                    color: AppColors.secondaryOnDark,
+                  ),
                 ),
               ),
-              const SizedBox(width: CsSpacing.sm),
-              // A framed tile, so a venue without a photo still reads as
-              // a quiet square here rather than a loose monogram on the
-              // same green as the page.
-              Container(
-                width: 48,
-                height: 48,
-                clipBehavior: Clip.antiAlias,
-                decoration: BoxDecoration(
-                  color: AppColors.greenSurface,
-                  borderRadius: BorderRadius.circular(CsRadius.small),
-                  border: Border.all(color: AppColors.hairlineOnGreen),
-                ),
-                child: VenueThumbnail(
-                  imageUrl: entry.imageUrl,
-                  framing: entry.imageFraming,
-                  size: 48,
-                ),
+              // The place's photo, else its line drawing (2026-12-02): a
+              // framed "M" read as a placeholder, not as the place.
+              VenueThumbnail(
+                imageUrl: entry.imageUrl,
+                framing: entry.imageFraming,
+                drawing: switch (entry.kind) {
+                  CommunityRankingKind.restaurants => HeaderDrawing.restaurant(
+                    entry.id,
+                  ),
+                  CommunityRankingKind.hotels => HeaderDrawing.hotel(entry.id),
+                  CommunityRankingKind.events => HeaderDrawing.event(
+                    entry.id,
+                    EventType.other,
+                  ),
+                },
+                size: 52,
               ),
               const SizedBox(width: CsSpacing.md),
               Expanded(
@@ -656,24 +654,30 @@ class _RankRow extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: 2),
+                    // Stars or Keys first, then the place, as on every other
+                    // list in the app.
                     Row(
                       children: [
+                        if (stars > 0) ...[
+                          StarRow(count: stars, size: 11),
+                          const SizedBox(width: CsSpacing.sm),
+                        ],
+                        if (keys > 0) ...[
+                          KeyRow(count: keys, size: 11),
+                          const SizedBox(width: CsSpacing.sm),
+                        ],
                         Flexible(
                           child: Text(
-                            _place,
+                            [
+                              if (entry.countryFlag.isNotEmpty)
+                                entry.countryFlag,
+                              _place,
+                            ].join(' '),
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
                             style: meta,
                           ),
                         ),
-                        if (stars > 0) ...[
-                          const SizedBox(width: CsSpacing.xs),
-                          StarRow(count: stars, size: 11),
-                        ],
-                        if (keys > 0) ...[
-                          const SizedBox(width: CsSpacing.xs),
-                          KeyRow(count: keys, size: 11),
-                        ],
                       ],
                     ),
                     if (w50b != null)
@@ -700,4 +704,25 @@ class _RankRow extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Under the list: how a place gets into the ranking, in one quiet
+/// paragraph. The rule is the views' own (restaurant_rankings,
+/// hotel_rankings, event_rankings): the latest score of each member, and
+/// a place appears once three members have scored it.
+class _HowItWorks extends StatelessWidget {
+  const _HowItWorks();
+
+  @override
+  Widget build(BuildContext context) => Container(
+    decoration: const BoxDecoration(
+      border: Border(top: BorderSide(color: AppColors.hairlineOnGreen)),
+    ),
+    padding: const EdgeInsets.only(top: CsSpacing.lg),
+    child: Text(
+      "Ranked by members' own scores, each member's latest. A place "
+      'appears once three members have scored it.',
+      style: CsTypography.metadata.copyWith(color: AppColors.secondaryOnDark),
+    ),
+  );
 }

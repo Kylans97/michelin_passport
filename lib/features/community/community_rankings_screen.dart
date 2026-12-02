@@ -43,7 +43,7 @@ class CommunityRankingsScreen extends StatelessWidget {
             child: Align(
               alignment: Alignment.centerLeft,
               child: Text(
-                'Community Rankings',
+                'Community ranking',
                 style: CsTypography.screenTitle.copyWith(
                   color: AppColors.ivory,
                 ),

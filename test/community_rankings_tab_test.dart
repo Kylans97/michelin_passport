@@ -7,6 +7,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:michelin_passport/core/constants/app_colors.dart';
 import 'package:michelin_passport/core/widgets/key_row.dart';
+import 'package:michelin_passport/core/widgets/venue_thumbnail.dart';
 import 'package:michelin_passport/features/rankings/widgets/community_rankings_tab.dart';
 import 'package:michelin_passport/models/hotel.dart';
 import 'package:michelin_passport/models/ranking_entry.dart';
@@ -308,5 +309,24 @@ void main() {
       await tester.pumpAndSettle();
       expect(ids, ['r42']);
     });
+  });
+
+  // 2026-12-02: each place shows its photo or line drawing (no framed
+  // monogram), and a quiet note under the list says how a place gets in.
+  testWidgets('rows show the drawing, the list ends with how it works', (
+    tester,
+  ) async {
+    await tester.pumpWidget(_wrap(loadRanking: (_) async => [_restaurant()]));
+    await tester.pumpAndSettle();
+    final thumb = tester.widget<VenueThumbnail>(find.byType(VenueThumbnail));
+    expect(thumb.drawing, isNotNull);
+    expect(
+      find.text(
+        "Ranked by members' own scores, each member's latest. A place "
+        'appears once three members have scored it.',
+      ),
+      findsOneWidget,
+    );
+    expect(tester.takeException(), isNull);
   });
 }
