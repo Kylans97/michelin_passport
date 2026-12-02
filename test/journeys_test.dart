@@ -262,8 +262,9 @@ void main() {
       ),
     );
     expect(find.text('Belmond Andean Explorer'), findsOneWidget);
-    expect(find.text('TRAIN · BELMOND'), findsOneWidget);
-    expect(find.text('MANTELIER SELECTION'), findsNothing);
+    // An image card since 2026-12-02: kind and operator before the place.
+    expect(find.textContaining('Train · Belmond'), findsOneWidget);
+    expect(find.textContaining('Mantelier Selection'), findsNothing);
     for (final text in tester.widgetList<Text>(find.byType(Text))) {
       expect(text.style?.color, isNot(AppColors.gold));
     }

@@ -44,8 +44,8 @@ class JourneyDining extends StatelessWidget {
         if (partners.isNotEmpty) ...[
           if (quote.isNotEmpty) const SizedBox(height: CsSpacing.xl),
           Text(
-            'FROM THE KITCHEN OF',
-            style: CsTypography.eyebrow.copyWith(color: AppColors.taupe),
+            'From the kitchen of',
+            style: CsTypography.metadata.copyWith(color: AppColors.taupe),
           ),
           const SizedBox(height: CsSpacing.sm),
           for (final partner in partners)

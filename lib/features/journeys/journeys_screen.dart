@@ -122,12 +122,9 @@ class _JourneysScreenState extends State<JourneysScreen> {
               ],
             ),
           ),
-          Expanded(
-            child: ColoredBox(
-              color: AppColors.ivory,
-              child: SafeArea(top: false, child: _body()),
-            ),
-          ),
+          // On the green all the way down since 2026-12-02 (an ivory panel
+          // under the header before).
+          Expanded(child: SafeArea(top: false, child: _body())),
         ],
       ),
     ),
@@ -144,7 +141,7 @@ class _JourneysScreenState extends State<JourneysScreen> {
     if (_loading) {
       return const Center(
         child: CircularProgressIndicator(
-          color: AppColors.forestGreen,
+          color: AppColors.textOnDark,
           strokeWidth: 1.5,
         ),
       );
@@ -155,7 +152,7 @@ class _JourneysScreenState extends State<JourneysScreen> {
           onPressed: _load,
           child: Text(
             'Could not load. Tap to try again.',
-            style: CsTypography.body.copyWith(color: AppColors.forestGreen),
+            style: CsTypography.body.copyWith(color: AppColors.textOnDark),
           ),
         ),
       );
@@ -165,19 +162,19 @@ class _JourneysScreenState extends State<JourneysScreen> {
       return Center(
         child: Text(
           'Nothing here yet.',
-          style: CsTypography.body.copyWith(color: AppColors.taupe),
+          style: CsTypography.body.copyWith(color: AppColors.secondaryOnDark),
         ),
       );
     }
     return ListView.separated(
       padding: const EdgeInsets.fromLTRB(
         CsSpacing.pageHorizontal,
-        CsSpacing.lg,
+        CsSpacing.sm,
         CsSpacing.pageHorizontal,
         CsSpacing.section,
       ),
       itemCount: journeys.length,
-      separatorBuilder: (_, _) => const SizedBox(height: CsSpacing.base),
+      separatorBuilder: (_, _) => const SizedBox(height: CsSpacing.lg),
       itemBuilder: (_, i) =>
           JourneyCard(journey: journeys[i], onTap: () => _open(journeys[i])),
     );

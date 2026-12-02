@@ -9,6 +9,7 @@ import '../../core/constants/app_colors.dart';
 import '../../core/theme/cs_spacing.dart';
 import '../../core/theme/cs_surface_context.dart';
 import '../../core/theme/cs_typography.dart';
+import '../../core/widgets/detail_section_heading.dart';
 import '../../core/widgets/cs_primary_button.dart';
 import '../../core/widgets/subtle_text_action.dart';
 import '../../core/widgets/venue_visit_row.dart' show formatVenueVisitDate;
@@ -403,8 +404,8 @@ class _JourneyDetailScreenState extends State<JourneyDetailScreen> {
               if (countryCodes.isNotEmpty || drawnRoutes.isNotEmpty) ...[
                 _sectionTitle(
                   journey.kind == JourneyKind.ship
-                      ? 'WHERE IT SAILS'
-                      : 'WHERE IT RUNS',
+                      ? 'Where it sails'
+                      : 'Where it runs',
                 ),
                 JourneyRouteGlobe(
                   key: _globeKey,
@@ -424,7 +425,7 @@ class _JourneyDetailScreenState extends State<JourneyDetailScreen> {
               // A single drawn route is already named and laid out above.
               if (_routes.length > 1 ||
                   (_routes.isNotEmpty && drawnRoutes.isEmpty)) ...[
-                _sectionTitle('ROUTES'),
+                _sectionTitle('Routes'),
                 for (final route in _routes)
                   _RouteRow(
                     route: route,
@@ -443,7 +444,7 @@ class _JourneyDetailScreenState extends State<JourneyDetailScreen> {
                   ),
               ],
               if (onBoard.isNotEmpty || manifest != null) ...[
-                _sectionTitle('ON BOARD'),
+                _sectionTitle('On board'),
                 if (manifest != null) ...[
                   JourneyCabinManifest(layout: manifest, title: journey.name),
                   const SizedBox(height: CsSpacing.base),
@@ -451,14 +452,14 @@ class _JourneyDetailScreenState extends State<JourneyDetailScreen> {
                 for (final line in onBoard) _bodyLine(line),
               ],
               if (dining.isNotEmpty || _partners.isNotEmpty) ...[
-                _sectionTitle('THE TABLE ABOARD'),
+                _sectionTitle('The table aboard'),
                 JourneyDining(
                   diningText: dining,
                   partners: _partners,
                   onOpenRestaurant: _openRestaurant,
                 ),
               ],
-              _sectionTitle('YOUR PASSPORT'),
+              _sectionTitle('Your passport'),
               const SizedBox(height: CsSpacing.sm),
               JourneyPassportStamps(
                 journey: journey,
@@ -491,7 +492,7 @@ class _JourneyDetailScreenState extends State<JourneyDetailScreen> {
                 onTap: _confirmTravel,
               ),
               if (url.isNotEmpty) ...[
-                _sectionTitle('OPERATOR'),
+                _sectionTitle('Operator'),
                 SubtleTextAction(
                   label: '${journey.operatorName} website',
                   onTap: () => _openUrl(url),
@@ -526,10 +527,9 @@ class _JourneyDetailScreenState extends State<JourneyDetailScreen> {
       top: CsSpacing.section,
       bottom: CsSpacing.md,
     ),
-    child: Text(
-      text,
-      style: CsTypography.eyebrow.copyWith(color: AppColors.taupe),
-    ),
+    // Sentence case in the serif since 2026-12-02, as on the venue, event
+    // and chef pages (uppercase labels before).
+    child: DetailSectionHeading(text),
   );
 
   Widget _bodyLine(String text) => Padding(
