@@ -1208,10 +1208,7 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                   const DetailSectionHeading('Location & contact'),
                   const SizedBox(height: CsSpacing.md),
                   VenueLocationMap(point: _point, onTap: _openMaps),
-                  VenueAddressLines(
-                    address: restaurant.address,
-                    phone: restaurant.phone,
-                  ),
+                  VenueAddressLines(address: restaurant.address),
                   VenueUtilityActions(
                     onOpenMaps: _openMaps,
                     onOpenInstagram: _instagramHandle == null

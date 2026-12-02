@@ -9,7 +9,7 @@ The format follows Keep a Changelog.
 ## Unreleased
 
 ### Changed
-- Restaurant and hotel pages are calmer and read in the order a member uses them. Under the introduction sits one row of personal actions (Been here, Plan, Add to list, Share). The editor's note follows, then About folded at six lines with Read more, then team, signature dish and your visits. Address, phone, Directions, Website, Call, opening hours moved to a "Location & contact" section at the foot, led by a small map of the venue (MapTiler, tap for directions; hidden without coordinates or a map key). The MICHELIN, World's 50 Best and Gault&Millau links now sit on one line with Award history under the location. New shared widgets: `FoldedText`, `VenueIconActions`, `VenueLocationMap`.
+- Restaurant and hotel pages are calmer and read in the order a member uses them. Under the introduction sits one row of personal actions (Been here, Plan, Add to list, Share). The editor's note follows, then About folded at six lines with Read more, then team, signature dish and your visits. The address (without a separate phone line, since Call already dials it), Directions, Website, Call, opening hours moved to a "Location & contact" section at the foot, led by a small map of the venue (MapTiler, tap for directions; hidden without coordinates or a map key). The MICHELIN, World's 50 Best and Gault&Millau links now sit on one line with Award history under the location. New shared widgets: `FoldedText`, `VenueIconActions`, `VenueLocationMap`.
 
 ## v1.14.0 (58) — 2026-12-02
 

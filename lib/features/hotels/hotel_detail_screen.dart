@@ -968,7 +968,7 @@ class _HotelDetailScreenState extends State<HotelDetailScreen> {
                   const DetailSectionHeading('Location & contact'),
                   const SizedBox(height: CsSpacing.md),
                   VenueLocationMap(point: _point, onTap: _openMaps),
-                  VenueAddressLines(address: hotel.address, phone: hotel.phone),
+                  VenueAddressLines(address: hotel.address),
                   VenueUtilityActions(
                     onOpenMaps: _openMaps,
                     onOpenInstagram: _instagramHandle == null
