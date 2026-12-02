@@ -32,9 +32,9 @@ void main() {
           ),
         ),
       );
+      // One quiet line under the guide's name since 2026-12-02.
       expect(find.text('MICHELIN GUIDE'), findsOneWidget);
-      expect(find.text('Restaurants'), findsOneWidget);
-      expect(find.text('A subtitle.'), findsOneWidget);
+      expect(find.text('Restaurants · A subtitle.'), findsOneWidget);
       expect(tester.takeException(), isNull);
     });
 
@@ -71,12 +71,9 @@ void main() {
       final family = tester.widget<Text>(find.text('MICHELIN GUIDE'));
       expect(family.style?.color, AppColors.ivory);
 
-      final contentType = tester.widget<Text>(find.text('Restaurants'));
-      expect(contentType.style?.color, AppColors.secondaryOnDark);
-      expect(family.style!.fontSize, greaterThan(contentType.style!.fontSize!));
-
-      final subtitle = tester.widget<Text>(find.text('A subtitle.'));
-      expect(subtitle.style?.color, AppColors.secondaryOnDark);
+      final line = tester.widget<Text>(find.text('Restaurants · A subtitle.'));
+      expect(line.style?.color, AppColors.secondaryOnDark);
+      expect(family.style!.fontSize, greaterThan(line.style!.fontSize!));
 
       final backIcon = tester.widget<Icon>(
         find.byIcon(Icons.arrow_back_ios_new_rounded),
@@ -154,12 +151,12 @@ void main() {
       );
       await tester.tap(find.text('open'));
       await tester.pumpAndSettle();
-      expect(find.text('Restaurants'), findsOneWidget);
+      expect(find.textContaining('Restaurants'), findsOneWidget);
 
       await tester.tap(find.byIcon(Icons.arrow_back_ios_new_rounded));
       await tester.pumpAndSettle();
       expect(find.text('open'), findsOneWidget);
-      expect(find.text('Restaurants'), findsNothing);
+      expect(find.textContaining('Restaurants'), findsNothing);
     });
 
     testWidgets('renders an optional content slot below the header', (
@@ -215,7 +212,7 @@ void main() {
       // The header (fixed, non-scrolling) and the first list item are both
       // on screen at once — proof the content isn't nested inside the
       // header's own scroll view.
-      expect(find.text('Restaurants'), findsOneWidget);
+      expect(find.textContaining('Restaurants'), findsOneWidget);
       expect(find.text('Place #0'), findsOneWidget);
 
       // Scrolling the content must not move the header — only the content
@@ -223,7 +220,7 @@ void main() {
       // competing ones.
       await tester.drag(find.text('Place #0'), const Offset(0, -3000));
       await tester.pump();
-      expect(find.text('Restaurants'), findsOneWidget);
+      expect(find.textContaining('Restaurants'), findsOneWidget);
       expect(tester.takeException(), isNull);
     });
 

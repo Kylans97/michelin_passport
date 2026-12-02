@@ -175,7 +175,7 @@ class _GuidesBodyState extends State<_GuidesBody> {
             'Restaurants in Spain awarded Repsol Soles.',
             const SharedGuideRestaurantScreen(
               guideCode: 'guia_repsol',
-              source: 'GUÍA REPSOL',
+              source: 'Guía Repsol',
               title: 'Restaurants',
               subtitle: 'Restaurants in Spain awarded Repsol Soles.',
             ),
@@ -192,7 +192,7 @@ class _GuidesBodyState extends State<_GuidesBody> {
               region.descriptor,
               SharedGuideRestaurantScreen(
                 guideCode: region.guideCode,
-                source: "THE WORLD'S 50 BEST",
+                source: "The World's 50 Best",
                 title: region.label,
                 subtitle: region.descriptor,
               ),

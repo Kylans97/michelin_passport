@@ -169,7 +169,7 @@ class _FiftyBestHotelGuideScreenState extends State<FiftyBestHotelGuideScreen> {
 
   @override
   Widget build(BuildContext context) => GuideCatalogueLayout(
-    source: "THE WORLD'S 50 BEST",
+    source: "The World's 50 Best",
     title: 'Hotels',
     subtitle: "The world's most remarkable stays.",
     content: Padding(

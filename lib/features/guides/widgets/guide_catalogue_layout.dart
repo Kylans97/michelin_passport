@@ -90,32 +90,27 @@ class GuideCatalogueLayout extends StatelessWidget {
     this.content,
   });
 
-  Widget _header() => Column(
-    crossAxisAlignment: CrossAxisAlignment.start,
-    mainAxisSize: MainAxisSize.min,
-    children: [
-      Text(
-        source,
-        style: CsTypography.sectionTitle.copyWith(color: AppColors.ivory),
-      ),
-      const SizedBox(height: 4),
-      Text(
-        title,
-        style: CsTypography.placeTitle.copyWith(
-          color: AppColors.secondaryOnDark,
-        ),
-      ),
-      if (subtitle != null) ...[
-        const SizedBox(height: CsSpacing.sm),
+  // The guide's name as the page title and one quiet line under it,
+  // "Restaurants · Chosen by our own editors." (2026-12-02; before, an
+  // uppercase guide name, then "Restaurants" in the serif, then the line).
+  Widget _header() {
+    final line = [title, ?subtitle].join(' · ');
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      mainAxisSize: MainAxisSize.min,
+      children: [
         Text(
-          subtitle!,
-          style: CsTypography.metadata.copyWith(
-            color: AppColors.secondaryOnDark,
-          ),
+          source,
+          style: CsTypography.screenTitle.copyWith(color: AppColors.ivory),
+        ),
+        const SizedBox(height: CsSpacing.xs),
+        Text(
+          line,
+          style: CsTypography.body.copyWith(color: AppColors.secondaryOnDark),
         ),
       ],
-    ],
-  );
+    );
+  }
 
   @override
   Widget build(BuildContext context) => AnnotatedRegion<SystemUiOverlayStyle>(

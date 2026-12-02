@@ -199,7 +199,7 @@ class _FiftyBestRestaurantGuideScreenState
 
   @override
   Widget build(BuildContext context) => GuideCatalogueLayout(
-    source: "THE WORLD'S 50 BEST",
+    source: "The World's 50 Best",
     title: 'Restaurants',
     subtitle: 'The restaurants shaping global dining.',
     content: Padding(

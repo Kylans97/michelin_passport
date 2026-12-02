@@ -140,7 +140,7 @@ class _GaultMillauRestaurantGuideScreenState
   Widget build(BuildContext context) {
     final shown = _shown;
     return GuideCatalogueLayout(
-      source: 'GAULT&MILLAU',
+      source: 'Gault&Millau',
       title: 'Restaurants',
       subtitle: 'Distinctive restaurants recognised by Gault&Millau.',
       content: Padding(
@@ -243,7 +243,7 @@ class _ResultCountLine extends StatelessWidget {
     children: [
       Text(
         count == 1 ? '1 place' : '$count places',
-        style: CsTypography.eyebrow.copyWith(color: AppColors.taupe),
+        style: CsTypography.metadata.copyWith(color: AppColors.taupe),
       ),
       if (loading) ...[
         const SizedBox(width: CsSpacing.sm),

@@ -150,7 +150,7 @@ class _MichelinRestaurantGuideScreenState
   Widget build(BuildContext context) {
     final shown = _shown;
     return GuideCatalogueLayout(
-      source: 'MICHELIN GUIDE',
+      source: 'MICHELIN Guide',
       title: 'Restaurants',
       subtitle: 'Exceptional restaurants recognised by the Michelin Guide.',
       content: Padding(
@@ -269,7 +269,7 @@ class _ResultCountLine extends StatelessWidget {
     children: [
       Text(
         count == 1 ? '1 place' : '$count places',
-        style: CsTypography.eyebrow.copyWith(color: AppColors.taupe),
+        style: CsTypography.metadata.copyWith(color: AppColors.taupe),
       ),
       if (loading) ...[
         const SizedBox(width: CsSpacing.sm),

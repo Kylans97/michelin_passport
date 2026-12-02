@@ -33,10 +33,7 @@ SelectionEntry _entry(Restaurant r) =>
     (restaurant: r, selectedOn: DateTime(2026, 10, 28));
 
 void main() {
-  group("MantelierLatestSection", () {
-
-
-  });
+  group("MantelierLatestSection", () {});
 
   group('SelectionRestaurantGuideScreen', () {
     final entries = [
@@ -65,8 +62,9 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text('3 places'), findsOneWidget);
       expect(find.text('Tacite'), findsOneWidget);
-      // Unstarred rows carry the Selection label, the starred one its stars.
-      expect(find.text(mantelierSelectionLabel), findsNWidgets(2));
+      // The Selection's name is the page title only (2026-12-02); rows no
+      // longer repeat it. The starred one carries its stars.
+      expect(find.text(mantelierSelectionLabel), findsOneWidget);
       expect(find.byIcon(Icons.star_rounded), findsNWidgets(2));
 
       await tester.enterText(find.byType(TextField), 'paris');

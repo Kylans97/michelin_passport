@@ -149,7 +149,7 @@ class _SelectionRestaurantGuideScreenState
         if (matchesGuideCuisines(e.restaurant, _cuisines)) e,
     ];
     return GuideCatalogueLayout(
-      source: mantelierSelectionLabel.toUpperCase(),
+      source: mantelierSelectionLabel,
       title: 'Restaurants',
       subtitle: 'Chosen by our own editors.',
       content: Padding(
@@ -187,7 +187,7 @@ class _SelectionRestaurantGuideScreenState
               const SizedBox(height: CsSpacing.base),
               Text(
                 results.length == 1 ? '1 place' : '${results.length} places',
-                style: CsTypography.eyebrow.copyWith(color: AppColors.taupe),
+                style: CsTypography.metadata.copyWith(color: AppColors.taupe),
               ),
             ],
             const SizedBox(height: CsSpacing.sm),
@@ -213,9 +213,8 @@ class _SelectionRestaurantGuideScreenState
                         }
                         final entry = results[index];
                         final r = entry.restaurant;
-                        // A star is still a star — gold StarRow, the only
-                        // gold here. Without one, the Selection label in
-                        // forest green: never an empty star row.
+                        // A star is still a star: gold StarRow, the only
+                        // gold here. Never an empty star row.
                         trackImpression(
                           AnalyticsEntityType.restaurant,
                           r.id,
@@ -229,15 +228,20 @@ class _SelectionRestaurantGuideScreenState
                           inlineRecognition: r.hasMichelinStar
                               ? StarRow(count: r.michelinStars!, size: 12)
                               : null,
-                          metadataLine: r.hasMichelinStar
-                              ? null
-                              : Text(
-                                  mantelierSelectionLabel,
-                                  style: CsTypography.metadata.copyWith(
-                                    color: AppColors.forestGreen,
-                                    fontWeight: FontWeight.w600,
-                                  ),
-                                ),
+                          // The cuisine, not "Mantelier Selection" again on
+                          // every row of the Selection's own page
+                          // (2026-12-02).
+                          metadataLine: switch (r.cuisineLabel) {
+                            final c? => Text(
+                              c,
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: CsTypography.metadata.copyWith(
+                                color: AppColors.taupe,
+                              ),
+                            ),
+                            null => null,
+                          },
                           cityName: r.cityName,
                           countryName: r.countryName,
                           flagEmoji: r.flagEmoji,
