@@ -89,3 +89,7 @@ Tacite's Instagram (`tacite.amsterdam`) was supplied by the product owner on
 
 
 `place_ids_20261130b.csv` and `prepared_place_ids_20261130b.sql`: Place IDs for Bottleshop, KID and Cafe Binnenvisser (`rest_4286` to `rest_4288`), all three confirmed 1 to 7 m from the BAG pin. **Applied 2026-11-30** on the product owner's word. QA-604. The pre-checks (3 rows to fill, no ID held by a restaurant or hotel) were read against production on 2026-11-30.
+
+## 2026-12-02: Jus & Pepper, Bar Bet (Utrecht), Bistro LOF (Leersum)
+
+`candidates_20261202_utrecht_leersum.csv` (evidence beside it) and `prepared_insert_20261202_utrecht_leersum.sql`, as `rest_4408` to `rest_4410`. **Applied 2026-12-02**, read back. QA-609. The first additions to bring bio, hours and prices in the same import (product owner, 2026-12-02). Jus & Pepper: hours from its site footer (its contact page says Wednesday, not Tuesday). Bar Bet and LOF: no hours (no closing times). Prices: LOF's surprise menu stored (EUR 57.50 and 75, band €); Jus & Pepper's and Bar Bet's held because their menus print no currency sign. Neither Utrecht venue is in MICHELIN; LOF carries MICHELIN's cuisine Modern French and pin, and `property_name` Parc Broekhuizen. No Place IDs yet.

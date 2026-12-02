@@ -6,6 +6,20 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-12-02 — Selection: Jus & Pepper, Bar Bet (Utrecht), Bistro LOF (Leersum) (QA-609)
+
+| | |
+|---|---|
+| Applied | 2026-12-02, to production, at the product owner's request ("kan je de restaurants Jus & Pepper en Bar Bet kunnen toevoegen aan de Mantelier selection" and "kan je bistro Lof ook toevoegen"). One guarded transaction; read back: rest_4408 to rest_4410 in the Selection with bios |
+| Migration | None. Data SQL only |
+| Data files | `supabase/data/enrichment/editorial_selection/prepared_insert_20261202_utrecht_leersum.sql`, `candidates_20261202_utrecht_leersum.csv` and its evidence |
+
+**With bio, hours and prices**, by the owner's rule of the same day. Jus & Pepper's hours come from its site footer; its contact page disagrees on Tuesday. Bar Bet and LOF give no closing times, so no hours. LOF's prices are stored; Jus & Pepper's and Bar Bet's are held because their menus print no currency sign (QA-609).
+
+**Locations.** BAG pins for the two Utrecht venues (Bar Bet at Wed 1-1, as the BAG has no plain Wed 1). LOF takes MICHELIN's pin: the BAG's Broekhuizerlaan 2 is the estate's main house, where Voltaire's pin sits. LOF carries `property_name` Parc Broekhuizen; Voltaire, on the same estate, carries none.
+
+---
+
 # 2026-12-02 — The missing regional 50 Best restaurants (QA-608)
 
 | | |
