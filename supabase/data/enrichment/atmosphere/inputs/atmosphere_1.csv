@@ -1,0 +1,55 @@
+restaurant_code,name,city,country_code,website_url,group
+rest_4260,Album,Antwerp,BE,https://albumantwerpen.be/,selection
+rest_4245,Fismuler,Madrid,ES,https://www.fismuler.com/madrid/,selection
+rest_4252,Haku,València,ES,https://www.hakuvalencia.es,selection
+rest_4288,Cafe Binnenvisser,Amsterdam,NL,https://binnenvisser.nl/,selection
+rest_4255,Fyr,Amsterdam,NL,https://www.restaurantfyr.nl/,selection
+rest_4208,Mont Blanc,Amsterdam,NL,https://www.restaurantmontblanc.nl/,selection
+rest_4233,Restobar Massalia,Amsterdam,NL,https://www.restobarmassalia.nl/,selection
+rest_4291,Toet,Amsterdam,NL,https://www.toetamsterdam.nl/,selection
+rest_4239,Wolf Atelier,Amsterdam,NL,https://www.wolfatelier.nl/,selection
+rest_4224,Héroine,Rotterdam,NL,https://restaurantheroine.nl/,selection
+rest_4242,Da Noi,Lisbon,PT,https://www.danoilisboa.com/,selection
+rest_0013,Bistro de la Mer,Amsterdam,NL,https://www.bistrodelamer.com/,benelux
+rest_0783,Daalder,Amsterdam,NL,https://daalderamsterdam.nl,benelux
+rest_0085,Restaurant 212,Amsterdam,NL,https://www.212.amsterdam/,benelux
+rest_0118,Wils,Amsterdam,NL,https://www.restaurantwils.nl/,benelux
+rest_0054,Kaatje bij de Sluis,Blokzijl,NL,https://kaatje.nl/,benelux
+rest_0791,De Bloemenbeek,De Lutte,NL,https://bloemenbeek.nl,benelux
+rest_0105,t Raedthuys,Duiven,NL,https://www.raedthuys-duiven.nl/,benelux
+rest_0038,De Lindenhof,Giethoorn,NL,https://restaurantdelindenhof.nl/,benelux
+rest_0072,Noor,Groningen,NL,https://noor.nl/,benelux
+rest_0034,De Kromme Dissel,Heelsum,NL,https://www.krommedissel.nl/,benelux
+rest_1404,Wild Atelier,Hoog Soeren,NL,https://www.echoput.nl/gastronomie/wild-atelier,benelux
+rest_0089,Restaurant de Burgemeester,Linschoten,NL,https://www.deburgemeester.nl/,benelux
+rest_0012,Beluga loves you,Maastricht,NL,https://belugalovesyou.com/,benelux
+rest_0792,De Gieser Wildeman,Noordeloos,NL,https://degieserwildeman.nl,benelux
+rest_0113,Versaen,Ravenstein,NL,https://restaurantversaen.nl/,benelux
+rest_0046,FG - François Geurds,Rotterdam,NL,https://www.fgrestaurant.nl/en/,benelux
+rest_1403,SUIS,Schin op Geul,NL,https://suisralfberendsen.com/,benelux
+rest_0068,Monarh,Tilburg,NL,https://www.monarh.nl/,benelux
+rest_0021,Central Park,Voorburg,NL,https://www.centralparkvoorburg.com/restaurant/,benelux
+rest_0063,Lutum,Wijk bij Duurstede,NL,https://restaurantlutum.nl/,benelux
+rest_0086,Restaurant Affect,Zwolle,NL,https://www.restaurantaffect.com/,benelux
+rest_1368,Le Lys,Luxembourg City,LU,https://villapetrusse.lu/fr/restaurant-le-lys.html,benelux
+rest_0292,Apdikt,Steinfort,LU,https://www.restaurantapdikt.lu/,benelux
+rest_0798,Kommilfoo,Antwerp,BE,http://www.restaurantkommilfoo.be/,benelux
+rest_0837,The Jane,Antwerp,BE,https://www.thejaneantwerp.com,benelux
+rest_0876,Chai Gourmand,Beuzet,BE,https://www.chaigourmand.be/,benelux
+rest_0885,Philippe Meyers,Braine-l'Alleud,BE,https://www.philippe-meyers.be/,benelux
+rest_0156,Bozar Restaurant,Brussels,BE,https://bozarrestaurant.be/,benelux
+rest_0878,Le Beau Rivage by Curtis,Dave,BE,https://www.curtismaquet.be/,benelux
+rest_0812,Hostellerie St-Nicolas,Elverdinge,BE,https://hostellerie-stnicolas.com/,benelux
+rest_0853,La Botte,Genk,BE,https://labotte.be/,benelux
+rest_0855,Ogst,Hasselt,BE,https://www.ogst.be/,benelux
+rest_0887,Aux petits oignons,Jodoigne,BE,https://www.auxpetitsoignons.be/,benelux
+rest_0165,Hof van Cleve,Kruisem,BE,https://www.hofvancleve.com/,benelux
+rest_1832,Héliport Brasserie,Liège,BE,https://www.heliportbrasserie.be/,benelux
+rest_0892,Les Pieds dans le Plat,Marenne,BE,https://www.lespiedsdansleplat.be/,benelux
+rest_0822,'t Korennaer,Nieuwkerken-Waas,BE,https://www.korennaer.be/nl/,benelux
+rest_0842,Willem Hiele,Oudenburg,BE,https://restaurant.willemhiele.be/,benelux
+rest_1837,Philippe Fauchet,Saint-Georges-sur-Meuse,BE,https://philippefauchet.be/,benelux
+rest_0826,Carcasse,Sint-Idesbald,BE,https://www.carcasse.be/,benelux
+rest_0871,Le Coq aux Champs,Soheit-Tinlot,BE,https://www.lecoqauxchamps.be/,benelux
+rest_0171,Maison Colette,Tongerlo,BE,https://maison-colette.be/,benelux
+rest_0861,Da Mimmo,Woluwe-Saint-Lambert,BE,https://www.da-mimmo.be/,benelux

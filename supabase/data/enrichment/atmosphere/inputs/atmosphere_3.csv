@@ -1,0 +1,55 @@
+restaurant_code,name,city,country_code,website_url,group
+rest_4237,InVINcible,Antwerp,BE,https://www.invincible.be/,selection
+rest_4246,Sala de Despiece,Madrid,ES,https://www.saladedespiece.com/,selection
+rest_4254,Xanglot,València,ES,https://xanglotrestaurant.com/,selection
+rest_4211,Camarat,Amsterdam,NL,https://www.camarat.nl/,selection
+rest_4218,John Dory,Amsterdam,NL,https://johndory.nl/,selection
+rest_4228,Parea,Amsterdam,NL,https://www.parea.amsterdam/,selection
+rest_4256,Sushi Misaki,Amsterdam,NL,https://sushi-misaki.com/,selection
+rest_4209,Troef,Amsterdam,NL,https://troefamsterdam.nl/,selection
+rest_4410,Bistro LOF,Leersum,NL,https://parcbroekhuizen.nl/eten-drinken/bistro-lof/,selection
+rest_4409,Bar Bet,Utrecht,NL,https://bar-bet.nl/,selection
+rest_4225,Ofício,Lisbon,PT,https://www.paradigma.pt/venues/oficio-lisboa,selection
+rest_0016,Bougainville,Amsterdam,NL,https://www.restaurantbougainville.com/,benelux
+rest_0033,De kas,Amsterdam,NL,https://restaurantdekas.com/,benelux
+rest_0093,Rijks,Amsterdam,NL,https://www.rijksrestaurant.nl/,benelux
+rest_0122,Zoldering,Amsterdam,NL,https://www.zoldering.nl/,benelux
+rest_0100,Spetters,Breskens,NL,https://www.restaurantspetters.nl/,benelux
+rest_0073,Novaela,Delft,NL,https://novaela.nl/,benelux
+rest_0117,Wiesen,Eindhoven,NL,https://www.wiesen-restaurant.nl/,benelux
+rest_0062,Lizz,Gouda,NL,https://wshs.nl/eat-drink/lizz/,benelux
+rest_0066,ML,Haarlem,NL,https://www.mlinhaarlem.nl/,benelux
+rest_0110,Tribeca,Heeze,NL,https://restaurant-tribeca.com/,benelux
+rest_1402,Rozewied,Kortgene,NL,https://www.rozewied.nl/,benelux
+rest_0103,t Amsterdammertje,Loenen aan de Vecht,NL,https://www.restaurantamsterdammertje.nl/,benelux
+rest_0101,Studio,Maastricht,NL,https://www.studio.restaurant/,benelux
+rest_0088,Restaurant Calva,Nootdorp,NL,https://restaurantcalva.nl/,benelux
+rest_0104,t Ganzenest,Rijswijk,NL,https://ganzenest.nl/,benelux
+rest_0052,Joelia,Rotterdam,NL,https://www.joelia.eu/,benelux
+rest_0074,O&O,Sint Willebrord,NL,https://www.restaurantoeno.nl/,benelux
+rest_0055,Karel 5,Utrecht,NL,https://www.karelv.nl/eten-drinken/restaurant-karel-5,benelux
+rest_0041,De Treeswijkhoeve,Waalre,NL,https://treeswijkhoeve.nl/nl,benelux
+rest_0786,Restaurant Smink,Wolvega,NL,https://jansmink.com,benelux
+rest_0286,Louis Linster,Frisange,LU,https://louis-linster.lu/,benelux
+rest_0290,Ryôdô,Luxembourg City,LU,https://ryodoes.com/,benelux
+rest_0802,'t Fornuis,Antwerp,BE,https://fornuisantwerpen.be/,benelux
+rest_0800,Nathan,Antwerp,BE,https://www.restaurant-nathan.be/,benelux
+rest_0172,L'Eau Vive,Arbre,BE,https://www.eau-vive.be/,benelux
+rest_0866,Les Gourmands,Blaregnies,BE,https://www.les-gourmands.be/,benelux
+rest_0169,De Jonkman,Bruges,BE,https://dejonkman.be/nl,benelux
+rest_0862,Eliane,Brussels,BE,https://www.elianerestaurant.be/,benelux
+rest_0850,Hostellerie Vivendum,Dilsen-Stokkem,BE,https://www.restaurant-vivendum.com/,benelux
+rest_0867,Le Vieux Château,Flobecq,BE,https://www.levieuxchateau.be/,benelux
+rest_1836,OAK,Ghent,BE,https://oakgent.be/,benelux
+rest_0858,EST,Heverlee,BE,https://www.restaurant-est.be/,benelux
+rest_0825,Boo Raan,Knokke-Heist,BE,https://booraan.be,benelux
+rest_1830,EED,Leuven,BE,https://eedleuven.be/,benelux
+rest_0166,Cuchara,Lommel,BE,https://www.cuchara.be,benelux
+rest_0841,Vol-Ver,Marke,BE,https://www.vol-ver.be/index.php/nl/,benelux
+rest_0883,La Table-Lasne by Alain Bianchin,Ohain,BE,https://www.latablelasne.be/,benelux
+rest_0893,Le Gastronome,Paliseul,BE,https://www.le-gastronome.be/,benelux
+rest_0875,Zur Post,Saint-Vith,BE,https://www.hotelzurpost.be/,benelux
+rest_0811,Goffin,Sint-Kruis,BE,https://timothygoffin.be/,benelux
+rest_0881,l'Essentiel,Temploux,BE,https://www.lessentiel.be/,benelux
+rest_0157,Le Chalet de la Forêt,Uccle,BE,https://www.lechaletdelaforet.be/,benelux
+rest_0815,Komaf,Wommelgem,BE,https://restaurantkomaf.be/,benelux

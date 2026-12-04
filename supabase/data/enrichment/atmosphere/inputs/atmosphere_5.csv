@@ -1,0 +1,55 @@
+restaurant_code,name,city,country_code,website_url,group
+rest_4249,La Perla,Benalmádena,ES,https://www.restaurantelaperla.es/,selection
+rest_4251,Dynamit,Malaga,ES,https://www.rdynamit.com/,selection
+rest_4238,Boon & de Koot,Amsterdam,NL,https://www.boonendekoot.nl/,selection
+rest_4234,Élan,Amsterdam,NL,https://elanamsterdam.nl/elan/,selection
+rest_4229,Kai,Amsterdam,NL,https://kaiamsterdam.nl/,selection
+rest_4289,R21,Amsterdam,NL,https://www.r21.amsterdam/,selection
+rest_1840,Tacite,Amsterdam,NL,https://tacite.nl/,selection
+rest_4290,Vis aan de Schelde,Amsterdam,NL,https://visaandeschelde.nl/,selection
+rest_4264,Pikaar,Riethoven,NL,https://www.restaurantpikaar.nl/,selection
+rest_4265,Roze Gastro,Oslo,NO,https://rozegastro.no/,selection
+rest_0150,Olde Marckt,Aalten,NL,https://www.oldemarckt.nl/,benelux
+rest_0025,Ciel Bleu,Amsterdam,NL,https://www.cielbleu.nl/,benelux
+rest_0057,Lars Amsterdam,Amsterdam,NL,https://larsamsterdam.nl/,benelux
+rest_0099,Sinne,Amsterdam,NL,https://restaurantsinne.nl/,benelux
+rest_0031,De Heeren van Harinxma,Beetsterzwaag,NL,https://www.lauswolt.nl/eten-drinken/de-heeren-van-harinxma,benelux
+rest_0009,Apicius,Castricum,NL,https://apicius.nl/,benelux
+rest_0094,Rijnzicht,Doornenburg,NL,https://www.rijnzicht.nl/,benelux
+rest_0153,Joann,Enschede,NL,https://restaurantjoann.nl/,benelux
+rest_0050,Herberg Onder de Linden,Groningen,NL,https://www.herbergonderdelinden.com/,benelux
+rest_0146,'t Nonnetje,Harderwijk,NL,https://www.hetnonnetje.nl/,benelux
+rest_0789,De Swarte Ruijter,Holten,NL,https://swarteruijter.nl,benelux
+rest_0096,Sabero,Leende,NL,https://www.sabero.nl/,benelux
+rest_0029,Da Vinci,Maasbracht,NL,https://www.restaurantdavinci.nl/,benelux
+rest_1399,De Cuijt,Mierlo,NL,https://www.restaurant-decuijt.nl/,benelux
+rest_0123,Zout & Citroen,Oosterhout,NL,https://www.zoutencitroen.nl/,benelux
+rest_0084,Restaurant 1857,Roosendaal,NL,https://restaurant1857.com/,benelux
+rest_0107,The Millen,Rotterdam,NL,https://restaurantthemillen.nl/,benelux
+rest_0019,Calla's,The Hague,NL,https://www.restaurantcallas.nl/,benelux
+rest_1396,Ambrozijn,Valkenburg,NL,https://www.restaurantambrozijn.nl/,benelux
+rest_0111,Triptyque,Wateringen,NL,https://triptyque.nl/,benelux
+rest_0017,Brass Boer Thuis,Zwolle,NL,https://www.brassboer.com/thuis/,benelux
+rest_0295,Grünewald Chef's Table,Luxembourg City,LU,https://gct.lu,benelux
+rest_0288,Fani,Roeser,LU,https://fani.lu/,benelux
+rest_0797,Fine Fleur,Antwerp,BE,https://www.restaurantfinefleur.be/,benelux
+rest_0801,Pont neuf,Antwerp,BE,https://www.pont-neuf.be/,benelux
+rest_0173,d'Eugénie à Emilie,Baudour,BE,https://eugenie-emilie.be/,benelux
+rest_0877,Pré de chez vous,Bouge,BE,https://www.predechezvous.be,benelux
+rest_0843,Zet'Joe by Geert Van Hecke,Bruges,BE,https://www.zetjoe.be,benelux
+rest_1839,Un Max de Goût,Comblain-au-Pont,BE,https://maxdegout.be/,benelux
+rest_0889,Le Grand Verre,Durbuy,BE,https://www.legrandverre.be/,benelux
+rest_0807,La Belle,Geel,BE,https://la-belle.be/,benelux
+rest_0162,Vrijmoed,Ghent,BE,https://www.vrijmoed.be/nl,benelux
+rest_0863,humus x hortense,Ixelles,BE,https://humushortense.be/,benelux
+rest_0839,Sel Gris,Knokke-Heist,BE,https://www.selgris.be/nl,benelux
+rest_0804,De Pastorie,Lichtaart,BE,https://www.restaurantdepastorie.be/,benelux
+rest_0891,Bistrot Blaise,Marche-en-Famenne,BE,https://bistrotblaise.be/,benelux
+rest_1833,La Roseraie Modave,Modave,BE,https://www.laroseraiemodave.com/,benelux
+rest_0854,Modest,Opglabbeek,BE,https://www.restaurantmodest.be/,benelux
+rest_0155,Boury,Roeselare,BE,https://www.restaurantboury.be/,benelux
+rest_0829,L'Envie,Sint-Denijs,BE,https://www.lenvie-restaurant.be/,benelux
+rest_0857,Agnes,Sint-Martens-Bodegem,BE,https://agnes.restaurant,benelux
+rest_0845,Alter,Tongeren,BE,https://www.restaurant-alter.be/,benelux
+rest_0810,Sense,Waasmunster,BE,https://www.restaurantsense.be/,benelux
+rest_0818,Fleur de Lin,Zele,BE,https://fleurdelin.be/,benelux

@@ -1,0 +1,55 @@
+restaurant_code,name,city,country_code,website_url,group
+rest_4248,La Bulla Gastrobar,Estepona,ES,https://labullagastrobar.com/,selection
+rest_4216,Candeal,Marbella,ES,https://www.restaurantecandeal.com/,selection
+rest_4286,Bottleshop,Amsterdam,NL,https://bottleshopams.nl/,selection
+rest_4236,Enoteca Capri,Amsterdam,NL,https://enotecacapri.nl/,selection
+rest_4287,KID,Amsterdam,NL,https://kidamsterdam.com/,selection
+rest_4221,Remouillage,Amsterdam,NL,https://cafe.remouillage.com/,selection
+rest_4257,Tewatashi Sushi,Amsterdam,NL,https://tewatashi.nl/,selection
+rest_4220,Wils Bakery Café,Amsterdam,NL,https://www.wilsbakerycafe.nl/,selection
+rest_4258,Bar Berta,Rotterdam,NL,https://barberta.nl/bar-berta/,selection
+rest_4243,Bono Lisboa,Lisbon,PT,https://www.bonolisboa.com/,selection
+rest_0001,Aan de Poel,Amstelveen,NL,https://aandepoel.nl/,benelux
+rest_0028,CUE,Amsterdam,NL,https://www.cue-amsterdam.com/,benelux
+rest_0069,MOS,Amsterdam,NL,https://mosamsterdam.nl/,benelux
+rest_0114,Vinkeles,Amsterdam,NL,https://www.vinkeles.com/,benelux
+rest_0082,Pieters Restaurant,Bergambacht,NL,https://www.pietersrestaurant.nl/,benelux
+rest_0070,Nami,Cromvoirt,NL,https://nami.nl/,benelux
+rest_0056,La Provence,Driebergen,NL,https://restaurantlaprovence.nl/restaurant/,benelux
+rest_0049,GEM. by Soenil Bahadoer,Gemert,NL,https://restaurantgem.com/,benelux
+rest_1401,Nassau,Groningen,NL,https://prinsenhof.nl/nl/restaurant-nassau/,benelux
+rest_0780,Basiliek,Harderwijk,NL,https://restaurantbasiliek.nl,benelux
+rest_0035,De Kromme Watergang,Hoofdplaat,NL,https://krommewatergang.nl/,benelux
+rest_0116,Voltaire,Leersum,NL,https://parcbroekhuizen.nl/eten-drinken/restaurant-voltaire/,benelux
+rest_0011,Au Coin des Bons Enfants,Maastricht,NL,https://www.aucoin.nl/,benelux
+rest_0040,De Nieuwe Winkel,Nijmegen,NL,https://denieuwewinkel.com/,benelux
+rest_0030,De Bokkedoorns,Overveen,NL,https://www.bokkedoorns.nl/,benelux
+rest_0007,Amarone,Rotterdam,NL,https://restaurantamarone.nl/,benelux
+rest_0121,Zeezout,Rotterdam,NL,https://restaurantzeezout.nl/,benelux
+rest_0782,Zheng,The Hague,NL,https://restaurantzheng.com,benelux
+rest_1400,Le Epifaan,Veeningen,NL,https://leepifaan.com/,benelux
+rest_0065,Marrees,Weert,NL,https://www.restaurantmarrees.nl/,benelux
+rest_0037,De Librije,Zwolle,NL,https://www.librije.com/en/de-librije/,benelux
+rest_0291,La Villa de Camille et Julien,Luxembourg City,LU,https://www.lavilla.lu/fr,benelux
+rest_0287,Guillou Campagne,Schouweiler,LU,https://www.guilloucampagne.lu/,benelux
+rest_0159,Hertog Jan at Botanic,Antwerp,BE,https://hertog-jan.com/,benelux
+rest_0796,The Butcher's son,Antwerp,BE,https://www.thebutchersson.be/,benelux
+rest_0821,Hofke van Bazel,Bazel,BE,https://www.hofkevanbazel.be/,benelux
+rest_0884,Maison Marit,Braine-l'Alleud,BE,https://www.maisonmarit.be/,benelux
+rest_0860,Barge,Brussels,BE,https://bargerestaurant.be/,benelux
+rest_0827,De Zuidkant,Damme,BE,https://www.restaurantdezuidkant.be/,benelux
+rest_0834,L'air du temps,Eghezée,BE,https://airdutemps.be/,benelux
+rest_0847,De Kristalijn,Genk,BE,https://www.dekristalijn.be/,benelux
+rest_0852,JER,Hasselt,BE,https://www.jer.be/,benelux
+rest_0864,Kamo,Ixelles,BE,https://www.restaurant-kamo.be/,benelux
+rest_0816,Vintage,Kontich,BE,https://www.vintagekontich.be,benelux
+rest_0874,¡Toma!,Liège,BE,https://www.toma-restaurant.be/,benelux
+rest_0835,Arabelle Meirlaen,Marchin,BE,https://www.arabelle.be/,benelux
+rest_0880,Attablez-vous,Namur,BE,https://www.attablezvous.be/,benelux
+rest_0168,Slagmolen,Opglabbeek,BE,https://www.slagmolen.be/,benelux
+rest_0869,Vicomté,Roucourt,BE,https://www.levicomte.be,benelux
+rest_1838,Sensum Gent,Sint-Denijs-Westrem,BE,https://sensumgent.be/,benelux
+rest_0849,Hoeve De Bies,Sint-Martens-Voeren,BE,https://www.hoevedebies.be/,benelux
+rest_0848,De Mijlpaal,Tongeren,BE,https://www.demijlpaal.org/,benelux
+rest_0894,Le Cor de Chasse,Wéris,BE,https://www.lecordechasse.be/,benelux
+rest_0851,Innesto,Zonhoven,BE,https://www.innesto.be/,benelux

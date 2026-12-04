@@ -1,0 +1,55 @@
+restaurant_code,name,city,country_code,website_url,group
+rest_4262,Veranda,Antwerp,BE,https://www.restaurantveranda.be/,selection
+rest_4247,Tramo,Madrid,ES,https://www.espaciotramo.com/,selection
+rest_4226,Chez Hugo,Seillans,FR,https://www.chezhugo.fr/,selection
+rest_4210,Dame aan de Kade,Amsterdam,NL,https://dameaandekade.nl/,selection
+rest_4231,Kaagman & Kortekaas,Amsterdam,NL,https://kaagmanenkortekaas.nl/,selection
+rest_1841,Petit Péché,Amsterdam,NL,https://www.petitpecheamsterdam.nl/,selection
+rest_4227,Sushi Oodo,Amsterdam,NL,https://sushioodo.com/,selection
+rest_4223,Umeno,Amsterdam,NL,https://www.restaurant-umeno.com/,selection
+rest_4217,Onglet,Maastricht,NL,https://www.onglet.nl/,selection
+rest_4408,Jus & Pepper,Utrecht,NL,https://www.jusenpepper.nl/,selection
+rest_4240,Skizzo,Lisbon,PT,https://www.skizzolisboa.com/,selection
+rest_0024,Choux,Amsterdam,NL,https://choux.nl/,benelux
+rest_0047,Flore,Amsterdam,NL,https://restaurantflore.com/,benelux
+rest_0095,Ron Gastrobar,Amsterdam,NL,https://rongastrobar.nl/,benelux
+rest_0152,Zenith,Apeldoorn,NL,https://restaurantzenith.nl/,benelux
+rest_0081,Perceel,Capelle aan de Ijssel,NL,https://restaurantperceel.nl/,benelux
+rest_0794,Bij Jef,Den Hoorn,NL,https://bijjef.nl,benelux
+rest_0120,Zarzo,Eindhoven,NL,https://zarzo.nl/,benelux
+rest_0788,De Woage,Gramsbergen,NL,https://restobardewoage.nl/,benelux
+rest_0083,Ratatouille Food & Wine,Haarlem,NL,https://ratatouillefoodandwine.nl/,benelux
+rest_0790,'t Lansink,Hengelo,NL,https://hotellansink.nl,benelux
+rest_0051,Inter Scaldes,Kruiningen,NL,https://www.interscaldes.nl/,benelux
+rest_0106,Tante Koosje,Loenen aan de Vecht,NL,https://www.tante-koosje.nl/,benelux
+rest_0109,Tout a Fait,Maastricht,NL,https://toutafait.nl/,benelux
+rest_0005,Alma,Oisterwijk,NL,https://www.alma.nl/,benelux
+rest_0076,One,Roermond,NL,https://restaurantone.nl/,benelux
+rest_0079,Parkheuvel,Rotterdam,NL,https://www.parkheuvel.nl,benelux
+rest_0075,Odille,Sint-Oedenrode,NL,https://odille.nl/,benelux
+rest_0064,Maeve,Utrecht,NL,https://restaurantmaeve.nl/,benelux
+rest_0793,De Moerbei,Warmond,NL,https://demoerbeiwarmond.nl,benelux
+rest_0787,De Vlindertuin,Zuidlaren,NL,https://restaurant-devlindertuin.nl,benelux
+rest_0294,Archibald De Prince,Lauterborn,LU,https://www.archibalddeprince.lu,benelux
+rest_0285,Ma langue sourit,Moutfort,LU,https://www.mls.lu/fr/,benelux
+rest_0795,Bistrot du Nord,Antwerp,BE,https://www.bistrotdunord.be/,benelux
+rest_1835,Nebo,Antwerp,BE,https://www.restaurantnebo.be/,benelux
+rest_0888,La Grappe d'Or,Arlon,BE,https://lagrappedor.com/,benelux
+rest_0814,Bloesem,Borgerhout,BE,https://www.restaurantbloesem.com/,benelux
+rest_0832,Sans Cravate,Bruges,BE,https://www.sanscravate.be/nl/,benelux
+rest_0865,La Villa in the Sky,Brussels,BE,https://www.lavillainthesky.be/,benelux
+rest_0161,Nuance,Duffel,BE,https://resto-nuance.be/,benelux
+rest_0872,Le Roannay,Francorchamps,BE,https://roannay.be,benelux
+rest_0820,Publiek,Ghent,BE,https://www.publiekgent.be/,benelux
+rest_0806,Hof Ter Hulst,Hulshout,BE,https://www.hofterhulst.be/,benelux
+rest_0833,Cuines 33,Knokke-Heist,BE,https://www.cuines33.be,benelux
+rest_1831,EssenCiel,Leuven,BE,https://www.essenciel.be/,benelux
+rest_0819,Le Julien,Lotenhulle,BE,https://lejulien.be/,benelux
+rest_0813,Tinèlle,Mechelen,BE,https://tinelle.be/home/,benelux
+rest_0828,HAUT,Oostende,BE,https://hautrestaurant.be/,benelux
+rest_0868,l'Impératif d'Éole,Quévy-le-Grand,BE,https://www.limperatifdeole.be/,benelux
+rest_0870,Au Gré du Vent,Seneffe,BE,https://www.resto-augreduvent.be/,benelux
+rest_0170,Sir Kwinten,Sint-Kwintens-Lennik,BE,https://www.sirkwinten.be/,benelux
+rest_0856,Melchior,Tienen,BE,https://www.melchi-or.be/,benelux
+rest_0882,Arden,Villers-sur-Lesse,BE,https://www.chateaudevignee.be/,benelux
+rest_0824,Bar Bulot Zedelgem,Zedelgem,BE,https://barbulot.be/,benelux

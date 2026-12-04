@@ -1,0 +1,55 @@
+restaurant_code,name,city,country_code,website_url,group
+rest_4261,Bar Bordell,Antwerp,BE,https://barbordell.be/,selection
+rest_4244,Gioia,Madrid,ES,https://www.esgioia.es/,selection
+rest_4253,Karak,València,ES,https://restaurantekarak.com/,selection
+rest_4232,Café de Klepel,Amsterdam,NL,https://cafedeklepel.nl/,selection
+rest_4222,Hatsune,Amsterdam,NL,https://hatsune-ams.nl/,selection
+rest_4219,Oocker,Amsterdam,NL,https://www.oockeramsterdam.nl/,selection
+rest_4235,Roux,Amsterdam,NL,https://www.restaurantroux.nl/,selection
+rest_4230,Toscanini,Amsterdam,NL,https://restauranttoscanini.nl/,selection
+rest_4263,Blossem,Breda,NL,https://restaurantblossem.nl/,selection
+rest_4259,Louise Petit,Rotterdam,NL,https://www.louisepetitrestaurant.com/,selection
+rest_4241,Familjen,Lisbon,PT,https://www.familjen.pt/,selection
+rest_0014,Bolenius Rembrandtpark,Amsterdam,NL,https://bolenius-rembrandtpark.nl/,benelux
+rest_0032,De Juwelier,Amsterdam,NL,https://www.restaurant-dejuwelier.nl/,benelux
+rest_0091,Restaurant Showw,Amsterdam,NL,https://www.restaurantshoww.com/,benelux
+rest_0119,Yamazato,Amsterdam,NL,https://www.okura.nl/yamazato,benelux
+rest_0092,Restaurant Wolfslaar,Breda,NL,https://www.restaurantwolfslaar.com/,benelux
+rest_1397,Azurite,Delft,NL,https://restaurantazurite.nl/,benelux
+rest_0027,Create by Guido Braeken,Eijsden,NL,https://restaurant-create.nl/,benelux
+rest_0026,Codium,Goes,NL,https://restaurantcodium.nl/,benelux
+rest_0087,Restaurant Atelier,Gulpen,NL,https://www.restaurantatelier.nl/,benelux
+rest_0023,Cheval Blanc,Heemstede,NL,https://cheval-blanc.nl/,benelux
+rest_0090,Restaurant kasteel Heemstede,Houten,NL,https://www.restaurant-kasteelheemstede.nl/,benelux
+rest_1398,Bij Sidney,Loenen aan de Vecht,NL,https://bijsidney.nl/,benelux
+rest_0022,Chateau Neercanne,Maastricht,NL,https://www.oostwegelcollection.nl/chateau-neercanne/en/restaurants/chateau-neercanne,benelux
+rest_0785,Latour,Noordwijk aan Zee,NL,https://restaurantlatour.nl,benelux
+rest_0018,Brut172,Reijmerstok,NL,https://www.brut172.com/,benelux
+rest_0048,Fred,Rotterdam,NL,https://www.restaurantfred.nl/,benelux
+rest_0784,Merlet,Schoorl,NL,https://merlet.nl,benelux
+rest_0036,De Leuf,Ubachsberg,NL,https://deleuf.nl/,benelux
+rest_0039,De Nederlanden,Vreeland,NL,https://www.nederlanden.nl/,benelux
+rest_0115,Vista,Willemstad,NL,https://www.vistawillemstad.nl/,benelux
+rest_0293,Fields by René Mathieu,Findel,LU,https://www.airfield.lu/fields-restaurant/,benelux
+rest_0289,Mosconi,Luxembourg City,LU,https://www.mosconi.lu/,benelux
+rest_0809,Kelderman,Aalst,BE,https://visrestaurant-kelderman.be/,benelux
+rest_0799,Misera,Antwerp,BE,https://nicolasmisera.com/,benelux
+rest_0154,Zilte,Antwerp,BE,https://www.zilte.be/en/,benelux
+rest_0160,Castor,Beveren-Leie,BE,https://www.cas-tor.be/,benelux
+rest_0886,Bistro Racine,Braine-le-Château,BE,https://www.bistroracine.be/,benelux
+rest_0838,Comme chez Soi,Brussels,BE,https://www.commechezsoi.be/,benelux
+rest_0844,Subtiel,De Panne,BE,https://www.subtiel-dining.be/,benelux
+rest_0879,La Grange d'Hamois,Emptinne,BE,https://www.lagrangedhamois.be/,benelux
+rest_0823,Moscou by Danny Horseele,Gentbrugge,BE,https://www.restaurantmoscou.be/,benelux
+rest_1828,Couvert Couvert,Heverlee,BE,https://couvertcouvert.be/,benelux
+rest_0164,Bartholomeus,Knokke-Heist,BE,https://www.restaurantbartholomeus.be/,benelux
+rest_0859,Atelier Noun,Leefdaal,BE,https://www.ateliernoun.be/,benelux
+rest_0808,Neon,Lier,BE,https://www.neonrestaurant.be,benelux
+rest_0831,Rebelle,Marke,BE,https://www.restaurantrebelle.be/,benelux
+rest_1829,De Bakermat,Ninove,BE,https://www.debakermatninove.be/,benelux
+rest_0174,La Table de Maxime,Our,BE,https://www.maximecollard.be/,benelux
+rest_0873,Quadras,Saint-Vith,BE,https://www.restaurant-quadras.be/,benelux
+rest_0803,Centpourcent,Sint-Katelijne-Waver,BE,https://www.centpourcent.be/,benelux
+rest_1827,'t Stoveke,Strombeek-Bever,BE,https://www.tstoveke.be/,benelux
+rest_0805,Hert,Turnhout,BE,https://www.hert.be/,benelux
+rest_1834,Menssa,Woluwe-Saint-Pierre,BE,https://www.menssa.be/,benelux
