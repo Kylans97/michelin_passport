@@ -10,24 +10,32 @@ import '../theme/cs_typography.dart';
 /// restaurant's own, never converted to the viewer's clock. Under the
 /// week, the closed days still to come ("Closed 24 – 26 Dec 2026"), at
 /// most three. Nothing at all when the restaurant gave neither.
+///
+/// A restaurant that publishes only when guests arrive shows its
+/// [arrivals] instead ("Arrival 18:30–20:00", "From 19:00"), never as a
+/// closing time; its own opening hours, once it sets them, take over.
 class VenueOpeningHoursSection extends StatelessWidget {
   final OpeningHours hours;
   final List<RestaurantClosure> closures;
+  final ArrivalTimes arrivals;
 
   const VenueOpeningHoursSection({
     super.key,
     required this.hours,
     this.closures = const [],
+    this.arrivals = ArrivalTimes.empty,
   });
 
   static bool hasContent(
     OpeningHours hours,
-    List<RestaurantClosure> closures,
-  ) => !hours.isEmpty || closures.isNotEmpty;
+    List<RestaurantClosure> closures, [
+    ArrivalTimes arrivals = ArrivalTimes.empty,
+  ]) => !hours.isEmpty || !arrivals.isEmpty || closures.isNotEmpty;
 
   @override
   Widget build(BuildContext context) {
-    if (!hasContent(hours, closures)) return const SizedBox.shrink();
+    if (!hasContent(hours, closures, arrivals)) return const SizedBox.shrink();
+    final useArrivals = hours.isEmpty && !arrivals.isEmpty;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
@@ -65,8 +73,38 @@ class VenueOpeningHoursSection extends StatelessWidget {
                 ],
               ),
             ),
+        if (useArrivals)
+          for (final line in arrivals.lines)
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 3),
+              child: Row(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  SizedBox(
+                    width: 96,
+                    child: Text(
+                      line.daysLabel,
+                      style: CsTypography.body.copyWith(
+                        color: AppColors.forestGreen,
+                      ),
+                    ),
+                  ),
+                  Expanded(
+                    child: Text(
+                      line.timesLabel,
+                      style: CsTypography.body.copyWith(
+                        color: line.closed
+                            ? AppColors.taupe
+                            : AppColors.forestGreen,
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ),
         if (closures.isNotEmpty) ...[
-          if (!hours.isEmpty) const SizedBox(height: CsSpacing.sm),
+          if (!hours.isEmpty || useArrivals)
+            const SizedBox(height: CsSpacing.sm),
           for (final closure in closures.take(3))
             Padding(
               padding: const EdgeInsets.symmetric(vertical: 3),

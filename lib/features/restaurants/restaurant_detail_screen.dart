@@ -271,6 +271,7 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
   // The restaurant's own opening hours; live, no review, so a manager's
   // preview shows what the page shows.
   OpeningHours _openingHours = OpeningHours.empty;
+  ArrivalTimes _arrivals = ArrivalTimes.empty;
   List<RestaurantClosure> _closures = const [];
 
   // The price category, derived on the server from the prices the
@@ -359,11 +360,13 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
       final results = await Future.wait([
         _hoursRepo.load(widget.restaurant.id),
         _hoursRepo.loadUpcomingClosures(widget.restaurant.id),
+        _hoursRepo.loadArrivals(widget.restaurant.id),
       ]);
       if (!mounted) return;
       setState(() {
         _openingHours = results[0] as OpeningHours;
         _closures = results[1] as List<RestaurantClosure>;
+        _arrivals = results[2] as ArrivalTimes;
       });
     } catch (_) {
       // No hours section on a failed lookup.
@@ -1112,10 +1115,12 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                     _openingHours,
                     _closures,
                     _price,
+                    _arrivals,
                   )) ...[
                     const SizedBox(height: CsSpacing.md),
                     VenueGlance(
                       hours: _openingHours,
+                      arrivals: _arrivals,
                       closures: _closures,
                       price: _price,
                       loadMenus: () =>

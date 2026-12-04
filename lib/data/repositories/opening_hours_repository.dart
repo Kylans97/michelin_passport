@@ -18,6 +18,22 @@ class OpeningHoursRepository {
     return OpeningHours.fromRows((rows as List).cast<Map<String, dynamic>>());
   }
 
+  /// When the restaurant receives its guests, for a restaurant that
+  /// publishes arrival times rather than opening hours
+  /// (restaurant_arrival_times, 20261102410000). Empty before that
+  /// migration is applied, rather than an error.
+  Future<ArrivalTimes> loadArrivals(String restaurantId) async {
+    try {
+      final rows = await _client
+          .from('restaurant_arrival_times')
+          .select('weekday, slot, wording, first_time, last_time')
+          .eq('restaurant_id', restaurantId);
+      return ArrivalTimes.fromRows((rows as List).cast<Map<String, dynamic>>());
+    } on PostgrestException {
+      return ArrivalTimes.empty;
+    }
+  }
+
   /// Replaces the week. An empty week takes the hours off the page.
   Future<void> save(String restaurantId, OpeningHours hours) => _client.rpc(
     'set_restaurant_opening_hours',

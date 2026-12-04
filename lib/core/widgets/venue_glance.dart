@@ -15,6 +15,9 @@ import 'venue_opening_hours_section.dart';
 /// kunnen maken"). Never gold. Nothing at all without hours or a price.
 class VenueGlance extends StatelessWidget {
   final OpeningHours hours;
+
+  /// Shown instead of [hours] when the restaurant gives only arrival times.
+  final ArrivalTimes arrivals;
   final List<RestaurantClosure> closures;
   final RestaurantPriceBand? price;
 
@@ -27,6 +30,7 @@ class VenueGlance extends StatelessWidget {
   const VenueGlance({
     super.key,
     required this.hours,
+    this.arrivals = ArrivalTimes.empty,
     this.closures = const [],
     this.price,
     this.loadMenus,
@@ -36,8 +40,11 @@ class VenueGlance extends StatelessWidget {
   static bool hasContent(
     OpeningHours hours,
     List<RestaurantClosure> closures,
-    RestaurantPriceBand? price,
-  ) => VenueOpeningHoursSection.hasContent(hours, closures) || price != null;
+    RestaurantPriceBand? price, [
+    ArrivalTimes arrivals = ArrivalTimes.empty,
+  ]) =>
+      VenueOpeningHoursSection.hasContent(hours, closures, arrivals) ||
+      price != null;
 
   /// "Today 12:00–14:00 · 18:00–20:30", "Closed today", or, when the
   /// restaurant gave only closures, the first of them.
@@ -47,6 +54,10 @@ class VenueGlance extends StatelessWidget {
       (c) => !day.isBefore(c.startsOn) && !day.isAfter(c.endsOn),
     );
     if (closedToday) return 'Closed today';
+    if (hours.isEmpty && !arrivals.isEmpty) {
+      final today = arrivals.dayLabel(now.weekday);
+      return today == null ? 'Closed today' : 'Today, ${_lower(today)}';
+    }
     if (hours.isEmpty) {
       return closures.isEmpty ? null : 'Closed ${closures.first.label}';
     }
@@ -55,6 +66,10 @@ class VenueGlance extends StatelessWidget {
         ? 'Closed today'
         : 'Today ${ranges.map((r) => r.label).join(' · ')}';
   }
+
+  // "Arrival 18:30–20:00 · From 12:00" reads on after "Today, ".
+  static String _lower(String s) =>
+      s.replaceAll('Arrival', 'arrival').replaceAll('From', 'from');
 
   /// "€€ · Menus from €85", or the figure alone without a band.
   static String priceLine(RestaurantPriceBand price) => price.bandLabel == null
@@ -91,7 +106,11 @@ class VenueGlance extends StatelessWidget {
 
   void _openHours(BuildContext context) => _sheet(
     context,
-    VenueOpeningHoursSection(hours: hours, closures: closures),
+    VenueOpeningHoursSection(
+      hours: hours,
+      closures: closures,
+      arrivals: arrivals,
+    ),
   );
 
   void _openPrice(BuildContext context, RestaurantPriceBand p) =>

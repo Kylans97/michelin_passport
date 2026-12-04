@@ -253,3 +253,121 @@ const _months = [
   'Nov',
   'Dec',
 ];
+
+/// One service's arrival time (restaurant_arrival_times, 20261102410000):
+/// when the restaurant receives its guests, as it words it. Never a
+/// closing time: [last] is the last arrival, and null when the venue gives
+/// only a first time.
+class ArrivalTime {
+  final int slot;
+
+  /// True when the venue calls it arrival ("aankomst tussen 18:30 en
+  /// 20:00"); false when it gives only a start ("diner vanaf 18:00").
+  final bool isArrival;
+  final HoursTime first;
+  final HoursTime? last;
+
+  const ArrivalTime({
+    required this.slot,
+    required this.isArrival,
+    required this.first,
+    this.last,
+  });
+
+  /// "Arrival 18:30–20:00", "Arrival from 19:00" or "From 18:00".
+  String get label {
+    final last = this.last;
+    if (!isArrival) return 'From ${first.label}';
+    return last == null
+        ? 'Arrival from ${first.label}'
+        : 'Arrival ${first.label}–${last.label}';
+  }
+
+  @override
+  bool operator ==(Object other) =>
+      other is ArrivalTime &&
+      other.slot == slot &&
+      other.isArrival == isArrival &&
+      other.first == first &&
+      other.last == last;
+
+  @override
+  int get hashCode => Object.hash(slot, isArrival, first, last);
+}
+
+/// A restaurant's arrival times by ISO weekday, for a restaurant that
+/// publishes when guests arrive rather than when it opens and closes.
+/// Shown only when the restaurant has no [OpeningHours]: a venue's own
+/// hours always win. A weekday without times is closed, as the venue's
+/// own list of days says.
+class ArrivalTimes {
+  final Map<int, List<ArrivalTime>> days;
+
+  const ArrivalTimes(this.days);
+
+  static const empty = ArrivalTimes({});
+
+  bool get isEmpty => days.values.every((t) => t.isEmpty);
+
+  List<ArrivalTime> on(int weekday) => days[weekday] ?? const [];
+
+  factory ArrivalTimes.fromRows(Iterable<Map<String, dynamic>> rows) {
+    final days = <int, List<ArrivalTime>>{};
+    final sorted = [...rows]
+      ..sort((a, b) {
+        final byDay = (a['weekday'] as int).compareTo(b['weekday'] as int);
+        return byDay != 0
+            ? byDay
+            : (a['slot'] as int).compareTo(b['slot'] as int);
+      });
+    for (final row in sorted) {
+      final last = row['last_time'] as String?;
+      (days[row['weekday'] as int] ??= []).add(
+        ArrivalTime(
+          slot: row['slot'] as int,
+          isArrival: row['wording'] == 'arrival',
+          first: HoursTime.parse(row['first_time'] as String),
+          last: last == null ? null : HoursTime.parse(last),
+        ),
+      );
+    }
+    return ArrivalTimes(days);
+  }
+
+  /// "Arrival 18:30–20:00 · From 12:00" for one day, or null when closed.
+  String? dayLabel(int weekday) {
+    final times = on(weekday);
+    return times.isEmpty ? null : times.map((t) => t.label).join(' · ');
+  }
+
+  /// Consecutive days with the same times folded into one, closed days
+  /// included, like [OpeningHours.lines].
+  List<({String daysLabel, String timesLabel, bool closed})> get lines {
+    final lines = <({String daysLabel, String timesLabel, bool closed})>[];
+    var start = 1;
+    while (start <= 7) {
+      var end = start;
+      while (end < 7 && _same(on(end + 1), on(start))) {
+        end++;
+      }
+      final label = dayLabel(start);
+      lines.add((
+        daysLabel: start == end
+            ? weekdayShortName(start)
+            : '${weekdayShortName(start)} – ${weekdayShortName(end)}',
+        timesLabel: label ?? 'Closed',
+        closed: label == null,
+      ));
+      start = end + 1;
+    }
+    return lines;
+  }
+
+  static bool _same(List<ArrivalTime> a, List<ArrivalTime> b) {
+    if (a.length != b.length) return false;
+    for (var i = 0; i < a.length; i++) {
+      if (a[i] != b[i]) return false;
+    }
+    return true;
+  }
+}
