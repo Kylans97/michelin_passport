@@ -114,6 +114,29 @@ unknown, never "no".
 | `celebrations_welcome` | yes, no (the site says so) | Site |
 | `celebration_touch` | short text, e.g. "cake on request" | Site |
 
+### Vegetarian and vegan
+Added 2026-12-04 (product owner: "can we do something with restaurants
+that specialise in vegan and or vegetarian food? That could help with a
+part of our users", then "Yes, add them"). Two different needs: restaurants
+that serve only vegetarian or vegan food, and restaurants with a real
+vegetarian or vegan menu, which is what most vegetarian guests at fine
+dining restaurants look for.
+
+| Feature | Values | Usual source |
+|---|---|---|
+| `fully_vegetarian` | yes, no | MICHELIN's own cuisine label (23 open restaurants on 2026-12-04), the site |
+| `fully_vegan` | yes, no | MICHELIN's own cuisine label (12), the site |
+| `vegetarian_menu` | yes, no (a full vegetarian menu or tasting menu, not a single dish) | Menu; `restaurant_prices.menu_name` (22 restaurants have a named vegetarian or vegan menu) |
+| `vegan_menu` | yes, no (as above, fully vegan) | Menu |
+
+"Can be adapted on request" is not a vegetarian menu: it is noted, not
+counted. A mention in our own about text is not a source either (74 of
+them mention vegetarian or vegan food without saying what is offered).
+These feed a "Vegetarian menu" and "Vegan menu" option in the Filters
+sheet, a quiet line on the venue page, a private dietary preference in the
+profile that For you can respect, and a Guides collection. The MICHELIN
+Green Star stays out (settled: no Green Star in award history).
+
 Several features are worth showing on the venue page on their own, quietly
 ("Chef's table · Private room · Sommelier"), which pays back the research
 even before mood search exists.
