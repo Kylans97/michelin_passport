@@ -1,0 +1,23 @@
+restaurant_code,name,city,country_code,website_url,todo_hours,todo_prices,todo_opened_on,site_source_urls
+rest_4260,Album,Antwerp,BE,https://albumantwerpen.be/,,,yes,https://albumantwerpen.be/|https://albumantwerpen.be/contact|https://brjmbmzdlymahbiigwmv.supabase.co/storage/v1/object/public/restaurant-assets/0f7603f9-9fa9-4d4f-a4f6-9632f5a76b61/site/pdf/mwqbbvgd/page-1.webp|https://brjmbmzdlymahbiigwmv.supabase.co/storage/v1/object/public/restaurant-assets/0f7603f9-9fa9-4d4f-a4f6-9632f5a76b61/site/pdf/mwqbbvgd/page-2.webp
+rest_4261,Bar Bordell,Antwerp,BE,https://barbordell.be/,,yes,yes,https://barbordell.be/|https://barbordell.be/about/|https://barbordell.be/events/
+rest_4237,InVINcible,Antwerp,BE,https://www.invincible.be/,yes,yes,,https://www.invincible.be/|https://m.qr-menu.app/Q1108RTG|https://www.invincible.be/docs/nl/invincible-wijnkaart.pdf
+rest_4262,Veranda,Antwerp,BE,https://www.restaurantveranda.be/,yes,,yes,https://www.restaurantveranda.be/
+rest_4249,La Perla,Benalmádena,ES,https://www.restaurantelaperla.es/,,yes,yes,https://www.restaurantelaperla.es/|https://www.restaurantelaperla.es/la-carta
+rest_4248,La Bulla Gastrobar,Estepona,ES,https://labullagastrobar.com/,,yes,yes,https://labullagastrobar.com/|https://labullagastrobar.com/en/sobre-la-bulla/|https://labullagastrobar.com/en/carta-de-vinos/|https://labullagastrobar.com/en/la-carta
+rest_4245,Fismuler,Madrid,ES,https://www.fismuler.com/madrid/,yes,yes,,https://www.fismuler.com/madrid/|https://www.fismuler.com/madrid/carta|https://www.fismuler.com/madrid/bodega|https://www.fismuler.com/madrid/contacto|https://www.fismuler.com/madrid/menu-grupos-1
+rest_4244,Gioia,Madrid,ES,https://www.esgioia.es/,,yes,yes,https://www.esgioia.es/|https://www.esgioia.es/nosotros/|https://www.esgioia.es/carta/|https://www.esgioia.es/degustacion-essentia/
+rest_4246,Sala de Despiece,Madrid,ES,https://www.saladedespiece.com/,yes,yes,,https://www.saladedespiece.com/|https://www.saladedespiece.com/contacto/|https://www.saladedespiece.com/reservasdd/|https://www.saladedespiece.com/preparados/|https://english.saladedespiece.com/
+rest_4247,Tramo,Madrid,ES,https://www.espaciotramo.com/,yes,yes,,https://www.espaciotramo.com/|https://espaciotramo.com/cartaTramo-comida.pdf|https://espaciotramo.com/cartaTramo-vinos.pdf
+rest_4250,Cávala,Malaga,ES,NULL,yes,yes,yes,
+rest_4251,Dynamit,Malaga,ES,https://www.rdynamit.com/,yes,yes,,https://www.rdynamit.com/|https://usercontent.one/wp/www.rdynamit.com/wp-content/uploads/2026/11/MENU-Dynamit.pdf
+rest_4216,Candeal,Marbella,ES,https://www.restaurantecandeal.com/,yes,yes,,https://www.restaurantecandeal.com/|https://restaurantecandeal.com/gastronomia
+rest_4252,Haku,València,ES,https://www.hakuvalencia.es,yes,yes,,https://hakuvalencia.es/|https://hakuvalencia.es/omakase/|https://hakuvalencia.es/reservado/|https://hakuvalencia.es/reserva/|https://hakuvalencia.es/equipo/
+rest_4253,Karak,València,ES,https://restaurantekarak.com/,yes,yes,yes,https://www.restaurantekarak.com/|https://www.restaurantekarak.com/reservas-booking
+rest_4254,Xanglot,València,ES,https://xanglotrestaurant.com/,,yes,yes,https://xanglotrestaurant.com/
+rest_4226,Chez Hugo,Seillans,FR,https://www.chezhugo.fr/,yes,yes,,https://www.chezhugo.fr/|https://www.chezhugo.fr/fr/carte-restaurant|https://www.chezhugo.fr/media/images/upload/carte-.png
+rest_4238,Boon & de Koot,Amsterdam,NL,https://www.boonendekoot.nl/,,yes,,https://www.boonendekoot.nl/|https://www.boonendekoot.nl/boonendekoot|https://www.boonendekoot.nl/_files/ugd/c997aa_b64b4b5fab804410ae8c364c18d3b56c.pdf|https://www.boonendekoot.nl/_files/ugd/c997aa_338809ad33d94e7f8678ef535cdbf959.pdf
+rest_4286,Bottleshop,Amsterdam,NL,https://bottleshopams.nl/,,yes,yes,https://bottleshopams.nl/|https://bottleshopams.nl/group-diners|https://bottleshopams.nl/menu|https://irp.cdn-website.com/af7a0272/files/uploaded/Menu_03_dec.pdf
+rest_4288,Cafe Binnenvisser,Amsterdam,NL,https://binnenvisser.nl/,,yes,,https://binnenvisser.nl/|https://binnenvisser.nl/menu|https://binnenvisser.nl/wines|https://binnenvisser.nl/private-hire|https://binnenvisser.nl/events
+rest_4232,Café de Klepel,Amsterdam,NL,https://cafedeklepel.nl/,,,yes,https://cafedeklepel.nl/
+rest_4211,Camarat,Amsterdam,NL,https://www.camarat.nl/,yes,yes,,https://www.camarat.nl/|https://www.camarat.nl/menu|https://framerusercontent.com/images/8BGue5eHwzns0chklaY2LmDQvMU.png

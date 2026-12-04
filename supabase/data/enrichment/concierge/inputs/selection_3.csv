@@ -1,0 +1,22 @@
+restaurant_code,name,city,country_code,website_url,todo_hours,todo_prices,todo_opened_on,site_source_urls
+rest_4230,Toscanini,Amsterdam,NL,https://restauranttoscanini.nl/,yes,yes,,https://restauranttoscanini.nl/|https://restauranttoscanini.nl/groepen/|https://restauranttoscanini.nl/menu/|https://restauranttoscanini.nl/wp-content/uploads/menukaart-feb-web.pdf|https://restauranttoscanini.nl/wp-content/uploads/wijnkaart-z260930-kantoor-rechts.pdf
+rest_4209,Troef,Amsterdam,NL,https://troefamsterdam.nl/,,yes,,https://troefamsterdam.nl/|https://troefamsterdam.nl/groups-and-your-event/|https://troefamsterdam.nl/dinner/|https://troefamsterdam.nl/wine/
+rest_4223,Umeno,Amsterdam,NL,https://www.restaurant-umeno.com/,yes,,,https://www.restaurant-umeno.com/|https://www.restaurant-umeno.com/faq-2
+rest_4290,Vis aan de Schelde,Amsterdam,NL,https://visaandeschelde.nl/,yes,,,https://visaandeschelde.nl/|https://visaandeschelde.nl/over-ons/|https://visaandeschelde.nl/het-menu/
+rest_4220,Wils Bakery Café,Amsterdam,NL,https://www.wilsbakerycafe.nl/,yes,,yes,https://www.wilsbakerycafe.nl/|https://www.wilsbakerycafe.nl/wbchome|https://www.wilsbakerycafe.nl/media_items/204-06-06-2023-menu-nl
+rest_4239,Wolf Atelier,Amsterdam,NL,https://www.wolfatelier.nl/,yes,,,https://www.wolfatelier.nl/|https://www.wolfatelier.nl/menukaart/|https://www.wolfatelier.nl/wijnkaart/|https://www.wolfatelier.nl/groepsdiner/
+rest_4263,Blossem,Breda,NL,https://restaurantblossem.nl/,,,yes,https://restaurantblossem.nl/|https://restaurantblossem.nl/nl/restaurant|https://restaurantblossem.nl/nl/over-blossem
+rest_4410,Bistro LOF,Leersum,NL,https://parcbroekhuizen.nl/eten-drinken/bistro-lof/,yes,,yes,https://parcbroekhuizen.nl/eten-drinken/bistro-lof/
+rest_4217,Onglet,Maastricht,NL,https://www.onglet.nl/,,,,https://www.onglet.nl/|https://www.onglet.nl/restaurant|https://www.onglet.nl/wijn
+rest_4264,Pikaar,Riethoven,NL,https://www.restaurantpikaar.nl/,,,yes,https://www.restaurantpikaar.nl/|https://www.restaurantpikaar.nl/menu|https://www.restaurantpikaar.nl/faq|https://www.restaurantpikaar.nl/zaal
+rest_4258,Bar Berta,Rotterdam,NL,https://barberta.nl/bar-berta/,,yes,yes,https://barberta.nl/bar-berta/|https://barberta.nl/wp-content/uploads/2026/08/wijnkaart-20260624.pdf|https://barberta.nl/index.php/bar-berta-2/menukaart-bar-berta/|https://barberta.nl/wp-content/uploads/2026/07/Menu-27-07-26-NL-website.pdf
+rest_4224,Héroine,Rotterdam,NL,https://restaurantheroine.nl/,yes,,,https://restaurantheroine.nl/|https://restaurantheroine.nl/restaurant/|https://restaurantheroine.nl/diner/
+rest_4259,Louise Petit,Rotterdam,NL,https://www.louisepetitrestaurant.com/,yes,yes,yes,https://www.louisepetitrestaurant.com/|https://www.louisepetitrestaurant.com/menu|https://www.louisepetitrestaurant.com/groepsreserveringen|https://www.louisepetitrestaurant.com/evenementen|https://www.louisepetitrestaurant.com/_files/ugd/f55f5e_1be7c35d452d4c11a7b668d212827dbe.pdf
+rest_4409,Bar Bet,Utrecht,NL,https://bar-bet.nl/,yes,,yes,https://bar-bet.nl/|https://bar-bet.nl/menu
+rest_4408,Jus & Pepper,Utrecht,NL,https://www.jusenpepper.nl/,,,yes,https://www.jusenpepper.nl/|https://www.jusenpepper.nl/menu|https://www.jusenpepper.nl/livemusicsundays-yRHGo|https://www.jusenpepper.nl/over-ons|https://www.jusenpepper.nl/s/Herfstmenu-2026-NL-Website.pdf
+rest_4265,Roze Gastro,Oslo,NO,https://rozegastro.no/,yes,yes,yes,https://rozegastro.no/
+rest_4243,Bono Lisboa,Lisbon,PT,https://www.bonolisboa.com/,yes,yes,yes,https://www.bonolisboa.com/|https://www.bonolisboa.com/_files/ugd/484bbd_95dcb643ff054993a3b80ee69ad32b6c.pdf
+rest_4242,Da Noi,Lisbon,PT,https://www.danoilisboa.com/,,yes,yes,https://www.danoilisboa.com/|https://www.danoilisboa.com/reservations|https://www.danoilisboa.com/contact
+rest_4241,Familjen,Lisbon,PT,https://www.familjen.pt/,,yes,yes,https://www.familjen.pt/|https://www.familjen.pt/menu|https://www.familjen.pt/s/Familjen-menu-EN-Nov-20.pdf
+rest_4225,Ofício,Lisbon,PT,https://www.paradigma.pt/venues/oficio-lisboa,yes,yes,,https://www.paradigma.pt/venues/oficio-lisboa|https://qrfy.io/p/os0-HHYEN1|https://storage.googleapis.com/qrfyprod/719670e8-e090-47f6-8816-c1a7c541afb5.pdf|https://storage.googleapis.com/qrfyprod/90af928b-7856-45c1-bad8-7f83ae95308e.pdf
+rest_4240,Skizzo,Lisbon,PT,https://www.skizzolisboa.com/,yes,yes,yes,https://www.skizzolisboa.com/|https://www.skizzolisboa.com/reservations
