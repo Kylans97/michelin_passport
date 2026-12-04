@@ -27,7 +27,6 @@ import '../../data/repositories/events_repository.dart';
 import '../../models/event.dart';
 import '../events/event_detail_screen.dart';
 import 'concierge_models.dart';
-import 'concierge_mood_palette.dart';
 
 /// The concierge (product owner, 2026-12-04: "a full screen discover just
 /// asking a few questions with tappable options with different moods they
@@ -75,7 +74,7 @@ class ConciergeScreen extends StatefulWidget {
   State<ConciergeScreen> createState() => _ConciergeScreenState();
 }
 
-enum _Step { mood, cuisine, place, when, results }
+enum _Step { mood, particular, cuisine, place, when, results }
 
 const _countryNames = {
   'NL': 'the Netherlands',
@@ -88,6 +87,9 @@ const _countryNames = {
   'DE': 'Germany',
   'GB': 'the United Kingdom',
 };
+
+const _pageSize = 5;
+const _poolSize = 10;
 
 class _ConciergeScreenState extends State<ConciergeScreen> {
   late final ConciergeRepository _repo =
@@ -112,6 +114,12 @@ class _ConciergeScreenState extends State<ConciergeScreen> {
   bool _locating = false;
   bool _loading = false;
   List<ConciergeSuggestion> _results = const [];
+
+  /// Everything the concierge would choose for these answers, best first
+  /// (up to ten); [_results] is the five on screen. "Not for me" shows the
+  /// next five from here.
+  List<ConciergeSuggestion> _pool = const [];
+  int _round = 0;
   List<Event> _events = const [];
   String? _requestId;
   final Set<String> _saved = {};
@@ -148,11 +156,25 @@ class _ConciergeScreenState extends State<ConciergeScreen> {
 
   void _go(_Step step) => setState(() => _step = step);
 
+  /// Back one question. "Something in particular" is a side step: an
+  /// occasion goes straight to the cuisine, so back from there returns to
+  /// whichever list the answer came from.
+  void _back() => _go(switch (_step) {
+    _Step.cuisine =>
+      conciergeParticulars.contains(_answers.mood)
+          ? _Step.particular
+          : _Step.mood,
+    _Step.particular => _Step.mood,
+    _ => _Step.values[_step.index - 1],
+  });
+
   Future<void> _search() async {
     setState(() {
       _step = _Step.results;
       _loading = true;
       _results = const [];
+      _pool = const [];
+      _round = 0;
       _events = const [];
       _requestId = null;
     });
@@ -162,18 +184,40 @@ class _ConciergeScreenState extends State<ConciergeScreen> {
     ).catchError((Object _) => const <Event>[]);
     List<ConciergeSuggestion> results;
     try {
-      results = await _repo.suggest(asked);
+      results = await _repo.suggest(asked, limit: _poolSize);
     } catch (_) {
       results = const [];
     }
     final events = await eventsFuture;
     if (!mounted) return;
     setState(() {
-      _results = results;
+      _pool = results;
+      _results = results.take(_pageSize).toList();
       _events = events;
       _loading = false;
     });
-    _requestId = await _repo.logRequest(_answers, results);
+    _requestId = await _repo.logRequest(_answers, _results);
+  }
+
+  bool get _hasMore => _pool.length > (_round + 1) * _pageSize;
+
+  /// "Not for me": the next five, logged as a new request that follows the
+  /// one turned down, so what a member skips and what they take after it
+  /// can be read together.
+  Future<void> _notForMe() async {
+    if (!_hasMore) return;
+    HapticFeedback.selectionClick();
+    final previous = _requestId;
+    setState(() {
+      _round++;
+      _results = _pool.skip(_round * _pageSize).take(_pageSize).toList();
+      _requestId = null;
+    });
+    _requestId = await _repo.logRequest(
+      _answers,
+      _results,
+      followsRequestId: previous,
+    );
   }
 
   /// Published events on the chosen day (or the next two weeks without
@@ -330,7 +374,7 @@ class _ConciergeScreenState extends State<ConciergeScreen> {
           children: [
             _TopBar(
               canGoBack: _step != _Step.mood,
-              onBack: () => _go(_Step.values[_step.index - 1]),
+              onBack: _back,
               onClose: () => Navigator.of(context).maybePop(),
               onShare: _step == _Step.results && _results.isNotEmpty
                   ? _shareResults
@@ -350,6 +394,14 @@ class _ConciergeScreenState extends State<ConciergeScreen> {
 
   Widget _body() => switch (_step) {
     _Step.mood => _MoodStep(
+      selected: _answers.mood,
+      onPick: (mood) {
+        _answers = _answers.copyWith(mood: () => mood);
+        _go(_Step.cuisine);
+      },
+      onParticular: () => _go(_Step.particular),
+    ),
+    _Step.particular => _ParticularStep(
       selected: _answers.mood,
       onPick: (mood) {
         _answers = _answers.copyWith(mood: () => mood);
@@ -450,6 +502,10 @@ class _ConciergeScreenState extends State<ConciergeScreen> {
       onOpenEvent: _openEvent,
       loading: _loading,
       results: _results,
+      round: _round,
+      hasMore: _hasMore,
+      onNotForMe: _notForMe,
+      onStartAgain: () => _go(_Step.mood),
       saved: _saved,
       onEdit: _go,
       onOpen: _open,
@@ -561,25 +617,59 @@ class _Question extends StatelessWidget {
 // ── 1 · Mood ───────────────────────────────────────────────────────────
 
 class _MoodStep extends StatelessWidget {
-  const _MoodStep({required this.selected, required this.onPick});
+  const _MoodStep({
+    required this.selected,
+    required this.onPick,
+    required this.onParticular,
+  });
   final ConciergeMood? selected;
   final ValueChanged<ConciergeMood?> onPick;
+  final VoidCallback onParticular;
 
   @override
   Widget build(BuildContext context) => ListView(
     padding: const EdgeInsets.only(bottom: CsSpacing.xl),
     children: [
       const _Question(title: "What's the occasion?"),
-      // With fourteen moods the list scrolls, so the way past the question
-      // sits above it, not under the last tile.
+      Padding(
+        padding: const EdgeInsets.symmetric(
+          horizontal: CsSpacing.pageHorizontal,
+        ),
+        child: LayoutBuilder(
+          builder: (context, c) {
+            final w = (c.maxWidth - CsSpacing.md) / 2;
+            return Wrap(
+              spacing: CsSpacing.md,
+              runSpacing: CsSpacing.md,
+              children: [
+                for (final m in conciergeOccasions)
+                  SizedBox(
+                    width: w,
+                    child: _MoodTile(
+                      mood: m,
+                      selected: selected == m,
+                      onTap: () => onPick(m),
+                    ),
+                  ),
+              ],
+            );
+          },
+        ),
+      ),
+      const SizedBox(height: CsSpacing.lg),
+      _ListRow(
+        label: 'Something in particular',
+        selected: conciergeParticulars.contains(selected),
+        onTap: onParticular,
+      ),
       Align(
         alignment: Alignment.centerLeft,
         child: Padding(
           padding: const EdgeInsets.fromLTRB(
             CsSpacing.pageHorizontal - CsSpacing.sm,
-            0,
+            CsSpacing.base,
             CsSpacing.pageHorizontal,
-            CsSpacing.sm,
+            0,
           ),
           child: TextButton(
             onPressed: () => onPick(null),
@@ -594,37 +684,83 @@ class _MoodStep extends StatelessWidget {
           ),
         ),
       ),
-      Padding(
-        padding: const EdgeInsets.symmetric(
-          horizontal: CsSpacing.pageHorizontal,
-        ),
-        child: LayoutBuilder(
-          builder: (context, c) {
-            final w = (c.maxWidth - CsSpacing.md) / 2;
-            return Wrap(
-              spacing: CsSpacing.md,
-              runSpacing: CsSpacing.md,
-              children: [
-                for (final m in ConciergeMood.values)
-                  SizedBox(
-                    width: w,
-                    child: _MoodTile(
-                      mood: m,
-                      selected: selected == m,
-                      onTap: () => onPick(m),
-                    ),
-                  ),
-              ],
-            );
-          },
-        ),
-      ),
     ],
   );
 }
 
-/// A mood as its two colours and its name, no line under it: the colours
-/// carry the feeling (concierge_mood_palette.dart).
+/// The second, optional list: a feeling or a kind of place. Rows, as every
+/// list of names in the app is (DESIGN.md, Layout).
+class _ParticularStep extends StatelessWidget {
+  const _ParticularStep({required this.selected, required this.onPick});
+  final ConciergeMood? selected;
+  final ValueChanged<ConciergeMood> onPick;
+
+  @override
+  Widget build(BuildContext context) => ListView(
+    padding: const EdgeInsets.only(bottom: CsSpacing.xl),
+    children: [
+      const _Question(title: 'Something in particular?'),
+      for (final m in conciergeParticulars)
+        _ListRow(
+          label: m.label,
+          selected: selected == m,
+          onTap: () => onPick(m),
+        ),
+    ],
+  );
+}
+
+/// A name in Spectral, a hairline under it, a quiet chevron.
+class _ListRow extends StatelessWidget {
+  const _ListRow({
+    required this.label,
+    required this.selected,
+    required this.onTap,
+  });
+  final String label;
+  final bool selected;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+    button: true,
+    selected: selected,
+    label: label,
+    excludeSemantics: true,
+    child: InkWell(
+      onTap: onTap,
+      child: Container(
+        margin: const EdgeInsets.symmetric(
+          horizontal: CsSpacing.pageHorizontal,
+        ),
+        padding: const EdgeInsets.symmetric(vertical: CsSpacing.base),
+        decoration: const BoxDecoration(
+          border: Border(bottom: BorderSide(color: AppColors.hairlineOnGreen)),
+        ),
+        child: Row(
+          children: [
+            Expanded(
+              child: Text(
+                label,
+                style: CsTypography.placeTitle.copyWith(
+                  color: selected
+                      ? AppColors.terracottaOnDark
+                      : AppColors.textOnDark,
+                ),
+              ),
+            ),
+            const Icon(
+              Icons.chevron_right_rounded,
+              color: AppColors.secondaryOnDark,
+            ),
+          ],
+        ),
+      ),
+    ),
+  );
+}
+
+/// An occasion: its name on a quiet raised tile, nothing under it.
 class _MoodTile extends StatelessWidget {
   const _MoodTile({
     required this.mood,
@@ -637,46 +773,33 @@ class _MoodTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final c = moodColours[mood]!;
-    final radius = BorderRadius.circular(16);
+    final radius = BorderRadius.circular(12);
     return Semantics(
       button: true,
       selected: selected,
       label: mood.label,
       excludeSemantics: true,
       child: Material(
-        color: Colors.transparent,
+        color: AppColors.darkGreen,
         borderRadius: radius,
-        child: Ink(
-          decoration: BoxDecoration(
-            borderRadius: radius,
-            gradient: LinearGradient(
-              begin: Alignment.topLeft,
-              end: Alignment.bottomRight,
-              colors: [c.deep, c.deep, c.light],
-              stops: const [0, 0.35, 1],
-            ),
-          ),
-          child: InkWell(
-            borderRadius: radius,
-            onTap: onTap,
-            child: Container(
-              constraints: const BoxConstraints(minHeight: 92),
-              padding: const EdgeInsets.all(CsSpacing.base),
-              alignment: Alignment.topLeft,
-              decoration: BoxDecoration(
-                borderRadius: radius,
-                border: Border.all(
-                  color: selected ? AppColors.ivory : AppColors.hairlineOnGreen,
-                  width: selected ? 2 : 1,
-                ),
+        child: InkWell(
+          borderRadius: radius,
+          onTap: onTap,
+          child: Container(
+            height: 120,
+            padding: const EdgeInsets.all(CsSpacing.base),
+            alignment: Alignment.bottomLeft,
+            decoration: BoxDecoration(
+              borderRadius: radius,
+              border: Border.all(
+                color: selected ? AppColors.ivory : AppColors.hairlineOnGreen,
+                width: selected ? 1.5 : 1,
               ),
-              child: Text(
-                mood.label,
-                style: CsTypography.bodyMedium.copyWith(
-                  color: AppColors.ivory,
-                  fontSize: 16,
-                ),
+            ),
+            child: Text(
+              mood.label,
+              style: CsTypography.placeTitle.copyWith(
+                color: AppColors.textOnDark,
               ),
             ),
           ),
@@ -1104,6 +1227,10 @@ class _ResultsStep extends StatelessWidget {
     required this.onOpenEvent,
     required this.loading,
     required this.results,
+    required this.round,
+    required this.hasMore,
+    required this.onNotForMe,
+    required this.onStartAgain,
     required this.saved,
     required this.onEdit,
     required this.onOpen,
@@ -1118,6 +1245,10 @@ class _ResultsStep extends StatelessWidget {
   final ValueChanged<Event> onOpenEvent;
   final bool loading;
   final List<ConciergeSuggestion> results;
+  final int round;
+  final bool hasMore;
+  final VoidCallback onNotForMe;
+  final VoidCallback onStartAgain;
   final Set<String> saved;
   final ValueChanged<_Step> onEdit;
   final ValueChanged<ConciergeSuggestion> onOpen;
@@ -1141,7 +1272,9 @@ class _ResultsStep extends StatelessWidget {
       (conciergeDayLabel(answers, now), _Step.when),
     ];
     return ListView(
-      padding: const EdgeInsets.only(bottom: CsSpacing.xl),
+      // A new key per round starts the next five at the top.
+      key: ValueKey(round),
+      padding: const EdgeInsets.only(bottom: CsSpacing.hero),
       children: [
         Padding(
           padding: const EdgeInsets.fromLTRB(
@@ -1171,7 +1304,7 @@ class _ResultsStep extends StatelessWidget {
         else ...[
           // Events first: a four hands or a winemaker dinner on the day
           // and in the place asked about is the rarest thing to offer.
-          if (events.isNotEmpty) ...[
+          if (events.isNotEmpty && round == 0) ...[
             _Question(
               title: answers.date == null ? 'Coming up' : 'On that day',
             ),
@@ -1183,7 +1316,9 @@ class _ResultsStep extends StatelessWidget {
             _Empty(answers: answers, onWiden: onWiden)
           else
             _Question(
-              title: results.length == 1
+              title: round > 0
+                  ? 'Five more'
+                  : results.length == 1
                   ? 'One place for you'
                   : '${results.length} places for you',
             ),
@@ -1198,6 +1333,12 @@ class _ResultsStep extends StatelessWidget {
                   ? null
                   : () => onBook(s),
               onSave: () => onSave(s),
+            ),
+          if (results.isNotEmpty)
+            _NotForMe(
+              hasMore: hasMore,
+              onNotForMe: onNotForMe,
+              onStartAgain: onStartAgain,
             ),
         ],
       ],
@@ -1245,6 +1386,73 @@ class _Empty extends StatelessWidget {
   }
 }
 
+/// At the foot of the list: none of these. The next five while there are
+/// any; after that, a way back to the questions rather than weaker places.
+class _NotForMe extends StatelessWidget {
+  const _NotForMe({
+    required this.hasMore,
+    required this.onNotForMe,
+    required this.onStartAgain,
+  });
+  final bool hasMore;
+  final VoidCallback onNotForMe;
+  final VoidCallback onStartAgain;
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.fromLTRB(
+      CsSpacing.pageHorizontal,
+      CsSpacing.sm,
+      CsSpacing.pageHorizontal,
+      0,
+    ),
+    child: hasMore
+        ? OutlinedButton(
+            onPressed: onNotForMe,
+            style: OutlinedButton.styleFrom(
+              foregroundColor: AppColors.ivory,
+              side: const BorderSide(color: AppColors.hairlineOnGreen),
+              minimumSize: const Size.fromHeight(52),
+              shape: const StadiumBorder(),
+              textStyle: CsTypography.bodyMedium,
+            ),
+            child: const Text('Not for me'),
+          )
+        : Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                "That's all we would choose for this.",
+                style: CsTypography.editorialLead().copyWith(
+                  color: AppColors.textOnDark,
+                ),
+              ),
+              const SizedBox(height: CsSpacing.sm),
+              TextButton(
+                onPressed: onStartAgain,
+                style: TextButton.styleFrom(
+                  padding: EdgeInsets.zero,
+                  foregroundColor: AppColors.ivory,
+                ),
+                child: Text(
+                  'Change the occasion',
+                  style: CsTypography.bodyMedium.copyWith(
+                    color: AppColors.ivory,
+                    decoration: TextDecoration.underline,
+                    decorationColor: AppColors.ivory,
+                  ),
+                ),
+              ),
+            ],
+          ),
+  );
+}
+
+/// One suggestion as an editorial block on the green ground (DESIGN.md,
+/// Components): the venue's photo or its drawing full width with the name
+/// set over a soft fade, then the day's facts and the price in one quiet
+/// line, and the two actions as text and a glyph rather than a pair of
+/// buttons.
 class _SuggestionCard extends StatelessWidget {
   const _SuggestionCard({
     required this.suggestion,
@@ -1266,134 +1474,147 @@ class _SuggestionCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final r = suggestion.restaurant;
     final facts = conciergeFactsLine(suggestion, date);
-    final signal = conciergeSignalLine(suggestion);
+    final radius = BorderRadius.circular(12);
     return Padding(
       padding: const EdgeInsets.fromLTRB(
         CsSpacing.pageHorizontal,
         0,
         CsSpacing.pageHorizontal,
-        CsSpacing.md,
+        CsSpacing.section,
       ),
-      child: Material(
-        color: AppColors.card,
-        borderRadius: BorderRadius.circular(18),
-        child: InkWell(
-          borderRadius: BorderRadius.circular(18),
-          onTap: onOpen,
-          child: Padding(
-            padding: const EdgeInsets.all(CsSpacing.md),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                Row(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    VenueThumbnail(
-                      imageUrl: r.cardImageUrl,
-                      drawing: HeaderDrawing.restaurant(r.id),
-                      framing: r.cardFraming,
-                      size: 76,
-                    ),
-                    const SizedBox(width: CsSpacing.md),
-                    Expanded(
-                      child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
-                        children: [
-                          Text(
-                            r.name,
-                            style: CsTypography.placeTitle.copyWith(
-                              fontSize: 18,
-                            ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Semantics(
+            button: true,
+            label: 'Open ${r.name}',
+            child: GestureDetector(
+              onTap: onOpen,
+              child: ClipRRect(
+                borderRadius: radius,
+                child: AspectRatio(
+                  aspectRatio: 16 / 9,
+                  child: Stack(
+                    fit: StackFit.expand,
+                    children: [
+                      // The venue's own photo, or its drawing lit warm as on
+                      // every other card (candlelight, lit windows).
+                      if (r.cardImageUrl == null || r.cardImageUrl!.isEmpty)
+                        CsHeaderDrawing(
+                          drawing: HeaderDrawing.restaurant(r.id),
+                          warm: true,
+                        )
+                      else
+                        LayoutBuilder(
+                          builder: (context, c) => VenueThumbnail(
+                            imageUrl: r.cardImageUrl,
+                            drawing: HeaderDrawing.restaurant(r.id),
+                            framing: r.cardFraming,
+                            width: c.maxWidth,
+                            height: c.maxHeight,
+                            borderRadius: BorderRadius.zero,
                           ),
-                          const SizedBox(height: CsSpacing.xs),
-                          Row(
-                            children: [
-                              if (r.hasMichelinStar) ...[
-                                StarRow(count: r.michelinStars!, size: 11),
-                                const SizedBox(width: CsSpacing.sm),
-                              ],
-                              Expanded(
-                                child: Text(
-                                  r.cityName,
-                                  maxLines: 1,
-                                  overflow: TextOverflow.ellipsis,
-                                  style: CsTypography.metadata,
+                        ),
+                      // A soft fade toward dark green, only to keep the
+                      // name legible over the image.
+                      const DecoratedBox(
+                        decoration: BoxDecoration(
+                          gradient: LinearGradient(
+                            begin: Alignment.topCenter,
+                            end: Alignment.bottomCenter,
+                            colors: [Color(0x000E241F), Color(0xD90E241F)],
+                            stops: [0.45, 1],
+                          ),
+                        ),
+                      ),
+                      Positioned(
+                        left: CsSpacing.base,
+                        right: CsSpacing.base,
+                        bottom: CsSpacing.base,
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              r.name,
+                              maxLines: 2,
+                              overflow: TextOverflow.ellipsis,
+                              style: CsTypography.sectionTitle.copyWith(
+                                color: AppColors.textOnDark,
+                              ),
+                            ),
+                            const SizedBox(height: CsSpacing.xs),
+                            Row(
+                              children: [
+                                if (r.hasMichelinStar) ...[
+                                  StarRow(count: r.michelinStars!, size: 11),
+                                  const SizedBox(width: CsSpacing.sm),
+                                ],
+                                Expanded(
+                                  child: Text(
+                                    r.cityName,
+                                    maxLines: 1,
+                                    overflow: TextOverflow.ellipsis,
+                                    style: CsTypography.metadata.copyWith(
+                                      color: AppColors.textOnDark,
+                                    ),
+                                  ),
                                 ),
-                              ),
-                            ],
-                          ),
-                          if (suggestion.reason != null) ...[
-                            const SizedBox(height: CsSpacing.sm),
-                            Text(
-                              suggestion.reason!,
-                              style: CsTypography.metadata.copyWith(
-                                color: AppColors.textPrimary,
-                                fontStyle: FontStyle.italic,
-                              ),
+                              ],
                             ),
                           ],
-                          if (signal != null) ...[
-                            const SizedBox(height: CsSpacing.xs),
-                            Text(signal, style: CsTypography.metadata),
-                          ],
-                          if (facts != null) ...[
-                            const SizedBox(height: CsSpacing.xs),
-                            Text(
-                              facts,
-                              style: CsTypography.metadata.copyWith(
-                                color:
-                                    suggestion.openState ==
-                                        ConciergeOpenState.unknown
-                                    ? AppColors.taupe
-                                    : AppColors.textSecondary,
-                              ),
-                            ),
-                          ],
-                        ],
+                        ),
                       ),
-                    ),
-                  ],
+                    ],
+                  ),
                 ),
-                const SizedBox(height: CsSpacing.md),
-                Row(
-                  children: [
-                    if (onBook != null)
-                      Expanded(
-                        child: FilledButton(
-                          onPressed: onBook,
-                          style: FilledButton.styleFrom(
-                            backgroundColor: AppColors.deepGreen,
-                            foregroundColor: AppColors.ivory,
-                            minimumSize: const Size.fromHeight(44),
-                            shape: const StadiumBorder(),
-                          ),
-                          child: const Text('Book'),
-                        ),
-                      ),
-                    if (onBook != null) const SizedBox(width: CsSpacing.sm),
-                    SizedBox(
-                      height: 44,
-                      child: OutlinedButton.icon(
-                        onPressed: saved ? null : onSave,
-                        icon: Icon(
-                          saved
-                              ? Icons.bookmark_rounded
-                              : Icons.bookmark_border_rounded,
-                          size: 18,
-                        ),
-                        label: Text(saved ? 'Saved' : 'Save'),
-                        style: OutlinedButton.styleFrom(
-                          foregroundColor: AppColors.deepGreen,
-                          shape: const StadiumBorder(),
-                        ),
-                      ),
-                    ),
-                  ],
-                ),
-              ],
+              ),
             ),
           ),
-        ),
+          // Why the concierge chose it (the occasion, friends, members)
+          // stays in the background (product owner, 2026-12-04): under
+          // the image only the day's facts and the price.
+          if (facts != null) ...[
+            const SizedBox(height: CsSpacing.md),
+            Text(
+              facts,
+              style: CsTypography.metadata.copyWith(
+                color: AppColors.secondaryOnDark,
+              ),
+            ),
+          ],
+          const SizedBox(height: CsSpacing.sm),
+          Row(
+            children: [
+              if (onBook != null)
+                TextButton.icon(
+                  onPressed: onBook,
+                  style: TextButton.styleFrom(
+                    foregroundColor: AppColors.ivory,
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 0,
+                      vertical: CsSpacing.sm,
+                    ),
+                    textStyle: CsTypography.bodyMedium,
+                  ),
+                  iconAlignment: IconAlignment.end,
+                  icon: const Icon(Icons.north_east_rounded, size: 16),
+                  label: const Text('Book'),
+                ),
+              const Spacer(),
+              IconButton(
+                onPressed: saved ? null : onSave,
+                tooltip: saved ? 'Saved' : 'Save',
+                color: AppColors.ivory,
+                disabledColor: AppColors.ivory,
+                icon: Icon(
+                  saved
+                      ? Icons.bookmark_rounded
+                      : Icons.bookmark_border_rounded,
+                ),
+              ),
+            ],
+          ),
+        ],
       ),
     );
   }

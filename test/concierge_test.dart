@@ -29,6 +29,7 @@ class _FakeRepo extends ConciergeRepository {
   final String? diet;
   final List<ConciergeAnswers> asked = [];
   final List<ConciergeAction> actions = [];
+  final List<(int, String?)> requests = [];
 
   @override
   Future<List<ConciergeSuggestion>> suggest(
@@ -48,8 +49,12 @@ class _FakeRepo extends ConciergeRepository {
   @override
   Future<String?> logRequest(
     ConciergeAnswers answers,
-    List<ConciergeSuggestion> results,
-  ) async => 'request-1';
+    List<ConciergeSuggestion> results, {
+    String? followsRequestId,
+  }) async {
+    requests.add((results.length, followsRequestId));
+    return 'request-${requests.length}';
+  }
 
   @override
   Future<void> logOutcome({
@@ -141,6 +146,14 @@ void main() {
       );
     });
 
+    test('the two lists hold every mood once', () {
+      expect({
+        ...conciergeOccasions,
+        ...conciergeParticulars,
+      }, ConciergeMood.values.toSet());
+      expect(conciergeOccasions.length + conciergeParticulars.length, 14);
+    });
+
     test('every mood has a reason line and the slugs match the table', () {
       expect(ConciergeMood.values.length, 14);
       for (final m in ConciergeMood.values) {
@@ -196,7 +209,8 @@ void main() {
         expect(repo.asked.single.cuisineFamilies, {'japanese'});
         expect(repo.asked.single.place.kind, ConciergePlaceKind.near);
         expect(find.text('Tacite'), findsOneWidget);
-        expect(find.text('Recommended by Sophie'), findsOneWidget);
+        // The reason is for ranking only, not shown on the card.
+        expect(find.text('Recommended by Sophie'), findsNothing);
         expect(find.text('Date night'), findsOneWidget); // the chip
         expect(find.text('1 cuisine'), findsOneWidget);
         expect(find.text('Near me'), findsOneWidget);
@@ -206,6 +220,8 @@ void main() {
     testWidgets('every question can be skipped', (tester) async {
       final repo = _FakeRepo();
       await tester.pumpWidget(_app(repo));
+      await tester.pumpAndSettle();
+      await tester.ensureVisible(find.text('Surprise me'));
       await tester.pumpAndSettle();
       await tester.tap(find.text('Surprise me'));
       await tester.pumpAndSettle();
@@ -225,6 +241,10 @@ void main() {
     ) async {
       final repo = _FakeRepo();
       await tester.pumpWidget(_app(repo));
+      await tester.pumpAndSettle();
+      await tester.ensureVisible(find.text('Something in particular'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Something in particular'));
       await tester.pumpAndSettle();
       await tester.tap(find.text('Cosy night'));
       await tester.pumpAndSettle();
@@ -258,6 +278,10 @@ void main() {
       );
       await tester.pumpWidget(_app(repo));
       await tester.pumpAndSettle();
+      await tester.ensureVisible(find.text('Something in particular'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Something in particular'));
+      await tester.pumpAndSettle();
       await tester.tap(find.text('Wine first'));
       await tester.pumpAndSettle();
       await tester.tap(find.text('Anything'));
@@ -271,11 +295,76 @@ void main() {
       expect(find.text('What would you like to eat?'), findsOneWidget);
     });
 
+    testWidgets('Not for me shows the next five and logs them as a follow up', (
+      tester,
+    ) async {
+      final repo = _FakeRepo(
+        results: [
+          for (var i = 1; i <= 10; i++)
+            ConciergeSuggestion(
+              restaurant: _restaurant('r$i', 'Place $i'),
+              rank: i,
+              reason: null,
+            ),
+        ],
+      );
+      await tester.pumpWidget(_app(repo));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Celebrate'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Anything'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Anywhere'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Any day'));
+      await tester.pumpAndSettle();
+      expect(find.text('Place 1'), findsOneWidget);
+      expect(find.text('Place 6'), findsNothing);
+      await tester.scrollUntilVisible(
+        find.text('Not for me'),
+        400,
+        scrollable: find.byType(Scrollable).last,
+      );
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Not for me'));
+      await tester.pumpAndSettle();
+      expect(find.text('Place 1'), findsNothing);
+      expect(find.text('Place 6'), findsOneWidget);
+      expect(find.text('Five more'), findsOneWidget);
+      // The first round, then the second following it.
+      expect(repo.requests, [(5, null), (5, 'request-1')]);
+      // Nothing after ten: a way back to the questions instead.
+      await tester.scrollUntilVisible(
+        find.text('Change the occasion'),
+        400,
+        scrollable: find.byType(Scrollable).last,
+      );
+      expect(find.text('Not for me'), findsNothing);
+    });
+
+    testWidgets('six occasions first, the rest behind one row', (tester) async {
+      await tester.pumpWidget(_app(_FakeRepo()));
+      await tester.pumpAndSettle();
+      for (final m in conciergeOccasions) {
+        expect(find.text(m.label), findsOneWidget);
+      }
+      expect(find.text('Cosy night'), findsNothing);
+      await tester.ensureVisible(find.text('Something in particular'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Something in particular'));
+      await tester.pumpAndSettle();
+      for (final m in conciergeParticulars) {
+        expect(find.text(m.label), findsOneWidget);
+      }
+    });
+
     testWidgets('a dietary preference is shown and can be set aside', (
       tester,
     ) async {
       final repo = _FakeRepo(diet: 'vegetarian');
       await tester.pumpWidget(_app(repo));
+      await tester.pumpAndSettle();
+      await tester.ensureVisible(find.text('Surprise me'));
       await tester.pumpAndSettle();
       await tester.tap(find.text('Surprise me'));
       await tester.pumpAndSettle();
@@ -320,6 +409,8 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
+      await tester.ensureVisible(find.text('Surprise me'));
+      await tester.pumpAndSettle();
       await tester.tap(find.text('Surprise me'));
       await tester.pumpAndSettle();
       await tester.tap(find.text('Anything'));
@@ -327,6 +418,8 @@ void main() {
       await tester.tap(find.text('Anywhere'));
       await tester.pumpAndSettle();
       await tester.tap(find.text('Any day'));
+      await tester.pumpAndSettle();
+      await tester.ensureVisible(find.text('Book'));
       await tester.pumpAndSettle();
       await tester.tap(find.text('Book'));
       await tester.pumpAndSettle();
@@ -430,6 +523,29 @@ void main() {
       expect(conciergeSignalLine(s()), isNull);
     });
 
+    test('the line under a reason does not repeat it', () {
+      final base = ConciergeSuggestion(
+        restaurant: _restaurant('a', 'Tacite'),
+        rank: 1,
+        reason: 'A friend loved it',
+        reasonKind: 'friends_loved',
+        friendCount: 1,
+        friendAvg: 9.4,
+        memberCount: 12,
+        memberAvg: 9.0,
+      );
+      expect(conciergeSignalLine(base), 'Friends 9.4    Members 9.0 (12)');
+      final members = ConciergeSuggestion(
+        restaurant: _restaurant('a', 'Tacite'),
+        rank: 1,
+        reason: 'Members rate it 9.0',
+        reasonKind: 'members_rate',
+        memberCount: 12,
+        memberAvg: 9.0,
+      );
+      expect(conciergeSignalLine(members), isNull);
+    });
+
     test('a friend who loved it says when', () {
       expect(
         conciergeReasonLine(
@@ -500,6 +616,8 @@ void main() {
       final repo = _FakeRepo();
       await tester.pumpWidget(_app(repo));
       await tester.pumpAndSettle();
+      await tester.ensureVisible(find.text('Surprise me'));
+      await tester.pumpAndSettle();
       await tester.tap(find.text('Surprise me'));
       await tester.pumpAndSettle();
       await tester.tap(find.text('Anything'));
@@ -547,6 +665,8 @@ void main() {
           ],
         ),
       );
+      await tester.pumpAndSettle();
+      await tester.ensureVisible(find.text('Surprise me'));
       await tester.pumpAndSettle();
       await tester.tap(find.text('Surprise me'));
       await tester.pumpAndSettle();

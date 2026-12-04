@@ -34,6 +34,31 @@ enum ConciergeMood {
   }
 }
 
+/// The first question, what the occasion is: six answers, so they fit on
+/// one screen without scrolling (product owner, 2026-12-04: "teveel
+/// categorieen, wellicht opdelen in 2 stukken").
+const conciergeOccasions = [
+  ConciergeMood.celebrate,
+  ConciergeMood.dateNight,
+  ConciergeMood.withFriends,
+  ConciergeMood.businessLunch,
+  ConciergeMood.longLunch,
+  ConciergeMood.easyWeeknight,
+];
+
+/// The rest, behind "Something in particular": a feeling or a kind of
+/// place rather than an occasion. Still one answer, like the occasions.
+const conciergeParticulars = [
+  ConciergeMood.cosyNight,
+  ConciergeMood.wineFirst,
+  ConciergeMood.chefsTable,
+  ConciergeMood.somethingNew,
+  ConciergeMood.historicSetting,
+  ConciergeMood.lateTable,
+  ConciergeMood.worthTheJourney,
+  ConciergeMood.cocktailsDance,
+];
+
 enum ConciergePlaceKind {
   near('near'),
   city('city'),
@@ -163,6 +188,7 @@ class ConciergeSuggestion {
     required this.restaurant,
     required this.rank,
     required this.reason,
+    this.reasonKind,
     this.openState,
     this.timesKind,
     this.timesFrom,
@@ -179,6 +205,10 @@ class ConciergeSuggestion {
 
   /// One short line on why it fits, or null when there is none to give.
   final String? reason;
+
+  /// What [reason] rests on (friends_loved, members_rate, mood, ...), so
+  /// the line under it does not say the same thing again.
+  final String? reasonKind;
 
   /// For the chosen day: open (its own hours or arrival times show a
   /// service) or unknown (it publishes neither). Null without a day.
@@ -242,12 +272,17 @@ String? conciergeFactsLine(ConciergeSuggestion s, DateTime? date) {
 String? conciergeSignalLine(ConciergeSuggestion s) {
   final parts = <String>[];
   if (s.friendCount > 0 && s.friendAvg != null) {
+    // "A friend loved it" already says how many: then only their score.
     parts.add(
-      '${s.friendCount} ${s.friendCount == 1 ? 'friend' : 'friends'} · '
-      '${s.friendAvg!.toStringAsFixed(1)}',
+      s.reasonKind == 'friends_loved'
+          ? 'Friends ${s.friendAvg!.toStringAsFixed(1)}'
+          : '${s.friendCount} ${s.friendCount == 1 ? 'friend' : 'friends'} · '
+                '${s.friendAvg!.toStringAsFixed(1)}',
     );
   }
-  if (s.memberCount != null && s.memberAvg != null) {
+  if (s.memberCount != null &&
+      s.memberAvg != null &&
+      s.reasonKind != 'members_rate') {
     parts.add('Members ${s.memberAvg!.toStringAsFixed(1)} (${s.memberCount})');
   }
   return parts.isEmpty ? null : parts.join('    ');

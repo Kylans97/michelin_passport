@@ -134,6 +134,7 @@ class ConciergeRepository {
               lovedName: p.ref == null ? null : lovedNames[p.ref],
               when: p.when,
             ),
+            reasonKind: p.kind,
             openState: p.open,
             timesKind: p.timesKind,
             timesFrom: p.timesFrom,
@@ -237,27 +238,53 @@ class ConciergeRepository {
 
   /// Records what was asked and what came back; returns its id for the
   /// outcomes, or null when it could not be written.
+  ///
+  /// [followsRequestId] is the request the member turned down with "Not for
+  /// me"; this one holds the next places. The day, moment, party and the
+  /// link need migration 20261102440000; until it is applied the row is
+  /// written without them.
   Future<String?> logRequest(
     ConciergeAnswers answers,
-    List<ConciergeSuggestion> results,
-  ) async {
+    List<ConciergeSuggestion> results, {
+    String? followsRequestId,
+  }) async {
     if (_userId == null) return null;
+    final d = answers.date;
+    final base = {
+      'mood': answers.mood?.slug,
+      'cuisine_families': answers.cuisineFamilies.toList(),
+      'place_kind': answers.place.kind.wireName,
+      'city_id': answers.place.cityId,
+      'country_code': answers.place.countryCode,
+      'vegetarian': answers.vegetarian ?? false,
+      'vegan': answers.vegan ?? false,
+      'result_ids': [for (final s in results) s.restaurant.id],
+    };
+    final extra = {
+      'follows_request_id': followsRequestId,
+      'request_date': d == null
+          ? null
+          : '${d.year.toString().padLeft(4, '0')}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}',
+      'slot': d == null ? null : answers.slot.wireName,
+      'party_size': d == null ? null : answers.partySize,
+    };
+    Future<String> insert(Map<String, dynamic> row) async =>
+        (await _client
+                .from('concierge_requests')
+                .insert(row)
+                .select('id')
+                .single())['id']
+            as String;
     try {
-      final row = await _client
-          .from('concierge_requests')
-          .insert({
-            'mood': answers.mood?.slug,
-            'cuisine_families': answers.cuisineFamilies.toList(),
-            'place_kind': answers.place.kind.wireName,
-            'city_id': answers.place.cityId,
-            'country_code': answers.place.countryCode,
-            'vegetarian': answers.vegetarian ?? false,
-            'vegan': answers.vegan ?? false,
-            'result_ids': [for (final s in results) s.restaurant.id],
-          })
-          .select('id')
-          .single();
-      return row['id'] as String;
+      return await insert({...base, ...extra});
+    } on PostgrestException catch (e) {
+      // PGRST204: a column the database does not have yet.
+      if (e.code != 'PGRST204') return null;
+      try {
+        return await insert(base);
+      } catch (_) {
+        return null;
+      }
     } catch (_) {
       return null;
     }
