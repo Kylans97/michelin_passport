@@ -2,6 +2,7 @@ import 'package:url_launcher/url_launcher.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import '../../../core/constants/app_colors.dart';
+import '../../../core/theme/cs_fonts.dart';
 import '../../../core/theme/cs_spacing.dart';
 import '../../../core/theme/cs_typography.dart';
 import '../../../core/widgets/cs_image_placeholder.dart'
@@ -240,19 +241,51 @@ class AuthTermsAgreement extends StatelessWidget {
 /// "Some evenings only happen once", in one drawing.
 const String csWordmarkAssetPath = 'assets/branding/wordmark-ivory.svg';
 
-/// The entrance's brand moment since 2026-11-22: the official lockup on
-/// its own (product owner: "you're using the wrong Mantelier Logo, please
-/// use the right one"), which already carries the emblem and the tagline.
+/// The emblem on its own, cut from the official lockup.
+const String csEmblemAssetPath = 'assets/branding/emblem-ivory.svg';
+
+/// The name "Mantelier" on its own, cut from the official lockup, so the
+/// lettering is exactly the brand's.
+const String csNameAssetPath = 'assets/branding/name-ivory.svg';
+
+/// The entrance's brand moment, stacked: the emblem, "Mantelier" under it,
+/// and "For the experiences worth remembering" as a second title (product
+/// owner, 2026-12-04: "can we do Mantelier and then as sentence instead of
+/// some evening only happens once - For the experiences worth
+/// remembering", then "put Mantelier with the logo on top and make the
+/// small case sentence right below like a second title, make it bigger
+/// and more clear. That probably means removing the split bar between the
+/// logo and the mantelier name"). The emblem and the name are the official
+/// lockup's own drawings, taken apart; the rule between them is gone.
 class AuthBrandLockup extends StatelessWidget {
   const AuthBrandLockup({super.key});
 
+  static const line = 'For the experiences worth remembering';
+
   @override
-  Widget build(BuildContext context) => SvgPicture.asset(
-    csWordmarkAssetPath,
-    width: 300,
-    height: 100,
-    fit: BoxFit.contain,
-    semanticsLabel: 'Mantelier. Some evenings only happen once',
+  Widget build(BuildContext context) => Semantics(
+    label: 'Mantelier. $line',
+    child: ExcludeSemantics(
+      child: Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          SvgPicture.asset(csEmblemAssetPath, height: 66),
+          const SizedBox(height: CsSpacing.lg),
+          SvgPicture.asset(csNameAssetPath, height: 30),
+          const SizedBox(height: CsSpacing.md),
+          Text(
+            line,
+            textAlign: TextAlign.center,
+            style: CsFonts.serif(
+              fontSize: 18,
+              height: 1.3,
+              color: AppColors.textOnDark.withValues(alpha: 0.94),
+              shadows: const [Shadow(color: Color(0x80000000), blurRadius: 16)],
+            ),
+          ),
+        ],
+      ),
+    ),
   );
 }
 

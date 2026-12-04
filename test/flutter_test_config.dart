@@ -2,6 +2,8 @@ import 'dart:async';
 import 'dart:io';
 import 'dart:ui' as ui;
 
+import 'package:michelin_passport/features/auth/widgets/login_backdrop.dart';
+
 /// Loads the app's two bundled typefaces (pubspec.yaml's `fonts:`) before
 /// every test file, so layout and overflow assertions measure the real
 /// Spectral and Hanken Grotesk glyphs. Without this, `flutter test` sets
@@ -33,5 +35,8 @@ Future<void> testExecutable(FutureOr<void> Function() testMain) async {
       await ui.loadFontFromList(bytes, fontFamily: family);
     }
   }
+  // The login backdrop loops forever by design; held still here so the
+  // auth tests' pumpAndSettle can settle. Its own test turns it back on.
+  LoginBackdrop.motion = false;
   await testMain();
 }

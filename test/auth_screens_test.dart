@@ -20,7 +20,9 @@ Widget _wrap(Widget child) => MaterialApp(home: child);
 
 void main() {
   group('LoginScreen, the entrance', () {
-    testWidgets('the official lockup on deep green', (tester) async {
+    testWidgets('the emblem, the name and the second title on deep green', (
+      tester,
+    ) async {
       await tester.pumpWidget(_wrap(const LoginScreen(showApple: false)));
       final scaffold = tester.widget<Scaffold>(find.byType(Scaffold).first);
       expect(scaffold.backgroundColor, AppColors.deepGreen);
@@ -28,7 +30,11 @@ void main() {
           .widgetList<SvgPicture>(find.byType(SvgPicture))
           .map((p) => (p.bytesLoader as SvgAssetLoader).assetName)
           .toList();
-      expect(assets, [csWordmarkAssetPath]);
+      expect(assets, [csEmblemAssetPath, csNameAssetPath]);
+      expect(
+        find.text('For the experiences worth remembering'),
+        findsOneWidget,
+      );
       expect(tester.takeException(), isNull);
     });
 

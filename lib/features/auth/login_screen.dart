@@ -1,6 +1,7 @@
 import 'dart:io' show Platform;
 
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 import 'package:sign_in_with_apple/sign_in_with_apple.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/constants/app_colors.dart';
@@ -11,6 +12,7 @@ import '../invites/invite_link_banner.dart';
 import 'email_code_screen.dart';
 import 'password_sign_in_screen.dart';
 import 'widgets/auth_presentation.dart';
+import 'widgets/login_backdrop.dart';
 
 /// The entrance to Mantelier. Since the sign-up flow of 2026-11-22 (the
 /// canvas at https://claude.ai/artifact/52X3JjNRkYriERiRx2odGe, product
@@ -83,105 +85,105 @@ class _LoginScreenState extends State<LoginScreen> {
     final showApple = widget.showApple ?? Platform.isIOS;
     // A real Scaffold: LoginScreen is MaterialApp.home via AuthGate's
     // session-null branch, with no Material ancestor above it.
-    return Scaffold(
-      backgroundColor: AppColors.deepGreen,
-      body: DecoratedBox(
-        decoration: const BoxDecoration(
-          gradient: RadialGradient(
-            center: Alignment(0, -0.6),
-            radius: 1.2,
-            colors: [
-              AppColors.forestGreen,
-              AppColors.deepGreen,
-              AppColors.darkGreen,
-            ],
-            stops: [0, 0.55, 1],
-          ),
-        ),
-        child: SafeArea(
-          child: LayoutBuilder(
-            builder: (context, constraints) => SingleChildScrollView(
-              child: ConstrainedBox(
-                constraints: BoxConstraints(minHeight: constraints.maxHeight),
-                child: IntrinsicHeight(
-                  child: Padding(
-                    padding: const EdgeInsets.fromLTRB(
-                      CsSpacing.xl,
-                      CsSpacing.xxl,
-                      CsSpacing.xl,
-                      CsSpacing.xl,
+    // Light status bar icons over the photographs, whatever the screen
+    // before set.
+    return AnnotatedRegion<SystemUiOverlayStyle>(
+      value: SystemUiOverlayStyle.light,
+      child: Scaffold(
+        backgroundColor: AppColors.deepGreen,
+        body: Stack(
+          fit: StackFit.expand,
+          children: [
+            const LoginBackdrop(),
+            SafeArea(
+              child: LayoutBuilder(
+                builder: (context, constraints) => SingleChildScrollView(
+                  child: ConstrainedBox(
+                    constraints: BoxConstraints(
+                      minHeight: constraints.maxHeight,
                     ),
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.stretch,
-                      children: [
-                        if (widget.notice != null)
-                          AuthNoticeBanner(message: widget.notice!),
-                        const InviteLinkBanner(),
-                        const Spacer(),
-                        const AuthBrandLockup(),
-                        const Spacer(),
-                        const SizedBox(height: CsSpacing.section),
-                        if (_error != null) ...[
-                          AuthErrorBanner(message: _error!),
-                          const SizedBox(height: CsSpacing.base),
-                        ],
-                        if (showApple) ...[
-                          SizedBox(
-                            height: 54,
-                            child: SignInWithAppleButton(
-                              text: 'Continue with Apple',
-                              style: SignInWithAppleButtonStyle.white,
-                              borderRadius: const BorderRadius.all(
-                                Radius.circular(27),
-                              ),
-                              onPressed: _appleLoading
-                                  ? () {}
-                                  : _continueWithApple,
-                            ),
-                          ),
-                          const SizedBox(height: CsSpacing.md),
-                        ],
-                        SizedBox(
-                          height: 54,
-                          child: OutlinedButton(
-                            onPressed: () => _push(const EmailCodeScreen()),
-                            style: OutlinedButton.styleFrom(
-                              foregroundColor: AppColors.textOnDark,
-                              side: BorderSide(
-                                color: AppColors.textOnDark.withValues(
-                                  alpha: 0.35,
+                    child: IntrinsicHeight(
+                      child: Padding(
+                        padding: const EdgeInsets.fromLTRB(
+                          CsSpacing.xl,
+                          CsSpacing.xxl,
+                          CsSpacing.xl,
+                          CsSpacing.xl,
+                        ),
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.stretch,
+                          children: [
+                            if (widget.notice != null)
+                              AuthNoticeBanner(message: widget.notice!),
+                            const InviteLinkBanner(),
+                            const Spacer(),
+                            const AuthBrandLockup(),
+                            const Spacer(flex: 3),
+                            const SizedBox(height: CsSpacing.section),
+                            if (_error != null) ...[
+                              AuthErrorBanner(message: _error!),
+                              const SizedBox(height: CsSpacing.base),
+                            ],
+                            if (showApple) ...[
+                              SizedBox(
+                                height: 54,
+                                child: SignInWithAppleButton(
+                                  text: 'Continue with Apple',
+                                  style: SignInWithAppleButtonStyle.white,
+                                  borderRadius: const BorderRadius.all(
+                                    Radius.circular(27),
+                                  ),
+                                  onPressed: _appleLoading
+                                      ? () {}
+                                      : _continueWithApple,
                                 ),
                               ),
-                              shape: const StadiumBorder(),
-                            ),
-                            child: Text(
-                              'Continue with email',
-                              style: CsTypography.bodyMedium.copyWith(
-                                color: AppColors.textOnDark,
+                              const SizedBox(height: CsSpacing.md),
+                            ],
+                            SizedBox(
+                              height: 54,
+                              child: OutlinedButton(
+                                onPressed: () => _push(const EmailCodeScreen()),
+                                style: OutlinedButton.styleFrom(
+                                  foregroundColor: AppColors.textOnDark,
+                                  side: BorderSide(
+                                    color: AppColors.textOnDark.withValues(
+                                      alpha: 0.35,
+                                    ),
+                                  ),
+                                  shape: const StadiumBorder(),
+                                ),
+                                child: Text(
+                                  'Continue with email',
+                                  style: CsTypography.bodyMedium.copyWith(
+                                    color: AppColors.textOnDark,
+                                  ),
+                                ),
                               ),
                             ),
-                          ),
+                            const SizedBox(height: CsSpacing.base),
+                            const AuthTermsAgreement(
+                              lead:
+                                  'New or returning, it is the same step. By '
+                                  'continuing you agree to the ',
+                            ),
+                            const SizedBox(height: CsSpacing.xs),
+                            Center(
+                              child: AuthQuietAction(
+                                label: 'I have a password',
+                                onTap: () =>
+                                    _push(const PasswordSignInScreen()),
+                              ),
+                            ),
+                          ],
                         ),
-                        const SizedBox(height: CsSpacing.base),
-                        const AuthTermsAgreement(
-                          lead:
-                              'New or returning, it is the same step. By '
-                              'continuing you agree to the ',
-                        ),
-                        const SizedBox(height: CsSpacing.xs),
-                        Center(
-                          child: AuthQuietAction(
-                            label: 'I have a password',
-                            onTap: () => _push(const PasswordSignInScreen()),
-                          ),
-                        ),
-                      ],
+                      ),
                     ),
                   ),
                 ),
               ),
             ),
-          ),
+          ],
         ),
       ),
     );

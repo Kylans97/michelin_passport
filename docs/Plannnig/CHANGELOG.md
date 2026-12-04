@@ -9,6 +9,13 @@ The format follows Keep a Changelog.
 ## Unreleased
 
 ### Changed
+- The login screen comes alive: five photographs of an evening with friends over wine and food (a pour, a toast over dinner, a long candlelit table, a dinner party, a full dining room) drift slowly closer and dissolve into each other behind a deep green veil (product owner, 2026-12-04: "a feeling on that login page where users know that the app is about connecting with friends over wine and food ... it has to come alive"). Stock photographs from Unsplash under the Unsplash License, 1080 px, 1.3 MB together, sources in `assets/login/CREDITS.md`. `LoginBackdrop` holds each for seven seconds with a 1.8 second dissolve; with Reduce Motion on, the first photograph stands still. Status bar icons are light over the photographs.
+- The entrance lockup is stacked: the emblem, "Mantelier" under it, and "For the experiences worth remembering" as a second title, with the rule between emblem and name gone (product owner, same day). The emblem and the name are cut from the official lockup's own drawing (`emblem-ivory.svg`, `name-ivory.svg`), so the lettering is the brand's. The onboarding welcome still uses the full lockup with "Some evenings only happen once".
+
+### Fixed
+- Tests: `LoginBackdrop.motion` is off in `flutter_test_config.dart`, because a backdrop that loops forever would keep every `pumpAndSettle` in the auth tests from settling; its own test turns it on and checks the dissolve, the loop and Reduce Motion.
+
+### Changed
 - A restaurant's hours and price moved from the foot of its page to just under Been here, Plan, Add to list and Share (product owner, 2026-12-02: "nu komen de opening hours en prijs helemaal onderaan te staan, maar is dat logisch? Dat wil je juist wat sneller zien", and "we zouden ook die 2 euro tekens klikbaar kunnen maken en dat je dan de uitleg krijgt + die menu prijs van 85 euro"). `VenueGlance` shows one quiet line each, "Today 18:00–20:30" (or "Closed today", a closure covering today included) and "€€ · Menus from €85". Tapping the first opens the whole week with upcoming closures; tapping the second opens every confirmed menu the restaurant publishes (dinner first, then lunch and pairings, cheapest first; new `RestaurantPriceRepository.loadMenus`), what each band means with this one marked, and on what basis the band is set. Never gold. Location & contact keeps the map, address, Directions, Website, Instagram and Call; the hours and price no longer repeat there, and `VenuePriceSection` is gone. "Today" is the device's day. Seen in the simulator on Album, both sheets opened.
 
 ### Changed
