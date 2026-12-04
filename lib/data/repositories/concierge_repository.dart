@@ -1,0 +1,230 @@
+import 'package:flutter/foundation.dart' show visibleForTesting;
+import 'package:supabase_flutter/supabase_flutter.dart';
+
+import '../../features/concierge/concierge_models.dart';
+import '../../models/restaurant.dart';
+import 'restaurant_repository.dart' show restaurantFullColumns;
+
+/// The concierge's data: suggestions from get_concierge_suggestions
+/// (20261102390000), and what a member asked and did with them
+/// (concierge_requests and concierge_outcomes, 20261102400000).
+///
+/// Logging never fails the screen: every write is best effort, the way
+/// usage tracking works elsewhere in the app. Before the migrations are
+/// applied the suggestions come back empty and the logging is dropped.
+class ConciergeRepository {
+  ConciergeRepository(SupabaseClient client) : _maybeClient = client;
+
+  /// For tests that override every method; no client, so no timers.
+  @visibleForTesting
+  ConciergeRepository.forTesting() : _maybeClient = null;
+
+  final SupabaseClient? _maybeClient;
+  SupabaseClient get _client => _maybeClient!;
+
+  String? get _userId => _client.auth.currentUser?.id;
+
+  /// Up to [limit] places for [answers], best first, each with its reason
+  /// made readable (a friend's name, a place the member loved).
+  Future<List<ConciergeSuggestion>> suggest(
+    ConciergeAnswers answers, {
+    int limit = 5,
+  }) async {
+    if (_userId == null) return const [];
+    final List rows;
+    try {
+      rows =
+          await _client.rpc(
+                'get_concierge_suggestions',
+                params: {
+                  'p_mood': answers.mood?.slug,
+                  'p_cuisine_families': answers.cuisineFamilies.isEmpty
+                      ? null
+                      : answers.cuisineFamilies.toList(),
+                  'p_city_id': answers.place.cityId,
+                  'p_country_code': answers.place.countryCode,
+                  'p_lat': answers.place.latitude,
+                  'p_lng': answers.place.longitude,
+                  'p_radius_km': answers.place.radiusKm,
+                  'p_vegetarian': answers.vegetarian,
+                  'p_vegan': answers.vegan,
+                  'p_limit': limit,
+                },
+              )
+              as List;
+    } on PostgrestException catch (e) {
+      if (e.code == 'PGRST202') return const [];
+      rethrow;
+    }
+    final picks = [
+      for (final row in rows.cast<Map<String, dynamic>>())
+        if (row['venue_type'] == 'restaurant')
+          (
+            id: row['venue_id'] as String,
+            kind: row['reason_kind'] as String?,
+            ref: row['reason_ref'] as String?,
+            value: (row['reason_value'] as num?)?.toDouble(),
+          ),
+    ];
+    if (picks.isEmpty) return const [];
+
+    final restaurantRows = await _client
+        .from('restaurants_full')
+        .select(restaurantFullColumns)
+        .inFilter('id', [for (final p in picks) p.id]);
+    final byId = {
+      for (final row in restaurantRows)
+        row['id'] as String: Restaurant.fromJson(row),
+    };
+
+    final friendIds = {
+      for (final p in picks)
+        if (p.kind == 'friend_recommended' || p.kind == 'friends_loved')
+          if (p.ref != null) p.ref!,
+    };
+    final lovedIds = {
+      for (final p in picks)
+        if (p.kind == 'like_loved' && p.ref != null) p.ref!,
+    };
+    final names = await _firstNames(friendIds);
+    final lovedNames = lovedIds.isEmpty
+        ? const <String, String>{}
+        : {
+            for (final row
+                in await _client
+                    .from('restaurants')
+                    .select('id, name')
+                    .inFilter('id', lovedIds.toList()))
+              row['id'] as String: row['name'] as String,
+          };
+
+    return [
+      for (final (i, p) in picks.indexed)
+        if (byId[p.id] != null)
+          ConciergeSuggestion(
+            restaurant: byId[p.id]!,
+            rank: i + 1,
+            reason: conciergeReasonLine(
+              kind: p.kind,
+              ref: p.ref,
+              value: p.value,
+              friendName: p.ref == null ? null : names[p.ref],
+              lovedName: p.ref == null ? null : lovedNames[p.ref],
+            ),
+          ),
+    ];
+  }
+
+  Future<Map<String, String>> _firstNames(Set<String> ids) async {
+    if (ids.isEmpty) return const {};
+    try {
+      final rows = await _client
+          .from('profiles')
+          .select('id, display_name')
+          .inFilter('id', ids.toList());
+      return {
+        for (final row in rows)
+          if ((row['display_name'] as String?)?.trim().isNotEmpty ?? false)
+            row['id'] as String: (row['display_name'] as String)
+                .trim()
+                .split(RegExp(r'\s+'))
+                .first,
+      };
+    } catch (_) {
+      return const {};
+    }
+  }
+
+  /// The member's home country, for "Anywhere in the Netherlands".
+  Future<String?> homeCountryCode() async {
+    final id = _userId;
+    if (id == null) return null;
+    try {
+      final row = await _client
+          .from('profiles')
+          .select('home_country_code')
+          .eq('id', id)
+          .maybeSingle();
+      return row?['home_country_code'] as String?;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  /// The member's own dietary preference, or null (none, or not yet
+  /// available before 20261102390000).
+  Future<String?> dietaryPreference() async {
+    final id = _userId;
+    if (id == null) return null;
+    try {
+      final row = await _client
+          .from('member_dietary_preferences')
+          .select('diet')
+          .eq('user_id', id)
+          .maybeSingle();
+      return row?['diet'] as String?;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  /// Records what was asked and what came back; returns its id for the
+  /// outcomes, or null when it could not be written.
+  Future<String?> logRequest(
+    ConciergeAnswers answers,
+    List<ConciergeSuggestion> results,
+  ) async {
+    if (_userId == null) return null;
+    try {
+      final row = await _client
+          .from('concierge_requests')
+          .insert({
+            'mood': answers.mood?.slug,
+            'cuisine_families': answers.cuisineFamilies.toList(),
+            'place_kind': answers.place.kind.wireName,
+            'city_id': answers.place.cityId,
+            'country_code': answers.place.countryCode,
+            'vegetarian': answers.vegetarian ?? false,
+            'vegan': answers.vegan ?? false,
+            'result_ids': [for (final s in results) s.restaurant.id],
+          })
+          .select('id')
+          .single();
+      return row['id'] as String;
+    } catch (_) {
+      return null;
+    }
+  }
+
+  /// What the member did with one suggestion. Best effort.
+  Future<void> logOutcome({
+    required String? requestId,
+    required ConciergeSuggestion suggestion,
+    required ConciergeAction action,
+  }) async {
+    if (requestId == null || _userId == null) return;
+    try {
+      await _client.from('concierge_outcomes').insert({
+        'request_id': requestId,
+        'venue_type': 'restaurant',
+        'venue_id': suggestion.restaurant.id,
+        'rank': suggestion.rank,
+        'action': action.wireName,
+      });
+    } catch (_) {}
+  }
+
+  /// "Shared" applies to the whole answer, so it is logged against the
+  /// first suggestion.
+  Future<void> logShared(
+    String? requestId,
+    List<ConciergeSuggestion> results,
+  ) async {
+    if (results.isEmpty) return;
+    await logOutcome(
+      requestId: requestId,
+      suggestion: results.first,
+      action: ConciergeAction.shared,
+    );
+  }
+}

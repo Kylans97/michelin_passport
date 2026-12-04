@@ -1,3 +1,5 @@
+import '../concierge/concierge_entry_card.dart';
+import '../concierge/concierge_screen.dart';
 import '../reports/widgets/report_missing_listing_sheet.dart';
 import 'dart:async';
 
@@ -844,6 +846,13 @@ class _ExploreScreenState extends State<ExploreScreen> {
     MaterialPageRoute(builder: (_) => const JourneysScreen()),
   );
 
+  void _openConcierge() => Navigator.of(context).push(
+    MaterialPageRoute<void>(
+      fullscreenDialog: true,
+      builder: (_) => const ConciergeScreen(),
+    ),
+  );
+
   @override
   Widget build(BuildContext context) {
     return ColoredBox(
@@ -894,6 +903,19 @@ class _ExploreScreenState extends State<ExploreScreen> {
   }
 
   List<Widget> _discoverySlivers() => [
+    // The concierge's way in (2026-12-04): one quiet card above
+    // everything else, the first question a host would ask.
+    SliverToBoxAdapter(
+      child: Padding(
+        padding: const EdgeInsets.fromLTRB(
+          CsSpacing.pageHorizontal,
+          CsSpacing.lg,
+          CsSpacing.pageHorizontal,
+          0,
+        ),
+        child: ConciergeEntryCard(onTap: _openConcierge),
+      ),
+    ),
     // A compact, permanent navigation row into Guides — sits above the
     // heavier editorial sections (What's On/Worth the Journey/Stay a
     // Little Longer) so it reads as quick access to a reference catalogue,

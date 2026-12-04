@@ -1,3 +1,4 @@
+import '../../visits/widgets/visit_mood_sheet.dart';
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../../core/analytics/analytics_properties.dart';
@@ -270,6 +271,9 @@ class _PassportCollectionBodyState extends State<PassportCollectionBody>
     // setState), so the member comes back to the same open page they
     // tapped "Add your next stamp" on, with the new stamp now in the book.
     await celebrateNewStamp(context, EarnedStamp.visit(saved.visit));
+    if (!mounted) return;
+    // This path only ever logs a new visit; hotel stays are skipped inside.
+    await askVisitMood(context, saved.visit);
     if (mounted) _load();
   }
 

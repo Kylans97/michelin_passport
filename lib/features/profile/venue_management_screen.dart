@@ -1,3 +1,5 @@
+import '../../data/repositories/venue_features_repository.dart';
+import 'venue_features_screen.dart';
 import '../../data/repositories/venue_signature_dish_repository.dart';
 import '../../models/venue_signature_dish.dart';
 import 'venue_signature_dish_screen.dart';
@@ -104,6 +106,9 @@ class VenueManagementScreen extends StatefulWidget {
   final VenueSignatureDishRepository? signatureDishRepo;
   final OpeningHoursRepository? openingHoursRepo;
   final BookingWindowRepository? bookingWindowRepo;
+
+  /// Test seam for "What guests can expect" (2026-12-04).
+  final VenueFeaturesRepository? featuresRepo;
   final VenueContactRepository? contactRepo;
   final InviteLinkRepository? inviteRepo;
 
@@ -128,6 +133,7 @@ class VenueManagementScreen extends StatefulWidget {
     this.signatureDishRepo,
     this.openingHoursRepo,
     this.bookingWindowRepo,
+    this.featuresRepo,
     this.contactRepo,
     this.inviteRepo,
     this.restaurantRepo,
@@ -143,7 +149,10 @@ class VenueManagementScreen extends StatefulWidget {
 class _AboutSummary {
   final String? currentText;
   final VenueAboutSubmission? latestSubmission;
-  const _AboutSummary({required this.currentText, required this.latestSubmission});
+  const _AboutSummary({
+    required this.currentText,
+    required this.latestSubmission,
+  });
 }
 
 class _TeamSummary {
@@ -155,30 +164,40 @@ class _TeamSummary {
 class _PhotosSummary {
   final List<PublishedVenuePhoto> published;
   final List<VenuePhotoSubmissionSummary> openSubmissions;
-  const _PhotosSummary({required this.published, required this.openSubmissions});
+  const _PhotosSummary({
+    required this.published,
+    required this.openSubmissions,
+  });
 }
 
 class _VenueManagementScreenState extends State<VenueManagementScreen> {
-  late final _aboutRepo = widget.aboutRepo ?? VenueAboutRepository(Supabase.instance.client);
+  late final _aboutRepo =
+      widget.aboutRepo ?? VenueAboutRepository(Supabase.instance.client);
   late final _photoRepo =
-      widget.photoRepo ?? VenuePhotoSubmissionRepository(Supabase.instance.client);
+      widget.photoRepo ??
+      VenuePhotoSubmissionRepository(Supabase.instance.client);
   late final _eventsRepo =
       widget.eventsRepo ?? VenueEventsRepository(Supabase.instance.client);
-  late final _teamRepo = widget.teamRepo ?? VenueTeamRepository(Supabase.instance.client);
+  late final _teamRepo =
+      widget.teamRepo ?? VenueTeamRepository(Supabase.instance.client);
   late final _dishRepo =
-      widget.signatureDishRepo ?? VenueSignatureDishRepository(Supabase.instance.client);
+      widget.signatureDishRepo ??
+      VenueSignatureDishRepository(Supabase.instance.client);
   Future<(SignatureDish?, SignatureDishSubmission?)>? _dishFuture;
   late final _contactRepo =
       widget.contactRepo ?? VenueContactRepository(Supabase.instance.client);
   late final _hoursRepo =
-      widget.openingHoursRepo ?? OpeningHoursRepository(Supabase.instance.client);
+      widget.openingHoursRepo ??
+      OpeningHoursRepository(Supabase.instance.client);
   late final _bookingWindowRepo =
-      widget.bookingWindowRepo ?? BookingWindowRepository(Supabase.instance.client);
+      widget.bookingWindowRepo ??
+      BookingWindowRepository(Supabase.instance.client);
   late final _inviteRepo =
       widget.inviteRepo ?? InviteLinkRepository(Supabase.instance.client);
   late final _restaurantRepo =
       widget.restaurantRepo ?? RestaurantRepository(Supabase.instance.client);
-  late final _hotelRepo = widget.hotelRepo ?? HotelRepository(Supabase.instance.client);
+  late final _hotelRepo =
+      widget.hotelRepo ?? HotelRepository(Supabase.instance.client);
   late final _privateChefRepo =
       widget.privateChefRepo ?? PrivateChefRepository(Supabase.instance.client);
   late final _vineyardRepo = VineyardRepository(Supabase.instance.client);
@@ -194,6 +213,8 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
   Future<OpeningHours>? _hoursFuture;
   // Restaurants only, like opening hours.
   Future<BookingWindow?>? _bookingWindowFuture;
+  // Restaurants, hotels and private chefs: what guests can expect.
+  Future<Map<String, VenueFeatureValue>>? _featuresFuture;
   late Future<VenueContact> _contactFuture;
   late Future<VenueInviteLink> _inviteFuture;
 
@@ -216,7 +237,9 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
   }
 
   Future<void> _maybeShowWelcome() async {
-    final show = await (widget.shouldShowWelcome ?? VenueHostWelcomeSeen.takeFirstShow)();
+    final show =
+        await (widget.shouldShowWelcome ??
+            VenueHostWelcomeSeen.takeFirstShow)();
     if (show && mounted) _openWelcome();
   }
 
@@ -232,7 +255,12 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
           actionLabel: 'Create your first event',
           onAction: () {
             Navigator.of(welcomeContext).pop();
-            _open(VenueEventsScreen(venue: widget.venue, repository: widget.eventsRepo));
+            _open(
+              VenueEventsScreen(
+                venue: widget.venue,
+                repository: widget.eventsRepo,
+              ),
+            );
           },
         ),
       ),
@@ -243,24 +271,26 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
     final type = widget.venue.venueTypeWireValue;
     final id = widget.venue.id;
     setState(() {
-      _aboutFuture = Future.wait([
-        _aboutRepo.loadCurrentText(venueType: type, venueId: id),
-        _aboutRepo.loadMyLatestSubmission(venueType: type, venueId: id),
-      ]).then(
-        (r) => _AboutSummary(
-          currentText: r[0] as String?,
-          latestSubmission: r[1] as VenueAboutSubmission?,
-        ),
-      );
-      _photosFuture = Future.wait([
-        _photoRepo.loadPublishedPhotos(venueType: type, venueId: id),
-        _photoRepo.loadMyOpenSubmissions(venueType: type, venueId: id),
-      ]).then(
-        (r) => _PhotosSummary(
-          published: r[0] as List<PublishedVenuePhoto>,
-          openSubmissions: r[1] as List<VenuePhotoSubmissionSummary>,
-        ),
-      );
+      _aboutFuture =
+          Future.wait([
+            _aboutRepo.loadCurrentText(venueType: type, venueId: id),
+            _aboutRepo.loadMyLatestSubmission(venueType: type, venueId: id),
+          ]).then(
+            (r) => _AboutSummary(
+              currentText: r[0] as String?,
+              latestSubmission: r[1] as VenueAboutSubmission?,
+            ),
+          );
+      _photosFuture =
+          Future.wait([
+            _photoRepo.loadPublishedPhotos(venueType: type, venueId: id),
+            _photoRepo.loadMyOpenSubmissions(venueType: type, venueId: id),
+          ]).then(
+            (r) => _PhotosSummary(
+              published: r[0] as List<PublishedVenuePhoto>,
+              openSubmissions: r[1] as List<VenuePhotoSubmissionSummary>,
+            ),
+          );
       _eventsFuture = _hasEvents
           ? _eventsRepo.loadVenueEvents(widget.venue)
           : Future.value(const <VenueEvent>[]);
@@ -274,23 +304,43 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
       _dishFuture?.ignore();
       // A failed load only blanks the row's summary; marked handled so a
       // reload that replaces it before it settles reports nothing.
-      _contactFuture = _contactRepo.load(venueType: type, venueId: id)..ignore();
-      _hoursFuture = type == 'restaurant' ? (_hoursRepo.load(id)..ignore()) : null;
-      _bookingWindowFuture =
-          type == 'restaurant' ? (_bookingWindowRepo.load(id)..ignore()) : null;
+      _contactFuture = _contactRepo.load(venueType: type, venueId: id)
+        ..ignore();
+      _hoursFuture = type == 'restaurant'
+          ? (_hoursRepo.load(id)..ignore())
+          : null;
+      _bookingWindowFuture = type == 'restaurant'
+          ? (_bookingWindowRepo.load(id)..ignore())
+          : null;
       _inviteFuture = _inviteRepo.venueLink(type, id)..ignore();
+      _featuresFuture = type == 'vineyard'
+          ? null
+          : (_loadFeatures(type, id)..ignore());
     });
   }
 
-  Future<_TeamSummary> _loadTeam(String type, String id) => Future.wait([
-    _teamRepo.loadCurrent(venueType: type, venueId: id),
-    _teamRepo.loadMyLatestSubmissions(venueType: type, venueId: id),
-  ]).then(
-    (r) => _TeamSummary(
-      current: r[0] as List<VenueTeamMember>,
-      mine: r[1] as Map<VenueTeamRole, VenueTeamSubmission>,
-    ),
-  );
+  // Before 20261102390000 is applied, or without a client in a test, the
+  // row simply shows no summary.
+  Future<Map<String, VenueFeatureValue>> _loadFeatures(
+    String type,
+    String id,
+  ) async {
+    final repo =
+        widget.featuresRepo ??
+        VenueFeaturesRepository(Supabase.instance.client);
+    return repo.load(venueType: type, venueId: id);
+  }
+
+  Future<_TeamSummary> _loadTeam(String type, String id) =>
+      Future.wait([
+        _teamRepo.loadCurrent(venueType: type, venueId: id),
+        _teamRepo.loadMyLatestSubmissions(venueType: type, venueId: id),
+      ]).then(
+        (r) => _TeamSummary(
+          current: r[0] as List<VenueTeamMember>,
+          mine: r[1] as Map<VenueTeamRole, VenueTeamSubmission>,
+        ),
+      );
 
   // Every sub-screen can change what its row summarises, so coming back
   // from any of them reloads them all.
@@ -317,18 +367,22 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
   Future<ManagedVenue?> _refetchVenue(ManagedVenue venue) async {
     try {
       return switch (venue) {
-        ManagedRestaurant() => await _restaurantRepo
-            .getById(venue.id)
-            .then((r) => r == null ? null : ManagedRestaurant(r)),
-        ManagedHotel() => await _hotelRepo
-            .getById(venue.id)
-            .then((h) => h == null ? null : ManagedHotel(h)),
-        ManagedPrivateChef() => await _privateChefRepo
-            .getPrivateChefById(venue.id)
-            .then((c) => c == null ? null : ManagedPrivateChef(c)),
-        ManagedVineyard() => await _vineyardRepo
-            .getById(venue.id)
-            .then((v) => v == null ? null : ManagedVineyard(v)),
+        ManagedRestaurant() =>
+          await _restaurantRepo
+              .getById(venue.id)
+              .then((r) => r == null ? null : ManagedRestaurant(r)),
+        ManagedHotel() =>
+          await _hotelRepo
+              .getById(venue.id)
+              .then((h) => h == null ? null : ManagedHotel(h)),
+        ManagedPrivateChef() =>
+          await _privateChefRepo
+              .getPrivateChefById(venue.id)
+              .then((c) => c == null ? null : ManagedPrivateChef(c)),
+        ManagedVineyard() =>
+          await _vineyardRepo
+              .getById(venue.id)
+              .then((v) => v == null ? null : ManagedVineyard(v)),
       };
     } catch (_) {
       return null;
@@ -390,7 +444,8 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
       final pendingDish = await pendingDishFuture;
       // Like the about text: only a still-pending dish is a proposed
       // future; null falls back to the live, approved one.
-      final dishOverride = pendingDish?.status == VenueAboutSubmissionStatus.pending
+      final dishOverride =
+          pendingDish?.status == VenueAboutSubmissionStatus.pending
           ? pendingDish!.dish
           : null;
       final teamOverride = team == null
@@ -534,14 +589,18 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
   Widget build(BuildContext context) {
     final isPrivateChef = widget.venue.venueTypeWireValue == 'private_chef';
     // An estate has a website and no phone yet, like a private chef.
-    final hasPhone = widget.venue.venueTypeWireValue == 'restaurant' ||
+    final hasPhone =
+        widget.venue.venueTypeWireValue == 'restaurant' ||
         widget.venue.venueTypeWireValue == 'hotel';
     return Scaffold(
       backgroundColor: AppColors.warmWhite,
       appBar: AppBar(
         title: Text(
           'Manage venue',
-          style: CsTypography.placeTitle.copyWith(color: AppColors.forestGreen, fontSize: 18),
+          style: CsTypography.placeTitle.copyWith(
+            color: AppColors.forestGreen,
+            fontSize: 18,
+          ),
         ),
         backgroundColor: AppColors.warmWhite,
         surfaceTintColor: Colors.transparent,
@@ -567,7 +626,10 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
                 title: 'Profile',
                 summary: snap.hasData ? _aboutLine(snap.data!) : null,
                 onTap: () => _open(
-                  VenueProfileScreen(venue: widget.venue, aboutRepo: widget.aboutRepo),
+                  VenueProfileScreen(
+                    venue: widget.venue,
+                    aboutRepo: widget.aboutRepo,
+                  ),
                 ),
               ),
             ),
@@ -576,10 +638,7 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
               builder: (context, snap) => _SectionRow(
                 title: hasPhone ? 'Website and phone' : 'Website',
                 summary: snap.hasData
-                    ? VenueContactScreen.summary(
-                        snap.data!,
-                        hasPhone: hasPhone,
-                      )
+                    ? VenueContactScreen.summary(snap.data!, hasPhone: hasPhone)
                     : null,
                 onTap: () => _open(
                   VenueContactScreen(
@@ -610,7 +669,8 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
                 future: _bookingWindowFuture,
                 builder: (context, snap) => _SectionRow(
                   title: 'Booking window',
-                  summary: snap.connectionState == ConnectionState.done &&
+                  summary:
+                      snap.connectionState == ConnectionState.done &&
                           !snap.hasError
                       ? VenueBookingWindowScreen.summary(snap.data)
                       : null,
@@ -627,16 +687,39 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
                   ),
                 ),
               ),
+            if (_featuresFuture != null)
+              FutureBuilder<Map<String, VenueFeatureValue>>(
+                future: _featuresFuture,
+                builder: (context, snap) => _SectionRow(
+                  title: 'What guests can expect',
+                  summary: snap.hasData
+                      ? VenueFeaturesScreen.summary(snap.data!)
+                      : null,
+                  onTap: () => _open(
+                    VenueFeaturesScreen(
+                      venueType: widget.venue.venueTypeWireValue,
+                      venueId: widget.venue.id,
+                      repository: widget.featuresRepo,
+                    ),
+                  ),
+                ),
+              ),
             if (_teamFuture != null)
               FutureBuilder<_TeamSummary>(
                 future: _teamFuture,
                 builder: (context, snap) => _SectionRow(
                   title: 'Team',
                   summary: snap.hasData
-                      ? VenueTeamScreen.summary(snap.data!.current, snap.data!.mine)
+                      ? VenueTeamScreen.summary(
+                          snap.data!.current,
+                          snap.data!.mine,
+                        )
                       : null,
                   onTap: () => _open(
-                    VenueTeamScreen(venue: widget.venue, teamRepo: widget.teamRepo),
+                    VenueTeamScreen(
+                      venue: widget.venue,
+                      teamRepo: widget.teamRepo,
+                    ),
                   ),
                 ),
               ),
@@ -646,7 +729,10 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
                 title: 'Photos',
                 summary: snap.hasData ? _photosLine(snap.data!) : null,
                 onTap: () => _open(
-                  VenuePhotosScreen(venue: widget.venue, photoRepo: widget.photoRepo),
+                  VenuePhotosScreen(
+                    venue: widget.venue,
+                    photoRepo: widget.photoRepo,
+                  ),
                 ),
               ),
             ),
@@ -659,7 +745,10 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
                       ? VenueEventsScreen.summary(snap.data!, DateTime.now())
                       : null,
                   onTap: () => _open(
-                    VenueEventsScreen(venue: widget.venue, repository: widget.eventsRepo),
+                    VenueEventsScreen(
+                      venue: widget.venue,
+                      repository: widget.eventsRepo,
+                    ),
                   ),
                 ),
               ),
@@ -669,7 +758,10 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
                 builder: (context, snap) => _SectionRow(
                   title: 'Signature dish',
                   summary: snap.hasData
-                      ? VenueSignatureDishScreen.summary(snap.data!.$1, snap.data!.$2)
+                      ? VenueSignatureDishScreen.summary(
+                          snap.data!.$1,
+                          snap.data!.$2,
+                        )
                       : null,
                   onTap: () => _open(
                     VenueSignatureDishScreen(
@@ -683,9 +775,14 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
               future: _inviteFuture,
               builder: (context, snap) => _SectionRow(
                 title: 'Invite guests to follow',
-                summary: snap.hasData ? VenueInviteScreen.summary(snap.data!) : null,
+                summary: snap.hasData
+                    ? VenueInviteScreen.summary(snap.data!)
+                    : null,
                 onTap: () => _open(
-                  VenueInviteScreen(venue: widget.venue, repository: widget.inviteRepo),
+                  VenueInviteScreen(
+                    venue: widget.venue,
+                    repository: widget.inviteRepo,
+                  ),
                 ),
               ),
             ),
@@ -705,7 +802,10 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
               ),
             ],
             const SizedBox(height: CsSpacing.sm),
-            SubtleTextAction(label: 'Hosting on Mantelier', onTap: _openWelcome),
+            SubtleTextAction(
+              label: 'Hosting on Mantelier',
+              onTap: _openWelcome,
+            ),
             const SizedBox(height: CsSpacing.xl),
             _contactLine(),
             const SizedBox(height: CsSpacing.xxl),
@@ -735,10 +835,16 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
                 width: 72,
                 height: isPrivateChef ? 90 : 72,
                 child: FramedImage(
-                  framing: isPrivateChef ? card.cardFraming.forChefCard : card.cardFraming,
+                  framing: isPrivateChef
+                      ? card.cardFraming.forChefCard
+                      : card.cardFraming,
                   builder: (alignment) => AppNetworkImage(
                     card.imageUrl,
-                    zoom: (isPrivateChef ? card.cardFraming.forChefCard : card.cardFraming).zoom,
+                    zoom:
+                        (isPrivateChef
+                                ? card.cardFraming.forChefCard
+                                : card.cardFraming)
+                            .zoom,
                     fit: BoxFit.cover,
                     alignment: alignment,
                     errorBuilder: (_, _, _) => const SizedBox.shrink(),
@@ -755,12 +861,16 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
           children: [
             Text(
               widget.venue.name,
-              style: CsTypography.placeTitle.copyWith(color: AppColors.forestGreen, fontSize: 20),
+              style: CsTypography.placeTitle.copyWith(
+                color: AppColors.forestGreen,
+                fontSize: 20,
+              ),
             ),
             const SizedBox(height: 2),
             Text(
               [
-                if (widget.venue.cityName != null && widget.venue.cityName!.isNotEmpty)
+                if (widget.venue.cityName != null &&
+                    widget.venue.cityName!.isNotEmpty)
                   widget.venue.cityName!,
                 widget.venue.typeLabel,
               ].join(' · '),
@@ -772,11 +882,15 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
     ],
   );
 
-  static String _aboutLine(_AboutSummary s) => switch (s.latestSubmission?.status) {
-    VenueAboutSubmissionStatus.pending => 'Awaiting review',
-    VenueAboutSubmissionStatus.rejected => 'Not approved',
-    _ => (s.currentText ?? '').trim().isEmpty ? 'Nothing published yet' : 'Published',
-  };
+  static String _aboutLine(_AboutSummary s) =>
+      switch (s.latestSubmission?.status) {
+        VenueAboutSubmissionStatus.pending => 'Awaiting review',
+        VenueAboutSubmissionStatus.rejected => 'Not approved',
+        _ =>
+          (s.currentText ?? '').trim().isEmpty
+              ? 'Nothing published yet'
+              : 'Published',
+      };
 
   static String _photosLine(_PhotosSummary s) {
     final n = s.published.length;
@@ -784,11 +898,14 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
         .where((x) => x.status == VenuePhotoSubmissionStatus.pending)
         .length;
     return [
-      n == 0 ? 'No photos published yet' : n == 1 ? '1 photo' : '$n photos',
+      n == 0
+          ? 'No photos published yet'
+          : n == 1
+          ? '1 photo'
+          : '$n photos',
       if (waiting > 0) '$waiting awaiting review',
     ].join(' · ');
   }
-
 
   // One restrained line, not a card or a section of its own — the same
   // register as everything else on this screen. Sends to the one
@@ -823,7 +940,11 @@ class _SectionRow extends StatelessWidget {
   final String? summary;
   final VoidCallback onTap;
 
-  const _SectionRow({required this.title, required this.summary, required this.onTap});
+  const _SectionRow({
+    required this.title,
+    required this.summary,
+    required this.onTap,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -849,7 +970,9 @@ class _SectionRow extends StatelessWidget {
                       const SizedBox(height: 2),
                       Text(
                         summary ?? '',
-                        style: CsTypography.metadata.copyWith(color: AppColors.taupe),
+                        style: CsTypography.metadata.copyWith(
+                          color: AppColors.taupe,
+                        ),
                       ),
                     ],
                   ),

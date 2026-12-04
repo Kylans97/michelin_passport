@@ -1,3 +1,4 @@
+import '../visits/widgets/visit_mood_sheet.dart';
 import '../../core/widgets/detail_section_heading.dart';
 import '../../core/widgets/venue_address_lines.dart';
 import '../../core/widgets/venue_location_map.dart';
@@ -736,6 +737,8 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
       // The stamp first, then this screen catches up underneath it
       // unchanged — the ceremony returns to exactly where the member was.
       await celebrateNewStamp(context, EarnedStamp.visit(result.visit));
+      if (!mounted) return;
+      await askVisitMood(context, result.visit);
       if (!mounted) return;
       await _refreshVisits();
       if (!mounted) return;
