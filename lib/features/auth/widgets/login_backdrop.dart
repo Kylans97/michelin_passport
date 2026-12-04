@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 
 import '../../../core/constants/app_colors.dart';
 
-/// The living backdrop of the login screen: five photographs of an evening
+/// The living backdrop of the login screen: three photographs of an evening
 /// with friends over wine and food, each drifting slowly closer and then
 /// dissolving into the next (product owner, 2026-12-04: "a feeling on that
 /// login page where users know that the app is about connecting with
@@ -15,14 +15,13 @@ import '../../../core/constants/app_colors.dart';
 class LoginBackdrop extends StatefulWidget {
   const LoginBackdrop({super.key});
 
-  /// The photographs in the order they play, an evening from the first pour
-  /// to the room at its fullest.
+  /// The photographs in the order they play: the first pour, hands across
+  /// the table, the table set and waiting. Three, all candlelit and
+  /// without faces, graded alike so they read as one evening.
   static const photos = [
     'assets/login/01_pour.jpg',
-    'assets/login/02_toast.jpg',
-    'assets/login/03_long_table.jpg',
-    'assets/login/04_dinner_party.jpg',
-    'assets/login/05_dining_room.jpg',
+    'assets/login/02_table_hands.jpg',
+    'assets/login/03_set_table.jpg',
   ];
 
   /// How long each photograph holds, its dissolve into the next included.

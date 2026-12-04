@@ -142,10 +142,8 @@ flutter:
     # by scripts/build_globe_outlines.py.
     - assets/globe/countries.bin
     - assets/login/01_pour.jpg
-    - assets/login/02_toast.jpg
-    - assets/login/03_long_table.jpg
-    - assets/login/04_dinner_party.jpg
-    - assets/login/05_dining_room.jpg
+    - assets/login/02_table_hands.jpg
+    - assets/login/03_set_table.jpg
     # The SIL Open Font License texts for the bundled fonts below — the
     # licence requires them to travel with the font files, and main.dart
     # registers them with Flutter's LicenseRegistry.
