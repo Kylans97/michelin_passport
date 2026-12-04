@@ -687,23 +687,6 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
                   ),
                 ),
               ),
-            if (_featuresFuture != null)
-              FutureBuilder<Map<String, VenueFeatureValue>>(
-                future: _featuresFuture,
-                builder: (context, snap) => _SectionRow(
-                  title: 'What guests can expect',
-                  summary: snap.hasData
-                      ? VenueFeaturesScreen.summary(snap.data!)
-                      : null,
-                  onTap: () => _open(
-                    VenueFeaturesScreen(
-                      venueType: widget.venue.venueTypeWireValue,
-                      venueId: widget.venue.id,
-                      repository: widget.featuresRepo,
-                    ),
-                  ),
-                ),
-              ),
             if (_teamFuture != null)
               FutureBuilder<_TeamSummary>(
                 future: _teamFuture,
@@ -748,6 +731,23 @@ class _VenueManagementScreenState extends State<VenueManagementScreen> {
                     VenueEventsScreen(
                       venue: widget.venue,
                       repository: widget.eventsRepo,
+                    ),
+                  ),
+                ),
+              ),
+            if (_featuresFuture != null)
+              FutureBuilder<Map<String, VenueFeatureValue>>(
+                future: _featuresFuture,
+                builder: (context, snap) => _SectionRow(
+                  title: 'What guests can expect',
+                  summary: snap.hasData
+                      ? VenueFeaturesScreen.summary(snap.data!)
+                      : null,
+                  onTap: () => _open(
+                    VenueFeaturesScreen(
+                      venueType: widget.venue.venueTypeWireValue,
+                      venueId: widget.venue.id,
+                      repository: widget.featuresRepo,
                     ),
                   ),
                 ),

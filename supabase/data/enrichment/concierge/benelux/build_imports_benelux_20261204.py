@@ -394,6 +394,8 @@ open(os.path.join(HERE, name), 'w').write('\n'.join(out))
 # ── 6. arrival times ─────────────────────────────────────────────────
 
 hours_codes = {c for c, _ in hours}
+PARTIAL = re.compile(r'left out|no row|no time|not stored|without time|geen tijd|only a closing|prints a closing|'
+                     r'has an end time|end time|closing time|not given|unknown|full range|closes at|no lunch row|no dinner row|not resolved', re.I)
 arrivals = []
 arr_rows = {}
 for path in sorted(glob.glob(os.path.join(STAGING, 'arrivals_*.csv'))):
@@ -406,6 +408,10 @@ for code, rows in sorted(arr_rows.items()):
     problems = []
     if any(r['certainty'] != 'confirmed' or not r['weekday'] for r in rows):
         problems.append('unclear: ' + ' / '.join(sorted({r['notes'] for r in rows if r['notes']}))[:200])
+    elif any(PARTIAL.search(r['notes']) for r in rows):
+        # A service the site gives no time for would read as closed.
+        problems.append('part of the week has no time on the site: ' +
+                        ' / '.join(sorted({r['notes'] for r in rows if PARTIAL.search(r['notes'])}))[:200])
     keys = set()
     for r in rows:
         if problems:
@@ -413,7 +419,7 @@ for code, rows in sorted(arr_rows.items()):
         first, last = r['first_time'].strip(), r['last_time'].strip()
         if r['wording'] not in ('arrival', 'start') or not TIME.fullmatch(first) \
                 or (last and not TIME.fullmatch(last)) or (r['wording'] == 'start' and last) \
-                or first == last or r['weekday'] not in '1234567' or r['slot'] not in ('1', '2') \
+                or r['weekday'] not in '1234567' or r['slot'] not in ('1', '2') \
                 or (r['weekday'], r['slot']) in keys or not re.match(r'^https?://', r['source_url']):
             problems.append(f"bad row {r['weekday']}/{r['slot']} {r['wording']} {first}-{last}")
         keys.add((r['weekday'], r['slot']))

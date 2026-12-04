@@ -274,13 +274,14 @@ class ArrivalTime {
     this.last,
   });
 
-  /// "Arrival 18:30–20:00", "Arrival from 19:00" or "From 18:00".
+  /// "Arrival 18:30–20:00", "Arrival from 19:00", "Arrival at 19:00" (one
+  /// fixed time) or "From 18:00".
   String get label {
     final last = this.last;
     if (!isArrival) return 'From ${first.label}';
-    return last == null
-        ? 'Arrival from ${first.label}'
-        : 'Arrival ${first.label}–${last.label}';
+    if (last == null) return 'Arrival from ${first.label}';
+    if (last == first) return 'Arrival at ${first.label}';
+    return 'Arrival ${first.label}–${last.label}';
   }
 
   @override

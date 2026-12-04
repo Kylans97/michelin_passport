@@ -192,6 +192,127 @@ Demain (rest_0043), Sense (rest_0098), La Durée (rest_0163), Ralf Berendsen (re
 - **Philippe Fauchet**: some slots have no clock times on the site. Site: Site prints 'de 12h a 13h30'; with dinner printed as 19h30 to 20h30 these read as arrival windows, not closing times. Times left empty. Closed Monday, Tuesday, 
 - **Un Max de Goût**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Printed under Horaires et conges; times may be the arrival window, no separate closing time stated.
 
+## Arrivals (118)
+
+- **Alma**: unclear: Conflicting times on the same page: 'Openingstijden keuken' block gives lunch Thu-Sat and Sun binnenkomst 12:00-14:00, dinner Wed-Sat 18:00-20:00; second 'Openingstijden' block gives lunch Fri, Sat, S
+- **Amarone**: unclear: Only closing times printed (lunch uiterlijk 16:00, evening uiterlijk 23:30); no days, no start or arrival times.
+- **Au Coin des Bons Enfants**: unclear: Dinner not written: page gives only a last arrival ('Uiterste binnenkomst voor diner 20.00 uur') with no first arrival, while the hours table prints 18:30 – 20:30 Thu-Sun; the two conflict on the end.
+- **Calla's**: unclear: Printed as reservation times (Reserveringstijden), not arrival wording: lunch Tue to Fri 12:00-13:30, dinner Tue to Sat 18:30-19:30. Reviewer may treat as arrival window.
+- **Create by Guido Braeken**: unclear: Plain range under "Opening hours" with no arrival wording; courtesy-rules page only asks guests to arrive at their reserved time. Closed Sun to Tue.
+- **De Heeren van Harinxma**: unclear: No opening days or times found on the restaurant page.
+- **De Kromme Watergang**: unclear: Days only, no clock times. Also: June to September open Wednesday evening. /contact/ returns 404.
+- **De Leuf**: unclear: Contact page now returns 404; hours read from the homepage. Closures 27.12.2026 t/m 06.01.2027, 05.02-10.02.2027, 27.07-16.08.2027. / Lunch Thu-Sat printed as a plain range 12.00-13.00 with no arrival
+- **De Lindenhof**: unclear: Site words it as a start-time window (starttijd tussen), not arrival wording; reviewer to decide if this counts as an arrival window. English page agrees. Extra open Mon 28 and Tue 29 Dec.
+- **De Treeswijkhoeve**: unclear: Plain ranges without arrival wording: Wed dinner, Thu to Sat lunch and dinner 18.30-20.30 / 12.00-13.30, Sun lunch. Mon and Tue groups only.
+- **GEM. by Soenil Bahadoer**: unclear: Table is headed 'Arrival hours' but the spans (lunch 12:00-16:00, dinner 19:00-22:00) look like full service hours; written as arrival because the site says so, reviewer to confirm.
+- **Herberg Onder de Linden**: part of the week has no time on the site: Saturday lunch closes at 16:00 (site).
+- **Inter Scaldes**: unclear: Site gives a first time (vanaf) and a last booking time (laatste reservering), not arrival wording; reviewer to decide. Closed 28 Dec 2026 to 20 Jan 2027.
+- **La Provence**: unclear: Lunch Thu to Sat is a plain range 12–16 (an opening range, not arrival or start), so no arrival row for lunch. / Same line for Vrijdag and Zaterdag.
+- **Lizz**: unclear: Days only, no times: lunch Thu-Sat, dinner Wed-Sat. Closed 27 Dec to 6 Jan.
+- **Maeve**: unclear: Site words it as aanvang (start) window, not explicit arrival; it also states closing: "Maeve sluit om 16.30 uur na lunch en 24.00 uur na diner."
+- **Monarh**: unclear: Lunch conflicting on the same page: footer 12:00 - 14:00, business lunch block "tussen 12.00 uur en 14.30 uur". Plain range anyway; no lunch row.
+- **Noor**: unclear: No opening hours on the site. Homepage is a closing page (UNTIL NOOR CLOSES, last available tables, updated 2 December 2026, last listed 5 December lunch). Restaurant is closing; the earlier pass reco
+- **Novaela**: unclear: Homepage is a booking wizard; no opening days or times printed.
+- **Odille**: part of the week has no time on the site: Lunch Fri, Sat, Sun printed as 12:30 to 17:00 (has a closing time, out of scope here). Mon-Wed closed.
+- **Perceel**: unclear: Days only, no clock times: Thu lunch+dinner, Fri lunch+dinner, Sat dinner, Sun lunch+dinner; Mon to Wed closed (on request).
+- **Pieters Restaurant**: part of the week has no time on the site: Dinner Thu-Sat printed as 18.00 tot 23.30 (has a closing time, out of scope here).
+- **Ratatouille Food & Wine**: unclear: Plain ranges, no arrival wording, and conflicting dinner times: contact body 18:00 tot 20:30 (uiterlijk tot 23:30), footer 18:30 tot 20:30. Lunch Thu to Sun 12:00 tot 14:00, uiterlijk tot 16:30.
+- **Restaurant 212**: unclear: Plain range under OPENING HOURS, no arrival wording: lunch Wed-Sat 12:00 - 13:30h, dinner Tue-Sat 18:30 - 21:00h. Site is a Group 212 overview page; it also carries a 'Coming 2027' heading whose subje
+- **Restaurant kasteel Heemstede**: unclear: Hours box prints plain ranges with no arrival wording (lunch Fri and Sat 12:00 tot 13:30 uiterlijk tot 16:30; dinner Wed to Sat 18:00 tot 19:00 uiterlijk tot 23:30). Homepage FAQ: lunch starts 12:00, 
+- **Rijnzicht**: unclear: Days only, no times: dinner Tue to Sat, lunch Thu to Sat, plus last Sunday of the month.
+- **Sabero**: part of the week has no time on the site: MOVE: homepage says Sabero moves per 1 februari 2027 to Restaurant Matsu (Eveline Wu) in Eindhoven; these Leende hours will lapse. Saturday lunch is a plain range "Zaterdagmiddag van 12.00 - 16.00 uur
+- **Tante Koosje**: unclear: Kitchen times, not arrival or start: Tue-Sat keuken 18:00 – 22:00. Dinner only.
+- **Vinkeles**: unclear: Plain range in footer, no arrival wording. Read via Firecrawl (curl got no response).
+- **Voltaire**: part of the week has no time on the site: Welcome wording with a first time only ('wij verwelkomen u ... vanaf'); reviewer may prefer start. Same page says the 3/4 course menu runs 'van woensdag tot en met de lunch op zaterdag', not resolved.
+- **Wils**: unclear: Days only plus a closing time; no start or arrival times.
+- **Zarzo**: unclear: Site calls these ranges "aanvangstijden" (start times), not arrival; a window of start times, recorded as arrival window for review. Restaurant closes at the latest 00:00.
+- **Zoldering**: unclear: Plain range with closing time and kitchen time, no arrival wording: Mon-Thu 17:30-24:00, Fri-Sat 17:00-24:00 (keuken tot 22:00), Sunday closed. Closed 25 Dec 2026 to 3 Jan 2027.
+- **Zout & Citroen**: unclear: Lunch Mon, Fri, Sun 12:00 – 14:00 given as last reservation window, not arrival wording; dinner days and times not on site.
+- **Zilte**: unclear: Printed as opening range plus closing (Lunch Open 12:00-13:00 closes 17:00; Dinner Open 19:00-20:00 closes 00:30), no arrival wording. Closed Sat and Sun.
+- **Boury**: unclear: Lunch arrival conflicts: contact page 12u00 - 12u30, reserveren page "voor de lunch tussen 12:00 en 12:45". No lunch rows. / Reserveren page agrees ("voor het diner tussen 19:00 en 19:45"). Closed Sun
+- **Le Chalet de la Forêt**: unclear: Plain range, no arrival wording: Monday to Friday 12:00 to 14:00 and 19:00 to 21:00. Annual closure 24 Dec to 4 Jan. Site says it reopened mid-September after a renovation.
+- **Hertog Jan at Botanic**: part of the week has no time on the site: Open two weeks per month in 2026 (10-21 Nov, 8-19 Dec), Tuesday to Saturday. From 2027: lunch Friday and Saturday, dinner Tuesday to Saturday; the arrival line sits in the opening-periods block, not r
+- **Castor**: unclear: No clock times found on homepage or reserveren page.
+- **Nuance**: unclear: Kitchen times only: 12-14 lunch, 19-21 dinner. Closed Sunday, Monday, Tuesday lunch and Saturday lunch.
+- **Vrijmoed**: unclear: Plain ranges (Lunch 12u00-13u30, Diner 19u00-21u30), no arrival wording; menu page gives closing 16h30 / 0h00. Closed Sat, Sun, Mon.
+- **De Jonkman**: unclear: Plain range "vanaf ... tot" with no arrival wording. Open Wed to Sat.
+- **Maison Colette**: unclear: Plain ranges under "Openingsuren" with closing times, no arrival wording. Open Wed to Sun, Sunday lunch only.
+- **La Table de Maxime**: unclear: Days only, no clock times: open Wednesday evening to Sunday evening; closed Monday, Tuesday, Wednesday noon and Saturday noon.
+- **Louis Linster**: unclear: Opening hours with last-order times (Wed to Sat 19h-00h, Sun 12h-16h30 & 19h-00h); not arrival or start-only.
+- **Guillou Campagne**: unclear: Days only, no clock times. Closed Monday and Tuesday.
+- **Fani**: unclear: Order-taking hours printed as plain ranges with last orders: midi 12h-16h (last order 13.30h), soir 19h-24h (last order 20.30h). Closed Sunday and Monday.
+- **Fields by René Mathieu**: unclear: Days only, no clock times. Sunday lunch 2 Sundays per month, dates not given.
+- **Archibald De Prince**: unclear: Days only: open Thursday evening to Sunday evening inclusive; no clock times; lunch days not stated.
+- **Restaurant Smink**: unclear: Days only, no clock times. Other days by appointment.
+- **De Woage**: unclear: Conflicting plain opening hours: contact body Thu 17:00-23:00, Fri and Sat 11:00-00:00, Sun 11:00-23:00; footer Thu and Fri 17:00-23:00, Sat and Sun 11:00-23:00.
+- **De Bloemenbeek**: unclear: No opening days or times found on the homepage, the restaurant page or the contact page (https://www.bloemenbeek.nl/contact/).
+- **Bij Jef**: part of the week has no time on the site: Saturday lunch only in July and August, no time given; not recorded. Holiday closures 29 Nov to 15 Dec 2026 and 31 Dec 2026 to 1 Jan 2027.
+- **Pont neuf**: unclear: Plain range, no arrival wording. Closed Sunday and Monday.
+- **'t Fornuis**: unclear: Days only: Monday to Friday lunch and dinner, weekend closed; no clock times.
+- **Centpourcent**: unclear: Plain ranges, no arrival wording: lunch and dinner Wed to Sat 12u00-13u30 / 18u30-20u30. Closed 21 Dec 2026 to 6 Jan 2027.
+- **De Pastorie**: unclear: Plain "open" range plus closing time, no arrival wording. Closed Sunday evening, Monday, Tuesday.
+- **Hert**: unclear: Plain range under Openingsuren, no arrival wording: lunch 12:00 - 13:30, diner 19:00 - 20:30. Closed Sunday and Monday.
+- **Sense**: part of the week has no time on the site: Open days from contact page: closed zaterdagmiddag, zondag en maandag. Lunch (Tue to Fri) runs from 12u and closes at 16u, a full range, so no lunch row.
+- **Bloesem**: unclear: Days only, no clock times.
+- **Fleur de Lin**: unclear: Days only, no times.
+- **Le Julien**: unclear: Plain range plus end time, no arrival wording. Closed Saturday lunch, Sunday, Monday.
+- **Publiek**: unclear: Plain range, no arrival wording: lunch Tue-Fri 12u tot 13u30, dinner Tue-Sat 19u tot 20u30. Closed Sunday and Monday.
+- **Hofke van Bazel**: unclear: Plain ranges with end times, no arrival wording: Wed to Fri and Sun lunch 12.00u-14.00u tot 17.00u and dinner 19.00u-21.00u tot 00.30u; Sat dinner only. Closed Mon, Tue.
+- **Carcasse**: unclear: Plain range in footer, no arrival wording. Leave 24/12 to 06/01.
+- **De Zuidkant**: unclear: Only a last arrival is given ('aankomen tot 12.30 uur' lunch, 'tot 19.30 uur' dinner), no first arrival; contact section prints plain range 12u - 14u / 19u - 21u for Fri, Sat, Mon, Tue. Closes 16:00 a
+- **L'Envie**: unclear: Plain range "vanaf 12u - 14u" / "vanaf 19u - 21u", no arrival wording.
+- **Sans Cravate**: unclear: Start time plus last kitchen order only, no arrival wording and no closing time; reviewer to decide. Open Mon, Tue, Fri, Sat.
+- **L'air du temps**: unclear: Days only, no times.
+- **Arabelle Meirlaen**: unclear: Days only, no clock times: Thu and Fri lunch+dinner, Sat dinner, Sun lunch; Mon to Wed closed. Annual leave 21 Dec 2026 to 13 Jan 2027.
+- **The Jane**: unclear: Two fixed seatings, recorded as first and last arrival. / Two fixed seatings, recorded as first and last arrival. Closed Sun, Mon, Tue and Wed lunch. Holidays 20 Dec 2026 to 5 Jan 2027. / Two fixed se
+- **Sel Gris**: unclear: Plain ranges, no arrival wording (Mon, Tue, Fri, Sat, Sun 12:00-14:00 & 19:00-20:30); earlier pass saw closing 16u00/00u30 elsewhere.
+- **Vol-Ver**: unclear: Open days derived from the closure list "Gesloten op maandagavond, dinsdag, woensdag & zaterdagmiddag". / Sunday is not named on the site as open or closed; open only by exclusion from the closure lis
+- **Zet'Joe by Geert Van Hecke**: unclear: Last-order times only; days per service not stated. Closed Sun and Mon.
+- **Alter**: unclear: Plain "open" range plus closing time, no arrival wording. Closed Mon, Tue, Wed.
+- **De Mijlpaal**: unclear: Ranges printed as open times with explicit closing times, no arrival wording: lunch open 12u00 – 13u30, gesloten 16u30; dinner open 19u00 – 20u30, gesloten 00u00. Closed Tue, Wed, Sat lunch and Sun di
+- **Hoeve De Bies**: part of the week has no time on the site: Dinner closes at midnight. / Lunch closes at 16:30.
+- **Innesto**: unclear: Plain range, no arrival wording. Menu page: last drink around 23u30, dinner wrapped up at 24 uur. Closed Sat lunch, Sun, Mon.
+- **Modest**: unclear: Plain ranges, no arrival wording. Open Wed to Sat. Read via Firecrawl (site is JavaScript).
+- **Melchior**: unclear: Plain range Tue to Fri, no arrival wording. Saturday only private parties.
+- **Agnes**: unclear: Dinner Mon-Fri conflicting last arrival: block says 'Welkom tussen 19 – 20u30', the reserve page text says 'tussen 19u00 en 20u00'. Ends 23u30. / Lunch days from 'Open van maandagavond tot vrijdagavon
+- **EST**: unclear: Plain ranges with end time, no arrival wording: Tue to Sat lunch 12u-13u einde 17u, dinner 19u-20u einde 00u30.
+- **Atelier Noun**: unclear: Plain range, no arrival wording. Tue, Thu, Fri lunch+dinner; Wed dinner; 2nd and 4th Saturday dinner.
+- **Da Mimmo**: unclear: Plain range under Heures d’ouverture, no arrival wording: lunch Wed-Fri de 12h à 13h15, dinner Tue-Sat de 19h à 21h15. Monday and Sunday closed.
+- **humus x hortense**: unclear: Lunch Fri and Sat printed as plain range 12.00-14.30; dinner days and times not printed (pre-theatre 17h30-18h is a seating slot).
+- **Kamo**: unclear: Same page also says "As of 1st May , we will be open only on Friday." (no year); unclear whether Mon to Thu dinner still applies.
+- **La Villa in the Sky**: unclear: Times are reservation windows ('Réservation entre') with last orders, not arrival wording: lunch Wed-Fri 12h-13h15, dinner Tue-Sat 19h30-21h; closes at 1 am. Reviewer may treat as arrival.
+- **Vicomté**: unclear: Days only (Wed evening, Thu and Fri noon and evening, Sat evening, Sun noon); no times in site text.
+- **Au Gré du Vent**: unclear: Days only (Wed to Sat midi et soir), no clock times. Closed Mon, Tue, Sun.
+- **Le Coq aux Champs**: unclear: Closing days only, no clock times: closed Wednesday lunch, Saturday, Sunday and Monday lunch.
+- **Le Roannay**: unclear: Days only (Wed evening, Fri noon and evening, Sat evening, Sun noon).
+- **Quadras**: unclear: Plain ranges under "Öffnungszeiten", no arrival wording. Sunday: first Sunday lunch of the month, no time.
+- **¡Toma!**: unclear: Days only: Tuesday to Friday lunch and dinner, Saturday dinner; no clock times. Closed 20/12 to 04/01/27 and 30/03/27 to 10/04/27.
+- **Zur Post**: unclear: Footer prints plain ranges, no arrival wording: Wed, Thu, Sat 19:00-20:15; Fri 12:00-13:00 and 19:00-20:15; Sun 12:00-13:00. Closed Mon and Tue.
+- **Chai Gourmand**: unclear: Table gives plain ranges 12h00 - 13h30 / 19h00 - 20h30 with last-order times, no arrival wording.
+- **La Grange d'Hamois**: unclear: Days only: Tue, Thu, Fri lunch and dinner; Wed and Sat dinner; last Sunday lunch of the month; no clock times.
+- **Attablez-vous**: unclear: Closing days only (Monday, Wednesday lunch, Saturday lunch, Sunday); no times.
+- **l'Essentiel**: unclear: Plain range, no arrival wording.
+- **Arden**: unclear: Days only: lunch Thursday, Friday and every first Sunday of the month; dinner Wednesday to Saturday; no clock times.
+- **La Table-Lasne by Alain Bianchin**: unclear: Days and closing times only (lunch closes from 16h, evening from 00h30). Tue to Fri lunch and dinner, Sat dinner only.
+- **Maison Marit**: unclear: Plain range, no arrival wording.
+- **Bistro Racine**: unclear: Kitchen hours, not arrival or start.
+- **Aux petits oignons**: unclear: Full opening hours with last orders, no arrival or start. Homepage: new days from 2027 Mon, Fri, Sat, Sun lunch and dinner. Read via Firecrawl (curl 403).
+- **La Grappe d'Or**: unclear: No clock times; only closing days.
+- **Le Gastronome**: unclear: Plain ranges, no arrival wording; Thu to Sun lunch 12h-14h, evening 19h-20h30.
+- **Le Cor de Chasse**: unclear: Plain range, no arrival wording. Closed Mon, Tue, Wed and Thu lunch.
+- **Azurite**: unclear: No opening days or times on the homepage; only that the weekend menu is Friday and Saturday evening.
+- **Bij Sidney**: unclear: Kitchen hours only (lunch Thu and Fri 12:00 – 15.00 (keuken)).
+- **De Cuijt**: part of the week has no time on the site: Sunday continuous lunch 12:30 to 20:00 (last table 15:00) has a closing time, not recorded. Closed Mon and Tue.
+- **Nassau**: part of the week has no time on the site: Restaurant closes at 23:30. / Restaurant closes at 23:30. Winter closure 28 Dec 2026 to 11 Jan 2027.
+- **Rozewied**: unclear: Plain range, no arrival wording. Earlier note of a 2027 move not found on the homepage today.
+- **Wild Atelier**: part of the week has no time on the site: Lunch Friday and Saturday stated without times; not recorded.
+- **'t Stoveke**: unclear: Plain range under OPENINGSUREN, no arrival wording. Open Mon, Thu evening, Fri, Sat evening.
+- **La Roseraie Modave**: unclear: Days only: open Thursday evening to Sunday lunch; lunch menu only on Friday; no clock times.
+- **Menssa**: unclear: Days only (Wed to Sat lunch and dinner) and closing times 16h30 / 0h00. Read via Firecrawl.
+- **OAK**: unclear: Conflicting plain ranges: footer Di-Vr 12-13.30 / 19-22, English contact page Tuesday to Friday 12.00 – 13.30 and 19.00 – 20.00. No arrival wording.
+- **Philippe Fauchet**: unclear: Plain ranges, no arrival wording. Wed to Sat; closed Mon, Tue, Sun.
+- **Un Max de Goût**: unclear: Plain range; "Nous vous accueillons sur réservation" refers to days, not to the times.
+
 ## Prices (33)
 
 - **CUE**: Volume 1 84.00 unclear: Conflict: the menu PDF (filename October 2026, internal title May 2026) and the restaurant page disagree on base prices (page: Volume 1 EUR 75, Volume 2 EUR 125

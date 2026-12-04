@@ -15,7 +15,8 @@
 --
 -- 1. restaurant_arrival_times: per weekday and service (slot 1 lunch,
 --    slot 2 dinner) a first time and, when the venue gives one, a last
---    time, with how the venue words it: 'arrival' (it says arrival,
+--    time (equal to the first for one fixed arrival time), with how the
+--    venue words it: 'arrival' (it says arrival,
 --    entry or welcome) or 'start' (only a start, "from 18:00"; no last
 --    time). The source page, its words and the date read are kept.
 --    A separate table, not a new kind of row in restaurant_opening_hours,
@@ -51,8 +52,9 @@ create table public.restaurant_arrival_times (
   set_by        text not null default 'claude-research',
   created_at    timestamptz not null default now(),
   primary key (restaurant_id, weekday, slot),
-  check (wording = 'arrival' or last_time is null),
-  check (last_time is null or last_time <> first_time)
+  -- A start has no last time. An arrival whose last time equals its first
+  -- is one fixed time ("vast aankomstuur 19u"), shown as "Arrival at 19:00".
+  check (wording = 'arrival' or last_time is null)
 );
 
 comment on table public.restaurant_arrival_times is
