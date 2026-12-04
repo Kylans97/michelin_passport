@@ -236,6 +236,75 @@ class ConciergeRepository {
     }
   }
 
+  /// The cuisine families the member gave as interests on their profile.
+  Future<List<String>> cuisineInterests() async {
+    final id = _userId;
+    if (id == null) return const [];
+    try {
+      final row = await _client
+          .from('profiles')
+          .select('cuisine_families')
+          .eq('id', id)
+          .maybeSingle();
+      return [
+        for (final f in (row?['cuisine_families'] as List? ?? const []))
+          f as String,
+      ];
+    } catch (_) {
+      return const [];
+    }
+  }
+
+  /// What the member usually asks, from their own last 30 requests (RLS
+  /// lets a member read only their own). Best effort: none on any error.
+  Future<ConciergeHabits> habits() async {
+    final id = _userId;
+    if (id == null) return ConciergeHabits.none;
+    try {
+      final rows =
+          (await _client
+                      .from('concierge_requests')
+                      .select('cuisine_families, city_id, slot, party_size')
+                      .eq('user_id', id)
+                      .order('asked_at', ascending: false)
+                      .limit(30)
+                  as List)
+              .cast<Map<String, dynamic>>();
+      final cityIds = {
+        for (final r in rows)
+          if (r['city_id'] != null) r['city_id'] as String,
+      };
+      final names = <String, String>{};
+      if (cityIds.isNotEmpty) {
+        final cities = await _client
+            .from('cities')
+            .select('id, name')
+            .inFilter('id', cityIds.toList());
+        for (final c in (cities as List).cast<Map<String, dynamic>>()) {
+          names[c['id'] as String] = c['name'] as String;
+        }
+      }
+      return ConciergeHabits.fromRequests(rows, names);
+    } catch (_) {
+      // Without slot and party_size (before 20261102440000) the habits
+      // still come from the families and the city.
+      try {
+        final rows =
+            (await _client
+                        .from('concierge_requests')
+                        .select('cuisine_families, city_id')
+                        .eq('user_id', id)
+                        .order('asked_at', ascending: false)
+                        .limit(30)
+                    as List)
+                .cast<Map<String, dynamic>>();
+        return ConciergeHabits.fromRequests(rows, const {});
+      } catch (_) {
+        return ConciergeHabits.none;
+      }
+    }
+  }
+
   /// Records what was asked and what came back; returns its id for the
   /// outcomes, or null when it could not be written.
   ///
@@ -267,6 +336,7 @@ class ConciergeRepository {
           : '${d.year.toString().padLeft(4, '0')}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}',
       'slot': d == null ? null : answers.slot.wireName,
       'party_size': d == null ? null : answers.partySize,
+      if (answers.cuisineText != null) 'cuisine_text': answers.cuisineText,
     };
     Future<String> insert(Map<String, dynamic> row) async =>
         (await _client

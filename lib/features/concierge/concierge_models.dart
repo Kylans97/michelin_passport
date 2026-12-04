@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import '../../models/restaurant.dart';
 
 /// The sixteen moods (public.concierge_moods, 20261102390000 and
@@ -148,6 +150,7 @@ class ConciergeAnswers {
     this.date,
     this.slot = ConciergeSlot.dinner,
     this.partySize = 2,
+    this.cuisineText,
   });
 
   final ConciergeMood? mood;
@@ -159,6 +162,11 @@ class ConciergeAnswers {
   final ConciergeSlot slot;
   final int partySize;
 
+  /// What the member typed under "Something else" on the cuisine step,
+  /// as typed. Whatever matched a family is in [cuisineFamilies] too; the
+  /// text itself is logged so we learn what people look for.
+  final String? cuisineText;
+
   ConciergeAnswers copyWith({
     ConciergeMood? Function()? mood,
     Set<String>? cuisineFamilies,
@@ -168,6 +176,7 @@ class ConciergeAnswers {
     DateTime? Function()? date,
     ConciergeSlot? slot,
     int? partySize,
+    String? Function()? cuisineText,
   }) => ConciergeAnswers(
     mood: mood == null ? this.mood : mood(),
     cuisineFamilies: cuisineFamilies ?? this.cuisineFamilies,
@@ -177,6 +186,7 @@ class ConciergeAnswers {
     date: date == null ? this.date : date(),
     slot: slot ?? this.slot,
     partySize: partySize ?? this.partySize,
+    cuisineText: cuisineText == null ? this.cuisineText : cuisineText(),
   );
 }
 
@@ -382,4 +392,196 @@ String? conciergeReasonLine({
           : 'Opened in ${_months[date.month - 1]} ${date.year}';
   }
   return null;
+}
+
+/// What a member usually asks the concierge, from their own last requests
+/// (product owner, 2026-12-04: "de concierge moet onthouden waarop iemand
+/// normaal gesproken zoekt"). Read only by the member themself (RLS).
+class ConciergeHabits {
+  const ConciergeHabits({
+    this.cuisineFamilies = const [],
+    this.usualCity,
+    this.usualSlot,
+    this.usualParty,
+  });
+
+  /// Families chosen before, most often first.
+  final List<String> cuisineFamilies;
+
+  /// A city asked about at least twice, the most often.
+  final ConciergePlace? usualCity;
+  final ConciergeSlot? usualSlot;
+  final int? usualParty;
+
+  static const none = ConciergeHabits();
+
+  /// Builds the habits from request rows, newest first: `cuisine_families`,
+  /// `city_id`, `slot`, `party_size`. [cityNames] gives a name per id.
+  factory ConciergeHabits.fromRequests(
+    List<Map<String, dynamic>> rows,
+    Map<String, String> cityNames,
+  ) {
+    final fam = <String, int>{};
+    final city = <String, int>{};
+    final slot = <String, int>{};
+    final party = <int, int>{};
+    for (final r in rows) {
+      for (final f in (r['cuisine_families'] as List? ?? const [])) {
+        fam[f as String] = (fam[f] ?? 0) + 1;
+      }
+      final c = r['city_id'] as String?;
+      if (c != null) city[c] = (city[c] ?? 0) + 1;
+      final sl = r['slot'] as String?;
+      if (sl != null) slot[sl] = (slot[sl] ?? 0) + 1;
+      final p = (r['party_size'] as num?)?.toInt();
+      if (p != null) party[p] = (party[p] ?? 0) + 1;
+    }
+    K? top<K>(Map<K, int> m, {int min = 1}) {
+      K? best;
+      var n = 0;
+      m.forEach((k, v) {
+        if (v > n) {
+          best = k;
+          n = v;
+        }
+      });
+      return n >= min ? best : null;
+    }
+
+    final families = fam.keys.toList()
+      ..sort((a, b) => fam[b]!.compareTo(fam[a]!));
+    final cityId = top(city, min: 2);
+    final slotName = top(slot, min: 2);
+    return ConciergeHabits(
+      cuisineFamilies: families,
+      usualCity: cityId == null || cityNames[cityId] == null
+          ? null
+          : ConciergePlace.city(cityId: cityId, label: cityNames[cityId]!),
+      usualSlot: slotName == null
+          ? null
+          : ConciergeSlot.values.firstWhere(
+              (x) => x.wireName == slotName,
+              orElse: () => ConciergeSlot.dinner,
+            ),
+      usualParty: top(party, min: 2),
+    );
+  }
+}
+
+/// The cuisines shown first on "What would you like to eat?": the member's
+/// own interests from their profile, then what they chose before. Without
+/// either, six others, and a different six from last time where the list
+/// allows (product owner: "minimaal 5 en wel verschillende / andere
+/// wanneer ze opnieuw concierge gebruiken"). The rest stay one tap away.
+List<String> conciergeCuisineChoices({
+  required List<String> allSlugs,
+  required List<String> interests,
+  required List<String> habitual,
+  List<String> lastShown = const [],
+  math.Random? random,
+  int minimum = 6,
+}) {
+  final known = allSlugs.toSet();
+  final out = <String>{
+    for (final s in [...interests, ...habitual])
+      if (known.contains(s)) s,
+  }.toList();
+  if (interests.isNotEmpty && out.length >= 5) return out;
+  final rnd = random ?? math.Random();
+  final fresh = [
+    for (final s in allSlugs)
+      if (!out.contains(s) && !lastShown.contains(s)) s,
+  ]..shuffle(rnd);
+  final seen = [
+    for (final s in allSlugs)
+      if (!out.contains(s) && lastShown.contains(s)) s,
+  ]..shuffle(rnd);
+  for (final s in [...fresh, ...seen]) {
+    if (out.length >= minimum) break;
+    out.add(s);
+  }
+  return out;
+}
+
+/// Words people type for a cuisine, to the family they mean. Names of the
+/// families themselves match too (see [conciergeMatchCuisines]).
+const _cuisineWords = <String, String>{
+  'sushi': 'japanese',
+  'ramen': 'japanese',
+  'izakaya': 'japanese',
+  'omakase': 'japanese',
+  'pasta': 'italian',
+  'pizza': 'italian',
+  'risotto': 'italian',
+  'tapas': 'spanish',
+  'paella': 'spanish',
+  'pintxos': 'spanish',
+  'dim sum': 'chinese',
+  'cantonese': 'chinese',
+  'sichuan': 'chinese',
+  'thai': 'southeast-asian',
+  'vietnamese': 'southeast-asian',
+  'indonesian': 'southeast-asian',
+  'indonesisch': 'southeast-asian',
+  'rijsttafel': 'southeast-asian',
+  'curry': 'indian',
+  'bbq': 'grill-meat',
+  'barbecue': 'grill-meat',
+  'steak': 'grill-meat',
+  'vlees': 'grill-meat',
+  'fish': 'seafood',
+  'vis': 'seafood',
+  'oysters': 'seafood',
+  'oesters': 'seafood',
+  'vegan': 'vegetarian',
+  'plant': 'vegetarian',
+  'groente': 'vegetarian',
+  'mexican': 'latin-american',
+  'peruvian': 'latin-american',
+  'greek': 'mediterranean-middle-east',
+  'lebanese': 'mediterranean-middle-east',
+  'turkish': 'mediterranean-middle-east',
+  'israeli': 'mediterranean-middle-east',
+  'bistro': 'french',
+  'frans': 'french',
+  'italiaans': 'italian',
+  'japans': 'japanese',
+  'nederlands': 'belgian-dutch',
+  'dutch': 'belgian-dutch',
+  'belgisch': 'belgian-dutch',
+  'scandinavian': 'nordic',
+  'farm': 'seasonal-farm',
+  'tasting menu': 'modern-creative',
+  'creative': 'modern-creative',
+};
+
+/// The families a typed text points at: a family's own name, or one of the
+/// words above, case and accents aside. Empty when nothing matches; the
+/// text is still kept (see [ConciergeAnswers.cuisineText]).
+Set<String> conciergeMatchCuisines(
+  String text,
+  Map<String, String> familyNames,
+) {
+  String fold(String s) => s
+      .toLowerCase()
+      .replaceAll(RegExp('[àáâä]'), 'a')
+      .replaceAll(RegExp('[èéêë]'), 'e')
+      .replaceAll(RegExp('[ìíîï]'), 'i')
+      .replaceAll(RegExp('[òóôö]'), 'o')
+      .replaceAll(RegExp('[ùúûü]'), 'u');
+  final t = fold(text.trim());
+  if (t.isEmpty) return const {};
+  final out = <String>{};
+  familyNames.forEach((slug, name) {
+    for (final part in fold(name).split(RegExp(r'\s*(&|and|,)\s*'))) {
+      if (part.length >= 4 && t.contains(part.trim())) out.add(slug);
+    }
+  });
+  _cuisineWords.forEach((word, slug) {
+    if (RegExp('\\b${RegExp.escape(word)}').hasMatch(t) &&
+        familyNames.containsKey(slug)) {
+      out.add(slug);
+    }
+  });
+  return out;
 }

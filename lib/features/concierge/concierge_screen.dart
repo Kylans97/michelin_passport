@@ -3,6 +3,7 @@ import 'dart:math' as math;
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:share_plus/share_plus.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:url_launcher/url_launcher.dart';
 
@@ -27,6 +28,7 @@ import '../../data/repositories/events_repository.dart';
 import '../../models/event.dart';
 import '../events/event_detail_screen.dart';
 import 'concierge_models.dart';
+import 'cuisine_glyph.dart';
 
 /// The concierge (product owner, 2026-12-04: "a full screen discover just
 /// asking a few questions with tappable options with different moods they
@@ -106,6 +108,24 @@ class _ConciergeScreenState extends State<ConciergeScreen> {
           .catchError((Object _) => const <CuisineFamily>[]);
   late final Future<String?> _homeCountry = _repo.homeCountryCode();
   late final Future<String?> _diet = _repo.dietaryPreference();
+  late final Future<List<String>> _interests = _repo
+      .cuisineInterests()
+      .catchError((Object _) => const <String>[]);
+  late final Future<ConciergeHabits> _habits = _repo.habits().catchError(
+    (Object _) => ConciergeHabits.none,
+  );
+
+  /// The cuisines shown first this time; fixed once per visit so the
+  /// grid does not reshuffle while the member chooses.
+  List<String>? _shownCuisines;
+
+  /// The families and the six to show first, worked out once per visit;
+  /// a FutureBuilder needs the same future on every rebuild, or each tap
+  /// would load the step again.
+  late final Future<(List<CuisineFamily>, List<String>)> _cuisineStepData =
+      _families.then((f) async => (f, await _cuisineChoices(f)));
+  bool _allCuisines = false;
+  final _cuisineText = TextEditingController();
   late final Future<ConciergePlace?> _trip =
       (widget.upcomingTripCity ?? _defaultTripCity)().catchError(
         (Object _) => null,
@@ -123,6 +143,66 @@ class _ConciergeScreenState extends State<ConciergeScreen> {
   List<Event> _events = const [];
   String? _requestId;
   final Set<String> _saved = {};
+
+  @override
+  void initState() {
+    super.initState();
+    // Start the cuisine step's reads now, while the member is still on the
+    // first question, so that step is ready when they get there.
+    _cuisineStepData.ignore();
+    // What the member usually asks: their usual moment and party are
+    // where the When question starts.
+    _habits.then((h) {
+      if (!mounted) return;
+      setState(() {
+        _answers = _answers.copyWith(
+          slot: h.usualSlot ?? _answers.slot,
+          partySize: h.usualParty ?? _answers.partySize,
+        );
+      });
+    });
+  }
+
+  @override
+  void dispose() {
+    _cuisineText.dispose();
+    super.dispose();
+  }
+
+  static const _lastCuisinesKey = 'concierge_last_cuisines';
+
+  /// Works out [_shownCuisines] once, from interests, habits and the six
+  /// shown last time (kept on the device), and remembers this six.
+  Future<List<String>> _cuisineChoices(List<CuisineFamily> families) async {
+    if (_shownCuisines != null) return _shownCuisines!;
+    // Never hold the step for long: without an answer in two seconds it
+    // shows the changing six instead.
+    const wait = Duration(seconds: 2);
+    final interests = await _interests.timeout(
+      wait,
+      onTimeout: () => const <String>[],
+    );
+    final habits = await _habits.timeout(
+      wait,
+      onTimeout: () => ConciergeHabits.none,
+    );
+    var last = const <String>[];
+    SharedPreferences? prefs;
+    try {
+      prefs = await SharedPreferences.getInstance();
+      last = prefs.getStringList(_lastCuisinesKey) ?? const [];
+    } catch (_) {}
+    final shown = conciergeCuisineChoices(
+      allSlugs: [for (final f in families) f.slug],
+      interests: interests,
+      habitual: habits.cuisineFamilies,
+      lastShown: last,
+    );
+    try {
+      await prefs?.setStringList(_lastCuisinesKey, shown);
+    } catch (_) {}
+    return _shownCuisines = shown;
+  }
 
   Future<ConciergePlace?> _defaultTripCity() async {
     final userId = Supabase.instance.client.auth.currentUser?.id;
@@ -408,24 +488,49 @@ class _ConciergeScreenState extends State<ConciergeScreen> {
         _go(_Step.cuisine);
       },
     ),
-    _Step.cuisine => FutureBuilder<List<CuisineFamily>>(
-      future: _families,
+    _Step.cuisine => FutureBuilder<(List<CuisineFamily>, List<String>)>(
+      future: _cuisineStepData,
       builder: (context, snap) => _CuisineStep(
-        families: snap.data ?? const [],
+        families: snap.data?.$1 ?? const [],
+        shown: snap.data?.$2 ?? const [],
+        showAll: _allCuisines,
+        onShowAll: () => setState(() => _allCuisines = true),
         loading: snap.connectionState != ConnectionState.done,
         selected: _answers.cuisineFamilies,
+        text: _cuisineText,
         onChanged: (set) =>
             setState(() => _answers = _answers.copyWith(cuisineFamilies: set)),
-        onDone: () => _go(_Step.place),
+        onDone: () {
+          final typed = _cuisineText.text.trim();
+          final families = snap.data?.$1 ?? const <CuisineFamily>[];
+          final matched = conciergeMatchCuisines(typed, {
+            for (final f in families) f.slug: f.name,
+          });
+          _answers = _answers.copyWith(
+            cuisineFamilies: {..._answers.cuisineFamilies, ...matched},
+            cuisineText: () => typed.isEmpty
+                ? null
+                : typed.substring(0, typed.length.clamp(0, 80)),
+          );
+          _go(_Step.place);
+        },
       ),
     ),
     _Step.place => FutureBuilder<List<Object?>>(
-      future: Future.wait<Object?>([_trip, _homeCountry, _diet]),
+      future: Future.wait<Object?>([_trip, _homeCountry, _diet, _habits]),
       builder: (context, snap) {
         final trip = snap.data?[0] as ConciergePlace?;
         final home = snap.data?[1] as String?;
         final diet = snap.data?[2] as String?;
+        final usual = (snap.data?[3] as ConciergeHabits?)?.usualCity;
         return _PlaceStep(
+          usual: usual != null && usual.cityId != trip?.cityId ? usual : null,
+          onUsual: usual == null
+              ? null
+              : () {
+                  _answers = _answers.copyWith(place: usual);
+                  _go(_Step.when);
+                },
           trip: trip,
           homeCountry: home,
           homeCountryLabel: home == null ? null : _countryNames[home],
@@ -583,9 +688,8 @@ class _TopBar extends StatelessWidget {
 }
 
 class _Question extends StatelessWidget {
-  const _Question({required this.title, this.subtitle});
+  const _Question({required this.title});
   final String title;
-  final String? subtitle;
 
   @override
   Widget build(BuildContext context) => Padding(
@@ -602,13 +706,6 @@ class _Question extends StatelessWidget {
           title,
           style: CsTypography.screenTitle.copyWith(color: AppColors.ivory),
         ),
-        if (subtitle != null) ...[
-          const SizedBox(height: CsSpacing.xs),
-          Text(
-            subtitle!,
-            style: CsTypography.body.copyWith(color: AppColors.secondaryOnDark),
-          ),
-        ],
       ],
     ),
   );
@@ -760,7 +857,18 @@ class _ListRow extends StatelessWidget {
   );
 }
 
-/// An occasion: its name on a quiet raised tile, nothing under it.
+/// The photograph behind each occasion (assets/concierge/CREDITS.md).
+const occasionPhotos = <ConciergeMood, String>{
+  ConciergeMood.celebrate: 'assets/concierge/celebrate.jpg',
+  ConciergeMood.dateNight: 'assets/concierge/date_night.jpg',
+  ConciergeMood.withFriends: 'assets/concierge/with_friends.jpg',
+  ConciergeMood.businessLunch: 'assets/concierge/business_lunch.jpg',
+  ConciergeMood.longLunch: 'assets/concierge/long_lunch.jpg',
+  ConciergeMood.easyWeeknight: 'assets/concierge/easy_weeknight.jpg',
+};
+
+/// An occasion: a photograph that fits it, the name over a soft fade at
+/// the foot (DESIGN.md, editorial image card), nothing under it.
 class _MoodTile extends StatelessWidget {
   const _MoodTile({
     required this.mood,
@@ -774,33 +882,59 @@ class _MoodTile extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final radius = BorderRadius.circular(12);
+    final photo = occasionPhotos[mood];
     return Semantics(
       button: true,
       selected: selected,
       label: mood.label,
       excludeSemantics: true,
-      child: Material(
-        color: AppColors.darkGreen,
-        borderRadius: radius,
-        child: InkWell(
+      child: GestureDetector(
+        onTap: onTap,
+        child: ClipRRect(
           borderRadius: radius,
-          onTap: onTap,
-          child: Container(
-            height: 120,
-            padding: const EdgeInsets.all(CsSpacing.base),
-            alignment: Alignment.bottomLeft,
-            decoration: BoxDecoration(
-              borderRadius: radius,
-              border: Border.all(
-                color: selected ? AppColors.ivory : AppColors.hairlineOnGreen,
-                width: selected ? 1.5 : 1,
-              ),
-            ),
-            child: Text(
-              mood.label,
-              style: CsTypography.placeTitle.copyWith(
-                color: AppColors.textOnDark,
-              ),
+          child: SizedBox(
+            height: 132,
+            child: Stack(
+              fit: StackFit.expand,
+              children: [
+                if (photo != null)
+                  Image.asset(
+                    photo,
+                    fit: BoxFit.cover,
+                    errorBuilder: (_, _, _) =>
+                        const ColoredBox(color: AppColors.darkGreen),
+                  )
+                else
+                  const ColoredBox(color: AppColors.darkGreen),
+                const DecoratedBox(
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      begin: Alignment.topCenter,
+                      end: Alignment.bottomCenter,
+                      colors: [Color(0x000E241F), Color(0xD90E241F)],
+                      stops: [0.35, 1],
+                    ),
+                  ),
+                ),
+                Positioned(
+                  left: CsSpacing.md,
+                  right: CsSpacing.md,
+                  bottom: CsSpacing.md,
+                  child: Text(
+                    mood.label,
+                    style: CsTypography.placeTitle.copyWith(
+                      color: AppColors.textOnDark,
+                    ),
+                  ),
+                ),
+                if (selected)
+                  DecoratedBox(
+                    decoration: BoxDecoration(
+                      borderRadius: radius,
+                      border: Border.all(color: AppColors.ivory, width: 2),
+                    ),
+                  ),
+              ],
             ),
           ),
         ),
@@ -814,67 +948,218 @@ class _MoodTile extends StatelessWidget {
 class _CuisineStep extends StatelessWidget {
   const _CuisineStep({
     required this.families,
+    required this.shown,
+    required this.showAll,
+    required this.onShowAll,
     required this.loading,
     required this.selected,
+    required this.text,
     required this.onChanged,
     required this.onDone,
   });
 
   final List<CuisineFamily> families;
+
+  /// The slugs shown first: interests, habits, or a changing six.
+  final List<String> shown;
+  final bool showAll;
+  final VoidCallback onShowAll;
   final bool loading;
   final Set<String> selected;
+  final TextEditingController text;
   final ValueChanged<Set<String>> onChanged;
   final VoidCallback onDone;
 
   @override
-  Widget build(BuildContext context) => Column(
-    crossAxisAlignment: CrossAxisAlignment.stretch,
-    children: [
-      const _Question(
-        title: 'What would you like to eat?',
-        subtitle: 'Choose as many as you like.',
-      ),
-      Expanded(
-        child: loading
-            ? const Center(
-                child: CircularProgressIndicator(color: AppColors.ivory),
-              )
-            : SingleChildScrollView(
-                padding: const EdgeInsets.symmetric(
-                  horizontal: CsSpacing.pageHorizontal,
-                ),
-                child: Wrap(
-                  spacing: CsSpacing.sm,
-                  runSpacing: CsSpacing.sm,
+  Widget build(BuildContext context) {
+    final bySlug = {for (final f in families) f.slug: f};
+    final first = [
+      for (final s in shown)
+        if (bySlug[s] != null) bySlug[s]!,
+    ];
+    // A family chosen earlier stays in view even if it was not shown first.
+    final chosenElsewhere = [
+      for (final f in families)
+        if (selected.contains(f.slug) && !shown.contains(f.slug)) f,
+    ];
+    final rest = [
+      for (final f in families)
+        if (!shown.contains(f.slug) && !selected.contains(f.slug)) f,
+    ];
+    final visible = [...first, ...chosenElsewhere, if (showAll) ...rest];
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        const _Question(title: 'What would you like to eat?'),
+        Expanded(
+          child: loading
+              ? const Center(
+                  child: CircularProgressIndicator(color: AppColors.ivory),
+                )
+              : ListView(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: CsSpacing.pageHorizontal,
+                  ),
                   children: [
-                    for (final f in families)
-                      _Chip(
-                        label: f.name,
-                        selected: selected.contains(f.slug),
-                        onTap: () {
-                          final next = {...selected};
-                          next.contains(f.slug)
-                              ? next.remove(f.slug)
-                              : next.add(f.slug);
-                          onChanged(next);
-                        },
+                    LayoutBuilder(
+                      builder: (context, c) {
+                        final w = (c.maxWidth - CsSpacing.md * 2) / 3;
+                        return Wrap(
+                          spacing: CsSpacing.md,
+                          runSpacing: CsSpacing.md,
+                          children: [
+                            for (final f in visible)
+                              SizedBox(
+                                width: w,
+                                child: _CuisineTile(
+                                  family: f,
+                                  selected: selected.contains(f.slug),
+                                  onTap: () {
+                                    final next = {...selected};
+                                    next.contains(f.slug)
+                                        ? next.remove(f.slug)
+                                        : next.add(f.slug);
+                                    onChanged(next);
+                                  },
+                                ),
+                              ),
+                          ],
+                        );
+                      },
+                    ),
+                    if (!showAll && rest.isNotEmpty)
+                      Align(
+                        alignment: Alignment.centerLeft,
+                        child: TextButton(
+                          onPressed: onShowAll,
+                          style: TextButton.styleFrom(
+                            padding: const EdgeInsets.symmetric(
+                              vertical: CsSpacing.base,
+                            ),
+                          ),
+                          child: Text(
+                            'All cuisines',
+                            style: CsTypography.bodyMedium.copyWith(
+                              color: AppColors.ivory,
+                              decoration: TextDecoration.underline,
+                              decorationColor: AppColors.ivory,
+                            ),
+                          ),
+                        ),
                       ),
+                    const SizedBox(height: CsSpacing.base),
+                    TextField(
+                      controller: text,
+                      maxLength: 80,
+                      textCapitalization: TextCapitalization.sentences,
+                      textInputAction: TextInputAction.done,
+                      onSubmitted: (_) => onDone(),
+                      style: CsTypography.body.copyWith(
+                        color: AppColors.textOnDark,
+                      ),
+                      cursorColor: AppColors.ivory,
+                      decoration: InputDecoration(
+                        hintText: 'Something else',
+                        hintStyle: CsTypography.body.copyWith(
+                          color: AppColors.secondaryOnDark,
+                        ),
+                        counterText: '',
+                        filled: true,
+                        fillColor: AppColors.darkGreen,
+                        contentPadding: const EdgeInsets.symmetric(
+                          horizontal: CsSpacing.base,
+                          vertical: CsSpacing.md,
+                        ),
+                        enabledBorder: OutlineInputBorder(
+                          borderRadius: BorderRadius.circular(12),
+                          borderSide: const BorderSide(
+                            color: AppColors.hairlineOnGreen,
+                          ),
+                        ),
+                        focusedBorder: OutlineInputBorder(
+                          borderRadius: BorderRadius.circular(12),
+                          borderSide: const BorderSide(color: AppColors.ivory),
+                        ),
+                      ),
+                    ),
+                    const SizedBox(height: CsSpacing.base),
                   ],
                 ),
-              ),
-      ),
-      Padding(
-        padding: const EdgeInsets.fromLTRB(
-          CsSpacing.pageHorizontal,
-          CsSpacing.base,
-          CsSpacing.pageHorizontal,
-          CsSpacing.base,
         ),
-        child: selected.isEmpty
-            ? CsPrimaryButton(label: 'Anything', onTap: onDone)
-            : CsPrimaryButton(label: 'Continue', onTap: onDone),
+        Padding(
+          padding: const EdgeInsets.fromLTRB(
+            CsSpacing.pageHorizontal,
+            CsSpacing.sm,
+            CsSpacing.pageHorizontal,
+            CsSpacing.base,
+          ),
+          child: ListenableBuilder(
+            listenable: text,
+            builder: (context, _) =>
+                selected.isEmpty && text.text.trim().isEmpty
+                ? CsPrimaryButton(label: 'Anything', onTap: onDone)
+                : CsPrimaryButton(label: 'Continue', onTap: onDone),
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// One cuisine: its drawing over its name, a quiet tile; chosen, an ivory
+/// edge.
+class _CuisineTile extends StatelessWidget {
+  const _CuisineTile({
+    required this.family,
+    required this.selected,
+    required this.onTap,
+  });
+  final CuisineFamily family;
+  final bool selected;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+    button: true,
+    selected: selected,
+    label: family.name,
+    excludeSemantics: true,
+    child: Material(
+      color: AppColors.darkGreen,
+      borderRadius: BorderRadius.circular(12),
+      child: InkWell(
+        borderRadius: BorderRadius.circular(12),
+        onTap: onTap,
+        child: Container(
+          height: 112,
+          padding: const EdgeInsets.all(CsSpacing.sm),
+          decoration: BoxDecoration(
+            borderRadius: BorderRadius.circular(12),
+            border: Border.all(
+              color: selected ? AppColors.ivory : AppColors.hairlineOnGreen,
+              width: selected ? 1.5 : 1,
+            ),
+          ),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              CuisineGlyph(slug: family.slug, size: 44),
+              const SizedBox(height: CsSpacing.sm),
+              Text(
+                family.name,
+                textAlign: TextAlign.center,
+                maxLines: 2,
+                overflow: TextOverflow.ellipsis,
+                style: CsTypography.metadata.copyWith(
+                  color: AppColors.textOnDark,
+                  height: 1.2,
+                ),
+              ),
+            ],
+          ),
+        ),
       ),
-    ],
+    ),
   );
 }
 
@@ -928,6 +1213,8 @@ class _Chip extends StatelessWidget {
 
 class _PlaceStep extends StatelessWidget {
   const _PlaceStep({
+    this.usual,
+    this.onUsual,
     required this.trip,
     required this.homeCountry,
     required this.homeCountryLabel,
@@ -942,6 +1229,9 @@ class _PlaceStep extends StatelessWidget {
     required this.onToggleDiet,
   });
 
+  /// The city the member asks about most, shown first.
+  final ConciergePlace? usual;
+  final VoidCallback? onUsual;
   final ConciergePlace? trip;
   final String? homeCountry;
   final String? homeCountryLabel;
@@ -960,6 +1250,12 @@ class _PlaceStep extends StatelessWidget {
     padding: const EdgeInsets.only(bottom: CsSpacing.xl),
     children: [
       const _Question(title: 'Where?'),
+      if (usual != null && onUsual != null)
+        _Option(
+          icon: Icons.history_rounded,
+          label: usual!.label,
+          onTap: onUsual,
+        ),
       _Option(
         icon: Icons.near_me_outlined,
         label: locating ? 'Finding you…' : 'Near me',

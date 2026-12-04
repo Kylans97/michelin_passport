@@ -150,6 +150,12 @@ flutter:
     - assets/welcome/selection_3.jpg
     - assets/welcome/event_1.jpg
     - assets/welcome/event_2.jpg
+    - assets/concierge/celebrate.jpg
+    - assets/concierge/date_night.jpg
+    - assets/concierge/with_friends.jpg
+    - assets/concierge/business_lunch.jpg
+    - assets/concierge/long_lunch.jpg
+    - assets/concierge/easy_weeknight.jpg
     # The SIL Open Font License texts for the bundled fonts below — the
     # licence requires them to travel with the font files, and main.dart
     # registers them with Flutter's LicenseRegistry.

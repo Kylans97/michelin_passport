@@ -3,6 +3,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:michelin_passport/data/repositories/concierge_repository.dart';
 import 'package:michelin_passport/features/concierge/concierge_models.dart';
 import 'package:michelin_passport/features/concierge/concierge_screen.dart';
@@ -11,6 +12,7 @@ import 'package:michelin_passport/models/cuisine_family.dart';
 import 'package:michelin_passport/models/geo_coordinate.dart';
 import 'package:michelin_passport/models/event.dart';
 import 'package:michelin_passport/models/restaurant.dart';
+import 'dart:math' as math;
 
 Restaurant _restaurant(String id, String name, {String? booking}) =>
     Restaurant.fromJson({
@@ -45,6 +47,15 @@ class _FakeRepo extends ConciergeRepository {
 
   @override
   Future<String?> dietaryPreference() async => diet;
+
+  List<String> interests = const [];
+  ConciergeHabits habitsValue = ConciergeHabits.none;
+
+  @override
+  Future<List<String>> cuisineInterests() async => interests;
+
+  @override
+  Future<ConciergeHabits> habits() async => habitsValue;
 
   @override
   Future<String?> logRequest(
@@ -90,7 +101,117 @@ Widget _app(
   ),
 );
 
+/// Scrolls the screen's list until [text] is built and on screen: the
+/// lists are lazy, so a widget below the fold does not exist yet.
+Future<void> _reveal(WidgetTester tester, String text) async {
+  if (find.text(text).evaluate().isEmpty) {
+    await tester.scrollUntilVisible(
+      find.text(text),
+      300,
+      scrollable: find.byType(Scrollable).first,
+    );
+  }
+  await tester.ensureVisible(find.text(text));
+}
+
 void main() {
+  setUp(() => SharedPreferences.setMockInitialValues({}));
+
+  group('cuisines and habits', () {
+    final all = [for (var i = 0; i < 25; i++) 'c$i'];
+
+    test('interests come first and stand alone when there are five', () {
+      final shown = conciergeCuisineChoices(
+        allSlugs: all,
+        interests: const ['c3', 'c1', 'c7', 'c9', 'c11'],
+        habitual: const ['c2'],
+      );
+      expect(shown, ['c3', 'c1', 'c7', 'c9', 'c11', 'c2']);
+    });
+
+    test('without interests: six, and not the six from last time', () {
+      final last = ['c0', 'c1', 'c2', 'c3', 'c4', 'c5'];
+      final shown = conciergeCuisineChoices(
+        allSlugs: all,
+        interests: const [],
+        habitual: const [],
+        lastShown: last,
+        random: math.Random(1),
+      );
+      expect(shown.length, 6);
+      expect(shown.where(last.contains), isEmpty);
+    });
+
+    test('what a member chose before leads the six', () {
+      final shown = conciergeCuisineChoices(
+        allSlugs: all,
+        interests: const [],
+        habitual: const ['c8'],
+        random: math.Random(2),
+      );
+      expect(shown.first, 'c8');
+      expect(shown.length, 6);
+    });
+
+    test('typed text finds the family it means', () {
+      const names = {
+        'japanese': 'Japanese',
+        'italian': 'Italian',
+        'seafood': 'Seafood',
+        'spanish': 'Spanish',
+      };
+      expect(conciergeMatchCuisines('Sushi please', names), {'japanese'});
+      expect(conciergeMatchCuisines('iets Italiaans', names), {'italian'});
+      expect(conciergeMatchCuisines('tapas en vis', names), {
+        'spanish',
+        'seafood',
+      });
+      expect(conciergeMatchCuisines('something cosy', names), isEmpty);
+    });
+
+    test('habits: a city asked twice, the usual moment and party', () {
+      final h = ConciergeHabits.fromRequests(
+        [
+          {
+            'cuisine_families': ['japanese'],
+            'city_id': 'ams',
+            'slot': 'dinner',
+            'party_size': 4,
+          },
+          {
+            'cuisine_families': ['japanese', 'french'],
+            'city_id': 'ams',
+            'slot': 'dinner',
+            'party_size': 4,
+          },
+          {
+            'cuisine_families': ['french'],
+            'city_id': 'rtm',
+            'slot': 'lunch',
+            'party_size': 2,
+          },
+          {
+            'cuisine_families': ['japanese'],
+            'city_id': null,
+            'slot': null,
+            'party_size': null,
+          },
+        ],
+        {'ams': 'Amsterdam', 'rtm': 'Rotterdam'},
+      );
+      expect(h.cuisineFamilies.first, 'japanese');
+      expect(h.usualCity?.label, 'Amsterdam');
+      expect(h.usualSlot, ConciergeSlot.dinner);
+      expect(h.usualParty, 4);
+      final once = ConciergeHabits.fromRequests(
+        [
+          {'cuisine_families': [], 'city_id': 'rtm'},
+        ],
+        {'rtm': 'Rotterdam'},
+      );
+      expect(once.usualCity, isNull);
+    });
+  });
   group('reason lines', () {
     test('friends by first name, members by number, a place you loved', () {
       expect(
@@ -221,7 +342,7 @@ void main() {
       final repo = _FakeRepo();
       await tester.pumpWidget(_app(repo));
       await tester.pumpAndSettle();
-      await tester.ensureVisible(find.text('Surprise me'));
+      await _reveal(tester, 'Surprise me');
       await tester.pumpAndSettle();
       await tester.tap(find.text('Surprise me'));
       await tester.pumpAndSettle();
@@ -242,7 +363,7 @@ void main() {
       final repo = _FakeRepo();
       await tester.pumpWidget(_app(repo));
       await tester.pumpAndSettle();
-      await tester.ensureVisible(find.text('Something in particular'));
+      await _reveal(tester, 'Something in particular');
       await tester.pumpAndSettle();
       await tester.tap(find.text('Something in particular'));
       await tester.pumpAndSettle();
@@ -278,7 +399,7 @@ void main() {
       );
       await tester.pumpWidget(_app(repo));
       await tester.pumpAndSettle();
-      await tester.ensureVisible(find.text('Something in particular'));
+      await _reveal(tester, 'Something in particular');
       await tester.pumpAndSettle();
       await tester.tap(find.text('Something in particular'));
       await tester.pumpAndSettle();
@@ -342,6 +463,48 @@ void main() {
       expect(find.text('Not for me'), findsNothing);
     });
 
+    testWidgets('typed text goes along as families and as text', (
+      tester,
+    ) async {
+      final repo = _FakeRepo();
+      await tester.pumpWidget(_app(repo));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Celebrate'));
+      await tester.pumpAndSettle();
+      await tester.enterText(find.byType(TextField), 'Sushi');
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Continue'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Anywhere'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Any day'));
+      await tester.pumpAndSettle();
+      expect(repo.asked.single.cuisineFamilies, {'japanese'});
+      expect(repo.asked.single.cuisineText, 'Sushi');
+    });
+
+    testWidgets('the usual city comes first and the usual party is set', (
+      tester,
+    ) async {
+      final repo = _FakeRepo()
+        ..habitsValue = const ConciergeHabits(
+          usualCity: ConciergePlace.city(cityId: 'ams', label: 'Amsterdam'),
+          usualParty: 4,
+        );
+      await tester.pumpWidget(_app(repo));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Celebrate'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Anything'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Amsterdam'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.text('Any day'));
+      await tester.pumpAndSettle();
+      expect(repo.asked.single.place.cityId, 'ams');
+      expect(repo.asked.single.partySize, 4);
+    });
+
     testWidgets('six occasions first, the rest behind one row', (tester) async {
       await tester.pumpWidget(_app(_FakeRepo()));
       await tester.pumpAndSettle();
@@ -349,7 +512,7 @@ void main() {
         expect(find.text(m.label), findsOneWidget);
       }
       expect(find.text('Cosy night'), findsNothing);
-      await tester.ensureVisible(find.text('Something in particular'));
+      await _reveal(tester, 'Something in particular');
       await tester.pumpAndSettle();
       await tester.tap(find.text('Something in particular'));
       await tester.pumpAndSettle();
@@ -364,7 +527,7 @@ void main() {
       final repo = _FakeRepo(diet: 'vegetarian');
       await tester.pumpWidget(_app(repo));
       await tester.pumpAndSettle();
-      await tester.ensureVisible(find.text('Surprise me'));
+      await _reveal(tester, 'Surprise me');
       await tester.pumpAndSettle();
       await tester.tap(find.text('Surprise me'));
       await tester.pumpAndSettle();
@@ -409,7 +572,7 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
-      await tester.ensureVisible(find.text('Surprise me'));
+      await _reveal(tester, 'Surprise me');
       await tester.pumpAndSettle();
       await tester.tap(find.text('Surprise me'));
       await tester.pumpAndSettle();
@@ -419,7 +582,7 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('Any day'));
       await tester.pumpAndSettle();
-      await tester.ensureVisible(find.text('Book'));
+      await _reveal(tester, 'Book');
       await tester.pumpAndSettle();
       await tester.tap(find.text('Book'));
       await tester.pumpAndSettle();
@@ -616,7 +779,7 @@ void main() {
       final repo = _FakeRepo();
       await tester.pumpWidget(_app(repo));
       await tester.pumpAndSettle();
-      await tester.ensureVisible(find.text('Surprise me'));
+      await _reveal(tester, 'Surprise me');
       await tester.pumpAndSettle();
       await tester.tap(find.text('Surprise me'));
       await tester.pumpAndSettle();
@@ -666,7 +829,7 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
-      await tester.ensureVisible(find.text('Surprise me'));
+      await _reveal(tester, 'Surprise me');
       await tester.pumpAndSettle();
       await tester.tap(find.text('Surprise me'));
       await tester.pumpAndSettle();
