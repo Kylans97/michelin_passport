@@ -1,0 +1,22 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices
+rest_0118,Wils,Amsterdam,NL,https://www.restaurantwils.nl/,1,yes,
+rest_0119,Yamazato,Amsterdam,NL,https://www.okura.nl/yamazato,1,yes,
+rest_0122,Zoldering,Amsterdam,NL,https://www.zoldering.nl/,1,yes,yes
+rest_0152,Zenith,Apeldoorn,NL,https://restaurantzenith.nl/,1,yes,
+rest_0031,De Heeren van Harinxma,Beetsterzwaag,NL,https://www.lauswolt.nl/eten-drinken/de-heeren-van-harinxma,1,yes,
+rest_0082,Pieters Restaurant,Bergambacht,NL,https://www.pietersrestaurant.nl/,1,yes,
+rest_0054,Kaatje bij de Sluis,Blokzijl,NL,https://kaatje.nl/,1,yes,yes
+rest_0092,Restaurant Wolfslaar,Breda,NL,https://www.restaurantwolfslaar.com/,1,yes,
+rest_0100,Spetters,Breskens,NL,https://www.restaurantspetters.nl/,1,yes,
+rest_0043,Demain,Cadzand,NL,,,yes,yes
+rest_0081,Perceel,Capelle aan de Ijssel,NL,https://restaurantperceel.nl/,1,yes,
+rest_0009,Apicius,Castricum,NL,https://apicius.nl/,1,yes,
+rest_0070,Nami,Cromvoirt,NL,https://nami.nl/,1,,yes
+rest_0791,De Bloemenbeek,De Lutte,NL,https://bloemenbeek.nl,1,yes,
+rest_1397,Azurite,Delft,NL,https://restaurantazurite.nl/,2,yes,
+rest_0073,Novaela,Delft,NL,https://novaela.nl/,1,yes,
+rest_0794,Bij Jef,Den Hoorn,NL,https://bijjef.nl,1,yes,
+rest_0094,Rijnzicht,Doornenburg,NL,https://www.rijnzicht.nl/,1,yes,
+rest_0056,La Provence,Driebergen,NL,https://restaurantlaprovence.nl/restaurant/,1,yes,
+rest_0105,t Raedthuys,Duiven,NL,https://www.raedthuys-duiven.nl/,1,,
+rest_0027,Create by Guido Braeken,Eijsden,NL,https://restaurant-create.nl/,2,yes,

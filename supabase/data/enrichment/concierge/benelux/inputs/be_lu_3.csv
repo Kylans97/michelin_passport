@@ -1,0 +1,22 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices
+rest_0156,Bozar Restaurant,Brussels,BE,https://bozarrestaurant.be/,2,yes,yes
+rest_0838,Comme chez Soi,Brussels,BE,https://www.commechezsoi.be/,1,yes,yes
+rest_0862,Eliane,Brussels,BE,https://www.elianerestaurant.be/,1,yes,yes
+rest_0836,La Paix,Brussels,BE,,2,yes,yes
+rest_0865,La Villa in the Sky,Brussels,BE,https://www.lavillainthesky.be/,1,yes,yes
+rest_1839,Un Max de Goût,Comblain-au-Pont,BE,https://maxdegout.be/,1,yes,yes
+rest_0827,De Zuidkant,Damme,BE,https://www.restaurantdezuidkant.be/,1,yes,yes
+rest_0878,Le Beau Rivage by Curtis,Dave,BE,https://www.curtismaquet.be/,1,yes,yes
+rest_0844,Subtiel,De Panne,BE,https://www.subtiel-dining.be/,1,yes,yes
+rest_0850,Hostellerie Vivendum,Dilsen-Stokkem,BE,https://www.restaurant-vivendum.com/,1,yes,yes
+rest_0161,Nuance,Duffel,BE,https://resto-nuance.be/,2,yes,yes
+rest_0889,Le Grand Verre,Durbuy,BE,https://www.legrandverre.be/,1,yes,yes
+rest_0834,L'air du temps,Eghezée,BE,https://airdutemps.be/,2,yes,yes
+rest_0812,Hostellerie St-Nicolas,Elverdinge,BE,https://hostellerie-stnicolas.com/,1,yes,yes
+rest_0879,La Grange d'Hamois,Emptinne,BE,https://www.lagrangedhamois.be/,1,yes,yes
+rest_0867,Le Vieux Château,Flobecq,BE,https://www.levieuxchateau.be/,1,yes,yes
+rest_0872,Le Roannay,Francorchamps,BE,https://roannay.be,1,yes,yes
+rest_0807,La Belle,Geel,BE,https://la-belle.be/,1,yes,yes
+rest_0847,De Kristalijn,Genk,BE,https://www.dekristalijn.be/,1,yes,yes
+rest_0853,La Botte,Genk,BE,https://labotte.be/,1,yes,yes
+rest_0823,Moscou by Danny Horseele,Gentbrugge,BE,https://www.restaurantmoscou.be/,1,yes,yes

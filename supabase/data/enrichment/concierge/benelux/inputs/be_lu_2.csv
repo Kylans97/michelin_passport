@@ -1,0 +1,22 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices
+rest_0801,Pont neuf,Antwerp,BE,https://www.pont-neuf.be/,1,yes,yes
+rest_0796,The Butcher's son,Antwerp,BE,https://www.thebutchersson.be/,1,yes,yes
+rest_0837,The Jane,Antwerp,BE,https://www.thejaneantwerp.com,2,yes,yes
+rest_0154,Zilte,Antwerp,BE,https://www.zilte.be/en/,3,yes,yes
+rest_0172,L'Eau Vive,Arbre,BE,https://www.eau-vive.be/,2,yes,yes
+rest_0888,La Grappe d'Or,Arlon,BE,https://lagrappedor.com/,1,yes,yes
+rest_0173,d'Eugénie à Emilie,Baudour,BE,https://eugenie-emilie.be/,2,yes,yes
+rest_0821,Hofke van Bazel,Bazel,BE,https://www.hofkevanbazel.be/,1,yes,yes
+rest_0876,Chai Gourmand,Beuzet,BE,https://www.chaigourmand.be/,1,yes,yes
+rest_0160,Castor,Beveren-Leie,BE,https://www.cas-tor.be/,2,yes,yes
+rest_0866,Les Gourmands,Blaregnies,BE,https://www.les-gourmands.be/,1,yes,yes
+rest_0814,Bloesem,Borgerhout,BE,https://www.restaurantbloesem.com/,1,yes,yes
+rest_0877,Pré de chez vous,Bouge,BE,https://www.predechezvous.be,1,yes,yes
+rest_0884,Maison Marit,Braine-l'Alleud,BE,https://www.maisonmarit.be/,1,yes,yes
+rest_0885,Philippe Meyers,Braine-l'Alleud,BE,https://www.philippe-meyers.be/,1,yes,yes
+rest_0886,Bistro Racine,Braine-le-Château,BE,https://www.bistroracine.be/,1,yes,yes
+rest_0169,De Jonkman,Bruges,BE,https://dejonkman.be/nl,2,yes,yes
+rest_0830,Mémoire,Bruges,BE,,,yes,yes
+rest_0832,Sans Cravate,Bruges,BE,https://www.sanscravate.be/nl/,1,yes,yes
+rest_0843,Zet'Joe by Geert Van Hecke,Bruges,BE,https://www.zetjoe.be,1,yes,yes
+rest_0860,Barge,Brussels,BE,https://bargerestaurant.be/,1,yes,yes

@@ -1,0 +1,22 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices
+rest_1830,EED,Leuven,BE,https://eedleuven.be/,1,yes,yes
+rest_1831,EssenCiel,Leuven,BE,https://www.essenciel.be/,1,yes,yes
+rest_0804,De Pastorie,Lichtaart,BE,https://www.restaurantdepastorie.be/,1,yes,yes
+rest_0874,¡Toma!,Liège,BE,https://www.toma-restaurant.be/,1,yes,yes
+rest_1832,Héliport Brasserie,Liège,BE,https://www.heliportbrasserie.be/,1,yes,yes
+rest_0808,Neon,Lier,BE,https://www.neonrestaurant.be,1,yes,yes
+rest_0166,Cuchara,Lommel,BE,https://www.cuchara.be,2,yes,yes
+rest_0819,Le Julien,Lotenhulle,BE,https://lejulien.be/,1,yes,yes
+rest_0891,Bistrot Blaise,Marche-en-Famenne,BE,https://bistrotblaise.be/,1,yes,yes
+rest_0835,Arabelle Meirlaen,Marchin,BE,https://www.arabelle.be/,1,yes,yes
+rest_0892,Les Pieds dans le Plat,Marenne,BE,https://www.lespiedsdansleplat.be/,1,yes,yes
+rest_0831,Rebelle,Marke,BE,https://www.restaurantrebelle.be/,1,yes,yes
+rest_0841,Vol-Ver,Marke,BE,https://www.vol-ver.be/index.php/nl/,1,yes,yes
+rest_0813,Tinèlle,Mechelen,BE,https://tinelle.be/home/,1,yes,yes
+rest_1833,La Roseraie Modave,Modave,BE,https://www.laroseraiemodave.com/,1,yes,yes
+rest_0880,Attablez-vous,Namur,BE,https://www.attablezvous.be/,1,yes,yes
+rest_0167,Ralf Berendsen,Neerharen,BE,,,yes,yes
+rest_0822,'t Korennaer,Nieuwkerken-Waas,BE,https://www.korennaer.be/nl/,1,yes,yes
+rest_1829,De Bakermat,Ninove,BE,https://www.debakermatninove.be/,1,yes,yes
+rest_0883,La Table-Lasne by Alain Bianchin,Ohain,BE,https://www.latablelasne.be/,1,yes,yes
+rest_0828,HAUT,Oostende,BE,https://hautrestaurant.be/,1,yes,yes

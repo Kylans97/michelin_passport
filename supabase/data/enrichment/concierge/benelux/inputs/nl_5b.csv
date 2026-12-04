@@ -1,0 +1,17 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices
+rest_0018,Brut172,Reijmerstok,NL,https://www.brut172.com/,2,,yes
+rest_0104,t Ganzenest,Rijswijk,NL,https://ganzenest.nl/,1,yes,
+rest_0076,One,Roermond,NL,https://restaurantone.nl/,1,yes,
+rest_0084,Restaurant 1857,Roosendaal,NL,https://restaurant1857.com/,1,yes,
+rest_0007,Amarone,Rotterdam,NL,https://restaurantamarone.nl/,1,yes,yes
+rest_0046,FG - François Geurds,Rotterdam,NL,https://www.fgrestaurant.nl/en/,2,yes,
+rest_0048,Fred,Rotterdam,NL,https://www.restaurantfred.nl/,2,,
+rest_0052,Joelia,Rotterdam,NL,https://www.joelia.eu/,1,yes,
+rest_0079,Parkheuvel,Rotterdam,NL,https://www.parkheuvel.nl,2,,
+rest_0107,The Millen,Rotterdam,NL,https://restaurantthemillen.nl/,1,yes,
+rest_0121,Zeezout,Rotterdam,NL,https://restaurantzeezout.nl/,1,yes,
+rest_1403,SUIS,Schin op Geul,NL,https://suisralfberendsen.com/,2,yes,
+rest_0784,Merlet,Schoorl,NL,https://merlet.nl,1,yes,
+rest_0074,O&O,Sint Willebrord,NL,https://www.restaurantoeno.nl/,1,yes,
+rest_0075,Odille,Sint-Oedenrode,NL,https://odille.nl/,1,yes,
+rest_0019,Calla's,The Hague,NL,https://www.restaurantcallas.nl/,1,yes,

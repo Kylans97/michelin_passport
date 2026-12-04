@@ -1,0 +1,22 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices
+rest_0150,Olde Marckt,Aalten,NL,https://www.oldemarckt.nl/,1,yes,yes
+rest_0001,Aan de Poel,Amstelveen,NL,https://aandepoel.nl/,2,yes,
+rest_0013,Bistro de la Mer,Amsterdam,NL,https://www.bistrodelamer.com/,1,,yes
+rest_0014,Bolenius Rembrandtpark,Amsterdam,NL,https://bolenius-rembrandtpark.nl/,1,,
+rest_0016,Bougainville,Amsterdam,NL,https://www.restaurantbougainville.com/,1,,yes
+rest_0024,Choux,Amsterdam,NL,https://choux.nl/,1,,
+rest_0025,Ciel Bleu,Amsterdam,NL,https://www.cielbleu.nl/,2,yes,
+rest_0028,CUE,Amsterdam,NL,https://www.cue-amsterdam.com/,1,,yes
+rest_0783,Daalder,Amsterdam,NL,https://daalderamsterdam.nl,,yes,
+rest_0032,De Juwelier,Amsterdam,NL,https://www.restaurant-dejuwelier.nl/,,,yes
+rest_0033,De kas,Amsterdam,NL,https://restaurantdekas.com/,1,yes,
+rest_0047,Flore,Amsterdam,NL,https://restaurantflore.com/,2,yes,
+rest_0781,Graphite by Peter Gast,Amsterdam,NL,,,yes,yes
+rest_0057,Lars Amsterdam,Amsterdam,NL,https://larsamsterdam.nl/,1,,
+rest_0069,MOS,Amsterdam,NL,https://mosamsterdam.nl/,1,,
+rest_0085,Restaurant 212,Amsterdam,NL,https://www.212.amsterdam/,2,yes,
+rest_0091,Restaurant Showw,Amsterdam,NL,https://www.restaurantshoww.com/,1,,
+rest_0093,Rijks,Amsterdam,NL,https://www.rijksrestaurant.nl/,1,yes,
+rest_0095,Ron Gastrobar,Amsterdam,NL,https://rongastrobar.nl/,1,,yes
+rest_0099,Sinne,Amsterdam,NL,https://restaurantsinne.nl/,1,yes,
+rest_0114,Vinkeles,Amsterdam,NL,https://www.vinkeles.com/,2,yes,

@@ -1,0 +1,15 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices
+rest_0021,Central Park,Voorburg,NL,https://www.centralparkvoorburg.com/restaurant/,1,yes,
+rest_0039,De Nederlanden,Vreeland,NL,https://www.nederlanden.nl/,1,yes,
+rest_0098,Sense,Vught,NL,,,yes,yes
+rest_0041,De Treeswijkhoeve,Waalre,NL,https://treeswijkhoeve.nl/nl,2,yes,
+rest_0793,De Moerbei,Warmond,NL,https://demoerbeiwarmond.nl,1,,
+rest_0111,Triptyque,Wateringen,NL,https://triptyque.nl/,1,yes,
+rest_0065,Marrees,Weert,NL,https://www.restaurantmarrees.nl/,1,yes,
+rest_0063,Lutum,Wijk bij Duurstede,NL,https://restaurantlutum.nl/,1,yes,
+rest_0115,Vista,Willemstad,NL,https://www.vistawillemstad.nl/,1,yes,yes
+rest_0786,Restaurant Smink,Wolvega,NL,https://jansmink.com,1,yes,
+rest_0787,De Vlindertuin,Zuidlaren,NL,https://restaurant-devlindertuin.nl,1,yes,
+rest_0017,Brass Boer Thuis,Zwolle,NL,https://www.brassboer.com/thuis/,1,,
+rest_0037,De Librije,Zwolle,NL,https://www.librije.com/en/de-librije/,3,yes,
+rest_0086,Restaurant Affect,Zwolle,NL,https://www.restaurantaffect.com/,1,,

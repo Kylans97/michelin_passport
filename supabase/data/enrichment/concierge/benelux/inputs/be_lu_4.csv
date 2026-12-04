@@ -1,0 +1,22 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices
+rest_1836,OAK,Ghent,BE,https://oakgent.be/,1,yes,yes
+rest_0820,Publiek,Ghent,BE,https://www.publiekgent.be/,1,yes,yes
+rest_0162,Vrijmoed,Ghent,BE,https://www.vrijmoed.be/nl,2,yes,yes
+rest_0890,La Table de Manon,Grandhan,BE,,1,yes,yes
+rest_0852,JER,Hasselt,BE,https://www.jer.be/,1,yes,yes
+rest_0855,Ogst,Hasselt,BE,https://www.ogst.be/,1,yes,yes
+rest_1828,Couvert Couvert,Heverlee,BE,https://couvertcouvert.be/,1,yes,yes
+rest_0858,EST,Heverlee,BE,https://www.restaurant-est.be/,1,yes,yes
+rest_0806,Hof Ter Hulst,Hulshout,BE,https://www.hofterhulst.be/,1,yes,yes
+rest_0863,humus x hortense,Ixelles,BE,https://humushortense.be/,1,yes,yes
+rest_0864,Kamo,Ixelles,BE,https://www.restaurant-kamo.be/,1,yes,yes
+rest_0163,La Durée,Izegem,BE,,,yes,yes
+rest_0887,Aux petits oignons,Jodoigne,BE,https://www.auxpetitsoignons.be/,1,yes,yes
+rest_0164,Bartholomeus,Knokke-Heist,BE,https://www.restaurantbartholomeus.be/,2,yes,yes
+rest_0825,Boo Raan,Knokke-Heist,BE,https://booraan.be,1,yes,yes
+rest_0833,Cuines 33,Knokke-Heist,BE,https://www.cuines33.be,2,yes,yes
+rest_0839,Sel Gris,Knokke-Heist,BE,https://www.selgris.be/nl,1,yes,yes
+rest_0816,Vintage,Kontich,BE,https://www.vintagekontich.be,1,yes,yes
+rest_0840,Table d'Amis,Kortrijk,BE,,,yes,yes
+rest_0165,Hof van Cleve,Kruisem,BE,https://www.hofvancleve.com/,2,yes,yes
+rest_0859,Atelier Noun,Leefdaal,BE,https://www.ateliernoun.be/,1,yes,yes

@@ -1,0 +1,272 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices
+rest_0150,Olde Marckt,Aalten,NL,https://www.oldemarckt.nl/,1,yes,yes
+rest_0001,Aan de Poel,Amstelveen,NL,https://aandepoel.nl/,2,yes,
+rest_0013,Bistro de la Mer,Amsterdam,NL,https://www.bistrodelamer.com/,1,,yes
+rest_0014,Bolenius Rembrandtpark,Amsterdam,NL,https://bolenius-rembrandtpark.nl/,1,,
+rest_0016,Bougainville,Amsterdam,NL,https://www.restaurantbougainville.com/,1,,yes
+rest_0024,Choux,Amsterdam,NL,https://choux.nl/,1,,
+rest_0025,Ciel Bleu,Amsterdam,NL,https://www.cielbleu.nl/,2,yes,
+rest_0028,CUE,Amsterdam,NL,https://www.cue-amsterdam.com/,1,,yes
+rest_0783,Daalder,Amsterdam,NL,https://daalderamsterdam.nl,,yes,
+rest_0032,De Juwelier,Amsterdam,NL,https://www.restaurant-dejuwelier.nl/,,,yes
+rest_0033,De kas,Amsterdam,NL,https://restaurantdekas.com/,1,yes,
+rest_0047,Flore,Amsterdam,NL,https://restaurantflore.com/,2,yes,
+rest_0781,Graphite by Peter Gast,Amsterdam,NL,,,yes,yes
+rest_0057,Lars Amsterdam,Amsterdam,NL,https://larsamsterdam.nl/,1,,
+rest_0069,MOS,Amsterdam,NL,https://mosamsterdam.nl/,1,,
+rest_0085,Restaurant 212,Amsterdam,NL,https://www.212.amsterdam/,2,yes,
+rest_0091,Restaurant Showw,Amsterdam,NL,https://www.restaurantshoww.com/,1,,
+rest_0093,Rijks,Amsterdam,NL,https://www.rijksrestaurant.nl/,1,yes,
+rest_0095,Ron Gastrobar,Amsterdam,NL,https://rongastrobar.nl/,1,,yes
+rest_0099,Sinne,Amsterdam,NL,https://restaurantsinne.nl/,1,yes,
+rest_0114,Vinkeles,Amsterdam,NL,https://www.vinkeles.com/,2,yes,
+rest_0118,Wils,Amsterdam,NL,https://www.restaurantwils.nl/,1,yes,
+rest_0119,Yamazato,Amsterdam,NL,https://www.okura.nl/yamazato,1,yes,
+rest_0122,Zoldering,Amsterdam,NL,https://www.zoldering.nl/,1,yes,yes
+rest_0152,Zenith,Apeldoorn,NL,https://restaurantzenith.nl/,1,yes,
+rest_0031,De Heeren van Harinxma,Beetsterzwaag,NL,https://www.lauswolt.nl/eten-drinken/de-heeren-van-harinxma,1,yes,
+rest_0082,Pieters Restaurant,Bergambacht,NL,https://www.pietersrestaurant.nl/,1,yes,
+rest_0054,Kaatje bij de Sluis,Blokzijl,NL,https://kaatje.nl/,1,yes,yes
+rest_0092,Restaurant Wolfslaar,Breda,NL,https://www.restaurantwolfslaar.com/,1,yes,
+rest_0100,Spetters,Breskens,NL,https://www.restaurantspetters.nl/,1,yes,
+rest_0043,Demain,Cadzand,NL,,,yes,yes
+rest_0081,Perceel,Capelle aan de Ijssel,NL,https://restaurantperceel.nl/,1,yes,
+rest_0009,Apicius,Castricum,NL,https://apicius.nl/,1,yes,
+rest_0070,Nami,Cromvoirt,NL,https://nami.nl/,1,,yes
+rest_0791,De Bloemenbeek,De Lutte,NL,https://bloemenbeek.nl,1,yes,
+rest_1397,Azurite,Delft,NL,https://restaurantazurite.nl/,2,yes,
+rest_0073,Novaela,Delft,NL,https://novaela.nl/,1,yes,
+rest_0794,Bij Jef,Den Hoorn,NL,https://bijjef.nl,1,yes,
+rest_0094,Rijnzicht,Doornenburg,NL,https://www.rijnzicht.nl/,1,yes,
+rest_0056,La Provence,Driebergen,NL,https://restaurantlaprovence.nl/restaurant/,1,yes,
+rest_0105,t Raedthuys,Duiven,NL,https://www.raedthuys-duiven.nl/,1,,
+rest_0027,Create by Guido Braeken,Eijsden,NL,https://restaurant-create.nl/,2,yes,
+rest_0117,Wiesen,Eindhoven,NL,https://www.wiesen-restaurant.nl/,1,yes,
+rest_0120,Zarzo,Eindhoven,NL,https://zarzo.nl/,1,yes,
+rest_0153,Joann,Enschede,NL,https://restaurantjoann.nl/,1,yes,
+rest_0049,GEM. by Soenil Bahadoer,Gemert,NL,https://restaurantgem.com/,2,yes,
+rest_0038,De Lindenhof,Giethoorn,NL,https://restaurantdelindenhof.nl/,2,yes,
+rest_0026,Codium,Goes,NL,https://restaurantcodium.nl/,1,yes,
+rest_0062,Lizz,Gouda,NL,https://wshs.nl/eat-drink/lizz/,1,yes,
+rest_0788,De Woage,Gramsbergen,NL,https://restobardewoage.nl/,,yes,
+rest_0050,Herberg Onder de Linden,Groningen,NL,https://www.herbergonderdelinden.com/,1,yes,
+rest_1401,Nassau,Groningen,NL,https://prinsenhof.nl/nl/restaurant-nassau/,1,yes,
+rest_0072,Noor,Groningen,NL,https://noor.nl/,1,yes,
+rest_0087,Restaurant Atelier,Gulpen,NL,https://www.restaurantatelier.nl/,1,yes,
+rest_0066,ML,Haarlem,NL,https://www.mlinhaarlem.nl/,1,yes,
+rest_0083,Ratatouille Food & Wine,Haarlem,NL,https://ratatouillefoodandwine.nl/,1,yes,
+rest_0146,'t Nonnetje,Harderwijk,NL,https://www.hetnonnetje.nl/,2,yes,
+rest_0780,Basiliek,Harderwijk,NL,https://restaurantbasiliek.nl,1,yes,
+rest_0034,De Kromme Dissel,Heelsum,NL,https://www.krommedissel.nl/,1,yes,
+rest_0023,Cheval Blanc,Heemstede,NL,https://cheval-blanc.nl/,1,,
+rest_0110,Tribeca,Heeze,NL,https://restaurant-tribeca.com/,2,yes,
+rest_0790,'t Lansink,Hengelo,NL,https://hotellansink.nl,1,yes,
+rest_0789,De Swarte Ruijter,Holten,NL,https://swarteruijter.nl,1,yes,
+rest_0035,De Kromme Watergang,Hoofdplaat,NL,https://krommewatergang.nl/,1,yes,
+rest_1404,Wild Atelier,Hoog Soeren,NL,https://www.echoput.nl/gastronomie/wild-atelier,1,yes,
+rest_0090,Restaurant kasteel Heemstede,Houten,NL,https://www.restaurant-kasteelheemstede.nl/,1,yes,
+rest_1402,Rozewied,Kortgene,NL,https://www.rozewied.nl/,1,yes,
+rest_0051,Inter Scaldes,Kruiningen,NL,https://www.interscaldes.nl/,2,yes,
+rest_0096,Sabero,Leende,NL,https://www.sabero.nl/,1,yes,
+rest_0116,Voltaire,Leersum,NL,https://parcbroekhuizen.nl/eten-drinken/restaurant-voltaire/,1,yes,
+rest_0089,Restaurant de Burgemeester,Linschoten,NL,https://www.deburgemeester.nl/,1,yes,
+rest_1398,Bij Sidney,Loenen aan de Vecht,NL,https://bijsidney.nl/,1,yes,
+rest_0103,t Amsterdammertje,Loenen aan de Vecht,NL,https://www.restaurantamsterdammertje.nl/,1,yes,
+rest_0106,Tante Koosje,Loenen aan de Vecht,NL,https://www.tante-koosje.nl/,1,yes,
+rest_0029,Da Vinci,Maasbracht,NL,https://www.restaurantdavinci.nl/,,,
+rest_0011,Au Coin des Bons Enfants,Maastricht,NL,https://www.aucoin.nl/,1,yes,
+rest_0012,Beluga loves you,Maastricht,NL,https://belugalovesyou.com/,1,,
+rest_0022,Chateau Neercanne,Maastricht,NL,https://www.oostwegelcollection.nl/chateau-neercanne/en/restaurants/chateau-neercanne,1,yes,yes
+rest_0101,Studio,Maastricht,NL,https://www.studio.restaurant/,1,yes,
+rest_0109,Tout a Fait,Maastricht,NL,https://toutafait.nl/,1,yes,
+rest_1399,De Cuijt,Mierlo,NL,https://www.restaurant-decuijt.nl/,1,yes,
+rest_0040,De Nieuwe Winkel,Nijmegen,NL,https://denieuwewinkel.com/,2,yes,
+rest_0792,De Gieser Wildeman,Noordeloos,NL,https://degieserwildeman.nl,1,,
+rest_0785,Latour,Noordwijk aan Zee,NL,https://restaurantlatour.nl,1,yes,
+rest_0088,Restaurant Calva,Nootdorp,NL,https://restaurantcalva.nl/,1,yes,
+rest_0005,Alma,Oisterwijk,NL,https://www.alma.nl/,1,yes,yes
+rest_0123,Zout & Citroen,Oosterhout,NL,https://www.zoutencitroen.nl/,1,yes,
+rest_0030,De Bokkedoorns,Overveen,NL,https://www.bokkedoorns.nl/,2,yes,
+rest_0113,Versaen,Ravenstein,NL,https://restaurantversaen.nl/,1,yes,
+rest_0018,Brut172,Reijmerstok,NL,https://www.brut172.com/,2,,yes
+rest_0104,t Ganzenest,Rijswijk,NL,https://ganzenest.nl/,1,yes,
+rest_0076,One,Roermond,NL,https://restaurantone.nl/,1,yes,
+rest_0084,Restaurant 1857,Roosendaal,NL,https://restaurant1857.com/,1,yes,
+rest_0007,Amarone,Rotterdam,NL,https://restaurantamarone.nl/,1,yes,yes
+rest_0046,FG - François Geurds,Rotterdam,NL,https://www.fgrestaurant.nl/en/,2,yes,
+rest_0048,Fred,Rotterdam,NL,https://www.restaurantfred.nl/,2,,
+rest_0052,Joelia,Rotterdam,NL,https://www.joelia.eu/,1,yes,
+rest_0079,Parkheuvel,Rotterdam,NL,https://www.parkheuvel.nl,2,,
+rest_0107,The Millen,Rotterdam,NL,https://restaurantthemillen.nl/,1,yes,
+rest_0121,Zeezout,Rotterdam,NL,https://restaurantzeezout.nl/,1,yes,
+rest_1403,SUIS,Schin op Geul,NL,https://suisralfberendsen.com/,2,yes,
+rest_0784,Merlet,Schoorl,NL,https://merlet.nl,1,yes,
+rest_0074,O&O,Sint Willebrord,NL,https://www.restaurantoeno.nl/,1,yes,
+rest_0075,Odille,Sint-Oedenrode,NL,https://odille.nl/,1,yes,
+rest_0019,Calla's,The Hague,NL,https://www.restaurantcallas.nl/,1,yes,
+rest_0782,Zheng,The Hague,NL,https://restaurantzheng.com,,,
+rest_0068,Monarh,Tilburg,NL,https://www.monarh.nl/,1,yes,
+rest_0036,De Leuf,Ubachsberg,NL,https://deleuf.nl/,1,yes,
+rest_0055,Karel 5,Utrecht,NL,https://www.karelv.nl/eten-drinken/restaurant-karel-5,1,,
+rest_0064,Maeve,Utrecht,NL,https://restaurantmaeve.nl/,1,yes,
+rest_1396,Ambrozijn,Valkenburg,NL,https://www.restaurantambrozijn.nl/,1,yes,
+rest_1400,Le Epifaan,Veeningen,NL,https://leepifaan.com/,1,,
+rest_0021,Central Park,Voorburg,NL,https://www.centralparkvoorburg.com/restaurant/,1,yes,
+rest_0039,De Nederlanden,Vreeland,NL,https://www.nederlanden.nl/,1,yes,
+rest_0098,Sense,Vught,NL,,,yes,yes
+rest_0041,De Treeswijkhoeve,Waalre,NL,https://treeswijkhoeve.nl/nl,2,yes,
+rest_0793,De Moerbei,Warmond,NL,https://demoerbeiwarmond.nl,1,,
+rest_0111,Triptyque,Wateringen,NL,https://triptyque.nl/,1,yes,
+rest_0065,Marrees,Weert,NL,https://www.restaurantmarrees.nl/,1,yes,
+rest_0063,Lutum,Wijk bij Duurstede,NL,https://restaurantlutum.nl/,1,yes,
+rest_0115,Vista,Willemstad,NL,https://www.vistawillemstad.nl/,1,yes,yes
+rest_0786,Restaurant Smink,Wolvega,NL,https://jansmink.com,1,yes,
+rest_0787,De Vlindertuin,Zuidlaren,NL,https://restaurant-devlindertuin.nl,1,yes,
+rest_0017,Brass Boer Thuis,Zwolle,NL,https://www.brassboer.com/thuis/,1,,
+rest_0037,De Librije,Zwolle,NL,https://www.librije.com/en/de-librije/,3,yes,
+rest_0086,Restaurant Affect,Zwolle,NL,https://www.restaurantaffect.com/,1,,
+rest_0293,Fields by René Mathieu,Findel,LU,https://www.airfield.lu/fields-restaurant/,1,yes,yes
+rest_0286,Louis Linster,Frisange,LU,https://louis-linster.lu/,2,yes,yes
+rest_0294,Archibald De Prince,Lauterborn,LU,https://www.archibalddeprince.lu,1,yes,yes
+rest_0295,Grünewald Chef's Table,Luxembourg City,LU,https://gct.lu,1,yes,yes
+rest_0291,La Villa de Camille et Julien,Luxembourg City,LU,https://www.lavilla.lu/fr,1,yes,yes
+rest_1368,Le Lys,Luxembourg City,LU,https://villapetrusse.lu/fr/restaurant-le-lys.html,1,yes,yes
+rest_0289,Mosconi,Luxembourg City,LU,https://www.mosconi.lu/,1,yes,yes
+rest_0290,Ryôdô,Luxembourg City,LU,https://ryodoes.com/,1,yes,yes
+rest_0285,Ma langue sourit,Moutfort,LU,https://www.mls.lu/fr/,2,yes,yes
+rest_0288,Fani,Roeser,LU,https://fani.lu/,1,yes,yes
+rest_0287,Guillou Campagne,Schouweiler,LU,https://www.guilloucampagne.lu/,1,yes,yes
+rest_0292,Apdikt,Steinfort,LU,https://www.restaurantapdikt.lu/,1,yes,yes
+rest_0809,Kelderman,Aalst,BE,https://visrestaurant-kelderman.be/,1,yes,yes
+rest_0802,'t Fornuis,Antwerp,BE,https://fornuisantwerpen.be/,1,yes,yes
+rest_0795,Bistrot du Nord,Antwerp,BE,https://www.bistrotdunord.be/,1,yes,yes
+rest_0797,Fine Fleur,Antwerp,BE,https://www.restaurantfinefleur.be/,1,yes,yes
+rest_0159,Hertog Jan at Botanic,Antwerp,BE,https://hertog-jan.com/,2,yes,yes
+rest_0798,Kommilfoo,Antwerp,BE,http://www.restaurantkommilfoo.be/,1,yes,yes
+rest_0799,Misera,Antwerp,BE,https://nicolasmisera.com/,1,yes,yes
+rest_0800,Nathan,Antwerp,BE,https://www.restaurant-nathan.be/,1,yes,yes
+rest_1835,Nebo,Antwerp,BE,https://www.restaurantnebo.be/,1,yes,yes
+rest_0801,Pont neuf,Antwerp,BE,https://www.pont-neuf.be/,1,yes,yes
+rest_0796,The Butcher's son,Antwerp,BE,https://www.thebutchersson.be/,1,yes,yes
+rest_0837,The Jane,Antwerp,BE,https://www.thejaneantwerp.com,2,yes,yes
+rest_0154,Zilte,Antwerp,BE,https://www.zilte.be/en/,3,yes,yes
+rest_0172,L'Eau Vive,Arbre,BE,https://www.eau-vive.be/,2,yes,yes
+rest_0888,La Grappe d'Or,Arlon,BE,https://lagrappedor.com/,1,yes,yes
+rest_0173,d'Eugénie à Emilie,Baudour,BE,https://eugenie-emilie.be/,2,yes,yes
+rest_0821,Hofke van Bazel,Bazel,BE,https://www.hofkevanbazel.be/,1,yes,yes
+rest_0876,Chai Gourmand,Beuzet,BE,https://www.chaigourmand.be/,1,yes,yes
+rest_0160,Castor,Beveren-Leie,BE,https://www.cas-tor.be/,2,yes,yes
+rest_0866,Les Gourmands,Blaregnies,BE,https://www.les-gourmands.be/,1,yes,yes
+rest_0814,Bloesem,Borgerhout,BE,https://www.restaurantbloesem.com/,1,yes,yes
+rest_0877,Pré de chez vous,Bouge,BE,https://www.predechezvous.be,1,yes,yes
+rest_0884,Maison Marit,Braine-l'Alleud,BE,https://www.maisonmarit.be/,1,yes,yes
+rest_0885,Philippe Meyers,Braine-l'Alleud,BE,https://www.philippe-meyers.be/,1,yes,yes
+rest_0886,Bistro Racine,Braine-le-Château,BE,https://www.bistroracine.be/,1,yes,yes
+rest_0169,De Jonkman,Bruges,BE,https://dejonkman.be/nl,2,yes,yes
+rest_0830,Mémoire,Bruges,BE,,,yes,yes
+rest_0832,Sans Cravate,Bruges,BE,https://www.sanscravate.be/nl/,1,yes,yes
+rest_0843,Zet'Joe by Geert Van Hecke,Bruges,BE,https://www.zetjoe.be,1,yes,yes
+rest_0860,Barge,Brussels,BE,https://bargerestaurant.be/,1,yes,yes
+rest_0156,Bozar Restaurant,Brussels,BE,https://bozarrestaurant.be/,2,yes,yes
+rest_0838,Comme chez Soi,Brussels,BE,https://www.commechezsoi.be/,1,yes,yes
+rest_0862,Eliane,Brussels,BE,https://www.elianerestaurant.be/,1,yes,yes
+rest_0836,La Paix,Brussels,BE,,2,yes,yes
+rest_0865,La Villa in the Sky,Brussels,BE,https://www.lavillainthesky.be/,1,yes,yes
+rest_1839,Un Max de Goût,Comblain-au-Pont,BE,https://maxdegout.be/,1,yes,yes
+rest_0827,De Zuidkant,Damme,BE,https://www.restaurantdezuidkant.be/,1,yes,yes
+rest_0878,Le Beau Rivage by Curtis,Dave,BE,https://www.curtismaquet.be/,1,yes,yes
+rest_0844,Subtiel,De Panne,BE,https://www.subtiel-dining.be/,1,yes,yes
+rest_0850,Hostellerie Vivendum,Dilsen-Stokkem,BE,https://www.restaurant-vivendum.com/,1,yes,yes
+rest_0161,Nuance,Duffel,BE,https://resto-nuance.be/,2,yes,yes
+rest_0889,Le Grand Verre,Durbuy,BE,https://www.legrandverre.be/,1,yes,yes
+rest_0834,L'air du temps,Eghezée,BE,https://airdutemps.be/,2,yes,yes
+rest_0812,Hostellerie St-Nicolas,Elverdinge,BE,https://hostellerie-stnicolas.com/,1,yes,yes
+rest_0879,La Grange d'Hamois,Emptinne,BE,https://www.lagrangedhamois.be/,1,yes,yes
+rest_0867,Le Vieux Château,Flobecq,BE,https://www.levieuxchateau.be/,1,yes,yes
+rest_0872,Le Roannay,Francorchamps,BE,https://roannay.be,1,yes,yes
+rest_0807,La Belle,Geel,BE,https://la-belle.be/,1,yes,yes
+rest_0847,De Kristalijn,Genk,BE,https://www.dekristalijn.be/,1,yes,yes
+rest_0853,La Botte,Genk,BE,https://labotte.be/,1,yes,yes
+rest_0823,Moscou by Danny Horseele,Gentbrugge,BE,https://www.restaurantmoscou.be/,1,yes,yes
+rest_1836,OAK,Ghent,BE,https://oakgent.be/,1,yes,yes
+rest_0820,Publiek,Ghent,BE,https://www.publiekgent.be/,1,yes,yes
+rest_0162,Vrijmoed,Ghent,BE,https://www.vrijmoed.be/nl,2,yes,yes
+rest_0890,La Table de Manon,Grandhan,BE,,1,yes,yes
+rest_0852,JER,Hasselt,BE,https://www.jer.be/,1,yes,yes
+rest_0855,Ogst,Hasselt,BE,https://www.ogst.be/,1,yes,yes
+rest_1828,Couvert Couvert,Heverlee,BE,https://couvertcouvert.be/,1,yes,yes
+rest_0858,EST,Heverlee,BE,https://www.restaurant-est.be/,1,yes,yes
+rest_0806,Hof Ter Hulst,Hulshout,BE,https://www.hofterhulst.be/,1,yes,yes
+rest_0863,humus x hortense,Ixelles,BE,https://humushortense.be/,1,yes,yes
+rest_0864,Kamo,Ixelles,BE,https://www.restaurant-kamo.be/,1,yes,yes
+rest_0163,La Durée,Izegem,BE,,,yes,yes
+rest_0887,Aux petits oignons,Jodoigne,BE,https://www.auxpetitsoignons.be/,1,yes,yes
+rest_0164,Bartholomeus,Knokke-Heist,BE,https://www.restaurantbartholomeus.be/,2,yes,yes
+rest_0825,Boo Raan,Knokke-Heist,BE,https://booraan.be,1,yes,yes
+rest_0833,Cuines 33,Knokke-Heist,BE,https://www.cuines33.be,2,yes,yes
+rest_0839,Sel Gris,Knokke-Heist,BE,https://www.selgris.be/nl,1,yes,yes
+rest_0816,Vintage,Kontich,BE,https://www.vintagekontich.be,1,yes,yes
+rest_0840,Table d'Amis,Kortrijk,BE,,,yes,yes
+rest_0165,Hof van Cleve,Kruisem,BE,https://www.hofvancleve.com/,2,yes,yes
+rest_0859,Atelier Noun,Leefdaal,BE,https://www.ateliernoun.be/,1,yes,yes
+rest_1830,EED,Leuven,BE,https://eedleuven.be/,1,yes,yes
+rest_1831,EssenCiel,Leuven,BE,https://www.essenciel.be/,1,yes,yes
+rest_0804,De Pastorie,Lichtaart,BE,https://www.restaurantdepastorie.be/,1,yes,yes
+rest_0874,¡Toma!,Liège,BE,https://www.toma-restaurant.be/,1,yes,yes
+rest_1832,Héliport Brasserie,Liège,BE,https://www.heliportbrasserie.be/,1,yes,yes
+rest_0808,Neon,Lier,BE,https://www.neonrestaurant.be,1,yes,yes
+rest_0166,Cuchara,Lommel,BE,https://www.cuchara.be,2,yes,yes
+rest_0819,Le Julien,Lotenhulle,BE,https://lejulien.be/,1,yes,yes
+rest_0891,Bistrot Blaise,Marche-en-Famenne,BE,https://bistrotblaise.be/,1,yes,yes
+rest_0835,Arabelle Meirlaen,Marchin,BE,https://www.arabelle.be/,1,yes,yes
+rest_0892,Les Pieds dans le Plat,Marenne,BE,https://www.lespiedsdansleplat.be/,1,yes,yes
+rest_0831,Rebelle,Marke,BE,https://www.restaurantrebelle.be/,1,yes,yes
+rest_0841,Vol-Ver,Marke,BE,https://www.vol-ver.be/index.php/nl/,1,yes,yes
+rest_0813,Tinèlle,Mechelen,BE,https://tinelle.be/home/,1,yes,yes
+rest_1833,La Roseraie Modave,Modave,BE,https://www.laroseraiemodave.com/,1,yes,yes
+rest_0880,Attablez-vous,Namur,BE,https://www.attablezvous.be/,1,yes,yes
+rest_0167,Ralf Berendsen,Neerharen,BE,,,yes,yes
+rest_0822,'t Korennaer,Nieuwkerken-Waas,BE,https://www.korennaer.be/nl/,1,yes,yes
+rest_1829,De Bakermat,Ninove,BE,https://www.debakermatninove.be/,1,yes,yes
+rest_0883,La Table-Lasne by Alain Bianchin,Ohain,BE,https://www.latablelasne.be/,1,yes,yes
+rest_0828,HAUT,Oostende,BE,https://hautrestaurant.be/,1,yes,yes
+rest_0854,Modest,Opglabbeek,BE,https://www.restaurantmodest.be/,1,yes,yes
+rest_0168,Slagmolen,Opglabbeek,BE,https://www.slagmolen.be/,2,yes,yes
+rest_0846,Aurum by Gary Kirchens,Ordingen,BE,,,yes,yes
+rest_0842,Willem Hiele,Oudenburg,BE,https://restaurant.willemhiele.be/,1,yes,yes
+rest_0174,La Table de Maxime,Our,BE,https://www.maximecollard.be/,2,yes,yes
+rest_0817,Benoit en Bernard Dewitte,Ouwegem,BE,,1,yes,yes
+rest_0893,Le Gastronome,Paliseul,BE,https://www.le-gastronome.be/,1,yes,yes
+rest_0868,l'Impératif d'Éole,Quévy-le-Grand,BE,https://www.limperatifdeole.be/,1,yes,yes
+rest_0155,Boury,Roeselare,BE,https://www.restaurantboury.be/,3,yes,yes
+rest_0869,Vicomté,Roucourt,BE,https://www.levicomte.be,1,yes,yes
+rest_1837,Philippe Fauchet,Saint-Georges-sur-Meuse,BE,https://philippefauchet.be/,1,yes,yes
+rest_0873,Quadras,Saint-Vith,BE,https://www.restaurant-quadras.be/,1,yes,yes
+rest_0875,Zur Post,Saint-Vith,BE,https://www.hotelzurpost.be/,1,yes,yes
+rest_0870,Au Gré du Vent,Seneffe,BE,https://www.resto-augreduvent.be/,1,yes,yes
+rest_0829,L'Envie,Sint-Denijs,BE,https://www.lenvie-restaurant.be/,1,yes,yes
+rest_1838,Sensum Gent,Sint-Denijs-Westrem,BE,https://sensumgent.be/,1,yes,yes
+rest_0826,Carcasse,Sint-Idesbald,BE,https://www.carcasse.be/,1,yes,yes
+rest_0803,Centpourcent,Sint-Katelijne-Waver,BE,https://www.centpourcent.be/,1,yes,yes
+rest_0811,Goffin,Sint-Kruis,BE,https://timothygoffin.be/,1,yes,yes
+rest_0170,Sir Kwinten,Sint-Kwintens-Lennik,BE,https://www.sirkwinten.be/,2,yes,yes
+rest_0857,Agnes,Sint-Martens-Bodegem,BE,https://agnes.restaurant,1,yes,yes
+rest_0849,Hoeve De Bies,Sint-Martens-Voeren,BE,https://www.hoevedebies.be/,1,yes,yes
+rest_0871,Le Coq aux Champs,Soheit-Tinlot,BE,https://www.lecoqauxchamps.be/,1,yes,yes
+rest_1827,'t Stoveke,Strombeek-Bever,BE,https://www.tstoveke.be/,1,yes,yes
+rest_0881,l'Essentiel,Temploux,BE,https://www.lessentiel.be/,1,yes,yes
+rest_0856,Melchior,Tienen,BE,https://www.melchi-or.be/,1,yes,yes
+rest_0845,Alter,Tongeren,BE,https://www.restaurant-alter.be/,1,yes,yes
+rest_0848,De Mijlpaal,Tongeren,BE,https://www.demijlpaal.org/,1,yes,yes
+rest_0171,Maison Colette,Tongerlo,BE,https://maison-colette.be/,2,yes,yes
+rest_0805,Hert,Turnhout,BE,https://www.hert.be/,1,yes,yes
+rest_0157,Le Chalet de la Forêt,Uccle,BE,https://www.lechaletdelaforet.be/,2,yes,yes
+rest_0882,Arden,Villers-sur-Lesse,BE,https://www.chateaudevignee.be/,1,yes,yes
+rest_0810,Sense,Waasmunster,BE,https://www.restaurantsense.be/,1,yes,yes
+rest_0894,Le Cor de Chasse,Wéris,BE,https://www.lecordechasse.be/,1,yes,yes
+rest_0861,Da Mimmo,Woluwe-Saint-Lambert,BE,https://www.da-mimmo.be/,1,yes,yes
+rest_1834,Menssa,Woluwe-Saint-Pierre,BE,https://www.menssa.be/,1,yes,yes
+rest_0815,Komaf,Wommelgem,BE,https://restaurantkomaf.be/,1,yes,yes
+rest_0824,Bar Bulot Zedelgem,Zedelgem,BE,https://barbulot.be/,,yes,yes
+rest_0818,Fleur de Lin,Zele,BE,https://fleurdelin.be/,1,yes,yes
+rest_0851,Innesto,Zonhoven,BE,https://www.innesto.be/,1,yes,yes

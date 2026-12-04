@@ -1,0 +1,22 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices
+rest_0854,Modest,Opglabbeek,BE,https://www.restaurantmodest.be/,1,yes,yes
+rest_0168,Slagmolen,Opglabbeek,BE,https://www.slagmolen.be/,2,yes,yes
+rest_0846,Aurum by Gary Kirchens,Ordingen,BE,,,yes,yes
+rest_0842,Willem Hiele,Oudenburg,BE,https://restaurant.willemhiele.be/,1,yes,yes
+rest_0174,La Table de Maxime,Our,BE,https://www.maximecollard.be/,2,yes,yes
+rest_0817,Benoit en Bernard Dewitte,Ouwegem,BE,,1,yes,yes
+rest_0893,Le Gastronome,Paliseul,BE,https://www.le-gastronome.be/,1,yes,yes
+rest_0868,l'Impératif d'Éole,Quévy-le-Grand,BE,https://www.limperatifdeole.be/,1,yes,yes
+rest_0155,Boury,Roeselare,BE,https://www.restaurantboury.be/,3,yes,yes
+rest_0869,Vicomté,Roucourt,BE,https://www.levicomte.be,1,yes,yes
+rest_1837,Philippe Fauchet,Saint-Georges-sur-Meuse,BE,https://philippefauchet.be/,1,yes,yes
+rest_0873,Quadras,Saint-Vith,BE,https://www.restaurant-quadras.be/,1,yes,yes
+rest_0875,Zur Post,Saint-Vith,BE,https://www.hotelzurpost.be/,1,yes,yes
+rest_0870,Au Gré du Vent,Seneffe,BE,https://www.resto-augreduvent.be/,1,yes,yes
+rest_0829,L'Envie,Sint-Denijs,BE,https://www.lenvie-restaurant.be/,1,yes,yes
+rest_1838,Sensum Gent,Sint-Denijs-Westrem,BE,https://sensumgent.be/,1,yes,yes
+rest_0826,Carcasse,Sint-Idesbald,BE,https://www.carcasse.be/,1,yes,yes
+rest_0803,Centpourcent,Sint-Katelijne-Waver,BE,https://www.centpourcent.be/,1,yes,yes
+rest_0811,Goffin,Sint-Kruis,BE,https://timothygoffin.be/,1,yes,yes
+rest_0170,Sir Kwinten,Sint-Kwintens-Lennik,BE,https://www.sirkwinten.be/,2,yes,yes
+rest_0857,Agnes,Sint-Martens-Bodegem,BE,https://agnes.restaurant,1,yes,yes

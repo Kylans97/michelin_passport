@@ -1,0 +1,20 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices
+rest_0849,Hoeve De Bies,Sint-Martens-Voeren,BE,https://www.hoevedebies.be/,1,yes,yes
+rest_0871,Le Coq aux Champs,Soheit-Tinlot,BE,https://www.lecoqauxchamps.be/,1,yes,yes
+rest_1827,'t Stoveke,Strombeek-Bever,BE,https://www.tstoveke.be/,1,yes,yes
+rest_0881,l'Essentiel,Temploux,BE,https://www.lessentiel.be/,1,yes,yes
+rest_0856,Melchior,Tienen,BE,https://www.melchi-or.be/,1,yes,yes
+rest_0845,Alter,Tongeren,BE,https://www.restaurant-alter.be/,1,yes,yes
+rest_0848,De Mijlpaal,Tongeren,BE,https://www.demijlpaal.org/,1,yes,yes
+rest_0171,Maison Colette,Tongerlo,BE,https://maison-colette.be/,2,yes,yes
+rest_0805,Hert,Turnhout,BE,https://www.hert.be/,1,yes,yes
+rest_0157,Le Chalet de la Forêt,Uccle,BE,https://www.lechaletdelaforet.be/,2,yes,yes
+rest_0882,Arden,Villers-sur-Lesse,BE,https://www.chateaudevignee.be/,1,yes,yes
+rest_0810,Sense,Waasmunster,BE,https://www.restaurantsense.be/,1,yes,yes
+rest_0894,Le Cor de Chasse,Wéris,BE,https://www.lecordechasse.be/,1,yes,yes
+rest_0861,Da Mimmo,Woluwe-Saint-Lambert,BE,https://www.da-mimmo.be/,1,yes,yes
+rest_1834,Menssa,Woluwe-Saint-Pierre,BE,https://www.menssa.be/,1,yes,yes
+rest_0815,Komaf,Wommelgem,BE,https://restaurantkomaf.be/,1,yes,yes
+rest_0824,Bar Bulot Zedelgem,Zedelgem,BE,https://barbulot.be/,,yes,yes
+rest_0818,Fleur de Lin,Zele,BE,https://fleurdelin.be/,1,yes,yes
+rest_0851,Innesto,Zonhoven,BE,https://www.innesto.be/,1,yes,yes
