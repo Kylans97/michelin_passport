@@ -4,52 +4,27 @@ import '../../models/restaurant.dart';
 /// 20261102420000), in the order the concierge shows them. Kept here as well so the screen draws at once; the
 /// slugs must stay identical to the table's.
 enum ConciergeMood {
-  celebrate('celebrate', 'Celebrate', 'A birthday, an anniversary, good news'),
-  dateNight('date_night', 'Date night', 'Intimate, a room you can talk in'),
-  cosyNight('cosy_night', 'Cosy night', 'Warm, candlelit, unhurried'),
-  withFriends('with_friends', 'With friends', 'A big table, dishes to share'),
-  businessLunch(
-    'business_lunch',
-    'Business lunch',
-    'A quiet room, a lunch that fits the day',
-  ),
-  longLunch('long_lunch', 'A long lunch', 'Saturday or Sunday, no hurry'),
-  wineFirst('wine_first', 'Wine first', 'A serious list, a sommelier'),
-  frontRow('front_row', 'Front row', "A seat at the counter or chef's table"),
-  aView('a_view', 'A view', 'Water, city or countryside'),
-  historicSetting(
-    'historic_setting',
-    'Historic setting',
-    'A protected historic building',
-  ),
-  dinnerAndRoom(
-    'dinner_and_room',
-    'Dinner and a room',
-    'Stay the night after dinner',
-  ),
-  somethingNew('something_new', 'Something new', 'Opened in the last year'),
-  easyWeeknight(
-    'easy_weeknight',
-    'Easy weeknight',
-    'Relaxed, no planning ahead',
-  ),
-  lateTable('late_table', 'Late table', 'Open until 23:00 or later'),
-  worthTheJourney(
-    'worth_the_journey',
-    'Worth the journey',
-    'A place to travel for',
-  ),
-  cocktailsDance(
-    'cocktails_dance',
-    'Cocktails & dance',
-    'The evening carries on',
-  );
+  celebrate('celebrate', 'Celebrate'),
+  dateNight('date_night', 'Date night'),
+  cosyNight('cosy_night', 'Cosy night'),
+  withFriends('with_friends', 'With friends'),
+  businessLunch('business_lunch', 'Business lunch'),
+  longLunch('long_lunch', 'A long lunch'),
+  wineFirst('wine_first', 'Wine first'),
+  // The slug stays front_row: it is the key in restaurant_moods. A chef's
+  // table, or a counter seat at a tasting menu or a starred table.
+  chefsTable('front_row', "Chef's table"),
+  historicSetting('historic_setting', 'Historic setting'),
+  somethingNew('something_new', 'Something new'),
+  easyWeeknight('easy_weeknight', 'Easy weeknight'),
+  lateTable('late_table', 'Late table'),
+  worthTheJourney('worth_the_journey', 'Worth the journey'),
+  cocktailsDance('cocktails_dance', 'Cocktails & dance');
 
-  const ConciergeMood(this.slug, this.label, this.hint);
+  const ConciergeMood(this.slug, this.label);
 
   final String slug;
   final String label;
-  final String hint;
 
   static ConciergeMood? fromSlug(String? slug) {
     for (final m in values) {
@@ -350,10 +325,8 @@ String? conciergeReasonLine({
         ConciergeMood.withFriends => 'Made for a table of friends',
         ConciergeMood.businessLunch => 'Right for a business lunch',
         ConciergeMood.longLunch => 'Right for a long lunch',
-        ConciergeMood.frontRow => 'A seat close to the cooks',
-        ConciergeMood.aView => 'A table with a view',
+        ConciergeMood.chefsTable => 'A seat close to the cooks',
         ConciergeMood.historicSetting => 'In a historic building',
-        ConciergeMood.dinnerAndRoom => 'Rooms to stay the night',
         ConciergeMood.lateTable => 'Open late',
         null => null,
       };

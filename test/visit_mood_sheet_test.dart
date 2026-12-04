@@ -41,7 +41,7 @@ void main() {
     expect(visitMoodChoices, isNot(contains(ConciergeMood.somethingNew)));
     expect(visitMoodChoices, isNot(contains(ConciergeMood.historicSetting)));
     expect(visitMoodChoices, contains(ConciergeMood.withFriends));
-    expect(visitMoodChoices.length, ConciergeMood.values.length - 5);
+    expect(visitMoodChoices.length, ConciergeMood.values.length - 3);
   });
 
   testWidgets('picked moods are saved for the visit', (tester) async {

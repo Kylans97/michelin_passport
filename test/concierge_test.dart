@@ -143,7 +143,7 @@ void main() {
     });
 
     test('every mood has a reason line and the slugs match the table', () {
-      expect(ConciergeMood.values.length, 16);
+      expect(ConciergeMood.values.length, 14);
       for (final m in ConciergeMood.values) {
         expect(conciergeReasonLine(kind: 'mood', ref: m.slug), isNotNull);
         expect(ConciergeMood.fromSlug(m.slug), m);
@@ -154,7 +154,6 @@ void main() {
       for (final m in ConciergeMood.values) {
         final line = conciergeReasonLine(kind: 'mood', ref: m.slug)!;
         expect(line, isNot(contains('—')));
-        expect(m.hint, isNot(contains('—')));
       }
     });
   });
@@ -202,7 +201,7 @@ void main() {
         );
         await tester.pumpWidget(_app(repo));
         await tester.pumpAndSettle();
-        expect(find.text('What is the evening for?'), findsOneWidget);
+        expect(find.text("What's the occasion?"), findsOneWidget);
 
         await tester.tap(find.text('Date night'));
         await tester.pumpAndSettle();

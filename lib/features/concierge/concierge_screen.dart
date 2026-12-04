@@ -27,6 +27,7 @@ import '../../data/repositories/events_repository.dart';
 import '../../models/event.dart';
 import '../events/event_detail_screen.dart';
 import 'concierge_models.dart';
+import 'concierge_mood_palette.dart';
 
 /// The concierge (product owner, 2026-12-04: "a full screen discover just
 /// asking a few questions with tappable options with different moods they
@@ -568,8 +569,8 @@ class _MoodStep extends StatelessWidget {
   Widget build(BuildContext context) => ListView(
     padding: const EdgeInsets.only(bottom: CsSpacing.xl),
     children: [
-      const _Question(title: 'What is the evening for?'),
-      // With sixteen moods the list scrolls, so the way past the question
+      const _Question(title: "What's the occasion?"),
+      // With fourteen moods the list scrolls, so the way past the question
       // sits above it, not under the last tile.
       Align(
         alignment: Alignment.centerLeft,
@@ -607,9 +608,8 @@ class _MoodStep extends StatelessWidget {
                 for (final m in ConciergeMood.values)
                   SizedBox(
                     width: w,
-                    child: _Tile(
-                      label: m.label,
-                      hint: m.hint,
+                    child: _MoodTile(
+                      mood: m,
                       selected: selected == m,
                       onTap: () => onPick(m),
                     ),
@@ -623,65 +623,67 @@ class _MoodStep extends StatelessWidget {
   );
 }
 
-class _Tile extends StatelessWidget {
-  const _Tile({
-    required this.label,
-    this.hint,
+/// A mood as its two colours and its name, no line under it: the colours
+/// carry the feeling (concierge_mood_palette.dart).
+class _MoodTile extends StatelessWidget {
+  const _MoodTile({
+    required this.mood,
     required this.selected,
     required this.onTap,
   });
-  final String label;
-  final String? hint;
+  final ConciergeMood mood;
   final bool selected;
   final VoidCallback onTap;
 
   @override
-  Widget build(BuildContext context) => Semantics(
-    button: true,
-    selected: selected,
-    label: hint == null ? label : '$label. $hint',
-    excludeSemantics: true,
-    child: Material(
-      color: selected ? AppColors.ivory : AppColors.darkGreen,
-      borderRadius: BorderRadius.circular(16),
-      child: InkWell(
-        borderRadius: BorderRadius.circular(16),
-        onTap: onTap,
-        child: Container(
-          constraints: const BoxConstraints(minHeight: 92),
-          padding: const EdgeInsets.all(CsSpacing.base),
+  Widget build(BuildContext context) {
+    final c = moodColours[mood]!;
+    final radius = BorderRadius.circular(16);
+    return Semantics(
+      button: true,
+      selected: selected,
+      label: mood.label,
+      excludeSemantics: true,
+      child: Material(
+        color: Colors.transparent,
+        borderRadius: radius,
+        child: Ink(
           decoration: BoxDecoration(
-            borderRadius: BorderRadius.circular(16),
-            border: Border.all(color: AppColors.hairlineOnGreen),
+            borderRadius: radius,
+            gradient: LinearGradient(
+              begin: Alignment.topLeft,
+              end: Alignment.bottomRight,
+              colors: [c.deep, c.deep, c.light],
+              stops: const [0, 0.35, 1],
+            ),
           ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-              Text(
-                label,
+          child: InkWell(
+            borderRadius: radius,
+            onTap: onTap,
+            child: Container(
+              constraints: const BoxConstraints(minHeight: 92),
+              padding: const EdgeInsets.all(CsSpacing.base),
+              alignment: Alignment.topLeft,
+              decoration: BoxDecoration(
+                borderRadius: radius,
+                border: Border.all(
+                  color: selected ? AppColors.ivory : AppColors.hairlineOnGreen,
+                  width: selected ? 2 : 1,
+                ),
+              ),
+              child: Text(
+                mood.label,
                 style: CsTypography.bodyMedium.copyWith(
-                  color: selected ? AppColors.deepGreen : AppColors.ivory,
+                  color: AppColors.ivory,
                   fontSize: 16,
                 ),
               ),
-              if (hint != null) ...[
-                const SizedBox(height: CsSpacing.xs),
-                Text(
-                  hint!,
-                  style: CsTypography.metadata.copyWith(
-                    color: selected
-                        ? AppColors.textSecondary
-                        : AppColors.secondaryOnDark,
-                  ),
-                ),
-              ],
-            ],
+            ),
           ),
         ),
       ),
-    ),
-  );
+    );
+  }
 }
 
 // ── 2 · Cuisine ────────────────────────────────────────────────────────

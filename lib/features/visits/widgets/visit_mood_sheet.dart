@@ -11,14 +11,12 @@ import '../../../models/visit.dart';
 import '../../concierge/concierge_models.dart';
 
 /// The moods a member can give an evening they had. The moods that rest on
-/// a fact rather than a feeling (an opening date, a view, a historic
-/// building, rooms, late hours) are left out: a member's evening can't
+/// a fact rather than a feeling (an opening date, a historic building,
+/// late hours) are left out: a member's evening can't
 /// change those.
 const _factMoods = {
   ConciergeMood.somethingNew,
-  ConciergeMood.aView,
   ConciergeMood.historicSetting,
-  ConciergeMood.dinnerAndRoom,
   ConciergeMood.lateTable,
 };
 
