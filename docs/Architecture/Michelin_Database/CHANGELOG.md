@@ -6,6 +6,24 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-12-04 — Selection facts for the concierge: features, hours, prices, booking links, opening dates (QA-624)
+
+| | |
+|---|---|
+| Applied | 2026-12-04, to production, at the product owner's request ("Yes, prepare imports", then "Yes, apply"). Five guarded transactions; read back: 342 venue features; Selection restaurants with hours 26 → 43, with prices 28 → 36 (29 with a price band), with an opening date 30 → 33; booking links 0 → 57. `restaurant_moods` 259 → 270; the Selection now fits Something new 6, Celebrate 5, Wine first 3, Cocktails & dance 2, Easy weeknight 2 |
+| Migration | None in this step; the tables came with `20261102390000_add_concierge_foundation.sql`, applied earlier the same day |
+| Data files | `supabase/data/enrichment/moods/venue_features_selection_20261204.csv`; `supabase/data/enrichment/concierge/`: `staging/*.csv`, `build_imports_20261204.py`, `prepared_venue_features_selection_20261204.sql`, `prepared_opening_hours_selection_20261204.sql`, `prepared_menu_prices_selection_20261204.sql`, `prepared_booking_links_selection_20261204.sql`, `prepared_opening_dates_selection_20261204.sql`, `README.md` |
+
+**Sources.** Every value from the venue's own site, menus and PDFs, read with Firecrawl by research agents and merged and checked here (allowed values, clock times, currencies, a source behind every filled cell). Booking links only as the venue's own site gives them, never found by searching a platform for a name. Opening dates from press naming the opening (Blossem, Jus & Pepper, Familjen). Identity by code and country.
+
+**Held back:** Candeal `a_la_carte` (an unopened menu link), Tewatashi Sushi `sommelier` (a sake sommelier), Cafe Binnenvisser's "5 courses | 49/56" and Familjen's price (no currency, Portugal), the opening dates of Album, Karak and Tewatashi Sushi. Nothing for Cávala (no site) or Sushi Oodo (contact page only). No hours where a site prints only a start time or reservation slots: a closing time is never made up.
+
+**Tested before the write** on a local replay of every migration with the 65 Selection codes: each file applied cleanly, each second run was refused, and the read-back matched.
+
+**Found on the way, not changed:** Pikaar (Riethoven) is Cas Pikaar's new restaurant after he closed the starred Pikaar in Hilvarenbeek on 24 August 2025; Ofício (Lisbon) now presents itself as "Ofício, Wine & Dining Room"; Petit Péché is seasonal (Zandvoort beach from May to September); Christmas closures at Dynamit, Boon & de Koot, Remouillage and Toscanini.
+
+---
+
 # 2026-12-02 — Instagram for 57 restaurants
 
 | | |
