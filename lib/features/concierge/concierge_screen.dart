@@ -1,3 +1,5 @@
+import 'dart:math' as math;
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:share_plus/share_plus.dart';
@@ -21,6 +23,9 @@ import '../events/current_location_provider.dart';
 import '../events/geolocator_current_location_provider.dart';
 import '../restaurants/restaurant_detail_screen.dart';
 import '../trips/widgets/city_picker_sheet.dart';
+import '../../data/repositories/events_repository.dart';
+import '../../models/event.dart';
+import '../events/event_detail_screen.dart';
 import 'concierge_models.dart';
 
 /// The concierge (product owner, 2026-12-04: "a full screen discover just
@@ -29,7 +34,8 @@ import 'concierge_models.dart';
 /// we give a few restaurant options", and "it has to be super easy to work
 /// and intuitive"). Plan: docs/Architecture/CONCIERGE_PLAN.md.
 ///
-/// Three questions, one per screen, every one skippable, nothing typed;
+/// Four questions, one per screen, every one skippable, nothing typed
+/// (what for, what to eat, where, when and for how many);
 /// then three to five places with one reason each and a way to book on
 /// the venue's own site. The answers stay at the top as chips; tapping
 /// one goes back to that question without losing the rest. When nothing
@@ -44,6 +50,8 @@ class ConciergeScreen extends StatefulWidget {
     this.upcomingTripCity,
     this.share,
     this.openUrl,
+    this.now,
+    this.loadEvents,
   });
 
   /// Test seams; each defaults to the real implementation.
@@ -55,11 +63,18 @@ class ConciergeScreen extends StatefulWidget {
   final Future<void> Function(String text)? share;
   final Future<bool> Function(Uri uri)? openUrl;
 
+  /// The clock, for "Tonight" and "This weekend". Tests pass one.
+  final DateTime Function()? now;
+
+  /// Events on the chosen day in the chosen place; defaults to the
+  /// published events. Tests pass a stand-in.
+  final Future<List<Event>> Function(ConciergeAnswers answers)? loadEvents;
+
   @override
   State<ConciergeScreen> createState() => _ConciergeScreenState();
 }
 
-enum _Step { mood, cuisine, place, results }
+enum _Step { mood, cuisine, place, when, results }
 
 const _countryNames = {
   'NL': 'the Netherlands',
@@ -96,6 +111,7 @@ class _ConciergeScreenState extends State<ConciergeScreen> {
   bool _locating = false;
   bool _loading = false;
   List<ConciergeSuggestion> _results = const [];
+  List<Event> _events = const [];
   String? _requestId;
   final Set<String> _saved = {};
 
@@ -136,21 +152,48 @@ class _ConciergeScreenState extends State<ConciergeScreen> {
       _step = _Step.results;
       _loading = true;
       _results = const [];
+      _events = const [];
       _requestId = null;
     });
+    final asked = _answers;
+    final eventsFuture = (widget.loadEvents ?? _defaultEvents)(
+      asked,
+    ).catchError((Object _) => const <Event>[]);
     List<ConciergeSuggestion> results;
     try {
-      results = await _repo.suggest(_answers);
+      results = await _repo.suggest(asked);
     } catch (_) {
       results = const [];
     }
+    final events = await eventsFuture;
     if (!mounted) return;
     setState(() {
       _results = results;
+      _events = events;
       _loading = false;
     });
     _requestId = await _repo.logRequest(_answers, results);
   }
+
+  /// Published events on the chosen day (or the next two weeks without
+  /// one) in the chosen place: within the radius for "near me", the city
+  /// for a city or trip, the country for a country. At most two.
+  Future<List<Event>> _defaultEvents(ConciergeAnswers a) async {
+    final now = widget.now?.call() ?? DateTime.now();
+    final today = DateTime(now.year, now.month, now.day);
+    final from = a.date ?? today;
+    final to = a.date ?? today.add(const Duration(days: 14));
+    final place = a.place;
+    final events = await EventsRepository(
+      Supabase.instance.client,
+    ).loadEvents(from: from, to: to, countryCode: place.countryCode);
+    return conciergeEventsFor(events, a).take(2).toList();
+  }
+
+  void _openEvent(Event e) => Navigator.push(
+    context,
+    MaterialPageRoute(builder: (_) => EventDetailScreen(eventId: e.id)),
+  );
 
   Future<void> _chooseNearMe() async {
     setState(() => _locating = true);
@@ -166,7 +209,7 @@ class _ConciergeScreenState extends State<ConciergeScreen> {
           longitude: result.coordinate.longitude,
         ),
       );
-      _search();
+      _go(_Step.when);
     } else {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(
@@ -198,7 +241,7 @@ class _ConciergeScreenState extends State<ConciergeScreen> {
             )
           : ConciergePlace.city(cityId: city.id, label: city.name),
     );
-    _search();
+    _go(_Step.when);
   }
 
   Future<void> _openBooking(ConciergeSuggestion s) async {
@@ -341,7 +384,7 @@ class _ConciergeScreenState extends State<ConciergeScreen> {
               ? null
               : () {
                   _answers = _answers.copyWith(place: trip);
-                  _search();
+                  _go(_Step.when);
                 },
           onHomeCountry: home == null
               ? null
@@ -352,14 +395,14 @@ class _ConciergeScreenState extends State<ConciergeScreen> {
                       label: 'Anywhere in ${_countryNames[home] ?? home}',
                     ),
                   );
-                  _search();
+                  _go(_Step.when);
                 },
           onChooseCity: () => _chooseCity(home ?? 'NL'),
           onAnywhere: () {
             _answers = _answers.copyWith(
               place: const ConciergePlace.anywhere(),
             );
-            _search();
+            _go(_Step.when);
           },
           onToggleDiet: () => setState(() {
             final ignoring =
@@ -374,8 +417,36 @@ class _ConciergeScreenState extends State<ConciergeScreen> {
         );
       },
     ),
+    _Step.when => _WhenStep(
+      answers: _answers,
+      now: widget.now?.call() ?? DateTime.now(),
+      onSlot: (slot) =>
+          setState(() => _answers = _answers.copyWith(slot: slot)),
+      onParty: (n) =>
+          setState(() => _answers = _answers.copyWith(partySize: n)),
+      onDay: (day) {
+        _answers = _answers.copyWith(date: () => day);
+        _search();
+      },
+      onPickDate: () async {
+        final now = widget.now?.call() ?? DateTime.now();
+        final today = DateTime(now.year, now.month, now.day);
+        final picked = await showDatePicker(
+          context: context,
+          initialDate: today,
+          firstDate: today,
+          lastDate: today.add(const Duration(days: 365)),
+        );
+        if (picked == null || !mounted) return;
+        _answers = _answers.copyWith(date: () => picked);
+        _search();
+      },
+    ),
     _Step.results => _ResultsStep(
       answers: _answers,
+      now: widget.now?.call() ?? DateTime.now(),
+      events: _events,
+      onOpenEvent: _openEvent,
       loading: _loading,
       results: _results,
       saved: _saved,
@@ -871,11 +942,164 @@ class _Option extends StatelessWidget {
   );
 }
 
+// ── 4 · When ───────────────────────────────────────────────────────────
+
+/// The day, the moment and how many. A day is tapped, the moment and the
+/// party sit above it with sensible defaults (dinner, two), so the usual
+/// answer stays one tap. "Any day" checks no hours at all.
+class _WhenStep extends StatelessWidget {
+  const _WhenStep({
+    required this.answers,
+    required this.now,
+    required this.onSlot,
+    required this.onParty,
+    required this.onDay,
+    required this.onPickDate,
+  });
+
+  final ConciergeAnswers answers;
+  final DateTime now;
+  final ValueChanged<ConciergeSlot> onSlot;
+  final ValueChanged<int> onParty;
+  final ValueChanged<DateTime?> onDay;
+  final VoidCallback onPickDate;
+
+  static const parties = [
+    (1, '1'),
+    (2, '2'),
+    (4, '3–4'),
+    (8, '5–8'),
+    (12, 'More'),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    final today = DateTime(now.year, now.month, now.day);
+    // Saturday of this week; today when it is Saturday, next when Sunday.
+    final toSaturday = (DateTime.saturday - today.weekday) % 7;
+    final saturday = today.add(Duration(days: toSaturday));
+    final lunch = answers.slot == ConciergeSlot.lunch;
+    return ListView(
+      padding: const EdgeInsets.only(bottom: CsSpacing.xl),
+      children: [
+        const _Question(title: 'When?'),
+        Padding(
+          padding: const EdgeInsets.symmetric(
+            horizontal: CsSpacing.pageHorizontal,
+          ),
+          child: Wrap(
+            spacing: CsSpacing.sm,
+            runSpacing: CsSpacing.sm,
+            children: [
+              for (final slot in ConciergeSlot.values)
+                _Chip(
+                  label: slot.label,
+                  selected: answers.slot == slot,
+                  onTap: () => onSlot(slot),
+                ),
+            ],
+          ),
+        ),
+        const SizedBox(height: CsSpacing.md),
+        Padding(
+          padding: const EdgeInsets.symmetric(
+            horizontal: CsSpacing.pageHorizontal,
+          ),
+          child: Wrap(
+            spacing: CsSpacing.sm,
+            runSpacing: CsSpacing.sm,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
+              Text(
+                'People',
+                style: CsTypography.body.copyWith(
+                  color: AppColors.secondaryOnDark,
+                ),
+              ),
+              for (final (n, label) in parties)
+                _Chip(
+                  label: label,
+                  selected: answers.partySize == n,
+                  onTap: () => onParty(n),
+                ),
+            ],
+          ),
+        ),
+        const SizedBox(height: CsSpacing.lg),
+        _Option(
+          icon: Icons.nights_stay_outlined,
+          label: lunch ? 'Today' : 'Tonight',
+          onTap: () => onDay(today),
+        ),
+        _Option(
+          icon: Icons.wb_twilight_outlined,
+          label: 'Tomorrow',
+          onTap: () => onDay(today.add(const Duration(days: 1))),
+        ),
+        if (toSaturday > 1)
+          _Option(
+            icon: Icons.weekend_outlined,
+            label: 'Saturday',
+            onTap: () => onDay(saturday),
+          ),
+        _Option(
+          icon: Icons.calendar_month_outlined,
+          label: 'Choose a date',
+          onTap: onPickDate,
+        ),
+        _Option(
+          icon: Icons.all_inclusive_rounded,
+          label: 'Any day',
+          onTap: () => onDay(null),
+        ),
+      ],
+    );
+  }
+}
+
+/// "Tonight", "Tomorrow", "Saturday 12 Dec" or "Any day", for the chip.
+String conciergeDayLabel(ConciergeAnswers a, DateTime now) {
+  final d = a.date;
+  if (d == null) return 'Any day';
+  final today = DateTime(now.year, now.month, now.day);
+  final diff = DateTime(d.year, d.month, d.day).difference(today).inDays;
+  final lunch = a.slot == ConciergeSlot.lunch;
+  final day = switch (diff) {
+    0 => lunch ? 'Today, lunch' : 'Tonight',
+    1 => lunch ? 'Tomorrow, lunch' : 'Tomorrow',
+    _ =>
+      '${_dayNames[d.weekday - 1]} ${d.day} ${_monthNames[d.month - 1]}'
+          '${lunch ? ', lunch' : ''}',
+  };
+  return a.partySize == 2
+      ? day
+      : '$day · ${a.partySize >= 12 ? '12+' : a.partySize}';
+}
+
+const _dayNames = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'];
+const _monthNames = [
+  'Jan',
+  'Feb',
+  'Mar',
+  'Apr',
+  'May',
+  'Jun',
+  'Jul',
+  'Aug',
+  'Sep',
+  'Oct',
+  'Nov',
+  'Dec',
+];
+
 // ── Results ────────────────────────────────────────────────────────────
 
 class _ResultsStep extends StatelessWidget {
   const _ResultsStep({
     required this.answers,
+    required this.now,
+    required this.events,
+    required this.onOpenEvent,
     required this.loading,
     required this.results,
     required this.saved,
@@ -887,6 +1111,9 @@ class _ResultsStep extends StatelessWidget {
   });
 
   final ConciergeAnswers answers;
+  final DateTime now;
+  final List<Event> events;
+  final ValueChanged<Event> onOpenEvent;
   final bool loading;
   final List<ConciergeSuggestion> results;
   final Set<String> saved;
@@ -909,6 +1136,7 @@ class _ResultsStep extends StatelessWidget {
         _Step.cuisine,
       ),
       (answers.place.label, _Step.place),
+      (conciergeDayLabel(answers, now), _Step.when),
     ];
     return ListView(
       padding: const EdgeInsets.only(bottom: CsSpacing.xl),
@@ -936,17 +1164,31 @@ class _ResultsStep extends StatelessWidget {
               child: CircularProgressIndicator(color: AppColors.ivory),
             ),
           )
-        else if (results.isEmpty)
+        else if (results.isEmpty && events.isEmpty)
           _Empty(answers: answers, onWiden: onWiden)
         else ...[
-          _Question(
-            title: results.length == 1
-                ? 'One place for you'
-                : '${results.length} places for you',
-          ),
+          // Events first: a four hands or a winemaker dinner on the day
+          // and in the place asked about is the rarest thing to offer.
+          if (events.isNotEmpty) ...[
+            _Question(
+              title: answers.date == null ? 'Coming up' : 'On that day',
+            ),
+            for (final e in events)
+              _EventCard(event: e, onTap: () => onOpenEvent(e)),
+            const SizedBox(height: CsSpacing.sm),
+          ],
+          if (results.isEmpty)
+            _Empty(answers: answers, onWiden: onWiden)
+          else
+            _Question(
+              title: results.length == 1
+                  ? 'One place for you'
+                  : '${results.length} places for you',
+            ),
           for (final s in results)
             _SuggestionCard(
               suggestion: s,
+              date: answers.date,
               saved: saved.contains(s.restaurant.id),
               onOpen: () => onOpen(s),
               onBook:
@@ -1004,6 +1246,7 @@ class _Empty extends StatelessWidget {
 class _SuggestionCard extends StatelessWidget {
   const _SuggestionCard({
     required this.suggestion,
+    required this.date,
     required this.saved,
     required this.onOpen,
     required this.onBook,
@@ -1011,6 +1254,7 @@ class _SuggestionCard extends StatelessWidget {
   });
 
   final ConciergeSuggestion suggestion;
+  final DateTime? date;
   final bool saved;
   final VoidCallback onOpen;
   final VoidCallback? onBook;
@@ -1019,6 +1263,8 @@ class _SuggestionCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final r = suggestion.restaurant;
+    final facts = conciergeFactsLine(suggestion, date);
+    final signal = conciergeSignalLine(suggestion);
     return Padding(
       padding: const EdgeInsets.fromLTRB(
         CsSpacing.pageHorizontal,
@@ -1084,6 +1330,23 @@ class _SuggestionCard extends StatelessWidget {
                               ),
                             ),
                           ],
+                          if (signal != null) ...[
+                            const SizedBox(height: CsSpacing.xs),
+                            Text(signal, style: CsTypography.metadata),
+                          ],
+                          if (facts != null) ...[
+                            const SizedBox(height: CsSpacing.xs),
+                            Text(
+                              facts,
+                              style: CsTypography.metadata.copyWith(
+                                color:
+                                    suggestion.openState ==
+                                        ConciergeOpenState.unknown
+                                    ? AppColors.taupe
+                                    : AppColors.textSecondary,
+                              ),
+                            ),
+                          ],
                         ],
                       ),
                     ),
@@ -1132,4 +1395,116 @@ class _SuggestionCard extends StatelessWidget {
       ),
     );
   }
+}
+
+class _EventCard extends StatelessWidget {
+  const _EventCard({required this.event, required this.onTap});
+  final Event event;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final d = event.startDate;
+    final when =
+        '${_dayNames[d.weekday - 1]} ${d.day} ${_monthNames[d.month - 1]}';
+    final where = [
+      if (event.venueName?.isNotEmpty ?? false) event.venueName!,
+      if (event.city?.isNotEmpty ?? false) event.city!,
+    ].join(', ');
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(
+        CsSpacing.pageHorizontal,
+        0,
+        CsSpacing.pageHorizontal,
+        CsSpacing.md,
+      ),
+      child: Semantics(
+        button: true,
+        child: Material(
+          color: AppColors.darkGreen,
+          borderRadius: BorderRadius.circular(18),
+          child: InkWell(
+            borderRadius: BorderRadius.circular(18),
+            onTap: onTap,
+            child: Container(
+              padding: const EdgeInsets.all(CsSpacing.md),
+              decoration: BoxDecoration(
+                borderRadius: BorderRadius.circular(18),
+                border: Border.all(color: AppColors.hairlineOnGreen),
+              ),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    '${event.eventType.label.toUpperCase()} · $when',
+                    style: CsTypography.eyebrow.copyWith(
+                      color: AppColors.terracottaOnDark,
+                    ),
+                  ),
+                  const SizedBox(height: CsSpacing.xs),
+                  Text(
+                    event.name,
+                    style: CsTypography.placeTitle.copyWith(
+                      color: AppColors.ivory,
+                      fontSize: 18,
+                    ),
+                  ),
+                  if (where.isNotEmpty) ...[
+                    const SizedBox(height: CsSpacing.xs),
+                    Text(
+                      where,
+                      style: CsTypography.metadata.copyWith(
+                        color: AppColors.secondaryOnDark,
+                      ),
+                    ),
+                  ],
+                ],
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// The events that fit the place asked about, soonest first. Never
+/// cancelled ones. A city matches the event's own city field; a point,
+/// the distance from the event's coordinates.
+List<Event> conciergeEventsFor(List<Event> events, ConciergeAnswers a) {
+  final place = a.place;
+  bool fits(Event e) {
+    if (e.cancelledAt != null) return false;
+    switch (place.kind) {
+      case ConciergePlaceKind.near:
+        final lat = e.latitude, lng = e.longitude;
+        if (lat == null || lng == null) return false;
+        return _km(place.latitude!, place.longitude!, lat, lng) <=
+            (place.radiusKm ?? 40);
+      case ConciergePlaceKind.city:
+      case ConciergePlaceKind.trip:
+        return (e.city ?? '').trim().toLowerCase() ==
+            place.label.trim().toLowerCase();
+      case ConciergePlaceKind.country:
+        return e.countryCode == place.countryCode;
+      case ConciergePlaceKind.anywhere:
+        return true;
+    }
+  }
+
+  return events.where(fits).toList()
+    ..sort((x, y) => x.startDate.compareTo(y.startDate));
+}
+
+double _km(double lat1, double lng1, double lat2, double lng2) {
+  const r = 6371.0;
+  double rad(double d) => d * math.pi / 180;
+  final dLat = rad(lat2 - lat1), dLng = rad(lng2 - lng1);
+  final h =
+      math.sin(dLat / 2) * math.sin(dLat / 2) +
+      math.cos(rad(lat1)) *
+          math.cos(rad(lat2)) *
+          math.sin(dLng / 2) *
+          math.sin(dLng / 2);
+  return 2 * r * math.asin(math.sqrt(h));
 }

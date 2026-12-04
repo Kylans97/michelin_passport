@@ -3,6 +3,7 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 
 import '../../features/concierge/concierge_models.dart';
 import '../../models/restaurant.dart';
+import 'restaurant_price_repository.dart';
 import 'restaurant_repository.dart' show restaurantFullColumns;
 
 /// The concierge's data: suggestions from get_concierge_suggestions
@@ -31,31 +32,38 @@ class ConciergeRepository {
     int limit = 5,
   }) async {
     if (_userId == null) return const [];
+    final d = answers.date;
+    final dayParams = d == null
+        ? const <String, dynamic>{}
+        : {
+            'p_date':
+                '${d.year.toString().padLeft(4, '0')}-${d.month.toString().padLeft(2, '0')}-${d.day.toString().padLeft(2, '0')}',
+            'p_slot': answers.slot.wireName,
+            'p_party_size': answers.partySize,
+          };
     final List rows;
     try {
       rows =
-          await _client.rpc(
-                'get_concierge_suggestions',
-                params: {
-                  'p_mood': answers.mood?.slug,
-                  'p_cuisine_families': answers.cuisineFamilies.isEmpty
-                      ? null
-                      : answers.cuisineFamilies.toList(),
-                  'p_city_id': answers.place.cityId,
-                  'p_country_code': answers.place.countryCode,
-                  'p_lat': answers.place.latitude,
-                  'p_lng': answers.place.longitude,
-                  'p_radius_km': answers.place.radiusKm,
-                  'p_vegetarian': answers.vegetarian,
-                  'p_vegan': answers.vegan,
-                  'p_limit': limit,
-                },
-              )
+          await _rpcWithFallback(dayParams, {
+                'p_mood': answers.mood?.slug,
+                'p_cuisine_families': answers.cuisineFamilies.isEmpty
+                    ? null
+                    : answers.cuisineFamilies.toList(),
+                'p_city_id': answers.place.cityId,
+                'p_country_code': answers.place.countryCode,
+                'p_lat': answers.place.latitude,
+                'p_lng': answers.place.longitude,
+                'p_radius_km': answers.place.radiusKm,
+                'p_vegetarian': answers.vegetarian,
+                'p_vegan': answers.vegan,
+                'p_limit': limit,
+              })
               as List;
     } on PostgrestException catch (e) {
       if (e.code == 'PGRST202') return const [];
       rethrow;
     }
+    double? num2(Object? v) => (v as num?)?.toDouble();
     final picks = [
       for (final row in rows.cast<Map<String, dynamic>>())
         if (row['venue_type'] == 'restaurant')
@@ -64,6 +72,19 @@ class ConciergeRepository {
             kind: row['reason_kind'] as String?,
             ref: row['reason_ref'] as String?,
             value: (row['reason_value'] as num?)?.toDouble(),
+            when: DateTime.tryParse(row['reason_date'] as String? ?? ''),
+            open: switch (row['open_state']) {
+              'open' => ConciergeOpenState.open,
+              'unknown' => ConciergeOpenState.unknown,
+              _ => null,
+            },
+            timesKind: row['times_kind'] as String?,
+            timesFrom: row['times_from'] as String?,
+            timesUntil: row['times_until'] as String?,
+            friendCount: (row['friend_count'] as num?)?.toInt() ?? 0,
+            friendAvg: num2(row['friend_avg']),
+            memberCount: (row['member_count'] as num?)?.toInt(),
+            memberAvg: num2(row['member_avg']),
           ),
     ];
     if (picks.isEmpty) return const [];
@@ -87,6 +108,7 @@ class ConciergeRepository {
         if (p.kind == 'like_loved' && p.ref != null) p.ref!,
     };
     final names = await _firstNames(friendIds);
+    final prices = await _priceHeadlines([for (final p in picks) p.id]);
     final lovedNames = lovedIds.isEmpty
         ? const <String, String>{}
         : {
@@ -110,9 +132,54 @@ class ConciergeRepository {
               value: p.value,
               friendName: p.ref == null ? null : names[p.ref],
               lovedName: p.ref == null ? null : lovedNames[p.ref],
+              when: p.when,
             ),
+            openState: p.open,
+            timesKind: p.timesKind,
+            timesFrom: p.timesFrom,
+            timesUntil: p.timesUntil,
+            friendCount: p.friendCount,
+            friendAvg: p.friendAvg,
+            memberCount: p.memberCount,
+            memberAvg: p.memberAvg,
+            priceHeadline: prices[p.id],
           ),
     ];
+  }
+
+  /// Calls the function with the day's parameters; before migration
+  /// 20261102430000 the function does not take them (PGRST202), and the
+  /// call is made again without, so the answer still comes, without the
+  /// day's facts.
+  Future<dynamic> _rpcWithFallback(
+    Map<String, dynamic> dayParams,
+    Map<String, dynamic> params,
+  ) async {
+    try {
+      return await _client.rpc(
+        'get_concierge_suggestions',
+        params: {...params, ...dayParams},
+      );
+    } on PostgrestException catch (e) {
+      if (e.code != 'PGRST202' || dayParams.isEmpty) rethrow;
+      return _client.rpc('get_concierge_suggestions', params: params);
+    }
+  }
+
+  /// "Menus from €85" per restaurant, from confirmed prices. Best effort.
+  Future<Map<String, String>> _priceHeadlines(List<String> ids) async {
+    final repo = RestaurantPriceRepository(_client);
+    final out = <String, String>{};
+    await Future.wait([
+      for (final id in ids)
+        repo
+            .loadBand(id)
+            .then((band) {
+              if (band != null) out[id] = band.headline;
+            })
+            .catchError((Object _) {}),
+    ]);
+    return out;
   }
 
   Future<Map<String, String>> _firstNames(Set<String> ids) async {

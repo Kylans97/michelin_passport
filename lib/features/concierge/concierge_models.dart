@@ -125,9 +125,19 @@ class ConciergePlace {
   double? get radiusKm => latitude == null ? null : 40;
 }
 
+enum ConciergeSlot {
+  lunch('lunch', 'Lunch'),
+  dinner('dinner', 'Dinner');
+
+  const ConciergeSlot(this.wireName, this.label);
+  final String wireName;
+  final String label;
+}
+
 /// What the member answered. A null mood is "Surprise me"; an empty set
 /// of cuisine families is "Anything". [vegetarian] and [vegan] null mean
-/// "use my own preference".
+/// "use my own preference". A null [date] is "any day": no hours or
+/// closures are checked against a day.
 class ConciergeAnswers {
   const ConciergeAnswers({
     this.mood,
@@ -135,6 +145,9 @@ class ConciergeAnswers {
     this.place = const ConciergePlace.anywhere(),
     this.vegetarian,
     this.vegan,
+    this.date,
+    this.slot = ConciergeSlot.dinner,
+    this.partySize = 2,
   });
 
   final ConciergeMood? mood;
@@ -142,6 +155,9 @@ class ConciergeAnswers {
   final ConciergePlace place;
   final bool? vegetarian;
   final bool? vegan;
+  final DateTime? date;
+  final ConciergeSlot slot;
+  final int partySize;
 
   ConciergeAnswers copyWith({
     ConciergeMood? Function()? mood,
@@ -149,20 +165,38 @@ class ConciergeAnswers {
     ConciergePlace? place,
     bool? Function()? vegetarian,
     bool? Function()? vegan,
+    DateTime? Function()? date,
+    ConciergeSlot? slot,
+    int? partySize,
   }) => ConciergeAnswers(
     mood: mood == null ? this.mood : mood(),
     cuisineFamilies: cuisineFamilies ?? this.cuisineFamilies,
     place: place ?? this.place,
     vegetarian: vegetarian == null ? this.vegetarian : vegetarian(),
     vegan: vegan == null ? this.vegan : vegan(),
+    date: date == null ? this.date : date(),
+    slot: slot ?? this.slot,
+    partySize: partySize ?? this.partySize,
   );
 }
+
+/// What a suggestion's day looks like, as the venue states it.
+enum ConciergeOpenState { open, unknown }
 
 class ConciergeSuggestion {
   const ConciergeSuggestion({
     required this.restaurant,
     required this.rank,
     required this.reason,
+    this.openState,
+    this.timesKind,
+    this.timesFrom,
+    this.timesUntil,
+    this.friendCount = 0,
+    this.friendAvg,
+    this.memberCount,
+    this.memberAvg,
+    this.priceHeadline,
   });
 
   final Restaurant restaurant;
@@ -170,6 +204,78 @@ class ConciergeSuggestion {
 
   /// One short line on why it fits, or null when there is none to give.
   final String? reason;
+
+  /// For the chosen day: open (its own hours or arrival times show a
+  /// service) or unknown (it publishes neither). Null without a day.
+  final ConciergeOpenState? openState;
+
+  /// 'hours', 'arrival' or 'start', with "HH:MM" times as stored.
+  final String? timesKind;
+  final String? timesFrom;
+  final String? timesUntil;
+
+  /// Friends who rated it and their average; members' only from three
+  /// non-friends (the database leaves them null otherwise).
+  final int friendCount;
+  final double? friendAvg;
+  final int? memberCount;
+  final double? memberAvg;
+
+  /// "Menus from €85", from the restaurant's confirmed prices.
+  final String? priceHeadline;
+}
+
+String _hm(String? t) =>
+    t == null || t.length < 5 ? (t ?? '') : t.substring(0, 5);
+
+const _weekdays = [
+  'Monday',
+  'Tuesday',
+  'Wednesday',
+  'Thursday',
+  'Friday',
+  'Saturday',
+  'Sunday',
+];
+
+/// The practical line under a suggestion: that day's service as the venue
+/// states it, then its menu price. "Hours not published" rather than a
+/// guess; nothing about the day when no day was chosen.
+String? conciergeFactsLine(ConciergeSuggestion s, DateTime? date) {
+  final parts = <String>[];
+  if (date != null && s.openState != null) {
+    final day = _weekdays[date.weekday - 1];
+    final from = _hm(s.timesFrom);
+    final until = _hm(s.timesUntil);
+    parts.add(switch (s.timesKind) {
+      'hours' when from.isNotEmpty && until.isNotEmpty =>
+        'Open $day $from–$until',
+      'arrival' when from.isNotEmpty && until.isNotEmpty && from != until =>
+        '$day, arrival $from–$until',
+      'arrival' when from.isNotEmpty && from == until =>
+        '$day, arrival at $from',
+      'arrival' || 'start' when from.isNotEmpty => '$day from $from',
+      _ when s.openState == ConciergeOpenState.open => 'Open $day',
+      _ => 'Hours for $day not published',
+    });
+  }
+  if (s.priceHeadline != null) parts.add(s.priceHeadline!);
+  return parts.isEmpty ? null : parts.join(' · ');
+}
+
+/// Friends and members, shown apart: "2 friends · 8.7  Members 9.0 (14)".
+String? conciergeSignalLine(ConciergeSuggestion s) {
+  final parts = <String>[];
+  if (s.friendCount > 0 && s.friendAvg != null) {
+    parts.add(
+      '${s.friendCount} ${s.friendCount == 1 ? 'friend' : 'friends'} · '
+      '${s.friendAvg!.toStringAsFixed(1)}',
+    );
+  }
+  if (s.memberCount != null && s.memberAvg != null) {
+    parts.add('Members ${s.memberAvg!.toStringAsFixed(1)} (${s.memberCount})');
+  }
+  return parts.isEmpty ? null : parts.join('    ');
 }
 
 enum ConciergeAction {
@@ -206,6 +312,7 @@ String? conciergeReasonLine({
   double? value,
   String? friendName,
   String? lovedName,
+  DateTime? when,
 }) {
   switch (kind) {
     case 'friend_recommended':
@@ -217,7 +324,11 @@ String? conciergeReasonLine({
       if (friendName == null) {
         return n > 1 ? '$n friends loved it' : 'A friend loved it';
       }
-      if (n <= 1) return '$friendName loved it';
+      if (n <= 1) {
+        return when == null
+            ? '$friendName loved it'
+            : '$friendName loved it in ${_months[when.month - 1]}';
+      }
       final others = n - 1;
       return '$friendName and $others ${others == 1 ? 'friend' : 'friends'} loved it';
     case 'members_rate':
