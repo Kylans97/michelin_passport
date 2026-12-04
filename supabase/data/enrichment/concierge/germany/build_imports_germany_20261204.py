@@ -36,7 +36,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 STAGING = os.path.join(HERE, 'staging')
 DATE = '2026-12-04'
 APPLY_DIR = 'supabase/data/enrichment/concierge/germany'
-BARE_AMOUNT_IS_EURO = os.environ.get('BARE_AMOUNT_IS_EURO') == '1'
+# Decided by the product owner on 2026-12-04: a bare amount on a German menu is euros,
+# the same rule as NL and BE (PRICE_CATEGORIES_PLAN.md decision 7).
+BARE_AMOUNT_IS_EURO = True
 
 inputs = {r['restaurant_code']: r for r in csv.DictReader(open(os.path.join(HERE, 'inputs', 'germany_all.csv')))}
 state = {r['restaurant_code']: r for r in csv.DictReader(open(os.path.join(HERE, 'state_20261204.csv')))}
@@ -357,8 +359,8 @@ venues = sorted({name_of[p[0]] for p in prices})
 out = header('Menu prices for German restaurants (2026-12-04)', [
     "From staging/prices_*.csv: set menus and pairings from each venue's own site",
     'and menus. Only confirmed rows, and only restaurants without prices in',
-    'production. A bare amount counts as euros only when BARE_AMOUNT_IS_EURO was',
-    'set at build time (the product owner\'s decision). per_person stays NULL',
+    'production. A bare amount counts as euros (product owner, 2026-12-04, the NL and',
+    'BE rule of PRICE_CATEGORIES_PLAN.md decision 7 extended to Germany). per_person stays NULL',
     'where the venue is silent (read as per person by the view, decision 4).',
     f'{len(venues)} restaurants: ' + ', '.join(venues) + '.',
 ], name)
