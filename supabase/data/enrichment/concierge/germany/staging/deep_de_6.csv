@@ -1,0 +1,46 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1888,Das Grace,dress_code,smart,text,"DRESSCODE Chic, elegant & cool",https://www.dasjames.com/genusswelt/das-grace,2026-12-04,"Stated dress code worded as chic, elegant and cool; mapped to smart."
+rest_1888,Das Grace,view,water,text,begleitet von einem herrlichen Blick auf den Yachthafen und auf die Flensburger Förde,https://www.dasjames.com/genusswelt/das-grace,2026-12-04,
+rest_1888,Das Grace,has_rooms,yes,text,das Gastgeber-Team im 5 Sterne Hotel Das James an der Flensburger Förde,https://www.dasjames.com/,2026-12-04,
+rest_1888,Das Grace,own_produce,yes,text,"welche durch unsere Farmerzeugnisse wie Eier, Butter, Sahne und Käse verfeinert werden",https://www.dasjames.com/genusswelt/das-grace,2026-12-04,Hotel runs its own James Farm.
+rest_2028,Philipp Soldan,has_rooms,yes,text,Als Stammgast unseres Hotels Die Sonne Frankenberg kommen Sie ab sofort in den Genuss unseres neuen Loyality-Programms.,https://sonne-frankenberg.de/philipp-soldan/,2026-12-04,Restaurant inside Hotel Die Sonne Frankenberg.
+rest_0196,Lafleur,children_welcome,no,text,Wir begrüßen Jugendliche sehr gerne ab einem Alter von 12 Jahren.,https://www.restaurant-lafleur.de/ihr-besuch/,2026-12-04,Minimum age 12; no children menus.
+rest_0196,Lafleur,dogs_welcome,yes,text,Ihre Hunde sind bei uns herzlich willkommen.,https://www.restaurant-lafleur.de/ihr-besuch/,2026-12-04,"Max two dogs at a time, seated at the community table in the Lafleur-Lounge."
+rest_0196,Lafleur,wheelchair_access,yes,text,Unser Restaurant ist barrierefrei zugänglich.,https://www.restaurant-lafleur.de/ihr-besuch/,2026-12-04,
+rest_0196,Lafleur,dress_code,smart,text,empfehlen wir elegante Freizeitkleidung (Smart Casual),https://www.restaurant-lafleur.de/ihr-besuch/,2026-12-04,
+rest_0196,Lafleur,wine_by_glass,yes,text,"2016 Riesling Ganz Horn Im Sonnenschein Großes Gewächs ... 0,1l 34,-",https://www.restaurant-lafleur.de/wp-content/uploads/2026/11/20261104_neu_Speisekarte_Lafleur_DE_mit-Weinbegleitung_.pdf,2026-12-04,"Each menu wine is priced per 0,1 l glass beside the pairing."
+rest_1868,bidlabu,,,,,,2026-12-04,Homepage states no deep-read fact (terrace is in features).
+rest_1909,Erno's Bistro,,,,,,2026-12-04,Site states none of the deep-read facts.
+rest_1991,Lohninger,wine_by_glass,yes,text,"OFFEN WEISS 2019 Riesling Erste Lage Gebrüder Kauer Nahe 0,2 l 14 EURO",https://lohninger.de/,2026-12-04,
+rest_1995,MAIN TOWER Restaurant & Lounge,view,city,text,"Im 53. Stock, in 187 Metern Höhe und direktem Blick auf die City",https://www.maintower-restaurant.de/,2026-12-04,
+rest_1995,MAIN TOWER Restaurant & Lounge,rooftop,yes,text,Hier vereinigen wir exklusive Kochkunst und modernes Design über den Dächern Frankfurts. Im 53. Stock,https://www.maintower-restaurant.de/,2026-12-04,Top floors of the Main Tower.
+rest_2000,Masa Japanese Cuisine,,,,,,2026-12-04,Site states none of the deep-read facts.
+rest_2035,RAUSCH,dinner_minutes,240,text,Für das komplette Menu planen wir eine Dauer von bis zu vier Stunden.,https://rauschrauschrausch.com/wp-content/uploads/2026/11/RAUSCH-Menu-online-4.pdf,2026-12-04,Up to four hours. Friday lunch menu up to two hours.
+rest_2045,Restaurant Villa Merton,dress_code,smart,text,Wir empfehlen den Dresscode „Smart casual“,https://restaurant-villa-merton.de/faq/,2026-12-04,
+rest_2045,Restaurant Villa Merton,dogs_welcome,no,text,Hunde und andere Haustiere sind im Restaurant nicht gestattet.,https://restaurant-villa-merton.de/faq/,2026-12-04,
+rest_2045,Restaurant Villa Merton,wheelchair_access,no,text,ist ein barrierefreier Zugang zum Haus nicht gegeben.,https://restaurant-villa-merton.de/faq/,2026-12-04,Staff help with entrance steps if told in advance.
+rest_2045,Restaurant Villa Merton,wine_by_glass,yes,text,"Weißwein 0,1l 8,00 €",https://restaurant-villa-merton.de/speisekarten/,2026-12-04,
+rest_2067,Seven Swans,,,,,,2026-12-04,Site is nearly text-free.
+rest_2071,Sommerfeld,children_welcome,yes,text,Natürlich freuen wir uns über junge Gäste.,https://www.sommerfeld-frankfurt.de/,2026-12-04,No children menu; dishes from the menu served.
+rest_2071,Sommerfeld,dogs_welcome,no,text,"bitten wir, auf das Mitbringen von Hunden zu verzichten.",https://www.sommerfeld-frankfurt.de/,2026-12-04,
+rest_2071,Sommerfeld,dress_code,casual,text,Es ist keine spezielle Garderobe erforderlich.,https://www.sommerfeld-frankfurt.de/,2026-12-04,Site adds most guests dress smart casual.
+rest_2071,Sommerfeld,open_kitchen,yes,text,Aufgrund unserer offen gestalteten Küche,https://www.sommerfeld-frankfurt.de/,2026-12-04,
+rest_2089,the dune,dogs_welcome,no,text,"Bitte beachten Sie, dass Hunde im Restaurant the dune nicht erlaubt sind.",https://www.theflorentin.com/de/kulinarik/the-dune,2026-12-04,
+rest_2089,the dune,has_rooms,yes,text,Dine & Stay verwandelt das Dinner im the dune in eine ganze Nacht im The Florentin.,https://www.theflorentin.com/de/kulinarik/the-dune,2026-12-04,Hotel The Florentin.
+rest_2006,Michaels Leitenberg,,,,,,2026-12-04,Site states none of the deep-read facts (menu wines priced per glass only as pairing).
+rest_2041,Restaurant Karner,dogs_welcome,no,text,Hunde sind im Restaurant leider nicht erlaubt.,https://www.restaurant-karner.com/,2026-12-04,
+rest_2041,Restaurant Karner,garden,yes,text,Während der Sommermonate wird das Gourmet-Erlebnis auch im Garten serviert.,https://www.restaurant-karner.com/,2026-12-04,Summer only.
+rest_2041,Restaurant Karner,has_rooms,yes,text,Übernachten: Bleiben Sie nach dem köstlichen Abendessen doch einfach da,https://www.restaurant-karner.com/,2026-12-04,Landgasthof Karner.
+rest_1885,Colombi Restaurant Zirbelstube,has_rooms,yes,text,Lassen Sie sich verwöhnen und genießen Sie Ihren Aufenthalt in unserem Hause.,https://www.colombi.de/de/gastronomie,2026-12-04,"Colombi Hotel, 5-Sterne-Superior (site title)."
+rest_1902,Eichhalde,dogs_welcome,no,text,[keine Hunde],https://www.eichhalde-freiburg.de/,2026-12-04,
+rest_1940,Hawara,own_produce,yes,text,Hawara ist ein kleines Restaurant mit eigenem Gemüsegarten.,https://www.hawara-restaurant.de/,2026-12-04,
+rest_1953,Jacobi,open_kitchen,yes,text,Durch das große Küchenfenster kannst du uns beim Arbeiten über die Schulter schauen,https://jacobi-freiburg.de/,2026-12-04,
+rest_1953,Jacobi,dinner_minutes,210,text,"Um unser komplettes Tasting-Menü zu genießen, plane ungefähr 3,5 Stunden an Zeit ein.",https://jacobi-freiburg.de/,2026-12-04,
+rest_1953,Jacobi,children_welcome,yes,text,Kinder sind bei uns herzlich Willkommen.,https://jacobi-freiburg.de/,2026-12-04,Kids menu of 3 to 4 courses on pre-order.
+rest_1953,Jacobi,dogs_welcome,yes,text,Wir mögen Hunde! ... dürfen Vierbeiner gerne mitgebracht werden.,https://jacobi-freiburg.de/,2026-12-04,Inform in advance.
+rest_2120,Zur Wolfshöhle,,,,,,2026-12-04,Site states none of the deep-read facts on the pages read.
+rest_1881,"Christian & Friends, Tastekitchen",wine_by_glass,yes,text,Ab sofort schenken wir The Bard von Realm Cellars glasweise aus.,https://christianandfriends.de/dinner/,2026-12-04,
+rest_2107,Werners Restaurant,view,countryside,text,lassen Sie dann Ihren Blick über das Murgtal und den hauseigenen Weinberg schweifen,https://www.hotel-schloss-eberstein.de/restaurants/werners-restaurant/,2026-12-04,From the summer Gourmet-Terrasse; dining room has floor-to-ceiling windows.
+rest_2107,Werners Restaurant,has_rooms,yes,text,Restaurants unseres Schlosshotels bei Karlsruhe,https://www.hotel-schloss-eberstein.de/restaurants/,2026-12-04,Hotel Schloss Eberstein.
+rest_0197,Meierei Dirk Luther,view,water,text,Bei allgegenwärtigem Meerblick speisen Sie unter Leuchtern aus stilisiertem Geäst,https://www.alter-meierhof.de/kulinarik,2026-12-04,
+rest_0197,Meierei Dirk Luther,has_rooms,yes,text,"Zimmer: Fördeblick Deluxe, Meierhof Deluxe",https://www.alter-meierhof.de/,2026-12-04,Hotel Alter Meierhof (rooms listed in site navigation).

@@ -1,0 +1,113 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_2118,Zur Tant,dinner_menu,4 – Gang Menü,149.50,€,4,yes,,,https://www.zurtant.de/speisekarten/A_la_carte_und_Degustationsmenue.pdf,2026-12-04,confirmed,Gourmetkarte; served at lunch and dinner
+rest_2118,Zur Tant,dinner_menu,5 – Gang Menü,159.50,€,5,yes,,,https://www.zurtant.de/speisekarten/A_la_carte_und_Degustationsmenue.pdf,2026-12-04,confirmed,Gourmetkarte; served at lunch and dinner
+rest_2118,Zur Tant,dinner_menu,6 – Gang Menü,169.50,€,6,yes,,,https://www.zurtant.de/speisekarten/A_la_carte_und_Degustationsmenue.pdf,2026-12-04,confirmed,Gourmetkarte; served at lunch and dinner
+rest_2081,Sterneck,dinner_menu,3-Gänge-Menü,135,€,3,,,,https://badhotel-sternhagen.de/kulinarik/restaurants/sternerestaurant-sterneck,2026-12-04,confirmed,
+rest_2081,Sterneck,dinner_menu,4-Gänge-Menü,160,€,4,,,,https://badhotel-sternhagen.de/kulinarik/restaurants/sternerestaurant-sterneck,2026-12-04,confirmed,
+rest_2081,Sterneck,dinner_menu,5-Gänge-Menü,185,€,5,,,,https://badhotel-sternhagen.de/kulinarik/restaurants/sternerestaurant-sterneck,2026-12-04,confirmed,
+rest_2081,Sterneck,dinner_menu,6-Gänge-Menü,210,€,6,,,,https://badhotel-sternhagen.de/kulinarik/restaurants/sternerestaurant-sterneck,2026-12-04,confirmed,
+rest_2081,Sterneck,dinner_menu,7-Gänge-Menü,235,€,7,,,,https://badhotel-sternhagen.de/kulinarik/restaurants/sternerestaurant-sterneck,2026-12-04,confirmed,
+rest_2081,Sterneck,dinner_menu,Vegetarisches Menü Neuwerk 3-Gänge,95,€,3,,,,https://badhotel-sternhagen.de/kulinarik/restaurants/sternerestaurant-sterneck,2026-12-04,confirmed,Vegetarian menu
+rest_2081,Sterneck,dinner_menu,Vegetarisches Menü Neuwerk 4-Gänge,110,€,4,,,,https://badhotel-sternhagen.de/kulinarik/restaurants/sternerestaurant-sterneck,2026-12-04,confirmed,Vegetarian menu
+rest_2081,Sterneck,dinner_menu,Vegetarisches Menü Neuwerk 5-Gänge,125,€,5,,,,https://badhotel-sternhagen.de/kulinarik/restaurants/sternerestaurant-sterneck,2026-12-04,confirmed,Vegetarian menu
+rest_2081,Sterneck,dinner_menu,Vegetarisches Menü Neuwerk 6-Gänge,140,€,6,,,,https://badhotel-sternhagen.de/kulinarik/restaurants/sternerestaurant-sterneck,2026-12-04,confirmed,Vegetarian menu
+rest_2081,Sterneck,dinner_menu,Vegetarisches Menü Neuwerk 7-Gänge,155,€,7,,,,https://badhotel-sternhagen.de/kulinarik/restaurants/sternerestaurant-sterneck,2026-12-04,confirmed,Vegetarian menu
+rest_2023,OX,dinner_menu,Pure Taste (Die Degustation),200.00,none,6,,,,https://ox-restaurant.de/wp-content/uploads/2026/11/OX_Menue_27.11.26pdf.pdf,2026-12-04,unclear,"PDF layout garbled: labels Menü, Weinbegleitung, Degustation followed by 200,00 and 125,00; reading 200 as the menu and 125 as the pairing is likely but not certain. Pop-up menu of 27.11.26; 6 Gang in 15 Impressionen per homepage."
+rest_2023,OX,pairing,Weinbegleitung Pure Taste,125.00,none,,,yes,,https://ox-restaurant.de/wp-content/uploads/2026/11/OX_Menue_27.11.26pdf.pdf,2026-12-04,unclear,"See menu row: assignment of 125,00 to the pairing read from a garbled PDF layout."
+rest_2023,OX,dinner_menu,Oxalis (vegetarisch),200.00,none,6,,,,https://ox-restaurant.de/wp-content/uploads/2026/11/OX_Menue_27.11.26pdf.pdf,2026-12-04,unclear,Same garbled layout as Pure Taste; vegetarian variant.
+rest_1968,Kucher's Gourmet,dinner_menu,4 Gang Menü,124,€,4,,,incl. 7% MwSt,https://www.kucherslandhotel.de/genuss-restaurant-eifel/michelin-sterne-restaurant/,2026-12-04,confirmed,
+rest_1968,Kucher's Gourmet,dinner_menu,5 Gang Menü,148,€,5,,,incl. 7% MwSt,https://www.kucherslandhotel.de/genuss-restaurant-eifel/michelin-sterne-restaurant/,2026-12-04,confirmed,
+rest_1968,Kucher's Gourmet,dinner_menu,6 Gang Menü,158,€,6,,,incl. 7% MwSt,https://www.kucherslandhotel.de/genuss-restaurant-eifel/michelin-sterne-restaurant/,2026-12-04,confirmed,
+rest_1968,Kucher's Gourmet,dinner_menu,7 Gang Menü,190,€,7,,,incl. 7% MwSt,https://www.kucherslandhotel.de/genuss-restaurant-eifel/michelin-sterne-restaurant/,2026-12-04,confirmed,
+rest_1968,Kucher's Gourmet,pairing,Weinbegleitung 4 Gang,60,€,4,,yes,,https://www.kucherslandhotel.de/genuss-restaurant-eifel/michelin-sterne-restaurant/,2026-12-04,confirmed,
+rest_1968,Kucher's Gourmet,pairing,Weinbegleitung 5 Gang,75,€,5,,yes,,https://www.kucherslandhotel.de/genuss-restaurant-eifel/michelin-sterne-restaurant/,2026-12-04,confirmed,
+rest_1968,Kucher's Gourmet,pairing,Weinbegleitung 6 Gang,90,€,6,,yes,,https://www.kucherslandhotel.de/genuss-restaurant-eifel/michelin-sterne-restaurant/,2026-12-04,confirmed,
+rest_1968,Kucher's Gourmet,pairing,Weinbegleitung 7 Gang,105,€,7,,yes,,https://www.kucherslandhotel.de/genuss-restaurant-eifel/michelin-sterne-restaurant/,2026-12-04,confirmed,
+rest_1901,edl.eins,dinner_menu,edl.eins Menü,199,€,,,,,https://www.edleins.de/gourmetrestaurant/,2026-12-04,confirmed,Full menu
+rest_1901,edl.eins,dinner_menu,edl.eins Menü ohne Käse oder Dessert,179,€,,,,,https://www.edleins.de/gourmetrestaurant/,2026-12-04,confirmed,
+rest_1901,edl.eins,dinner_menu,Taste the Gourmet,99,€,3,,,,https://www.edleins.de/gourmetrestaurant/,2026-12-04,confirmed,3-Gang-Menü
+rest_1901,edl.eins,pairing,Weinbegleitung,89.00,€,,,yes,,https://www.edleins.de/gourmetrestaurant/,2026-12-04,confirmed,"Printed as 89,00 € | 79,00 €; 79 likely for the shorter menu without cheese or dessert, not stated"
+rest_1901,edl.eins,pairing,Weinbegleitung Taste the Gourmet 3-Gang,55,€,3,,yes,,https://www.edleins.de/gourmetrestaurant/,2026-12-04,confirmed,
+rest_0194,L.A. Jordan,dinner_menu,L.A. Jordan Menü 5 Gänge,355,€,5,yes,,,https://www.ketschauer-hof.com/kulinarik/restaurant-l-a-jordan/,2026-12-04,confirmed,
+rest_0194,L.A. Jordan,dinner_menu,L.A. Jordan Menü 6 Gänge,375,€,6,yes,,,https://www.ketschauer-hof.com/kulinarik/restaurant-l-a-jordan/,2026-12-04,confirmed,
+rest_0194,L.A. Jordan,dinner_menu,L.A. Jordan Menü 7 Gänge,395,€,7,yes,,,https://www.ketschauer-hof.com/kulinarik/restaurant-l-a-jordan/,2026-12-04,confirmed,
+rest_0194,L.A. Jordan,dinner_menu,Überraschungsmenü 4 Gänge,175,€,4,yes,,,https://www.ketschauer-hof.com/kulinarik/restaurant-l-a-jordan/,2026-12-04,confirmed,"Wed and Thu only, by pre-order"
+rest_0194,L.A. Jordan,dinner_menu,Signature-Menü in 4 Gängen (Lounge),175,€,4,yes,,,https://www.ketschauer-hof.com/kulinarik/restaurant-l-a-jordan/,2026-12-04,confirmed,L.A. Jordan Lounge
+rest_0194,L.A. Jordan,pairing,Weinbegleitung zum 5-Gang Menü,145,€,5,yes,yes,,https://www.ketschauer-hof.com/kulinarik/restaurant-l-a-jordan/,2026-12-04,confirmed,
+rest_0194,L.A. Jordan,pairing,Weinbegleitung zum 6-Gang Menü,165,€,6,yes,yes,,https://www.ketschauer-hof.com/kulinarik/restaurant-l-a-jordan/,2026-12-04,confirmed,
+rest_0194,L.A. Jordan,pairing,Weinbegleitung zum 7-Gang Menü,185,€,7,yes,yes,,https://www.ketschauer-hof.com/kulinarik/restaurant-l-a-jordan/,2026-12-04,confirmed,
+rest_0194,L.A. Jordan,pairing,Weinbegleitung zum Überraschungsmenü,125,€,4,yes,yes,,https://www.ketschauer-hof.com/kulinarik/restaurant-l-a-jordan/,2026-12-04,confirmed,
+rest_2060,Schwarzer Hahn,dinner_menu,Als 7 Gänge Menü,198,none,7,,,,https://www.deidesheimerhof.de/storage/app/media/0_2025_Internetseiten_neu/_Downloads/Speisekarten/Speisekarte%20Restaurant%20Schwarzer%20Hahn.pdf,2026-12-04,confirmed,No currency sign on the menu PDF
+rest_2060,Schwarzer Hahn,dinner_menu,Als 6 Gänge Menü,185,none,6,,,,https://www.deidesheimerhof.de/storage/app/media/0_2025_Internetseiten_neu/_Downloads/Speisekarten/Speisekarte%20Restaurant%20Schwarzer%20Hahn.pdf,2026-12-04,confirmed,No currency sign on the menu PDF
+rest_2060,Schwarzer Hahn,dinner_menu,Als 5 Gänge Menü,169,none,5,,,,https://www.deidesheimerhof.de/storage/app/media/0_2025_Internetseiten_neu/_Downloads/Speisekarten/Speisekarte%20Restaurant%20Schwarzer%20Hahn.pdf,2026-12-04,confirmed,No currency sign on the menu PDF
+rest_2060,Schwarzer Hahn,dinner_menu,Als 4 Gänge Menü,155,none,4,,,,https://www.deidesheimerhof.de/storage/app/media/0_2025_Internetseiten_neu/_Downloads/Speisekarten/Speisekarte%20Restaurant%20Schwarzer%20Hahn.pdf,2026-12-04,confirmed,No currency sign on the menu PDF
+rest_2030,Porte Neuf,dinner_menu,MATIÈRE MENU a thought of savoir,160,none,,,,,https://www.porteneuf.de/,2026-12-04,confirmed,6 dishes listed between before the beginning and after the ending; course count not stated
+rest_2030,Porte Neuf,dinner_menu,MATIÈRE MENU – ESSENCE,120,none,,,,,https://www.porteneuf.de/,2026-12-04,confirmed,4 dishes listed; course count not stated
+rest_2030,Porte Neuf,dinner_menu,P9 SIGNATURE MENU,230,none,,,,,https://www.porteneuf.de/,2026-12-04,confirmed,Ausschließlich auf Vorbestellung
+rest_2030,Porte Neuf,pairing,Weinreise / Alkoholfreie Begleitung,85,none,,,yes,,https://www.porteneuf.de/,2026-12-04,confirmed,For the Matière menu
+rest_2030,Porte Neuf,pairing,Kleine Weinreise / Alkoholfreie Begleitung,65,none,,,yes,,https://www.porteneuf.de/,2026-12-04,confirmed,For the Essence menu
+rest_2022,Ostseelounge,dinner_menu,7 Gang Menü,185,€,7,yes,no,,https://www.strandhotel-duenenmeer.de/kulinarik/gourmetrestaurantostseelounge/,2026-12-04,confirmed,
+rest_2022,Ostseelounge,dinner_menu,7 Gang Menü inklusive Weinreise,283,€,7,yes,yes,,https://www.strandhotel-duenenmeer.de/kulinarik/gourmetrestaurantostseelounge/,2026-12-04,confirmed,Menu price including wine journey
+rest_2022,Ostseelounge,dinner_menu,5 Gang Menü,145,€,5,yes,no,,https://www.strandhotel-duenenmeer.de/kulinarik/gourmetrestaurantostseelounge/,2026-12-04,confirmed,
+rest_2022,Ostseelounge,dinner_menu,5 Gang Menü inklusive Weinreise,215,€,5,yes,yes,,https://www.strandhotel-duenenmeer.de/kulinarik/gourmetrestaurantostseelounge/,2026-12-04,confirmed,Menu price including wine journey
+rest_2022,Ostseelounge,dinner_menu,3 Gang Menü,95,€,3,yes,no,,https://www.strandhotel-duenenmeer.de/kulinarik/gourmetrestaurantostseelounge/,2026-12-04,confirmed,
+rest_2022,Ostseelounge,dinner_menu,3 Gang Menü inklusive Weinreise,137,€,3,yes,yes,,https://www.strandhotel-duenenmeer.de/kulinarik/gourmetrestaurantostseelounge/,2026-12-04,confirmed,Menu price including wine journey
+rest_2022,Ostseelounge,dinner_menu,Vegetarisches 7 Gang Menü,135,€,7,yes,no,,https://www.strandhotel-duenenmeer.de/kulinarik/gourmetrestaurantostseelounge/,2026-12-04,confirmed,
+rest_2022,Ostseelounge,dinner_menu,Vegetarisches 7 Gang Menü inklusive Weinreise,233,€,7,yes,yes,,https://www.strandhotel-duenenmeer.de/kulinarik/gourmetrestaurantostseelounge/,2026-12-04,confirmed,Menu price including wine journey
+rest_2022,Ostseelounge,dinner_menu,Vegetarisches 5 Gang Menü,115,€,5,yes,no,,https://www.strandhotel-duenenmeer.de/kulinarik/gourmetrestaurantostseelounge/,2026-12-04,confirmed,
+rest_2022,Ostseelounge,dinner_menu,Vegetarisches 5 Gang Menü inklusive Weinreise,185,€,5,yes,yes,,https://www.strandhotel-duenenmeer.de/kulinarik/gourmetrestaurantostseelounge/,2026-12-04,confirmed,Menu price including wine journey
+rest_2022,Ostseelounge,dinner_menu,Vegetarisches 3 Gang Menü,62,€,3,yes,no,,https://www.strandhotel-duenenmeer.de/kulinarik/gourmetrestaurantostseelounge/,2026-12-04,confirmed,
+rest_2022,Ostseelounge,dinner_menu,Vegetarisches 3 Gang Menü inklusive Weinreise,104,€,3,yes,yes,,https://www.strandhotel-duenenmeer.de/kulinarik/gourmetrestaurantostseelounge/,2026-12-04,confirmed,Menu price including wine journey
+rest_1894,die burg - fine dining,dinner_menu,Burgmenü 7 Gang,190,none,7,,,,https://www.burg-aasen.de/essen/fine-dining/,2026-12-04,confirmed,No currency sign shown
+rest_1894,die burg - fine dining,dinner_menu,Burgmenü 6 Gang,175,none,6,,,,https://www.burg-aasen.de/essen/fine-dining/,2026-12-04,confirmed,No currency sign shown
+rest_1894,die burg - fine dining,dinner_menu,Burgmenü 5 Gang,160,none,5,,,,https://www.burg-aasen.de/essen/fine-dining/,2026-12-04,confirmed,No currency sign shown
+rest_1894,die burg - fine dining,dinner_menu,Burgmenü 4 Gang,145,none,4,,,,https://www.burg-aasen.de/essen/fine-dining/,2026-12-04,confirmed,No currency sign shown
+rest_0195,Ösch Noir,dinner_menu,Menü in 7 Gängen,285,€,7,,,,https://www.oeschberghof.com/files/kulinarik/oesch-noir/01_Karte%20%C3%96sch%20Noir_26_KW49.pdf,2026-12-04,confirmed,MENU NOIR
+rest_0195,Ösch Noir,dinner_menu,Menü in 6 Gängen ohne Hummer,270,€,6,,,,https://www.oeschberghof.com/files/kulinarik/oesch-noir/01_Karte%20%C3%96sch%20Noir_26_KW49.pdf,2026-12-04,confirmed,MENU NOIR
+rest_0195,Ösch Noir,dinner_menu,Menü in 5 Gängen ohne Hummer und Spitzkohl,255,€,5,,,,https://www.oeschberghof.com/files/kulinarik/oesch-noir/01_Karte%20%C3%96sch%20Noir_26_KW49.pdf,2026-12-04,confirmed,MENU NOIR
+rest_0195,Ösch Noir,dinner_menu,Petit Noir 4-Gänge inkl. Getränkebegleitung,240.00,€,4,yes,yes,,https://www.oeschberghof.com/restaurants-bars/oesch-noir,2026-12-04,confirmed,"Wed and Thu only, by phone"
+rest_1923,Goldener Anker,dinner_menu,Gourmetmenü 4-Gänge,140,€,4,,,,https://www.goldeneranker.info/menu,2026-12-04,confirmed,
+rest_1923,Goldener Anker,dinner_menu,Gourmetmenü 5-Gänge,165,€,5,,,,https://www.goldeneranker.info/menu,2026-12-04,confirmed,
+rest_1923,Goldener Anker,dinner_menu,Gourmetmenü 6-Gänge,190,€,6,,,,https://www.goldeneranker.info/menu,2026-12-04,confirmed,
+rest_1923,Goldener Anker,dinner_menu,Gourmetmenü vegetarisch 4-Gänge,125,€,4,,,,https://www.goldeneranker.info/menu,2026-12-04,confirmed,
+rest_1923,Goldener Anker,dinner_menu,Gourmetmenü vegetarisch 5-Gänge,145,€,5,,,,https://www.goldeneranker.info/menu,2026-12-04,confirmed,
+rest_1923,Goldener Anker,dinner_menu,Gourmetmenü vegetarisch 6-Gänge,165,€,6,,,,https://www.goldeneranker.info/menu,2026-12-04,confirmed,
+rest_1923,Goldener Anker,dinner_menu,Restaurant Karussell 2027 4-Gänge-Überraschungsmenü inklusive Weinbegleitung oder Bier,139,€,4,yes,yes,,https://www.goldeneranker.info/menu,2026-12-04,confirmed,"Wed to Fri, 15.01.2027 to 14.03.2027, table-wide only"
+rest_2047,Rosin,dinner_menu,Schmackofatzmenü mit Weinbegleitung,175,€,,,yes,,https://www.frankrosin.de/restaurant-rosin/speisekarte,2026-12-04,confirmed,"Menüpreis 175 € mit glasweiser Wein- oder alkoholfreier Begleitung; snack plus 4 listed dishes, course count not stated"
+rest_2061,SchwarzGold,dinner_menu,SchwarzGold Menü,189.00,€,,,,,https://schwarzgold-dortmund.de/fileadmin/dateien/akutelles_menue/10-26_schwarzgold_menue_de_eur.pdf,2026-12-04,confirmed,Menu PDF 10-26
+rest_2061,SchwarzGold,dinner_menu,SchwarzGold Menü vegetarisch,189.00,€,,,,,https://schwarzgold-dortmund.de/fileadmin/dateien/akutelles_menue/10-26_schwarzgold_menue_veggie_de_eur.pdf,2026-12-04,confirmed,Vegetarian menu PDF 10-26
+rest_0178,Waldhotel Sonnora,dinner_menu,Menü Sonnora komplett,370,€,7,yes,,,https://hotel-sonnora.de/wp-content/uploads/2026/11/Sonnora_speisekarte_NOV_001_WEB.pdf,2026-12-04,confirmed,"Degustation, served table-wide; also offered at lunch Fri to Sun"
+rest_0178,Waldhotel Sonnora,pairing,"Korrespondierende Weinbegleitung (0,1l/Glas, 7-Gang)",195,€,7,yes,yes,,https://hotel-sonnora.de/wp-content/uploads/2026/11/Sonnora_speisekarte_NOV_001_WEB.pdf,2026-12-04,confirmed,
+rest_0178,Waldhotel Sonnora,pairing,Weinbegleitung mit Thunfisch und Tatar (8-Gang),215,€,8,yes,yes,,https://hotel-sonnora.de/wp-content/uploads/2026/11/Sonnora_speisekarte_NOV_001_WEB.pdf,2026-12-04,confirmed,For the 8 course version (menu supplement 85 EUR)
+rest_1904,elements,dinner_menu,Chefmenü Festpreis,130,€,,,,,https://www.restaurant-elements.de/,2026-12-04,confirmed,"Menüempfehlung of 5 listed courses, ohne Änderungen; course count not stated as a number"
+rest_1921,Genuss-Atelier,dinner_menu,Surprise menu 4 courses,69.00,€,4,,,,https://genuss-atelier.net/en/pages/speisekarte,2026-12-04,confirmed,Served per table; also at Saturday lunch
+rest_1921,Genuss-Atelier,pairing,Wine pairing 4 courses,38.00,€,4,,yes,,https://genuss-atelier.net/en/pages/speisekarte,2026-12-04,confirmed,
+rest_1921,Genuss-Atelier,dinner_menu,Surprise menu 5 courses,83.00,€,5,,,,https://genuss-atelier.net/en/pages/speisekarte,2026-12-04,confirmed,Served per table; also at Saturday lunch
+rest_1921,Genuss-Atelier,pairing,Wine pairing 5 courses,47.00,€,5,,yes,,https://genuss-atelier.net/en/pages/speisekarte,2026-12-04,confirmed,
+rest_1921,Genuss-Atelier,dinner_menu,Surprise menu 6 courses,93.00,€,6,,,,https://genuss-atelier.net/en/pages/speisekarte,2026-12-04,confirmed,Served per table; also at Saturday lunch
+rest_1921,Genuss-Atelier,pairing,Wine pairing 6 courses,56.00,€,6,,yes,,https://genuss-atelier.net/en/pages/speisekarte,2026-12-04,confirmed,
+rest_1921,Genuss-Atelier,dinner_menu,Surprise menu 7 courses,106.00,€,7,,,,https://genuss-atelier.net/en/pages/speisekarte,2026-12-04,confirmed,Served per table; also at Saturday lunch
+rest_1921,Genuss-Atelier,pairing,Wine pairing 7 courses,65.00,€,7,,yes,,https://genuss-atelier.net/en/pages/speisekarte,2026-12-04,confirmed,
+rest_1921,Genuss-Atelier,dinner_menu,Surprise menu 8 courses,116.00,€,8,,,,https://genuss-atelier.net/en/pages/speisekarte,2026-12-04,confirmed,Served per table; also at Saturday lunch
+rest_1921,Genuss-Atelier,pairing,Wine pairing 8 courses,74.00,€,8,,yes,,https://genuss-atelier.net/en/pages/speisekarte,2026-12-04,confirmed,
+rest_1941,Heiderand,dinner_menu,wasser & weide 4-Gang (ohne Heilbutt),100,none,4,,,,https://drive.google.com/file/d/1D8AVM9aBY8QrLPSeHMP3ySXpKxV8I1YU/view?usp=sharing,2026-12-04,confirmed,
+rest_1941,Heiderand,dinner_menu,wasser & weide 5-Gang,115,none,5,,,,https://drive.google.com/file/d/1D8AVM9aBY8QrLPSeHMP3ySXpKxV8I1YU/view?usp=sharing,2026-12-04,confirmed,Printed with a stray space as 11 5
+rest_1941,Heiderand,dinner_menu,acker & beet 4-Gang (ohne Bete),85,none,4,,,,https://drive.google.com/file/d/1D8AVM9aBY8QrLPSeHMP3ySXpKxV8I1YU/view?usp=sharing,2026-12-04,confirmed,
+rest_1941,Heiderand,dinner_menu,acker & beet 5-Gang,100,none,5,,,,https://drive.google.com/file/d/1D8AVM9aBY8QrLPSeHMP3ySXpKxV8I1YU/view?usp=sharing,2026-12-04,confirmed,Printed with a stray space as 10 0
+rest_1941,Heiderand,pairing,Weinbegleitung oder alkoholfrei 4-Gang,38,none,4,,yes,,https://drive.google.com/file/d/1D8AVM9aBY8QrLPSeHMP3ySXpKxV8I1YU/view?usp=sharing,2026-12-04,confirmed,
+rest_1941,Heiderand,pairing,Weinbegleitung oder alkoholfrei 5-Gang,49,none,5,,yes,,https://drive.google.com/file/d/1D8AVM9aBY8QrLPSeHMP3ySXpKxV8I1YU/view?usp=sharing,2026-12-04,confirmed,
+rest_1895,DIE GOURMET STUBE im Gasthaus Hummel,dinner_menu,Die Gourmet Stube Menü,145,€,5,,,,https://gasthaushummel.de/die-gourmet-stube,2026-12-04,confirmed,Only fixed menu
+rest_2011,Mod by Sven Nöthel,dinner_menu,Beete & Bauer,170,EUR,8,,,,https://www.mod-dining.com/wp-content/uploads/2026/11/Speisekarte_Oktober26-2_261104_162834.pdf,2026-12-04,confirmed,Printed as 170 Euro; 8 dishes listed and homepage names an 8-Gang menu
+rest_2011,Mod by Sven Nöthel,dinner_menu,Beete & Bauer (shorter version),120,EUR,,,,,https://www.mod-dining.com/wp-content/uploads/2026/11/Speisekarte_Oktober26-2_261104_162834.pdf,2026-12-04,unclear,PDF layout garbled: Ohne Gang 4 | 5 then 120 Euro then Ohne Gang 2 | 4 | 5 | 7; unclear whether 120 belongs to the 6 or the 4 course version
+rest_2011,Mod by Sven Nöthel,dinner_menu,Acker & Saat 8 Gang,165,EUR,8,,,,https://www.mod-dining.com/wp-content/uploads/2026/11/Speisekarte_Oktober26-2_261104_162834.pdf,2026-12-04,confirmed,Auch als 8 Gang möglich - 165 Euro; shorter Acker & Saat prices not shown
+rest_2011,Mod by Sven Nöthel,pairing,Weinbegleitung 4 Glas,55,EUR,,,yes,,https://www.mod-dining.com/wp-content/uploads/2026/11/Speisekarte_Oktober26-2_261104_162834.pdf,2026-12-04,confirmed,
+rest_2011,Mod by Sven Nöthel,pairing,Weinbegleitung 6 Glas,75,EUR,,,yes,,https://www.mod-dining.com/wp-content/uploads/2026/11/Speisekarte_Oktober26-2_261104_162834.pdf,2026-12-04,confirmed,
+rest_2011,Mod by Sven Nöthel,pairing,Weinbegleitung 8 Glas,95,EUR,,,yes,,https://www.mod-dining.com/wp-content/uploads/2026/11/Speisekarte_Oktober26-2_261104_162834.pdf,2026-12-04,confirmed,
+rest_2011,Mod by Sven Nöthel,pairing,Alkoholfreie Begleitung 4 Glas,44,EUR,,,yes,,https://www.mod-dining.com/wp-content/uploads/2026/11/Speisekarte_Oktober26-2_261104_162834.pdf,2026-12-04,confirmed,
+rest_2011,Mod by Sven Nöthel,pairing,Alkoholfreie Begleitung 6 Glas,64,EUR,,,yes,,https://www.mod-dining.com/wp-content/uploads/2026/11/Speisekarte_Oktober26-2_261104_162834.pdf,2026-12-04,confirmed,
+rest_1844,1876 Daniel Dal-Ben,dinner_menu,Herbstmenü Fai Tu 5 Gänge,165,€,5,,,,https://1876.restaurant/wp-content/uploads/2026/10/Fai-Tu-Herbst-2026.pdf,2026-12-04,confirmed,
+rest_1844,1876 Daniel Dal-Ben,dinner_menu,Herbstmenü Fai Tu 7 Gänge,200,€,7,,,,https://1876.restaurant/wp-content/uploads/2026/10/Fai-Tu-Herbst-2026.pdf,2026-12-04,confirmed,
+rest_1849,Agata's,dinner_menu,Signature 8 Gang,199,€,8,,,incl. MwSt,https://www.agatas.de/cms/wp-content/uploads/2026/10/Menuekarte-4.0-2026-A4-DE.pdf,2026-12-04,confirmed,
+rest_1849,Agata's,dinner_menu,Signature 6 Gang (ohne Rote Beete & Hummer),179,€,6,,,incl. MwSt,https://www.agatas.de/cms/wp-content/uploads/2026/10/Menuekarte-4.0-2026-A4-DE.pdf,2026-12-04,confirmed,
+rest_1849,Agata's,dinner_menu,Vegetarian 8 Gang,189,€,8,,,incl. MwSt,https://www.agatas.de/cms/wp-content/uploads/2026/10/Menuekarte-4.0-2026-A4-DE.pdf,2026-12-04,confirmed,
+rest_1849,Agata's,dinner_menu,Vegetarian 6 Gang (ohne Rote Beete & Fingermöhre),169,€,6,,,incl. MwSt,https://www.agatas.de/cms/wp-content/uploads/2026/10/Menuekarte-4.0-2026-A4-DE.pdf,2026-12-04,confirmed,

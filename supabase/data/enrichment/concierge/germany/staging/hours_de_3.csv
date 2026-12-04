@@ -1,0 +1,97 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_2024,pars Restaurant,3,2,19:00,23:00,https://parspralinen.com/pages/das-restaurant,2026-12-04,confirmed,Mi–Sa 19–23 Uhr. Last evening announced for 20 December 2026.
+rest_2024,pars Restaurant,4,2,19:00,23:00,https://parspralinen.com/pages/das-restaurant,2026-12-04,confirmed,Mi–Sa 19–23 Uhr. Last evening announced for 20 December 2026.
+rest_2024,pars Restaurant,5,2,19:00,23:00,https://parspralinen.com/pages/das-restaurant,2026-12-04,confirmed,Mi–Sa 19–23 Uhr. Last evening announced for 20 December 2026.
+rest_2024,pars Restaurant,6,2,19:00,23:00,https://parspralinen.com/pages/das-restaurant,2026-12-04,confirmed,Mi–Sa 19–23 Uhr. Last evening announced for 20 December 2026.
+rest_0193,Tim Raue,2,2,18:00,00:00,https://tim-raue.com/kontakt/,2026-12-04,confirmed,Site prints 24.00 as closing time. Closed 24.12.2026 to 04.01.2027.
+rest_0193,Tim Raue,3,2,18:00,00:00,https://tim-raue.com/kontakt/,2026-12-04,confirmed,Site prints 24.00 as closing time. Closed 24.12.2026 to 04.01.2027.
+rest_0193,Tim Raue,4,2,18:00,00:00,https://tim-raue.com/kontakt/,2026-12-04,confirmed,Site prints 24.00 as closing time. Closed 24.12.2026 to 04.01.2027.
+rest_0193,Tim Raue,5,2,17:00,00:00,https://tim-raue.com/kontakt/,2026-12-04,confirmed,"Site prints 24.00 as closing time. From 17:00 the Early Kolibri menu, table until 19:00."
+rest_0193,Tim Raue,6,2,17:00,00:00,https://tim-raue.com/kontakt/,2026-12-04,confirmed,"Site prints 24.00 as closing time. From 17:00 the Early Kolibri menu, table until 19:00."
+rest_2097,tulus lotrek,1,2,18:30,23:30,https://www.tuluslotrek.de/,2026-12-04,confirmed,Di und Mi Ruhetage.
+rest_2097,tulus lotrek,4,2,18:30,23:30,https://www.tuluslotrek.de/,2026-12-04,confirmed,Di und Mi Ruhetage.
+rest_2097,tulus lotrek,5,2,18:30,23:30,https://www.tuluslotrek.de/,2026-12-04,confirmed,Di und Mi Ruhetage.
+rest_2097,tulus lotrek,6,2,18:30,23:30,https://www.tuluslotrek.de/,2026-12-04,confirmed,Di und Mi Ruhetage.
+rest_2097,tulus lotrek,7,2,18:30,23:30,https://www.tuluslotrek.de/,2026-12-04,confirmed,Di und Mi Ruhetage.
+rest_1994,Maerz - Das Restaurant,3,2,18:00,22:00,https://www.maerzundmaerz.de/de/restaurant/speisekarten-oeffnungszeiten.html,2026-12-04,confirmed,Späteste Reservierung 19.30 Uhr. Closed 21.12 to 31.12.2026.
+rest_1994,Maerz - Das Restaurant,4,2,18:00,22:00,https://www.maerzundmaerz.de/de/restaurant/speisekarten-oeffnungszeiten.html,2026-12-04,confirmed,Späteste Reservierung 19.30 Uhr. Closed 21.12 to 31.12.2026.
+rest_1994,Maerz - Das Restaurant,5,2,18:00,22:00,https://www.maerzundmaerz.de/de/restaurant/speisekarten-oeffnungszeiten.html,2026-12-04,confirmed,Späteste Reservierung 19.30 Uhr. Closed 21.12 to 31.12.2026.
+rest_1994,Maerz - Das Restaurant,6,2,18:00,22:00,https://www.maerzundmaerz.de/de/restaurant/speisekarten-oeffnungszeiten.html,2026-12-04,confirmed,Späteste Reservierung 19.30 Uhr. Closed 21.12 to 31.12.2026.
+rest_2070,Solo Du,2,2,18:00,23:00,https://www.kulturhof.bayern/solo-du/speisekarte/,2026-12-04,confirmed,
+rest_2070,Solo Du,3,2,18:00,23:00,https://www.kulturhof.bayern/solo-du/speisekarte/,2026-12-04,confirmed,
+rest_2070,Solo Du,4,2,18:00,23:00,https://www.kulturhof.bayern/solo-du/speisekarte/,2026-12-04,confirmed,
+rest_2070,Solo Du,5,2,18:00,23:00,https://www.kulturhof.bayern/solo-du/speisekarte/,2026-12-04,confirmed,
+rest_2070,Solo Du,6,2,18:00,23:00,https://www.kulturhof.bayern/solo-du/speisekarte/,2026-12-04,confirmed,
+rest_2001,Masters,4,2,18:00,21:30,https://www.restaurant-masters.de/,2026-12-04,confirmed,Dienstag & Mittwoch Ruhetag.
+rest_2001,Masters,5,2,18:00,21:30,https://www.restaurant-masters.de/,2026-12-04,confirmed,Dienstag & Mittwoch Ruhetag.
+rest_2001,Masters,6,2,18:00,21:30,https://www.restaurant-masters.de/,2026-12-04,confirmed,Dienstag & Mittwoch Ruhetag.
+rest_2001,Masters,7,2,18:00,21:30,https://www.restaurant-masters.de/,2026-12-04,confirmed,Dienstag & Mittwoch Ruhetag.
+rest_2001,Masters,1,2,18:00,21:30,https://www.restaurant-masters.de/,2026-12-04,confirmed,Dienstag & Mittwoch Ruhetag.
+rest_2090,The First,2,2,,,https://restaurant-thefirst.de/,2026-12-04,confirmed,Site says only 'ab 18:30 Uhr geöffnet'; no closing time given.
+rest_2090,The First,3,2,,,https://restaurant-thefirst.de/,2026-12-04,confirmed,Site says only 'ab 18:30 Uhr geöffnet'; no closing time given.
+rest_2090,The First,4,2,,,https://restaurant-thefirst.de/,2026-12-04,confirmed,Site says only 'ab 18:30 Uhr geöffnet'; no closing time given.
+rest_2090,The First,5,2,,,https://restaurant-thefirst.de/,2026-12-04,confirmed,Site says only 'ab 18:30 Uhr geöffnet'; no closing time given.
+rest_2090,The First,6,2,,,https://restaurant-thefirst.de/,2026-12-04,confirmed,Site says only 'ab 18:30 Uhr geöffnet'; no closing time given.
+rest_1934,Hämmerle's Restaurant,2,1,12:00,16:00,https://haemmerles.de/kontakt/,2026-12-04,confirmed,"Chef's Table lunch, 'mittags von 12-16 Uhr'."
+rest_1934,Hämmerle's Restaurant,3,1,12:00,16:00,https://haemmerles.de/kontakt/,2026-12-04,confirmed,"Chef's Table lunch, 'mittags von 12-16 Uhr'."
+rest_1934,Hämmerle's Restaurant,4,1,12:00,16:00,https://haemmerles.de/kontakt/,2026-12-04,confirmed,"Chef's Table lunch, 'mittags von 12-16 Uhr'."
+rest_1934,Hämmerle's Restaurant,5,1,12:00,16:00,https://haemmerles.de/kontakt/,2026-12-04,confirmed,"Chef's Table lunch, 'mittags von 12-16 Uhr'."
+rest_1934,Hämmerle's Restaurant,5,2,,,https://haemmerles.de/kontakt/,2026-12-04,confirmed,Site says only 'Freitag: abends ab 19 Uhr'; no closing time given.
+rest_2092,Theodor's,4,2,18:00,23:00,https://theodors-restaurant.de/kontakt/,2026-12-04,confirmed,Küchenannahmezeiten bis 19:30 Uhr. Mon to Wed open on request for groups.
+rest_2092,Theodor's,5,2,18:00,23:00,https://theodors-restaurant.de/kontakt/,2026-12-04,confirmed,Küchenannahmezeiten bis 19:30 Uhr. Mon to Wed open on request for groups.
+rest_2092,Theodor's,6,2,18:00,23:00,https://theodors-restaurant.de/kontakt/,2026-12-04,confirmed,Küchenannahmezeiten bis 19:30 Uhr. Mon to Wed open on request for groups.
+rest_2092,Theodor's,7,2,18:00,23:00,https://theodors-restaurant.de/kontakt/,2026-12-04,confirmed,Küchenannahmezeiten bis 19:30 Uhr. Mon to Wed open on request for groups.
+rest_2114,Yunico,3,2,19:00,22:00,https://www.kamehabonn.de/yunico/,2026-12-04,confirmed,
+rest_2114,Yunico,4,2,19:00,22:00,https://www.kamehabonn.de/yunico/,2026-12-04,confirmed,
+rest_2114,Yunico,5,2,19:00,22:00,https://www.kamehabonn.de/yunico/,2026-12-04,confirmed,
+rest_2114,Yunico,6,2,19:00,22:00,https://www.kamehabonn.de/yunico/,2026-12-04,confirmed,
+rest_1974,La Cuisine Rademacher,3,1,12:00,15:30,https://la-cuisine-koeln.de/,2026-12-04,confirmed,
+rest_1974,La Cuisine Rademacher,4,1,12:00,15:30,https://la-cuisine-koeln.de/,2026-12-04,confirmed,
+rest_1974,La Cuisine Rademacher,5,1,12:00,15:30,https://la-cuisine-koeln.de/,2026-12-04,confirmed,
+rest_1974,La Cuisine Rademacher,5,2,18:15,23:00,https://la-cuisine-koeln.de/,2026-12-04,confirmed,
+rest_1974,La Cuisine Rademacher,6,2,18:15,23:00,https://la-cuisine-koeln.de/,2026-12-04,confirmed,
+rest_1974,La Cuisine Rademacher,7,2,18:15,23:00,https://la-cuisine-koeln.de/,2026-12-04,confirmed,
+rest_1975,La Société,4,2,18:30,00:00,https://www.restaurant-lasociete.de/,2026-12-04,confirmed,Site prints 24.00 Uhr; letzte Bestellannahme um 20 Uhr.
+rest_1975,La Société,5,2,18:30,00:00,https://www.restaurant-lasociete.de/,2026-12-04,confirmed,Site prints 24.00 Uhr; letzte Bestellannahme um 20 Uhr.
+rest_1975,La Société,6,2,18:30,00:00,https://www.restaurant-lasociete.de/,2026-12-04,confirmed,Site prints 24.00 Uhr; letzte Bestellannahme um 20 Uhr.
+rest_1975,La Société,7,2,18:30,00:00,https://www.restaurant-lasociete.de/,2026-12-04,confirmed,Site prints 24.00 Uhr; letzte Bestellannahme um 20 Uhr.
+rest_1975,La Société,1,2,18:30,00:00,https://www.restaurant-lasociete.de/,2026-12-04,confirmed,Site prints 24.00 Uhr; letzte Bestellannahme um 20 Uhr.
+rest_1975,La Société,6,1,12:00,15:00,https://www.restaurant-lasociete.de/,2026-12-04,confirmed,Letzte Bestellannahme um 13 Uhr.
+rest_1975,La Société,7,1,12:00,15:00,https://www.restaurant-lasociete.de/,2026-12-04,confirmed,Letzte Bestellannahme um 13 Uhr.
+rest_1975,La Société,1,1,12:00,15:00,https://www.restaurant-lasociete.de/,2026-12-04,confirmed,Letzte Bestellannahme um 13 Uhr.
+rest_1984,Le Moissonnier Bistro,2,1,12:00,16:30,https://www.lemoissonnier.de/Le-Moissonnier-Bistro/OEFFNUNGSZEITEN-INFORMATIONEN/,2026-12-04,confirmed,Letzte Annahme 14.30 Uhr.
+rest_1984,Le Moissonnier Bistro,3,1,12:00,16:30,https://www.lemoissonnier.de/Le-Moissonnier-Bistro/OEFFNUNGSZEITEN-INFORMATIONEN/,2026-12-04,confirmed,Letzte Annahme 14.30 Uhr.
+rest_1984,Le Moissonnier Bistro,4,1,12:00,16:30,https://www.lemoissonnier.de/Le-Moissonnier-Bistro/OEFFNUNGSZEITEN-INFORMATIONEN/,2026-12-04,confirmed,Letzte Annahme 14.30 Uhr.
+rest_1984,Le Moissonnier Bistro,5,1,12:00,16:30,https://www.lemoissonnier.de/Le-Moissonnier-Bistro/OEFFNUNGSZEITEN-INFORMATIONEN/,2026-12-04,confirmed,Letzte Annahme 14.30 Uhr.
+rest_1984,Le Moissonnier Bistro,6,1,12:00,17:30,https://www.lemoissonnier.de/Le-Moissonnier-Bistro/OEFFNUNGSZEITEN-INFORMATIONEN/,2026-12-04,confirmed,Letzte Annahme 15.30 Uhr.
+rest_1984,Le Moissonnier Bistro,5,2,19:00,23:00,https://www.lemoissonnier.de/Le-Moissonnier-Bistro/OEFFNUNGSZEITEN-INFORMATIONEN/,2026-12-04,confirmed,Friday evening only for 'Les Vendredis de Vincent': 'Ab 19.00 Uhr' and 'Um 23:00 schließt Vincent zu'; reservation times 19.00 to 20.30.
+rest_2003,maximilian lorenz,2,2,18:00,22:00,https://maximilianlorenz.de/restaurant-maximilian-lorenz/,2026-12-04,confirmed,Last order for the 6 course menu at 20:00. Closed on public holidays and during Karneval.
+rest_2003,maximilian lorenz,3,2,18:00,22:00,https://maximilianlorenz.de/restaurant-maximilian-lorenz/,2026-12-04,confirmed,Last order for the 6 course menu at 20:00. Closed on public holidays and during Karneval.
+rest_2003,maximilian lorenz,4,2,18:00,22:00,https://maximilianlorenz.de/restaurant-maximilian-lorenz/,2026-12-04,confirmed,Last order for the 6 course menu at 20:00. Closed on public holidays and during Karneval.
+rest_2003,maximilian lorenz,5,2,18:00,22:00,https://maximilianlorenz.de/restaurant-maximilian-lorenz/,2026-12-04,confirmed,Last order for the 6 course menu at 20:00. Closed on public holidays and during Karneval.
+rest_2003,maximilian lorenz,6,2,18:00,22:00,https://maximilianlorenz.de/restaurant-maximilian-lorenz/,2026-12-04,confirmed,Last order for the 6 course menu at 20:00. Closed on public holidays and during Karneval.
+rest_2016,NeoBiota,2,1,10:00,15:00,https://www.restaurant-neobiota.de/reservieren,2026-12-04,confirmed,Breakfast service; kitchen closes 14:00.
+rest_2016,NeoBiota,3,1,10:00,15:00,https://www.restaurant-neobiota.de/reservieren,2026-12-04,confirmed,Breakfast service; kitchen closes 14:00.
+rest_2016,NeoBiota,4,1,10:00,15:00,https://www.restaurant-neobiota.de/reservieren,2026-12-04,confirmed,Breakfast service; kitchen closes 14:00.
+rest_2016,NeoBiota,5,1,10:00,15:00,https://www.restaurant-neobiota.de/reservieren,2026-12-04,confirmed,Breakfast service; kitchen closes 14:00.
+rest_2016,NeoBiota,6,1,10:00,15:00,https://www.restaurant-neobiota.de/reservieren,2026-12-04,confirmed,Breakfast service; kitchen closes 14:00.
+rest_2016,NeoBiota,2,2,19:00,23:00,https://www.restaurant-neobiota.de/reservieren,2026-12-04,confirmed,Dinner.
+rest_2016,NeoBiota,3,2,19:00,23:00,https://www.restaurant-neobiota.de/reservieren,2026-12-04,confirmed,Dinner.
+rest_2016,NeoBiota,4,2,19:00,23:00,https://www.restaurant-neobiota.de/reservieren,2026-12-04,confirmed,Dinner.
+rest_2016,NeoBiota,5,2,19:00,23:00,https://www.restaurant-neobiota.de/reservieren,2026-12-04,confirmed,Dinner.
+rest_2016,NeoBiota,6,2,19:00,23:00,https://www.restaurant-neobiota.de/reservieren,2026-12-04,confirmed,Dinner.
+rest_0205,Ox & Klee,3,2,18:30,00:00,https://oxundklee.de/kontakt/,2026-12-04,confirmed,Site prints 00:00 Uhr. Ruhetage Sonntag bis Dienstag.
+rest_0205,Ox & Klee,4,2,18:30,00:00,https://oxundklee.de/kontakt/,2026-12-04,confirmed,Site prints 00:00 Uhr. Ruhetage Sonntag bis Dienstag.
+rest_0205,Ox & Klee,5,2,18:30,00:00,https://oxundklee.de/kontakt/,2026-12-04,confirmed,Site prints 00:00 Uhr. Ruhetage Sonntag bis Dienstag.
+rest_0205,Ox & Klee,6,2,18:30,00:00,https://oxundklee.de/kontakt/,2026-12-04,confirmed,Site prints 00:00 Uhr. Ruhetage Sonntag bis Dienstag.
+rest_2031,Pottkind,2,2,18:00,00:00,https://www.restaurant-pottkind.de/deutsch,2026-12-04,confirmed,'DIENSTAG BIS SAMSTAG 18 - 0 Uhr'.
+rest_2031,Pottkind,3,2,18:00,00:00,https://www.restaurant-pottkind.de/deutsch,2026-12-04,confirmed,'DIENSTAG BIS SAMSTAG 18 - 0 Uhr'.
+rest_2031,Pottkind,4,2,18:00,00:00,https://www.restaurant-pottkind.de/deutsch,2026-12-04,confirmed,'DIENSTAG BIS SAMSTAG 18 - 0 Uhr'.
+rest_2031,Pottkind,5,2,18:00,00:00,https://www.restaurant-pottkind.de/deutsch,2026-12-04,confirmed,'DIENSTAG BIS SAMSTAG 18 - 0 Uhr'.
+rest_2031,Pottkind,6,2,18:00,00:00,https://www.restaurant-pottkind.de/deutsch,2026-12-04,confirmed,'DIENSTAG BIS SAMSTAG 18 - 0 Uhr'.
+rest_2049,Sahila - The Restaurant,4,1,12:30,15:00,https://sahila-restaurant.de/oeffnungszeiten/,2026-12-04,confirmed,Küche schliesst um 14h.
+rest_2049,Sahila - The Restaurant,6,1,12:00,15:00,https://sahila-restaurant.de/oeffnungszeiten/,2026-12-04,confirmed,Küche schliesst um 14h.
+rest_2049,Sahila - The Restaurant,3,2,,,https://sahila-restaurant.de/oeffnungszeiten/,2026-12-04,confirmed,Site says only 'ab 18h30'; no closing time given.
+rest_2049,Sahila - The Restaurant,4,2,,,https://sahila-restaurant.de/oeffnungszeiten/,2026-12-04,confirmed,Site says only 'ab 18h30'; no closing time given.
+rest_2049,Sahila - The Restaurant,5,2,,,https://sahila-restaurant.de/oeffnungszeiten/,2026-12-04,confirmed,Site says only 'ab 18h30'; no closing time given.
+rest_2049,Sahila - The Restaurant,6,2,,,https://sahila-restaurant.de/oeffnungszeiten/,2026-12-04,confirmed,Site says only 'ab 18h30'; no closing time given.

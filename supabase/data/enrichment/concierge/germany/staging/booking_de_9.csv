@@ -1,0 +1,24 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_1948,Ich weiß ein Haus am See,,phone_only,https://www.hausamsee.de/sterne-restaurant-mecklenburger-seenplatte-gourmetkueche/,2026-12-04,confirmed,Reservation required by phone 038457 23273 or email einhausamsee@t-online.de; no online table booking found
+rest_1973,La Boucherie,https://www.thefork.de/restaurant/la-boucherie-im-hotel-landgasthof-zum-kaffelstein-r818075,thefork,https://www.landgasthofzumkaffelstein.de/kulinarik/la-boucherie/,2026-12-04,confirmed,Carte Blanche menu only by phone or email
+rest_0207,IKIGAI,https://www.schloss-elmau.de/restaurants/ikigai/,opentable,https://www.schloss-elmau.de/restaurants/ikigai/,2026-12-04,confirmed,OpenTable widget embedded on the restaurant page
+rest_1847,Adler,https://adler-lahr.de/restaurant/reservieren,other,https://adler-lahr.de/restaurant/reservieren,2026-12-04,confirmed,Third-party widget by reservision (privacy link reservision.de)
+rest_1986,LECH-LINE,https://www.lech-line.de/lech-line-reservierung/,own_site,https://www.lech-line.de/lech-line-reservierung/,2026-12-04,confirmed,Own reservation form built with Zoho Forms
+rest_1944,HOCHZWEI,https://module.lafourchette.com/de_DE/module/598065-907ae,thefork,https://gasthof-zum-bad.de/restaurant/,2026-12-04,confirmed,Also by phone or email; TheFork bookings apply only to HOCHZWEI
+rest_1964,Keidenzeller Hof,https://www.keidenzeller-hof.de/#reservierung,own_site,https://www.keidenzeller-hof.de/,2026-12-04,confirmed,"Appointment-style booking widget on the homepage, provider not named; also email or phone Thu to Sat from 11:00"
+rest_1915,Frieda,https://www.frieda-restaurant.de/#reserve,zenchef,https://www.frieda-restaurant.de/,2026-12-04,unclear,Widget opened via a #zc-action-open link (Zenchef trigger pattern); provider not named in page text. Email not for reservations.
+rest_1971,Kuultivo,https://www.kuultivo.com/reservieren,other,https://www.kuultivo.com/reservieren,2026-12-04,confirmed,resmio widget (page shows resmio); bookings up to about 2 months ahead
+rest_2078,Stadtpfeiffer,https://www.stadtpfeiffer.de/reservierung.php,own_site,https://www.stadtpfeiffer.de/reservierung.php,2026-12-04,confirmed,Reservation request form
+rest_1845,360°,https://gastronaut.ai/reservations/restaurant360grad,other,https://www.restaurant360grad.de/,2026-12-04,confirmed,gastronaut; also phone or email
+rest_1962,KARRisma,https://karrisma-lindau.de/reservieren/,other,https://karrisma-lindau.de/reservieren/,2026-12-04,confirmed,Teburio widget on the reservation page; also phone
+rest_2101,VILLINO,https://module.lafourchette.com/de_DE/module/596065-2e464#/3792435/dhp,thefork,https://www.villino.de/kulinarik/tischreservierung/,2026-12-04,confirmed,More than 4 persons by phone
+rest_2112,Wullenwever,,phone_only,https://www.wullenwever.de/,2026-12-04,confirmed,Reservations daily from 14:00 by phone +49 451 704333
+rest_1913,FAVORITE restaurant,https://www.opentable.de/restaurant-favorite-reservations-mainz?restref=11619&lang=de-DE&ot_source=Restaurant%20website,opentable,https://www.favorite-mainz.de/en/genuss-kulinarik/sternerestaurant/,2026-12-04,confirmed,Also by phone
+rest_2079,Steins Traube,https://steins-traube.de/en/reserve/,opentable,https://steins-traube.de/en/reserve/,2026-12-04,confirmed,OpenTable widget; also phone and WhatsApp
+rest_1897,Dobler's,https://services.gastronovi.com/restaurants/86279/reservierung/widget?companyRoute=1#1,other,https://doblers-restaurant.de/web/,2026-12-04,confirmed,gastronovi
+rest_0208,OPUS V,https://www.thefork.de/restaurant/opus-v-r602465,thefork,https://info.engelhorn.com/gastronomie/opus-v/,2026-12-04,confirmed,Footer Reservierung link; page also has a reservation section
+rest_2091,The Tourist Trap,https://the-tourist-trap.de/#book-now,opentable,https://the-tourist-trap.de/,2026-12-04,confirmed,OpenTable widget; groups from 7 via contact form
+rest_2008,MIND,https://www.mind-dining.de/restaurant,own_site,https://www.mind-dining.de/restaurant,2026-12-04,confirmed,"Reservation request form, confirmed by the restaurant; also phone and email"
+rest_1873,Borst,,phone_only,https://www.restaurant-borst.de/kontakt,2026-12-04,confirmed,Phone +49 6334 1431 or email harryborst@restaurant-borst.de; no booking widget
+rest_1857,Anthony's Kitchen,https://www.opentable.de/r/anthonys-kitchen-meerbusch,opentable,https://anthonys.kitchen/,2026-12-04,confirmed,
+rest_2004,Meisenheimer Hof,https://widget.reservision.com/widget/index/hash/6d4845e5bbc0926ce709526a637be70e,other,https://www.meisenheimer-hof.de/la-mesange,2026-12-04,confirmed,reservision widget for La Mesange (separate widget for Heimatkueche)

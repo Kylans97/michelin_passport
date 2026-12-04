@@ -1,0 +1,86 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1889,Das Marktrestaurant,dinner_menu,Wirtshaus mal anders,159.00,€,6,yes,,,https://www.das-marktrestaurant.de/wp-content/uploads/2026/10/Speisekarte_Marktrestaurant_september-1026-1.pdf,2026-12-04,confirmed,12 € less per course removed (4 or 5 courses possible).
+rest_1889,Das Marktrestaurant,dinner_menu,Wirtshaus mal anders vegetarisch,159.00,€,6,yes,,,https://www.das-marktrestaurant.de/wp-content/uploads/2026/10/Speisekarte_Marktrestaurant_september-1026-1.pdf,2026-12-04,confirmed,12 € less per course removed (4 or 5 courses possible).
+rest_1889,Das Marktrestaurant,dinner_menu,Menü zum Teilen 3 Gang,85.00,€,3,yes,,,https://www.das-marktrestaurant.de/wp-content/uploads/2026/10/Speisekarte_Marktrestaurant_september-1026-1.pdf,2026-12-04,confirmed,Sharing menu served table-wide only.
+rest_1889,Das Marktrestaurant,dinner_menu,Menü zum Teilen 4 Gang,105.00,€,4,yes,,,https://www.das-marktrestaurant.de/wp-content/uploads/2026/10/Speisekarte_Marktrestaurant_september-1026-1.pdf,2026-12-04,confirmed,Sharing menu served table-wide only.
+rest_1889,Das Marktrestaurant,pairing,Große Weinreise,62.00,€,,,yes,6 glasses,https://www.das-marktrestaurant.de/wp-content/uploads/2026/10/Speisekarte_Marktrestaurant_september-1026-1.pdf,2026-12-04,confirmed,
+rest_1889,Das Marktrestaurant,pairing,Kleine Weinreise,35.00,€,,,yes,"3 glasses, without dessert wine",https://www.das-marktrestaurant.de/wp-content/uploads/2026/10/Speisekarte_Marktrestaurant_september-1026-1.pdf,2026-12-04,confirmed,
+rest_1889,Das Marktrestaurant,pairing,Große alkoholfreie Begleitung,48.00,€,,,yes,6 glasses,https://www.das-marktrestaurant.de/wp-content/uploads/2026/10/Speisekarte_Marktrestaurant_september-1026-1.pdf,2026-12-04,confirmed,Non-alcoholic.
+rest_1889,Das Marktrestaurant,pairing,Kleine alkoholfreie Begleitung,29.00,€,,,yes,3 glasses,https://www.das-marktrestaurant.de/wp-content/uploads/2026/10/Speisekarte_Marktrestaurant_september-1026-1.pdf,2026-12-04,confirmed,Non-alcoholic.
+rest_0209,Alois - Dallmayr Fine Dining,lunch_menu,Menü 10 Gänge,185,€,10,,,,https://www.dallmayr.com/fileadmin/Redaktion/Restaurant/Restaurant_Alois_Lunch.pdf,2026-12-04,confirmed,From the lunch PDF; table-wide only; prices include VAT and service. Dinner PDF price did not render.
+rest_0209,Alois - Dallmayr Fine Dining,lunch_menu,Menü 15 Gänge,300,€,15,,,,https://www.dallmayr.com/fileadmin/Redaktion/Restaurant/Restaurant_Alois_Lunch.pdf,2026-12-04,confirmed,"From the lunch PDF; text extraction shows ""MENÜ 1 5"", read as 15. Table-wide only."
+rest_0210,Atelier,dinner_menu,Atelier Sieben,295.00,EUR,7,,,,https://www.bayerischerhof.de/media/Hotel_Bayerischer_Hof/Erleben_und_Geniessen/Restaurants_Bars/Restaurants/Atelier/Atelier_Men%C3%BC_Dezember_2026.pdf,2026-12-04,confirmed,Page says Inklusivpreise in Euro; no sign shown.
+rest_0210,Atelier,dinner_menu,Atelier Sieben ohne Käse,285.00,EUR,6,,,,https://www.bayerischerhof.de/media/Hotel_Bayerischer_Hof/Erleben_und_Geniessen/Restaurants_Bars/Restaurants/Atelier/Atelier_Men%C3%BC_Dezember_2026.pdf,2026-12-04,confirmed,Page says Inklusivpreise in Euro; no sign shown.
+rest_0210,Atelier,dinner_menu,Atelier Sieben vegetarisch,245.00,EUR,7,,,,https://www.bayerischerhof.de/media/Hotel_Bayerischer_Hof/Erleben_und_Geniessen/Restaurants_Bars/Restaurants/Atelier/Atelier_Men%C3%BC_vegi_Dezember_2026.pdf,2026-12-04,confirmed,"Vegetarian, on advance notice."
+rest_0210,Atelier,dinner_menu,Atelier Sieben vegetarisch ohne Käse,235.00,EUR,6,,,,https://www.bayerischerhof.de/media/Hotel_Bayerischer_Hof/Erleben_und_Geniessen/Restaurants_Bars/Restaurants/Atelier/Atelier_Men%C3%BC_vegi_Dezember_2026.pdf,2026-12-04,confirmed,"Vegetarian, on advance notice."
+rest_1875,Brothers,dinner_menu,Tasting Menue,220,EUR,,,,,https://www.brothers-munich.com/menue-weine/,2026-12-04,confirmed,
+rest_1875,Brothers,pairing,Weinbegleitung (Dinner),115,EUR,,,yes,,https://www.brothers-munich.com/menue-weine/,2026-12-04,confirmed,
+rest_1875,Brothers,lunch_menu,Tasting Menu (Lunch),185,EUR,,,,,https://www.brothers-munich.com/wp-content/uploads/2026/12/menue-lunch-neu.pdf,2026-12-04,confirmed,Saturday lunch.
+rest_1875,Brothers,pairing,Weinbegleitung (Lunch),115,EUR,,,yes,,https://www.brothers-munich.com/wp-content/uploads/2026/12/menue-lunch-neu.pdf,2026-12-04,confirmed,
+rest_1917,Gabelspiel,dinner_menu,Menü 6 Gänge (ohne Käse),179,EUR,6,,,,https://www.restaurant-gabelspiel.de/kulinarisches/,2026-12-04,confirmed,
+rest_1917,Gabelspiel,dinner_menu,Menü 7 Gänge,189,EUR,7,,,,https://www.restaurant-gabelspiel.de/kulinarisches/,2026-12-04,confirmed,
+rest_1917,Gabelspiel,pairing,Getränkebegleitung 6 Gläser,85,EUR,,,yes,6 glasses,https://www.restaurant-gabelspiel.de/kulinarisches/,2026-12-04,confirmed,"Wine, non-alcoholic or mixed."
+rest_1917,Gabelspiel,pairing,Getränkebegleitung 7 Gläser,95,EUR,,,yes,7 glasses,https://www.restaurant-gabelspiel.de/kulinarisches/,2026-12-04,confirmed,"Wine, non-alcoholic or mixed."
+rest_0182,JAN,dinner_menu,Großes Degustationsmenü,380.00,EUR,7,,no,,https://jan-hartwig.com/menue/,2026-12-04,confirmed,Written as Euro; exclusive of drinks.
+rest_0182,JAN,lunch_menu,Verkürztes Menü (Mittag),335.00,EUR,5,,,,https://jan-hartwig.com/menue/,2026-12-04,confirmed,Written as Euro.
+rest_0211,KOMU,dinner_menu,Abendmenü,295,EUR,8,,,,https://komu-restaurant.de/wp-content/uploads/komu-restaurant-abendmenue.pdf,2026-12-04,confirmed,Written as Euro.
+rest_0211,KOMU,pairing,Weinbegleitung Abend,155,EUR,,,yes,,https://komu-restaurant.de/wp-content/uploads/komu-restaurant-abendmenue.pdf,2026-12-04,confirmed,Written as Euro.
+rest_0211,KOMU,lunch_menu,Mittagsmenü,175,EUR,5,,,,https://komu-restaurant.de/wp-content/uploads/komu-restaurant-mittagsmenue.pdf,2026-12-04,confirmed,Written as Euro.
+rest_0211,KOMU,pairing,Weinbegleitung Mittag,95,EUR,,,yes,,https://komu-restaurant.de/wp-content/uploads/komu-restaurant-mittagsmenue.pdf,2026-12-04,confirmed,Written as Euro.
+rest_1988,Les Deux,dinner_menu,Menü,215,€,,yes,,,https://lesdeux-muc.de/karte-restaurant,2026-12-04,confirmed,Preis pro Person.
+rest_1988,Les Deux,dinner_menu,Vegetarisches Menü,175,€,,yes,,,https://lesdeux-muc.de/karte-restaurant,2026-12-04,confirmed,Preis pro Person.
+rest_2073,Sparkling Bistro,dinner_menu,Gustostückerl Menü,150,€,5,,,,https://www.restaurantsparklingbistro.de/kulinarik,2026-12-04,confirmed,
+rest_2073,Sparkling Bistro,lunch_menu,Marktmenü,85,€,4,,,,https://www.restaurantsparklingbistro.de/kulinarik,2026-12-04,confirmed,Friday and Saturday lunch.
+rest_0212,Tantris,lunch_menu,Spezialmenü Samstagmittag,225,EUR,4,,yes,,https://tantris.de/,2026-12-04,confirmed,Written as Euros; includes wine pairing. Main menu PDFs show no menu price.
+rest_0212,Tantris,other,Menu Jeune mittags,150,EUR,4,yes,yes,,https://tantris.de/,2026-12-04,confirmed,"Only for guests under 35, whole table; includes aperitif, wine pairing and coffee."
+rest_0212,Tantris,other,Menu Jeune abends,225,EUR,5,yes,yes,,https://tantris.de/,2026-12-04,confirmed,"Only for guests under 35, whole table; includes aperitif, wine pairing and coffee."
+rest_2086,Tantris DNA,lunch_menu,Mittag 3 Gang-Menü,95,€,3,,,,https://tantris.de/wp-content/uploads/2026/01/2026_02-TANTRIS-DNA-MITTAG-DEUTSCH.pdf,2026-12-04,confirmed,Wednesday to Friday lunch.
+rest_2086,Tantris DNA,dinner_menu,Menu Expérience,250,€,4,,,,https://tantris.de/wp-content/uploads/2026/02/2026_02-TANTRIS-DNA-DINNER-ENGLISCH.pdf,2026-12-04,confirmed,"PDF dated February 2026, still the linked dinner menu."
+rest_2088,THE CLOUD by Käfer,dinner_menu,Season II Whispers of the Rainforest,290,€,8,,,,https://thecloud.restaurant/,2026-12-04,confirmed,Eight courses plus side dishes.
+rest_2088,THE CLOUD by Käfer,pairing,Wein- und Drinkbegleitung,160,€,,,yes,,https://thecloud.restaurant/,2026-12-04,confirmed,
+rest_2088,THE CLOUD by Käfer,pairing,Klassische Weinbegleitung,160,€,,,yes,,https://thecloud.restaurant/,2026-12-04,confirmed,
+rest_2088,THE CLOUD by Käfer,pairing,Alkoholfreie Begleitung,140,€,,,yes,,https://thecloud.restaurant/,2026-12-04,confirmed,Non-alcoholic.
+rest_0183,Tohru in der Schreiberei,dinner_menu,Menu,380,€,,,,,https://www.schreiberei-muc.de/tohru,2026-12-04,confirmed,
+rest_2106,Werneckhof Sigi Schelling,lunch_menu,Business Lunch 3-Gang,135,EUR,3,,,,https://werneckhof-schelling.de/,2026-12-04,confirmed,Wednesday to Friday; written as Euro.
+rest_2106,Werneckhof Sigi Schelling,lunch_menu,Business Lunch 4-Gang,155,EUR,4,,,,https://werneckhof-schelling.de/,2026-12-04,confirmed,Wednesday to Friday; written as Euro.
+rest_2106,Werneckhof Sigi Schelling,lunch_menu,Samstagmittag 4-Gang mit Weinbegleitung,225,EUR,4,,yes,,https://werneckhof-schelling.de/,2026-12-04,confirmed,Written as Euro.
+rest_2106,Werneckhof Sigi Schelling,dinner_menu,Abendmenü 5-Gang,255,EUR,5,,,,https://werneckhof-schelling.de/,2026-12-04,confirmed,Written as Euro.
+rest_1871,BOK Restaurant Brust oder Keule,dinner_menu,3 Gang Menü,110,€,3,,,,https://www.brustoderkeule.de/_cache/downloads/533-a0570222b0/cms/Menu122026A1.pdf,2026-12-04,confirmed,December 2026 menu.
+rest_1871,BOK Restaurant Brust oder Keule,dinner_menu,4 Gang Menü,147,€,4,,,,https://www.brustoderkeule.de/_cache/downloads/533-a0570222b0/cms/Menu122026A1.pdf,2026-12-04,confirmed,December 2026 menu.
+rest_1871,BOK Restaurant Brust oder Keule,dinner_menu,5 Gang Menü,162,€,5,,,,https://www.brustoderkeule.de/_cache/downloads/533-a0570222b0/cms/Menu122026A1.pdf,2026-12-04,confirmed,December 2026 menu.
+rest_1871,BOK Restaurant Brust oder Keule,dinner_menu,6 Gang Menü,177,€,6,,,,https://www.brustoderkeule.de/_cache/downloads/533-a0570222b0/cms/Menu122026A1.pdf,2026-12-04,confirmed,December 2026 menu.
+rest_0213,Cœur D'Artichaut,dinner_menu,Découverte,160,€,4,,,,https://www.coeur-dartichaut.de/_files/ugd/6ab65f_73837dbeef2843389be3bd69ec83ba70.pdf,2026-12-04,confirmed,"December menu. 4 courses only Wed, Thu and Sun on pre-order."
+rest_0213,Cœur D'Artichaut,pairing,Caractère Begleitung (4),60,€,,,yes,0.1 l per course,https://www.coeur-dartichaut.de/_files/ugd/6ab65f_73837dbeef2843389be3bd69ec83ba70.pdf,2026-12-04,confirmed,Water charged separately at 12 € per person.
+rest_0213,Cœur D'Artichaut,dinner_menu,Exploration,225,€,6,,,,https://www.coeur-dartichaut.de/_files/ugd/6ab65f_73837dbeef2843389be3bd69ec83ba70.pdf,2026-12-04,confirmed,December menu.
+rest_0213,Cœur D'Artichaut,pairing,Caractère Begleitung (6),100,€,,,yes,0.1 l per course,https://www.coeur-dartichaut.de/_files/ugd/6ab65f_73837dbeef2843389be3bd69ec83ba70.pdf,2026-12-04,confirmed,Water charged separately at 12 € per person.
+rest_0213,Cœur D'Artichaut,dinner_menu,Immersion mit Kaisergranat,250,€,7,,,,https://www.coeur-dartichaut.de/_files/ugd/6ab65f_73837dbeef2843389be3bd69ec83ba70.pdf,2026-12-04,confirmed,December menu.
+rest_0213,Cœur D'Artichaut,pairing,Caractère Begleitung (7),130,€,,,yes,0.1 l per course,https://www.coeur-dartichaut.de/_files/ugd/6ab65f_73837dbeef2843389be3bd69ec83ba70.pdf,2026-12-04,confirmed,Water charged separately at 12 € per person.
+rest_0213,Cœur D'Artichaut,dinner_menu,Expérience Morel,270,€,8,,,,https://www.coeur-dartichaut.de/_files/ugd/6ab65f_73837dbeef2843389be3bd69ec83ba70.pdf,2026-12-04,confirmed,December menu.
+rest_0213,Cœur D'Artichaut,pairing,Caractère Begleitung (8),140,€,,,yes,0.1 l per course,https://www.coeur-dartichaut.de/_files/ugd/6ab65f_73837dbeef2843389be3bd69ec83ba70.pdf,2026-12-04,confirmed,Water charged separately at 12 € per person.
+rest_2075,Spitzner,dinner_menu,Das Beste vom Markt 4 Gang,132.00,€,4,,,,https://www.spitzner-restaurant.de/speisekarte/,2026-12-04,confirmed,
+rest_2075,Spitzner,dinner_menu,"Das Beste vom Markt 4 Gang mit Schaumwein, Weinbegleitung, Wasser & Kaffee",225.00,€,4,,yes,4 wines,https://www.spitzner-restaurant.de/speisekarte/,2026-12-04,confirmed,
+rest_2075,Spitzner,dinner_menu,Das Beste vom Markt 5 Gang,149.00,€,5,,,,https://www.spitzner-restaurant.de/speisekarte/,2026-12-04,confirmed,
+rest_2075,Spitzner,dinner_menu,"Das Beste vom Markt 5 Gang mit Schaumwein, Weinbegleitung, Wasser & Kaffee",242.00,€,5,,yes,4 wines,https://www.spitzner-restaurant.de/speisekarte/,2026-12-04,confirmed,
+rest_2075,Spitzner,dinner_menu,Das Beste vom Markt 6 Gang,171.00,€,6,,,,https://www.spitzner-restaurant.de/speisekarte/,2026-12-04,confirmed,
+rest_2075,Spitzner,dinner_menu,"Das Beste vom Markt 6 Gang mit Schaumwein, Weinbegleitung, Wasser & Kaffee",279.00,€,6,,yes,5 wines,https://www.spitzner-restaurant.de/speisekarte/,2026-12-04,confirmed,
+rest_2075,Spitzner,lunch_menu,Menü Samstag mittags 3 Gang,95.00,€,3,,,,https://www.spitzner-restaurant.de/speisekarte/,2026-12-04,confirmed,
+rest_2075,Spitzner,lunch_menu,Menü Samstag mittags 3 Gang mit Weinbegleitung,135.00,€,3,,yes,,https://www.spitzner-restaurant.de/speisekarte/,2026-12-04,confirmed,
+rest_2075,Spitzner,lunch_menu,Menü Samstag mittags 4 Gang,124.00,€,4,,,,https://www.spitzner-restaurant.de/speisekarte/,2026-12-04,confirmed,
+rest_2075,Spitzner,lunch_menu,Menü Samstag mittags 4 Gang mit Weinbegleitung,180.00,€,4,,yes,,https://www.spitzner-restaurant.de/speisekarte/,2026-12-04,confirmed,
+rest_2048,Rüssel's Landhaus,dinner_menu,Menü 7 Gänge,195,€,7,,,,https://www.ruessels-landhaus.de/wp-content/uploads/2026/12/Gourmet-Karte-ab-03.12.26.pdf,2026-12-04,confirmed,Gourmet menu from 3 Dec 2026.
+rest_2048,Rüssel's Landhaus,dinner_menu,Menü 6 Gänge,185,€,6,,,,https://www.ruessels-landhaus.de/wp-content/uploads/2026/12/Gourmet-Karte-ab-03.12.26.pdf,2026-12-04,confirmed,Gourmet menu from 3 Dec 2026.
+rest_2048,Rüssel's Landhaus,dinner_menu,Menü 5 Gänge,175,€,5,,,,https://www.ruessels-landhaus.de/wp-content/uploads/2026/12/Gourmet-Karte-ab-03.12.26.pdf,2026-12-04,confirmed,Gourmet menu from 3 Dec 2026.
+rest_2048,Rüssel's Landhaus,dinner_menu,Menü 4 Gänge,160,€,4,,,,https://www.ruessels-landhaus.de/wp-content/uploads/2026/12/Gourmet-Karte-ab-03.12.26.pdf,2026-12-04,confirmed,Gourmet menu from 3 Dec 2026.
+rest_2048,Rüssel's Landhaus,lunch_menu,Mittagsmenü 4 Gänge,150,€,4,,,,https://www.ruessels-landhaus.de/gourmetrestaurant-und-hasenpfeffer/,2026-12-04,confirmed,Friday to Sunday lunch.
+rest_2080,Stephans Stuben by Marco Langer,dinner_menu,Klassisch große Reise,169,€,,,,,https://stephansstuben.com/wp-content/uploads/2026/11/Online-Klassisch-1110.pdf,2026-12-04,confirmed,Menu 6 Nov to 19 Dec 2026; course count not stated.
+rest_2080,Stephans Stuben by Marco Langer,dinner_menu,Klassisch kleine Reise,159,€,,,,,https://stephansstuben.com/wp-content/uploads/2026/11/Online-Klassisch-1110.pdf,2026-12-04,confirmed,Menu 6 Nov to 19 Dec 2026; course count not stated.
+rest_2080,Stephans Stuben by Marco Langer,dinner_menu,Vegetarisch große Reise,159,€,,,,,https://stephansstuben.com/wp-content/uploads/2026/11/Online-Vegi-1112.pdf,2026-12-04,confirmed,Menu 6 Nov to 19 Dec 2026.
+rest_2080,Stephans Stuben by Marco Langer,dinner_menu,Vegetarisch kleine Reise,149,€,,,,,https://stephansstuben.com/wp-content/uploads/2026/11/Online-Vegi-1112.pdf,2026-12-04,confirmed,Menu 6 Nov to 19 Dec 2026.
+rest_1852,Alte Baiz,dinner_menu,4 Gänge,154,€,4,,,,https://altebaiz.gruenerwald.de/wp-content/uploads/GW-AB-Menu-Empfehlung-Maerz-2026-weiss-Web-V2.pdf,2026-12-04,unclear,Menu PDF dated March 2026; may be out of date.
+rest_1852,Alte Baiz,pairing,4-Gang-Weinbegleitung,56,€,,,yes,,https://altebaiz.gruenerwald.de/wp-content/uploads/GW-AB-Menu-Empfehlung-Maerz-2026-weiss-Web-V2.pdf,2026-12-04,unclear,Menu PDF dated March 2026; may be out of date.
+rest_1852,Alte Baiz,dinner_menu,5 Gänge,174,€,5,,,,https://altebaiz.gruenerwald.de/wp-content/uploads/GW-AB-Menu-Empfehlung-Maerz-2026-weiss-Web-V2.pdf,2026-12-04,unclear,Menu PDF dated March 2026; may be out of date.
+rest_1852,Alte Baiz,pairing,5-Gang-Weinbegleitung,66,€,,,yes,,https://altebaiz.gruenerwald.de/wp-content/uploads/GW-AB-Menu-Empfehlung-Maerz-2026-weiss-Web-V2.pdf,2026-12-04,unclear,Menu PDF dated March 2026; may be out of date.
+rest_1985,Le temple,dinner_menu,5-Gang-Menü,175,€,5,,,,https://le-temple.deepgrey.de/menu,2026-12-04,confirmed,Menu lists summer produce; may be out of date.
+rest_1985,Le temple,pairing,Weinbegleitung 5 Gänge,80,€,,,yes,,https://le-temple.deepgrey.de/menu,2026-12-04,confirmed,
+rest_1985,Le temple,dinner_menu,6-Gang-Menü,195,€,6,,,,https://le-temple.deepgrey.de/menu,2026-12-04,confirmed,Cheese selection 15 € extra.
+rest_1985,Le temple,pairing,Weinbegleitung 6 Gänge,96,€,,,yes,,https://le-temple.deepgrey.de/menu,2026-12-04,confirmed,

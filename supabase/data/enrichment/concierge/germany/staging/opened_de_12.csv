@@ -1,0 +1,5 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1893,Die Brasserie,2014-01-01,year,"Seit 2014 betreibt er ""Die Brasserie""",https://www.diebrasserie-ps.de/,2026-12-04,confirmed,Year Vjekoslav Pavic began running Die Brasserie.
+rest_1927,Gourmet-Restaurant Der Butt,2016-03-01,month,Seit März 2016 befindet sich unser mehrfach ausgezeichnetes Gourmet Restaurant Der Butt in der obersten Etage unseres Restaurant-Pavillons,https://www.hohe-duene.de/hotel-ostsee/restaurant/gourmetrestaurant-der-butt.html,2026-12-04,unclear,"Date the restaurant has been at its current location in the pavilion, not necessarily its first opening."
+rest_1890,Das Philippin,1987-01-01,year,"Seit 1987 ist es genau das, was uns ausmacht und was uns antreibt.",https://das-philippin.de/,2026-12-04,unclear,"Refers to the Philippin house (cafe and Conditorei per its social links) since 1987, not necessarily the fine dining restaurant."
+rest_0222,GästeHaus Klaus Erfort,2003-01-01,year,Seit 2003 kochen wir auf höchstem Niveau.,https://www.gaestehaus-erfort.de/,2026-12-04,confirmed,

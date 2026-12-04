@@ -1,0 +1,3 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1855,Alte Überfahrt,2016-01-01,year,Seit 2016 sind wir mit unserem Gourmetrestaurant „Alte Überfahrt“ im malerischen Werder an der Havel zu Hause.,https://www.alte-ueberfahrt.de/,2026-12-04,confirmed,
+rest_1918,Gasthof Alex,1886-01-01,year,Schon seit 1886 steht der Name Alex für Gastlichkeit,https://www.gasthofalex.de/,2026-12-04,unclear,"Date refers to the family inn (Gasthof) tradition, not necessarily the current star restaurant."

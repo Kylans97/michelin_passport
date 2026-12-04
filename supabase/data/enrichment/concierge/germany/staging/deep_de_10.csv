@@ -1,0 +1,36 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1889,Das Marktrestaurant,sharing_plates,yes,text,Unser Sharing-Menü wird ausschließlich tischweise angeboten und ist als gemeinsames Genusserlebnis konzipiert.,https://www.das-marktrestaurant.de/wp-content/uploads/2026/10/Speisekarte_Marktrestaurant_september-1026-1.pdf,2026-12-04,"Applies to the sharing menu, not the Wirtshaus menu."
+rest_1843,1804 Hirschau,wheelchair_access,yes,text,Unser Haus ist barrierefrei.,https://www.1804muc.de/,2026-12-04,
+rest_1843,1804 Hirschau,own_produce,yes,text,ein Großteil der Kräuter sowie einige Obst- und Gemüsesorten auf dem Hirschau-Grundstück im Englischen Garten angebaut,https://www.1804muc.de/,2026-12-04,
+rest_1843,1804 Hirschau,garden,yes,text,"Ob im Restaurant, auf der Veranda oder im Kräutergarten, genießen Sie unsere mit einem Michelin Stern ausgezeichnete Küche",https://www.1804muc.de/,2026-12-04,
+rest_0209,Alois - Dallmayr Fine Dining,,,,,https://www.dallmayr.com/de/delikatessenhaus/restaurant/,2026-12-04,No deep facts stated in words on the pages read.
+rest_0210,Atelier,,,,,https://www.bayerischerhof.de/de/erleben-geniessen/restaurants-bars/restaurants/atelier.html,2026-12-04,No deep facts stated in words on the pages read (terrace and Privé are in features).
+rest_1875,Brothers,dogs_welcome,no,text,Aufgrund der Größe des Restaurants können leider keine Haustiere mitgebracht werden.,https://www.brothers-munich.com/,2026-12-04,
+rest_1875,Brothers,wine_by_glass,yes,text,"2024 „FOSILNI BREG“ SAUVIGNON BLANC, DOMAINE CIRINGA, SLOWENIEN (0,1L / 15 EUR)",https://www.brothers-munich.com/menue-weine/,2026-12-04,Pairing wines priced per 0.1 l.
+rest_1917,Gabelspiel,,,,,https://www.restaurant-gabelspiel.de/restaurant/,2026-12-04,No deep facts stated in words on the pages read.
+rest_0182,JAN,children_welcome,yes,text,Gerne können Sie bei uns mit Kindern reservieren.,https://jan-hartwig.com/faq/,2026-12-04,Contact in advance requested.
+rest_0182,JAN,dogs_welcome,yes,text,Gerne können Sie zu Ihrem Restaurantbesuch Ihren Hund mitbringen.,https://jan-hartwig.com/faq/,2026-12-04,Contact in advance requested.
+rest_0182,JAN,wheelchair_access,yes,text,Unser Restaurant ist barrierefrei und zusätzlich ausgestattet mit einer rollstuhlgerechten Toilette.,https://jan-hartwig.com/faq/,2026-12-04,
+rest_0211,KOMU,,,,,https://komu-restaurant.de/,2026-12-04,No deep facts stated in words on the pages read.
+rest_1988,Les Deux,,,,,https://lesdeux-muc.de/restaurant,2026-12-04,No deep facts stated in words on the pages read.
+rest_2012,Mountain Hub Gourmet,,,,,https://mountainhub.de/gourmet-restaurant/,2026-12-04,Temporarily closed; nothing recorded.
+rest_2073,Sparkling Bistro,dogs_welcome,no,text,"Bitte beachten Sie, dass wir leider keine Haustiere beherbergen können.",https://www.restaurantsparklingbistro.de/,2026-12-04,
+rest_0212,Tantris,dress_code,smart,text,"Für Ihren Besuch im Tantris Maison Culinaire bitten wir dem Anlass entsprechend um angemessene, elegante Kleidung.",https://tantris.de/,2026-12-04,"Also asks guests to avoid sportswear, shorts and open shoes."
+rest_2086,Tantris DNA,dress_code,smart,text,"Für Ihren Besuch im Tantris Maison Culinaire bitten wir dem Anlass entsprechend um angemessene, elegante Kleidung.",https://tantris.de/,2026-12-04,Same house rule as Tantris.
+rest_2088,THE CLOUD by Käfer,wheelchair_access,yes,text,"Ja, alle Bereiche von THE CLOUD sind barrierefrei zugänglich.",https://thecloud.restaurant/,2026-12-04,
+rest_2088,THE CLOUD by Käfer,dogs_welcome,no,text,Aus hygienischen Gründen und in Rücksicht auf unsere offene Küche ist das Mitbringen von Hunden im Restaurant leider nicht gestattet.,https://thecloud.restaurant/,2026-12-04,
+rest_2088,THE CLOUD by Käfer,open_kitchen,yes,text,in Rücksicht auf unsere offene Küche,https://thecloud.restaurant/,2026-12-04,
+rest_2088,THE CLOUD by Käfer,dress_code,smart,text,"Smart Casual – elegante, aber entspannte Kleidung ist willkommen.",https://thecloud.restaurant/,2026-12-04,Stated as smart casual.
+rest_0183,Tohru in der Schreiberei,dinner_minutes,210,text,The experience takes about 3.5 hours.,https://www.schreiberei-muc.de/tohru,2026-12-04,
+rest_2106,Werneckhof Sigi Schelling,,,,,https://werneckhof-schelling.de/,2026-12-04,No deep facts stated in words on the pages read.
+rest_1871,BOK Restaurant Brust oder Keule,wine_by_glass,yes,text,"Bei einem Champagner, einem Glas Wein oder einem Espresso",https://www.brustoderkeule.de/de/das-bok/das-restaurant/,2026-12-04,Said of the Weintheke.
+rest_0213,Cœur D'Artichaut,wine_by_glass,yes,text,"Champagne R.D. 2008 0,1L",https://www.coeur-dartichaut.de/_files/ugd/6ab65f_73837dbeef2843389be3bd69ec83ba70.pdf,2026-12-04,"Cœur de Bollinger served by 0.1 l, also at the bar."
+rest_2075,Spitzner,,,,,https://www.spitzner-restaurant.de/,2026-12-04,No deep facts stated in words on the pages read.
+rest_2048,Rüssel's Landhaus,has_rooms,yes,text,Boutique-Hotel Rüssels Landhaus mit 14 Zimmern und Suiten,https://www.ruessels-landhaus.de/,2026-12-04,
+rest_2048,Rüssel's Landhaus,own_produce,yes,text,Wir haben frisches Wild aus eigener Jagd,https://www.ruessels-landhaus.de/,2026-12-04,Game from own hunt.
+rest_2048,Rüssel's Landhaus,dogs_welcome,no,text,Ins Gourmet Restaurant dürfen Hunde leider nicht mitkommen.,https://www.ruessels-landhaus.de/gourmetrestaurant-und-hasenpfeffer/,2026-12-04,
+rest_2080,Stephans Stuben by Marco Langer,,,,,https://stephansstuben.com/menu/,2026-12-04,No deep facts stated in words on the pages read.
+rest_1852,Alte Baiz,dogs_welcome,no,text,"Wir bitten Sie um Verständnis, dass wir in der Alten Baiz leider keine Hunde erlauben können.",https://gruenerwald.de/,2026-12-04,Dogs welcome in the Braustüble and beer garden only.
+rest_1852,Alte Baiz,has_rooms,yes,text,Seit Ende 2024 komplettiert unser ökologisch zertifiziertes Landhotel das umfangreiche Spektrum unserer Gastfreundschaft im Grünen Wald.,https://gruenerwald.de/,2026-12-04,
+rest_1852,Alte Baiz,wine_by_glass,yes,text,"2017er Barolo, Paolo Scavino, Piemont 16 €/0,1",https://altebaiz.gruenerwald.de/wp-content/uploads/GW-AB-Menu-Empfehlung-Maerz-2026-weiss-Web-V2.pdf,2026-12-04,From the March 2026 menu PDF.
+rest_1985,Le temple,has_rooms,yes,text,"Mittwochs Ruhetag Hotel, Montag bis Mittwoch Ruhetag Restaurant",https://www.le-temple.de/?page_id=2,2026-12-04,Homepage also invites guests to erholsame Nächte in unserem Haus.

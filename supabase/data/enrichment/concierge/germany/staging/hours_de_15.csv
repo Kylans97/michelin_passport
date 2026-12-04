@@ -1,0 +1,69 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_2063,Schwitzer's Gourmet-Restaurant,,,,,https://schwitzers.com/gourmet-restaurant/,2026-12-04,unclear,"Site gives only kitchen acceptance 18:30 to 19:00 Wed to Sat (Küchenannahmezeiten), no opening hours; see arrivals. Closed 23.-26.12.2026 and 31.12.2026-22.01.2027."
+rest_1919,Gasthof Krone,3,2,18:00,23:00,https://krone-waldenbuch.de/gasthof-krone.html,2026-12-04,confirmed,"Closed Mon and Tue, also on holidays. Holiday closures 24.12. and 27.-31.12.2026, 01.-06.01.2027."
+rest_1919,Gasthof Krone,4,2,18:00,23:00,https://krone-waldenbuch.de/gasthof-krone.html,2026-12-04,confirmed,"Closed Mon and Tue, also on holidays. Holiday closures 24.12. and 27.-31.12.2026, 01.-06.01.2027."
+rest_1919,Gasthof Krone,5,2,18:00,23:00,https://krone-waldenbuch.de/gasthof-krone.html,2026-12-04,confirmed,"Closed Mon and Tue, also on holidays. Holiday closures 24.12. and 27.-31.12.2026, 01.-06.01.2027."
+rest_1919,Gasthof Krone,6,2,18:00,23:00,https://krone-waldenbuch.de/gasthof-krone.html,2026-12-04,confirmed,"Closed Mon and Tue, also on holidays. Holiday closures 24.12. and 27.-31.12.2026, 01.-06.01.2027."
+rest_1919,Gasthof Krone,7,2,18:00,23:00,https://krone-waldenbuch.de/gasthof-krone.html,2026-12-04,confirmed,"Closed Mon and Tue, also on holidays. Holiday closures 24.12. and 27.-31.12.2026, 01.-06.01.2027."
+rest_1919,Gasthof Krone,5,1,12:00,14:00,https://krone-waldenbuch.de/gasthof-krone.html,2026-12-04,confirmed,
+rest_1919,Gasthof Krone,7,1,12:00,14:00,https://krone-waldenbuch.de/gasthof-krone.html,2026-12-04,confirmed,
+rest_1957,Johanns,1,1,12:00,14:30,https://www.restaurant-johanns.de/,2026-12-04,confirmed,
+rest_1957,Johanns,2,1,12:00,14:30,https://www.restaurant-johanns.de/,2026-12-04,confirmed,
+rest_1957,Johanns,3,1,12:00,14:30,https://www.restaurant-johanns.de/,2026-12-04,confirmed,
+rest_1957,Johanns,4,1,12:00,14:30,https://www.restaurant-johanns.de/,2026-12-04,confirmed,
+rest_1957,Johanns,5,1,12:00,14:30,https://www.restaurant-johanns.de/,2026-12-04,confirmed,
+rest_1957,Johanns,6,1,12:00,14:30,https://www.restaurant-johanns.de/,2026-12-04,confirmed,
+rest_1957,Johanns,1,2,18:00,23:00,https://www.restaurant-johanns.de/,2026-12-04,confirmed,
+rest_1957,Johanns,2,2,18:00,23:00,https://www.restaurant-johanns.de/,2026-12-04,confirmed,
+rest_1957,Johanns,3,2,18:00,23:00,https://www.restaurant-johanns.de/,2026-12-04,confirmed,
+rest_1957,Johanns,4,2,18:00,23:00,https://www.restaurant-johanns.de/,2026-12-04,confirmed,
+rest_1957,Johanns,5,2,18:00,23:00,https://www.restaurant-johanns.de/,2026-12-04,confirmed,
+rest_1957,Johanns,6,2,18:00,23:00,https://www.restaurant-johanns.de/,2026-12-04,confirmed,
+rest_1877,Café GUPI,3,2,17:00,22:00,https://www.cafegupi.de/s/MenuApril2026.pdf,2026-12-04,confirmed,Hours printed on the linked menu PDF (Café Gupi-Weinbar Mi-Sa 17:00-22:00); PDF dated April 2026. Winter break 25.12.2026 to 12.01.2027.
+rest_1877,Café GUPI,4,2,17:00,22:00,https://www.cafegupi.de/s/MenuApril2026.pdf,2026-12-04,confirmed,Hours printed on the linked menu PDF (Café Gupi-Weinbar Mi-Sa 17:00-22:00); PDF dated April 2026. Winter break 25.12.2026 to 12.01.2027.
+rest_1877,Café GUPI,5,2,17:00,22:00,https://www.cafegupi.de/s/MenuApril2026.pdf,2026-12-04,confirmed,Hours printed on the linked menu PDF (Café Gupi-Weinbar Mi-Sa 17:00-22:00); PDF dated April 2026. Winter break 25.12.2026 to 12.01.2027.
+rest_1877,Café GUPI,6,2,17:00,22:00,https://www.cafegupi.de/s/MenuApril2026.pdf,2026-12-04,confirmed,Hours printed on the linked menu PDF (Café Gupi-Weinbar Mi-Sa 17:00-22:00); PDF dated April 2026. Winter break 25.12.2026 to 12.01.2027.
+rest_1878,Cédric,1,2,18:00,23:00,https://www.restaurant-cedric.de/,2026-12-04,confirmed,Kitchen acceptance until 19:30 (Küchenannahme bis 19:30 Uhr). Sat and Sun closed.
+rest_1878,Cédric,2,2,18:00,23:00,https://www.restaurant-cedric.de/,2026-12-04,confirmed,Kitchen acceptance until 19:30 (Küchenannahme bis 19:30 Uhr). Sat and Sun closed.
+rest_1878,Cédric,3,2,18:00,23:00,https://www.restaurant-cedric.de/,2026-12-04,confirmed,Kitchen acceptance until 19:30 (Küchenannahme bis 19:30 Uhr). Sat and Sun closed.
+rest_1878,Cédric,4,2,18:00,23:00,https://www.restaurant-cedric.de/,2026-12-04,confirmed,Kitchen acceptance until 19:30 (Küchenannahme bis 19:30 Uhr). Sat and Sun closed.
+rest_1878,Cédric,5,2,18:00,23:00,https://www.restaurant-cedric.de/,2026-12-04,confirmed,Kitchen acceptance until 19:30 (Küchenannahme bis 19:30 Uhr). Sat and Sun closed.
+rest_1848,Admiral,7,1,12:00,15:00,https://www.admiral-weisenheim.de/kontakt/,2026-12-04,confirmed,Lunch reservations until 12:30 at the latest.
+rest_1848,Admiral,3,2,,,https://www.admiral-weisenheim.de/kontakt/,2026-12-04,unclear,"Site prints only ab 18:00 Uhr, no closing time. Evening reservations until 19:00 at the latest. Summer break 24.08. to 13.09.2026."
+rest_1848,Admiral,4,2,,,https://www.admiral-weisenheim.de/kontakt/,2026-12-04,unclear,"Site prints only ab 18:00 Uhr, no closing time. Evening reservations until 19:00 at the latest. Summer break 24.08. to 13.09.2026."
+rest_1848,Admiral,5,2,,,https://www.admiral-weisenheim.de/kontakt/,2026-12-04,unclear,"Site prints only ab 18:00 Uhr, no closing time. Evening reservations until 19:00 at the latest. Summer break 24.08. to 13.09.2026."
+rest_1848,Admiral,6,2,,,https://www.admiral-weisenheim.de/kontakt/,2026-12-04,unclear,"Site prints only ab 18:00 Uhr, no closing time. Evening reservations until 19:00 at the latest. Summer break 24.08. to 13.09.2026."
+rest_1848,Admiral,7,2,,,https://www.admiral-weisenheim.de/kontakt/,2026-12-04,unclear,"Site prints only ab 18:00 Uhr, no closing time. Evening reservations until 19:00 at the latest. Summer break 24.08. to 13.09.2026."
+rest_1918,Gasthof Alex,7,1,11:30,13:30,https://www.gasthofalex.de/,2026-12-04,confirmed,"Sunday Landhausküche (traditional cooking), not the star menu. Wed to Sat star menu has a fixed start; see arrivals."
+rest_1855,Alte Überfahrt,2,2,18:00,22:00,https://www.alte-ueberfahrt.de/,2026-12-04,confirmed,Kitchen acceptance until 20:30.
+rest_1855,Alte Überfahrt,3,2,18:00,22:00,https://www.alte-ueberfahrt.de/,2026-12-04,confirmed,Kitchen acceptance until 20:30.
+rest_1855,Alte Überfahrt,4,2,18:00,22:00,https://www.alte-ueberfahrt.de/,2026-12-04,confirmed,Kitchen acceptance until 20:30.
+rest_1855,Alte Überfahrt,5,2,18:00,22:00,https://www.alte-ueberfahrt.de/,2026-12-04,confirmed,Kitchen acceptance until 20:30.
+rest_1855,Alte Überfahrt,6,2,18:00,22:00,https://www.alte-ueberfahrt.de/,2026-12-04,confirmed,Kitchen acceptance until 20:30.
+rest_1855,Alte Überfahrt,7,2,18:00,22:00,https://www.alte-ueberfahrt.de/,2026-12-04,confirmed,Kitchen acceptance until 20:30.
+rest_1855,Alte Überfahrt,6,1,12:00,15:00,https://www.alte-ueberfahrt.de/,2026-12-04,confirmed,Kitchen acceptance until 13:30.
+rest_1855,Alte Überfahrt,7,1,12:00,15:00,https://www.alte-ueberfahrt.de/,2026-12-04,confirmed,Kitchen acceptance until 13:30.
+rest_0231,Pietsch,,,,,https://robin-pietsch.de/restaurant-pietsch/,2026-12-04,unclear,"Only arrival and menu start given (Wed to Sat, arrival 19:00, start 19:15); see arrivals. Closed Sun to Tue."
+rest_2116,Zeitwerk,,,,,https://robin-pietsch.de/zeitwerk/,2026-12-04,unclear,"Only arrival and menu start given (Wed to Sat, arrival 19:00, start 19:15); see arrivals. Closed Sun to Tue."
+rest_0232,AURA by Alexander Herrmann & Tobias Bätz,,,,,https://www.herrmanns-posthotel.de/de/gourmetwelten/aura.html,2026-12-04,unclear,"Only menu start 18:00 given; Wed to Sat March to December, Thu to Sat in January and February; see arrivals."
+rest_2068,Shiraz,4,2,18:00,23:00,https://restaurant-shiraz.com/oeffnungszeiten-2/,2026-12-04,confirmed,"Kitchen orders until 19:30. Closed Mon to Wed. Holidays from 21.12.2026 (end date printed as 06.01.2026, likely meant 2027)."
+rest_2068,Shiraz,5,2,18:00,23:00,https://restaurant-shiraz.com/oeffnungszeiten-2/,2026-12-04,confirmed,"Kitchen orders until 19:30. Closed Mon to Wed. Holidays from 21.12.2026 (end date printed as 06.01.2026, likely meant 2027)."
+rest_2068,Shiraz,6,2,18:00,23:00,https://restaurant-shiraz.com/oeffnungszeiten-2/,2026-12-04,confirmed,"Kitchen orders until 19:30. Closed Mon to Wed. Holidays from 21.12.2026 (end date printed as 06.01.2026, likely meant 2027)."
+rest_2068,Shiraz,7,2,18:00,23:00,https://restaurant-shiraz.com/oeffnungszeiten-2/,2026-12-04,confirmed,"Kitchen orders until 19:30. Closed Mon to Wed. Holidays from 21.12.2026 (end date printed as 06.01.2026, likely meant 2027)."
+rest_2068,Shiraz,7,1,12:00,15:30,https://restaurant-shiraz.com/oeffnungszeiten-2/,2026-12-04,confirmed,Kitchen orders until 12:30.
+rest_1970,KUNO 1408,3,2,18:00,22:00,https://www.restaurant-kuno.de/,2026-12-04,confirmed,Last acceptance 20:00. Closed on public holidays. Holidays 23.12.2026 to 09.01.2027.
+rest_1970,KUNO 1408,4,2,18:00,22:00,https://www.restaurant-kuno.de/,2026-12-04,confirmed,Last acceptance 20:00. Closed on public holidays. Holidays 23.12.2026 to 09.01.2027.
+rest_1970,KUNO 1408,5,2,18:00,22:00,https://www.restaurant-kuno.de/,2026-12-04,confirmed,Last acceptance 20:00. Closed on public holidays. Holidays 23.12.2026 to 09.01.2027.
+rest_1970,KUNO 1408,6,2,18:00,22:00,https://www.restaurant-kuno.de/,2026-12-04,confirmed,Last acceptance 20:00. Closed on public holidays. Holidays 23.12.2026 to 09.01.2027.
+rest_2010,MiZAR,3,2,18:45,23:30,https://restaurant-mizar.de/,2026-12-04,confirmed,Guests arrive between 18:45 and 19:00 (Ankunft der Gäste). Closed Sun to Tue.
+rest_2010,MiZAR,4,2,18:45,23:30,https://restaurant-mizar.de/,2026-12-04,confirmed,Guests arrive between 18:45 and 19:00 (Ankunft der Gäste). Closed Sun to Tue.
+rest_2010,MiZAR,5,2,18:45,23:30,https://restaurant-mizar.de/,2026-12-04,confirmed,Guests arrive between 18:45 and 19:00 (Ankunft der Gäste). Closed Sun to Tue.
+rest_2010,MiZAR,6,2,18:45,23:30,https://restaurant-mizar.de/,2026-12-04,confirmed,Guests arrive between 18:45 and 19:00 (Ankunft der Gäste). Closed Sun to Tue.
+rest_1851,Alt Wyk,2,2,18:00,22:00,https://www.alt-wyk.de/oeffnungszeiten,2026-12-04,confirmed,Closed Sun and Mon. Holidays 2026 include 17.11. to 15.12.
+rest_1851,Alt Wyk,3,2,18:00,22:00,https://www.alt-wyk.de/oeffnungszeiten,2026-12-04,confirmed,Closed Sun and Mon. Holidays 2026 include 17.11. to 15.12.
+rest_1851,Alt Wyk,4,2,18:00,22:00,https://www.alt-wyk.de/oeffnungszeiten,2026-12-04,confirmed,Closed Sun and Mon. Holidays 2026 include 17.11. to 15.12.
+rest_1851,Alt Wyk,5,2,18:00,22:00,https://www.alt-wyk.de/oeffnungszeiten,2026-12-04,confirmed,Closed Sun and Mon. Holidays 2026 include 17.11. to 15.12.
+rest_1851,Alt Wyk,6,2,18:00,22:00,https://www.alt-wyk.de/oeffnungszeiten,2026-12-04,confirmed,Closed Sun and Mon. Holidays 2026 include 17.11. to 15.12.
+rest_0233,Le Cerf,4,2,18:30,22:30,https://schlosshotel-friedrichsruhe.de/gourmet-restaurant-le-cerf/,2026-12-04,confirmed,Orders until 20:30.
+rest_0233,Le Cerf,5,2,18:30,22:30,https://schlosshotel-friedrichsruhe.de/gourmet-restaurant-le-cerf/,2026-12-04,confirmed,Orders until 20:30.
+rest_0233,Le Cerf,6,2,18:30,22:30,https://schlosshotel-friedrichsruhe.de/gourmet-restaurant-le-cerf/,2026-12-04,confirmed,Orders until 20:30.

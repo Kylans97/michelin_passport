@@ -1,0 +1,43 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_0179,ES:SENZ,has_rooms,yes,text,"es:senz Dine & Sleep ... 1 Nacht, Preis pro Person ab 504€",https://www.das-achental.com/de/es-senz-edip-sigl.html,2026-12-04,
+rest_1900,Eckert | Fine Dining,garden,yes,text,"Bei schönem Wetter servieren wir im Garten, dieselbe Küche, nur mit Vogelgezwitscher.",https://www.eckert-grenzach.de/restaurant,2026-12-04,
+rest_1900,Eckert | Fine Dining,has_rooms,yes,text,Bleib länger. 45 Zimmer & eine Suite.,https://www.eckert-grenzach.de/,2026-12-04,
+rest_1900,Eckert | Fine Dining,wine_by_glass,yes,text,WEINREISE ein Glas pro Gang,https://www.eckert-grenzach.de/karte/lieblingsmomente,2026-12-04,
+rest_2014,Mühlenhelle,has_rooms,yes,text,"Denn unter unserem Dach finden Sie nicht nur ein Restaurant und Bistro, sondern auch ein 4-Sterne-Hotel.",https://www.muehlenhelle.de/,2026-12-04,
+rest_2014,Mühlenhelle,children_welcome,yes,text,"Die Gelegenheit für unsere kleinen Gäste, sich zwischen den Gängen auf dem Spielplatz im Garten auszutoben",https://www.muehlenhelle.de/essen-trinken/,2026-12-04,Said of the bistro; children menu also offered.
+rest_2014,Mühlenhelle,garden,yes,text,bei schönem Wetter auch auf der idyllischen Gartenterrasse unter weißen Sonnenschirmen,https://www.muehlenhelle.de/essen-trinken/,2026-12-04,Said of the bistro.
+rest_2074,Speiseberg,dinner_minutes,240,text,Ihr Menü / Aufenthalt kann bis zu 4 Stunden dauern.,https://bergschenke-halle.com/speiseberg/,2026-12-04,Stated as up to 4 hours.
+rest_2034,Ratsstuben,has_rooms,yes,text,Seit 1811 ist unser Ratshotel im historischen Stadtkern von Haltern eine beliebte Anlaufstelle für Genießer.,https://hotel-haltern.de/,2026-12-04,
+rest_0198,100/200 Kitchen,open_kitchen,yes,text,Das Glorie liegt auf der Empore über der offenen Küche des 100/200 kitchen.,https://www.100200.kitchen/faq,2026-12-04,
+rest_0198,100/200 Kitchen,children_welcome,yes,text,"Sind Kinder willkommen? Ja, herzlich gerne.",https://www.100200.kitchen/faq,2026-12-04,
+rest_0198,100/200 Kitchen,wine_by_glass,yes,text,"Alternativ wählen Sie aus der Weinkarte, flaschen- oder glasweise",https://www.100200.kitchen/faq,2026-12-04,
+rest_0198,100/200 Kitchen,own_produce,yes,text,Der Winter endet mit der Schlachtung unserer eigenen Rinder,https://www.100200.kitchen/essen,2026-12-04,
+rest_0198,100/200 Kitchen,view,city,text,begleitet von einem einzigartigen Blick auf Hamburg.,https://www.100200.kitchen/essen,2026-12-04,Said in the New Year event text.
+rest_1858,Arc Restaurant,own_produce,yes,text,"We grow, harvest, preserve and love Hamburg’s region.",https://www.arcrestaurant.de/menu,2026-12-04,
+rest_1861,Atlantic Restaurant,dress_code,smart,text,Kleiderordnung: Smart Casual,https://www.atlantic.de/taste/,2026-12-04,
+rest_1861,Atlantic Restaurant,dogs_welcome,no,text,"Bitte haben Sie Verständnis dafür, dass in unserem Restaurant keine Hunde gestattet sind.",https://www.atlantic.de/taste/,2026-12-04,
+rest_1861,Atlantic Restaurant,view,water,text,der Blick hinaus auf die Außenalster im herzlichen Ambiente des Restaurants,https://www.atlantic.de/taste/,2026-12-04,
+rest_1861,Atlantic Restaurant,has_rooms,yes,text,Dieses ureigene Konzept unseres Grandhotels spiegelt sich auch in den Restaurationen ... wider,https://www.atlantic.de/taste/,2026-12-04,
+rest_0199,bianc,,,,,,2026-12-04,No website in input; nothing read.
+rest_1922,GLORIE,open_kitchen,yes,text,Auf der Empore über der offenen Küche wählen Sie selbst,https://www.glorie.kitchen/,2026-12-04,
+rest_1922,GLORIE,view,city,text,"Der Blick wandert ... hinunter zum Molteni-Herd, hinaus zu den Zügen und hinüber zur Stadt.",https://www.glorie.kitchen/,2026-12-04,
+rest_1931,HAEBEL,,,,,,2026-12-04,Site under construction; no stated facts. Restaurant announced to close 31.12.2026.
+rest_1942,Heimatjuwel,,,,,https://heimatjuwel.de/,2026-12-04,No stated facts for the deep-read features on the pages read.
+rest_1956,Jellyfish,children_welcome,yes,text,Kinder sind bei uns herzlich willkommen.,https://jellyfish-restaurant.de/faq/,2026-12-04,
+rest_1956,Jellyfish,dogs_welcome,yes,text,"Ja, Hunde sind bei uns willkommen.",https://jellyfish-restaurant.de/faq/,2026-12-04,
+rest_1956,Jellyfish,wheelchair_access,yes,text,Unser Restaurant ist im Innenbereich barrierefrei gestaltet. Am Eingang befindet sich eine kleine Stufe,https://jellyfish-restaurant.de/faq/,2026-12-04,Small step at the entrance; larger wheelchairs may have limits.
+rest_1956,Jellyfish,dinner_minutes,210,text,"empfehlen wir, etwa drei bis vier Stunden einzuplanen.",https://jellyfish-restaurant.de/faq/,2026-12-04,"Stated as three to four hours; midpoint used, review."
+rest_1967,Koer,,,,,,2026-12-04,No stated facts for the deep-read features on the pages read.
+rest_0200,Lakeside,,,,Die Gaumenfreuden ... werden hier oben wunderbar ergänzt durch den fast grenzenlosen Blick aus den bodentiefen Panoramafenstern.,https://www.thefontenay.com/restaurants-bar/lakeside-restaurant/,2026-12-04,"A panoramic view is stated but not its kind (water, city), so no view row; quote kept for review."
+rest_1981,Landhaus Scherrer,children_welcome,yes,text,Kindergerichte mit Pfiff,https://landhausscherrer.de/speisekarte/,2026-12-04,Children dishes on the menu.
+rest_1990,LISBETH,,,,,,2026-12-04,No stated facts for the deep-read features on the pages read.
+rest_2026,Petit Amour,,,,,,2026-12-04,No stated facts for the deep-read features on the homepage.
+rest_2029,Piment,,,,,,2026-12-04,No stated facts for the deep-read features on the pages read.
+rest_0180,Restaurant Haerlin,wine_by_glass,yes,text,"WINES VIA CORAVIN ... 90,-/100ml",https://restaurant-haerlin.de/en/menu.html,2026-12-04,
+rest_0180,Restaurant Haerlin,has_rooms,yes,text,Dining & Stay,https://restaurant-haerlin.de/en/home.html,2026-12-04,Experience links to Fairmont hotel room booking.
+rest_0181,The Table Kevin Fehling,dress_code,casual,text,"Im „The Table“ gibt es keinen festen Dresscode. Kommen Sie gerne in der Kleidung, in der Sie sich wohlfühlen.",https://the-table-hamburg.de/faqs/,2026-12-04,"No fixed dress code stated; casual is our reading, review."
+rest_0181,The Table Kevin Fehling,dogs_welcome,no,text,Die Mitnahme von Hunden ist leider nicht gestattet.,https://the-table-hamburg.de/faqs/,2026-12-04,
+rest_0181,The Table Kevin Fehling,dinner_minutes,210,text,Ein Besuch im „The Table“ dauert ungefähr dreieinhalb Stunden.,https://the-table-hamburg.de/faqs/,2026-12-04,
+rest_2115,Zeik,open_kitchen,yes,text,Ob mit Blick auf unsere offene Küche oder bei einem Glas Wein im Sommer auf der Terrasse,https://zeik.de/,2026-12-04,
+rest_2115,Zeik,dinner_minutes,225,text,"Das Menü dauert 3,5 – 4 Stunden.",https://zeik.de/reservieren/,2026-12-04,"Stated as 3.5 to 4 hours; midpoint used, review."
+rest_1935,Handwerk,open_kitchen,yes,text,Eine offene Küche – Fine Dining für alle Sinne.,https://www.handwerk-hannover.com,2026-12-04,

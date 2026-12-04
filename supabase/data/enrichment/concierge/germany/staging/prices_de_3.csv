@@ -1,0 +1,83 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_2024,pars Restaurant,dinner_menu,Unser Menü,135,EUR,5,yes,,,https://www.pars.berlin/unser-menu,2026-12-04,confirmed,'5 wechselnde Servings mit Brot und Kleinigkeiten dazwischen'. Restaurant closes after 20 December 2026.
+rest_2024,pars Restaurant,pairing,Wein,95,EUR,,yes,,,https://www.pars.berlin/unser-menu,2026-12-04,confirmed,
+rest_2024,pars Restaurant,pairing,Alkoholfrei,83,EUR,,yes,,,https://www.pars.berlin/unser-menu,2026-12-04,confirmed,
+rest_0177,Rutz,dinner_menu,"Inspirationsmenü Natur & Aromen, 13 Inspirationen",360,€,,,,,https://rutz-restaurant.de/,2026-12-04,confirmed,Same price for the vegetarian version. Prices marked 'Preisänderungen vorbehalten'.
+rest_0177,Rutz,dinner_menu,"Inspirationsmenü Natur & Aromen, 12 Inspirationen",340,€,,,,,https://rutz-restaurant.de/,2026-12-04,confirmed,Without 'Unsere Handschrift pur'. Same price for the vegetarian version.
+rest_0177,Rutz,dinner_menu,"Berlin Size Menü, 11 Inspirationen",260,€,6,,,,https://rutz-restaurant.de/berlin-size-menu-deutsch/,2026-12-04,confirmed,'sechs Gänge aus dem regulären Inspirationsmenü'; daily numbers strictly limited.
+rest_0177,Rutz,pairing,7-Glas-Weinbegleitung,179,€,,,,,https://rutz-restaurant.de/,2026-12-04,confirmed,
+rest_0177,Rutz,pairing,8-Glas-Weinbegleitung,201,€,,,,,https://rutz-restaurant.de/,2026-12-04,confirmed,
+rest_0177,Rutz,pairing,9-Glas-Weinbegleitung,231,€,,,,,https://rutz-restaurant.de/,2026-12-04,confirmed,
+rest_0193,Tim Raue,dinner_menu,Kolibri x Berlin,292,EUR,,,,,https://tim-raue.com/wp-content/uploads/2026/10/KOLIBRI_DE.pdf,2026-12-04,confirmed,Written as '292 euro inkl. 7% mwst.'
+rest_0193,Tim Raue,dinner_menu,Koi,292,EUR,,,,,https://tim-raue.com/wp-content/uploads/2026/10/KOI_DE.pdf,2026-12-04,confirmed,Written as '292 euro inkl. 7 % mwst.'
+rest_0193,Tim Raue,pairing,Kolibri: deutsche Getränkebegleitung,168,EUR,,,,,https://tim-raue.com/wp-content/uploads/2026/10/KOLIBRI_DE.pdf,2026-12-04,confirmed,"'ab 168 euro', a starting price."
+rest_0193,Tim Raue,pairing,Kolibri: Premiumbegleitung,308,EUR,,,,,https://tim-raue.com/wp-content/uploads/2026/10/KOLIBRI_DE.pdf,2026-12-04,confirmed,"'ab 308 euro', a starting price."
+rest_0193,Tim Raue,pairing,Koi: Getränkebegleitung,188,EUR,,,,,https://tim-raue.com/wp-content/uploads/2026/10/KOI_DE.pdf,2026-12-04,confirmed,"'ab 188 euro', a starting price."
+rest_0193,Tim Raue,pairing,Koi: Premiumbegleitung,328,EUR,,,,,https://tim-raue.com/wp-content/uploads/2026/10/KOI_DE.pdf,2026-12-04,confirmed,"'ab 328 euro', a starting price."
+rest_0193,Tim Raue,pairing,Alkoholfreie Getränkebegleitung,98,EUR,,,,,https://tim-raue.com/wp-content/uploads/2026/10/KOLIBRI_DE.pdf,2026-12-04,confirmed,"'ab 98 euro', individually arranged; same on both menus. Vegan and Early Kolibri menu PDFs not read."
+rest_2097,tulus lotrek,dinner_menu,MENU (omnivor oder vegetarisch),239,none,,yes,,,https://www.tuluslotrek.de/,2026-12-04,confirmed,'MENU 239 p.P.'; footer states 'Alle Preise in Euro inkl. MwSt.'; filtered water included.
+rest_2097,tulus lotrek,pairing,Getränkebegleitung mit Alkohol,137,none,,yes,,,https://www.tuluslotrek.de/,2026-12-04,confirmed,Footer states prices in euro.
+rest_2097,tulus lotrek,pairing,Getränkebegleitung alkoholfrei,99,none,,yes,,,https://www.tuluslotrek.de/,2026-12-04,confirmed,Footer states prices in euro.
+rest_1994,Maerz - Das Restaurant,dinner_menu,Menü Heimweh | Fernweh (Menü komplett),169,none,,,,,https://www.maerzundmaerz.de/de/speisekarte/speisekarte-restaurant.pdf?rev=1769021152,2026-12-04,confirmed,PDF internal title 'Herbst 2025'; it is the menu linked from the current site.
+rest_1994,Maerz - Das Restaurant,pairing,Weinbegleitung,79,none,,,,,https://www.maerzundmaerz.de/de/speisekarte/speisekarte-restaurant.pdf?rev=1769021152,2026-12-04,confirmed,
+rest_1994,Maerz - Das Restaurant,pairing,alkoholfreie Menübegleitung,59,none,,,,,https://www.maerzundmaerz.de/de/speisekarte/speisekarte-restaurant.pdf?rev=1769021152,2026-12-04,confirmed,
+rest_2055,Schockes Küche,dinner_menu,"Menü Feld, Wiese & Meer",169,€,5,yes,,,https://schockes-laurentiushof.de/schockes-kuche-restaurant-in-birkweiler/,2026-12-04,confirmed,
+rest_2055,Schockes Küche,dinner_menu,"Menü Feld, Wiese & Meer",184,€,6,yes,,,https://schockes-laurentiushof.de/schockes-kuche-restaurant-in-birkweiler/,2026-12-04,confirmed,
+rest_2055,Schockes Küche,dinner_menu,"Menü Feld, Wiese & Meer",197,€,7,yes,,,https://schockes-laurentiushof.de/schockes-kuche-restaurant-in-birkweiler/,2026-12-04,confirmed,
+rest_2055,Schockes Küche,dinner_menu,Menü Landhausküche,89,€,3,,,,https://schockes-laurentiushof.de/schockes-kuche-restaurant-in-birkweiler/,2026-12-04,confirmed,"Vorspeise, Hauptgang, Dessert; offered since 29 October 2026."
+rest_2055,Schockes Küche,dinner_menu,Menü Landhausküche,109,€,4,,,,https://schockes-laurentiushof.de/schockes-kuche-restaurant-in-birkweiler/,2026-12-04,confirmed,
+rest_2055,Schockes Küche,lunch_menu,Samstagslunch,89,€,3,yes,,,https://schockes-laurentiushof.de/schockes-kuche-restaurant-in-birkweiler/,2026-12-04,confirmed,Only on selected Saturdays.
+rest_2070,Solo Du,dinner_menu,6-Gang-Menü,165,€,6,,,,https://www.kulturhof.bayern/solo-du/speisekarte/,2026-12-04,confirmed,Same price for the vegetarian menu.
+rest_2070,Solo Du,dinner_menu,8-Gang-Menü,185,€,8,,,,https://www.kulturhof.bayern/solo-du/speisekarte/,2026-12-04,confirmed,Same price for the vegetarian menu.
+rest_2070,Solo Du,pairing,Weinbegleitung,96,€,,,,,https://www.kulturhof.bayern/solo-du/speisekarte/,2026-12-04,confirmed,
+rest_2070,Solo Du,pairing,Alkoholfreie Begleitung,65,€,,,,,https://www.kulturhof.bayern/solo-du/speisekarte/,2026-12-04,confirmed,
+rest_2001,Masters,dinner_menu,4 Gang Menü,135,€,4,,,,https://www.restaurant-masters.de/wp-content/uploads/sites/6/2026/11/Menuekarte_Multicolore-10_26_sort-2.pdf,2026-12-04,confirmed,
+rest_2001,Masters,dinner_menu,5 Gang Menü,150,€,5,,,,https://www.restaurant-masters.de/wp-content/uploads/sites/6/2026/11/Menuekarte_Multicolore-10_26_sort-2.pdf,2026-12-04,confirmed,
+rest_2001,Masters,dinner_menu,6 Gang Menü,165,€,6,,,,https://www.restaurant-masters.de/wp-content/uploads/sites/6/2026/11/Menuekarte_Multicolore-10_26_sort-2.pdf,2026-12-04,confirmed,
+rest_2001,Masters,other,4 Gang Menü mit Weinbegleitung,195,€,4,,yes,,https://www.restaurant-masters.de/wp-content/uploads/sites/6/2026/11/Menuekarte_Multicolore-10_26_sort-2.pdf,2026-12-04,unclear,"Second price printed after '|'; read as menu including wine pairing from the heading 'Menü | Weinbegleitung', not stated in words."
+rest_2001,Masters,other,5 Gang Menü mit Weinbegleitung,220,€,5,,yes,,https://www.restaurant-masters.de/wp-content/uploads/sites/6/2026/11/Menuekarte_Multicolore-10_26_sort-2.pdf,2026-12-04,unclear,"Second price printed after '|'; read as menu including wine pairing from the heading 'Menü | Weinbegleitung', not stated in words."
+rest_2001,Masters,other,6 Gang Menü mit Weinbegleitung,245,€,6,,yes,,https://www.restaurant-masters.de/wp-content/uploads/sites/6/2026/11/Menuekarte_Multicolore-10_26_sort-2.pdf,2026-12-04,unclear,"Second price printed after '|'; read as menu including wine pairing from the heading 'Menü | Weinbegleitung', not stated in words."
+rest_2090,The First,dinner_menu,Menü,150,€,5,,,,https://restaurant-thefirst.de/wp-content/uploads/sites/9/2026/11/Speisekarte-The-First-No.36b.pdf,2026-12-04,confirmed,Five courses per the homepage and the menu; 'Menüupgrade +24€'.
+rest_2090,The First,pairing,Weinbegleitung,70,€,,,,,https://restaurant-thefirst.de/wp-content/uploads/sites/9/2026/11/Speisekarte-The-First-No.36b.pdf,2026-12-04,confirmed,
+rest_1934,Hämmerle's Restaurant,dinner_menu,Chef`s Table Abendmenü,149,€,,,,,https://haemmerles.de/restaurant-barrique/,2026-12-04,confirmed,
+rest_1934,Hämmerle's Restaurant,lunch_menu,Chef`s Table Mittagsmenü,98,€,,,,,https://haemmerles.de/restaurant-barrique/,2026-12-04,confirmed,
+rest_2092,Theodor's,dinner_menu,4 Gang Menü (ohne II. & IV.),145,€,4,,,,https://theodors-restaurant.de/speisekarte/,2026-12-04,confirmed,
+rest_2092,Theodor's,dinner_menu,5 Gang Menü (ohne IV.),175,€,5,,,,https://theodors-restaurant.de/speisekarte/,2026-12-04,confirmed,
+rest_2092,Theodor's,dinner_menu,6 Gang Menü,195,€,6,,,,https://theodors-restaurant.de/speisekarte/,2026-12-04,confirmed,
+rest_1974,La Cuisine Rademacher,dinner_menu,Menu,185,none,,,,,https://la-cuisine-koeln.de/wp-content/uploads/2026/11/Menue-November-2026.pdf,2026-12-04,confirmed,
+rest_1974,La Cuisine Rademacher,pairing,Weinbegleitung,95,none,,,,,https://la-cuisine-koeln.de/wp-content/uploads/2026/11/Menue-November-2026.pdf,2026-12-04,confirmed,
+rest_1974,La Cuisine Rademacher,pairing,Alkoholfreie Weinbegleitung,75,none,,,,,https://la-cuisine-koeln.de/wp-content/uploads/2026/11/Menue-November-2026.pdf,2026-12-04,confirmed,
+rest_1974,La Cuisine Rademacher,dinner_menu,Menu du Prestige,260,none,,,,,https://la-cuisine-koeln.de/wp-content/uploads/2026/11/Menue-Prestige-November-2026.pdf,2026-12-04,confirmed,
+rest_1974,La Cuisine Rademacher,pairing,Prestige Weinbegleitung,185,none,,,,,https://la-cuisine-koeln.de/wp-content/uploads/2026/11/Menue-Prestige-November-2026.pdf,2026-12-04,confirmed,
+rest_1974,La Cuisine Rademacher,lunch_menu,"Lunch Menu, 5-Gang Menü",90,none,5,,,,https://la-cuisine-koeln.de/wp-content/uploads/2026/11/Lunch-Menue-November-2026.pdf,2026-12-04,confirmed,Wine pairing on request. Holiday prices may differ.
+rest_1984,Le Moissonnier Bistro,lunch_menu,4-Gang Menü,145,EUR,4,yes,,,https://www.lemoissonnier.de/Le-Moissonnier-Bistro/SPEISEKARTE/,2026-12-04,confirmed,"'à 145.00 Euro p.P. bis 149.50', so a range up to 149.50. Wine pairing bookable."
+rest_1984,Le Moissonnier Bistro,dinner_menu,Les Vendredis de Vincent (Überraschungs-Menü),185,€,5,yes,,,https://www.lemoissonnier.de/Le-Moissonnier-Bistro/OEFFNUNGSZEITEN-INFORMATIONEN/,2026-12-04,confirmed,"Friday evening only, 'zur Zeit für 185.-€ pro Person'; separate wine pairing, price variable."
+rest_2003,maximilian lorenz,dinner_menu,"Menü 1, Nose to Fin: Fisch und Fleisch",175,EUR,6,,,,https://maximilianlorenz.de/speisekarte-restaurant-maximilian-lorenz/,2026-12-04,confirmed,Written as '175 Euro'.
+rest_2003,maximilian lorenz,dinner_menu,"Menü 2, Vegetarisches Menü: Vom Blatt bis Wurzel",135,EUR,6,,,,https://maximilianlorenz.de/speisekarte-restaurant-maximilian-lorenz/,2026-12-04,confirmed,Written as '135 Euro'.
+rest_2003,maximilian lorenz,pairing,Weinbegleitung,109,EUR,,,,,https://maximilianlorenz.de/speisekarte-restaurant-maximilian-lorenz/,2026-12-04,confirmed,'+109 Euro'.
+rest_2003,maximilian lorenz,pairing,Alkoholfreie Weinbegleitung,99,EUR,,,,,https://maximilianlorenz.de/speisekarte-restaurant-maximilian-lorenz/,2026-12-04,confirmed,'+ 99 Euro'.
+rest_2016,NeoBiota,dinner_menu,4-Gang Menü,140,€,4,,no,,https://www.restaurant-neobiota.de/faq,2026-12-04,confirmed,Tue to Fri only; 'ohne Getränke'.
+rest_2016,NeoBiota,dinner_menu,6-Gang Menü,175,€,6,,no,,https://www.restaurant-neobiota.de/faq,2026-12-04,confirmed,
+rest_2016,NeoBiota,dinner_menu,8-Gang Menü,195,€,8,,no,,https://www.restaurant-neobiota.de/faq,2026-12-04,confirmed,
+rest_2016,NeoBiota,pairing,4-Gang Getränkebegleitung,50,€,4,,,,https://www.restaurant-neobiota.de/faq,2026-12-04,confirmed,"0,1l per course, water flat rate and coffee or tea; alcoholic or alcohol free."
+rest_2016,NeoBiota,pairing,6-Gang Getränkebegleitung,70,€,6,,,,https://www.restaurant-neobiota.de/faq,2026-12-04,confirmed,"0,1l per course, water flat rate and coffee or tea; alcoholic or alcohol free."
+rest_2016,NeoBiota,pairing,8-Gang Getränkebegleitung,85,€,8,,,,https://www.restaurant-neobiota.de/faq,2026-12-04,confirmed,"0,1l per course, water flat rate and coffee or tea; alcoholic or alcohol free."
+rest_0205,Ox & Klee,dinner_menu,The Art of Taste,260,€,,,,,https://oxundklee.de/,2026-12-04,confirmed,Price shown in the booking tool.
+rest_0205,Ox & Klee,dinner_menu,The Art of Taste (Vegetarisch),245,€,,,,,https://oxundklee.de/,2026-12-04,confirmed,Price shown in the booking tool.
+rest_0205,Ox & Klee,dinner_menu,The Art of Taste – Kitchen Experience,310,€,,,,,https://oxundklee.de/,2026-12-04,confirmed,Price shown in the booking tool.
+rest_0205,Ox & Klee,dinner_menu,The Art of Taste – Kitchen Experience (Vegetarisch),295,€,,,,,https://oxundklee.de/,2026-12-04,confirmed,Price shown in the booking tool.
+rest_0205,Ox & Klee,pairing,Weinbegleitung Alpha-Omega,130,€,,yes,,,https://oxundklee.de/faq-information-ueber-das-oxklee/,2026-12-04,confirmed,'Für 10 Akte 80 € p.P.'; which menu has 10 acts is not stated.
+rest_0205,Ox & Klee,pairing,Alkoholfreie Getränkebegleitung,80,€,,yes,,,https://oxundklee.de/faq-information-ueber-das-oxklee/,2026-12-04,confirmed,'Für 10 Akte 40 €'.
+rest_2031,Pottkind,dinner_menu,Carte-Blanche-Menü,150,€,6,yes,,,https://www.restaurant-pottkind.de/deutsch,2026-12-04,confirmed,
+rest_2031,Pottkind,pairing,Weinbegleitung,80,€,6,,,,https://www.restaurant-pottkind.de/deutsch,2026-12-04,confirmed,"6 glasses of 0,1l."
+rest_2031,Pottkind,pairing,Alkoholfreie Getränkebegleitung,80,€,6,,,,https://www.restaurant-pottkind.de/deutsch,2026-12-04,confirmed,"6 glasses of 0,1l."
+rest_2049,Sahila - The Restaurant,dinner_menu,Menü 6 Gang,185,EUR,6,,,,https://sahila-restaurant.de/speisekarte/,2026-12-04,confirmed,Written as '185 Euro'.
+rest_2049,Sahila - The Restaurant,dinner_menu,Menü 7 Gang,199,EUR,7,,,,https://sahila-restaurant.de/speisekarte/,2026-12-04,confirmed,Written as '199 Euro'.
+rest_2049,Sahila - The Restaurant,lunch_menu,Donnerstagmittag: Business Lunch,89,EUR,3,,,,https://sahila-restaurant.de/speisekarte/,2026-12-04,confirmed,Thursday lunch.
+rest_2049,Sahila - The Restaurant,lunch_menu,Samstagmittag: Leichte Küche,120,EUR,4,,,,https://sahila-restaurant.de/speisekarte/,2026-12-04,confirmed,Saturday lunch.
+rest_2084,taku,dinner_menu,Menü in 6 Gängen,165,EUR,6,,,,https://www.taku.de,2026-12-04,confirmed,
+rest_2084,taku,pairing,Weinbegleitung (6 Gänge),120,EUR,6,,,,https://www.taku.de,2026-12-04,confirmed,
+rest_2084,taku,pairing,Prestige Weinbegleitung (6 Gänge),195,EUR,6,,,,https://www.taku.de,2026-12-04,confirmed,
+rest_2084,taku,dinner_menu,Menü in 4 Gängen,121,EUR,4,,,,https://www.taku.de,2026-12-04,confirmed,Without Jakobsmuschel and Karaage.
+rest_2084,taku,pairing,Weinbegleitung (4 Gänge),85,EUR,4,,,,https://www.taku.de,2026-12-04,confirmed,
+rest_2084,taku,pairing,Prestige Weinbegleitung (4 Gänge),120,EUR,4,,,,https://www.taku.de,2026-12-04,confirmed,

@@ -1,0 +1,108 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0179,ES:SENZ,3,2,18:30,23:00,https://www.das-achental.com/de/es-senz-edip-sigl.html,2026-12-04,confirmed,
+rest_0179,ES:SENZ,4,2,18:30,23:00,https://www.das-achental.com/de/es-senz-edip-sigl.html,2026-12-04,confirmed,
+rest_0179,ES:SENZ,5,2,18:30,23:00,https://www.das-achental.com/de/es-senz-edip-sigl.html,2026-12-04,confirmed,
+rest_0179,ES:SENZ,6,2,18:30,23:00,https://www.das-achental.com/de/es-senz-edip-sigl.html,2026-12-04,confirmed,
+rest_1900,Eckert | Fine Dining,3,1,12:00,13:30,https://www.eckert-grenzach.de/restaurant,2026-12-04,confirmed,
+rest_1900,Eckert | Fine Dining,4,1,12:00,13:30,https://www.eckert-grenzach.de/restaurant,2026-12-04,confirmed,
+rest_1900,Eckert | Fine Dining,5,1,12:00,13:30,https://www.eckert-grenzach.de/restaurant,2026-12-04,confirmed,
+rest_1900,Eckert | Fine Dining,7,1,12:00,13:30,https://www.eckert-grenzach.de/restaurant,2026-12-04,confirmed,
+rest_1900,Eckert | Fine Dining,3,2,18:30,20:30,https://www.eckert-grenzach.de/restaurant,2026-12-04,confirmed,
+rest_1900,Eckert | Fine Dining,4,2,18:30,20:30,https://www.eckert-grenzach.de/restaurant,2026-12-04,confirmed,
+rest_1900,Eckert | Fine Dining,5,2,18:30,20:30,https://www.eckert-grenzach.de/restaurant,2026-12-04,confirmed,
+rest_1900,Eckert | Fine Dining,6,2,18:30,20:30,https://www.eckert-grenzach.de/restaurant,2026-12-04,confirmed,
+rest_1900,Eckert | Fine Dining,7,2,18:30,20:30,https://www.eckert-grenzach.de/restaurant,2026-12-04,confirmed,
+rest_2014,Mühlenhelle,7,1,12:00,14:00,https://www.muehlenhelle.de/,2026-12-04,confirmed,Sonn- und feiertags zusätzlich von 12.00 bis 14.00 Uhr.
+rest_2014,Mühlenhelle,4,2,,,https://www.muehlenhelle.de/,2026-12-04,confirmed,"Restaurant kitchen times: Do bis So ab 18.00 Uhr, no closing time given."
+rest_2014,Mühlenhelle,5,2,,,https://www.muehlenhelle.de/,2026-12-04,confirmed,"Restaurant kitchen times: Do bis So ab 18.00 Uhr, no closing time given."
+rest_2014,Mühlenhelle,6,2,,,https://www.muehlenhelle.de/,2026-12-04,confirmed,"Restaurant kitchen times: Do bis So ab 18.00 Uhr, no closing time given."
+rest_2014,Mühlenhelle,7,2,,,https://www.muehlenhelle.de/,2026-12-04,confirmed,"Restaurant kitchen times: Do bis So ab 18.00 Uhr, no closing time given."
+rest_2074,Speiseberg,3,2,,,https://bergschenke-halle.com/speiseberg/,2026-12-04,confirmed,"Only arrival 18:30 to 19:00 and menu start 19:15 given; evening usually until 23:00 or 23:30, no fixed closing time."
+rest_2074,Speiseberg,4,2,,,https://bergschenke-halle.com/speiseberg/,2026-12-04,confirmed,"Only arrival 18:30 to 19:00 and menu start 19:15 given; evening usually until 23:00 or 23:30, no fixed closing time."
+rest_2074,Speiseberg,5,2,,,https://bergschenke-halle.com/speiseberg/,2026-12-04,confirmed,"Only arrival 18:30 to 19:00 and menu start 19:15 given; evening usually until 23:00 or 23:30, no fixed closing time."
+rest_2074,Speiseberg,6,2,,,https://bergschenke-halle.com/speiseberg/,2026-12-04,confirmed,"Only arrival 18:30 to 19:00 and menu start 19:15 given; evening usually until 23:00 or 23:30, no fixed closing time."
+rest_2034,Ratsstuben,2,2,18:30,22:00,https://hotel-haltern.de/ratsstuben/,2026-12-04,confirmed,
+rest_2034,Ratsstuben,3,2,18:30,22:00,https://hotel-haltern.de/ratsstuben/,2026-12-04,confirmed,
+rest_2034,Ratsstuben,4,2,18:30,22:00,https://hotel-haltern.de/ratsstuben/,2026-12-04,confirmed,
+rest_2034,Ratsstuben,5,2,18:30,22:00,https://hotel-haltern.de/ratsstuben/,2026-12-04,confirmed,
+rest_2034,Ratsstuben,6,2,18:30,22:00,https://hotel-haltern.de/ratsstuben/,2026-12-04,confirmed,
+rest_0198,100/200 Kitchen,1,2,,,https://www.100200.kitchen/,2026-12-04,confirmed,"Donnerstag bis Montag ab 18:30 Uhr, no closing time. A Kleiner Lunch exists but no lunch days or times are given."
+rest_0198,100/200 Kitchen,4,2,,,https://www.100200.kitchen/,2026-12-04,confirmed,"Donnerstag bis Montag ab 18:30 Uhr, no closing time. A Kleiner Lunch exists but no lunch days or times are given."
+rest_0198,100/200 Kitchen,5,2,,,https://www.100200.kitchen/,2026-12-04,confirmed,"Donnerstag bis Montag ab 18:30 Uhr, no closing time. A Kleiner Lunch exists but no lunch days or times are given."
+rest_0198,100/200 Kitchen,6,2,,,https://www.100200.kitchen/,2026-12-04,confirmed,"Donnerstag bis Montag ab 18:30 Uhr, no closing time. A Kleiner Lunch exists but no lunch days or times are given."
+rest_0198,100/200 Kitchen,7,2,,,https://www.100200.kitchen/,2026-12-04,confirmed,"Donnerstag bis Montag ab 18:30 Uhr, no closing time. A Kleiner Lunch exists but no lunch days or times are given."
+rest_1858,Arc Restaurant,2,2,,,https://www.arcrestaurant.de/contact,2026-12-04,confirmed,Tuesday to Friday 7:15 pm to late; no closing time.
+rest_1858,Arc Restaurant,3,2,,,https://www.arcrestaurant.de/contact,2026-12-04,confirmed,Tuesday to Friday 7:15 pm to late; no closing time.
+rest_1858,Arc Restaurant,4,2,,,https://www.arcrestaurant.de/contact,2026-12-04,confirmed,Tuesday to Friday 7:15 pm to late; no closing time.
+rest_1858,Arc Restaurant,5,2,,,https://www.arcrestaurant.de/contact,2026-12-04,confirmed,Tuesday to Friday 7:15 pm to late; no closing time.
+rest_1861,Atlantic Restaurant,2,2,18:30,23:00,https://www.atlantic.de/taste/,2026-12-04,confirmed,Letzte Küchenorder 21.30 Uhr.
+rest_1861,Atlantic Restaurant,3,2,18:30,23:00,https://www.atlantic.de/taste/,2026-12-04,confirmed,Letzte Küchenorder 21.30 Uhr.
+rest_1861,Atlantic Restaurant,4,2,18:30,23:00,https://www.atlantic.de/taste/,2026-12-04,confirmed,Letzte Küchenorder 21.30 Uhr.
+rest_1861,Atlantic Restaurant,5,2,18:30,23:00,https://www.atlantic.de/taste/,2026-12-04,confirmed,Letzte Küchenorder 21.30 Uhr.
+rest_1861,Atlantic Restaurant,6,2,18:30,23:00,https://www.atlantic.de/taste/,2026-12-04,confirmed,Letzte Küchenorder 21.30 Uhr.
+rest_0199,bianc,,,,,,2026-12-04,unclear,No website in input.
+rest_1922,GLORIE,1,2,,,https://www.glorie.kitchen/,2026-12-04,confirmed,"Öffnungszeiten Donnerstag bis Montag ab 18:30 Uhr, no closing time (footer)."
+rest_1922,GLORIE,4,2,,,https://www.glorie.kitchen/,2026-12-04,confirmed,"Öffnungszeiten Donnerstag bis Montag ab 18:30 Uhr, no closing time (footer)."
+rest_1922,GLORIE,5,2,,,https://www.glorie.kitchen/,2026-12-04,confirmed,"Öffnungszeiten Donnerstag bis Montag ab 18:30 Uhr, no closing time (footer)."
+rest_1922,GLORIE,6,2,,,https://www.glorie.kitchen/,2026-12-04,confirmed,"Öffnungszeiten Donnerstag bis Montag ab 18:30 Uhr, no closing time (footer)."
+rest_1922,GLORIE,7,2,,,https://www.glorie.kitchen/,2026-12-04,confirmed,"Öffnungszeiten Donnerstag bis Montag ab 18:30 Uhr, no closing time (footer)."
+rest_1931,HAEBEL,,,,,https://www.haebel.hamburg/,2026-12-04,unclear,"Site under construction, no hours; restaurant announced it closes on 31.12.2026."
+rest_1942,Heimatjuwel,2,2,,,https://heimatjuwel.de/,2026-12-04,confirmed,Conflicting closing times on the same page: menu section says Dienstag – Samstag 18 Uhr - 23 Uhr; footer says 18:00 Uhr - 23:30 Uhr and menu note says restaurant closes at 23:30.
+rest_1942,Heimatjuwel,3,2,,,https://heimatjuwel.de/,2026-12-04,confirmed,Conflicting closing times on the same page: menu section says Dienstag – Samstag 18 Uhr - 23 Uhr; footer says 18:00 Uhr - 23:30 Uhr and menu note says restaurant closes at 23:30.
+rest_1942,Heimatjuwel,4,2,,,https://heimatjuwel.de/,2026-12-04,confirmed,Conflicting closing times on the same page: menu section says Dienstag – Samstag 18 Uhr - 23 Uhr; footer says 18:00 Uhr - 23:30 Uhr and menu note says restaurant closes at 23:30.
+rest_1942,Heimatjuwel,5,2,,,https://heimatjuwel.de/,2026-12-04,confirmed,Conflicting closing times on the same page: menu section says Dienstag – Samstag 18 Uhr - 23 Uhr; footer says 18:00 Uhr - 23:30 Uhr and menu note says restaurant closes at 23:30.
+rest_1942,Heimatjuwel,6,2,,,https://heimatjuwel.de/,2026-12-04,confirmed,Conflicting closing times on the same page: menu section says Dienstag – Samstag 18 Uhr - 23 Uhr; footer says 18:00 Uhr - 23:30 Uhr and menu note says restaurant closes at 23:30.
+rest_1956,Jellyfish,,,,,https://jellyfish-restaurant.de/,2026-12-04,unclear,"No opening hours published on the site pages read (home, fine dining, FAQ, about, impressum); FAQ only says phone is staffed Thursday to Monday."
+rest_1967,Koer,1,2,,,https://www.koer-hamburg.de/,2026-12-04,confirmed,"Montag, Donnerstag, Freitag, Samstag ab 18:00 Uhr, no closing time."
+rest_1967,Koer,4,2,,,https://www.koer-hamburg.de/,2026-12-04,confirmed,"Montag, Donnerstag, Freitag, Samstag ab 18:00 Uhr, no closing time."
+rest_1967,Koer,5,2,,,https://www.koer-hamburg.de/,2026-12-04,confirmed,"Montag, Donnerstag, Freitag, Samstag ab 18:00 Uhr, no closing time."
+rest_1967,Koer,6,2,,,https://www.koer-hamburg.de/,2026-12-04,confirmed,"Montag, Donnerstag, Freitag, Samstag ab 18:00 Uhr, no closing time."
+rest_1967,Koer,7,2,17:00,20:00,https://www.koer-hamburg.de/,2026-12-04,confirmed,"Sonntag 17:00 - 20:00 Uhr (Bistro), Sunday three-course menu."
+rest_0200,Lakeside,,,,,https://www.thefontenay.com/restaurants-bar/lakeside-restaurant/,2026-12-04,unclear,Restaurant page (HTML read in full) publishes no opening hours.
+rest_1981,Landhaus Scherrer,1,1,12:00,14:30,https://landhausscherrer.de/kontakt/,2026-12-04,confirmed,Küchenzeiten (kitchen times).
+rest_1981,Landhaus Scherrer,2,1,12:00,14:30,https://landhausscherrer.de/kontakt/,2026-12-04,confirmed,Küchenzeiten (kitchen times).
+rest_1981,Landhaus Scherrer,3,1,12:00,14:30,https://landhausscherrer.de/kontakt/,2026-12-04,confirmed,Küchenzeiten (kitchen times).
+rest_1981,Landhaus Scherrer,4,1,12:00,14:30,https://landhausscherrer.de/kontakt/,2026-12-04,confirmed,Küchenzeiten (kitchen times).
+rest_1981,Landhaus Scherrer,5,1,12:00,14:30,https://landhausscherrer.de/kontakt/,2026-12-04,confirmed,Küchenzeiten (kitchen times).
+rest_1981,Landhaus Scherrer,6,1,12:00,14:30,https://landhausscherrer.de/kontakt/,2026-12-04,confirmed,Küchenzeiten (kitchen times).
+rest_1981,Landhaus Scherrer,1,2,18:00,20:30,https://landhausscherrer.de/kontakt/,2026-12-04,confirmed,Küchenzeiten (kitchen times).
+rest_1981,Landhaus Scherrer,2,2,18:00,20:30,https://landhausscherrer.de/kontakt/,2026-12-04,confirmed,Küchenzeiten (kitchen times).
+rest_1981,Landhaus Scherrer,3,2,18:00,20:30,https://landhausscherrer.de/kontakt/,2026-12-04,confirmed,Küchenzeiten (kitchen times).
+rest_1981,Landhaus Scherrer,4,2,18:00,20:30,https://landhausscherrer.de/kontakt/,2026-12-04,confirmed,Küchenzeiten (kitchen times).
+rest_1981,Landhaus Scherrer,5,2,18:00,20:30,https://landhausscherrer.de/kontakt/,2026-12-04,confirmed,Küchenzeiten (kitchen times).
+rest_1981,Landhaus Scherrer,6,2,18:00,20:30,https://landhausscherrer.de/kontakt/,2026-12-04,confirmed,Küchenzeiten (kitchen times).
+rest_1990,LISBETH,1,2,18:30,22:30,https://www.cantinepapalisbeth.de/,2026-12-04,confirmed,
+rest_1990,LISBETH,2,2,18:30,22:30,https://www.cantinepapalisbeth.de/,2026-12-04,confirmed,
+rest_1990,LISBETH,3,2,18:30,22:30,https://www.cantinepapalisbeth.de/,2026-12-04,confirmed,
+rest_1990,LISBETH,4,2,18:30,22:30,https://www.cantinepapalisbeth.de/,2026-12-04,confirmed,
+rest_1990,LISBETH,5,2,18:30,22:30,https://www.cantinepapalisbeth.de/,2026-12-04,confirmed,
+rest_2026,Petit Amour,1,2,18:45,23:00,https://petitamour-hh.com/,2026-12-04,confirmed,
+rest_2026,Petit Amour,4,2,18:45,23:00,https://petitamour-hh.com/,2026-12-04,confirmed,
+rest_2026,Petit Amour,5,2,18:45,23:00,https://petitamour-hh.com/,2026-12-04,confirmed,
+rest_2026,Petit Amour,6,2,18:45,23:00,https://petitamour-hh.com/,2026-12-04,confirmed,
+rest_2026,Petit Amour,7,2,18:45,23:00,https://petitamour-hh.com/,2026-12-04,confirmed,
+rest_2029,Piment,1,2,19:00,23:00,https://restaurant-piment.de/kontakt/,2026-12-04,confirmed,
+rest_2029,Piment,2,2,19:00,23:00,https://restaurant-piment.de/kontakt/,2026-12-04,confirmed,
+rest_2029,Piment,4,2,19:00,23:00,https://restaurant-piment.de/kontakt/,2026-12-04,confirmed,
+rest_2029,Piment,5,2,19:00,23:00,https://restaurant-piment.de/kontakt/,2026-12-04,confirmed,
+rest_2029,Piment,6,2,19:00,23:00,https://restaurant-piment.de/kontakt/,2026-12-04,confirmed,
+rest_0180,Restaurant Haerlin,2,2,18:30,23:00,https://restaurant-haerlin.de/en/home.html,2026-12-04,confirmed,Last orders 7:30 p.m.
+rest_0180,Restaurant Haerlin,3,2,18:30,23:00,https://restaurant-haerlin.de/en/home.html,2026-12-04,confirmed,Last orders 7:30 p.m.
+rest_0180,Restaurant Haerlin,4,2,18:30,23:00,https://restaurant-haerlin.de/en/home.html,2026-12-04,confirmed,Last orders 7:30 p.m.
+rest_0180,Restaurant Haerlin,5,2,18:30,23:00,https://restaurant-haerlin.de/en/home.html,2026-12-04,confirmed,Last orders 7:30 p.m.
+rest_0180,Restaurant Haerlin,6,2,18:30,23:00,https://restaurant-haerlin.de/en/home.html,2026-12-04,confirmed,Last orders 7:30 p.m.
+rest_0181,The Table Kevin Fehling,2,2,,,https://the-table-hamburg.de/reservierungen/,2026-12-04,confirmed,Only reservation times 19:00 and 20:00 Tuesday to Saturday; no opening or closing time.
+rest_0181,The Table Kevin Fehling,3,2,,,https://the-table-hamburg.de/reservierungen/,2026-12-04,confirmed,Only reservation times 19:00 and 20:00 Tuesday to Saturday; no opening or closing time.
+rest_0181,The Table Kevin Fehling,4,2,,,https://the-table-hamburg.de/reservierungen/,2026-12-04,confirmed,Only reservation times 19:00 and 20:00 Tuesday to Saturday; no opening or closing time.
+rest_0181,The Table Kevin Fehling,5,2,,,https://the-table-hamburg.de/reservierungen/,2026-12-04,confirmed,Only reservation times 19:00 and 20:00 Tuesday to Saturday; no opening or closing time.
+rest_0181,The Table Kevin Fehling,6,2,,,https://the-table-hamburg.de/reservierungen/,2026-12-04,confirmed,Only reservation times 19:00 and 20:00 Tuesday to Saturday; no opening or closing time.
+rest_2115,Zeik,2,2,18:30,22:00,https://zeik.de/reservieren/,2026-12-04,confirmed,"Menu starts at 18:30 or 19:30 and lasts 3.5 to 4 hours, so service runs past the stated 22:00."
+rest_2115,Zeik,3,2,18:30,22:00,https://zeik.de/reservieren/,2026-12-04,confirmed,"Menu starts at 18:30 or 19:30 and lasts 3.5 to 4 hours, so service runs past the stated 22:00."
+rest_2115,Zeik,4,2,18:30,22:00,https://zeik.de/reservieren/,2026-12-04,confirmed,"Menu starts at 18:30 or 19:30 and lasts 3.5 to 4 hours, so service runs past the stated 22:00."
+rest_2115,Zeik,5,2,18:30,22:00,https://zeik.de/reservieren/,2026-12-04,confirmed,"Menu starts at 18:30 or 19:30 and lasts 3.5 to 4 hours, so service runs past the stated 22:00."
+rest_2115,Zeik,6,2,18:30,22:00,https://zeik.de/reservieren/,2026-12-04,confirmed,"Menu starts at 18:30 or 19:30 and lasts 3.5 to 4 hours, so service runs past the stated 22:00."
+rest_1935,Handwerk,3,2,,,https://www.handwerk-hannover.com,2026-12-04,confirmed,"Mittwoch bis Sonntag ab 18 Uhr, no closing time."
+rest_1935,Handwerk,4,2,,,https://www.handwerk-hannover.com,2026-12-04,confirmed,"Mittwoch bis Sonntag ab 18 Uhr, no closing time."
+rest_1935,Handwerk,5,2,,,https://www.handwerk-hannover.com,2026-12-04,confirmed,"Mittwoch bis Sonntag ab 18 Uhr, no closing time."
+rest_1935,Handwerk,6,2,,,https://www.handwerk-hannover.com,2026-12-04,confirmed,"Mittwoch bis Sonntag ab 18 Uhr, no closing time."
+rest_1935,Handwerk,7,2,,,https://www.handwerk-hannover.com,2026-12-04,confirmed,"Mittwoch bis Sonntag ab 18 Uhr, no closing time."

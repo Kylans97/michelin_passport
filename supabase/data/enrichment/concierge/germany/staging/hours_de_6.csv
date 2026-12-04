@@ -1,0 +1,122 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_1888,Das Grace,4,2,18:00,22:00,https://www.dasjames.com/genusswelt/das-grace,2026-12-04,confirmed,Dinner Donnerstag - Sonntag 18:00-22:00 Uhr.
+rest_1888,Das Grace,5,2,18:00,22:00,https://www.dasjames.com/genusswelt/das-grace,2026-12-04,confirmed,Dinner Donnerstag - Sonntag 18:00-22:00 Uhr.
+rest_1888,Das Grace,6,2,18:00,22:00,https://www.dasjames.com/genusswelt/das-grace,2026-12-04,confirmed,Dinner Donnerstag - Sonntag 18:00-22:00 Uhr.
+rest_1888,Das Grace,7,2,18:00,22:00,https://www.dasjames.com/genusswelt/das-grace,2026-12-04,confirmed,Dinner Donnerstag - Sonntag 18:00-22:00 Uhr.
+rest_2028,Philipp Soldan,4,2,,,https://sonne-frankenberg.de/philipp-soldan/,2026-12-04,confirmed,"Site prints only a time: Donnerstag 18.30 Uhr. Text elsewhere says 5-course menu Mittwoch bis Samstag, conflicting with the hours block (no Wednesday)."
+rest_2028,Philipp Soldan,5,2,,,https://sonne-frankenberg.de/philipp-soldan/,2026-12-04,confirmed,Site prints only a time: Freitag & Samstag 19.00 Uhr.
+rest_2028,Philipp Soldan,6,2,,,https://sonne-frankenberg.de/philipp-soldan/,2026-12-04,confirmed,Site prints only a time: Freitag & Samstag 19.00 Uhr.
+rest_2028,Philipp Soldan,7,1,,,https://sonne-frankenberg.de/philipp-soldan/,2026-12-04,confirmed,Site prints only a time: Sonntag 12.00 Uhr.
+rest_0196,Lafleur,3,1,12:00,15:00,https://www.restaurant-lafleur.de/ihr-besuch/,2026-12-04,confirmed,Read via direct fetch (Firecrawl proxy error).
+rest_0196,Lafleur,4,1,12:00,15:00,https://www.restaurant-lafleur.de/ihr-besuch/,2026-12-04,confirmed,Read via direct fetch (Firecrawl proxy error).
+rest_0196,Lafleur,5,1,12:00,15:00,https://www.restaurant-lafleur.de/ihr-besuch/,2026-12-04,confirmed,Read via direct fetch (Firecrawl proxy error).
+rest_0196,Lafleur,3,2,18:00,00:00,https://www.restaurant-lafleur.de/ihr-besuch/,2026-12-04,confirmed,Dinner Mittwoch bis Samstag 18:00 - 00:00 Uhr. Read via direct fetch (Firecrawl proxy error).
+rest_0196,Lafleur,4,2,18:00,00:00,https://www.restaurant-lafleur.de/ihr-besuch/,2026-12-04,confirmed,Dinner Mittwoch bis Samstag 18:00 - 00:00 Uhr. Read via direct fetch (Firecrawl proxy error).
+rest_0196,Lafleur,5,2,18:00,00:00,https://www.restaurant-lafleur.de/ihr-besuch/,2026-12-04,confirmed,Dinner Mittwoch bis Samstag 18:00 - 00:00 Uhr. Read via direct fetch (Firecrawl proxy error).
+rest_0196,Lafleur,6,2,18:00,00:00,https://www.restaurant-lafleur.de/ihr-besuch/,2026-12-04,confirmed,Dinner Mittwoch bis Samstag 18:00 - 00:00 Uhr. Read via direct fetch (Firecrawl proxy error).
+rest_1868,bidlabu,4,1,12:00,14:30,https://bidlabu.de/,2026-12-04,confirmed,"Dinner is served in seatings, see arrivals file."
+rest_1868,bidlabu,5,1,12:00,14:30,https://bidlabu.de/,2026-12-04,confirmed,"Dinner is served in seatings, see arrivals file."
+rest_1868,bidlabu,6,1,12:00,14:30,https://bidlabu.de/,2026-12-04,confirmed,"Dinner is served in seatings, see arrivals file."
+rest_1909,Erno's Bistro,1,1,12:00,13:30,https://ernosbistro.de/kontakt,2026-12-04,confirmed,"Printed as Öffnungszeiten 12:00 - 13:30 Uhr; closed Saturdays, Sundays and holidays. Window looks like service times."
+rest_1909,Erno's Bistro,2,1,12:00,13:30,https://ernosbistro.de/kontakt,2026-12-04,confirmed,"Printed as Öffnungszeiten 12:00 - 13:30 Uhr; closed Saturdays, Sundays and holidays. Window looks like service times."
+rest_1909,Erno's Bistro,3,1,12:00,13:30,https://ernosbistro.de/kontakt,2026-12-04,confirmed,"Printed as Öffnungszeiten 12:00 - 13:30 Uhr; closed Saturdays, Sundays and holidays. Window looks like service times."
+rest_1909,Erno's Bistro,4,1,12:00,13:30,https://ernosbistro.de/kontakt,2026-12-04,confirmed,"Printed as Öffnungszeiten 12:00 - 13:30 Uhr; closed Saturdays, Sundays and holidays. Window looks like service times."
+rest_1909,Erno's Bistro,5,1,12:00,13:30,https://ernosbistro.de/kontakt,2026-12-04,confirmed,"Printed as Öffnungszeiten 12:00 - 13:30 Uhr; closed Saturdays, Sundays and holidays. Window looks like service times."
+rest_1909,Erno's Bistro,1,2,19:00,20:30,https://ernosbistro.de/kontakt,2026-12-04,confirmed,"Printed as Öffnungszeiten 19:00 - 20:30 Uhr; closed Saturdays, Sundays and holidays. Window looks like service times."
+rest_1909,Erno's Bistro,2,2,19:00,20:30,https://ernosbistro.de/kontakt,2026-12-04,confirmed,"Printed as Öffnungszeiten 19:00 - 20:30 Uhr; closed Saturdays, Sundays and holidays. Window looks like service times."
+rest_1909,Erno's Bistro,3,2,19:00,20:30,https://ernosbistro.de/kontakt,2026-12-04,confirmed,"Printed as Öffnungszeiten 19:00 - 20:30 Uhr; closed Saturdays, Sundays and holidays. Window looks like service times."
+rest_1909,Erno's Bistro,4,2,19:00,20:30,https://ernosbistro.de/kontakt,2026-12-04,confirmed,"Printed as Öffnungszeiten 19:00 - 20:30 Uhr; closed Saturdays, Sundays and holidays. Window looks like service times."
+rest_1909,Erno's Bistro,5,2,19:00,20:30,https://ernosbistro.de/kontakt,2026-12-04,confirmed,"Printed as Öffnungszeiten 19:00 - 20:30 Uhr; closed Saturdays, Sundays and holidays. Window looks like service times."
+rest_1991,Lohninger,2,1,12:00,14:00,https://lohninger.de/,2026-12-04,confirmed,Mittagstisch 12:00-14:00; restaurant open Dienstag-Samstag 12:00-24:00 h.
+rest_1991,Lohninger,3,1,12:00,14:00,https://lohninger.de/,2026-12-04,confirmed,Mittagstisch 12:00-14:00; restaurant open Dienstag-Samstag 12:00-24:00 h.
+rest_1991,Lohninger,4,1,12:00,14:00,https://lohninger.de/,2026-12-04,confirmed,Mittagstisch 12:00-14:00; restaurant open Dienstag-Samstag 12:00-24:00 h.
+rest_1991,Lohninger,5,1,12:00,14:00,https://lohninger.de/,2026-12-04,confirmed,Mittagstisch 12:00-14:00; restaurant open Dienstag-Samstag 12:00-24:00 h.
+rest_1991,Lohninger,6,1,12:00,14:00,https://lohninger.de/,2026-12-04,confirmed,Mittagstisch 12:00-14:00; restaurant open Dienstag-Samstag 12:00-24:00 h.
+rest_1991,Lohninger,2,2,18:00,22:00,https://lohninger.de/,2026-12-04,confirmed,Abendtisch 18:00-22:00; restaurant open Dienstag-Samstag 12:00-24:00 h.
+rest_1991,Lohninger,3,2,18:00,22:00,https://lohninger.de/,2026-12-04,confirmed,Abendtisch 18:00-22:00; restaurant open Dienstag-Samstag 12:00-24:00 h.
+rest_1991,Lohninger,4,2,18:00,22:00,https://lohninger.de/,2026-12-04,confirmed,Abendtisch 18:00-22:00; restaurant open Dienstag-Samstag 12:00-24:00 h.
+rest_1991,Lohninger,5,2,18:00,22:00,https://lohninger.de/,2026-12-04,confirmed,Abendtisch 18:00-22:00; restaurant open Dienstag-Samstag 12:00-24:00 h.
+rest_1991,Lohninger,6,2,18:00,22:00,https://lohninger.de/,2026-12-04,confirmed,Abendtisch 18:00-22:00; restaurant open Dienstag-Samstag 12:00-24:00 h.
+rest_1995,MAIN TOWER Restaurant & Lounge,2,2,18:00,23:00,https://www.maintower-restaurant.de/,2026-12-04,confirmed,Dinner reservations 18:00 to 19:30. Lounge 21:00-23:30.
+rest_1995,MAIN TOWER Restaurant & Lounge,3,2,18:00,23:00,https://www.maintower-restaurant.de/,2026-12-04,confirmed,Dinner reservations 18:00 to 19:30. Lounge 21:00-23:30.
+rest_1995,MAIN TOWER Restaurant & Lounge,4,2,18:00,23:00,https://www.maintower-restaurant.de/,2026-12-04,confirmed,Dinner reservations 18:00 to 19:30. Lounge 21:00-23:30.
+rest_1995,MAIN TOWER Restaurant & Lounge,5,2,18:00,23:00,https://www.maintower-restaurant.de/,2026-12-04,confirmed,Dinner reservations 18:00 to 19:30. Lounge 21:00-23:30.
+rest_1995,MAIN TOWER Restaurant & Lounge,6,2,18:00,23:00,https://www.maintower-restaurant.de/,2026-12-04,confirmed,Dinner reservations 18:00 to 19:30. Lounge 21:00-23:30.
+rest_2000,Masa Japanese Cuisine,3,2,19:00,23:00,https://masa-frankfurt.de/de/information,2026-12-04,confirmed,Last order 20:30.
+rest_2000,Masa Japanese Cuisine,4,2,19:00,23:00,https://masa-frankfurt.de/de/information,2026-12-04,confirmed,Last order 20:30.
+rest_2000,Masa Japanese Cuisine,5,2,19:00,23:00,https://masa-frankfurt.de/de/information,2026-12-04,confirmed,Last order 20:30.
+rest_2000,Masa Japanese Cuisine,6,2,19:00,23:00,https://masa-frankfurt.de/de/information,2026-12-04,confirmed,Last order 20:30.
+rest_2000,Masa Japanese Cuisine,6,1,12:00,15:00,https://masa-frankfurt.de/de/information,2026-12-04,confirmed,Last order 13:30.
+rest_2035,RAUSCH,2,2,18:30,23:00,https://rauschrauschrausch.com/,2026-12-04,confirmed,Hours block lists DI MI DO / FR / SA SO MO against 18.30-23.00 / 12.00-14.00 / 19.00-23.00 / Ruhetage; Friday lunch confirmed by the menu PDF.
+rest_2035,RAUSCH,3,2,18:30,23:00,https://rauschrauschrausch.com/,2026-12-04,confirmed,Hours block lists DI MI DO / FR / SA SO MO against 18.30-23.00 / 12.00-14.00 / 19.00-23.00 / Ruhetage; Friday lunch confirmed by the menu PDF.
+rest_2035,RAUSCH,4,2,18:30,23:00,https://rauschrauschrausch.com/,2026-12-04,confirmed,Hours block lists DI MI DO / FR / SA SO MO against 18.30-23.00 / 12.00-14.00 / 19.00-23.00 / Ruhetage; Friday lunch confirmed by the menu PDF.
+rest_2035,RAUSCH,5,1,12:00,14:00,https://rauschrauschrausch.com/,2026-12-04,confirmed,Friday lunch; menu PDF: Freitag mittags servieren wir ein 4-Gang-Menu.
+rest_2035,RAUSCH,5,2,19:00,23:00,https://rauschrauschrausch.com/,2026-12-04,confirmed,Read from the hours block layout (see Tuesday note).
+rest_2045,Restaurant Villa Merton,1,1,12:00,14:30,https://restaurant-villa-merton.de/faq/,2026-12-04,confirmed,Last reservation 13:30.
+rest_2045,Restaurant Villa Merton,2,1,12:00,14:30,https://restaurant-villa-merton.de/faq/,2026-12-04,confirmed,Last reservation 13:30.
+rest_2045,Restaurant Villa Merton,3,1,12:00,14:30,https://restaurant-villa-merton.de/faq/,2026-12-04,confirmed,Last reservation 13:30.
+rest_2045,Restaurant Villa Merton,4,1,12:00,14:30,https://restaurant-villa-merton.de/faq/,2026-12-04,confirmed,Last reservation 13:30.
+rest_2045,Restaurant Villa Merton,5,1,12:00,14:30,https://restaurant-villa-merton.de/faq/,2026-12-04,confirmed,Last reservation 13:30.
+rest_2045,Restaurant Villa Merton,1,2,18:00,22:30,https://restaurant-villa-merton.de/faq/,2026-12-04,confirmed,Last reservation 20:00. Monday evening Gourmet Special only.
+rest_2045,Restaurant Villa Merton,2,2,18:00,22:30,https://restaurant-villa-merton.de/faq/,2026-12-04,confirmed,Last reservation 20:00. Monday evening Gourmet Special only.
+rest_2045,Restaurant Villa Merton,3,2,18:00,22:30,https://restaurant-villa-merton.de/faq/,2026-12-04,confirmed,Last reservation 20:00. Monday evening Gourmet Special only.
+rest_2045,Restaurant Villa Merton,4,2,18:00,22:30,https://restaurant-villa-merton.de/faq/,2026-12-04,confirmed,Last reservation 20:00. Monday evening Gourmet Special only.
+rest_2045,Restaurant Villa Merton,5,2,18:00,22:30,https://restaurant-villa-merton.de/faq/,2026-12-04,confirmed,Last reservation 20:00. Monday evening Gourmet Special only.
+rest_2045,Restaurant Villa Merton,6,2,18:00,22:30,https://restaurant-villa-merton.de/faq/,2026-12-04,confirmed,Last reservation 20:00. Monday evening Gourmet Special only.
+rest_2071,Sommerfeld,2,2,,,https://www.sommerfeld-frankfurt.de/,2026-12-04,confirmed,Site prints only a start: Dienstag bis Donnerstag ab 18.30 Uhr.
+rest_2071,Sommerfeld,3,2,,,https://www.sommerfeld-frankfurt.de/,2026-12-04,confirmed,Site prints only a start: Dienstag bis Donnerstag ab 18.30 Uhr.
+rest_2071,Sommerfeld,4,2,,,https://www.sommerfeld-frankfurt.de/,2026-12-04,confirmed,Site prints only a start: Dienstag bis Donnerstag ab 18.30 Uhr.
+rest_2071,Sommerfeld,5,2,,,https://www.sommerfeld-frankfurt.de/,2026-12-04,confirmed,Site prints only a start: Freitag und Samstag ab 19.00 Uhr.
+rest_2071,Sommerfeld,6,2,,,https://www.sommerfeld-frankfurt.de/,2026-12-04,confirmed,Site prints only a start: Freitag und Samstag ab 19.00 Uhr.
+rest_2089,the dune,2,2,19:00,23:00,https://www.theflorentin.com/de/kulinarik/the-dune,2026-12-04,confirmed,
+rest_2089,the dune,3,2,19:00,23:00,https://www.theflorentin.com/de/kulinarik/the-dune,2026-12-04,confirmed,
+rest_2089,the dune,4,2,19:00,23:00,https://www.theflorentin.com/de/kulinarik/the-dune,2026-12-04,confirmed,
+rest_2089,the dune,5,2,19:00,23:00,https://www.theflorentin.com/de/kulinarik/the-dune,2026-12-04,confirmed,
+rest_2089,the dune,6,2,19:00,23:00,https://www.theflorentin.com/de/kulinarik/the-dune,2026-12-04,confirmed,
+rest_2006,Michaels Leitenberg,1,2,17:30,23:00,https://www.michaels-leitenberg.de/,2026-12-04,confirmed,"Footer: Mo, Di, Fr, Sa 17:30 - 23:00; Mi-Do geschlossen."
+rest_2006,Michaels Leitenberg,2,2,17:30,23:00,https://www.michaels-leitenberg.de/,2026-12-04,confirmed,"Footer: Mo, Di, Fr, Sa 17:30 - 23:00; Mi-Do geschlossen."
+rest_2006,Michaels Leitenberg,5,2,17:30,23:00,https://www.michaels-leitenberg.de/,2026-12-04,confirmed,"Footer: Mo, Di, Fr, Sa 17:30 - 23:00; Mi-Do geschlossen."
+rest_2006,Michaels Leitenberg,6,2,17:30,23:00,https://www.michaels-leitenberg.de/,2026-12-04,confirmed,"Footer: Mo, Di, Fr, Sa 17:30 - 23:00; Mi-Do geschlossen."
+rest_2006,Michaels Leitenberg,7,1,11:30,15:00,https://www.michaels-leitenberg.de/,2026-12-04,confirmed,Sunday lunch.
+rest_2006,Michaels Leitenberg,7,2,17:30,23:00,https://www.michaels-leitenberg.de/,2026-12-04,confirmed,"Footer: Sonntag 11:30 - 15:00, 17:30 - 23:00."
+rest_2041,Restaurant Karner,6,1,12:00,14:00,https://www.restaurant-karner.com/,2026-12-04,confirmed,Reservation required by 18:00 the day before.
+rest_2041,Restaurant Karner,4,2,18:00,21:00,https://www.restaurant-karner.com/,2026-12-04,confirmed,Reservation required by 18:00 the day before.
+rest_2041,Restaurant Karner,5,2,18:00,21:00,https://www.restaurant-karner.com/,2026-12-04,confirmed,Reservation required by 18:00 the day before.
+rest_2041,Restaurant Karner,6,2,18:00,21:00,https://www.restaurant-karner.com/,2026-12-04,confirmed,Reservation required by 18:00 the day before.
+rest_1885,Colombi Restaurant Zirbelstube,2,2,19:00,23:00,https://www.colombi.de/de/gastronomie,2026-12-04,confirmed,Kitchen 19:00 to 20:45. Closed 10 to 25 January 2027.
+rest_1885,Colombi Restaurant Zirbelstube,3,2,19:00,23:00,https://www.colombi.de/de/gastronomie,2026-12-04,confirmed,Kitchen 19:00 to 20:45. Closed 10 to 25 January 2027.
+rest_1885,Colombi Restaurant Zirbelstube,4,2,19:00,23:00,https://www.colombi.de/de/gastronomie,2026-12-04,confirmed,Kitchen 19:00 to 20:45. Closed 10 to 25 January 2027.
+rest_1885,Colombi Restaurant Zirbelstube,5,2,19:00,23:00,https://www.colombi.de/de/gastronomie,2026-12-04,confirmed,Kitchen 19:00 to 20:45. Closed 10 to 25 January 2027.
+rest_1885,Colombi Restaurant Zirbelstube,6,2,19:00,23:00,https://www.colombi.de/de/gastronomie,2026-12-04,confirmed,Kitchen 19:00 to 20:45. Closed 10 to 25 January 2027.
+rest_1902,Eichhalde,1,2,18:00,23:00,https://www.eichhalde-freiburg.de/fileadmin/user_upload/pdf/INFO_26_2.pdf,2026-12-04,confirmed,"Last admission 19:30. Days from homepage (Ruhezeiten Mittwoch und Donnerstag, lunch only Saturday) plus five dinner entries in the hours PDF, whose text layout is scrambled."
+rest_1902,Eichhalde,2,2,18:00,23:00,https://www.eichhalde-freiburg.de/fileadmin/user_upload/pdf/INFO_26_2.pdf,2026-12-04,confirmed,"Last admission 19:30. Days from homepage (Ruhezeiten Mittwoch und Donnerstag, lunch only Saturday) plus five dinner entries in the hours PDF, whose text layout is scrambled."
+rest_1902,Eichhalde,5,2,18:00,23:00,https://www.eichhalde-freiburg.de/fileadmin/user_upload/pdf/INFO_26_2.pdf,2026-12-04,confirmed,"Last admission 19:30. Days from homepage (Ruhezeiten Mittwoch und Donnerstag, lunch only Saturday) plus five dinner entries in the hours PDF, whose text layout is scrambled."
+rest_1902,Eichhalde,6,2,18:00,23:00,https://www.eichhalde-freiburg.de/fileadmin/user_upload/pdf/INFO_26_2.pdf,2026-12-04,confirmed,"Last admission 19:30. Days from homepage (Ruhezeiten Mittwoch und Donnerstag, lunch only Saturday) plus five dinner entries in the hours PDF, whose text layout is scrambled."
+rest_1902,Eichhalde,7,2,18:00,23:00,https://www.eichhalde-freiburg.de/fileadmin/user_upload/pdf/INFO_26_2.pdf,2026-12-04,confirmed,"Last admission 19:30. Days from homepage (Ruhezeiten Mittwoch und Donnerstag, lunch only Saturday) plus five dinner entries in the hours PDF, whose text layout is scrambled."
+rest_1902,Eichhalde,6,1,11:30,14:00,https://www.eichhalde-freiburg.de/fileadmin/user_upload/pdf/INFO_26_2.pdf,2026-12-04,confirmed,"Saturday lunch a la carte only, last admission 13:30."
+rest_1940,Hawara,3,2,,,https://www.hawara-restaurant.de/,2026-12-04,confirmed,Site prints only a start: Mi ab 18:00. Wednesday bistro bookings 18:00-20:00 or 20:30 bis Ende.
+rest_1940,Hawara,4,2,,,https://www.hawara-restaurant.de/,2026-12-04,confirmed,Site prints only a start: Do-Sa ab 18:30.
+rest_1940,Hawara,5,2,,,https://www.hawara-restaurant.de/,2026-12-04,confirmed,Site prints only a start: Do-Sa ab 18:30.
+rest_1940,Hawara,6,2,,,https://www.hawara-restaurant.de/,2026-12-04,confirmed,Site prints only a start: Do-Sa ab 18:30.
+rest_1953,Jacobi,3,2,18:30,23:00,https://jacobi-freiburg.de/,2026-12-04,confirmed,Reservations possible until 19:30 (email template).
+rest_1953,Jacobi,4,2,18:30,23:00,https://jacobi-freiburg.de/,2026-12-04,confirmed,Reservations possible until 19:30 (email template).
+rest_1953,Jacobi,5,2,18:30,23:00,https://jacobi-freiburg.de/,2026-12-04,confirmed,Reservations possible until 19:30 (email template).
+rest_1953,Jacobi,6,2,18:30,23:00,https://jacobi-freiburg.de/,2026-12-04,confirmed,Reservations possible until 19:30 (email template).
+rest_1953,Jacobi,6,1,12:30,15:00,https://jacobi-freiburg.de/,2026-12-04,confirmed,Saturday lunch.
+rest_2120,Zur Wolfshöhle,2,2,18:00,23:00,https://www.wolfshoehle-freiburg.de/,2026-12-04,confirmed,Kitchen until 20:30.
+rest_2120,Zur Wolfshöhle,3,2,18:00,23:00,https://www.wolfshoehle-freiburg.de/,2026-12-04,confirmed,Kitchen until 20:30.
+rest_2120,Zur Wolfshöhle,4,2,18:00,23:00,https://www.wolfshoehle-freiburg.de/,2026-12-04,confirmed,Kitchen until 20:30.
+rest_2120,Zur Wolfshöhle,5,2,18:00,23:00,https://www.wolfshoehle-freiburg.de/,2026-12-04,confirmed,Kitchen until 20:30.
+rest_2120,Zur Wolfshöhle,6,2,18:00,23:00,https://www.wolfshoehle-freiburg.de/,2026-12-04,confirmed,Kitchen until 20:30.
+rest_2120,Zur Wolfshöhle,5,1,12:00,14:30,https://www.wolfshoehle-freiburg.de/,2026-12-04,confirmed,Kitchen until 13:30.
+rest_2120,Zur Wolfshöhle,6,1,12:00,14:30,https://www.wolfshoehle-freiburg.de/,2026-12-04,confirmed,Kitchen until 13:30.
+rest_1881,"Christian & Friends, Tastekitchen",3,2,19:00,22:00,https://christianandfriends.de/,2026-12-04,confirmed,"Reservation required. December differs: Tuesday to Saturday dinner 19 Uhr, Advent Sundays lunch 12 Uhr."
+rest_1881,"Christian & Friends, Tastekitchen",4,2,19:00,22:00,https://christianandfriends.de/,2026-12-04,confirmed,"Reservation required. December differs: Tuesday to Saturday dinner 19 Uhr, Advent Sundays lunch 12 Uhr."
+rest_1881,"Christian & Friends, Tastekitchen",5,2,19:00,22:00,https://christianandfriends.de/,2026-12-04,confirmed,"Reservation required. December differs: Tuesday to Saturday dinner 19 Uhr, Advent Sundays lunch 12 Uhr."
+rest_1881,"Christian & Friends, Tastekitchen",6,2,19:00,22:00,https://christianandfriends.de/,2026-12-04,confirmed,"Reservation required. December differs: Tuesday to Saturday dinner 19 Uhr, Advent Sundays lunch 12 Uhr."
+rest_2107,Werners Restaurant,3,2,,,https://www.hotel-schloss-eberstein.de/restaurants/werners-restaurant/,2026-12-04,confirmed,Site prints only a start: Mittwoch - Sonntag ab 18.30 Uhr geöffnet.
+rest_2107,Werners Restaurant,4,2,,,https://www.hotel-schloss-eberstein.de/restaurants/werners-restaurant/,2026-12-04,confirmed,Site prints only a start: Mittwoch - Sonntag ab 18.30 Uhr geöffnet.
+rest_2107,Werners Restaurant,5,2,,,https://www.hotel-schloss-eberstein.de/restaurants/werners-restaurant/,2026-12-04,confirmed,Site prints only a start: Mittwoch - Sonntag ab 18.30 Uhr geöffnet.
+rest_2107,Werners Restaurant,6,2,,,https://www.hotel-schloss-eberstein.de/restaurants/werners-restaurant/,2026-12-04,confirmed,Site prints only a start: Mittwoch - Sonntag ab 18.30 Uhr geöffnet.
+rest_2107,Werners Restaurant,7,2,,,https://www.hotel-schloss-eberstein.de/restaurants/werners-restaurant/,2026-12-04,confirmed,Site prints only a start: Mittwoch - Sonntag ab 18.30 Uhr geöffnet.
+rest_2107,Werners Restaurant,7,1,12:00,14:00,https://www.hotel-schloss-eberstein.de/restaurants/werners-restaurant/,2026-12-04,confirmed,Sonntag von 12.00 - 14.00 Uhr geöffnet.

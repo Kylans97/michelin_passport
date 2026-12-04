@@ -1,0 +1,74 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_1948,Ich weiß ein Haus am See,5,2,18:45,23:00,https://www.hausamsee.de/sterne-restaurant-mecklenburger-seenplatte-gourmetkueche/,2026-12-04,confirmed,Winter schedule (27 Nov to March): Fri and Sat evenings; April to October Wed to Sat with the same times. Menu starts 19:15. Closed 21 to 27 Dec 2026 and 1 to 13 Feb 2027.
+rest_1948,Ich weiß ein Haus am See,6,2,18:45,23:00,https://www.hausamsee.de/sterne-restaurant-mecklenburger-seenplatte-gourmetkueche/,2026-12-04,confirmed,Winter schedule (27 Nov to March): Fri and Sat evenings; April to October Wed to Sat with the same times. Menu starts 19:15. Closed 21 to 27 Dec 2026 and 1 to 13 Feb 2027.
+rest_1973,La Boucherie,4,2,19:00,24:00,https://www.landgasthofzumkaffelstein.de/kulinarik/la-boucherie/,2026-12-04,confirmed,Last orders (Annahmeschluss) 20:00
+rest_1973,La Boucherie,5,2,19:00,24:00,https://www.landgasthofzumkaffelstein.de/kulinarik/la-boucherie/,2026-12-04,confirmed,Last orders (Annahmeschluss) 20:00
+rest_1973,La Boucherie,6,2,19:00,24:00,https://www.landgasthofzumkaffelstein.de/kulinarik/la-boucherie/,2026-12-04,confirmed,Last orders (Annahmeschluss) 20:00
+rest_1973,La Boucherie,7,1,12:00,15:30,https://www.landgasthofzumkaffelstein.de/kulinarik/la-boucherie/,2026-12-04,confirmed,Last orders 12:00
+rest_1973,La Boucherie,7,2,19:00,24:00,https://www.landgasthofzumkaffelstein.de/kulinarik/la-boucherie/,2026-12-04,confirmed,Last orders 20:00
+rest_0207,IKIGAI,,,,,https://www.schloss-elmau.de/restaurants/ikigai/,2026-12-04,unclear,Site gives only a start time: Mittwoch bis Samstag ab 19.00 Uhr geöffnet. Closed 2 to 19 Dec 2026.
+rest_1847,Adler,3,2,18:30,22:00,https://adler-lahr.de/restaurant/reservieren,2026-12-04,confirmed,Gourmetrestaurant hours (Gasthaus has separate hours). Extra opening 28 to 30 Dec 2026 evenings.
+rest_1847,Adler,4,2,18:30,22:00,https://adler-lahr.de/restaurant/reservieren,2026-12-04,confirmed,Gourmetrestaurant hours (Gasthaus has separate hours). Extra opening 28 to 30 Dec 2026 evenings.
+rest_1847,Adler,5,2,18:30,22:00,https://adler-lahr.de/restaurant/reservieren,2026-12-04,confirmed,Gourmetrestaurant hours (Gasthaus has separate hours). Extra opening 28 to 30 Dec 2026 evenings.
+rest_1847,Adler,6,2,18:30,22:00,https://adler-lahr.de/restaurant/reservieren,2026-12-04,confirmed,Gourmetrestaurant hours (Gasthaus has separate hours). Extra opening 28 to 30 Dec 2026 evenings.
+rest_1986,LECH-LINE,3,2,18:00,24:00,https://www.lech-line.de/,2026-12-04,confirmed,Kitchen 18:00 to 21:00; bar until 24:00. One Sunday lunch per month (not weekly) not included.
+rest_1986,LECH-LINE,4,2,18:00,24:00,https://www.lech-line.de/,2026-12-04,confirmed,Kitchen 18:00 to 21:00; bar until 24:00. One Sunday lunch per month (not weekly) not included.
+rest_1986,LECH-LINE,5,2,18:00,24:00,https://www.lech-line.de/,2026-12-04,confirmed,Kitchen 18:00 to 21:00; bar until 24:00. One Sunday lunch per month (not weekly) not included.
+rest_1986,LECH-LINE,6,2,18:00,24:00,https://www.lech-line.de/,2026-12-04,confirmed,Kitchen 18:00 to 21:00; bar until 24:00. One Sunday lunch per month (not weekly) not included.
+rest_1944,HOCHZWEI,3,2,18:00,22:00,https://gasthof-zum-bad.de/restaurant/,2026-12-04,confirmed,Last order 20:45
+rest_1944,HOCHZWEI,4,1,12:00,14:00,https://gasthof-zum-bad.de/restaurant/,2026-12-04,confirmed,Last order 13:15
+rest_1944,HOCHZWEI,5,1,12:00,14:00,https://gasthof-zum-bad.de/restaurant/,2026-12-04,confirmed,Last order 13:15
+rest_1944,HOCHZWEI,6,1,12:00,14:00,https://gasthof-zum-bad.de/restaurant/,2026-12-04,confirmed,Last order 13:15
+rest_1944,HOCHZWEI,4,2,18:00,22:00,https://gasthof-zum-bad.de/restaurant/,2026-12-04,confirmed,Last order 20:45
+rest_1944,HOCHZWEI,5,2,18:00,22:00,https://gasthof-zum-bad.de/restaurant/,2026-12-04,confirmed,Last order 20:45
+rest_1944,HOCHZWEI,6,2,18:00,22:00,https://gasthof-zum-bad.de/restaurant/,2026-12-04,confirmed,Last order 20:45
+rest_1944,HOCHZWEI,7,1,,,https://gasthof-zum-bad.de/restaurant/,2026-12-04,unclear,"Open only every other Sunday (14-tägig), 12:00 to 15:00, last order 13:00; not a weekly slot, times left empty"
+rest_1915,Frieda,,,,,https://www.frieda-restaurant.de/,2026-12-04,unclear,Site gives only a start time: Dienstag bis Samstag ab 18 Uhr; Sunday and Monday closed.
+rest_1971,Kuultivo,,,,,https://www.kuultivo.com,2026-12-04,unclear,Site gives only a start time: Dienstag bis Samstag ab 18:00 Uhr.
+rest_2078,Stadtpfeiffer,,,,,https://www.stadtpfeiffer.de/,2026-12-04,unclear,"Site gives only a start time: Mittwoch bis Samstag ab 18:00 Uhr; closed July, August and Christmas."
+rest_1845,360°,3,1,12:00,15:00,https://www.restaurant360grad.de/,2026-12-04,confirmed,Orders taken until 13:00
+rest_1845,360°,4,1,12:00,15:00,https://www.restaurant360grad.de/,2026-12-04,confirmed,Orders taken until 13:00
+rest_1845,360°,5,1,12:00,15:00,https://www.restaurant360grad.de/,2026-12-04,confirmed,Orders taken until 13:00
+rest_1845,360°,6,1,12:00,15:00,https://www.restaurant360grad.de/,2026-12-04,confirmed,Orders taken until 13:00
+rest_1845,360°,3,2,18:30,23:30,https://www.restaurant360grad.de/,2026-12-04,confirmed,Orders taken until 20:00
+rest_1845,360°,4,2,18:30,23:30,https://www.restaurant360grad.de/,2026-12-04,confirmed,Orders taken until 20:00
+rest_1845,360°,5,2,18:30,23:30,https://www.restaurant360grad.de/,2026-12-04,confirmed,Orders taken until 20:00
+rest_1845,360°,6,2,18:30,23:30,https://www.restaurant360grad.de/,2026-12-04,confirmed,Orders taken until 20:00
+rest_1962,KARRisma,,,,,https://karrisma-lindau.de/reservieren/,2026-12-04,unclear,Conflicting times: homepage body says Mittwoch bis Samstag 17.00 bis 24.00 Uhr; homepage footer and reservation page say 18:30 bis 24:00 Uhr. Open Wed to Sat.
+rest_2101,VILLINO,,,,,https://www.villino.de/kulinarik/restaurant/,2026-12-04,unclear,"Conflicting closing times: restaurant page 18.00 bis 23.00 Uhr, reservation page 18.00 bis 24.00 Uhr. Open Tue to Sat (Ruhetage Sonntag und Montag); full menus ordered until 19:45."
+rest_2112,Wullenwever,,,,,https://www.wullenwever.de/reservierung-kontakt.html,2026-12-04,unclear,Site gives only a start time: Mittwoch bis Samstag ab 19.00 Uhr; Tuesday for groups from 12 persons.
+rest_1913,FAVORITE restaurant,3,1,12:00,14:00,https://www.favorite-mainz.de/en/genuss-kulinarik/sternerestaurant/,2026-12-04,confirmed,Read on the site English version
+rest_1913,FAVORITE restaurant,4,1,12:00,14:00,https://www.favorite-mainz.de/en/genuss-kulinarik/sternerestaurant/,2026-12-04,confirmed,Read on the site English version
+rest_1913,FAVORITE restaurant,5,1,12:00,14:00,https://www.favorite-mainz.de/en/genuss-kulinarik/sternerestaurant/,2026-12-04,confirmed,Read on the site English version
+rest_1913,FAVORITE restaurant,6,1,12:00,14:00,https://www.favorite-mainz.de/en/genuss-kulinarik/sternerestaurant/,2026-12-04,confirmed,Read on the site English version
+rest_1913,FAVORITE restaurant,3,2,18:30,21:00,https://www.favorite-mainz.de/en/genuss-kulinarik/sternerestaurant/,2026-12-04,confirmed,Read on the site English version
+rest_1913,FAVORITE restaurant,4,2,18:30,21:00,https://www.favorite-mainz.de/en/genuss-kulinarik/sternerestaurant/,2026-12-04,confirmed,Read on the site English version
+rest_1913,FAVORITE restaurant,5,2,18:30,21:00,https://www.favorite-mainz.de/en/genuss-kulinarik/sternerestaurant/,2026-12-04,confirmed,Read on the site English version
+rest_1913,FAVORITE restaurant,6,2,18:30,21:00,https://www.favorite-mainz.de/en/genuss-kulinarik/sternerestaurant/,2026-12-04,confirmed,Read on the site English version
+rest_1897,Dobler's,2,1,12:00,15:00,https://doblers-restaurant.de/web/,2026-12-04,confirmed,Guest entry 12:00 to 13:00
+rest_1897,Dobler's,3,1,12:00,15:00,https://doblers-restaurant.de/web/,2026-12-04,confirmed,Guest entry 12:00 to 13:00
+rest_1897,Dobler's,4,1,12:00,15:00,https://doblers-restaurant.de/web/,2026-12-04,confirmed,Guest entry 12:00 to 13:00
+rest_1897,Dobler's,5,1,12:00,15:00,https://doblers-restaurant.de/web/,2026-12-04,confirmed,Guest entry 12:00 to 13:00
+rest_1897,Dobler's,6,1,12:00,15:00,https://doblers-restaurant.de/web/,2026-12-04,confirmed,Guest entry 12:00 to 13:00
+rest_1897,Dobler's,2,2,18:30,23:00,https://doblers-restaurant.de/web/,2026-12-04,confirmed,Guest entry 18:30 to 20:00
+rest_1897,Dobler's,3,2,18:30,23:00,https://doblers-restaurant.de/web/,2026-12-04,confirmed,Guest entry 18:30 to 20:00
+rest_1897,Dobler's,4,2,18:30,23:00,https://doblers-restaurant.de/web/,2026-12-04,confirmed,Guest entry 18:30 to 20:00
+rest_1897,Dobler's,5,2,18:30,23:00,https://doblers-restaurant.de/web/,2026-12-04,confirmed,Guest entry 18:30 to 20:00
+rest_1897,Dobler's,6,2,18:30,23:00,https://doblers-restaurant.de/web/,2026-12-04,confirmed,Guest entry 18:30 to 20:00
+rest_0208,OPUS V,3,2,18:30,23:00,https://info.engelhorn.com/gastronomie/opus-v/,2026-12-04,confirmed,
+rest_0208,OPUS V,4,2,18:30,23:00,https://info.engelhorn.com/gastronomie/opus-v/,2026-12-04,confirmed,
+rest_0208,OPUS V,5,2,18:30,23:00,https://info.engelhorn.com/gastronomie/opus-v/,2026-12-04,confirmed,
+rest_0208,OPUS V,6,2,18:30,23:00,https://info.engelhorn.com/gastronomie/opus-v/,2026-12-04,confirmed,
+rest_0208,OPUS V,5,1,12:00,15:00,https://info.engelhorn.com/gastronomie/opus-v/,2026-12-04,confirmed,
+rest_0208,OPUS V,6,1,12:00,15:00,https://info.engelhorn.com/gastronomie/opus-v/,2026-12-04,confirmed,
+rest_2091,The Tourist Trap,,,,,https://the-tourist-trap.de/,2026-12-04,unclear,"Site gives only start times: Mi bis Sa ab 18.00 Uhr, So ab 13.00 Uhr; Mo und Di Ruhetage."
+rest_2008,MIND,4,2,18:00,01:00,https://www.mind-dining.de/restaurant,2026-12-04,confirmed,Closes after midnight
+rest_2008,MIND,5,1,12:00,15:00,https://www.mind-dining.de/restaurant,2026-12-04,confirmed,Latest reservation 13:30 for 6 and 8 courses
+rest_2008,MIND,5,2,18:00,01:00,https://www.mind-dining.de/restaurant,2026-12-04,confirmed,Closes after midnight
+rest_2008,MIND,6,2,18:00,01:00,https://www.mind-dining.de/restaurant,2026-12-04,confirmed,Closes after midnight
+rest_1873,Borst,,,,,https://www.restaurant-borst.de/kontakt,2026-12-04,unclear,Site gives only start times: Mi ab 18 Uhr; Do bis So ab 12 Uhr und ab 18 Uhr.
+rest_1857,Anthony's Kitchen,4,2,17:00,23:00,https://anthonys.kitchen/pages/sternerestaurant,2026-12-04,confirmed,
+rest_1857,Anthony's Kitchen,5,2,17:00,23:00,https://anthonys.kitchen/pages/sternerestaurant,2026-12-04,confirmed,
+rest_1857,Anthony's Kitchen,6,2,17:00,23:00,https://anthonys.kitchen/pages/sternerestaurant,2026-12-04,confirmed,
+rest_1857,Anthony's Kitchen,7,2,17:00,23:00,https://anthonys.kitchen/pages/sternerestaurant,2026-12-04,confirmed,
+rest_2004,Meisenheimer Hof,,,,,https://www.meisenheimer-hof.de/la-mesange,2026-12-04,unclear,"Three conflicting versions for La Mesange: kulinarik page and La Mesange page Di bis Sa 18 bis 22 Uhr plus Fr und Sa 12 bis 14.30 Uhr; menu PDF Di bis Do 18 bis 21 Uhr, Fr und Sa 12 bis 13 und 18 bis 21 Uhr; La Mesange page top also shows Mi bis So 12 bis 18 Uhr."

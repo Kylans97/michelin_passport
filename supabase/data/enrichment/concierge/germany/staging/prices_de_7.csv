@@ -1,0 +1,75 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_0179,ES:SENZ,dinner_menu,Chiemgau Pur,295.00,€,6,,no,,https://www.das-achental.com/media/speisekarten/speisekarte-essenz.pdf,2026-12-04,confirmed,
+rest_0179,ES:SENZ,pairing,Weinbegleitung (Chiemgau Pur),155.00,€,6,,yes,,https://www.das-achental.com/media/speisekarten/speisekarte-essenz.pdf,2026-12-04,confirmed,
+rest_0179,ES:SENZ,dinner_menu,Chiemgau goes around the world,365.00,€,8,,no,,https://www.das-achental.com/media/speisekarten/speisekarte-essenz.pdf,2026-12-04,confirmed,
+rest_0179,ES:SENZ,pairing,Weinbegleitung (Chiemgau goes around the world),175.00,€,8,,yes,,https://www.das-achental.com/media/speisekarten/speisekarte-essenz.pdf,2026-12-04,confirmed,
+rest_1900,Eckert | Fine Dining,dinner_menu,Lieblingsmomente,139.00,none,6,,no,,https://www.eckert-grenzach.de/karte/lieblingsmomente,2026-12-04,confirmed,Page states all prices in euro (Speisekarten page). Käsegang +15.
+rest_1900,Eckert | Fine Dining,pairing,Weinreise,69.00,none,6,,yes,,https://www.eckert-grenzach.de/karte/lieblingsmomente,2026-12-04,confirmed,One glass per course.
+rest_1900,Eckert | Fine Dining,pairing,Ohne Stoff (alkoholfreie Begleitung),49.00,none,6,,yes,,https://www.eckert-grenzach.de/karte/lieblingsmomente,2026-12-04,confirmed,
+rest_1900,Eckert | Fine Dining,lunch_menu,Mittagsmenü 2 Gänge,39.00,none,2,,no,,https://www.eckert-grenzach.de/karte/business-lunch,2026-12-04,confirmed,
+rest_1900,Eckert | Fine Dining,lunch_menu,Mittagsmenü 3 Gänge,49.00,none,3,,no,,https://www.eckert-grenzach.de/karte/business-lunch,2026-12-04,confirmed,
+rest_1900,Eckert | Fine Dining,lunch_menu,Mittagsmenü 4 Gänge,59.00,none,4,,no,,https://www.eckert-grenzach.de/karte/business-lunch,2026-12-04,confirmed,
+rest_2014,Mühlenhelle,,,,,,,,,https://www.muehlenhelle.de/,2026-12-04,unclear,Only a 2020 gourmet menu PDF labelled as examples; no current menu prices (event prices only).
+rest_2074,Speiseberg,dinner_menu,8-Gang-Menü,165.00,€,8,yes,no,,https://bergschenke-halle.com/speiseberg/,2026-12-04,confirmed,
+rest_2074,Speiseberg,pairing,Weinbegleitung,75.00,€,8,yes,yes,,https://bergschenke-halle.com/speiseberg/,2026-12-04,confirmed,
+rest_2074,Speiseberg,pairing,alkoholfreie Begleitung,55.00,€,8,yes,yes,,https://bergschenke-halle.com/speiseberg/,2026-12-04,confirmed,
+rest_2034,Ratsstuben,dinner_menu,Ratsstuben Menü 3 Gänge,109.00,€,3,,no,,https://hotel-haltern.de/ratsstuben/speisekarte/,2026-12-04,confirmed,
+rest_2034,Ratsstuben,pairing,Weinbegleitung 3 Gang,59.00,€,3,,yes,,https://hotel-haltern.de/ratsstuben/speisekarte/,2026-12-04,confirmed,
+rest_2034,Ratsstuben,dinner_menu,Ratsstuben Menü 4 Gänge,129.00,€,4,,no,,https://hotel-haltern.de/ratsstuben/speisekarte/,2026-12-04,confirmed,
+rest_2034,Ratsstuben,pairing,Weinbegleitung 4 Gang,75.00,€,4,,yes,,https://hotel-haltern.de/ratsstuben/speisekarte/,2026-12-04,confirmed,
+rest_2034,Ratsstuben,dinner_menu,Ratsstuben Menü 5 Gänge,149.00,€,5,,no,,https://hotel-haltern.de/ratsstuben/speisekarte/,2026-12-04,confirmed,
+rest_2034,Ratsstuben,pairing,Weinbegleitung 5 Gang,89.00,€,5,,yes,,https://hotel-haltern.de/ratsstuben/speisekarte/,2026-12-04,confirmed,
+rest_2034,Ratsstuben,dinner_menu,Ratsstuben Menü 6 Gänge,189.00,€,6,,no,,https://hotel-haltern.de/ratsstuben/speisekarte/,2026-12-04,confirmed,
+rest_2034,Ratsstuben,pairing,Weinbegleitung 6 Gang,109.00,€,6,,yes,,https://hotel-haltern.de/ratsstuben/speisekarte/,2026-12-04,confirmed,
+rest_0198,100/200 Kitchen,,,,,,,,,https://www.100200.kitchen/,2026-12-04,unclear,No menu prices published; menus are prepaid through Zenchef.
+rest_1858,Arc Restaurant,dinner_menu,"Menu (pescetarian, 10 courses)",109.00,€,10,,no,,https://www.arcrestaurant.de/menu,2026-12-04,confirmed,
+rest_1858,Arc Restaurant,pairing,Pairing,59.00,€,10,,yes,,https://www.arcrestaurant.de/menu,2026-12-04,confirmed,
+rest_1861,Atlantic Restaurant,dinner_menu,Degustation 4 Gänge,139,none,4,,no,,https://www.atlantic.de/wp-content/uploads/2026/07/AtlanticRestaurant_Menue.pdf,2026-12-04,confirmed,Menu PDF states prices are in euro.
+rest_1861,Atlantic Restaurant,dinner_menu,Degustation 5 Gänge,149,none,5,,no,,https://www.atlantic.de/wp-content/uploads/2026/07/AtlanticRestaurant_Menue.pdf,2026-12-04,confirmed,Menu PDF states prices are in euro. Weinreise listed without a price.
+rest_0199,bianc,,,,,,,,,,2026-12-04,unclear,No website in input.
+rest_1922,GLORIE,,,,,,,,,https://www.glorie.kitchen/,2026-12-04,unclear,À la carte only and no prices published on the site.
+rest_1931,HAEBEL,,,,,,,,,https://www.haebel.hamburg/,2026-12-04,unclear,"Site under construction, no menu or prices; restaurant announced it closes on 31.12.2026."
+rest_1942,Heimatjuwel,dinner_menu,Menü Heimatnah 4 Gänge (Di-Do),92,€,4,,no,,https://heimatjuwel.de/,2026-12-04,confirmed,"Tuesday to Thursday, not on public holidays."
+rest_1942,Heimatjuwel,pairing,Weinbegleitung 4 Gänge,47,€,4,,yes,,https://heimatjuwel.de/,2026-12-04,confirmed,
+rest_1942,Heimatjuwel,dinner_menu,Menü Heimatnah 5 Gänge,108,€,5,,no,,https://heimatjuwel.de/,2026-12-04,confirmed,
+rest_1942,Heimatjuwel,pairing,Weinbegleitung 5 Gänge,57,€,5,,yes,,https://heimatjuwel.de/,2026-12-04,confirmed,
+rest_1942,Heimatjuwel,dinner_menu,Menü Heimatnah 6 Gänge,132,€,6,,no,,https://heimatjuwel.de/,2026-12-04,confirmed,
+rest_1942,Heimatjuwel,pairing,Weinbegleitung 6 Gänge,67,€,6,,yes,,https://heimatjuwel.de/,2026-12-04,confirmed,
+rest_1956,Jellyfish,dinner_menu,Aromen Reise 5 Gang Menü,169,none,5,,no,,https://jellyfish-restaurant.de/wp-content/uploads/2026/09/Gourmet-Fenster-Herbst-2026.pdf,2026-12-04,unclear,"PDF text splits the price digits around images (16..9); reads as 169, verify."
+rest_1956,Jellyfish,pairing,Weinbegleitung 5 Gang,109,none,5,,yes,,https://jellyfish-restaurant.de/wp-content/uploads/2026/09/Gourmet-Fenster-Herbst-2026.pdf,2026-12-04,confirmed,
+rest_1956,Jellyfish,dinner_menu,Aromen Reise 6 Gang Menü,189,none,6,,no,,https://jellyfish-restaurant.de/wp-content/uploads/2026/09/Gourmet-Fenster-Herbst-2026.pdf,2026-12-04,unclear,"PDF text splits the price digits around images (1..8..9); reads as 189, verify."
+rest_1956,Jellyfish,pairing,Weinbegleitung 6 Gang,124,none,6,,yes,,https://jellyfish-restaurant.de/wp-content/uploads/2026/09/Gourmet-Fenster-Herbst-2026.pdf,2026-12-04,confirmed,
+rest_1956,Jellyfish,dinner_menu,Aromen Reise 7 Gang Menü,209,none,7,,no,,https://jellyfish-restaurant.de/wp-content/uploads/2026/09/Gourmet-Fenster-Herbst-2026.pdf,2026-12-04,unclear,"PDF text splits the price digits around images (20..9); reads as 209, verify."
+rest_1956,Jellyfish,pairing,Weinbegleitung 7 Gang,139,none,7,,yes,,https://jellyfish-restaurant.de/wp-content/uploads/2026/09/Gourmet-Fenster-Herbst-2026.pdf,2026-12-04,confirmed,
+rest_1967,Koer,dinner_menu,Koer Menü Carte Blanche,146,none,,,no,,https://www.koer-hamburg.de/date/20261130031520/files/koer-menue.pdf,2026-12-04,confirmed,"Sequence of Einstimmungen, bread, starter, two intermediate courses, Häppchen, main, Übergang, dessert, Ausklang; Jakobsmuschel extra 30."
+rest_1967,Koer,dinner_menu,Sonntag Dezember Menü,68,€,3,,no,,https://www.koer-hamburg.de/date/20261201112704/files/koer-menu-59.pdf,2026-12-04,confirmed,Sunday evening only; monthly menu.
+rest_1967,Koer,pairing,Sommelier's Choice Wein & Bar Begleitung (Sonntag),38,€,3,,yes,,https://www.koer-hamburg.de/date/20261201112704/files/koer-menu-59.pdf,2026-12-04,confirmed,3 glasses.
+rest_0200,Lakeside,,,,,,,,,https://www.thefontenay.com/restaurants-bar/lakeside-restaurant/,2026-12-04,unclear,Restaurant page publishes no menu or prices.
+rest_1981,Landhaus Scherrer,dinner_menu,Veganes Menü,135,none,6,,no,,https://landhausscherrer.de/speisekarte/,2026-12-04,confirmed,
+rest_1981,Landhaus Scherrer,dinner_menu,Wehmanns Menü,,none,6,,no,,https://landhausscherrer.de/speisekarte/,2026-12-04,unclear,"Same page lists the six-course Wehmanns Menü at 188,- and at 195,-."
+rest_1981,Landhaus Scherrer,dinner_menu,Landhaus Scherrer Klassiker Menü,,none,5,,no,,https://landhausscherrer.de/speisekarte/,2026-12-04,unclear,"Same page lists the five-course Klassiker Menü at 156,- and at 160,-."
+rest_1990,LISBETH,dinner_menu,Hamburger Renaissance (großes Menü),199,€,,,no,,https://www.cantinepapalisbeth.de/,2026-12-04,confirmed,Menu PDF: Großes Menü 199.
+rest_1990,LISBETH,dinner_menu,Kleine Hamburger Renaissance (ohne Hummer),159,€,,,no,,https://www.cantinepapalisbeth.de/,2026-12-04,confirmed,
+rest_1990,LISBETH,pairing,Weinreisen,99,€,,,yes,,https://www.cantinepapalisbeth.de/,2026-12-04,confirmed,"Three wine journeys listed: 99 · 139 · 199 €; lowest recorded, others 139 and 199."
+rest_2026,Petit Amour,dinner_menu,Herbst- und Wintermenü 6 Gang,159,€,6,,no,,https://petitamour-hh.com/,2026-12-04,confirmed,
+rest_2026,Petit Amour,dinner_menu,Herbst- und Wintermenü 5 Gang,139,€,5,,no,,https://petitamour-hh.com/,2026-12-04,confirmed,
+rest_2026,Petit Amour,dinner_menu,Herbst- und Wintermenü 4 Gang,119,€,4,,no,,https://petitamour-hh.com/,2026-12-04,confirmed,
+rest_2026,Petit Amour,pairing,Weinbegleitung,99,€,,,yes,,https://petitamour-hh.com/,2026-12-04,confirmed,
+rest_2026,Petit Amour,pairing,Premiumweinbegleitung,169,€,,,yes,,https://petitamour-hh.com/,2026-12-04,confirmed,
+rest_2026,Petit Amour,pairing,Alkoholfreie Begleitung,89,€,,,yes,,https://petitamour-hh.com/,2026-12-04,confirmed,
+rest_2029,Piment,dinner_menu,Piment-Menü,188,€,,,no,,https://restaurant-piment.de/menu/,2026-12-04,confirmed,
+rest_2029,Piment,dinner_menu,Piment-Menü als 4-Gang-Menü (Mo-Do),115,none,4,yes,no,,https://restaurant-piment.de/menu/,2026-12-04,confirmed,Written as 115 Euro pro Person; Monday to Thursday.
+rest_0180,Restaurant Haerlin,dinner_menu,Menu (six courses),375,none,6,,no,,https://restaurant-haerlin.de/en/menu.html,2026-12-04,confirmed,"Written ""Menu to 375,-"" incl. water and coffee; home page calls it a 6-course menu; no currency sign on page."
+rest_0180,Restaurant Haerlin,pairing,Wine pairing,225,none,6,,yes,,https://restaurant-haerlin.de/en/menu.html,2026-12-04,confirmed,
+rest_0180,Restaurant Haerlin,pairing,Non-alcoholic beverage accompaniment,150,none,6,,yes,,https://restaurant-haerlin.de/en/menu.html,2026-12-04,confirmed,
+rest_0181,The Table Kevin Fehling,dinner_menu,Das Tor zur Welt,315,none,6,yes,no,,https://the-table-hamburg.de/faqs/,2026-12-04,confirmed,"Written 315,00 Euro pro Person exklusive Getränke."
+rest_0181,The Table Kevin Fehling,pairing,Weinbegleitung,145,none,6,yes,yes,,https://the-table-hamburg.de/faqs/,2026-12-04,confirmed,"Written 145,00 EUR pro Person."
+rest_2115,Zeik,dinner_menu,Zeik Mahl / Vegetarisch 6 Gänge (Di-Do),149,€,6,,no,,https://zeik.de/reservieren/,2026-12-04,confirmed,Tuesday to Thursday.
+rest_2115,Zeik,dinner_menu,Zeik Mahl / Vegetarisch 6 Gänge (Fr-Sa),169,€,6,,no,,https://zeik.de/reservieren/,2026-12-04,confirmed,Friday and Saturday.
+rest_2115,Zeik,pairing,Getränkebegleitung 6 Gänge,95,€,6,,yes,,https://zeik.de/menue/,2026-12-04,confirmed,With or without alcohol.
+rest_1935,Handwerk,dinner_menu,Menü 6 Gänge,149,€,6,,no,,https://www.handwerk-hannover.com,2026-12-04,confirmed,
+rest_1935,Handwerk,pairing,Weinbegleitung 6 Gänge,79,€,6,,yes,,https://www.handwerk-hannover.com,2026-12-04,confirmed,
+rest_1935,Handwerk,pairing,Alkoholfreie Begleitung 6 Gänge,69,€,6,,yes,,https://www.handwerk-hannover.com,2026-12-04,confirmed,
+rest_1935,Handwerk,dinner_menu,Menü 5 Gänge,139,€,5,,no,,https://www.handwerk-hannover.com,2026-12-04,confirmed,
+rest_1935,Handwerk,pairing,Weinbegleitung 5 Gänge,69,€,5,,yes,,https://www.handwerk-hannover.com,2026-12-04,confirmed,
+rest_1935,Handwerk,pairing,Alkoholfreie Begleitung 5 Gänge,59,€,5,,yes,,https://www.handwerk-hannover.com,2026-12-04,confirmed,

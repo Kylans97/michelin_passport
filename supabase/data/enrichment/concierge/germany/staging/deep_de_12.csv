@@ -1,0 +1,45 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_0185,schanz. restaurant.,dogs_welcome,no,text,"please understand that dogs are not allowed in the restaurant. however, dogs are very welcome in the hotel.",https://www.schanz-restaurant.de/en/restaurant/book-a-table,2026-12-04,
+rest_0185,schanz. restaurant.,has_rooms,yes,text,"the schanz. restaurant. hotel is a small, fine family business in piesport",https://www.schanz-restaurant.de/en/,2026-12-04,
+rest_1893,Die Brasserie,,,,,https://www.diebrasserie-ps.de/,2026-12-04,No stated fact from the deep list beyond terrace; wine list focus is Pfalz but by-the-glass not stated.
+rest_2038,Restaurant Alexander Huber,dogs_welcome,no,text,Hunde sind in unserem Haus nicht erlaubt.,https://www.huber-wirt.de/genuss-2/,2026-12-04,
+rest_2038,Restaurant Alexander Huber,wine_by_glass,yes,text,"Aperitif Empfehlung Nicolas Feuilatte, Chouily, Rosé Réserve Exclusive Brut 19,50 €",https://www.huber-wirt.de/app/uploads/2026/11/November_Dezember_2026_Rest.pdf,2026-12-04,Aperitif by the glass and a Weinbegleitung listed.
+rest_2102,Wachter Foodbar,,,,,https://wachter-foodbar.de/,2026-12-04,No stated fact from the deep list.
+rest_1930,Gut Lärchenhof,wine_by_glass,yes,text,"Gerne bieten wir diese auch Glasweise in 0,1l an.",https://restaurant-gutlaerchenhof.de/gourmet/,2026-12-04,
+rest_1930,Gut Lärchenhof,dogs_welcome,no,text,"Bitte beachten Sie, dass vierbeinige Begleiter unser Restaurant sowie das Gelände des Golfclubs leider nicht betreten dürfen.",https://restaurant-gutlaerchenhof.de/,2026-12-04,
+rest_1860,Atelier Sanssouci,view,garden,text,Bei schönem Wetter nehmen Sie Platz auf unserer Sommerterrasse mit Blick auf den französischen Park.,https://www.hotel-villa-sorgenfrei.de/restaurant/,2026-12-04,
+rest_1860,Atelier Sanssouci,has_rooms,yes,text,Hotel Villa Sorgenfrei & Restaurant Atelier Sanssouci,https://www.hotel-villa-sorgenfrei.de/restaurant/,2026-12-04,
+rest_1961,Kaisersaal,children_welcome,yes,text,Gerne können auch Ihre Kinder unser Menü oder à la carte genießen.,https://www.kaiserhof-rv.de/restaurant-kaisersaal/,2026-12-04,
+rest_1961,Kaisersaal,dogs_welcome,yes,text,"Ja, wohlerzogene Vierbeiner sind im Hotel wie auch im Restaurant Kaisersaal gern gesehene Begleiter.",https://www.kaiserhof-rv.de/restaurant-kaisersaal/,2026-12-04,
+rest_1961,Kaisersaal,wheelchair_access,yes,text,"Ja, wir verfügen über einen barrierefreien Nebeneingang in der Eisenbahnstraße.",https://www.kaiserhof-rv.de/restaurant-kaisersaal/,2026-12-04,
+rest_1961,Kaisersaal,dinner_minutes,180,text,Ein kulinarisches Erlebnis mit 6 Gängen dauert gewöhnlich bis zu 3 Stunden.,https://www.kaiserhof-rv.de/restaurant-kaisersaal/,2026-12-04,
+rest_1961,Kaisersaal,has_rooms,yes,text,wartet eines unserer stilvoll eingerichteten Zimmer auf Sie,https://www.kaiserhof-rv.de/restaurant-kaisersaal/,2026-12-04,
+rest_1859,Aska,,,,,https://aska.restaurant/,2026-12-04,No stated fact from the deep list.
+rest_2020,Ontra's Gourmetstube,,,,,https://ontra-regensburg.de/gourmetstube,2026-12-04,No stated fact from the deep list.
+rest_2083,Storstad,wine_by_glass,yes,text,2023 Silvaner Juniper | No Domaine | Franken | 12€,https://storstad.de/menus/website/lunch.html,2026-12-04,Lunch menu lists a wine per course with a glass price.
+rest_2046,Reuter,wine_by_glass,yes,text,Gerne servieren wir Ihnen eine glasweise Weinbegleitung zu Ihrem Menü.,https://www.hotelreuter.de/restaurant/gourmet-speisekarte,2026-12-04,
+rest_2046,Reuter,has_rooms,yes,text,Hotel Reuter in Rheda-Wiedenbrück | Einzelzimmer | Doppelzimmer,https://www.hotelreuter.de/restaurant/gourmet-restaurant,2026-12-04,
+rest_1927,Gourmet-Restaurant Der Butt,view,water,text,verbindet ausgezeichnete Sterneküche mit einem stilvollen Ambiente und einem beeindruckenden Blick auf die Ostsee,https://www.hohe-duene.de/hotel-ostsee/restaurant/gourmetrestaurant-der-butt.html,2026-12-04,
+rest_1927,Gourmet-Restaurant Der Butt,dogs_welcome,no,text,"Aus Rücksicht auf unsere anderen Gäste hoffen wir auf Ihr Verständnis, dass keine Hunde in unserem Gourmet Restaurant gestattet sind.",https://www.hohe-duene.de/hotel-ostsee/restaurant/gourmetrestaurant-der-butt.html,2026-12-04,
+rest_1927,Gourmet-Restaurant Der Butt,has_rooms,yes,text,Gourmet-Restaurant Der Butt in der Yachthafenresidenz Hohe Düne in Warnemünde,https://www.hohe-duene.de/hotel-ostsee/restaurant/gourmetrestaurant-der-butt.html,2026-12-04,
+rest_2009,Mittermeier,own_produce,yes,text,Wir setzen auf ökologischen Weinbau in unseren eigenen Weinbergen,https://www.villamittermeier.de/,2026-12-04,"Also: honey from own bee colonies ""süßt so manche Kreation in der Mittermeierschen Küche""."
+rest_2009,Mittermeier,children_welcome,yes,text,"Casual Dining. Einfach für sich, zu zweit, mit Freunden oder gleich mit der ganzen Familie.",https://www.villamittermeier.de/gourmet-restaurant-in-rothenburg-ob-der-tauber/,2026-12-04,
+rest_2009,Mittermeier,has_rooms,yes,text,Boutique Hotel im Zentrum von Rothenburg ob der Tauber.,https://www.villamittermeier.de/,2026-12-04,
+rest_0219,Gourmetrestaurant Dichter,,,,,https://www.gourmetrestaurant-dichter.de/,2026-12-04,No stated fact from the deep list.
+rest_1938,Haubentaucher,,,,,https://www.haubentaucher-tegernsee.de/kulinarik/,2026-12-04,"No stated fact from the deep list; lakeside location stated but no view or terrace wording beyond ""direkt am Tegernsee""."
+rest_2044,Restaurant Überfahrt,own_produce,yes,text,"Regionale Zutaten, zum Teil sogar aus dem eigenen Anbau",https://www.althoffcollection.com/de/althoff-seehotel-ueberfahrt/restaurant-ueberfahrt,2026-12-04,
+rest_2044,Restaurant Überfahrt,has_rooms,yes,text,Restaurant Überfahrt im Althoff Seehotel Überfahrt,https://www.althoffcollection.com/de/althoff-seehotel-ueberfahrt/restaurant-ueberfahrt,2026-12-04,
+rest_0220,ammolite - The Lighthouse Restaurant,own_produce,yes,text,"Daher verwenden wir großteils saisonale Zutaten aus eigenem Anbau in Frankreich. Im „Jardin de Marianne“, dem Gemüsegarten des Château Ollwiller",https://ammolite-restaurant.de/menue-weine/,2026-12-04,
+rest_1899,Eatrenalin,dress_code,smart,text,"We recommend that you experience Eatrenalin in neat, smart attire (dress code: smart casual).",https://www.eatrenalin.de/en/information,2026-12-04,"Stated as smart casual; shorts, T-shirts, flip-flops not admitted."
+rest_1899,Eatrenalin,dogs_welcome,no,text,"Due to safety reasons, pets such as dogs are not permitted in Eatrenalin.",https://www.eatrenalin.de/en/information,2026-12-04,
+rest_1899,Eatrenalin,wheelchair_access,yes,text,"Our entire building is barrier-free, allowing you to easily visit Eatrenalin with a wheelchair.",https://www.eatrenalin.de/en/information,2026-12-04,"Guest must be able to transfer to the Floating Chair; limited capacity, book via reservations agents."
+rest_1899,Eatrenalin,dinner_minutes,120,text,The guided experience lasts two hours.,https://www.eatrenalin.de/en/information,2026-12-04,Site suggests planning about three hours including lounge and bar.
+rest_1890,Das Philippin,,,,,https://das-philippin.de/der-abend/,2026-12-04,No stated fact from the deep list.
+rest_0221,Esplanade,has_rooms,yes,text,Unsere 16 Chambres im ersten und zweiten Obergeschoss bieten ein Höchstmaß an stilvollem Komfort,https://www.esplanade-sb.de/,2026-12-04,
+rest_0221,Esplanade,own_produce,yes,text,"Stadtbauernhof Saarbrücken, zu dessen Förderern die ESPLANADE zählt und an dem sie als Gründungsmitglied bereits seit 2015 eigene Ernteanteile hält.",https://www.esplanade-sb.de/restaurant-saarbruecken/,2026-12-04,Also a major shareholder in the Bioland Hof am Weiher; shares in partner farms rather than a wholly owned garden.
+rest_0222,GästeHaus Klaus Erfort,,,,,https://www.gaestehaus-erfort.de/,2026-12-04,No stated fact from the deep list.
+rest_1898,Dopamin,children_welcome,yes,text,"Kinder ab 12 Jahren sind herzlich willkommen, wenn sie Interesse an der besonderen kulinarischen Erfahrung haben.",https://www.villa-keller.de/dopamin-fine-dining,2026-12-04,Only from age 12; younger children pointed to Kellers Wirtshaus.
+rest_1898,Dopamin,dogs_welcome,no,text,sind Hunde im Restaurant Dopamin nicht gestattet.,https://www.villa-keller.de/dopamin-fine-dining,2026-12-04,
+rest_1898,Dopamin,wheelchair_access,yes,text,"Ja, Restaurant Dopamin ist stufenlos zugänglich und somit für Rollstuhlfahrer geeignet.",https://www.villa-keller.de/dopamin-fine-dining,2026-12-04,
+rest_1898,Dopamin,has_rooms,yes,text,kombiniert den Besuch mit einer Übernachtung in der Villa Keller.,https://www.villa-keller.de/dopamin-fine-dining,2026-12-04,
+rest_0223,LOUIS restaurant,has_rooms,yes,text,Willkommen in unseren 50 Zimmern und Suiten.,https://lamaison-hotel.de/,2026-12-04,

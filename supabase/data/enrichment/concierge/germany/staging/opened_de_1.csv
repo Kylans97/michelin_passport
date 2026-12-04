@@ -1,0 +1,6 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_2050,Sankt Benedikt,1979-01-01,year,Seit 1979 verkörpert das Restaurant „St. Benedikt“,https://stbenedikt.de/,2026-12-04,confirmed,
+rest_2057,Schwabenstube,1897-01-01,year,Familiengeführt seit 1897: Wie sich der Adler Asperg weiterentwickelt,https://www.adler-asperg.de/de/,2026-12-04,unclear,"Refers to the Adler Asperg family business (news headline), not the Schwabenstube restaurant itself"
+rest_2017,Nose & Belly,2020-01-01,year,Im Jahr 2020 sind wir gestartet,https://www.noseandbelly.de/restaurant.php,2026-12-04,confirmed,"Homepage also: restaurant since 2020 and Nose & Belly eröffnet am 02.06.2020 (worded as a reopening, so day not used)"
+rest_1987,Leos by Stephan Brandl,2017-01-01,year,Seit der Eröffnung des Leo’s im Jahr 2017,https://bayerwaldhof.de/kulinarik/leos,2026-12-04,confirmed,
+rest_1926,Gourmetrestaurant Berlins Krone,2026-11-25,day,Ab dem 25. November 2026 empfangen Franz Berlin und sein Team Sie unter dem Namen WEIT. im Kronelamm im neu gebauten Gastraum,https://www.kronelamm-schwarzwald.de/de/genuss-kulinarik/weit-im-kronelamm.html,2026-12-04,unclear,"Rename and move into a new dining room in the same hotel, not a first opening; Berlins Krone ran 13 years before"

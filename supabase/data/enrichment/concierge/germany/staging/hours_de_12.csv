@@ -1,0 +1,70 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0185,schanz. restaurant.,3,2,18:30,20:30,https://www.schanz-restaurant.de/en/opening-hours,2026-12-04,confirmed,"Site: orders are accepted until the specified time, so the closing time is last order."
+rest_0185,schanz. restaurant.,4,1,12:00,13:30,https://www.schanz-restaurant.de/en/opening-hours,2026-12-04,confirmed,"Site: orders are accepted until the specified time, so the closing time is last order."
+rest_0185,schanz. restaurant.,4,2,18:30,20:30,https://www.schanz-restaurant.de/en/opening-hours,2026-12-04,confirmed,"Site: orders are accepted until the specified time, so the closing time is last order."
+rest_0185,schanz. restaurant.,5,2,18:30,20:30,https://www.schanz-restaurant.de/en/opening-hours,2026-12-04,confirmed,"Site: orders are accepted until the specified time, so the closing time is last order."
+rest_0185,schanz. restaurant.,6,1,12:00,13:30,https://www.schanz-restaurant.de/en/opening-hours,2026-12-04,confirmed,"Site: orders are accepted until the specified time, so the closing time is last order."
+rest_0185,schanz. restaurant.,6,2,18:30,20:30,https://www.schanz-restaurant.de/en/opening-hours,2026-12-04,confirmed,"Site: orders are accepted until the specified time, so the closing time is last order."
+rest_1893,Die Brasserie,4,1,,,https://www.diebrasserie-ps.de/,2026-12-04,unclear,"Site gives lunch (Mittagstisch, 3 course menu) on Thursdays and Fridays without times; no opening hours published anywhere on the site."
+rest_1893,Die Brasserie,5,1,,,https://www.diebrasserie-ps.de/,2026-12-04,unclear,Site gives lunch on Thursdays and Fridays without times; no opening hours published.
+rest_2038,Restaurant Alexander Huber,4,2,18:00,23:00,https://www.huber-wirt.de/genuss-2/,2026-12-04,confirmed,"Hours listed for ""Restaurant Alexander Huber"" separately from the Wirtshaus."
+rest_2038,Restaurant Alexander Huber,5,2,18:00,23:00,https://www.huber-wirt.de/genuss-2/,2026-12-04,confirmed,"Hours listed for ""Restaurant Alexander Huber"" separately from the Wirtshaus."
+rest_2038,Restaurant Alexander Huber,6,1,12:00,15:00,https://www.huber-wirt.de/genuss-2/,2026-12-04,confirmed,"Hours listed for ""Restaurant Alexander Huber"" separately from the Wirtshaus."
+rest_2038,Restaurant Alexander Huber,6,2,18:00,23:00,https://www.huber-wirt.de/genuss-2/,2026-12-04,confirmed,"Hours listed for ""Restaurant Alexander Huber"" separately from the Wirtshaus."
+rest_2102,Wachter Foodbar,3,2,18:00,23:00,https://wachter-foodbar.de/,2026-12-04,confirmed,
+rest_2102,Wachter Foodbar,4,2,18:00,23:00,https://wachter-foodbar.de/,2026-12-04,confirmed,
+rest_2102,Wachter Foodbar,5,2,18:00,23:00,https://wachter-foodbar.de/,2026-12-04,confirmed,
+rest_2102,Wachter Foodbar,6,2,18:00,23:00,https://wachter-foodbar.de/,2026-12-04,confirmed,
+rest_1930,Gut Lärchenhof,6,1,12:00,13:30,https://restaurant-gutlaerchenhof.de/,2026-12-04,confirmed,"Times given as kitchen times of the gourmet restaurant (""Küche Gourmet-Restaurant""); bistro has separate daily hours."
+rest_1930,Gut Lärchenhof,7,1,12:00,13:30,https://restaurant-gutlaerchenhof.de/,2026-12-04,confirmed,"Times given as kitchen times of the gourmet restaurant (""Küche Gourmet-Restaurant""); bistro has separate daily hours."
+rest_1930,Gut Lärchenhof,4,2,18:00,21:00,https://restaurant-gutlaerchenhof.de/,2026-12-04,confirmed,"Times given as kitchen times of the gourmet restaurant (""Küche Gourmet-Restaurant""); bistro has separate daily hours."
+rest_1930,Gut Lärchenhof,5,2,18:00,21:00,https://restaurant-gutlaerchenhof.de/,2026-12-04,confirmed,"Times given as kitchen times of the gourmet restaurant (""Küche Gourmet-Restaurant""); bistro has separate daily hours."
+rest_1930,Gut Lärchenhof,6,2,18:00,21:00,https://restaurant-gutlaerchenhof.de/,2026-12-04,confirmed,"Times given as kitchen times of the gourmet restaurant (""Küche Gourmet-Restaurant""); bistro has separate daily hours."
+rest_1860,Atelier Sanssouci,4,2,18:30,22:00,https://www.hotel-villa-sorgenfrei.de/restaurant/,2026-12-04,confirmed,
+rest_1860,Atelier Sanssouci,5,2,18:30,22:00,https://www.hotel-villa-sorgenfrei.de/restaurant/,2026-12-04,confirmed,
+rest_1860,Atelier Sanssouci,6,2,18:30,22:00,https://www.hotel-villa-sorgenfrei.de/restaurant/,2026-12-04,confirmed,
+rest_1860,Atelier Sanssouci,7,2,18:30,22:00,https://www.hotel-villa-sorgenfrei.de/restaurant/,2026-12-04,confirmed,
+rest_1860,Atelier Sanssouci,1,2,18:30,22:00,https://www.hotel-villa-sorgenfrei.de/restaurant/,2026-12-04,confirmed,
+rest_1860,Atelier Sanssouci,7,1,12:00,14:00,https://www.hotel-villa-sorgenfrei.de/restaurant/,2026-12-04,confirmed,Sunday lunch menu.
+rest_1961,Kaisersaal,,,,,https://www.kaiserhof-rv.de/restaurant-kaisersaal/,2026-12-04,unclear,"Site gives only ""Di – Sa ab 18.30 Uhr"" and reservations until 20:00 at the latest; no closing time. See arrivals."
+rest_1859,Aska,2,2,18:30,00:00,https://aska.restaurant/,2026-12-04,confirmed,"Site: ""18.30 – 24.00 Uhr"", closing written as 00:00; seating time 18:30 to 19:00."
+rest_1859,Aska,3,2,18:30,00:00,https://aska.restaurant/,2026-12-04,confirmed,"Site: ""18.30 – 24.00 Uhr"", closing written as 00:00; seating time 18:30 to 19:00."
+rest_1859,Aska,4,2,18:30,00:00,https://aska.restaurant/,2026-12-04,confirmed,"Site: ""18.30 – 24.00 Uhr"", closing written as 00:00; seating time 18:30 to 19:00."
+rest_1859,Aska,5,2,18:30,00:00,https://aska.restaurant/,2026-12-04,confirmed,"Site: ""18.30 – 24.00 Uhr"", closing written as 00:00; seating time 18:30 to 19:00."
+rest_1859,Aska,6,2,18:30,00:00,https://aska.restaurant/,2026-12-04,confirmed,"Site: ""18.30 – 24.00 Uhr"", closing written as 00:00; seating time 18:30 to 19:00."
+rest_2020,Ontra's Gourmetstube,,,,,https://ontra-regensburg.de/gourmetstube,2026-12-04,unclear,"Gourmetstube gives only a start (""ab 18:00 Uhr"", last reservation 19:30) Wed to Sat, no closing time. See arrivals."
+rest_2083,Storstad,4,1,12:00,16:00,https://storstad.de/,2026-12-04,confirmed,Last order lunch 13:30.
+rest_2083,Storstad,5,1,12:00,16:00,https://storstad.de/,2026-12-04,confirmed,Last order lunch 13:30.
+rest_2083,Storstad,6,1,12:00,16:00,https://storstad.de/,2026-12-04,confirmed,Last order lunch 13:30.
+rest_2083,Storstad,2,2,18:30,00:00,https://storstad.de/,2026-12-04,confirmed,"Site: ""18.30 – 24"", written as 00:00; last order dinner 20:15."
+rest_2083,Storstad,3,2,18:30,00:00,https://storstad.de/,2026-12-04,confirmed,"Site: ""18.30 – 24"", written as 00:00; last order dinner 20:15."
+rest_2083,Storstad,4,2,18:30,00:00,https://storstad.de/,2026-12-04,confirmed,"Site: ""18.30 – 24"", written as 00:00; last order dinner 20:15."
+rest_2083,Storstad,5,2,18:30,00:00,https://storstad.de/,2026-12-04,confirmed,"Site: ""18.30 – 24"", written as 00:00; last order dinner 20:15."
+rest_2083,Storstad,6,2,18:30,00:00,https://storstad.de/,2026-12-04,confirmed,"Site: ""18.30 – 24"", written as 00:00; last order dinner 20:15."
+rest_2046,Reuter,,,,,https://www.hotelreuter.de/restaurant/gourmet-restaurant,2026-12-04,unclear,"Site gives ""ab 19:00"" Wed to Sat and reservation only for 19:00; no closing time. See arrivals."
+rest_1927,Gourmet-Restaurant Der Butt,3,2,18:00,22:00,https://www.hohe-duene.de/hotel-ostsee/restaurant/gourmetrestaurant-der-butt.html,2026-12-04,confirmed,From the weekly table valid 04.12. to 10.12.2026 (18 - 22); text says Tuesday to Saturday from 18 Uhr.
+rest_1927,Gourmet-Restaurant Der Butt,4,2,18:00,22:00,https://www.hohe-duene.de/hotel-ostsee/restaurant/gourmetrestaurant-der-butt.html,2026-12-04,confirmed,From the weekly table valid 04.12. to 10.12.2026 (18 - 22); text says Tuesday to Saturday from 18 Uhr.
+rest_1927,Gourmet-Restaurant Der Butt,5,2,18:00,22:00,https://www.hohe-duene.de/hotel-ostsee/restaurant/gourmetrestaurant-der-butt.html,2026-12-04,confirmed,From the weekly table valid 04.12. to 10.12.2026 (18 - 22); text says Tuesday to Saturday from 18 Uhr.
+rest_1927,Gourmet-Restaurant Der Butt,6,2,18:00,22:00,https://www.hohe-duene.de/hotel-ostsee/restaurant/gourmetrestaurant-der-butt.html,2026-12-04,confirmed,From the weekly table valid 04.12. to 10.12.2026 (18 - 22); text says Tuesday to Saturday from 18 Uhr.
+rest_1927,Gourmet-Restaurant Der Butt,2,2,,,https://www.hohe-duene.de/hotel-ostsee/restaurant/gourmetrestaurant-der-butt.html,2026-12-04,unclear,"Conflict: text says ""Dienstags bis samstags ab 18 Uhr"" but the weekly table shows Tuesday 08.12. as Ruhetag."
+rest_2009,Mittermeier,2,2,18:00,22:00,https://www.villamittermeier.de/gourmet-restaurant-in-rothenburg-ob-der-tauber/,2026-12-04,confirmed,
+rest_2009,Mittermeier,3,2,18:00,22:00,https://www.villamittermeier.de/gourmet-restaurant-in-rothenburg-ob-der-tauber/,2026-12-04,confirmed,
+rest_2009,Mittermeier,4,2,18:00,22:00,https://www.villamittermeier.de/gourmet-restaurant-in-rothenburg-ob-der-tauber/,2026-12-04,confirmed,
+rest_2009,Mittermeier,5,2,18:00,22:00,https://www.villamittermeier.de/gourmet-restaurant-in-rothenburg-ob-der-tauber/,2026-12-04,confirmed,
+rest_2009,Mittermeier,6,2,18:00,22:00,https://www.villamittermeier.de/gourmet-restaurant-in-rothenburg-ob-der-tauber/,2026-12-04,confirmed,
+rest_0219,Gourmetrestaurant Dichter,3,2,18:30,22:30,https://www.gourmetrestaurant-dichter.de/reservierungen,2026-12-04,confirmed,Reservations accepted until 19:30; from a 20:00 seating only 5 courses.
+rest_0219,Gourmetrestaurant Dichter,4,2,18:30,22:30,https://www.gourmetrestaurant-dichter.de/reservierungen,2026-12-04,confirmed,Reservations accepted until 19:30; from a 20:00 seating only 5 courses.
+rest_0219,Gourmetrestaurant Dichter,5,2,18:30,22:30,https://www.gourmetrestaurant-dichter.de/reservierungen,2026-12-04,confirmed,Reservations accepted until 19:30; from a 20:00 seating only 5 courses.
+rest_0219,Gourmetrestaurant Dichter,6,2,18:30,22:30,https://www.gourmetrestaurant-dichter.de/reservierungen,2026-12-04,confirmed,Reservations accepted until 19:30; from a 20:00 seating only 5 courses.
+rest_1938,Haubentaucher,3,1,12:00,23:00,https://www.haubentaucher-tegernsee.de/kulinarik/,2026-12-04,confirmed,"One continuous opening 12:00 to 23:00; warm lunch 12:00 to 14:00, evening menu seatings from 18:00 and from 20:00."
+rest_1938,Haubentaucher,4,1,12:00,23:00,https://www.haubentaucher-tegernsee.de/kulinarik/,2026-12-04,confirmed,"One continuous opening 12:00 to 23:00; warm lunch 12:00 to 14:00, evening menu seatings from 18:00 and from 20:00."
+rest_1938,Haubentaucher,5,1,12:00,23:00,https://www.haubentaucher-tegernsee.de/kulinarik/,2026-12-04,confirmed,"One continuous opening 12:00 to 23:00; warm lunch 12:00 to 14:00, evening menu seatings from 18:00 and from 20:00."
+rest_1938,Haubentaucher,6,1,12:00,23:00,https://www.haubentaucher-tegernsee.de/kulinarik/,2026-12-04,confirmed,"One continuous opening 12:00 to 23:00; warm lunch 12:00 to 14:00, evening menu seatings from 18:00 and from 20:00."
+rest_2044,Restaurant Überfahrt,,,,,https://www.althoffcollection.com/de/althoff-seehotel-ueberfahrt/restaurant-ueberfahrt,2026-12-04,unclear,"Site gives ""Mittwoch bis Samstag Ab 19:00 Uhr"" only, no closing time. See arrivals."
+rest_0220,ammolite - The Lighthouse Restaurant,,,,,https://ammolite-restaurant.de/reservieren/,2026-12-04,unclear,"No opening hours published; reservation form allows Tuesday to Saturday with times 19:00, 19:15, 19:30. See arrivals."
+rest_1899,Eatrenalin,,,,,https://www.eatrenalin.de/en/information,2026-12-04,unclear,"Site: ""Thursday to Monday from 5pm until at least 1am""; closing not fixed, experience start times are on tickets."
+rest_1890,Das Philippin,,,,,https://das-philippin.de/der-abend/,2026-12-04,unclear,"Evening gives only menu start times 18:30 and 19:00, Wed to Sat. See arrivals."
+rest_0221,Esplanade,,,,,https://www.esplanade-sb.de/restaurant-saarbruecken/,2026-12-04,unclear,"Site gives ""Mittwoch – Samstag Mittags ab 12.00 Uhr | Abends ab 18.30 Uhr"", no closing times. See arrivals."
+rest_0222,GästeHaus Klaus Erfort,,,,,https://www.gaestehaus-erfort.de/,2026-12-04,unclear,"Site gives ""Montag bis Freitag: ab 12 Uhr sowie ab 19 Uhr"", no closing times; Saturday only for closed parties. See arrivals."
+rest_1898,Dopamin,6,1,12:00,15:00,https://www.villa-keller.de/dopamin-fine-dining,2026-12-04,confirmed,"""Samstags 12.00 - 15.00"". Dinner has only a start time, see arrivals."
+rest_0223,LOUIS restaurant,,,,,https://lamaison-hotel.de/restaurant-bar/louis-restaurant/,2026-12-04,unclear,"Site gives ""Mi bis Sa, ab 18:30 Uhr"" only. See arrivals."

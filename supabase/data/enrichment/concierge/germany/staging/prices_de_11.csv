@@ -1,0 +1,138 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_0215,Obendorfers Eisvogel,dinner_menu,Impression 6 Gänge,248,€,6,,,fixed,https://www.obendorfers-eisvogel.de/menue,2026-12-04,confirmed,Menu card shows bare numbers; FAQ on same page states 248 € and 268 €.
+rest_0215,Obendorfers Eisvogel,dinner_menu,Impression 7 Gänge,268,€,7,,,fixed,https://www.obendorfers-eisvogel.de/menue,2026-12-04,confirmed,
+rest_0215,Obendorfers Eisvogel,pairing,Weinbegleitung Cru zu 6 Gängen,129,€,6,,,fixed,https://www.obendorfers-eisvogel.de/menue,2026-12-04,confirmed,
+rest_0215,Obendorfers Eisvogel,pairing,Weinbegleitung Cru zu 7 Gängen,149,€,7,,,fixed,https://www.obendorfers-eisvogel.de/menue,2026-12-04,confirmed,
+rest_0215,Obendorfers Eisvogel,pairing,Weinbegleitung Grand Cru zu 6 Gängen,239,€,6,,,fixed,https://www.obendorfers-eisvogel.de/menue,2026-12-04,confirmed,
+rest_0215,Obendorfers Eisvogel,pairing,Weinbegleitung Grand Cru zu 7 Gängen,269,€,7,,,fixed,https://www.obendorfers-eisvogel.de/menue,2026-12-04,confirmed,
+rest_0215,Obendorfers Eisvogel,other,Best of the Year 2026 (28. bis 31. Dezember),395,€,8,,no,fixed,https://www.obendorfers-eisvogel.de/menue,2026-12-04,confirmed,"One-off year end menu on four evenings, 'exkl. Getränke'."
+rest_1876,Buchner Welchenberg 1658,dinner_menu,MENÜ 3 Gang,89,none,3,,,fixed,https://www.buchner-welchenberg.de/wp-content/uploads/2026/10/Speisekarte_24.10.26.pdf,2026-12-04,confirmed,À la carte card dated 24.10.26; menu offered from the card.
+rest_1876,Buchner Welchenberg 1658,dinner_menu,MENÜ 5 Gang,139,none,5,,,fixed,https://www.buchner-welchenberg.de/wp-content/uploads/2026/10/Speisekarte_24.10.26.pdf,2026-12-04,confirmed,
+rest_1876,Buchner Welchenberg 1658,dinner_menu,MENÜ 7 Gang,189,none,7,,,fixed,https://www.buchner-welchenberg.de/wp-content/uploads/2026/10/Speisekarte_24.10.26.pdf,2026-12-04,confirmed,
+rest_1876,Buchner Welchenberg 1658,other,3-Gang Menü zum Jubiläum 11 Jahre Michelin-Stern,79,€,3,yes,yes,fixed,https://www.buchner-welchenberg.de/,2026-12-04,confirmed,"Thursdays and Fridays, lunch and dinner; includes wine, water and espresso."
+rest_1876,Buchner Welchenberg 1658,other,3-Gang Überraschungsmenü am 27.12.,75,€,3,,,fixed,https://www.buchner-welchenberg.de/,2026-12-04,confirmed,"One-off, with a Sansibar Spumante reception."
+rest_2064,Seesteg,dinner_menu,Das Menü Seesteg 6-Gang,152,EUR,6,,,fixed,http://seesteg-norderney.de/abendkarte-seesteg/,2026-12-04,confirmed,Page writes the word 'Euro'.
+rest_2064,Seesteg,dinner_menu,Das Menü Seesteg 5-Gang (ohne Käse),139,EUR,5,,,fixed,http://seesteg-norderney.de/abendkarte-seesteg/,2026-12-04,confirmed,Page writes the word 'Euro'.
+rest_2064,Seesteg,dinner_menu,Das Menü Seesteg 4-Gang (Sankt Petersfisch & Käse),112,none,4,,,fixed,http://seesteg-norderney.de/abendkarte-seesteg/,2026-12-04,confirmed,This line shows no currency word.
+rest_2064,Seesteg,dinner_menu,Das Menü Seesteg 3-Gang,95,EUR,3,,,fixed,http://seesteg-norderney.de/abendkarte-seesteg/,2026-12-04,confirmed,Page writes the word 'Euro'.
+rest_2064,Seesteg,dinner_menu,Menü vegetarisch 6 Gang,115,EUR,6,,,fixed,http://seesteg-norderney.de/abendkarte-seesteg/,2026-12-04,confirmed,Page writes the word 'Euro'.
+rest_2064,Seesteg,dinner_menu,Menü vegetarisch 5 Gang (ohne Käse),105,EUR,5,,,fixed,http://seesteg-norderney.de/abendkarte-seesteg/,2026-12-04,confirmed,Page writes the word 'Euro'.
+rest_2064,Seesteg,dinner_menu,Menü vegetarisch 4-Gang (ohne Gnocchi & Käse),89,EUR,4,,,fixed,http://seesteg-norderney.de/abendkarte-seesteg/,2026-12-04,confirmed,Page writes the word 'Euro'.
+rest_2064,Seesteg,dinner_menu,Menü vegetarisch 3-Gang,75,EUR,3,,,fixed,http://seesteg-norderney.de/abendkarte-seesteg/,2026-12-04,confirmed,Page writes the word 'Euro'.
+rest_2110,Wirtshaus Meyers Keller,dinner_menu,"Menü Grenzenlos (Einstieg, Ausklang und ein Herzstück)",195,none,,,,fixed,https://www.jockl-kaiser.de/files/jockl-kaiser/speisekarten/Speisekarte-08-2026.pdf,2026-12-04,confirmed,"Each further Herzstück dish 39. PDF file name says 08-2026, document title '2026 12. 02. Speisekarte'."
+rest_2110,Wirtshaus Meyers Keller,dinner_menu,Wirtshaus-Menü: Rieser Culatello Riserva und 6 Gänge,99,none,6,,,fixed,https://www.jockl-kaiser.de/files/jockl-kaiser/speisekarten/Speisekarte-08-2026.pdf,2026-12-04,confirmed,"From 2 persons, served at the table to share."
+rest_2110,Wirtshaus Meyers Keller,other,Braten-Menü zum Teilen,89,none,,yes,,fixed,https://www.jockl-kaiser.de/files/jockl-kaiser/speisekarten/Speisekarte-08-2026.pdf,2026-12-04,confirmed,"'Preis pro Person', from 6 persons, order three days ahead."
+rest_1906,Entenstuben,dinner_menu,Menü der Saison 4 Gänge omnivor,159,€,4,,,fixed,https://www.entenstuben.de/,2026-12-04,confirmed,
+rest_1906,Entenstuben,dinner_menu,Menü der Saison 4 Gänge vegetarisch,139,€,4,,,fixed,https://www.entenstuben.de/,2026-12-04,confirmed,
+rest_1906,Entenstuben,dinner_menu,Menü der Saison 5 Gänge omnivor,175,€,5,,,fixed,https://www.entenstuben.de/,2026-12-04,confirmed,
+rest_1906,Entenstuben,dinner_menu,Menü der Saison 5 Gänge vegetarisch,159,€,5,,,fixed,https://www.entenstuben.de/,2026-12-04,confirmed,
+rest_1906,Entenstuben,dinner_menu,Menü der Saison 6 Gänge omnivor,189,€,6,,,fixed,https://www.entenstuben.de/,2026-12-04,confirmed,
+rest_1906,Entenstuben,dinner_menu,Menü der Saison 6 Gänge vegetarisch,175,€,6,,,fixed,https://www.entenstuben.de/,2026-12-04,confirmed,
+rest_1906,Entenstuben,dinner_menu,Menü der Saison 7 Gänge omnivor,199,€,7,,,fixed,https://www.entenstuben.de/,2026-12-04,confirmed,
+rest_1906,Entenstuben,dinner_menu,Menü der Saison 7 Gänge vegetarisch,185,€,7,,,fixed,https://www.entenstuben.de/,2026-12-04,confirmed,
+rest_1906,Entenstuben,pairing,Premium Weinbegleitung,14.50,€,,,,per_glass,https://www.entenstuben.de/,2026-12-04,confirmed,"'14,50 € ab Glas (0,1l)'"
+rest_1906,Entenstuben,pairing,Hausgemachte Getränkebegleitung (ohne Alkohol),12.50,€,,,,per_glass,https://www.entenstuben.de/,2026-12-04,confirmed,"'12,50 € ab Glas (0,1l)'"
+rest_0216,Essigbrätlein,dinner_menu,Menü 4 Gänge,190,€,4,,,fixed,https://essigbraetlein.de/abend/,2026-12-04,confirmed,Lunch offers 4 or 5 courses; whether lunch prices match is not stated.
+rest_0216,Essigbrätlein,dinner_menu,Menü 5 Gänge,200,€,5,,,fixed,https://essigbraetlein.de/abend/,2026-12-04,confirmed,Lunch offers 4 or 5 courses; whether lunch prices match is not stated.
+rest_0216,Essigbrätlein,dinner_menu,Menü 6 Gänge,210,€,6,,,fixed,https://essigbraetlein.de/abend/,2026-12-04,confirmed,Lunch offers 4 or 5 courses; whether lunch prices match is not stated.
+rest_0216,Essigbrätlein,dinner_menu,Menü 7 Gänge,220,€,7,,,fixed,https://essigbraetlein.de/abend/,2026-12-04,confirmed,Lunch offers 4 or 5 courses; whether lunch prices match is not stated.
+rest_0216,Essigbrätlein,pairing,Weinbegleitung,79,€,,,,from,https://essigbraetlein.de/abend/,2026-12-04,confirmed,'Weinbegleitung 79 € bis 159 €'
+rest_0216,Essigbrätlein,pairing,Weinbegleitung,159,€,,,,to,https://essigbraetlein.de/abend/,2026-12-04,confirmed,'Weinbegleitung 79 € bis 159 €'
+rest_0216,Essigbrätlein,pairing,Saftbegleitung,60,€,,,,from,https://essigbraetlein.de/abend/,2026-12-04,confirmed,'Saftbegleitung 60 € bis 105 € (nur auf Vorbestellung)'
+rest_0216,Essigbrätlein,pairing,Saftbegleitung,105,€,,,,to,https://essigbraetlein.de/abend/,2026-12-04,confirmed,'(nur auf Vorbestellung)'
+rest_0217,etz,dinner_menu,Menu (omnivore or vegetarian),255,€,11,yes,,fixed,https://etzrestaurant.de/pages/speisekarte,2026-12-04,confirmed,
+rest_0217,etz,pairing,Weinbegleitung,120,€,,,,fixed,https://etzrestaurant.de/pages/speisekarte,2026-12-04,confirmed,
+rest_0217,etz,pairing,Alkoholfreie Begleitung,95,€,,,,fixed,https://etzrestaurant.de/pages/speisekarte,2026-12-04,confirmed,
+rest_0217,etz,other,Table for Students and Apprentices,140,€,,,,fixed,https://etzrestaurant.de/products/reservierungen-2026,2026-12-04,confirmed,"Reduced price, selected Thursdays, by email request."
+rest_2094,Tisane,dinner_menu,Menu 12 | 2026,190,EUR,,,,fixed,https://restaurant-tisane.de/,2026-12-04,confirmed,Numbers shown bare; page says 'Preise in Euro inkl. MwSt.'
+rest_2094,Tisane,pairing,Wine Pairing,95,EUR,,,,fixed,https://restaurant-tisane.de/,2026-12-04,confirmed,Numbers shown bare; page says 'Preise in Euro inkl. MwSt.'
+rest_2094,Tisane,pairing,Non-Alcoholic-Pairing,70,EUR,,,,fixed,https://restaurant-tisane.de/,2026-12-04,confirmed,Numbers shown bare; page says 'Preise in Euro inkl. MwSt.' Pre-order requested.
+rest_2099,Veles,dinner_menu,5-Gang,145,€,5,,,fixed,https://www.veles-restaurant.de/,2026-12-04,confirmed,
+rest_2099,Veles,dinner_menu,6-Gang,165,€,6,,,fixed,https://www.veles-restaurant.de/,2026-12-04,confirmed,
+rest_2099,Veles,dinner_menu,7-Gang,185,€,7,,,fixed,https://www.veles-restaurant.de/,2026-12-04,confirmed,
+rest_2099,Veles,pairing,Weinauswahl,70,€,,,,from,https://www.veles-restaurant.de/,2026-12-04,confirmed,'Weinauswahl: 70 - 120 €'
+rest_2099,Veles,pairing,Weinauswahl,120,€,,,,to,https://www.veles-restaurant.de/,2026-12-04,confirmed,'Weinauswahl: 70 - 120 €'
+rest_2103,Waidwerk,dinner_menu,7-Gang,210,€,7,,,fixed,https://www.waidwerk-restaurant.de/,2026-12-04,confirmed,
+rest_2103,Waidwerk,dinner_menu,5-Gang (Lachs / Sikahirsch / Adlerfisch / Ente / Walnuss),170,€,5,,,fixed,https://www.waidwerk-restaurant.de/,2026-12-04,confirmed,
+rest_2103,Waidwerk,pairing,Weinbegleitung komplett,75,€,,,,fixed,https://www.waidwerk-restaurant.de/,2026-12-04,confirmed,
+rest_2103,Waidwerk,other,3-Gang-Überraschungsmenü,109,€,3,yes,,fixed,https://www.waidwerk-restaurant.de/,2026-12-04,confirmed,"Includes a bottle of water and coffee; Wednesdays and Thursdays only, reserve with keyword 'Überraschungsmenü'."
+rest_2103,Waidwerk,other,3-Gang-Überraschungsmenü inkl. Weinbegleitung,139,€,3,yes,yes,fixed,https://www.waidwerk-restaurant.de/,2026-12-04,confirmed,Includes water and coffee; Wednesdays and Thursdays only.
+rest_2111,Wonka,dinner_menu,Menü / Veganes Menü 6 Gang,153.00,€,6,,,fixed,https://www.restaurant-wonka.de/MENUeS/ABENDKARTE/,2026-12-04,confirmed,Same price for the regular and the vegan menu.
+rest_2111,Wonka,dinner_menu,Menü / Veganes Menü 5 Gang,140.50,€,5,,,fixed,https://www.restaurant-wonka.de/MENUeS/ABENDKARTE/,2026-12-04,confirmed,Same price for the regular and the vegan menu.
+rest_2111,Wonka,pairing,Weinbegleitung (Abend),75.00,€,,,,fixed,https://www.restaurant-wonka.de/MENUeS/ABENDKARTE/,2026-12-04,confirmed,
+rest_2111,Wonka,pairing,Alkoholfreie Begleitung (Abend),60.00,€,,,,fixed,https://www.restaurant-wonka.de/MENUeS/ABENDKARTE/,2026-12-04,confirmed,
+rest_2111,Wonka,lunch_menu,Mittagsmenü / Veganes Mittagsmenü 4 Gang,82.50,€,4,,,fixed,https://www.restaurant-wonka.de/MENUeS/MITTAGSKARTE/,2026-12-04,confirmed,
+rest_2111,Wonka,lunch_menu,Mittagsmenü / Veganes Mittagsmenü 3 Gang,67.50,€,3,,,fixed,https://www.restaurant-wonka.de/MENUeS/MITTAGSKARTE/,2026-12-04,confirmed,
+rest_2111,Wonka,pairing,Weinbegleitung (Mittag),52,€,,,,fixed,https://www.restaurant-wonka.de/MENUeS/MITTAGSKARTE/,2026-12-04,confirmed,
+rest_2122,ZweiSinn Meiers | Fine Dining,dinner_menu,EntdeckungsSinn 5-Gänge,165,€,5,,,fixed,https://www.meierszweisinn.de/speisekarten-zweisinn/fine-dining-nuernberg/,2026-12-04,confirmed,
+rest_2122,ZweiSinn Meiers | Fine Dining,dinner_menu,EntdeckungsSinn 4-Gänge (ohne Lachs),145,€,4,,,fixed,https://www.meierszweisinn.de/speisekarten-zweisinn/fine-dining-nuernberg/,2026-12-04,confirmed,
+rest_2122,ZweiSinn Meiers | Fine Dining,other,3-Gang Business Dinner Menü,110,€,3,,,fixed,https://www.meierszweisinn.de/speisekarten-zweisinn/fine-dining-nuernberg/,2026-12-04,confirmed,Wednesdays and Thursdays; includes a glass of Winzersekt.
+rest_2122,ZweiSinn Meiers | Fine Dining,pairing,Weinbegleitung 5 Weine,80,€,,,,fixed,https://www.meierszweisinn.de/speisekarten-zweisinn/fine-dining-nuernberg/,2026-12-04,confirmed,
+rest_2122,ZweiSinn Meiers | Fine Dining,pairing,Alkoholfreie Begleitung 5 Getränke,55,€,,,,fixed,https://www.meierszweisinn.de/speisekarten-zweisinn/fine-dining-nuernberg/,2026-12-04,confirmed,
+rest_1910,ESS ATELIER STRAUSS,dinner_menu,Carte Blanche Menü Surprise (Menü komplett),185.00,€,10,,,fixed,https://www.loewen-strauss.de/media/71993/ess-atelier-strauss-aktuell-2024-3110523.pdf,2026-12-04,unclear,"Linked as 'Beispiel-Karte'; file is labelled 2024, so price may be out of date."
+rest_1910,ESS ATELIER STRAUSS,pairing,Sommelier's Weinreise,9.50,€,,,,per_glass,https://www.loewen-strauss.de/media/71993/ess-atelier-strauss-aktuell-2024-3110523.pdf,2026-12-04,unclear,Per glass; from the 2024 sample card.
+rest_2117,Zur Post,dinner_menu,Gourmetmenü 6 Gänge,165,€,6,,,fixed,https://www.hotel-restaurant-zur-post.de/gourmetrestaurant/,2026-12-04,confirmed,
+rest_2117,Zur Post,dinner_menu,Gourmetmenü 5 Gänge (ohne Languste),145,€,5,,,fixed,https://www.hotel-restaurant-zur-post.de/gourmetrestaurant/,2026-12-04,confirmed,
+rest_2117,Zur Post,dinner_menu,Gourmetmenü 4 Gänge (ohne Raviolo & Languste),125,€,4,,,fixed,https://www.hotel-restaurant-zur-post.de/gourmetrestaurant/,2026-12-04,confirmed,
+rest_2117,Zur Post,dinner_menu,Vegetarisches Menü 6 Gänge,165,€,6,,,fixed,https://www.hotel-restaurant-zur-post.de/gourmetrestaurant/,2026-12-04,confirmed,Only on pre-order.
+rest_2117,Zur Post,dinner_menu,Vegetarisches Menü 5 Gänge,145,€,5,,,fixed,https://www.hotel-restaurant-zur-post.de/gourmetrestaurant/,2026-12-04,confirmed,Only on pre-order.
+rest_2117,Zur Post,dinner_menu,Vegetarisches Menü 4 Gänge,125,€,4,,,fixed,https://www.hotel-restaurant-zur-post.de/gourmetrestaurant/,2026-12-04,confirmed,Only on pre-order.
+rest_2117,Zur Post,pairing,Weinbegleitung 4 Gang,75,€,4,,,fixed,https://www.hotel-restaurant-zur-post.de/gourmetrestaurant/,2026-12-04,confirmed,
+rest_2117,Zur Post,pairing,Weinbegleitung 5 Gang,90,€,5,,,fixed,https://www.hotel-restaurant-zur-post.de/gourmetrestaurant/,2026-12-04,confirmed,
+rest_2117,Zur Post,pairing,Weinbegleitung 6 Gang,105,€,6,,,fixed,https://www.hotel-restaurant-zur-post.de/gourmetrestaurant/,2026-12-04,confirmed,
+rest_2117,Zur Post,dinner_menu,Entenmenü 2026,139,€,5,,,fixed,https://www.hotel-restaurant-zur-post.de/gourmetrestaurant/,2026-12-04,confirmed,"Seasonal, from 30 October 2026."
+rest_2069,Silberdistel,dinner_menu,Weitblick Menü sieben Gänge,189,none,7,,,fixed,https://www.sonnenalp.de/library/uploads/files/karten/Restaurant-Silberdistel-Speisekarte-Menue.pdf,2026-12-04,confirmed,"Wednesday, Thursday, Saturday."
+rest_2069,Silberdistel,dinner_menu,Weitblick Menü sechs Gänge,169,none,6,,,fixed,https://www.sonnenalp.de/library/uploads/files/karten/Restaurant-Silberdistel-Speisekarte-Menue.pdf,2026-12-04,confirmed,
+rest_2069,Silberdistel,dinner_menu,Weitblick Menü fünf Gänge,149,none,5,,,fixed,https://www.sonnenalp.de/library/uploads/files/karten/Restaurant-Silberdistel-Speisekarte-Menue.pdf,2026-12-04,confirmed,
+rest_2069,Silberdistel,pairing,Weinbegleitung Premium 7 Gänge,129,none,7,,,fixed,https://www.sonnenalp.de/library/uploads/files/karten/Restaurant-Silberdistel-Speisekarte-Menue.pdf,2026-12-04,unclear,PDF text layout is scrambled; pairing-to-course mapping assumed by descending order.
+rest_2069,Silberdistel,pairing,Weinbegleitung Klassik 7 Gänge,77,none,7,,,fixed,https://www.sonnenalp.de/library/uploads/files/karten/Restaurant-Silberdistel-Speisekarte-Menue.pdf,2026-12-04,unclear,PDF text layout is scrambled; pairing-to-course mapping assumed by descending order.
+rest_2069,Silberdistel,pairing,Alkoholfreie Begleitung 7 Gänge,42,none,7,,,fixed,https://www.sonnenalp.de/library/uploads/files/karten/Restaurant-Silberdistel-Speisekarte-Menue.pdf,2026-12-04,unclear,PDF text layout is scrambled; pairing-to-course mapping assumed by descending order.
+rest_2069,Silberdistel,pairing,Weinbegleitung Premium 6 Gänge,111,none,6,,,fixed,https://www.sonnenalp.de/library/uploads/files/karten/Restaurant-Silberdistel-Speisekarte-Menue.pdf,2026-12-04,unclear,PDF text layout is scrambled; pairing-to-course mapping assumed by descending order.
+rest_2069,Silberdistel,pairing,Weinbegleitung Klassik 6 Gänge,66,none,6,,,fixed,https://www.sonnenalp.de/library/uploads/files/karten/Restaurant-Silberdistel-Speisekarte-Menue.pdf,2026-12-04,unclear,PDF text layout is scrambled; pairing-to-course mapping assumed by descending order.
+rest_2069,Silberdistel,pairing,Alkoholfreie Begleitung 6 Gänge,36,none,6,,,fixed,https://www.sonnenalp.de/library/uploads/files/karten/Restaurant-Silberdistel-Speisekarte-Menue.pdf,2026-12-04,unclear,PDF text layout is scrambled; pairing-to-course mapping assumed by descending order.
+rest_2069,Silberdistel,pairing,Weinbegleitung Premium 5 Gänge,92,none,5,,,fixed,https://www.sonnenalp.de/library/uploads/files/karten/Restaurant-Silberdistel-Speisekarte-Menue.pdf,2026-12-04,unclear,PDF text layout is scrambled; pairing-to-course mapping assumed by descending order.
+rest_2069,Silberdistel,pairing,Weinbegleitung Klassik 5 Gänge,55,none,5,,,fixed,https://www.sonnenalp.de/library/uploads/files/karten/Restaurant-Silberdistel-Speisekarte-Menue.pdf,2026-12-04,unclear,PDF text layout is scrambled; pairing-to-course mapping assumed by descending order.
+rest_2069,Silberdistel,pairing,Alkoholfreie Begleitung 5 Gänge,30,none,5,,,fixed,https://www.sonnenalp.de/library/uploads/files/karten/Restaurant-Silberdistel-Speisekarte-Menue.pdf,2026-12-04,unclear,PDF text layout is scrambled; pairing-to-course mapping assumed by descending order.
+rest_1912,Falconera,dinner_menu,Falconera Menü 4 Gänge (ohne Entenleber und ohne Käse),135.00,EUR,4,yes,,fixed,https://falconera.de/die-abendkarte/,2026-12-04,confirmed,"Page says 'Preis in Euro pro Person', numbers shown bare."
+rest_1912,Falconera,dinner_menu,Falconera Menü 6 Gänge,175.00,EUR,6,yes,,fixed,https://falconera.de/die-abendkarte/,2026-12-04,confirmed,"Page says 'Preis in Euro pro Person', numbers shown bare."
+rest_1912,Falconera,other,Falconera Menü 4 Gänge inklusive Weinbegleitung,175.00,EUR,4,yes,yes,fixed,https://falconera.de/die-abendkarte/,2026-12-04,confirmed,"Page says 'Preis in Euro pro Person', numbers shown bare. Wine is 2 x 0,125 l and a 5 cl sweet wine."
+rest_1912,Falconera,pairing,"Alkoholfreie Getränkebegleitung 3 x 0,125l",30.00,EUR,,,,fixed,https://falconera.de/die-abendkarte/,2026-12-04,confirmed,"Page says 'Preis in Euro pro Person', numbers shown bare."
+rest_1912,Falconera,dinner_menu,Gemüsemenü 4 Gänge,115.00,EUR,4,yes,,fixed,https://falconera.de/die-abendkarte/,2026-12-04,confirmed,"Page says 'Preis in Euro pro Person', numbers shown bare."
+rest_1912,Falconera,lunch_menu,Mittagsmenü 4 Gänge,99.00,EUR,4,yes,,fixed,https://falconera.de/die-mittagskarte/,2026-12-04,confirmed,"Page says 'Preis in Euro pro Person', numbers shown bare."
+rest_1912,Falconera,lunch_menu,Mittagsmenü 3 Gänge,82.00,EUR,3,yes,,fixed,https://falconera.de/die-mittagskarte/,2026-12-04,confirmed,"Page says 'Preis in Euro pro Person', numbers shown bare."
+rest_1912,Falconera,pairing,"Weinempfehlung Mittag (zwei Weine à 0,125l)",15.00,EUR,,,,fixed,https://falconera.de/die-mittagskarte/,2026-12-04,confirmed,"Page says 'Preis in Euro pro Person', numbers shown bare."
+rest_1912,Falconera,lunch_menu,Gemüsemenü 4 Gänge (Mittag),88.00,EUR,4,yes,,fixed,https://falconera.de/die-mittagskarte/,2026-12-04,confirmed,"Page says 'Preis in Euro pro Person', numbers shown bare."
+rest_1912,Falconera,lunch_menu,Gemüsemenü 3 Gänge (Mittag),72.00,EUR,3,yes,,fixed,https://falconera.de/die-mittagskarte/,2026-12-04,confirmed,"Page says 'Preis in Euro pro Person', numbers shown bare."
+rest_1949,IKO,dinner_menu,Iko Omnivore 5 Gänge,173,€,5,,,fixed,https://iko-restaurant.de/,2026-12-04,confirmed,
+rest_1949,IKO,dinner_menu,Iko Omnivore 7 Gänge,199,€,7,,,fixed,https://iko-restaurant.de/,2026-12-04,confirmed,
+rest_1949,IKO,dinner_menu,Iko Vegetarisch 5 Gänge,173,€,5,,,fixed,https://iko-restaurant.de/,2026-12-04,confirmed,
+rest_1949,IKO,dinner_menu,Iko Vegetarisch 7 Gänge,199,€,7,,,fixed,https://iko-restaurant.de/,2026-12-04,confirmed,
+rest_1949,IKO,other,3-Gang-Business-Menü,110,€,3,,,fixed,https://iko-restaurant.de/,2026-12-04,confirmed,Wednesdays and Thursdays; shown in the reservation form.
+rest_1965,Kesselhaus,dinner_menu,Menü in 5 Gängen,179,€,5,,,fixed,https://www.kesselhaus-os.de/menue/,2026-12-04,confirmed,Menus only per table.
+rest_1965,Kesselhaus,dinner_menu,Menü in 7 Gängen,215,€,7,,,fixed,https://www.kesselhaus-os.de/menue/,2026-12-04,confirmed,
+rest_1965,Kesselhaus,pairing,Weinbegleitung 4-Gang,84,€,4,,,fixed,https://www.kesselhaus-os.de/menue/,2026-12-04,confirmed,
+rest_1965,Kesselhaus,pairing,Weinbegleitung 6-Gang,120,€,6,,,fixed,https://www.kesselhaus-os.de/menue/,2026-12-04,confirmed,
+rest_1965,Kesselhaus,lunch_menu,Lunch Samstag mittags Menü,130,€,,,,fixed,https://www.kesselhaus-os.de/menue/,2026-12-04,confirmed,Saturday lunch; wine pairing 4-Gang 84 €.
+rest_1965,Kesselhaus,other,Frühlings-Special Menü mit Weinbegleitung,199,€,,,yes,fixed,https://www.kesselhaus-os.de/menue/,2026-12-04,unclear,"Labelled spring special (Wed, Thu and Saturday lunch) but still on the page in December; may be stale."
+rest_1914,freustil,dinner_menu,freustil Menü,128,€,,,,fixed,https://www.freustil.de/,2026-12-04,confirmed,Ten dishes listed; course count not stated. All tables for 2026 are booked per the site.
+rest_1914,freustil,dinner_menu,Menü SurprIX,88,€,6,,,fixed,https://www.freustil.de/,2026-12-04,confirmed,6 surprise courses from the freustil menu.
+rest_1914,freustil,other,"Menü inklusive Hofbrot, Wasser und Kaffee",66,€,,yes,,fixed,https://www.freustil.de/,2026-12-04,unclear,"Listed below the dinner menu without a heading; probably the Merry X-Mas Lunch, not confirmed."
+rest_1865,Balthasar,dinner_menu,Fine Dining Menü,185,€,7,,,fixed,https://www.restaurant-balthasar.de/restaurant/speisenkarten/dl/e5c50af273cfeea0083dca126250d882,2026-12-04,confirmed,"Card says 'Alle Preise sind in EURO inkl. MwSt.'. Dishes are described as examples changed daily; card shows spring dishes, so it may be older than the prices."
+rest_1865,Balthasar,dinner_menu,Fine Dining Menü ohne Kaisergranat,155,€,6,,,fixed,https://www.restaurant-balthasar.de/restaurant/speisenkarten/dl/e5c50af273cfeea0083dca126250d882,2026-12-04,confirmed,"Card says 'Alle Preise sind in EURO inkl. MwSt.'. Dishes are described as examples changed daily; card shows spring dishes, so it may be older than the prices."
+rest_1865,Balthasar,dinner_menu,Fine Dining Menü ohne Kaisergranat und ohne Sorbet,135,€,5,,,fixed,https://www.restaurant-balthasar.de/restaurant/speisenkarten/dl/e5c50af273cfeea0083dca126250d882,2026-12-04,confirmed,"Card says 'Alle Preise sind in EURO inkl. MwSt.'. Dishes are described as examples changed daily; card shows spring dishes, so it may be older than the prices."
+rest_1865,Balthasar,pairing,Begleitende Weinreise (glasweise),97,none,,,,from,https://www.restaurant-balthasar.de/restaurant/speisenkarten/dl/e5c50af273cfeea0083dca126250d882,2026-12-04,confirmed,"'für 97 bis 125'. Card says 'Alle Preise sind in EURO inkl. MwSt.'. Dishes are described as examples changed daily; card shows spring dishes, so it may be older than the prices."
+rest_1865,Balthasar,pairing,Begleitende Weinreise (glasweise),125,none,,,,to,https://www.restaurant-balthasar.de/restaurant/speisenkarten/dl/e5c50af273cfeea0083dca126250d882,2026-12-04,confirmed,'für 97 bis 125'.
+rest_1865,Balthasar,dinner_menu,5-Gänge-Überraschungsmenü,135,none,5,,,fixed,https://www.restaurant-balthasar.de/restaurant/speisenkarten/dl/082ef4ad88ed7e53910b8f2d3500fce4,2026-12-04,confirmed,Served per table only; 'Alle Preise sind in EURO'.
+rest_1865,Balthasar,pairing,Weinreise zum Überraschungsmenü,80,none,,,,fixed,https://www.restaurant-balthasar.de/restaurant/speisenkarten/dl/082ef4ad88ed7e53910b8f2d3500fce4,2026-12-04,confirmed,'Alle Preise sind in EURO'.
+rest_1998,Marcel von Winckelmann,dinner_menu,Menü EINSTIEG,155,€,,yes,,fixed,https://www.marcel-von-winckelmann.de/restaurant,2026-12-04,confirmed,
+rest_1998,Marcel von Winckelmann,dinner_menu,Menü AUFSTIEG,185,€,,yes,,fixed,https://www.marcel-von-winckelmann.de/restaurant,2026-12-04,confirmed,Longer version with extra courses and snacks; 17 items on the December 2026 card.
+rest_1998,Marcel von Winckelmann,pairing,Weinbegleitung,120,€,,,,fixed,https://www.marcel-von-winckelmann.de/restaurant,2026-12-04,confirmed,
+rest_1998,Marcel von Winckelmann,pairing,Alkoholfreie Begleitung,110,€,,,,fixed,https://www.marcel-von-winckelmann.de/restaurant,2026-12-04,confirmed,
+rest_0184,Victor's Fine Dining by Christian Bau,dinner_menu,Paris Tokio Full experience,368,€,,,,fixed,https://www.victors.de/en/standarddokumente/nennig-documents/menu-fine-dining,2026-12-04,confirmed,Menu PDF titled 'Menü KW49'. Supplements listed separately.
+rest_0184,Victor's Fine Dining by Christian Bau,other,Japan Experience inkl. gegrilltes Tajima-Wagyu,440,€,,,,fixed,https://www.victors.de/en/standarddokumente/nennig-documents/menu-fine-dining,2026-12-04,confirmed,Per table ('tischweise').
+rest_0184,Victor's Fine Dining by Christian Bau,lunch_menu,Klassisches 4-Gang Überraschungsmenü,260,€,4,,,fixed,https://www.victors.de/en/standarddokumente/nennig-documents/menu-fine-dining,2026-12-04,confirmed,Lunch on Thursdays and Sundays as printed.
+rest_0184,Victor's Fine Dining by Christian Bau,other,Klassisches 4-Gang Überraschungsmenü inkl. Weinbegleitung 4 Gläser,365,€,4,,yes,fixed,https://www.victors.de/en/standarddokumente/nennig-documents/menu-fine-dining,2026-12-04,confirmed,
+rest_0184,Victor's Fine Dining by Christian Bau,other,Einfach Bau Menu Package,450,€,5,yes,yes,fixed,https://www.victors-fine-dining.de/en/menues-arrangements,2026-12-04,confirmed,"Includes four glasses of wine, aperitif, water and a hot drink; Thursday dinner, Saturday lunch, Sunday lunch and dinner; book by email."
+rest_2025,PAVO,dinner_menu,PAVO Sharing Experience,196,€,6,yes,,fixed,https://www.blaueburg.com/fileadmin/user_upload/speisekarten/pavo/BBF24052_speisekarte_pavo.pdf,2026-12-04,confirmed,About 18 dishes over six courses.
+rest_2025,PAVO,pairing,Weinreise,78,€,,yes,,fixed,https://www.blaueburg.com/fileadmin/user_upload/speisekarten/pavo/BBF24052_speisekarte_pavo.pdf,2026-12-04,confirmed,
+rest_2025,PAVO,pairing,Alkoholfreie Begleitung,69,€,,yes,,fixed,https://www.blaueburg.com/fileadmin/user_upload/speisekarten/pavo/BBF24052_speisekarte_pavo.pdf,2026-12-04,confirmed,

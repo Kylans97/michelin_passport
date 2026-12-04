@@ -1,0 +1,24 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_1888,Das Grace,https://www.dasjames.com/genusswelt/das-grace,opentable,https://www.dasjames.com/genusswelt/das-grace,2026-12-04,confirmed,Tisch reservieren button opens OpenTable (stated on page); a table request form is also on the page.
+rest_2028,Philipp Soldan,https://www.opentable.com/r/philipp-soldan-frankenberg,opentable,https://sonne-frankenberg.de/philipp-soldan/,2026-12-04,confirmed,Own widget on page also links to OpenTable.
+rest_0196,Lafleur,https://www.restaurant-lafleur.de/reservierung/,other,https://www.restaurant-lafleur.de/reservierung/,2026-12-04,confirmed,Reservision widget (widget.reservision.com) embedded on the reservation page.
+rest_1868,bidlabu,https://bidlabu.de/,zenchef,https://bidlabu.de/,2026-12-04,confirmed,Zenchef widget behind consent on homepage; phone 16:00-17:45 or email; groups from 8 by email.
+rest_1909,Erno's Bistro,https://ernosbistro.de/reservierung,opentable,https://ernosbistro.de/reservierung,2026-12-04,confirmed,OpenTable widget embedded.
+rest_1991,Lohninger,https://lohninger.de/,opentable,https://lohninger.de/,2026-12-04,confirmed,OpenTable widget in the Online Reservierung section; also phone and email.
+rest_1995,MAIN TOWER Restaurant & Lounge,https://www.maintower-restaurant.de/,thefork,https://www.maintower-restaurant.de/,2026-12-04,confirmed,Page names the thefork reservation tool (loads after cookie consent). Reservations open on the 1st of the month for the following month. Lounge via contact form.
+rest_2000,Masa Japanese Cuisine,https://masa-frankfurt.de/de/reserve,opentable,https://masa-frankfurt.de/de/cuisine,2026-12-04,confirmed,OpenTable widget.
+rest_2035,RAUSCH,https://rauschrauschrausch.com/,opentable,https://rauschrauschrausch.com/,2026-12-04,confirmed,OpenTable widget on homepage.
+rest_2045,Restaurant Villa Merton,https://www.opentable.de/r/restaurant-villa-merton-frankfurt-am-main,opentable,https://restaurant-villa-merton.de/,2026-12-04,confirmed,Chef's Table by phone or email.
+rest_2067,Seven Swans,https://www.sevenswans.de/reservation.html,zenchef,https://www.sevenswans.de/reservation.html,2026-12-04,confirmed,Zenchef widget with waiting list; next releases 1 January and 1 April at 11:00.
+rest_2071,Sommerfeld,https://www.sommerfeld-frankfurt.de/,zenchef,https://www.sommerfeld-frankfurt.de/,2026-12-04,confirmed,Zenchef SDK on homepage; site says book only through its website reservation function.
+rest_2089,the dune,https://www.theflorentin.com/de/kulinarik/the-dune/reservieren,opentable,https://www.theflorentin.com/de/kulinarik/the-dune/reservieren,2026-12-04,confirmed,Links to OpenTable experiences per menu.
+rest_2006,Michaels Leitenberg,https://www.michaels-leitenberg.de/_dm/s/rt/widgets/opentable/opentable.jsp?restid=105450&ref=&country=de&return=%2F%3Fnull&device=desktop,opentable,https://www.michaels-leitenberg.de/,2026-12-04,confirmed,
+rest_2041,Restaurant Karner,https://www.opentable.com/restref/client/?rid=356289,opentable,https://www.restaurant-karner.com/,2026-12-04,confirmed,Reservation required by 18:00 the day before.
+rest_1885,Colombi Restaurant Zirbelstube,https://www.colombi.de/de/gastronomie,opentable,https://www.colombi.de/de/gastronomie,2026-12-04,confirmed,OpenTable widget in the Tisch reservieren dialog.
+rest_1902,Eichhalde,https://form.jotform.com/240442959822361,other,https://www.eichhalde-freiburg.de/,2026-12-04,confirmed,Booking request form on Jotform. Saturday lunch by phone or email only.
+rest_1940,Hawara,https://bookings.zenchef.com/results?rid=365952,zenchef,https://www.hawara-restaurant.de/,2026-12-04,confirmed,
+rest_1953,Jacobi,https://www.opentable.de/restref/client/?restref=349647&lang=de-DE,opentable,https://jacobi-freiburg.de/,2026-12-04,confirmed,Online up to 6 persons; larger groups by email.
+rest_2120,Zur Wolfshöhle,https://www.wolfshoehle-freiburg.de/,other,https://www.wolfshoehle-freiburg.de/,2026-12-04,confirmed,aleno reservation widget (mytools.aleno.me) behind consent; also phone 0761 30303.
+rest_1881,"Christian & Friends, Tastekitchen",https://christianandfriends.de/dinner/,zenchef,https://christianandfriends.de/dinner/,2026-12-04,confirmed,Zenchef SDK; reservation required.
+rest_2107,Werners Restaurant,https://www.hotel-schloss-eberstein.de/restaurants/reservierungen/,own_site,https://www.hotel-schloss-eberstein.de/restaurants/reservierungen/,2026-12-04,confirmed,"Request form on the hotel site, confirmation by email; more than six persons by phone."
+rest_0197,Meierei Dirk Luther,mailto:restaurant@alter-meierhof.de,email_only,https://www.alter-meierhof.de/kulinarik,2026-12-04,confirmed,Meierei reservations by phone +49 4631 6199-403 or email; the aleno links on the page are for Brasserie and Bodega.

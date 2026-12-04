@@ -1,0 +1,24 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_2024,pars Restaurant,Berlin,DE,https://parspralinen.com/pages/das-restaurant,1,yes,yes,yes
+rest_0177,Rutz,Berlin,DE,https://rutz-restaurant.de/,3,yes,yes,
+rest_0193,Tim Raue,Berlin,DE,https://tim-raue.com/,2,yes,yes,
+rest_2097,tulus lotrek,Berlin,DE,https://www.tuluslotrek.de/,1,yes,yes,
+rest_2062,Schwingshackl ESSKULTUR,Bernried,DE,https://naturhotel-rebling.de/index.php/kulinarik-wein/schwingshackl-esskultur,1,yes,yes,
+rest_1994,Maerz - Das Restaurant,Bietigheim-Bissingen,DE,https://maerzundmaerz.de/,1,yes,yes,
+rest_2055,Schockes Küche,Birkweiler,DE,https://schockes-laurentiushof.de/,1,yes,yes,
+rest_2070,Solo Du,Bischofswiesen,DE,https://www.kulturhof.bayern/solo-du,1,yes,yes,
+rest_2001,Masters,Blankenhain,DE,https://www.restaurant-masters.de/,1,yes,yes,
+rest_2090,The First,Blankenhain,DE,https://restaurant-thefirst.de/,1,yes,yes,
+rest_1934,Hämmerle's Restaurant,Blieskastel,DE,https://haemmerles.de/,1,yes,yes,
+rest_1932,halbedel's Gasthaus,Bonn,DE,https://www.halbedels-gasthaus.de/,1,yes,yes,yes
+rest_2092,Theodor's,Bonn,DE,https://theodors-restaurant.de/,1,yes,yes,
+rest_2114,Yunico,Bonn,DE,https://www.kamehabonn.de/yunico/,1,yes,yes,
+rest_1974,La Cuisine Rademacher,Cologne,DE,https://la-cuisine-koeln.de/,1,yes,yes,
+rest_1975,La Société,Cologne,DE,https://www.restaurant-lasociete.de/,1,yes,yes,
+rest_1984,Le Moissonnier Bistro,Cologne,DE,https://lemoissonnier.de/,1,yes,yes,yes
+rest_2003,maximilian lorenz,Cologne,DE,https://maximilianlorenz.de/,1,yes,yes,
+rest_2016,NeoBiota,Cologne,DE,https://www.restaurant-neobiota.de/,1,yes,yes,
+rest_0205,Ox & Klee,Cologne,DE,https://oxundklee.de/,2,yes,yes,
+rest_2031,Pottkind,Cologne,DE,https://www.restaurant-pottkind.de/,1,yes,yes,
+rest_2049,Sahila - The Restaurant,Cologne,DE,https://sahila-restaurant.de/,1,yes,yes,
+rest_2084,taku,Cologne,DE,https://www.taku.de,1,yes,yes,

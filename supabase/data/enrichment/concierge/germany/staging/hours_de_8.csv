@@ -1,0 +1,61 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0201,Jante,,,,,https://jante-restaurant.de/restaurant/,2026-12-04,confirmed,Site gives online reservation times Wed to Sat 18:00 to 19:30 and says the restaurant closes at 24:00 for dinner; no opening time printed. See arrivals.
+rest_0202,VOTUM,,,,,https://vo-tum.de/,2026-12-04,confirmed,"Site prints MI – SA AB 17:45 UHR, start time only for Wed to Sat; no closing time"
+rest_2037,Restaurant 1950,4,2,18:30,23:00,https://www.tressbrueder.de/bio-fine-dining-restaurant-1950,2026-12-04,confirmed,Mon to Wed Ruhetag
+rest_2037,Restaurant 1950,5,2,18:30,23:00,https://www.tressbrueder.de/bio-fine-dining-restaurant-1950,2026-12-04,confirmed,Mon to Wed Ruhetag
+rest_2037,Restaurant 1950,6,2,18:30,23:00,https://www.tressbrueder.de/bio-fine-dining-restaurant-1950,2026-12-04,confirmed,Mon to Wed Ruhetag
+rest_2037,Restaurant 1950,7,2,18:00,23:00,https://www.tressbrueder.de/bio-fine-dining-restaurant-1950,2026-12-04,confirmed,Mon to Wed Ruhetag
+rest_2018,Oben,,,,,https://restaurant-oben.de/faq,2026-12-04,confirmed,"Site says Mittwoch bis Samstag ab 18:30, start time only; joint start 18:30. See arrivals."
+rest_1969,Kulmeck by Tom Wickboldt,,,,,https://www.kulmeck.de/,2026-12-04,confirmed,"Site says Mittwoch bis Samstag, ab 18 Uhr; start time only, no closing time. Sunday roast lunches 12 to 15 only on dated Sundays."
+rest_1976,La Vallée Verte,3,2,19:00,23:00,https://hohenhaus.de/kulinarik/la-vallee-verte/,2026-12-04,confirmed,"Sun to Tue Ruhetage; seasonal closures in January, July and August"
+rest_1976,La Vallée Verte,4,2,19:00,23:00,https://hohenhaus.de/kulinarik/la-vallee-verte/,2026-12-04,confirmed,"Sun to Tue Ruhetage; seasonal closures in January, July and August"
+rest_1976,La Vallée Verte,5,2,19:00,23:00,https://hohenhaus.de/kulinarik/la-vallee-verte/,2026-12-04,confirmed,"Sun to Tue Ruhetage; seasonal closures in January, July and August"
+rest_1976,La Vallée Verte,6,2,19:00,23:00,https://hohenhaus.de/kulinarik/la-vallee-verte/,2026-12-04,confirmed,"Sun to Tue Ruhetage; seasonal closures in January, July and August"
+rest_2043,Restaurant Mohn,3,2,18:00,23:00,https://restaurantmohn.de/,2026-12-04,confirmed,Bis zu 28 Gäste finden von Mittwoch- bis Samstagabend von 18:00- 23:00
+rest_2043,Restaurant Mohn,4,2,18:00,23:00,https://restaurantmohn.de/,2026-12-04,confirmed,Bis zu 28 Gäste finden von Mittwoch- bis Samstagabend von 18:00- 23:00
+rest_2043,Restaurant Mohn,5,2,18:00,23:00,https://restaurantmohn.de/,2026-12-04,confirmed,Bis zu 28 Gäste finden von Mittwoch- bis Samstagabend von 18:00- 23:00
+rest_2043,Restaurant Mohn,6,2,18:00,23:00,https://restaurantmohn.de/,2026-12-04,confirmed,Bis zu 28 Gäste finden von Mittwoch- bis Samstagabend von 18:00- 23:00
+rest_1960,KAI3,5,2,18:30,21:00,https://www.budersand.de/de/restaurants-bar/kai3,2026-12-04,confirmed,Freitag - Dienstag: 18.30 – 21.00 Uhr; Wed and Thu Ruhetag
+rest_1960,KAI3,6,2,18:30,21:00,https://www.budersand.de/de/restaurants-bar/kai3,2026-12-04,confirmed,Freitag - Dienstag: 18.30 – 21.00 Uhr; Wed and Thu Ruhetag
+rest_1960,KAI3,7,2,18:30,21:00,https://www.budersand.de/de/restaurants-bar/kai3,2026-12-04,confirmed,Freitag - Dienstag: 18.30 – 21.00 Uhr; Wed and Thu Ruhetag
+rest_1960,KAI3,1,2,18:30,21:00,https://www.budersand.de/de/restaurants-bar/kai3,2026-12-04,confirmed,Freitag - Dienstag: 18.30 – 21.00 Uhr; Wed and Thu Ruhetag
+rest_1960,KAI3,2,2,18:30,21:00,https://www.budersand.de/de/restaurants-bar/kai3,2026-12-04,confirmed,Freitag - Dienstag: 18.30 – 21.00 Uhr; Wed and Thu Ruhetag
+rest_1880,Cheval Blanc,,,,,https://www.weisses-ross.de/de/kulinarik/gourmet-restaurant-cheval-blanc/oeffnungszeiten.html,2026-12-04,confirmed,"Site says Mittwoch bis Samstag ab 18:00 Uhr, start only, joint menu start 18:30. See arrivals."
+rest_0203,sein,4,1,12:00,15:00,https://www.restaurant-sein.de/reservierung/,2026-12-04,confirmed,donnerstag - freitag 12:00 – 15:00 uhr
+rest_0203,sein,5,1,12:00,15:00,https://www.restaurant-sein.de/reservierung/,2026-12-04,confirmed,donnerstag - freitag 12:00 – 15:00 uhr
+rest_0203,sein,3,2,18:30,23:30,https://www.restaurant-sein.de/reservierung/,2026-12-04,confirmed,mittwoch - sonntag 18:30 – 23:30 uhr; montag - dienstag ruhetag; last arrival for full menu 19:30
+rest_0203,sein,4,2,18:30,23:30,https://www.restaurant-sein.de/reservierung/,2026-12-04,confirmed,mittwoch - sonntag 18:30 – 23:30 uhr; montag - dienstag ruhetag; last arrival for full menu 19:30
+rest_0203,sein,5,2,18:30,23:30,https://www.restaurant-sein.de/reservierung/,2026-12-04,confirmed,mittwoch - sonntag 18:30 – 23:30 uhr; montag - dienstag ruhetag; last arrival for full menu 19:30
+rest_0203,sein,6,2,18:30,23:30,https://www.restaurant-sein.de/reservierung/,2026-12-04,confirmed,mittwoch - sonntag 18:30 – 23:30 uhr; montag - dienstag ruhetag; last arrival for full menu 19:30
+rest_0203,sein,7,2,18:30,23:30,https://www.restaurant-sein.de/reservierung/,2026-12-04,confirmed,mittwoch - sonntag 18:30 – 23:30 uhr; montag - dienstag ruhetag; last arrival for full menu 19:30
+rest_2093,Tipken's by Nils Henkel,3,2,18:00,22:00,https://www.severins-sylt.de/restaurants/tipkens-by-nils-henkel/,2026-12-04,confirmed,"Abendservice 18:00 - 22:00; Ruhetage Sun, Mon, Tue (Wed also closed 7.10 to 4.11). Breakfast 07:30 to 13:00 listed but not recorded. Restaurant closed 9 Nov to 23 Dec 2026 and further winter periods."
+rest_2093,Tipken's by Nils Henkel,4,2,18:00,22:00,https://www.severins-sylt.de/restaurants/tipkens-by-nils-henkel/,2026-12-04,confirmed,"Abendservice 18:00 - 22:00; Ruhetage Sun, Mon, Tue (Wed also closed 7.10 to 4.11). Breakfast 07:30 to 13:00 listed but not recorded. Restaurant closed 9 Nov to 23 Dec 2026 and further winter periods."
+rest_2093,Tipken's by Nils Henkel,5,2,18:00,22:00,https://www.severins-sylt.de/restaurants/tipkens-by-nils-henkel/,2026-12-04,confirmed,"Abendservice 18:00 - 22:00; Ruhetage Sun, Mon, Tue (Wed also closed 7.10 to 4.11). Breakfast 07:30 to 13:00 listed but not recorded. Restaurant closed 9 Nov to 23 Dec 2026 and further winter periods."
+rest_2093,Tipken's by Nils Henkel,6,2,18:00,22:00,https://www.severins-sylt.de/restaurants/tipkens-by-nils-henkel/,2026-12-04,confirmed,"Abendservice 18:00 - 22:00; Ruhetage Sun, Mon, Tue (Wed also closed 7.10 to 4.11). Breakfast 07:30 to 13:00 listed but not recorded. Restaurant closed 9 Nov to 23 Dec 2026 and further winter periods."
+rest_1996,Malathounis,3,2,18:00,23:00,https://www.malathounis.de/kontakt/,2026-12-04,confirmed,Mittwoch bis Samstag: 18 - 23 Uhr; Küchenannahmezeiten 18 - 19.30 Uhr; closed Sun to Tue and public holidays
+rest_1996,Malathounis,4,2,18:00,23:00,https://www.malathounis.de/kontakt/,2026-12-04,confirmed,Mittwoch bis Samstag: 18 - 23 Uhr; Küchenannahmezeiten 18 - 19.30 Uhr; closed Sun to Tue and public holidays
+rest_1996,Malathounis,5,2,18:00,23:00,https://www.malathounis.de/kontakt/,2026-12-04,confirmed,Mittwoch bis Samstag: 18 - 23 Uhr; Küchenannahmezeiten 18 - 19.30 Uhr; closed Sun to Tue and public holidays
+rest_1996,Malathounis,6,2,18:00,23:00,https://www.malathounis.de/kontakt/,2026-12-04,confirmed,Mittwoch bis Samstag: 18 - 23 Uhr; Küchenannahmezeiten 18 - 19.30 Uhr; closed Sun to Tue and public holidays
+rest_1850,Ahlmanns,,,,,https://www.kieler-kaufmann.de/geniessen/ahlmanns-tisch-reservieren/,2026-12-04,confirmed,"Site says Mittwoch bis Samstag ab 18.30 Uhr, start only; last reservation 20.30. See arrivals."
+rest_1882,Christian's Restaurant - Gasthof Grainer,,,,,https://christians-restaurant.de/kontakt/,2026-12-04,confirmed,Site gives start times only: Donnerstag und Freitag ab 18.00 Uhr; Samstag und Sonntag ab 12.00 Uhr durchgehend; Mon to Wed Ruhetag. No closing times.
+rest_2058,Schwarz Gourmet,,,,,https://schwarz-restaurant.de/,2026-12-04,unclear,"From 9 Jan 2027: Samstags abends (ab 18 Uhr) und Sonntag mittag (ab 12 Uhr), themed menus on selected weekends only; start times only. Current hours before that date not stated."
+rest_1884,Cølbo,4,2,18:45,23:30,https://www.colbo-restaurant.de/reservierung/,2026-12-04,confirmed,Do – Sa 18:45 – 23:30; joint menu start 19:00
+rest_1884,Cølbo,5,2,18:45,23:30,https://www.colbo-restaurant.de/reservierung/,2026-12-04,confirmed,Do – Sa 18:45 – 23:30; joint menu start 19:00
+rest_1884,Cølbo,6,2,18:45,23:30,https://www.colbo-restaurant.de/reservierung/,2026-12-04,confirmed,Do – Sa 18:45 – 23:30; joint menu start 19:00
+rest_1884,Cølbo,7,1,14:00,18:00,https://www.colbo-restaurant.de/reservierung/,2026-12-04,confirmed,Sonntag 14:00 – 18:00 (late lunch); Mon to Wed closed
+rest_1952,irori,,,,,https://irori.restaurant/irori-im-isenhof/,2026-12-04,confirmed,"Site gives start times only: Dinner Freitag und Samstag ab 18:30 Uhr, Donnerstag und Montag (im Wechsel) ab 18:30 Uhr; Late Lunch sonntags (oder wenn Montag ein Feiertag ist) um 14:00 Uhr. See arrivals for Sunday."
+rest_0204,Gotthardt's by Yannick Noack,3,2,19:00,23:00,https://faehr.haus/gotthardts-byyannick-noack/,2026-12-04,confirmed,"Mittwoch bis Samstag 19:00 bis 23:00 Uhr (letzte Reservierungsannahme 20:30); Sun to Tue closed, some December Sundays open for events"
+rest_0204,Gotthardt's by Yannick Noack,4,2,19:00,23:00,https://faehr.haus/gotthardts-byyannick-noack/,2026-12-04,confirmed,"Mittwoch bis Samstag 19:00 bis 23:00 Uhr (letzte Reservierungsannahme 20:30); Sun to Tue closed, some December Sundays open for events"
+rest_0204,Gotthardt's by Yannick Noack,5,2,19:00,23:00,https://faehr.haus/gotthardts-byyannick-noack/,2026-12-04,confirmed,"Mittwoch bis Samstag 19:00 bis 23:00 Uhr (letzte Reservierungsannahme 20:30); Sun to Tue closed, some December Sundays open for events"
+rest_0204,Gotthardt's by Yannick Noack,6,2,19:00,23:00,https://faehr.haus/gotthardts-byyannick-noack/,2026-12-04,confirmed,"Mittwoch bis Samstag 19:00 bis 23:00 Uhr (letzte Reservierungsannahme 20:30); Sun to Tue closed, some December Sundays open for events"
+rest_2053,Schiller's Manufaktur,1,2,18:00,23:00,https://hotel-stein.de/manufaktur-und-brasserie/,2026-12-04,confirmed,Montag bis Freitag: 18.00 – 23.00 Uhr (Küchenzeit bis 21.00 Uhr); special hours over Christmas
+rest_2053,Schiller's Manufaktur,2,2,18:00,23:00,https://hotel-stein.de/manufaktur-und-brasserie/,2026-12-04,confirmed,Montag bis Freitag: 18.00 – 23.00 Uhr (Küchenzeit bis 21.00 Uhr); special hours over Christmas
+rest_2053,Schiller's Manufaktur,3,2,18:00,23:00,https://hotel-stein.de/manufaktur-und-brasserie/,2026-12-04,confirmed,Montag bis Freitag: 18.00 – 23.00 Uhr (Küchenzeit bis 21.00 Uhr); special hours over Christmas
+rest_2053,Schiller's Manufaktur,4,2,18:00,23:00,https://hotel-stein.de/manufaktur-und-brasserie/,2026-12-04,confirmed,Montag bis Freitag: 18.00 – 23.00 Uhr (Küchenzeit bis 21.00 Uhr); special hours over Christmas
+rest_2053,Schiller's Manufaktur,5,2,18:00,23:00,https://hotel-stein.de/manufaktur-und-brasserie/,2026-12-04,confirmed,Montag bis Freitag: 18.00 – 23.00 Uhr (Küchenzeit bis 21.00 Uhr); special hours over Christmas
+rest_2100,Verbene,3,2,18:15,23:30,https://www.restaurant-verbene.de/kontakt/,2026-12-04,confirmed,Mittwoch bis Samstag von 18:15 bis 23:30 Uhr
+rest_2100,Verbene,4,2,18:15,23:30,https://www.restaurant-verbene.de/kontakt/,2026-12-04,confirmed,Mittwoch bis Samstag von 18:15 bis 23:30 Uhr
+rest_2100,Verbene,5,2,18:15,23:30,https://www.restaurant-verbene.de/kontakt/,2026-12-04,confirmed,Mittwoch bis Samstag von 18:15 bis 23:30 Uhr
+rest_2100,Verbene,6,2,18:15,23:30,https://www.restaurant-verbene.de/kontakt/,2026-12-04,confirmed,Mittwoch bis Samstag von 18:15 bis 23:30 Uhr
+rest_2098,Ursprung,,,,,https://www.widmanns-albleben.de/de/essen-trinken-restaurant-ursprung.html,2026-12-04,unclear,Conflicting pages: restaurant page says Donnerstag bis Sonntag ab 18:00 Uhr (tables reservable 18:00 to 19:00); menu page says Donnerstag bis Sonntag von 18:00 - 21:00 Uhr. Times left empty. See arrivals.
+rest_0206,Ophelia,,,,,https://www.restaurant-ophelia.de/kontakt/,2026-12-04,confirmed,"Site says Donnerstag bis Montag ab 19.00 Uhr, orders until 20.00; Tue and Wed Ruhetag. Start only, see arrivals."

@@ -1,0 +1,37 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1997,Maltes hidden kitchen,,,,,https://exquisite-concepts.com/fine-dining,2026-12-04,No stated deep facts on the fine-dining page or menu PDF
+rest_1842,1789,has_rooms,yes,text,"Dort, wo die Traube Tonbach ihren Ursprung hat",https://www.traube-tonbach.de/kulinarik/1789/,2026-12-04,Restaurant inside the Traube Tonbach hotel; page links to WohlfühlZimmer
+rest_0176,Schwarzwaldstube,view,countryside,text,Die giebelhohe Fensterfront öffnet den Blick in die weite Natur des Tonbachtals.,https://www.traube-tonbach.de/kulinarik/schwarzwaldstube/,2026-12-04,
+rest_0176,Schwarzwaldstube,has_rooms,yes,text,Wo kann man nach einem Restaurantbesuch übernachten?,https://www.traube-tonbach.de/kulinarik/schwarzwaldstube/,2026-12-04,FAQ heading on the page; restaurant in the Traube Tonbach hotel
+rest_0175,Restaurant Bareiss,own_produce,yes,text,"""Venison from the Bareiss hunting grounds""",https://www.bareiss.com/fileadmin/images/DOWNLOADS/Speisekarten_Menus/RB_Menu_26.11.2026_E.pdf,2026-12-04,
+rest_0175,Restaurant Bareiss,wine_by_glass,yes,text,"We have a good selection of wines to accompany your dessert. If you wish, by the glass.",https://www.bareiss.com/fileadmin/images/DOWNLOADS/Speisekarten_Menus/RB_Menu_26.11.2026_E.pdf,2026-12-04,Dessert wines
+rest_0175,Restaurant Bareiss,has_rooms,yes,text,"We also accept table reservations from non-residents for our Kaminstube and Dorfstuben restaurants, as well as for our 3-star Restaurant Bareiss.",https://www.bareiss.com/en/gastronomy.html,2026-12-04,
+rest_2054,Schlossberg,has_rooms,yes,text,Unsere digitale Visitenkarte bietet ihnen immer und überall bequemen Kontakt zu Ihrem 4 Sterne Superior Hotel Sackmann.,https://www.hotel-sackmann.de/restaurants-bars/gourmetrestaurant-schlossberg,2026-12-04,
+rest_0188,PUR,dress_code,smart,text,Kleiderordnung: Smart Casual,https://www.kempinski.com/de/kempinski-hotel-berchtesgaden/restaurants-bars/gourmet-restaurant-pur,2026-12-04,
+rest_0188,PUR,children_welcome,no,text,Kinder ab zwölf Jahren sind bei uns herzlich willkommen.,https://www.kempinski.com/de/kempinski-hotel-berchtesgaden/restaurants-bars/gourmet-restaurant-pur,2026-12-04,Children only from age 12
+rest_0188,PUR,dogs_welcome,no,text,Ihre vierbeinigen Freunde dürfen Sie nicht in unser Gourmet Restaurant PUR begleiten.,https://www.kempinski.com/de/kempinski-hotel-berchtesgaden/restaurants-bars/gourmet-restaurant-pur,2026-12-04,
+rest_0188,PUR,has_rooms,yes,text,Entdecken Sie Berchtesgaden Zimmer,https://www.kempinski.com/de/kempinski-hotel-berchtesgaden/restaurants-bars/gourmet-restaurant-pur,2026-12-04,Restaurant in the Kempinski Hotel Berchtesgaden
+rest_2056,Schote,dogs_welcome,yes,text,Restauranterfahrene Hunde sind gern willkommen.,https://www.diepeschrather-muehle.de/dining-drinks/gourmetrestaurant-schote,2026-12-04,
+rest_2056,Schote,has_rooms,yes,text,"Herzlich willkommen im Landhotel Diepeschrather Mühle, Bergisch Gladbach",https://www.diepeschrather-muehle.de/,2026-12-04,
+rest_0189,Vendôme,has_rooms,yes,text,Verbringen Sie eine Nacht im unvergleichlichen Schlossambiente und lassen Sie sich von einem 5-Gang-Menü im 2-Sterne Restaurant Vendôme verwöhnen.,https://www.althoffcollection.com/de/althoff-grandhotel-schloss-bensberg/restaurant-vendome,2026-12-04,
+rest_1866,Bandol sur mer,wine_by_glass,yes,text,Auch für einen Aperitif oder ein Glas Wein sind sie herzlich willkommen.,https://www.bandolsurmer.de/,2026-12-04,
+rest_1872,Bonvivant,sharing_plates,yes,text,Designed for sharing - we recommend at least two dishes per person.,https://bonvivant.berlin/en/menu.htm,2026-12-04,Brunch
+rest_1874,Bricole,dress_code,casual,text,Es gibt keinen Dresscode außer: come as you are.,https://www.bricole.de/,2026-12-04,
+rest_0190,CODA Dessert Dining,dinner_minutes,180,text,guests embark on a 3-hour culinary journey,https://coda-berlin.com/,2026-12-04,Text in the booking widget on the venue site
+rest_0190,CODA Dessert Dining,wine_by_glass,yes,text,CODAs wechselnder Wine Flight sorgt für einen spannenden Übergang zwischen den Servings und komplettiert glasweise die abendliche Gourmetreise.,https://coda-berlin.com/menue/,2026-12-04,
+rest_1886,Cookies Cream,wheelchair_access,no,text,we regret its limited accessibility for wheelchair users at this time.,https://cookiescream.com/,2026-12-04,
+rest_0191,FACIL,dogs_welcome,no,text,"Wir bitten um Verständnis, dass Hunde nicht gestattet sind.",https://facil.de/de/,2026-12-04,
+rest_0191,FACIL,has_rooms,yes,text,Hoch über dem Potsdamer Platz öffnet sich in der fünften Etage des THE MANDALA ein lichtdurchfluteter Raum aus Glas,https://facil.de/de/,2026-12-04,Restaurant in The Mandala Hotel
+rest_1924,GOLVET,view,city,text,32 Meter über dem Potsdamer Platz verschmelzen Kulinarik und Berliner Horizont.,https://golvet.de/,2026-12-04,
+rest_1924,GOLVET,open_kitchen,yes,text,Logenplatz am Chefs Table: Buchen Sie hautnahe Einblicke und erleben Sie die Leidenschaft unseres Teams direkt an der offenen Küche.,https://golvet.de/,2026-12-04,
+rest_1924,GOLVET,children_welcome,yes,text,Wir begeistern auch junge Feinschmecker und Familien,https://golvet.de/,2026-12-04,
+rest_1933,hallmann & klee,,,,,https://www.hallmann-klee.de/speisekarte,2026-12-04,"No stated deep facts on the homepage, speisekarte or über uns pages"
+rest_0192,Horváth,,,,,https://restaurant-horvath.de/en/restaurant,2026-12-04,No stated deep facts on the restaurant or dinner pages
+rest_1946,Hugos,view,city,text,dem Blick über die Stadt aus dem 14. Stock,https://www.berlin.intercontinental.com/de/dine/hugos-restaurant/,2026-12-04,
+rest_1946,Hugos,has_rooms,yes,text,Hugos Restaurant & Private Dining InterContinental Berlin,https://www.berlin.intercontinental.com/de/dine/hugos-restaurant/,2026-12-04,Restaurant in the InterContinental Berlin hotel
+rest_1951,Irma la Douce,,,,,https://www.irmaladouce.de/,2026-12-04,No stated deep facts on the homepage or dinner card
+rest_1992,Lorenz Adlon Esszimmer,has_rooms,yes,text,"Hotel Adlon Kempinski Berlin, Unter den Linden 77",https://www.lorenzadlon-esszimmer.de/,2026-12-04,Site also has an Übernachtungsangebote page
+rest_1993,Loumi,,,,,https://www.loumi-dining.com/en/loumi-dining,2026-12-04,No stated deep facts on the menu page
+rest_2002,Matthias,sharing_plates,yes,text,"Matthias Stile, aber easy going, nur à la carte, gerne auch zum teilen.",https://www.matthiasrestaurant.com/marktmittag,2026-12-04,Saturday lunch
+rest_1373,Nobelhart & Schmutzig,open_kitchen,yes,text,Our large counter with space for up to 28 people around the open kitchen invites communication in all directions.,https://nobelhartundschmutzig.com/en/,2026-12-04,
+rest_1373,Nobelhart & Schmutzig,wine_by_glass,yes,text,The sommelier team also regularly opens rare and exceptional bottles by the glass,https://nobelhartundschmutzig.com/en/faq/,2026-12-04,

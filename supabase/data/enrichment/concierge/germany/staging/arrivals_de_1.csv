@@ -1,0 +1,15 @@
+restaurant_code,name,weekday,slot,wording,first_time,last_time,quote,source_url,checked_on,certainty,notes
+rest_2050,Sankt Benedikt,4,2,start,19:00,,"Von Donnerstag bis Samstag laden wir Sie abends herzlich ein, Ihre bevorzugte Startzeit ab 19:00 Uhr auszuwählen.",https://stbenedikt.de/de/reservierung,2026-12-04,confirmed,
+rest_2050,Sankt Benedikt,5,2,start,19:00,,"Von Donnerstag bis Samstag laden wir Sie abends herzlich ein, Ihre bevorzugte Startzeit ab 19:00 Uhr auszuwählen.",https://stbenedikt.de/de/reservierung,2026-12-04,confirmed,
+rest_2050,Sankt Benedikt,6,2,start,19:00,,"Von Donnerstag bis Samstag laden wir Sie abends herzlich ein, Ihre bevorzugte Startzeit ab 19:00 Uhr auszuwählen.",https://stbenedikt.de/de/reservierung,2026-12-04,confirmed,
+rest_0187,AUGUST,4,2,start,18:30,18:30,Abend-Menü: Donnerstag bis Samstag um 18.30 Uhr,https://restaurantaugust.de/info/,2026-12-04,confirmed,
+rest_0187,AUGUST,5,2,start,18:30,18:30,Abend-Menü: Donnerstag bis Samstag um 18.30 Uhr,https://restaurantaugust.de/info/,2026-12-04,confirmed,
+rest_0187,AUGUST,6,2,start,18:30,18:30,Abend-Menü: Donnerstag bis Samstag um 18.30 Uhr,https://restaurantaugust.de/info/,2026-12-04,confirmed,
+rest_1958,Joseph's Fine Dining,3,2,start,18:30,18:30,Mittwoch (kleiner Menüabend) um 18:30 Uhr / Donnerstag bis Samstag jeweils um 18:30 Uhr,https://www.josephs-fine-dining.de/,2026-12-04,confirmed,Wir empfangen Sie um 18:30 Uhr mit einem Aperitif.
+rest_1958,Joseph's Fine Dining,4,2,start,18:30,18:30,Mittwoch (kleiner Menüabend) um 18:30 Uhr / Donnerstag bis Samstag jeweils um 18:30 Uhr,https://www.josephs-fine-dining.de/,2026-12-04,confirmed,Wir empfangen Sie um 18:30 Uhr mit einem Aperitif.
+rest_1958,Joseph's Fine Dining,5,2,start,18:30,18:30,Mittwoch (kleiner Menüabend) um 18:30 Uhr / Donnerstag bis Samstag jeweils um 18:30 Uhr,https://www.josephs-fine-dining.de/,2026-12-04,confirmed,Wir empfangen Sie um 18:30 Uhr mit einem Aperitif.
+rest_1958,Joseph's Fine Dining,6,2,start,18:30,18:30,Mittwoch (kleiner Menüabend) um 18:30 Uhr / Donnerstag bis Samstag jeweils um 18:30 Uhr,https://www.josephs-fine-dining.de/,2026-12-04,confirmed,Wir empfangen Sie um 18:30 Uhr mit einem Aperitif.
+rest_1926,Gourmetrestaurant Berlins Krone,3,2,arrival,18:30,19:30,Mittwoch - Samstag 18.30 Uhr - 19.30 Uhr (Ankunftszeit),https://www.kronelamm-schwarzwald.de/de/genuss-kulinarik/weit-im-kronelamm.html,2026-12-04,confirmed,
+rest_1926,Gourmetrestaurant Berlins Krone,4,2,arrival,18:30,19:30,Mittwoch - Samstag 18.30 Uhr - 19.30 Uhr (Ankunftszeit),https://www.kronelamm-schwarzwald.de/de/genuss-kulinarik/weit-im-kronelamm.html,2026-12-04,confirmed,
+rest_1926,Gourmetrestaurant Berlins Krone,5,2,arrival,18:30,19:30,Mittwoch - Samstag 18.30 Uhr - 19.30 Uhr (Ankunftszeit),https://www.kronelamm-schwarzwald.de/de/genuss-kulinarik/weit-im-kronelamm.html,2026-12-04,confirmed,
+rest_1926,Gourmetrestaurant Berlins Krone,6,2,arrival,18:30,19:30,Mittwoch - Samstag 18.30 Uhr - 19.30 Uhr (Ankunftszeit),https://www.kronelamm-schwarzwald.de/de/genuss-kulinarik/weit-im-kronelamm.html,2026-12-04,confirmed,

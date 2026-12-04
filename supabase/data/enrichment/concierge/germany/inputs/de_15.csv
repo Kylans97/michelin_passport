@@ -1,0 +1,18 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_2063,Schwitzer's Gourmet-Restaurant,Waldbronn,DE,https://schwitzers.com/gourmet-restaurant/,1,yes,yes,
+rest_1919,Gasthof Krone,Waldenbuch,DE,https://krone-waldenbuch.de/startseite.html,1,yes,yes,
+rest_1957,Johanns,Waldkirchen,DE,https://www.restaurant-johanns.de/,1,yes,yes,
+rest_0230,Courtier,Wangels,DE,,,yes,yes,yes
+rest_1877,Café GUPI,Weil am Rhein,DE,https://www.cafegupi.de/,1,yes,yes,
+rest_1878,Cédric,Weinstadt,DE,https://www.restaurant-cedric.de/,1,yes,yes,
+rest_1848,Admiral,Weisenheim am Berg,DE,https://www.admiral-weisenheim.de/,1,yes,yes,
+rest_1918,Gasthof Alex,Weißenbrunn,DE,https://www.gasthofalex.de/,1,yes,yes,
+rest_1855,Alte Überfahrt,Werder,DE,https://www.alte-ueberfahrt.de/,1,yes,yes,
+rest_0231,Pietsch,Wernigerode,DE,https://www.robin-pietsch.de/,2,yes,yes,
+rest_2116,Zeitwerk,Wernigerode,DE,https://robin-pietsch.de/zeitwerk/,1,yes,yes,
+rest_0232,AURA by Alexander Herrmann & Tobias Bätz,Wirsberg,DE,https://www.herrmanns-posthotel.de/de/gourmetwelten/aura.html,2,yes,yes,
+rest_2068,Shiraz,Wuppertal,DE,https://restaurant-shiraz.com/,1,yes,yes,
+rest_1970,KUNO 1408,Würzburg,DE,https://www.restaurant-kuno.de/main/index.php,1,yes,yes,yes
+rest_2010,MiZAR,Würzburg,DE,https://restaurant-mizar.de/,1,yes,yes,
+rest_1851,Alt Wyk,Wyk,DE,https://www.alt-wyk.de/,1,yes,yes,
+rest_0233,Le Cerf,Zweiflingen,DE,https://schlosshotel-friedrichsruhe.de/gourmet-restaurant-le-cerf/,2,yes,yes,

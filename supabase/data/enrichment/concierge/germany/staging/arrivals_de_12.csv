@@ -1,0 +1,53 @@
+restaurant_code,name,weekday,slot,wording,first_time,last_time,quote,source_url,checked_on,certainty,notes
+rest_1961,Kaisersaal,2,2,arrival,18:30,20:00,Di – Sa ab 18.30 Uhr | Reservierungen sind grundsätzlich bis spätestens 20:00 Uhr möglich.,https://www.kaiserhof-rv.de/restaurant-kaisersaal/,2026-12-04,confirmed,Opening from 18:30 and latest reservation 20:00 combined.
+rest_1961,Kaisersaal,3,2,arrival,18:30,20:00,Di – Sa ab 18.30 Uhr | Reservierungen sind grundsätzlich bis spätestens 20:00 Uhr möglich.,https://www.kaiserhof-rv.de/restaurant-kaisersaal/,2026-12-04,confirmed,Opening from 18:30 and latest reservation 20:00 combined.
+rest_1961,Kaisersaal,4,2,arrival,18:30,20:00,Di – Sa ab 18.30 Uhr | Reservierungen sind grundsätzlich bis spätestens 20:00 Uhr möglich.,https://www.kaiserhof-rv.de/restaurant-kaisersaal/,2026-12-04,confirmed,Opening from 18:30 and latest reservation 20:00 combined.
+rest_1961,Kaisersaal,5,2,arrival,18:30,20:00,Di – Sa ab 18.30 Uhr | Reservierungen sind grundsätzlich bis spätestens 20:00 Uhr möglich.,https://www.kaiserhof-rv.de/restaurant-kaisersaal/,2026-12-04,confirmed,Opening from 18:30 and latest reservation 20:00 combined.
+rest_1961,Kaisersaal,6,2,arrival,18:30,20:00,Di – Sa ab 18.30 Uhr | Reservierungen sind grundsätzlich bis spätestens 20:00 Uhr möglich.,https://www.kaiserhof-rv.de/restaurant-kaisersaal/,2026-12-04,confirmed,Opening from 18:30 and latest reservation 20:00 combined.
+rest_2020,Ontra's Gourmetstube,3,2,arrival,18:00,19:30,Start: 18:00 Uhr | Letzte Reservierung: 19:30 Uhr | Mittwoch - Samstag,https://ontra-regensburg.de/gourmetstube,2026-12-04,confirmed,
+rest_2020,Ontra's Gourmetstube,4,2,arrival,18:00,19:30,Start: 18:00 Uhr | Letzte Reservierung: 19:30 Uhr | Mittwoch - Samstag,https://ontra-regensburg.de/gourmetstube,2026-12-04,confirmed,
+rest_2020,Ontra's Gourmetstube,5,2,arrival,18:00,19:30,Start: 18:00 Uhr | Letzte Reservierung: 19:30 Uhr | Mittwoch - Samstag,https://ontra-regensburg.de/gourmetstube,2026-12-04,confirmed,
+rest_2020,Ontra's Gourmetstube,6,2,arrival,18:00,19:30,Start: 18:00 Uhr | Letzte Reservierung: 19:30 Uhr | Mittwoch - Samstag,https://ontra-regensburg.de/gourmetstube,2026-12-04,confirmed,
+rest_2046,Reuter,3,2,start,19:00,19:00,Reservierung nur für 19:00 Uhr. | Mi: ab 19:00,https://www.hotelreuter.de/restaurant/gourmet-restaurant,2026-12-04,confirmed,
+rest_2046,Reuter,4,2,start,19:00,19:00,Reservierung nur für 19:00 Uhr. | Mi: ab 19:00,https://www.hotelreuter.de/restaurant/gourmet-restaurant,2026-12-04,confirmed,
+rest_2046,Reuter,5,2,start,19:00,19:00,Reservierung nur für 19:00 Uhr. | Mi: ab 19:00,https://www.hotelreuter.de/restaurant/gourmet-restaurant,2026-12-04,confirmed,
+rest_2046,Reuter,6,2,start,19:00,19:00,Reservierung nur für 19:00 Uhr. | Mi: ab 19:00,https://www.hotelreuter.de/restaurant/gourmet-restaurant,2026-12-04,confirmed,
+rest_2044,Restaurant Überfahrt,3,2,arrival,19:00,,Mittwoch bis Samstag Ab 19:00 Uhr,https://www.althoffcollection.com/de/althoff-seehotel-ueberfahrt/restaurant-ueberfahrt,2026-12-04,confirmed,Opening start only.
+rest_2044,Restaurant Überfahrt,4,2,arrival,19:00,,Mittwoch bis Samstag Ab 19:00 Uhr,https://www.althoffcollection.com/de/althoff-seehotel-ueberfahrt/restaurant-ueberfahrt,2026-12-04,confirmed,Opening start only.
+rest_2044,Restaurant Überfahrt,5,2,arrival,19:00,,Mittwoch bis Samstag Ab 19:00 Uhr,https://www.althoffcollection.com/de/althoff-seehotel-ueberfahrt/restaurant-ueberfahrt,2026-12-04,confirmed,Opening start only.
+rest_2044,Restaurant Überfahrt,6,2,arrival,19:00,,Mittwoch bis Samstag Ab 19:00 Uhr,https://www.althoffcollection.com/de/althoff-seehotel-ueberfahrt/restaurant-ueberfahrt,2026-12-04,confirmed,Opening start only.
+rest_0220,ammolite - The Lighthouse Restaurant,2,2,arrival,19:00,19:30,Reservierungen sind von Dienstag bis Samstag möglich. Uhrzeit wählen 19:00 19:15 19:30,https://ammolite-restaurant.de/reservieren/,2026-12-04,confirmed,Window taken from reservation time slots in the form.
+rest_0220,ammolite - The Lighthouse Restaurant,3,2,arrival,19:00,19:30,Reservierungen sind von Dienstag bis Samstag möglich. Uhrzeit wählen 19:00 19:15 19:30,https://ammolite-restaurant.de/reservieren/,2026-12-04,confirmed,Window taken from reservation time slots in the form.
+rest_0220,ammolite - The Lighthouse Restaurant,4,2,arrival,19:00,19:30,Reservierungen sind von Dienstag bis Samstag möglich. Uhrzeit wählen 19:00 19:15 19:30,https://ammolite-restaurant.de/reservieren/,2026-12-04,confirmed,Window taken from reservation time slots in the form.
+rest_0220,ammolite - The Lighthouse Restaurant,5,2,arrival,19:00,19:30,Reservierungen sind von Dienstag bis Samstag möglich. Uhrzeit wählen 19:00 19:15 19:30,https://ammolite-restaurant.de/reservieren/,2026-12-04,confirmed,Window taken from reservation time slots in the form.
+rest_0220,ammolite - The Lighthouse Restaurant,6,2,arrival,19:00,19:30,Reservierungen sind von Dienstag bis Samstag möglich. Uhrzeit wählen 19:00 19:15 19:30,https://ammolite-restaurant.de/reservieren/,2026-12-04,confirmed,Window taken from reservation time slots in the form.
+rest_1890,Das Philippin,3,2,start,18:30,19:00,Mittwoch - Samstag Menüstart: 18:30 Uhr & 19:00 Uhr,https://das-philippin.de/der-abend/,2026-12-04,confirmed,Two fixed start times.
+rest_1890,Das Philippin,4,2,start,18:30,19:00,Mittwoch - Samstag Menüstart: 18:30 Uhr & 19:00 Uhr,https://das-philippin.de/der-abend/,2026-12-04,confirmed,Two fixed start times.
+rest_1890,Das Philippin,5,2,start,18:30,19:00,Mittwoch - Samstag Menüstart: 18:30 Uhr & 19:00 Uhr,https://das-philippin.de/der-abend/,2026-12-04,confirmed,Two fixed start times.
+rest_1890,Das Philippin,6,2,start,18:30,19:00,Mittwoch - Samstag Menüstart: 18:30 Uhr & 19:00 Uhr,https://das-philippin.de/der-abend/,2026-12-04,confirmed,Two fixed start times.
+rest_0221,Esplanade,3,1,arrival,12:00,,Mittwoch – Samstag Mittags ab 12.00 Uhr,https://www.esplanade-sb.de/restaurant-saarbruecken/,2026-12-04,confirmed,
+rest_0221,Esplanade,3,2,arrival,18:30,,Mittwoch – Samstag Abends ab 18.30 Uhr,https://www.esplanade-sb.de/restaurant-saarbruecken/,2026-12-04,confirmed,
+rest_0221,Esplanade,4,1,arrival,12:00,,Mittwoch – Samstag Mittags ab 12.00 Uhr,https://www.esplanade-sb.de/restaurant-saarbruecken/,2026-12-04,confirmed,
+rest_0221,Esplanade,4,2,arrival,18:30,,Mittwoch – Samstag Abends ab 18.30 Uhr,https://www.esplanade-sb.de/restaurant-saarbruecken/,2026-12-04,confirmed,
+rest_0221,Esplanade,5,1,arrival,12:00,,Mittwoch – Samstag Mittags ab 12.00 Uhr,https://www.esplanade-sb.de/restaurant-saarbruecken/,2026-12-04,confirmed,
+rest_0221,Esplanade,5,2,arrival,18:30,,Mittwoch – Samstag Abends ab 18.30 Uhr,https://www.esplanade-sb.de/restaurant-saarbruecken/,2026-12-04,confirmed,
+rest_0221,Esplanade,6,1,arrival,12:00,,Mittwoch – Samstag Mittags ab 12.00 Uhr,https://www.esplanade-sb.de/restaurant-saarbruecken/,2026-12-04,confirmed,
+rest_0221,Esplanade,6,2,arrival,18:30,,Mittwoch – Samstag Abends ab 18.30 Uhr,https://www.esplanade-sb.de/restaurant-saarbruecken/,2026-12-04,confirmed,
+rest_0222,GästeHaus Klaus Erfort,1,1,arrival,12:00,,Montag bis Freitag: ab 12 Uhr sowie ab 19 Uhr,https://www.gaestehaus-erfort.de/,2026-12-04,confirmed,
+rest_0222,GästeHaus Klaus Erfort,1,2,arrival,19:00,,Montag bis Freitag: ab 12 Uhr sowie ab 19 Uhr,https://www.gaestehaus-erfort.de/,2026-12-04,confirmed,
+rest_0222,GästeHaus Klaus Erfort,2,1,arrival,12:00,,Montag bis Freitag: ab 12 Uhr sowie ab 19 Uhr,https://www.gaestehaus-erfort.de/,2026-12-04,confirmed,
+rest_0222,GästeHaus Klaus Erfort,2,2,arrival,19:00,,Montag bis Freitag: ab 12 Uhr sowie ab 19 Uhr,https://www.gaestehaus-erfort.de/,2026-12-04,confirmed,
+rest_0222,GästeHaus Klaus Erfort,3,1,arrival,12:00,,Montag bis Freitag: ab 12 Uhr sowie ab 19 Uhr,https://www.gaestehaus-erfort.de/,2026-12-04,confirmed,
+rest_0222,GästeHaus Klaus Erfort,3,2,arrival,19:00,,Montag bis Freitag: ab 12 Uhr sowie ab 19 Uhr,https://www.gaestehaus-erfort.de/,2026-12-04,confirmed,
+rest_0222,GästeHaus Klaus Erfort,4,1,arrival,12:00,,Montag bis Freitag: ab 12 Uhr sowie ab 19 Uhr,https://www.gaestehaus-erfort.de/,2026-12-04,confirmed,
+rest_0222,GästeHaus Klaus Erfort,4,2,arrival,19:00,,Montag bis Freitag: ab 12 Uhr sowie ab 19 Uhr,https://www.gaestehaus-erfort.de/,2026-12-04,confirmed,
+rest_0222,GästeHaus Klaus Erfort,5,1,arrival,12:00,,Montag bis Freitag: ab 12 Uhr sowie ab 19 Uhr,https://www.gaestehaus-erfort.de/,2026-12-04,confirmed,
+rest_0222,GästeHaus Klaus Erfort,5,2,arrival,19:00,,Montag bis Freitag: ab 12 Uhr sowie ab 19 Uhr,https://www.gaestehaus-erfort.de/,2026-12-04,confirmed,
+rest_1898,Dopamin,3,2,arrival,18:30,,Mittwochs-Samstags ab 18.30,https://www.villa-keller.de/dopamin-fine-dining,2026-12-04,confirmed,Chef's Table starts 19:00.
+rest_1898,Dopamin,4,2,arrival,18:30,,Mittwochs-Samstags ab 18.30,https://www.villa-keller.de/dopamin-fine-dining,2026-12-04,confirmed,Chef's Table starts 19:00.
+rest_1898,Dopamin,5,2,arrival,18:30,,Mittwochs-Samstags ab 18.30,https://www.villa-keller.de/dopamin-fine-dining,2026-12-04,confirmed,Chef's Table starts 19:00.
+rest_1898,Dopamin,6,2,arrival,18:30,,Mittwochs-Samstags ab 18.30,https://www.villa-keller.de/dopamin-fine-dining,2026-12-04,confirmed,Chef's Table starts 19:00.
+rest_0223,LOUIS restaurant,3,2,arrival,18:30,,"Mi bis Sa, ab 18:30 Uhr",https://lamaison-hotel.de/restaurant-bar/louis-restaurant/,2026-12-04,confirmed,
+rest_0223,LOUIS restaurant,4,2,arrival,18:30,,"Mi bis Sa, ab 18:30 Uhr",https://lamaison-hotel.de/restaurant-bar/louis-restaurant/,2026-12-04,confirmed,
+rest_0223,LOUIS restaurant,5,2,arrival,18:30,,"Mi bis Sa, ab 18:30 Uhr",https://lamaison-hotel.de/restaurant-bar/louis-restaurant/,2026-12-04,confirmed,
+rest_0223,LOUIS restaurant,6,2,arrival,18:30,,"Mi bis Sa, ab 18:30 Uhr",https://lamaison-hotel.de/restaurant-bar/louis-restaurant/,2026-12-04,confirmed,

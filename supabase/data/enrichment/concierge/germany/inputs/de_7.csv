@@ -1,0 +1,24 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_0179,ES:SENZ,Grassau,DE,https://www.das-achental.com/essenz,3,yes,yes,
+rest_1900,Eckert | Fine Dining,Grenzach-Wyhlen,DE,https://www.eckert-grenzach.de,1,yes,yes,yes
+rest_2014,Mühlenhelle,Gummersbach,DE,https://www.muehlenhelle.de/,1,yes,yes,
+rest_2074,Speiseberg,Halle (saale),DE,https://www.speiseberg.com,1,yes,yes,
+rest_2034,Ratsstuben,Haltern am See,DE,https://hotel-haltern.de/,1,yes,yes,
+rest_0198,100/200 Kitchen,Hamburg,DE,https://100200.kitchen/,2,yes,yes,
+rest_1858,Arc Restaurant,Hamburg,DE,https://www.arcrestaurant.de/,1,yes,yes,
+rest_1861,Atlantic Restaurant,Hamburg,DE,https://brhhh.com/atlantic-hamburg/taste/,1,yes,yes,
+rest_0199,bianc,Hamburg,DE,,,yes,yes,yes
+rest_1922,GLORIE,Hamburg,DE,https://www.glorie.kitchen/,1,yes,yes,
+rest_1931,HAEBEL,Hamburg,DE,https://www.haebel.hamburg/,1,yes,yes,yes
+rest_1942,Heimatjuwel,Hamburg,DE,https://heimatjuwel.de/,1,yes,yes,
+rest_1956,Jellyfish,Hamburg,DE,https://www.jellyfish-restaurant.de/,1,yes,yes,
+rest_1967,Koer,Hamburg,DE,https://www.koer-hamburg.de/,1,yes,yes,
+rest_0200,Lakeside,Hamburg,DE,https://www.thefontenay.com/restaurants-bar/lakeside-restaurant/,2,yes,yes,
+rest_1981,Landhaus Scherrer,Hamburg,DE,https://www.landhausscherrer.de/,1,yes,yes,
+rest_1990,LISBETH,Hamburg,DE,https://www.cantinepapalisbeth.de/,1,yes,yes,
+rest_2026,Petit Amour,Hamburg,DE,https://petitamour-hh.com/,1,yes,yes,
+rest_2029,Piment,Hamburg,DE,https://restaurant-piment.de/,1,yes,yes,
+rest_0180,Restaurant Haerlin,Hamburg,DE,https://restaurant-haerlin.de/en/home.html,3,yes,yes,
+rest_0181,The Table Kevin Fehling,Hamburg,DE,https://the-table-hamburg.de/,3,yes,yes,
+rest_2115,Zeik,Hamburg,DE,https://zeik.de/,1,yes,yes,
+rest_1935,Handwerk,Hanover,DE,https://www.handwerk-hannover.com,1,yes,yes,

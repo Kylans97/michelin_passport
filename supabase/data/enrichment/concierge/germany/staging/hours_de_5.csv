@@ -1,0 +1,81 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_1954,Jae,3,2,,,https://jae-restaurant.de/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 19.00 Uhr. Winter break 22.12.26 to 05.01.27.
+rest_1954,Jae,4,2,,,https://jae-restaurant.de/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 19.00 Uhr. Winter break 22.12.26 to 05.01.27.
+rest_1954,Jae,5,2,,,https://jae-restaurant.de/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 19.00 Uhr. Winter break 22.12.26 to 05.01.27.
+rest_1954,Jae,6,2,,,https://jae-restaurant.de/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 19.00 Uhr. Winter break 22.12.26 to 05.01.27.
+rest_1977,LA VIE by thomas bühner,,,,,https://laviebythomasbuehner.de/faq/,2026-12-04,unclear,No opening days or times found on the site.
+rest_2066,Setzkasten,1,2,17:30,22:00,https://www.setzkasten-duesseldorf.de/kontakt.html,2026-12-04,confirmed,
+rest_2066,Setzkasten,2,2,17:30,22:00,https://www.setzkasten-duesseldorf.de/kontakt.html,2026-12-04,confirmed,
+rest_2066,Setzkasten,3,2,17:30,22:00,https://www.setzkasten-duesseldorf.de/kontakt.html,2026-12-04,confirmed,
+rest_2066,Setzkasten,5,1,11:30,15:00,https://www.setzkasten-duesseldorf.de/kontakt.html,2026-12-04,confirmed,
+rest_2066,Setzkasten,6,1,11:30,15:00,https://www.setzkasten-duesseldorf.de/kontakt.html,2026-12-04,confirmed,
+rest_2066,Setzkasten,5,2,17:30,22:00,https://www.setzkasten-duesseldorf.de/kontakt.html,2026-12-04,confirmed,Thursday and Sunday Ruhetag.
+rest_2066,Setzkasten,6,2,17:30,22:00,https://www.setzkasten-duesseldorf.de/kontakt.html,2026-12-04,confirmed,Thursday and Sunday Ruhetag.
+rest_2121,Zwanzig23 by Lukas Jakobi,3,2,,,https://zwanzig23.com/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 18.30 Uhr; special hours during trade fairs.
+rest_2121,Zwanzig23 by Lukas Jakobi,4,2,,,https://zwanzig23.com/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 18.30 Uhr; special hours during trade fairs.
+rest_2121,Zwanzig23 by Lukas Jakobi,5,2,,,https://zwanzig23.com/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 18.30 Uhr; special hours during trade fairs.
+rest_2121,Zwanzig23 by Lukas Jakobi,6,2,,,https://zwanzig23.com/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 18.30 Uhr; special hours during trade fairs.
+rest_2095,Traube,3,2,,,https://www.traube-blansingen.de/home-new/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Sonntag ab 18 Uhr.
+rest_2095,Traube,4,2,,,https://www.traube-blansingen.de/home-new/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Sonntag ab 18 Uhr.
+rest_2095,Traube,5,2,,,https://www.traube-blansingen.de/home-new/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Sonntag ab 18 Uhr.
+rest_2095,Traube,6,2,,,https://www.traube-blansingen.de/home-new/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Sonntag ab 18 Uhr.
+rest_2095,Traube,7,2,,,https://www.traube-blansingen.de/home-new/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Sonntag ab 18 Uhr.
+rest_1887,Das garbo zum Löwen,4,1,12:00,14:00,https://www.garbo-loewen.de/index.php/restaurant-garbo/speisekarte,2026-12-04,confirmed,Business lunch Donnerstag und Freitag 12:00 bis 14:00. No general opening hours found; online form offers lunch slots 12:00 to 13:00 and dinner slots 18:00 to 20:00 without days.
+rest_1887,Das garbo zum Löwen,5,1,12:00,14:00,https://www.garbo-loewen.de/index.php/restaurant-garbo/speisekarte,2026-12-04,confirmed,Business lunch Donnerstag und Freitag 12:00 bis 14:00. No general opening hours found; online form offers lunch slots 12:00 to 13:00 and dinner slots 18:00 to 20:00 without days.
+rest_1980,Landhaus Feckl,3,1,12:00,15:00,https://www.landhausfeckl.de/de/sternerestaurant-stuttgart/speisekarte-oeffnungszeiten.html,2026-12-04,confirmed,Restaurant times; last menu order 13.30.
+rest_1980,Landhaus Feckl,4,1,12:00,15:00,https://www.landhausfeckl.de/de/sternerestaurant-stuttgart/speisekarte-oeffnungszeiten.html,2026-12-04,confirmed,Restaurant times; last menu order 13.30.
+rest_1980,Landhaus Feckl,5,1,12:00,15:00,https://www.landhausfeckl.de/de/sternerestaurant-stuttgart/speisekarte-oeffnungszeiten.html,2026-12-04,confirmed,Restaurant times; last menu order 13.30.
+rest_1980,Landhaus Feckl,6,1,12:00,15:00,https://www.landhausfeckl.de/de/sternerestaurant-stuttgart/speisekarte-oeffnungszeiten.html,2026-12-04,confirmed,Restaurant times; last menu order 13.30.
+rest_1980,Landhaus Feckl,3,2,18:00,00:00,https://www.landhausfeckl.de/de/sternerestaurant-stuttgart/speisekarte-oeffnungszeiten.html,2026-12-04,confirmed,Site says Abends 18.00 bis 24.00 Uhr; last menu order 21.00. Closed on public holidays.
+rest_1980,Landhaus Feckl,4,2,18:00,00:00,https://www.landhausfeckl.de/de/sternerestaurant-stuttgart/speisekarte-oeffnungszeiten.html,2026-12-04,confirmed,Site says Abends 18.00 bis 24.00 Uhr; last menu order 21.00. Closed on public holidays.
+rest_1980,Landhaus Feckl,5,2,18:00,00:00,https://www.landhausfeckl.de/de/sternerestaurant-stuttgart/speisekarte-oeffnungszeiten.html,2026-12-04,confirmed,Site says Abends 18.00 bis 24.00 Uhr; last menu order 21.00. Closed on public holidays.
+rest_1980,Landhaus Feckl,6,2,18:00,00:00,https://www.landhausfeckl.de/de/sternerestaurant-stuttgart/speisekarte-oeffnungszeiten.html,2026-12-04,confirmed,Site says Abends 18.00 bis 24.00 Uhr; last menu order 21.00. Closed on public holidays.
+rest_2077,Staderer,,,,,https://dasaltmuehltal.de/kulinarik/staderer/,2026-12-04,unclear,No opening days or times found on the restaurant page.
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,3,2,18:00,22:00,https://nassauer-hof-wiesbaden.hommage-hotels.com/kulinarik/restaurant-ente/,2026-12-04,confirmed,New address Webergasse 8 Wiesbaden since 18.11.2026. Kreative Pause 01.01 to 12.01.2027.
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,4,2,18:00,22:00,https://nassauer-hof-wiesbaden.hommage-hotels.com/kulinarik/restaurant-ente/,2026-12-04,confirmed,New address Webergasse 8 Wiesbaden since 18.11.2026. Kreative Pause 01.01 to 12.01.2027.
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,5,2,18:00,22:00,https://nassauer-hof-wiesbaden.hommage-hotels.com/kulinarik/restaurant-ente/,2026-12-04,confirmed,New address Webergasse 8 Wiesbaden since 18.11.2026. Kreative Pause 01.01 to 12.01.2027.
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,6,2,18:00,22:00,https://nassauer-hof-wiesbaden.hommage-hotels.com/kulinarik/restaurant-ente/,2026-12-04,confirmed,New address Webergasse 8 Wiesbaden since 18.11.2026. Kreative Pause 01.01 to 12.01.2027.
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,5,1,12:00,14:00,https://nassauer-hof-wiesbaden.hommage-hotels.com/kulinarik/restaurant-ente/,2026-12-04,confirmed,"ENTE Bistro lunch with its own menu. Advent Sundays 12:00 to 14:00 duck menu (seasonal, not listed)."
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,6,1,12:00,14:00,https://nassauer-hof-wiesbaden.hommage-hotels.com/kulinarik/restaurant-ente/,2026-12-04,confirmed,"ENTE Bistro lunch with its own menu. Advent Sundays 12:00 to 14:00 duck menu (seasonal, not listed)."
+rest_1955,Jean,4,2,,,https://www.hotel-frankenbach.de/de/jean/,2026-12-04,confirmed,"Site prints only a start time: Donnerstag bis Sonntag ab 18 Uhr, last table reservation 19:30."
+rest_1955,Jean,5,2,,,https://www.hotel-frankenbach.de/de/jean/,2026-12-04,confirmed,"Site prints only a start time: Donnerstag bis Sonntag ab 18 Uhr, last table reservation 19:30."
+rest_1955,Jean,6,2,,,https://www.hotel-frankenbach.de/de/jean/,2026-12-04,confirmed,"Site prints only a start time: Donnerstag bis Sonntag ab 18 Uhr, last table reservation 19:30."
+rest_1955,Jean,7,2,,,https://www.hotel-frankenbach.de/de/jean/,2026-12-04,confirmed,"Site prints only a start time: Donnerstag bis Sonntag ab 18 Uhr, last table reservation 19:30."
+rest_1955,Jean,7,1,12:00,14:00,https://www.hotel-frankenbach.de/de/jean/,2026-12-04,confirmed,Last table reservation 13:00.
+rest_2005,Merkles Restaurant,3,2,18:00,23:00,https://www.merkles-restaurant.de/merkles-restaurant/,2026-12-04,confirmed,Closed 08.02.2026 to 03.03.2026 holiday (past).
+rest_2005,Merkles Restaurant,4,2,18:00,23:00,https://www.merkles-restaurant.de/merkles-restaurant/,2026-12-04,confirmed,Closed 08.02.2026 to 03.03.2026 holiday (past).
+rest_2005,Merkles Restaurant,5,2,18:00,23:00,https://www.merkles-restaurant.de/merkles-restaurant/,2026-12-04,confirmed,Closed 08.02.2026 to 03.03.2026 holiday (past).
+rest_2005,Merkles Restaurant,6,2,18:00,23:00,https://www.merkles-restaurant.de/merkles-restaurant/,2026-12-04,confirmed,Closed 08.02.2026 to 03.03.2026 holiday (past).
+rest_1883,Clara - Restaurant im Kaisersaal,3,2,,,https://www.restaurant-clara.de/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 18.00 Uhr sowie nach Vereinbarung.
+rest_1883,Clara - Restaurant im Kaisersaal,4,2,,,https://www.restaurant-clara.de/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 18.00 Uhr sowie nach Vereinbarung.
+rest_1883,Clara - Restaurant im Kaisersaal,5,2,,,https://www.restaurant-clara.de/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 18.00 Uhr sowie nach Vereinbarung.
+rest_1883,Clara - Restaurant im Kaisersaal,6,2,,,https://www.restaurant-clara.de/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 18.00 Uhr sowie nach Vereinbarung.
+rest_2096,Troyka,4,,,,https://www.troyka.de/kontakt,2026-12-04,unclear,"Contact page reads RESTAURANT DO-SO AB 15 UHR and 18.10.2026 geschlossen; only a start time, slot unclear."
+rest_2096,Troyka,5,,,,https://www.troyka.de/kontakt,2026-12-04,unclear,"Contact page reads RESTAURANT DO-SO AB 15 UHR and 18.10.2026 geschlossen; only a start time, slot unclear."
+rest_2096,Troyka,6,,,,https://www.troyka.de/kontakt,2026-12-04,unclear,"Contact page reads RESTAURANT DO-SO AB 15 UHR and 18.10.2026 geschlossen; only a start time, slot unclear."
+rest_2096,Troyka,7,,,,https://www.troyka.de/kontakt,2026-12-04,unclear,"Contact page reads RESTAURANT DO-SO AB 15 UHR and 18.10.2026 geschlossen; only a start time, slot unclear."
+rest_1936,Hannappel,2,2,17:30,23:00,https://restaurant-hannappel.de/,2026-12-04,confirmed,
+rest_1936,Hannappel,3,2,17:30,23:00,https://restaurant-hannappel.de/,2026-12-04,confirmed,
+rest_1936,Hannappel,4,2,17:30,23:00,https://restaurant-hannappel.de/,2026-12-04,confirmed,
+rest_1936,Hannappel,5,2,17:30,23:00,https://restaurant-hannappel.de/,2026-12-04,confirmed,
+rest_1936,Hannappel,6,2,17:30,23:00,https://restaurant-hannappel.de/,2026-12-04,confirmed,
+rest_1966,Kettner's Kamota,2,2,18:00,23:00,https://kettnerskamota.de/,2026-12-04,confirmed,Betriebsferien listed for April and October 2026.
+rest_1966,Kettner's Kamota,3,2,18:00,23:00,https://kettnerskamota.de/,2026-12-04,confirmed,Betriebsferien listed for April and October 2026.
+rest_1966,Kettner's Kamota,4,2,18:00,23:00,https://kettnerskamota.de/,2026-12-04,confirmed,Betriebsferien listed for April and October 2026.
+rest_1966,Kettner's Kamota,5,2,18:00,23:00,https://kettnerskamota.de/,2026-12-04,confirmed,Betriebsferien listed for April and October 2026.
+rest_1966,Kettner's Kamota,6,2,18:00,23:00,https://kettnerskamota.de/,2026-12-04,confirmed,Betriebsferien listed for April and October 2026.
+rest_2087,Teko by Lange Rodriguez,3,2,18:30,22:00,https://www.teko-by-langerodriguez.de/,2026-12-04,confirmed,
+rest_2087,Teko by Lange Rodriguez,4,2,18:30,22:00,https://www.teko-by-langerodriguez.de/,2026-12-04,confirmed,
+rest_2087,Teko by Lange Rodriguez,5,2,18:30,22:00,https://www.teko-by-langerodriguez.de/,2026-12-04,confirmed,
+rest_2087,Teko by Lange Rodriguez,6,2,18:30,22:00,https://www.teko-by-langerodriguez.de/,2026-12-04,confirmed,
+rest_1908,Erbprinz,3,2,18:00,22:00,https://www.erbprinz.de/de/gourmetrestaurant-erbprinz-ettlingen,2026-12-04,confirmed,
+rest_1908,Erbprinz,4,2,18:00,22:00,https://www.erbprinz.de/de/gourmetrestaurant-erbprinz-ettlingen,2026-12-04,confirmed,
+rest_1908,Erbprinz,5,2,18:00,22:00,https://www.erbprinz.de/de/gourmetrestaurant-erbprinz-ettlingen,2026-12-04,confirmed,
+rest_1908,Erbprinz,6,2,18:00,22:00,https://www.erbprinz.de/de/gourmetrestaurant-erbprinz-ettlingen,2026-12-04,confirmed,
+rest_2052,Sawito,3,2,17:00,23:00,https://restaurant-sawito.com/contact/,2026-12-04,confirmed,Kitchen until 20:30.
+rest_2052,Sawito,4,2,17:00,23:00,https://restaurant-sawito.com/contact/,2026-12-04,confirmed,Kitchen until 20:30.
+rest_2052,Sawito,5,2,17:00,23:00,https://restaurant-sawito.com/contact/,2026-12-04,confirmed,Kitchen until 20:30.
+rest_2052,Sawito,6,2,17:00,23:00,https://restaurant-sawito.com/contact/,2026-12-04,confirmed,Kitchen until 20:30.
+rest_1854,Alte Schule - Klassenzimmer,5,2,,,https://www.hotelalteschule.de/,2026-12-04,confirmed,November to March: Freitag und Samstag ab 18:30 Uhr (start time only). Other seasons: April to June and September to October Wednesday to Saturday from 18:30 and Sunday from 12:00; July to August Wednesday to Sunday from 18:30. Closed 13 to 25 December.
+rest_1854,Alte Schule - Klassenzimmer,6,2,,,https://www.hotelalteschule.de/,2026-12-04,confirmed,November to March: Freitag und Samstag ab 18:30 Uhr (start time only). Other seasons: April to June and September to October Wednesday to Saturday from 18:30 and Sunday from 12:00; July to August Wednesday to Sunday from 18:30. Closed 13 to 25 December.
+rest_2019,Oettinger's Restaurant,,,,,https://www.hirsch-fellbach.de/oettingers-restaurant/?setlang=de,2026-12-04,unclear,"No opening days or times found. December menu PDF lists set dates for the anniversary menu (reception 18:00, menu from 18:30)."

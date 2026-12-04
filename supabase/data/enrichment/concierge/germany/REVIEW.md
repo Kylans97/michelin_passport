@@ -1,0 +1,779 @@
+# German imports: held back and for review (2026-12-04)
+
+Written by build_imports_germany_20261204.py. Nothing listed here is in the
+prepared SQL files; each item waits for a decision or a second read.
+
+## Not researched or no confirmed row
+
+bianc (rest_0199), Courtier (rest_0230), Anthony's Kitchen (rest_1857), Ente Wiesbaden - Pfortenhaus Kloster Eberbach (rest_1905), Gabelspiel (rest_1917), HAEBEL (rest_1931), halbedel's Gasthaus (rest_1932), Heiderand (rest_1941), Merkles Restaurant (rest_2005), Mod by Sven Nöthel (rest_2011), Restaurant auf Schloss Filseck (rest_2039), Schwarz Gourmet (rest_2058)
+
+## Features (87)
+
+- **SoulFood**: held, the note says some facts come from a quoted guide or review: Two 4-course menus (DasEine, DasAndere); groups up to 10 may order a la carte from both menus, larger groups a preset menu. Vegetarian alternatives kept ready; 
+- **Joseph's Fine Dining**: held, the note says some facts come from a quoted guide or review: Fine dining in the RoLigio & Wellness Resort Romantischer Winkel. Cooking on a front-cooking station in front of guests; site: Bei uns ist jeder Tisch ein Chefs
+- **Gabelspiel**: held, the note says some facts come from a quoted guide or review: 20 seats for regular service, up to 25 for events, as many outside on the Sonnenterrasse. Menu of 6 or 7 courses, vegetarian on advance notice. November anniver
+- **rest_2012**: code not in the German input list; dropped
+- **BOK Restaurant Brust oder Keule**: held, the note says some facts come from a quoted guide or review: 32 seats plus terrace. Menus of 3 to 6 courses, every course also à la carte. Vegetarian_menu yes from the Flora column, a parallel meat- and fish-free line bes
+- **Alte Baiz**: held, the note says some facts come from a quoted guide or review: Restaurant inside the Grüner Wald inn in Hamberg (also Braustüble, beer garden and a hotel since end 2024). Private and business rooms for 8 and 15. Bar & Loung
+- **Obendorfers Eisvogel**: held, the note says some facts come from a quoted guide or review: Sommelière Miriam Mette named. Only the Impression menu in 6 or 7 courses. Vegetarian variant on prior notice. Restaurant sits in the Der Birkenhof resort.
+- **Kaisersaal**: held, the note says some facts come from a quoted guide or review: A la carte plus 4, 5, 6 course menu; vegetarian menu up to 6 courses. Groups 5+ by contact, uniform 5 course menu. The Saal hosts weddings, banquets up to 80. H
+- **ammolite - The Lighthouse Restaurant**: held, the note says some facts come from a quoted guide or review: RENAME: site now calls it "Ammolite – House of Light" (Michelin link slug still ammolite-the-lighthouse-restaurant). Two 8 course menus (Around the World; Green
+- **DiVa**: held, the note says some facts come from a quoted guide or review: DiVa is the gourmet restaurant of Hotel Gran BelVeder. 'Im DiVa genießen maximal 20 Feinschmecker'. Menu of 3 to 6 courses; PDF also prints per-dish prices but 
+- **Winzerhof Stahl**: held, the note says some facts come from a quoted guide or review: Fine dining is one 9-course menu with wines. 4-course vegetarian or vegan menu and the 4-course Casual menu come from the casual (wedding) kitchen, not the star
+- **Laesâ**: held, the note says some facts come from a quoted guide or review: Menu of 4, 5 or 6 courses. Wine list "über 800 Positionen". "Vegetarische Alternativen bereiten wir gerne nach Absprache zu." Seating at a large shared table ("
+- **Restaurant auf Schloss Filseck**: held, the note says some facts come from a quoted guide or review: Italian-rooted menu "Via Francigena" with a full vegetarian version. "keine Rücksicht auf vegane Ernährung". Rooms bookable for closed parties: restaurant up to
+- **Courtier**: unclear in de_15: No website in the input row; nothing researched (search by name not allowed).
+- **Maerz - Das Restaurant**: held, the note says some facts come from a quoted guide or review: Terrace: 'ein entspanntes Dinner auf unserer Sonnenterrasse'. Restaurant belongs to Hotel Rose (Maerz & Maerz). The separate Maerz Burger moved to Hotel Eberhar
+- **Schockes Küche**: held, the note says some facts come from a quoted guide or review: Fish and seafood focused menu of 5 to 7 courses; Landhausküche menu of 3 or 4 courses since 29 October 2026; Saturday lunch on selected Saturdays. Vegetarian al
+- **Masters**: held, the note says some facts come from a quoted guide or review: Menu PDF names 'Sommelier Roman Drobeck'. 4, 5 or 6 course menus. Some dishes marked vegetarian but no complete vegetarian menu. In Spa & GolfResort Weimarer La
+- **The First**: held, the note says some facts come from a quoted guide or review: Italian, five course menus only. Show kitchen in a conservatory; vegetables from own garden. In Spa & GolfResort Weimarer Land. Opening hours give only a start 
+- **Hämmerle's Restaurant**: held, the note says some facts come from a quoted guide or review: The starred restaurant is Hämmerle's Restaurant Chef's Table; the site also runs Restaurant Landgenuss (Bib Gourmand), which was not recorded. Seat count (up to
+- **halbedel's Gasthaus**: unclear in de_3: Site text is rendered entirely as images (GIF/PNG); no readable text for hours, menu, prices or booking. Nothing filled.
+- **Yunico**: held, the note says some facts come from a quoted guide or review: Terrace stated in a Guide Michelin quote on the venue page. Chef's Table offered as a separate highlight. 'Yu Private' is exclusive hire of the 5th floor of Kam
+- **Sterneck**: held, the note says some facts come from a quoted guide or review: Panorama gourmet restaurant in Badhotel Sternhagen with North Sea view. Menus of 3 to 7 courses plus vegetarian menu Neuwerk; vegan adapted on request. Hotel FA
+- **rest_2023**: code not in the German input list; dropped
+- **rest_1869**: code not in the German input list; dropped
+- **Ösch Noir**: held, the note says some facts come from a quoted guide or review: Gourmet restaurant in Severin*s Resort & Spa Öschberghof. Menu NOIR in 5 to 7 courses, Petit Noir 4 courses with drinks Wed and Thu by phone only. Vegetarian me
+- **SchwarzGold**: held, the note says some facts come from a quoted guide or review: Set menu only restaurant (reines Menü-Restaurant) at Kokerei Hansa, chef Pierre Beckerling; one menu with fish and meat or vegetarian, same price. SchwarzGold b
+- **Heiderand**: held, the note says some facts come from a quoted guide or review: Martin Walther, fourth generation, took over in 2020 (takeover of the former Café Heiderand, not an opening). Two 4 or 5 course menus, wasser & weide and acker 
+- **Mod by Sven Nöthel**: held, the note says some facts come from a quoted guide or review: À la carte Wed and Thu; Fri and Sat menus only (4, 6 or 8 courses, courses swappable). Menus Beete & Bauer and Acker & Saat (meat-free by listed dishes but not 
+- **Landhaus Feckl**: held, the note says some facts come from a quoted guide or review: private_room from the hotel's Veranstaltungsraeume for celebrations and meetings. Menu card has classics a la carte, 4 course menu and 3 course option, full veg
+- **Ente Wiesbaden - Pfortenhaus Kloster Eberbach**: held, the note says some facts come from a quoted guide or review: MOVE: the site says ENTE has returned from Kloster Eberbach to Wiesbaden, address since 18 November 2026 Webergasse 8, 65183 Wiesbaden. Our row still names Pfor
+- **Jean**: held, the note says some facts come from a quoted guide or review: Summer service in the Platanenhof courtyard. private_room from the hotel's Festsaal. Hotel homepage invites guests to celebrate their besonderen Anlass. From si
+- **Merkles Restaurant**: held, the note says some facts come from a quoted guide or review: Chefs Table on Wednesdays in the sister Pfarrwirtschaft with a view of the gourmet kitchen, 4 course surprise menu. Einfach Merkle 7 or 8 courses, 4 course surp
+- **Oettinger's Restaurant**: held, the note says some facts come from a quoted guide or review: Current menu PDF only shows the December 2026 anniversary tasting menu on set dates. French inspired cuisine with regional focus in Hotel Hirsch, Fellbach-Schmi
+- **Colombi Restaurant Zirbelstube**: held, the note says some facts come from a quoted guide or review: Zirbelstube in Colombi Hotel. Separate vegetarian and vegan menu PDFs. From six persons one menu for all. bar_after_dinner refers to the hotel Piano Bar (Di-Sa 
+- **Jacobi**: held, the note says some facts come from a quoted guide or review: Tasting menu 7 to 9 courses; Wed-Fri Marktmenue and single dishes a la carte; Saturday lunch 3 or 4 courses or Schnitzel. Vegetarian on request at booking; vega
+- **Werners Restaurant**: held, the note says some facts come from a quoted guide or review: 40 seats inside plus 40 on the summer Gourmet-Terrasse. Menus 5/6 courses plus a la carte; Vegetarisches Schloss Menue. Celebrations: Geburtstagsfeier, Hochzeit
+- **ES:SENZ**: held, the note says some facts come from a quoted guide or review: Menu PDF shows only a 6-course and an 8-course menu. Restaurant of the Das Achental resort (Dine & Sleep packages). Closing periods (Betriebsurlaub) listed for 
+- **bianc**: unclear in de_7: No website in the batch input; nothing researched (no name search allowed). Needs a verified website first.
+- **HAEBEL**: unclear in de_7: CLOSURE: owner Fabio Haebel's Substack, linked from the restaurant site, has a post "Nach 16 Jahren ist Schluss" (27 Sept) saying Restaurant Haebel closes on 31
+- **Tipken's by Nils Henkel**: held, the note says some facts come from a quoted guide or review: Evening restaurant in Severin*s Resort & Spa, Keitum. Patron Nils Henkel, chef René Verse, sommelier Bernd Ahlert. Flora (vegetarian) and Fauna 6 course menus, 
+- **Schwarz Gourmet**: held, the note says some facts come from a quoted guide or review: CONCEPT CHANGE: Manfred Schwarz writes that after 43 years of star cuisine a new chapter begins; from 9 Jan 2027 only themed menus on Saturday evenings (from 18
+- **Schiller's Manufaktur**: held, the note says some facts come from a quoted guide or review: Now presented as Schiller's Manufaktur & Brasserie at Hotel Stein, Koblenz; chef Mike Schiller, host Melanie Stein-Schiller. French inspired cuisine, a la carte
+- **Anthony's Kitchen**: held, the note says some facts come from a quoted guide or review: Address on site Moerser Strasse 81, Meerbusch (site markets it as Duesseldorf; no move). Menus GREEN JOURNEY and THE EXPEDITION in 4 to 6 courses, or a la carte
+- **Leos by Stephan Brandl**: dress_code = casual doubted in the note: No formal dress code, smart clothing usual; reviewer may prefer smart
+- **Storchen**: wheelchair_access = yes doubted in the note: Stated for the garden only
+- **Joseph's Fine Dining**: has_rooms = yes doubted in the note: Hotel guests on full board get a credit
+- **Tantris**: dress_code = smart doubted in the note: Also asks guests to avoid sportswear, shorts and open shoes.
+- **Cœur D'Artichaut**: wine_by_glass = yes doubted in the note: Cœur de Bollinger served by 0.1 l, also at the bar.
+- **Alte Baiz**: dogs_welcome = no doubted in the note: Dogs welcome in the Braustüble and beer garden only.
+- **Le temple**: has_rooms = yes doubted in the note: Homepage also invites guests to erholsame Nächte in unserem Haus.
+- **freustil**: has_rooms = yes doubted in the note: freustil Hotel, opened March 2026, separate site freustil-hotel.de.
+- **Eatrenalin**: wheelchair_access = yes doubted in the note: Guest must be able to transfer to the Floating Chair; limited capacity, book via reservations agents.
+- **Eatrenalin**: dinner_minutes = 120 doubted in the note: Site suggests planning about three hours including lounge and bar.
+- **Dopamin**: children_welcome = yes doubted in the note: Only from age 12; younger children pointed to Kellers Wirtshaus.
+- **DiVa**: live_music = yes doubted in the note: In the hotel's CaVa's Bar, not in DiVa itself.
+- **ZUR WEINSTEIGE**: dinner_minutes = 240 doubted in the note: Range 3.5 to 4 hours; upper bound used.
+- **Söl'ring Hof**: open_kitchen = yes doubted in the note: Also: guests watch the team at the pass.
+- **ANIMA**: open_kitchen = yes doubted in the note: Wording describes a kitchen open to the room; reviewer may confirm.
+- **Seestern**: dress_code = smart doubted in the note: No fixed code but long trousers and closed shoes asked of men; reviewer may prefer casual.
+- **Intense**: dogs_welcome = no doubted in the note: A dog is allowed in one of the guest rooms on request.
+- **Intense**: dinner_minutes = 240 doubted in the note: Upper bound used.
+- **Schwitzer's Gourmet-Restaurant**: open_kitchen = yes doubted in the note: Chefs Table lets guests watch the team over the shoulder.
+- **Pietsch**: dinner_minutes = 240 doubted in the note: Stated as up to 4 hours.
+- **Zeitwerk**: dinner_minutes = 240 doubted in the note: Stated as up to 4 hours.
+- **PUR**: children_welcome = no doubted in the note: Children only from age 12
+- **Schwingshackl ESSKULTUR**: has_rooms = yes doubted in the note: Restaurant is part of Naturhotel Rebling; rooms in the site navigation.
+- **Hämmerle's Restaurant**: open_kitchen = yes doubted in the note: From a Guide Michelin quote reproduced on the venue's page.
+- **Theodor's**: wheelchair_access = yes doubted in the note: Toilets are downstairs and reachable only by stairs.
+- **Yunico**: view = water doubted in the note: Rhine view also in a Michelin quote on the page.
+- **taku**: children_welcome = yes doubted in the note: Separate dish for younger children.
+- **L.A. Jordan**: has_rooms = yes doubted in the note: Restaurant is part of the Ketschauer Hof hotel; site navigation links its hotel page
+- **Ostseelounge**: own_produce = yes doubted in the note: Herb bed only
+- **LA VIE by thomas bühner**: children_welcome = yes doubted in the note: No separate kids menu.
+- **RAUSCH**: dinner_minutes = 240 doubted in the note: Up to four hours. Friday lunch menu up to two hours.
+- **Sommerfeld**: dress_code = casual doubted in the note: Site adds most guests dress smart casual.
+- **Restaurant Karner**: garden = yes doubted in the note: Summer only.
+- **Restaurant Karner**: has_rooms = yes doubted in the note: Landgasthof Karner.
+- **Speiseberg**: dinner_minutes = 240 doubted in the note: Stated as up to 4 hours.
+- **Jellyfish**: wheelchair_access = yes doubted in the note: Small step at the entrance; larger wheelchairs may have limits.
+- **Jellyfish**: dinner_minutes = 210 doubted in the note: Stated as three to four hours; midpoint used, review.
+- **The Table Kevin Fehling**: dress_code = casual doubted in the note: No fixed dress code stated; casual is our reading, review.
+- **Zeik**: dinner_minutes = 225 doubted in the note: Stated as 3.5 to 4 hours; midpoint used, review.
+- **Marie**: open_kitchen = yes doubted in the note: Chef Table at the bar facing the kitchen
+- **Ahlmanns**: has_rooms = yes doubted in the note: quoted from the page description; restaurant is part of the hotel
+- **Ich weiß ein Haus am See**: dogs_welcome = no doubted in the note: Dogs allowed in hotel and garden only
+- **LECH-LINE**: dinner_minutes = 270 doubted in the note: Up to about 4.5 hours for the 7-course menu
+- **LECH-LINE**: dogs_welcome = no doubted in the note: Exception: separate wine table (up to 10 persons) where calm dogs are allowed
+
+## Hours (157)
+
+- **rest_2023**: code not in the German input list; dropped
+- **rest_1869**: code not in the German input list; dropped
+- **Restaurant Bareiss**: some slots have no clock times on the site. Site: Start time only: "Currently Thursday to Sunday, lunch from 12.00 a.m." (sic); no closing time given
+- **Waldhotel Sonnora**: some slots have no clock times on the site. Site: Site gives days and order times only: Donnerstag abends, Freitag bis Sonntag mittags und abends; see arrivals
+- **Restaurant Haerlin**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Last orders 7:30 p.m.
+- **The Table Kevin Fehling**: some slots have no clock times on the site. Site: Only reservation times 19:00 and 20:00 Tuesday to Saturday; no opening or closing time.
+- **JAN**: some slots have no clock times on the site. Site: Site gives reservation times only (18.30 to 19.00); see arrivals.
+- **Tohru in der Schreiberei**: some slots have no clock times on the site. Site: Site gives from 7 pm with last arrival 8 pm, no closing time; see arrivals.
+- **schanz. restaurant.**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Site: orders are accepted until the specified time, so the closing time is last order.
+- **AUGUST**: some slots have no clock times on the site. Site: Jeden Sonntagmittag shortened menu, no clock time given
+- **FACIL**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Kitchen hours: "Küche geöffnet von 12:00 bis 14:00 Uhr"; homepage says "Mittags: Montag bis Freitag ab 12 Uhr"
+- **Horváth**: some slots have no clock times on the site. Site: Start time only: "Opening hours: Wednesday to Saturday from 18:30"
+- **L.A. Jordan**: some slots have no clock times on the site. Site: Conflicting times on one page: Mi bis Sa 18.30 bis 22 Uhr, yet Restaurant schließt um 24 Uhr; last seating 19.30 (lounge 21.00). Closing time left empty; see ar
+- **Ösch Noir**: some slots have no clock times on the site. Site: Site prints only a start time: Mittwoch bis Samstag ab 19.00 Uhr, letzte Bestellannahme 20.00 Uhr; see arrivals
+- **100/200 Kitchen**: some slots have no clock times on the site. Site: Donnerstag bis Montag ab 18:30 Uhr, no closing time. A Kleiner Lunch exists but no lunch days or times are given.
+- **Jante**: some slots have no clock times on the site. Site: Site gives online reservation times Wed to Sat 18:00 to 19:30 and says the restaurant closes at 24:00 for dinner; no opening time printed. See arrivals.
+- **VOTUM**: some slots have no clock times on the site. Site: Site prints MI – SA AB 17:45 UHR, start time only for Wed to Sat; no closing time
+- **sein**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: donnerstag - freitag 12:00 – 15:00 uhr
+- **Ophelia**: some slots have no clock times on the site. Site: Site says Donnerstag bis Montag ab 19.00 Uhr, orders until 20.00; Tue and Wed Ruhetag. Start only, see arrivals.
+- **Alois - Dallmayr Fine Dining**: some slots have no clock times on the site. Site: Site prints only a start time: Freitag, Samstag ab 12:30 Uhr. Closed 24 Dec 2026 to 13 Jan 2027.
+- **Atelier**: the hours change with the season; only one season was given: Menu orders taken until 20:15. Winter break 24 Dec 2026 to 12 Jan 2027.
+- **Cœur D'Artichaut**: some slots have no clock times on the site. Site: Site gives kitchen times 18:00 to 20:15 but also says open from 18:30; no closing time. Conflicting, see arrivals.
+- **Steinheuers Restaurant**: some slots have no clock times on the site. Site: Abends 18.30 bis 21.00 Uhr letzte Menüannahme, Schließzeit 00.00 h
+- **Obendorfers Eisvogel**: some slots have no clock times on the site. Site: Site prints only a start time: 'Mittwoch bis Samstag ab 18:00 Uhr'. See arrivals.
+- **etz**: some slots have no clock times on the site. Site: Site prints only 'Thursday – Saturday · from 6:30 PM'. See arrivals.
+- **Le Pavillon**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Do-Mo 18.30 Uhr - 21.00 Uhr as printed; may be kitchen hours
+- **Hirschen**: some slots have no clock times on the site. Site: Site prints only a start time: "Mittwoch bis Samstag ab 18:00 Uhr" (from 17:00 by arrangement). Booking form offers table times 18:00 to 20:00. Closed 21 to 29 
+- **Söl'ring Hof**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Dienstag bis Samstag ab 18:30 Uhr ... die Küche schließt um 22:00 Uhr, das Restaurant schließt um 23:00 Uhr". November 2026 open only on listed dates.
+- **Agata's**: some slots have no clock times on the site. Site: Site prints only a start time: Mittwoch bis Samstag: ab 18 Uhr
+- **Ahlmanns**: some slots have no clock times on the site. Site: Site says Mittwoch bis Samstag ab 18.30 Uhr, start only; last reservation 20.30. See arrivals.
+- **Alte Schule - Klassenzimmer**: the hours change with the season; only one season was given: November to March: Freitag und Samstag ab 18:30 Uhr (start time only). Other seasons: April to June and September to October Wednesday to Saturday from 18:30 an
+- **Alte Überfahrt**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Kitchen acceptance until 20:30.
+- **Arc Restaurant**: some slots have no clock times on the site. Site: Tuesday to Friday 7:15 pm to late; no closing time.
+- **Atlantic Restaurant**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Letzte Küchenorder 21.30 Uhr.
+- **Bagatelle**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Kitchen times 18:30 to 20:30; "18:30 – Menüstart 19:00".
+- **Balthasar**: some slots have no clock times on the site. Site: Site prints only 'Di – Sa ab 19 Uhr', Sunday and Monday closed. See arrivals.
+- **Bandol sur mer**: some slots have no clock times on the site. Site: Start time only: "Mo - Fr ab 18.30 Uhr"; Sa & So geschlossen
+- **bidlabu**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Dinner is served in seatings, see arrivals file.
+- **BODENDORF'S**: some slots have no clock times on the site. Site: Site prints only a start time: "Dienstag bis Freitag ab 18:45 Uhr geöffnet." Closed 6 Oct to 26 Dec 2026.
+- **BOK Restaurant Brust oder Keule**: some slots have no clock times on the site. Site: Site gives reservation times 18:00 to 19:30 and says the restaurant is open until 23:30; no opening time stated. See arrivals.
+- **Bonvivant**: some slots have no clock times on the site. Site: Brunch "Fri. - Sun. 9 am - 3 pm"
+- **Bricole**: some slots have no clock times on the site. Site: Start time only: "Montag bis Samstag ab 19:00 Uhr"
+- **Brothers**: some slots have no clock times on the site. Site: Site prints only a start time: Di bis Do ab 18:30 Uhr.
+- **Café GUPI**: the hours change with the season; only one season was given: Hours printed on the linked menu PDF (Café Gupi-Weinbar Mi-Sa 17:00-22:00); PDF dated April 2026. Winter break 25.12.2026 to 12.01.2027.
+- **Cédric**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Kitchen acceptance until 19:30 (Küchenannahme bis 19:30 Uhr). Sat and Sun closed.
+- **Cheval Blanc**: some slots have no clock times on the site. Site: Site says Mittwoch bis Samstag ab 18:00 Uhr, start only, joint menu start 18:30. See arrivals.
+- **Christian & Friends, Tastekitchen**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Reservation required. December differs: Tuesday to Saturday dinner 19 Uhr, Advent Sundays lunch 12 Uhr.
+- **Christian's Restaurant - Gasthof Grainer**: some slots have no clock times on the site. Site: Site gives start times only: Donnerstag und Freitag ab 18.00 Uhr; Samstag und Sonntag ab 12.00 Uhr durchgehend; Mon to Wed Ruhetag. No closing times.
+- **Clara - Restaurant im Kaisersaal**: some slots have no clock times on the site. Site: Site prints only a start time: Mittwoch bis Samstag ab 18.00 Uhr sowie nach Vereinbarung.
+- **Colombi Restaurant Zirbelstube**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Kitchen 19:00 to 20:45. Closed 10 to 25 January 2027.
+- **Das Marktrestaurant**: some slots have no clock times on the site. Site: Site prints only a start time: Di bis Sa ab 18:30 Uhr; So and Mo closed.
+- **Délice**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: 'Dienstag - Freitag 19:00 - 24:00 Uhr'; last kitchen order 20:00. Monday 21.12.2026 open; closed 23 December 2026 to 11 January 2027.
+- **Der Zauberlehrling**: some slots have no clock times on the site. Site: Only a start time: 'Montag bis Freitag ab 18.30 Uhr'. Saturday theme evening is in arrivals. Sunday and holidays closed.
+- **die burg - fine dining**: some slots have no clock times on the site. Site: Site gives only kitchen order times: Fine Dining Mittwoch bis Samstag 18 bis 20 Uhr (Küchenannahme); see arrivals. Mondays closed.
+- **Dopamin**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Samstags 12.00 - 15.00". Dinner has only a start time, see arrivals.
+- **edl.eins**: some slots have no clock times on the site. Site: Site prints only a start time: Mi. bis Sa. ab 18:30 Uhr; no closing time
+- **Eichhalde**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Last admission 19:30. Days from homepage (Ruhezeiten Mittwoch und Donnerstag, lunch only Saturday) plus five dinner entries in the hours PDF, whose text layout 
+- **Ente Wiesbaden - Pfortenhaus Kloster Eberbach**: the hours change with the season; only one season was given: ENTE Bistro lunch with its own menu. Advent Sundays 12:00 to 14:00 duck menu (seasonal, not listed).
+- **Entenstuben**: some slots have no clock times on the site. Site: Site prints only a start time: 'Dienstag - Samstag ab 18:00 Uhr'. See arrivals.
+- **Erno's Bistro**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Printed as Öffnungszeiten 12:00 - 13:30 Uhr; closed Saturdays, Sundays and holidays. Window looks like service times.
+- **Esszimmer im Oberschwäbischen Hof**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Last kitchen order 20:30. Hours of the merged restaurant (Esszimmer and Lazarus Stube).
+- **Falconera**: some slots have no clock times on the site; the note says these times may be an arrival window, kitchen hours or in conflict. Site: Latest arrival 19:00.
+- **Friedrich Franz**: some slots have no clock times on the site. Site: Site prints only Mi-Sa ab 18.00 Uhr, no closing time; Ruhetage 22.11.2026 bis 9.12.2026
+- **Gasthof Alex**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Sunday Landhausküche (traditional cooking), not the star menu. Wed to Sat star menu has a fixed start; see arrivals.
+- **Genuss-Atelier**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Kitchen closes 21:00
+- **GLORIE**: some slots have no clock times on the site. Site: Öffnungszeiten Donnerstag bis Montag ab 18:30 Uhr, no closing time (footer).
+- **GOLVET**: some slots have no clock times on the site. Site: Start time only: "Mittwoch bis Samstag ab 18 Uhr"
+- **Gourmetrestaurant "1751"**: some slots have no clock times on the site. Site: Conflicting start times on the same page: 'Mittwoch - Samstag ab 17.30 oder auf Anfrage' and footer 'Restaurant Mi - Sa ab 18:00 Uhr'; no closing time.
+- **Gourmetrestaurant Nico Burkhardt**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Kitchen orders until 19:30. Closed 24 December 2026.
+- **Gut Lärchenhof**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Times given as kitchen times of the gourmet restaurant ("Küche Gourmet-Restaurant"); bistro has separate daily hours.
+- **Hämmerle's Restaurant**: some slots have no clock times on the site. Site: Chef's Table lunch, 'mittags von 12-16 Uhr'.
+- **Handwerk**: some slots have no clock times on the site. Site: Mittwoch bis Sonntag ab 18 Uhr, no closing time.
+- **Harzfenster by Johannes Steingrüber**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Kitchen 18:00 to 20:00; seatings 18:00 and 19:00. Also open 21 to 23 and 28 to 30 December incl. Mon and Tue; closed 24 to 26 December.
+- **Haus Stemberg ANNO 1864**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Kitchen 18:00 to 21:30.
+- **Hawara**: some slots have no clock times on the site. Site: Site prints only a start: Mi ab 18:00. Wednesday bistro bookings 18:00-20:00 or 20:30 bis Ende.
+- **Heimatjuwel**: some slots have no clock times on the site. Site: Conflicting closing times on the same page: menu section says Dienstag – Samstag 18 Uhr - 23 Uhr; footer says 18:00 Uhr - 23:30 Uhr and menu note says restauran
+- **Hirsch**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Kitchen opening hours ('Küchen-Öffnungszeiten'). Mon to Wed closed.
+- **HOCHZWEI**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Last order 20:45
+- **Hupperts**: some slots have no clock times on the site. Site: Site prints only a start time: "Dienstag-Samstag: ab 18.30 Uhr". Closed 24 and 25 Dec and 1 to 13 Jan.
+- **Ich weiß ein Haus am See**: the hours change with the season; only one season was given: Winter schedule (27 Nov to March): Fri and Sat evenings; April to October Wed to Sat with the same times. Menu starts 19:15. Closed 21 to 27 Dec 2026 and 1 to 1
+- **IKO**: some slots have no clock times on the site. Site: Site prints only 'Von Mittwoch bis Samstag ab 18:00 Uhr'. See arrivals.
+- **irori**: some slots have no clock times on the site. Site: Site gives start times only: Dinner Freitag und Samstag ab 18:30 Uhr, Donnerstag und Montag (im Wechsel) ab 18:30 Uhr; Late Lunch sonntags (oder wenn Montag ein
+- **Jae**: the hours change with the season; only one season was given: Site prints only a start time: Mittwoch bis Samstag ab 19.00 Uhr. Winter break 22.12.26 to 05.01.27.
+- **Jean**: some slots have no clock times on the site. Site: Site prints only a start time: Donnerstag bis Sonntag ab 18 Uhr, last table reservation 19:30.
+- **June**: some slots have no clock times on the site. Site: Site prints only a start time: "Mittwoch – Samstag ab 18 Uhr".
+- **Kaupers Restaurant im Kapellenhof**: the hours change with the season; only one season was given: 'Late Lunch' every Sunday in autumn, winter and spring: 'beginnt ... erst um 14 Uhr und endet um 19 Uhr'. No other opening hours found on the site; the 5-course
+- **Kesselhaus**: some slots have no clock times on the site. Site: Site prints only 'Mittwoch bis Samstag ab 18:30 Uhr, samstags zusätzlich auch Lunch ab 12:00 Uhr'. See arrivals.
+- **Koer**: some slots have no clock times on the site. Site: Montag, Donnerstag, Freitag, Samstag ab 18:00 Uhr, no closing time.
+- **Kucher's Gourmet**: some slots have no clock times on the site. Site: Site gives only reservation times: Mittwoch bis Samstag 17:30 Uhr bis 19:00 Uhr; see arrivals
+- **Kulmeck by Tom Wickboldt**: some slots have no clock times on the site. Site: Site says Mittwoch bis Samstag, ab 18 Uhr; start time only, no closing time. Sunday roast lunches 12 to 15 only on dated Sundays.
+- **La Bécasse**: some slots have no clock times on the site. Site: Lunch menu PDF: served Tuesday to Saturday from 12:00 to 14:00 (service times of the lunch menu)
+- **La Boucherie**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Last orders (Annahmeschluss) 20:00
+- **La Société**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Site prints 24.00 Uhr; letzte Bestellannahme um 20 Uhr.
+- **La Vallée Verte**: the hours change with the season; only one season was given: Sun to Tue Ruhetage; seasonal closures in January, July and August
+- **Laesâ**: some slots have no clock times on the site. Site: Site prints only a start time: "Dienstag - Samstag ab 18:30 Uhr". Bistro Fri and Sat temporarily closed.
+- **Lamm Rosswag**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Mittwoch bis Samstag: 18.30H - 23H", Küchenannahmeschluss 19H.
+- **Landhaus Scherrer**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Küchenzeiten (kitchen times).
+- **Laudensacks Gourmet Restaurant**: some slots have no clock times on the site. Site: Mittwoch bis Samstag ab 18:30 Uhr, no closing time; open only until 31.12.2026, then moving
+- **Le Jardin de France im Stahlbad**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Restaurantzeit 12 bis 15 Uhr, Küchenzeit bis 13.45 Uhr
+- **LECH-LINE**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Kitchen 18:00 to 21:00; bar until 24:00. One Sunday lunch per month (not weekly) not included.
+- **Leos by Stephan Brandl**: some slots have no clock times on the site. Site: Mittwoch bis Samstag ab 18:30 Uhr, no closing time
+- **Les Deux**: the hours change with the season; only one season was given: Gourmet restaurant. Also open Wednesdays from 11 Nov to 23 Dec; winter break 24 Dec 2026 to 6 Jan 2027.
+- **L'étable**: some slots have no clock times on the site. Site: mittwochs bis samstags abends ab 18.00 Uhr; Bestellung bis 20.00 Uhr (5 Gänge) bzw. 20.30 Uhr (3 Gänge); no closing time
+- **Malathounis**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Mittwoch bis Samstag: 18 - 23 Uhr; Küchenannahmezeiten 18 - 19.30 Uhr; closed Sun to Tue and public holidays
+- **Marcel von Winckelmann**: some slots have no clock times on the site. Site: Site prints only 'Dienstag bis Samstag ab 18.15 Uhr' with fixed start times. See arrivals.
+- **Masa Japanese Cuisine**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Last order 20:30.
+- **Matthias**: some slots have no clock times on the site; the note says these times may be an arrival window, kitchen hours or in conflict. Site: Saturday lunch "Öffnungszeiten 12:30 - 16:00 Uhr", kitchen 12:30 - 14:30
+- **maximilian lorenz**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Last order for the 6 course menu at 20:00. Closed on public holidays and during Karneval.
+- **Mod by Sven Nöthel**: some slots have no clock times on the site. Site: Site prints only a start time: Mittwoch bis Samstag ab 18:00 Uhr; Sun to Tue Kreativpause
+- **Mühlenhelle**: some slots have no clock times on the site. Site: Sonn- und feiertags zusätzlich von 12.00 bis 14.00 Uhr.
+- **NeoBiota**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Breakfast service; kitchen closes 14:00.
+- **Oben**: some slots have no clock times on the site. Site: Site says Mittwoch bis Samstag ab 18:30, start time only; joint start 18:30. See arrivals.
+- **Orangerie**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Mittwoch bis Samstag 18.30 Uhr bis 22 Uhr (Küche geöffnet bis 21.30 Uhr)".
+- **Ostseelounge**: some slots have no clock times on the site. Site: Site prints only a start time: immer Mittwoch bis Samstag ab 18.00 Uhr; see arrivals
+- **PAVO**: some slots have no clock times on the site. Site: Site gives a fixed start time only, 'Donnerstag-Sonntag 18.00 Uhr'. See arrivals.
+- **Philipp**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Reservation time 18:30 to 19:30. Saturday and Sunday lunch is in arrivals.
+- **Philipp Soldan**: some slots have no clock times on the site. Site: Site prints only a time: Donnerstag 18.30 Uhr. Text elsewhere says 5-course menu Mittwoch bis Samstag, conflicting with the hours block (no Wednesday).
+- **PURS Nordic Japanese**: some slots have no clock times on the site. Site: Site prints only Mittwoch bis Samstag ab 18:30 Uhr, no closing time
+- **RAUSCH**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Hours block lists DI MI DO / FR / SA SO MO against 18.30-23.00 / 12.00-14.00 / 19.00-23.00 / Ruhetage; Friday lunch confirmed by the menu PDF.
+- **Rebers Pflug**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Monday with the Montagskarte. Warm kitchen until 20:30.
+- **Restaurant Brogsitter - Historisches Gasthaus Sanct Peter**: some slots have no clock times on the site. Site: ab 18.00 Uhr, no closing time
+- **Rosin**: some slots have no clock times on the site. Site: Site prints only a start time: Dienstags bis samstags ab 18 Uhr geöffnet
+- **Rüssel's Landhaus**: the hours change with the season; only one season was given: Last kitchen orders 20:00. Summer holiday 16 to 25 June.
+- **Sahila - The Restaurant**: some slots have no clock times on the site; the note says these times may be an arrival window, kitchen hours or in conflict. Site: Küche schliesst um 14h.
+- **Sankt Benedikt**: some slots have no clock times on the site. Site: Site prints only ab 19.00 Uhr, no closing time; see arrivals
+- **Sawito**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Kitchen until 20:30.
+- **Schiller's Manufaktur**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Montag bis Freitag: 18.00 – 23.00 Uhr (Küchenzeit bis 21.00 Uhr); special hours over Christmas
+- **Schwarzer Adler**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Freitag bis Dienstag von 18.30 - 23.00 Uhr"; last orders 20:15. Closed 10 Jan to 4 Feb 2027 and on listed holiday dates.
+- **Schwarzer Hahn**: the hours change with the season; only one season was given: Site prints only a start time: Donnerstags bis Samstags ab 18.00 Uhr; Winterferien Januar, Sommerferien Anfang Juli bis Ende August
+- **SchwarzGold**: some slots have no clock times on the site. Site: Site gives Mittwoch bis Samstag with only start times: Aperitif ab 18:00 Uhr, Menü ab 18:30 Uhr; no closing time; see arrivals
+- **Shiraz**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Kitchen orders until 19:30. Closed Mon to Wed. Holidays from 21.12.2026 (end date printed as 06.01.2026, likely meant 2027).
+- **Sommerfeld**: some slots have no clock times on the site. Site: Site prints only a start: Dienstag bis Donnerstag ab 18.30 Uhr.
+- **SoulFood**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Küchenannahmeschluss 13.15 Uhr
+- **Sparkling Bistro**: some slots have no clock times on the site. Site: Site prints only a start time: Mittwoch bis Samstag ab 18 Uhr.
+- **Speiseberg**: some slots have no clock times on the site. Site: Only arrival 18:30 to 19:00 and menu start 19:15 given; evening usually until 23:00 or 23:30, no fixed closing time.
+- **Spitzner**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Kitchen orders 18:30 to 20:30. Closed on public holidays.
+- **St. Andreas**: some slots have no clock times on the site. Site: Site prints only Mittwoch bis Samstag ab 18.00 Uhr, no closing time
+- **Sterneck**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Site prints 18:00 Uhr bis 24:00 Uhr; kitchen orders 18:00 to 20:00
+- **Storchen**: some slots have no clock times on the site. Site: mittags ab 12 Uhr, no closing time; Bestellannahme mittags 12 bis 12:30 Uhr
+- **Storstad**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Last order lunch 13:30.
+- **Tante Anna**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Kitchen order stop 21:00. Closed 21 to 31 December 2026.
+- **The First**: some slots have no clock times on the site. Site: Site says only 'ab 18:30 Uhr geöffnet'; no closing time given.
+- **Theodor's**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Küchenannahmezeiten bis 19:30 Uhr. Mon to Wed open on request for groups.
+- **Tipken's by Nils Henkel**: the hours change with the season; only one season was given: Abendservice 18:00 - 22:00; Ruhetage Sun, Mon, Tue (Wed also closed 7.10 to 4.11). Breakfast 07:30 to 13:00 listed but not recorded. Restaurant closed 9 Nov to 
+- **Traube**: some slots have no clock times on the site. Site: Site prints only a start time: Mittwoch bis Sonntag ab 18 Uhr.
+- **Veles**: the hours change with the season; only one season was given: 'Herbst / Winter Saison Di. - Sa.: 18:30 - 23:00 Uhr'. Spring/summer season listed as 'Do. - Sa.: 18:30 - 19:30 Uhr'; season dates not stated.
+- **Wein- und Tafelhaus**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Printed "18.30 – 24.00 Uhr"; last kitchen orders 20:00.
+- **Weinstock**: some slots have no clock times on the site. Site: Site prints only a start time: "Mi - Sa: ab 18 Uhr", Sunday to Tuesday Ruhetag.
+- **Werneckhof Sigi Schelling**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Kitchen 12:00 to 13:30.
+- **Werners Restaurant**: some slots have no clock times on the site. Site: Site prints only a start: Mittwoch - Sonntag ab 18.30 Uhr geöffnet.
+- **Winzerhof Stahl**: some slots have no clock times on the site. Site: Only a start time: 'Mittwoch bis Samstag ab 18 Uhr'. Saturday lunch at 12:00 is in arrivals.
+- **Wirtshaus Meyers Keller**: some slots have no clock times on the site. Site: 'Mi 18-22 Uhr'
+- **Wonka**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Printed times are kitchen hours; 'das Restaurant schließt am Mittag um 14:30 Uhr und Abends um 24:00 Uhr'.
+- **Zur Post**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: 'Küchenzeiten im Gourmetrestaurant: Mittwoch bis Samstag 18:00–20:30 Uhr' (kitchen times).
+- **Zur Tant**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Site: 12.00 bis 13.30 Uhr (Restaurant geschlossen ab 15 Uhr); last orders 13:30
+- **Zur Wolfshöhle**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Kitchen until 20:30.
+- **Zwanzig23 by Lukas Jakobi**: some slots have no clock times on the site. Site: Site prints only a start time: Mittwoch bis Samstag ab 18.30 Uhr; special hours during trade fairs.
+
+## Arrivals (34)
+
+- **Rutz**: part of the week has no time on the site: Footer opening hours; no closing time given.
+- **Waldhotel Sonnora**: a last-order or kitchen time, not an arrival time: Bestellannahme abends · 19.00 – 20.30 / Bestellannahme mittags · 12.00 – 13.30 (restaurant page) / Bestellannahme Mittags · 13.00 (contact page)
+- **The Table Kevin Fehling**: bad row 2/2 start 19:00-20:00
+- **AUGUST**: bad row 4/2 start 18:30-18:30
+- **Vendôme**: a last-order or kitchen time, not an arrival time: Mittwoch bis Sonntag ab 19:00, Küchenannahme bis 21:00 Uhr
+- **Ösch Noir**: a last-order or kitchen time, not an arrival time: Mittwoch bis Samstag ab 19.00 Uhr Letzte Bestellannahme: 20.00 Uhr
+- **Meierei Dirk Luther**: a last-order or kitchen time, not an arrival time: Mittwoch–Samstag ab 18:30 Uhr (letzte Bestellung 18:45 Uhr)
+- **Cœur D'Artichaut**: a last-order or kitchen time, not an arrival time: Geöffnet sind wir ab 18:30 Uhr (mittwochs bis samstags) / sowie ab 12:00 Uhr (sonntags)
+- **Oswald's Gourmetstube**: part of the week has no time on the site: "abends von Mittwoch bis Samstag ab 18:30 Uhr geöffnet"; no closing time given.
+- **AURA by Alexander Herrmann & Tobias Bätz**: bad row 3/2 start 18:00-18:00
+- **5**: part of the week has no time on the site: Two fixed seatings, 18:30 and 19:15. Master's menu in the ground floor living room Mon and Tue evenings, no times given.
+- **Alte Baiz**: unclear: From a menu PDF dated March 2026; the Alte Baiz page still says it is on summer break.
+- **bidlabu**: bad row 1/2 start 18:00-20:15
+- **Chefs Atelier**: bad row 3/2 start 18:30-19:30
+- **Cheval Blanc**: bad row 3/2 start 18:30-18:30
+- **Das Philippin**: bad row 3/2 start 18:30-19:00
+- **die burg - fine dining**: a last-order or kitchen time, not an arrival time: Fine Dining Mittwoch - Samstag 18 - 20 Uhr (Kücheannahme)
+- **Gasthof Alex**: a last-order or kitchen time, not an arrival time: Mi bis Sa (Sterneküche): Einlass: 18:00 Uhr, Menüstart: 18:30 Uhr
+- **Hofstube Deimann**: part of the week has no time on the site: Latest arrival only; no opening or closing time published.
+- **irori**: bad row 7/1 start 14:00-14:00
+- **Joseph's Fine Dining**: bad row 3/2 start 18:30-18:30
+- **Kucher's Gourmet**: a last-order or kitchen time, not an arrival time: Reservierungszeiten Kucher’s Gourmet Restaurant: Mittwoch bis Samstag: 17:30 Uhr bis 19:00 Uhr
+- **Marcel von Winckelmann**: bad row 2/2 start 18:15-18:15
+- **Mühlenhelle**: a last-order or kitchen time, not an arrival time: Restaurant-Küchenzeiten · Do bis So ab 18.00 Uhr
+- **Nagaya**: a last-order or kitchen time, not an arrival time: Letzte Bestellung ... Di.-Sa. 19:00-20:30 / Letzte Bestellung Di.Do.Fr.Sa. 12:00-13:00
+- **Oben**: bad row 3/2 start 18:30-18:30
+- **PAVO**: bad row 4/2 start 18:00-18:00
+- **Reuter**: bad row 3/2 start 19:00-19:00
+- **Schwitzer's Gourmet-Restaurant**: a last-order or kitchen time, not an arrival time: KÜCHENANNAHMEZEITEN So., Mo. & Di. Ruhetag; Mi. bis Sa. 18:30 – 19:00 Uhr
+- **Silberdistel**: unclear: Time from a live status widget on an auto-translated page; days inferred from 'Weitblick Menu (Wed, Thu, Sat)' and 'Classics (Fri, Sun)'. Weitblick orders until 8:00 p.m.
+- **taku**: a last-order or kitchen time, not an arrival time: Dienstag bis Samstag 18:30 – 21:30 Uhr (jeweils letzte Bestellannahme)
+- **Waidwerk**: unclear: Two fixed start times, 18:00 and 19:00. Opening days are not stated on the site.
+- **Winzerhof Stahl**: bad row 6/1 start 12:00-12:00
+- **Yoshi by Nagaya**: a last-order or kitchen time, not an arrival time: Letzte Bestellung Di.-Sa. 18:30-20:30
+
+## Prices (401)
+
+- **rest_2023**: code not in the German input list; dropped
+- **Restaurant Bareiss**: The tasting menu 350 held, the note says it is inferred or a range: PDF text extraction is garbled ("3" and "50" split by image markers); amount read as 350, needs a human check against the PDF. Lunch, vegetarian and advent menu
+- **Restaurant Haerlin**: Menu (six courses) 375: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Restaurant Haerlin**: Wine pairing 225: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Restaurant Haerlin**: Non-alcoholic beverage accompaniment 150: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **The Table Kevin Fehling**: Das Tor zur Welt 315: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **The Table Kevin Fehling**: Weinbegleitung 145: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Victor's Fine Dining by Christian Bau**: Paris Tokio Full experience 368 from victors.de, not the venue's own site (victors-fine-dining.de)
+- **Victor's Fine Dining by Christian Bau**: Japan Experience inkl. gegrilltes Tajima-Wagyu 440 from victors.de, not the venue's own site (victors-fine-dining.de)
+- **Victor's Fine Dining by Christian Bau**: Klassisches 4-Gang Überraschungsmenü 260 from victors.de, not the venue's own site (victors-fine-dining.de)
+- **Victor's Fine Dining by Christian Bau**: Klassisches 4-Gang Überraschungsmenü inkl. Weinbegleitung 4 Gläser 365 from victors.de, not the venue's own site (victors-fine-dining.de)
+- **schanz. restaurant.**: 4-course menu (I. II. V. VI.) 267.00: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **schanz. restaurant.**: 5-course menu (without carabinero) 296.00: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **schanz. restaurant.**: 6-course menu (complete) 316.00: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **CODA Dessert Dining**: CODA Menü (Mi – Fr) 264 held, the note says it is inferred or a range: "Mi – Fr ab 264 €", drinks extra
+- **CODA Dessert Dining**: CODA Menü (Sa & vor/an Feiertagen) 294 held, the note says it is inferred or a range: "Sa & vor/an Feiertagen ab 294 €"
+- **Tim Raue**: Alkoholfreie Getränkebegleitung 98 held, the note says it is inferred or a range: 'ab 98 euro', individually arranged; same on both menus. Vegan and Early Kolibri menu PDFs not read.
+- **sein**: kondate 4 gänge 180: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **sein**: kondate 5 gänge 220: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **sein**: kondate 6 gänge 260: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Gotthardt's by Yannick Noack**: Menü 5-Gang 239: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Gotthardt's by Yannick Noack**: Menü 6-Gang 259: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Gotthardt's by Yannick Noack**: Menü 7-Gang 275: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Gotthardt's by Yannick Noack**: Menü 8-Gang 295: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **OPUS V**: Urban Nature 6 Gänge 249 from info.engelhorn.com, not the venue's own site (restaurant-opus-v.de)
+- **OPUS V**: Urban Nature Getränkebegleitung 149 from info.engelhorn.com, not the venue's own site (restaurant-opus-v.de)
+- **OPUS V**: Urban Nature alkoholfreie Getränkebegleitung 95 from info.engelhorn.com, not the venue's own site (restaurant-opus-v.de)
+- **OPUS V**: Chef's Choice 4 Gänge (Mi bis Sa) 159 from info.engelhorn.com, not the venue's own site (restaurant-opus-v.de)
+- **OPUS V**: Chef's Choice Getränkebegleitung 119 from info.engelhorn.com, not the venue's own site (restaurant-opus-v.de)
+- **OPUS V**: Chef's Choice alkoholfreie Getränkebegleitung 69 from info.engelhorn.com, not the venue's own site (restaurant-opus-v.de)
+- **OPUS V**: Drei-Gänge Abendmenü 99 from info.engelhorn.com, not the venue's own site (restaurant-opus-v.de)
+- **OPUS V**: Drei-Gänge Abendmenü Getränkebegleitung 75 from info.engelhorn.com, not the venue's own site (restaurant-opus-v.de)
+- **OPUS V**: Drei-Gänge Mittagsmenü 99 from info.engelhorn.com, not the venue's own site (restaurant-opus-v.de)
+- **OPUS V**: Drei-Gänge Mittagsmenü Getränkebegleitung 75 from info.engelhorn.com, not the venue's own site (restaurant-opus-v.de)
+- **Alois - Dallmayr Fine Dining**: Menü 10 Gänge 185 held, the note says it is inferred or a range: From the lunch PDF; table-wide only; prices include VAT and service. Dinner PDF price did not render.
+- **Alois - Dallmayr Fine Dining**: Menü 15 Gänge 300 held, the note says it is inferred or a range: From the lunch PDF; text extraction shows "MENÜ 1 5", read as 15. Table-wide only.
+- **Essigbrätlein**: Weinbegleitung 79 held, the note says it is inferred or a range: 'Weinbegleitung 79 € bis 159 €'
+- **Essigbrätlein**: Weinbegleitung 159 held, the note says it is inferred or a range: 'Weinbegleitung 79 € bis 159 €'
+- **Essigbrätlein**: Saftbegleitung 60 held, the note says it is inferred or a range: 'Saftbegleitung 60 € bis 105 € (nur auf Vorbestellung)'
+- **Essigbrätlein**: Saftbegleitung 105 held, the note says it is inferred or a range: '(nur auf Vorbestellung)'
+- **Le Pavillon**: not valid as written: dinner_menu 'Menü 8 Gänge' 240.00 EURO 8
+- **Le Pavillon**: not valid as written: dinner_menu 'Menü 8 Gänge mit Weinbegleitung' 385.00 EURO 8
+- **Le Pavillon**: not valid as written: dinner_menu 'Menü 7 Gänge' 215.00 EURO 7
+- **Le Pavillon**: not valid as written: dinner_menu 'Menü 7 Gänge mit Weinbegleitung' 345.00 EURO 7
+- **Le Pavillon**: not valid as written: dinner_menu 'Menü 6 Gänge' 195.00 EURO 6
+- **Le Pavillon**: not valid as written: dinner_menu 'Menü 6 Gänge mit Weinbegleitung' 305.00 EURO 6
+- **Le Pavillon**: not valid as written: dinner_menu 'Menü 5 Gänge' 182.00 EURO 5
+- **Le Pavillon**: not valid as written: dinner_menu 'Menü 5 Gänge mit Weinbegleitung' 282.00 EURO 5
+- **Esplanade**: Menu »Signature« 6 Gänge 195: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Esplanade**: Weinbegleitung zum Menu Signature 135: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Esplanade**: 0% Begleitung zum Menu Signature 65: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Esplanade**: »Esplanade Léger« Liaison de Moules et de Caviar 4 Gänge 250 unclear: PDF prints "4 GÄNGE ohne Kaviar 250 160"; likely 250 with caviar and 160 without, layout ambiguous.
+- **Esplanade**: »Esplanade Léger« 4 Gänge ohne Kaviar 160 unclear: See previous row.
+- **Esplanade**: Plat du Jour Menu 72: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Ahlmanns**: Business-Dinner 4-Gang-Menü 150.00: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Alte Baiz**: 4 Gänge 154 unclear: Menu PDF dated March 2026; may be out of date.
+- **Alte Baiz**: 4-Gang-Weinbegleitung 56 unclear: Menu PDF dated March 2026; may be out of date.
+- **Alte Baiz**: 5 Gänge 174 unclear: Menu PDF dated March 2026; may be out of date.
+- **Alte Baiz**: 5-Gang-Weinbegleitung 66 unclear: Menu PDF dated March 2026; may be out of date.
+- **Alte Liebe**: menu8 215: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Alte Liebe**: menu5 155: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Alte Liebe**: menu3 115: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **ANIMA**: Menü "Mit Leib und Seele" 189: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **ANIMA**: Menü "Mit Leib und Seele" ohne Käsegang 179: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **ANIMA**: Menü "Mit Leib und Seele" ohne Käsegang und Jakobsmuschel 169: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Aska**: Menyū 8 Gänge 170: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Aska**: Sakebegleitung Kleine Reisweinreise 60: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Aska**: Sakebegleitung Große Reisweinreise 90: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Atlantic Restaurant**: Degustation 4 Gänge 139: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Atlantic Restaurant**: Degustation 5 Gänge 149: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Aubergine**: Menü Aubergine 169 from vier-jahreszeiten-starnberg.de, not the venue's own site (aubergine-starnberg.de)
+- **Aubergine**: Menü Aubergine 159 from vier-jahreszeiten-starnberg.de, not the venue's own site (aubergine-starnberg.de)
+- **Aubergine**: Menü Aubergine 149 from vier-jahreszeiten-starnberg.de, not the venue's own site (aubergine-starnberg.de)
+- **Balthasar**: Fine Dining Menü 185 held, the note says it is inferred or a range: Card says 'Alle Preise sind in EURO inkl. MwSt.'. Dishes are described as examples changed daily; card shows spring dishes, so it may be older than the prices.
+- **Balthasar**: Fine Dining Menü ohne Kaisergranat 155 held, the note says it is inferred or a range: Card says 'Alle Preise sind in EURO inkl. MwSt.'. Dishes are described as examples changed daily; card shows spring dishes, so it may be older than the prices.
+- **Balthasar**: Fine Dining Menü ohne Kaisergranat und ohne Sorbet 135 held, the note says it is inferred or a range: Card says 'Alle Preise sind in EURO inkl. MwSt.'. Dishes are described as examples changed daily; card shows spring dishes, so it may be older than the prices.
+- **Balthasar**: Begleitende Weinreise (glasweise) 97 held, the note says it is inferred or a range: 'für 97 bis 125'. Card says 'Alle Preise sind in EURO inkl. MwSt.'. Dishes are described as examples changed daily; card shows spring dishes, so it may be older
+- **Balthasar**: Begleitende Weinreise (glasweise) 125 held, the note says it is inferred or a range: 'für 97 bis 125'.
+- **Balthasar**: 5-Gänge-Überraschungsmenü 135: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Balthasar**: Weinreise zum Überraschungsmenü 80: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **bi:braud**: Menü mit 159: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **bi:braud**: Menü ohne (vegetarisch) 149: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **bi:braud**: Weinbegleitung 5 mal 0,1l 89: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Bonvivant**: 7-Course Menu without pairing 159: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Bonvivant**: Drink pairing (alcoholic/non-alcoholic) for 7 courses 97: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Bonvivant**: 6-Course Menu without pairing 146: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Bonvivant**: Drink pairing (alcoholic/non-alcoholic) for 6 courses 89: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Bricole**: Menü 134: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Bricole**: Weinbegleitung 86: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Bricole**: Alkoholfrei 72: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Bricole**: ZEHN Gänge (Jubiläum) 100: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Buchner Welchenberg 1658**: MENÜ 3 Gang 89: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Buchner Welchenberg 1658**: MENÜ 5 Gang 139: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Buchner Welchenberg 1658**: MENÜ 7 Gang 189: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Café GUPI**: Menü 89 unclear: Bare number on a PDF named April 2026 that states prices in EUR; homepage confirms a 4-course menu but the PDF may be outdated.
+- **Café GUPI**: Weinbegleitung 38 unclear: Same April 2026 PDF; may be outdated.
+- **Clara - Restaurant im Kaisersaal**: Entdecken (5 Gänge) 158 held, the note says it is inferred or a range: PDF prints the four prices 158/170/185/195 Euro after the menu names; matched by ascending course count.
+- **Clara - Restaurant im Kaisersaal**: Kleine Reise (6 Gänge) 170 held, the note says it is inferred or a range: PDF prints the four prices 158/170/185/195 Euro after the menu names; matched by ascending course count.
+- **Clara - Restaurant im Kaisersaal**: Große Reise (7 Gänge) 185 held, the note says it is inferred or a range: PDF prints the four prices 158/170/185/195 Euro after the menu names; matched by ascending course count.
+- **Clara - Restaurant im Kaisersaal**: Weltreise (8 Gänge) 195 held, the note says it is inferred or a range: PDF prints the four prices 158/170/185/195 Euro after the menu names; matched by ascending course count.
+- **Das Philippin**: 4 Gänge (1/2/5/6) 149 unclear: PDF text layout jumbled: "149 EUR 6 Gänge / 4 Gänge (1/2/5/6) / (1-6) 189 EUR"; pairing of 149 with 4 courses is the likely reading but not certain.
+- **Das Philippin**: 6 Gänge (1-6) 189 unclear: See 4 course note; layout jumbled.
+- **Délice**: Gastrosophisches Menü 162 held, the note says it is inferred or a range: Written as '162,- Euro pro Person'; includes bread and butter. Drinks pairing 5 glasses quoted as a range 66 to 77 €; 4-course reduction price not stated.
+- **Die Brasserie**: 3-Gänge-Mittagsmenü 48: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Die Brasserie**: Menü der Saison 4-Gänge 115: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Die Brasserie**: Menü der Saison 5-Gänge 135: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Die Brasserie**: Menü der Saison 6-Gänge 149: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Die Brasserie**: Das vegetarische Menü 4-Gänge 95: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Die Brasserie**: Das vegetarische Menü 5-Gänge 115: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Die Brasserie**: Das vegetarische Menü 6-Gänge 129: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **die burg - fine dining**: Burgmenü 7 Gang 190: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **die burg - fine dining**: Burgmenü 6 Gang 175: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **die burg - fine dining**: Burgmenü 5 Gang 160: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **die burg - fine dining**: Burgmenü 4 Gang 145: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **DiVa**: DiVa Menü 169: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **DiVa**: Weinbegleitung 90: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **DiVa**: DiVa Menü 150: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **DiVa**: Weinbegleitung 75: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **DiVa**: DiVa Menü 130: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **DiVa**: Weinbegleitung 60: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **DiVa**: DiVa Menü 110: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **DiVa**: Weinbegleitung 45: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Dobler's**: 5-Gang-Menü zum Abend 158 held, the note says it is inferred or a range: Site says menus shown are only examples; PDF has spring dishes
+- **Dobler's**: Menü mit 4 Gängen 138 held, the note says it is inferred or a range: Site says menus shown are only examples
+- **Dopamin**: 7 Gänge Maximum Dopamin 159: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Dopamin**: Weinbegleitung zum 7 Gänge Menü 89: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Dopamin**: 6 Gänge High Dopamin (ohne Jakobsmuschel) 139: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Dopamin**: Weinbegleitung zum 6 Gänge Menü 79: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Eckert | Fine Dining**: Lieblingsmomente 139.00: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Eckert | Fine Dining**: Weinreise 69.00: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Eckert | Fine Dining**: Ohne Stoff (alkoholfreie Begleitung) 49.00: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Eckert | Fine Dining**: Mittagsmenü 2 Gänge 39.00: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Eckert | Fine Dining**: Mittagsmenü 3 Gänge 49.00: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Eckert | Fine Dining**: Mittagsmenü 4 Gänge 59.00: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Eichhalde**: Das Moderne Menü 9-Gänge 215: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Eichhalde**: Das Moderne Menü 6-Gänge 166: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Eichhalde**: Das Moderne Menü 5-Gänge 155: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Eichhalde**: Die Weinbegleitung 9-Gläser 127: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Eichhalde**: Die Weinbegleitung 6-Gläser 90: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Eichhalde**: Die Weinbegleitung 5-Gläser 77: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Eichhalde**: Das Traditionelle Menü 4-Gänge 99: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Eichhalde**: Das Traditionelle Menü 3-Gänge 89: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Entenstuben**: Premium Weinbegleitung 14.50 held, the note says it is inferred or a range: '14,50 € ab Glas (0,1l)'
+- **Entenstuben**: Hausgemachte Getränkebegleitung (ohne Alkohol) 12.50 held, the note says it is inferred or a range: '12,50 € ab Glas (0,1l)'
+- **ESS ATELIER STRAUSS**: Carte Blanche Menü Surprise (Menü komplett) 185.00 held, the note says it is inferred or a range: Linked as 'Beispiel-Karte'; file is labelled 2024, so price may be out of date.
+- **ESS ATELIER STRAUSS**: Sommelier's Weinreise 9.50 held, the note says it is inferred or a range: Per glass; from the 2024 sample card.
+- **freustil**: Menü inklusive Hofbrot, Wasser und Kaffee 66 unclear: Listed below the dinner menu without a heading; probably the Merry X-Mas Lunch, not confirmed.
+- **Gasthof Alex**: 6 Gang Menü 185: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **GOLVET**: GOLVET 5 Gang 169: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **GOLVET**: GOLVET 7 Gang Menü 199: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Gourmetrestaurant "1751"**: Quer durch die Heimat 135: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Gourmetrestaurant "1751"**: Quer durch die Heimat 169: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Gourmetrestaurant "1751"**: Weinbegleitung 69: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Gourmetrestaurant "1751"**: Weinbegleitung 89: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Gourmetrestaurant Berlins Krone**: Pre-Opening Menü 13 Jahre 13 Lieblingsgerichte 4 Gänge 165 held, the note says it is inferred or a range: Pre-opening menu valid 25.11. to 19.12.2026 only; first regular WEIT. menu not yet published
+- **Gourmetrestaurant Berlins Krone**: Pre-Opening Menü 13 Jahre 13 Lieblingsgerichte 5 Gänge 180 held, the note says it is inferred or a range: Pre-opening menu valid 25.11. to 19.12.2026 only; first regular WEIT. menu not yet published
+- **Gourmetrestaurant Berlins Krone**: Pre-Opening Menü 13 Jahre 13 Lieblingsgerichte 6 Gänge 195 held, the note says it is inferred or a range: Pre-opening menu valid 25.11. to 19.12.2026 only; first regular WEIT. menu not yet published
+- **Gourmetrestaurant Berlins Krone**: Pre-Opening Menü 13 Jahre 13 Lieblingsgerichte 7 Gänge 210 held, the note says it is inferred or a range: Pre-opening menu valid 25.11. to 19.12.2026 only; first regular WEIT. menu not yet published
+- **Gourmetrestaurant Berlins Krone**: Pre-Opening Menü 13 Jahre 13 Lieblingsgerichte 8 Gänge 225 held, the note says it is inferred or a range: Pre-opening menu valid 25.11. to 19.12.2026 only; first regular WEIT. menu not yet published
+- **Gourmetrestaurant Berlins Krone**: Pre-Opening Menü 13 Jahre 13 Lieblingsgerichte 9 Gänge 240 held, the note says it is inferred or a range: Pre-opening menu valid 25.11. to 19.12.2026 only; first regular WEIT. menu not yet published
+- **Gourmetrestaurant "fine dining RS"**: fine dining light 145 held, the note says it is inferred or a range: 'Auswahl 4 Gang oder 5 Gang Menü inkl. Aperitif I Mineralwasser I Nespresso ab 145 €', Wednesdays and Thursdays.
+- **Gut Lärchenhof**: Degustationsmenü komplett 225: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Gut Lärchenhof**: Degustationsmenü verkürzt 175: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Gut Lärchenhof**: Sommeliers Selection glasweise Begleitung (kurz) 93: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Gut Lärchenhof**: Sommeliers Selection glasweise Begleitung (lang) 120: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Gut Lärchenhof**: Connaisseurs Selection glasweise Begleitung (kurz) 189: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Gut Lärchenhof**: Connaisseurs Selection glasweise Begleitung (lang) 286: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **hallmann & klee**: Menü (vegetarisch oder nicht-vegetarisch) 135: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **hallmann & klee**: Getränkebegleitung 75 held, the note says it is inferred or a range: "getränkebegleitung ab 75"
+- **hallmann & klee**: Alkoholfrei 65: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Heiderand**: wasser & weide 4-Gang (ohne Heilbutt) 100: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Heiderand**: wasser & weide 5-Gang 115: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Heiderand**: acker & beet 4-Gang (ohne Bete) 85: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Heiderand**: acker & beet 5-Gang 100: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Heiderand**: Weinbegleitung oder alkoholfrei 4-Gang 38: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Heiderand**: Weinbegleitung oder alkoholfrei 5-Gang 49: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Hirsch**: Vegetarisches Menü 85: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Hirsch**: Regionales Menü 90: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Hirsch**: Regionales Menü ohne Zwischengang 80: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Hirsch**: Feinschmecker-Menü mit Käse 148: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Hirsch**: Feinschmecker-Menü ohne Käse 138: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Hirsch**: Überraschungs-Menü 180: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Hirsch**: Weinreise 48: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Hirsch**: Weinreise 58: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Hirsch**: Weinreise 68: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **HOCHZWEI**: Signature Menu 4 Gänge 135 from kartenwerkstatt-gasthof.v-boka.workers.dev, not the venue's own site (gasthof-zum-bad.de)
+- **HOCHZWEI**: Signature Menu 5 Gänge 159 from kartenwerkstatt-gasthof.v-boka.workers.dev, not the venue's own site (gasthof-zum-bad.de)
+- **HOCHZWEI**: Signature Menu 6 Gänge 176 from kartenwerkstatt-gasthof.v-boka.workers.dev, not the venue's own site (gasthof-zum-bad.de)
+- **Hofstube Deimann**: Aktuelles Menü 195 from hotel-deimann.m.hotel-mssngr.com, not the venue's own site (deimann.de)
+- **Hofstube Deimann**: Weinbegleitung 95 from hotel-deimann.m.hotel-mssngr.com, not the venue's own site (deimann.de)
+- **Jellyfish**: Aromen Reise 5 Gang Menü 169 unclear: PDF text splits the price digits around images (16..9); reads as 169, verify.
+- **Jellyfish**: Weinbegleitung 5 Gang 109: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Jellyfish**: Aromen Reise 6 Gang Menü 189 unclear: PDF text splits the price digits around images (1..8..9); reads as 189, verify.
+- **Jellyfish**: Weinbegleitung 6 Gang 124: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Jellyfish**: Aromen Reise 7 Gang Menü 209 unclear: PDF text splits the price digits around images (20..9); reads as 209, verify.
+- **Jellyfish**: Weinbegleitung 7 Gang 139: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Kesselhaus**: Frühlings-Special Menü mit Weinbegleitung 199 held, the note says it is inferred or a range: Labelled spring special (Wed, Thu and Saturday lunch) but still on the page in December; may be stale.
+- **Kettner's Kamota**: Degustationsmenü 6 Gänge 177: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Kettner's Kamota**: Degustationsmenü 4 Gänge 137: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Kettner's Kamota**: Weinbegleitung 6 Gänge 99: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Kettner's Kamota**: Weinbegleitung 4 Gänge 66: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Kettner's Kamota**: Hausgemachte alkoholfreie Begleitung 6 Gänge 99: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Kettner's Kamota**: Hausgemachte alkoholfreie Begleitung 4 Gänge 66: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Koer**: Koer Menü Carte Blanche 146: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Kulmeck by Tom Wickboldt**: Gourmetmenü 215: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Kulmeck by Tom Wickboldt**: Weinreise 100: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **La Boucherie**: Menu 6 Gang 160 from storage.e.jimdo.com, not the venue's own site (landgasthofzumkaffelstein.de)
+- **La Boucherie**: Menu 5 Gang (ohne Jakobsmuschel) 140 from storage.e.jimdo.com, not the venue's own site (landgasthofzumkaffelstein.de)
+- **La Boucherie**: Weinbegleitung 6 Gang 89 from storage.e.jimdo.com, not the venue's own site (landgasthofzumkaffelstein.de)
+- **La Boucherie**: Weinbegleitung 5 Gang 79 from storage.e.jimdo.com, not the venue's own site (landgasthofzumkaffelstein.de)
+- **La Cuisine Rademacher**: Menu 185: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **La Cuisine Rademacher**: Weinbegleitung 95: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **La Cuisine Rademacher**: Alkoholfreie Weinbegleitung 75: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **La Cuisine Rademacher**: Menu du Prestige 260: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **La Cuisine Rademacher**: Prestige Weinbegleitung 185: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **La Cuisine Rademacher**: Lunch Menu, 5-Gang Menü 90 held, the note says it is inferred or a range: Wine pairing on request. Holiday prices may differ.
+- **La Vallée Verte**: Menü 7 Gänge 200: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **La Vallée Verte**: Menü 6 Gänge 190: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **La Vallée Verte**: Menü 5 Gänge 175: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **La Vallée Verte**: Menü 4 Gänge 160: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **LA VIE by thomas bühner**: Omnivore / Botanical+ menu, 4 courses 188 held, the note says it is inferred or a range: Page states 4–8 Courses: €188-258; same range on the Botanical+ page.
+- **LA VIE by thomas bühner**: Omnivore / Botanical+ menu, 8 courses 258 held, the note says it is inferred or a range: Upper end of the stated range €188-258.
+- **LA VIE by thomas bühner**: Wine Pairing (low end) 98 held, the note says it is inferred or a range: Stated range €98 - 178, by menu length (mapping per course count not stated).
+- **LA VIE by thomas bühner**: Wine Pairing (high end) 178 held, the note says it is inferred or a range: Stated range €98 - 178.
+- **Landhaus Scherrer**: Veganes Menü 135: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Laudensacks Gourmet Restaurant**: not valid as written: dinner_menu 'Gourmet-Menü 5 Gang' 155 Euro 5
+- **Laudensacks Gourmet Restaurant**: not valid as written: dinner_menu 'Gourmet-Menü 6 Gang' 170 Euro 6
+- **Laudensacks Gourmet Restaurant**: not valid as written: dinner_menu 'Gourmet-Menü 7 Gang' 185 Euro 7
+- **Laudensacks Gourmet Restaurant**: not valid as written: dinner_menu 'Vegetarisches Menü 5 Gang' 135 Euro 5
+- **Laudensacks Gourmet Restaurant**: not valid as written: dinner_menu 'Vegetarisches Menü 6 Gang' 145 Euro 6
+- **Laudensacks Gourmet Restaurant**: not valid as written: dinner_menu 'Vegetarisches Menü 7 Gang' 165 Euro 7
+- **Laudensacks Gourmet Restaurant**: not valid as written: pairing 'Korrespondierende Weine 5 Gang' 55 Euro 5
+- **Laudensacks Gourmet Restaurant**: not valid as written: pairing 'Korrespondierende Weine 6 Gang' 65 Euro 6
+- **Laudensacks Gourmet Restaurant**: not valid as written: pairing 'Korrespondierende Weine 7 Gang' 75 Euro 7
+- **Laudensacks Gourmet Restaurant**: not valid as written: pairing 'Getränkebegleitung alkoholfrei komplett' 55 Euro 
+- **Le Jardin de France im Stahlbad**: not valid as written: dinner_menu 'Gourmet Menü' 180 Euro 5
+- **Le Jardin de France im Stahlbad**: not valid as written: dinner_menu 'Gourmet Menü mit Weinempfehlung (4 Gl. Wein)' 220 Euro 5
+- **Le Jardin de France im Stahlbad**: not valid as written: dinner_menu 'Gourmet Menü ohne Käse' 170 Euro 4
+- **Le Jardin de France im Stahlbad**: not valid as written: dinner_menu 'Gourmet Menü ohne Käse mit Weinempfehlung (4 Gl. Wein)' 210 Euro 4
+- **Le Jardin de France im Stahlbad**: not valid as written: dinner_menu 'Menü 3 Gänge' 140 Euro 3
+- **Le Jardin de France im Stahlbad**: not valid as written: dinner_menu 'Menü 3 Gänge mit Weinempfehlung (3 Gl. Wein)' 170 Euro 3
+- **Le Moissonnier Bistro**: 4-Gang Menü 145 held, the note says it is inferred or a range: 'à 145.00 Euro p.P. bis 149.50', so a range up to 149.50. Wine pairing bookable.
+- **Le temple**: 5-Gang-Menü 175 from le-temple.deepgrey.de, not the venue's own site (le-temple.de)
+- **Le temple**: Weinbegleitung 5 Gänge 80 from le-temple.deepgrey.de, not the venue's own site (le-temple.de)
+- **Le temple**: 6-Gang-Menü 195 from le-temple.deepgrey.de, not the venue's own site (le-temple.de)
+- **Le temple**: Weinbegleitung 6 Gänge 96 from le-temple.deepgrey.de, not the venue's own site (le-temple.de)
+- **L'étable**: L'étable Menü (full) 169: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **L'étable**: L'étable Menü als 4 Gang Menü 129: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **L'étable**: L'étable Menü als 5 Gang Menü 149: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **L'étable**: Weinmenü zum großen Menü 72: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **L'étable**: Weinkorrespondenz als 4 Gang 48: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **L'étable**: Weinkorrespondenz als 5 Gang 60: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Maerz - Das Restaurant**: Menü Heimweh | Fernweh (Menü komplett) 169: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Maerz - Das Restaurant**: Weinbegleitung 79: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Maerz - Das Restaurant**: alkoholfreie Menübegleitung 59: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Malathounis**: begleitendes Wein-Menu (5 Gänge) 40 held, the note says it is inferred or a range: Printed as 40 / 32 €; which amount belongs to 5 or 4 courses is not stated, inferred from order
+- **Malathounis**: begleitendes Wein-Menu (4 Gänge) 32 held, the note says it is inferred or a range: Printed as 40 / 32 €; inferred from order
+- **Malathounis**: alkoholfreie Getränkebegleitung (5 Gänge) 30 held, the note says it is inferred or a range: Printed as 30 / 24 €; inferred from order
+- **Malathounis**: alkoholfreie Getränkebegleitung (4 Gänge) 24 held, the note says it is inferred or a range: Printed as 30 / 24 €; inferred from order
+- **Marie**: Menü Classique 135: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Marie**: Menü Vegetarisch 135: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Marie**: Getränke Begleitung 60: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Marie**: Premium Getränke Begleitung 109: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Marie**: Alkoholfreie Begleitung 52: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Marie**: Chefs Table Carte-Blanche-Menü 89: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Masters**: 4 Gang Menü mit Weinbegleitung 195 held, the note says it is inferred or a range: Second price printed after '|'; read as menu including wine pairing from the heading 'Menü | Weinbegleitung', not stated in words.
+- **Masters**: 5 Gang Menü mit Weinbegleitung 220 held, the note says it is inferred or a range: Second price printed after '|'; read as menu including wine pairing from the heading 'Menü | Weinbegleitung', not stated in words.
+- **Masters**: 6 Gang Menü mit Weinbegleitung 245 held, the note says it is inferred or a range: Second price printed after '|'; read as menu including wine pairing from the heading 'Menü | Weinbegleitung', not stated in words.
+- **Mittermeier**: Big Adventure (Grundversorgung & alle 9 Teller) 185: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Mittermeier**: Adventure (Grundversorgung & 7 Teller) 165: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Mittermeier**: Experience (Grundversorgung & 5 Teller) 135: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Mittermeier**: Tauberhase & Friends Weinbegleitung 7er Set 84: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Mittermeier**: Tauberhase & Friends Weinbegleitung 5er Set 59: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Mittermeier**: Drink & Drive alkoholfreie Begleitung 7er Set 84: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Mittermeier**: Drink & Drive alkoholfreie Begleitung 5er Set 59: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Mittermeier**: Sommelier's Selection Reserve Weinbegleitung 7er Set 139: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Mittermeier**: Sommelier's Selection Reserve Weinbegleitung 5er Set 99: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Mod by Sven Nöthel**: Beete & Bauer (shorter version) 120 held, the note says it is inferred or a range: PDF layout garbled: Ohne Gang 4 | 5 then 120 Euro then Ohne Gang 2 | 4 | 5 | 7; unclear whether 120 belongs to the 6 or the 4 course version
+- **Nagaya**: Omakase 229 held, the note says it is inferred or a range: Menu page says OMAKASE 229 €; the Nagaya reservation page says ganzes Menue 218 € pro Person. Conflict.
+- **Nagaya**: Omakase kurz/short 189 held, the note says it is inferred or a range: Menu page says short 189 €; reservation page says short Menue 178 €. Conflict.
+- **Nagaya**: Lunch 6-Gang Menü 108 from yoshibynagaya.wixsite.com, not the venue's own site (nagaya.de)
+- **Oben**: Alkoholfreie Begleitung 60: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Oettinger's Restaurant**: Jubiläumsdegustationsmenü 186 unclear: Only served on 03/04/05/10/11/17/19 December 2026; regular menu prices not found.
+- **Ontra's Gourmetstube**: Menü 6 Gänge 145: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Ontra's Gourmetstube**: Menü 4 Gänge (Tuna, Zander, Reh, Kürbis) 119: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Ontra's Gourmetstube**: Menü Vegi 6 Gänge 119: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Ontra's Gourmetstube**: Menü Vegi 4 Gänge 99: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Ontra's Gourmetstube**: 5 Gang Weinbegleitung 59: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Ontra's Gourmetstube**: alkoholfreie Begleitung 49: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **pars Restaurant**: Unser Menü 135 from pars.berlin, not the venue's own site (parspralinen.com)
+- **pars Restaurant**: Wein 95 from pars.berlin, not the venue's own site (parspralinen.com)
+- **pars Restaurant**: Alkoholfrei 83 from pars.berlin, not the venue's own site (parspralinen.com)
+- **Philipp**: Classique 159 held, the note says it is inferred or a range: Fri, Sat and holiday evenings. Saturday and Sunday lunch Classique quoted as a range '139€ bis 179€'.
+- **Philipp Soldan**: Sonntagsmenü 3 oder 4 Gänge 79 held, the note says it is inferred or a range: Page: Am Sonntag ... 3-Gang-Menü oder einem 4-Gang-Menü ab 79 €. Sunday service starts 12.00.
+- **Piment**: Piment-Menü als 4-Gang-Menü (Mo-Do) 115: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Porte Neuf**: MATIÈRE MENU a thought of savoir 160: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Porte Neuf**: MATIÈRE MENU – ESSENCE 120: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Porte Neuf**: P9 SIGNATURE MENU 230: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Porte Neuf**: Weinreise / Alkoholfreie Begleitung 85: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Porte Neuf**: Kleine Weinreise / Alkoholfreie Begleitung 65: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **PURS Nordic Japanese**: Degustations Menu 6-Course 195 from purs.guest.net, not the venue's own site (purs.com)
+- **PURS Nordic Japanese**: Degustations Menu 5 Course without langoustine 180 from purs.guest.net, not the venue's own site (purs.com)
+- **PURS Nordic Japanese**: Degustations Menu 4 Courses without langoustine and scallop 165 from purs.guest.net, not the venue's own site (purs.com)
+- **Raro im Mühlenhof**: Alkoholfreie Getränkebegleitung 89 held, the note says it is inferred or a range: FAQ says 89 Euro, menu page says +79. Conflict.
+- **Restaurant Alexander Huber**: Reinschmecker 240 unclear: "Menü 240 € für 2 Personen", 5 course surprise menu incl. aperitif of the day and aperos; Thursday only. Page does not say whether it is served in the gourmet r
+- **Restaurant Alexander Huber**: Twenü (unter 30 Jahre) 95 unclear: For guests under 30, Thursday only; includes 2 glasses of wine, water and coffee. Room not stated. The gourmet menu PDF shows no menu price in its text; Wirtsha
+- **Restaurant Kunz**: Weinbegleitung Menü Signature 50 unclear: PDF text extraction lists four pairing prices out of order relative to the course counts; which pairing belongs to which menu length is not certain.
+- **Restaurant Kunz**: Weinbegleitung Menü Signature 60 unclear: PDF text extraction lists four pairing prices out of order relative to the course counts; which pairing belongs to which menu length is not certain.
+- **Restaurant Kunz**: Weinbegleitung Menü Signature 70 unclear: PDF text extraction lists four pairing prices out of order relative to the course counts; which pairing belongs to which menu length is not certain.
+- **Restaurant Kunz**: Weinbegleitung Menü Signature 80 unclear: PDF text extraction lists four pairing prices out of order relative to the course counts; which pairing belongs to which menu length is not certain.
+- **Restaurant Kunz**: Weinbegleitung Menü Traditionell 45 unclear: Printed as 'Weinbegleitung p.P. 45.00 € / 4 Gänge' after a 5-course menu; course count unclear.
+- **Restaurant Überfahrt**: Die Reise 4-Gang-Menü 179: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Restaurant Überfahrt**: Die Reise 4-Gang-Menü mit Alkoholfreier Begleitung 255: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Restaurant Überfahrt**: Die Reise 4-Gang-Menü mit Wein Begleitung 263: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Restaurant Überfahrt**: Spaziergang durch den Garten 4-Gang-Menü 165: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Restaurant Überfahrt**: Spaziergang durch den Garten 4-Gang-Menü mit Alkoholfreier Begleitung 216: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Restaurant Überfahrt**: Spaziergang durch den Garten 4-Gang-Menü mit Wein Begleitung 244: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Sankt Benedikt**: Lunch 3-Gang-Menü Vorspeise, Hauptgang, Dessert 62: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Sankt Benedikt**: Lunch 3-Gang-Menü vegetarisch 53: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Sankt Benedikt**: Lunch 3-Gang-Menü Suppe, Hauptgang, Dessert 56: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Sankt Benedikt**: Lunch 3-Gang-Menü Suppe vegetarisch 48: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Sankt Benedikt**: Menu vegetarisch 7 Gänge 207: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Sankt Benedikt**: Menu vegetarisch 6 Gänge 187: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Sankt Benedikt**: Menu vegetarisch 5 Gänge 170: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Sankt Benedikt**: Menu mit Fisch & Fleisch 7 Gänge 222: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Sankt Benedikt**: Menu mit Fisch & Fleisch 6 Gänge 202: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Sankt Benedikt**: Menu mit Fisch & Fleisch 5 Gänge 185: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Schiller's Manufaktur**: Menu Classique 3-Gang mit Foie gras 99.50: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Schiller's Manufaktur**: Menu Classique 3-Gang mit Soupe à l'Oignon 79.00: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Schiller's Manufaktur**: Menu Classique 4-Gang 115.00: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Schiller's Manufaktur**: Menu végétarien en trois plats 89.00: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Schiller's Manufaktur**: Gänseessen 89.00: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Schwarzer Hahn**: Als 7 Gänge Menü 198: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Schwarzer Hahn**: Als 6 Gänge Menü 185: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Schwarzer Hahn**: Als 5 Gänge Menü 169: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Schwarzer Hahn**: Als 4 Gänge Menü 155: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Seesteg**: Das Menü Seesteg 4-Gang (Sankt Petersfisch & Käse) 112: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Silberdistel**: Weitblick Menü sieben Gänge 189: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Silberdistel**: Weitblick Menü sechs Gänge 169: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Silberdistel**: Weitblick Menü fünf Gänge 149: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Silberdistel**: Weinbegleitung Premium 7 Gänge 129 held, the note says it is inferred or a range: PDF text layout is scrambled; pairing-to-course mapping assumed by descending order.
+- **Silberdistel**: Weinbegleitung Klassik 7 Gänge 77 held, the note says it is inferred or a range: PDF text layout is scrambled; pairing-to-course mapping assumed by descending order.
+- **Silberdistel**: Alkoholfreie Begleitung 7 Gänge 42 held, the note says it is inferred or a range: PDF text layout is scrambled; pairing-to-course mapping assumed by descending order.
+- **Silberdistel**: Weinbegleitung Premium 6 Gänge 111 held, the note says it is inferred or a range: PDF text layout is scrambled; pairing-to-course mapping assumed by descending order.
+- **Silberdistel**: Weinbegleitung Klassik 6 Gänge 66 held, the note says it is inferred or a range: PDF text layout is scrambled; pairing-to-course mapping assumed by descending order.
+- **Silberdistel**: Alkoholfreie Begleitung 6 Gänge 36 held, the note says it is inferred or a range: PDF text layout is scrambled; pairing-to-course mapping assumed by descending order.
+- **Silberdistel**: Weinbegleitung Premium 5 Gänge 92 held, the note says it is inferred or a range: PDF text layout is scrambled; pairing-to-course mapping assumed by descending order.
+- **Silberdistel**: Weinbegleitung Klassik 5 Gänge 55 held, the note says it is inferred or a range: PDF text layout is scrambled; pairing-to-course mapping assumed by descending order.
+- **Silberdistel**: Alkoholfreie Begleitung 5 Gänge 30 held, the note says it is inferred or a range: PDF text layout is scrambled; pairing-to-course mapping assumed by descending order.
+- **Sparkling Bistro**: Gustostückerl Menü 150 from restaurantsparklingbistro.de, not the venue's own site (restaurantsparklingbistro.com)
+- **Sparkling Bistro**: Marktmenü 85 from restaurantsparklingbistro.de, not the venue's own site (restaurantsparklingbistro.com)
+- **Speiseberg**: 8-Gang-Menü 165.00 from bergschenke-halle.com, not the venue's own site (speiseberg.com)
+- **Speiseberg**: Weinbegleitung 75.00 from bergschenke-halle.com, not the venue's own site (speiseberg.com)
+- **Speiseberg**: alkoholfreie Begleitung 55.00 from bergschenke-halle.com, not the venue's own site (speiseberg.com)
+- **Stadtpfeiffer**: Begleitung alkoholfrei / Wein (6 Gänge) 84 held, the note says it is inferred or a range: 0,1 l per course; amount matched to course count by order on page
+- **Stadtpfeiffer**: Begleitung alkoholfrei / Wein (5 Gänge) 72 held, the note says it is inferred or a range: 0,1 l per course; amount matched to course count by order on page
+- **Stadtpfeiffer**: Begleitung alkoholfrei / Wein (4 Gänge) 60 held, the note says it is inferred or a range: 0,1 l per course; amount matched to course count by order on page
+- **Stadtpfeiffer**: Begleitung alkoholfrei / Wein (3 Gänge) 48 held, the note says it is inferred or a range: 0,1 l per course; amount matched to course count by order on page
+- **Steins Traube**: Menu Kabinett 91: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Steins Traube**: Menu Kabinett wine pairing 41: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Steins Traube**: Menu Auslese 185 unclear: Printed split by markup as "18 5" on both language URLs; reading 185 not certain
+- **Steins Traube**: Menu Auslese wine pairing 81: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Storchen**: Der große Storch Menü 3 Gang 94: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Storchen**: Der große Storch Menü 4 Gang 118: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Storchen**: Der große Storch Menü 5 Gang 142: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Storchen**: Der große Storch Menü 7 Gang komplett 178: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Storchen**: Der Gemüse Storch Menü 3 Gang 84: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Storchen**: Der Gemüse Storch Menü 4 Gang 102: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Storchen**: Der Gemüse Storch Menü 5 Gang 120: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Storchen**: Der Gemüse Storch Menü 6 Gang 134: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Storchen**: Mittags-Menü 3 Gang mit Suppe 52: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Storchen**: Mittags-Menü 3 Gang mit Vorspeise 58: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Tante Anna**: Menü 195: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Tante Anna**: Menü 180: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Tante Anna**: Weinbegleitung 72: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Tante Anna**: Weinbegleitung 62: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **the dune**: the dune menu 299: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **the dune**: the dune four course menu 199: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **tulus lotrek**: MENU (omnivor oder vegetarisch) 239: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **tulus lotrek**: Getränkebegleitung mit Alkohol 137: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **tulus lotrek**: Getränkebegleitung alkoholfrei 99: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Veles**: Weinauswahl 70 held, the note says it is inferred or a range: 'Weinauswahl: 70 - 120 €'
+- **Veles**: Weinauswahl 120 held, the note says it is inferred or a range: 'Weinauswahl: 70 - 120 €'
+- **Werners Restaurant**: Vegetarisches Schloss Menü 5-Gang 115 unclear: PDF text: als 5-Gang Menü 145 € │ 115 € | Weinbegleitung 82 € als 6-Gang Menü 158 € │ 129 € | Weinbegleitung 94 €, under headings Schloss Eberstein Menü and Veg
+- **Werners Restaurant**: Vegetarisches Schloss Menü 6-Gang 129 unclear: PDF text: als 5-Gang Menü 145 € │ 115 € | Weinbegleitung 82 € als 6-Gang Menü 158 € │ 129 € | Weinbegleitung 94 €, under headings Schloss Eberstein Menü and Veg
+- **Wielandshöhe**: Menü mittags 4 Gänge 130: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Wielandshöhe**: Menü abends 5 Gänge ohne Käse 150: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Wielandshöhe**: Menü abends 6 Gänge 160: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Wirtshaus Meyers Keller**: Menü Grenzenlos (Einstieg, Ausklang und ein Herzstück) 195: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Wirtshaus Meyers Keller**: Wirtshaus-Menü: Rieser Culatello Riserva und 6 Gänge 99: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Wirtshaus Meyers Keller**: Braten-Menü zum Teilen 89: no currency sign on the page; held until bare amounts on German menus are decided to be euros
+- **Zur Post**: Gourmetmenü 6 Gänge 165 from hotel-restaurant-zur-post.de, not the venue's own site (zurpost.eu)
+- **Zur Post**: Gourmetmenü 5 Gänge (ohne Languste) 145 from hotel-restaurant-zur-post.de, not the venue's own site (zurpost.eu)
+- **Zur Post**: Gourmetmenü 4 Gänge (ohne Raviolo & Languste) 125 from hotel-restaurant-zur-post.de, not the venue's own site (zurpost.eu)
+- **Zur Post**: Vegetarisches Menü 6 Gänge 165 from hotel-restaurant-zur-post.de, not the venue's own site (zurpost.eu)
+- **Zur Post**: Vegetarisches Menü 5 Gänge 145 from hotel-restaurant-zur-post.de, not the venue's own site (zurpost.eu)
+- **Zur Post**: Vegetarisches Menü 4 Gänge 125 from hotel-restaurant-zur-post.de, not the venue's own site (zurpost.eu)
+- **Zur Post**: Weinbegleitung 4 Gang 75 from hotel-restaurant-zur-post.de, not the venue's own site (zurpost.eu)
+- **Zur Post**: Weinbegleitung 5 Gang 90 from hotel-restaurant-zur-post.de, not the venue's own site (zurpost.eu)
+- **Zur Post**: Weinbegleitung 6 Gang 105 from hotel-restaurant-zur-post.de, not the venue's own site (zurpost.eu)
+- **Zur Post**: Entenmenü 2026 139 from hotel-restaurant-zur-post.de, not the venue's own site (zurpost.eu)
+
+## Booking (39)
+
+- **rest_2012**: code not in the German input list; dropped
+- **rest_2023**: code not in the German input list; dropped
+- **rest_1869**: code not in the German input list; dropped
+- **Schwarzwaldstube**: not a web address: mailto:reservations@traube-tonbach.de
+- **Meierei Dirk Luther**: not a web address: mailto:restaurant@alter-meierhof.de
+- **bianc**: unclear: No website in input.
+- **Jante**: unclear: Page embeds an online reservation widget; provider not identifiable from the scraped page. Also email info@jante-restaurant.de and phone 15:00 to 18:00.
+- **Gourmetrestaurant Dichter**: unclear: Reservation button is a t1p.de short link; target platform not resolved without following it.
+- **Courtier**: unclear: No website in input.
+- **AURA by Alexander Herrmann & Tobias Bätz**: unclear: Page shows a Tisch buchen control with an aleno widget label; widget link itself not captured. Platform likely aleno.
+- **1789**: not a web address: mailto:reservations@traube-tonbach.de
+- **Ahlmanns**: unclear: Site says book online on its own page (provider not identifiable from scrape); also phone 0431 88 11-0 and ahlmanns@kieler-kaufmann.de; same-day bookings by pho
+- **Alt Wyk**: unclear: Online booking for up to 6 on own page; widget not rendered, platform not identified. Larger groups by email or phone.
+- **Arc Restaurant**: unclear: Homepage embeds an "Online reservation / Reserve a table" widget whose provider could not be read (site blocks raw fetch); email reservations@arcrestaurant.de f
+- **Buchner Welchenberg 1658**: unclear: No booking link found; homepage asks for reservations without naming a channel, says it is not reachable by phone Monday to Wednesday and gives info@buchner-wel
+- **Cølbo**: unclear: Page embeds an online reservation system with waiting list; provider not identifiable from the scrape. Fully booked until end of April 2027.
+- **Cookies Cream**: not a web address: tel:+4930680730448
+- **Das Philippin**: unclear: No reservation link, widget or instruction found on homepage or Der Abend page.
+- **Der Zauberlehrling**: unclear: Link 'Reservation restaurant' found, but the page redirects and could not be read, so the platform is unknown.
+- **Eckert | Fine Dining**: unclear: "Tisch reservieren" button is script-driven and no booking URL could be read; Speisekarten page says reservations via +49 7624 91720.
+- **Epicures**: unclear: No table reservation route found on the pages read; Anfragen und Buchen leads to the hotel booking engine
+- **Frieda**: unclear: Widget opened via a #zc-action-open link (Zenchef trigger pattern); provider not named in page text. Email not for reservations.
+- **Gourmetrestaurant "fine dining RS"**: unclear: Linked 'Tischreservierung' page on the hotel site; the page itself was not opened, so the system behind it is not verified.
+- **halbedel's Gasthaus**: unclear: Contact page text is an image; no readable booking information.
+- **Heiderand**: unclear: Reserviere einen Tisch button opens a widget whose provider could not be identified from the scraped page; phone +49 351 268 31 66.
+- **Irma la Douce**: unclear: The RESERVIERUNG button target was not captured; special menus link to OpenTable experiences (rid 180954), so OpenTable is likely but not confirmed for regular 
+- **La Vallée Verte**: unclear: Page embeds an online table reservation widget; provider not named on the scraped page. Phone 05654 9870 and lvv@hohenhaus.de also given.
+- **Le Jardin de France im Stahlbad**: unclear: Online reservation widget embedded on the site; provider name not printed in the scraped text, voucher shop is shop.zenchef.com; phone 07221 3007860
+- **L'étable**: unclear: Site asks for reservations but gives no booking link for the restaurant; only the hotel phone 06621 1890
+- **Malathounis**: not a web address: mailto:info@malathounis.de
+- **Marcel von Winckelmann**: unclear: 'Online reservieren' button present but its target was not captured; phone and email also offered.
+- **maximilian lorenz**: unclear: Online booking tool embedded on own page; provider not named in page text. Groups from 8 by email.
+- **Oben**: unclear: Bookings only via the booking tool on the homepage; provider not identifiable from the scraped page. Window opens on the 1st of each month for six months ahead;
+- **Pottkind**: unclear: Site mentions an online reservation but no booking link was found in the pages read; phone 0221 42318030.
+- **Restaurant Mohn**: unclear: Site refers to its own Reservierungsfunktion (with waiting list and gift vouchers); provider not identifiable from the scraped page. Email and phone also given.
+- **Rüssel's Landhaus**: not a web address: mailto:info@ruessels-landhaus.de
+- **Sahila - The Restaurant**: unclear: Booking tool embedded on own page; provider not named in page text. Over 10 guests by email.
+- **Schlossberg**: not a web address: mailto:reservierung@hotel-sackmann.de
+- **Schwitzer's Gourmet-Restaurant**: unclear: Own reservation page; the embedded widget did not render, platform not identified. Phone 07243 354850 also given.
+
+## Opened (22)
+
+- **CODA Dessert Dining**: 2016-01-01 unclear: "konzipiert" (conceived) rather than opened; site also promotes "10 years of CODA"
+- **Tantris**: 1971-01-01 held back, may not be this restaurant's opening: "Seit 1971 bewegt Tantris die Kulinarik in Deutschland." Refers to the Tantris house, reopened after renovation as Tantris Maison Culinaire.
+- **Cœur D'Artichaut**: 2019-01-01 unclear: Derived: about 3.5 years before April 2023 points to late 2019. Not stated as a date.
+- **Alte Baiz**: 2018-01-01 held back, may not be this restaurant's opening: "empfängt der Grüne Wald seine Gäste seit 2018 im modern-traditionellem Ambiente zweier gastronomischer Bereiche" Reopening of the Grüner Wald inn after renovation; Alte Baiz is one of the two areas.
+- **bi:braud**: 2014-01-01 held back, may not be this restaurant's opening: "Alina Meissner-Bebrout hat das bibraud 2014 gegründet" Founded 2014 at the former address; moved to Kohlgasse 6 in 2026.
+- **Buchner Welchenberg 1658**: 1658-01-01 unclear: Refers to the house's tradition; family owned since 1882. Not a restaurant opening date.
+- **Das Philippin**: 1987-01-01 unclear: Refers to the Philippin house (cafe and Conditorei per its social links) since 1987, not necessarily the fine dining restaurant.
+- **Gabelspiel**: 2016-11-01 unclear: Derived: tenth anniversary in November 2026 (page updated November 2026). Not stated as a date.
+- **Gasthof Alex**: 1886-01-01 unclear: Date refers to the family inn (Gasthof) tradition, not necessarily the current star restaurant.
+- **Genuss-Atelier**: 2014-01-01 held back, may not be this restaurant's opening: "In 2014, we did just that and went into business for ourselves with our own restaurant in Dresden." Also: Since 2014 Siblings Marcus & Nicole Blonkowski
+- **Gourmetrestaurant Berlins Krone**: 2026-11-25 unclear: Rename and move into a new dining room in the same hotel, not a first opening; Berlins Krone ran 13 years before
+- **Gourmet-Restaurant Der Butt**: 2016-03-01 unclear: Date the restaurant has been at its current location in the pavilion, not necessarily its first opening.
+- **Ich weiß ein Haus am See**: 1994-01-01 held back, may not be this restaurant's opening: "Von 1994 – 2004 schwang Michael Laumen – als Autodidakt – den Kochlöffel für das neu gegründete Hotel & Restaurant." 
+- **Nagaya**: 2003-01-01 held back, may not be this restaurant's opening: "Im Jahr 2003 eröffnete er sein erstes Restaurant in der Düsseldorfer Altstadt" Moved to Klosterstrasse in 2009 (Mit dem Umzug des Restaurants NAGAYA in die Klosterstrasse im Jahr 2009).
+- **Nose & Belly**: 2020-01-01 held back, may not be this restaurant's opening: "Im Jahr 2020 sind wir gestartet" Homepage also: restaurant since 2020 and Nose & Belly eröffnet am 02.06.2020 (worded as a reopening, so day not used)
+- **Orangerie**: 1994-01-01 unclear: States star-level cooking since 1994 and "seit über 30 Jahren"; not explicitly the opening date.
+- **Rüssel's Landhaus**: 1992-01-01 unclear: Seit 1992 refers to awards; the text adds a star followed months after the opening year, so opening is probably 1991 or 1992. Not stated.
+- **Schwabenstube**: 1897-01-01 unclear: Refers to the Adler Asperg family business (news headline), not the Schwabenstube restaurant itself
+- **Silberdistel**: 2010-01-01 unclear: Auto-translated page; says open to outside guests since 2010, not necessarily when it opened.
+- **Yoshi by Nagaya**: 2017-01-01 unclear: Shared homepage says 2016 eröffnete Nagaya sein zweites Restaurant, YOSHI. Conflict.
+- **Zur Post**: 1972-10-01 unclear: Family tenure of the house, not the gourmet restaurant's opening.
+- **ZUR WEINSTEIGE**: 1955-01-01 unclear: Navigation item under "Das Haus"; refers to the family hotel and restaurant as a house, not specifically the current gourmet restaurant. Page itself not read.
+
+## Bios (10)
+
+- **Laudensacks Gourmet Restaurant**: no bio: Held back: restaurant closes at this address on 31.12.2026 and moves to Grand Hotel Kaiserhof Victoria in 2027; text would need rewriting for the new location. Chef name spelled Frederik Desch on the 
+- **Courtier**: no bio: No website in input; nothing to read.
+- **KUNO 1408**: no bio: Site says a six-course seasonal menu with optional cheese but names no dishes or products on the current menu; too little for a bio.
+- **pars Restaurant**: no bio: Held back: the site names only one dish (sourdough with Schmalz), and the restaurant announces its last evening on 20 December 2026.
+- **halbedel's Gasthaus**: no bio: Site text is image-only; nothing readable to base a bio on.
+- **Nagaya**: no bio: Listed site nagaya.de was down; text from the shared Nagaya and Yoshi Wix site. No dishes named because the current menu is published only as an image.
+- **Seven Swans**: no bio: Site gives too little: no descriptive text and no dishes, only a surprise menu price list and the booking widget.
+- **bianc**: no bio: No website in input, so no venue text to work from.
+- **HAEBEL**: no bio: Site is under construction with no description or menu; restaurant announced it closes 31.12.2026.
+- **LECH-LINE**: no bio: Current menu dishes are published only as images (Fine Dining and Gourmet Bistro menus), so no dishes can be named from text; bio left empty

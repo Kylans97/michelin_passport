@@ -1,0 +1,5 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_2014,Mühlenhelle,2007-04-01,month,Vor 20 Jahren haben wir im April eröffnet! (event 25 April 2027; 2027 - unser Jubiläumsjahr! Schon 20 Jahre betreiben wir nun die Mühlenhelle!),https://www.muehlenhelle.de/,2026-12-04,confirmed,Year derived from the 2027 twentieth-anniversary wording on the events list.
+rest_1931,HAEBEL,2011-01-01,year,DEPUIS 2011,https://www.haebel.hamburg/,2026-12-04,confirmed,
+rest_1942,Heimatjuwel,2016-01-01,year,Zehn Jahre Heimatjuwel. Zehn Jahre Entwicklung. 2016 haben wir uns bewusst auf den Weg gemacht.,https://heimatjuwel.de/,2026-12-04,confirmed,
+rest_2115,Zeik,2018-01-01,year,Seit 2018 steht das Zeik für eine moderne Sterneküche,https://zeik.de/,2026-12-04,confirmed,

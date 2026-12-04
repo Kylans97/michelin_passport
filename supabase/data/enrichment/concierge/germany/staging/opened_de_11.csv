@@ -1,0 +1,6 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1910,ESS ATELIER STRAUSS,2011-01-01,year,Seit der Eröffnung im Herbst 2011,https://www.loewen-strauss.de/de/kulinarik/ess-atelier-strauss/,2026-12-04,confirmed,Autumn 2011.
+rest_2103,Waidwerk,2018-01-01,year,"In 2018, the Waidwerk restaurant opened at the Gasthaus Rottner.",https://www.waidwerk-restaurant.de/,2026-12-04,confirmed,Page served in English via translation widget.
+rest_2069,Silberdistel,2010-01-01,year,Open to outside guests since 2010,https://www.sonnenalp.de/gourmetrestaurant-silberdistel,2026-12-04,unclear,"Auto-translated page; says open to outside guests since 2010, not necessarily when it opened."
+rest_1876,Buchner Welchenberg 1658,1658-01-01,year,Tradition seit 1658,https://www.buchner-welchenberg.de/,2026-12-04,unclear,Refers to the house's tradition; family owned since 1882. Not a restaurant opening date.
+rest_2117,Zur Post,1972-10-01,month,Seit Oktober 1972 Seit über 50 Jahre Familie Wilbrand im Hotel Restaurant zur Post.,https://www.hotel-restaurant-zur-post.de/,2026-12-04,unclear,"Family tenure of the house, not the gourmet restaurant's opening."
