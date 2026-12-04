@@ -1,6 +1,8 @@
 # The concierge: plan and groundwork
 
-Status: **groundwork in progress, nothing applied.** Written 2026-12-04.
+Status: **database foundation applied to production 2026-12-04**
+(`20261102390000`); facts staged for review, nothing imported; no screen
+yet. Written 2026-12-04.
 
 Product owner, 2026-12-04: "Merge it and start working on it. I think for
 now we don't want to book for people but that could be something in the
