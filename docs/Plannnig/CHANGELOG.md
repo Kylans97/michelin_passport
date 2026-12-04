@@ -8,6 +8,10 @@ The format follows Keep a Changelog.
 
 ## Unreleased
 
+## v1.15.0 (61) — 2026-12-04
+
+TestFlight build for the product owner: the Mantelier Concierge (what's the occasion with photographs, something in particular, drawn cuisines with an open field, when and for how many, the day's hours and prices on editorial cards, Not for me, and a memory of what a member usually asks), the post-visit mood question, arrival times, Explore renamed Discover, three features before a new account is asked anything, the candlelit login, and everything in 1.15.0 (60), which stayed TestFlight only. Schema diff against production before the bump: the dump differs only in how Postgres versions print `EXTRACT(day ...)` in two checks; buckets, storage and auth policies, triggers and RLS identical; 228 migrations, local and remote in agreement.
+
 ### Added
 - The concierge, in the app (product owner, 2026-12-04: "No let's start with your four points on how to make it work + set the measurements in place", and earlier "it has to be super easy to work and intuitive"). Discover opens with one card, "Where shall we go?", into a full-screen concierge: three tappable questions (what the evening is for, from eight moods or Surprise me; what to eat, or Anything; where: near me, a trip within 60 days, a city, the home country, anywhere), the member's own vegetarian or vegan preference shown and easy to set aside, then three to five places, each with one plain reason ("Recommended by Sophie", "Like Tacite, which you loved"), Book (the venue's own booking link, opened outside the app) and Save. The answers stay as chips that jump back to that question; results can be shared as text. With too few places it says "We don't know enough places for this yet" and offers one way to widen. Ships with the next build; it needs migration 20261102400000 for the log, and is empty before the suggestion function exists. 18 widget and unit tests.
 - From Thursday to Saturday the Discover card is the weekend note: "Plans for the weekend?", then on Saturday "Where shall we go tonight?". No notification and no badge.
@@ -49,6 +53,10 @@ The format follows Keep a Changelog.
 
 ### Fixed
 - Tests: `LoginBackdrop.motion` is off in `flutter_test_config.dart`, because a backdrop that loops forever would keep every `pumpAndSettle` in the auth tests from settling; its own test turns it on and checks the dissolve, the loop and Reduce Motion.
+
+## v1.15.0 (60) — 2026-12-02
+
+TestFlight build for the product owner while 1.14.0 (59) is in App Review: For you within reach, calmer Explore without reason lines, Instagram on event pages and starting handles, the Mantelier Selection line in search, and hours and price at a glance.
 
 ### Changed
 - A restaurant's hours and price moved from the foot of its page to just under Been here, Plan, Add to list and Share (product owner, 2026-12-02: "nu komen de opening hours en prijs helemaal onderaan te staan, maar is dat logisch? Dat wil je juist wat sneller zien", and "we zouden ook die 2 euro tekens klikbaar kunnen maken en dat je dan de uitleg krijgt + die menu prijs van 85 euro"). `VenueGlance` shows one quiet line each, "Today 18:00–20:30" (or "Closed today", a closure covering today included) and "€€ · Menus from €85". Tapping the first opens the whole week with upcoming closures; tapping the second opens every confirmed menu the restaurant publishes (dinner first, then lunch and pairings, cheapest first; new `RestaurantPriceRepository.loadMenus`), what each band means with this one marked, and on what basis the band is set. Never gold. Location & contact keeps the map, address, Directions, Website, Instagram and Call; the hours and price no longer repeat there, and `VenuePriceSection` is gone. "Today" is the device's day. Seen in the simulator on Album, both sheets opened.
