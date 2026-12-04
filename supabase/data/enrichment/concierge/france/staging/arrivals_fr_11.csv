@@ -1,0 +1,16 @@
+restaurant_code,name,weekday,slot,wording,first_time,last_time,quote,source_url,checked_on,certainty,notes
+rest_0908,Ginko,,1,arrival,12:15,13:00,Nous accueillons le midi de 12h15 à 13h (fermeture 16h) et le soir de 19h30 à 21h (fermeture 00h),https://www.ginkorestaurant.fr/reservations-bons-cadeau,2026-12-04,unclear,Weekdays not stated plainly; see hours note.
+rest_0908,Ginko,,2,arrival,19:30,21:00,Nous accueillons le midi de 12h15 à 13h (fermeture 16h) et le soir de 19h30 à 21h (fermeture 00h),https://www.ginkorestaurant.fr/reservations-bons-cadeau,2026-12-04,unclear,Weekdays not stated plainly; see hours note.
+rest_1495,Circle,2,1,arrival,12:00,13:15,Du mardi au samedi (hors mercredi midi et jeudi midi). Réservations de 12h à 13h15 et de 20h à 21h15,https://circlelyon.fr/,2026-12-04,confirmed,Reservation window.
+rest_1495,Circle,2,2,arrival,20:00,21:15,Du mardi au samedi (hors mercredi midi et jeudi midi). Réservations de 12h à 13h15 et de 20h à 21h15,https://circlelyon.fr/,2026-12-04,confirmed,Reservation window.
+rest_1495,Circle,3,2,arrival,20:00,21:15,Du mardi au samedi (hors mercredi midi et jeudi midi). Réservations de 12h à 13h15 et de 20h à 21h15,https://circlelyon.fr/,2026-12-04,confirmed,Reservation window.
+rest_1495,Circle,4,2,arrival,20:00,21:15,Du mardi au samedi (hors mercredi midi et jeudi midi). Réservations de 12h à 13h15 et de 20h à 21h15,https://circlelyon.fr/,2026-12-04,confirmed,Reservation window.
+rest_1495,Circle,5,1,arrival,12:00,13:15,Du mardi au samedi (hors mercredi midi et jeudi midi). Réservations de 12h à 13h15 et de 20h à 21h15,https://circlelyon.fr/,2026-12-04,confirmed,Reservation window.
+rest_1495,Circle,5,2,arrival,20:00,21:15,Du mardi au samedi (hors mercredi midi et jeudi midi). Réservations de 12h à 13h15 et de 20h à 21h15,https://circlelyon.fr/,2026-12-04,confirmed,Reservation window.
+rest_1495,Circle,6,1,arrival,12:00,13:15,Du mardi au samedi (hors mercredi midi et jeudi midi). Réservations de 12h à 13h15 et de 20h à 21h15,https://circlelyon.fr/,2026-12-04,confirmed,Reservation window.
+rest_1495,Circle,6,2,arrival,20:00,21:15,Du mardi au samedi (hors mercredi midi et jeudi midi). Réservations de 12h à 13h15 et de 20h à 21h15,https://circlelyon.fr/,2026-12-04,confirmed,Reservation window.
+rest_1497,Les Loges,2,2,arrival,19:15,20:45,Ouvert du mardi au samedi soir inclus - accueil de 19h15 à 20h45,https://courdesloges.com/fr/,2026-12-04,confirmed,
+rest_1497,Les Loges,3,2,arrival,19:15,20:45,Ouvert du mardi au samedi soir inclus - accueil de 19h15 à 20h45,https://courdesloges.com/fr/,2026-12-04,confirmed,
+rest_1497,Les Loges,4,2,arrival,19:15,20:45,Ouvert du mardi au samedi soir inclus - accueil de 19h15 à 20h45,https://courdesloges.com/fr/,2026-12-04,confirmed,
+rest_1497,Les Loges,5,2,arrival,19:15,20:45,Ouvert du mardi au samedi soir inclus - accueil de 19h15 à 20h45,https://courdesloges.com/fr/,2026-12-04,confirmed,
+rest_1497,Les Loges,6,2,arrival,19:15,20:45,Ouvert du mardi au samedi soir inclus - accueil de 19h15 à 20h45,https://courdesloges.com/fr/,2026-12-04,confirmed,

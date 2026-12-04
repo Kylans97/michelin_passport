@@ -1,0 +1,4 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1198,Le Carré d'Alethius,2010-01-01,year,"Ouvert en 2010, l'établissement s'articule autour d'un patio vitré baigné de lumière",https://www.lecarredalethius.com/fr/,2026-12-04,confirmed,
+rest_1462,L'Impulsif,2019-01-01,year,Ouvert en 2019 et situé au cœur de la ville,https://limpulsif-restaurant.com/fr/,2026-12-04,confirmed,
+rest_1099,Le Pily,2007-10-01,month,"En octobre 2007, Pierre et Lydie créent Le Pily",https://www.restaurant-le-pily.com/,2026-12-04,confirmed,Since moved to rue du Pont Tournant.

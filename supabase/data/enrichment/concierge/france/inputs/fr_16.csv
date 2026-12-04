@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_0997,Auguste,Paris,FR,https://www.restaurantauguste.fr/,1,yes,yes,yes
+rest_0940,Automne,Paris,FR,https://www.automne-akishige.com,1,yes,yes,yes
+rest_0986,Baieta,Paris,FR,https://restaurant-baieta-paris.fr/,1,yes,yes,yes
+rest_0971,Bellefeuille - Saint James Paris,Paris,FR,https://www.saint-james-paris.com/,1,yes,yes,yes
+rest_1426,Blanc,Paris,FR,https://www.blanc-paris.com,2,yes,yes,yes
+rest_1042,Chakaiseki Akiyoshi,Paris,FR,https://chakaiseki-akiyoshi.fr,1,yes,yes,yes
+rest_1033,Comice,Paris,FR,https://comice.paris/,1,yes,yes,yes
+rest_0941,Contraste,Paris,FR,https://www.contraste.paris/,1,yes,yes,yes
+rest_0963,Datil,Paris,FR,https://www.datil-restaurant.fr,1,yes,yes,yes
+rest_0980,David Toutain,Paris,FR,https://www.davidtoutain.com/,2,yes,yes,yes
+rest_1023,Divellec,Paris,FR,https://www.divellec-paris.fr/,1,yes,yes,yes
+rest_1027,Don Juan II,Paris,FR,https://donjuan2.yachtsdeparis.fr,1,yes,yes,yes
+rest_0967,Épicure,Paris,FR,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/epicure/,3,yes,yes,yes
+rest_0966,Épisodes,Paris,FR,https://www.episodes-paris.fr,1,yes,yes,yes
+rest_1530,ES,Paris,FR,https://es-restaurant.fr/,1,yes,yes,yes
+rest_1005,Espadon,Paris,FR,https://www.ritzparis.com/fr/hotel/paris/bars-restaurants/restaurant-espadon,1,yes,yes,yes
+rest_0959,FIEF,Paris,FR,https://fiefrestaurant.fr,1,yes,yes,yes
+rest_0943,Fleur de Pavé,Paris,FR,https://fleurdepave.com,1,yes,yes,yes
+rest_0947,Frédéric Simonin,Paris,FR,https://fredericsimonin.com/,1,yes,yes,yes
+rest_0962,Frenchie,Paris,FR,https://www.frenchie-restaurant.com,1,yes,yes,yes
+rest_0983,Gaya par Pierre Gagnaire,Paris,FR,https://restaurantgaya.com/,1,yes,yes,yes
+rest_1030,Geoélia,Paris,FR,https://geoelia.com/,1,yes,yes,yes
+rest_0951,Géosmine,Paris,FR,https://www.geosmine.com,1,yes,yes,yes
+rest_1002,Granite,Paris,FR,https://www.granite.paris,1,yes,yes,yes
+rest_1011,Guy Savoy,Paris,FR,https://www.guysavoy.com,2,yes,yes,yes

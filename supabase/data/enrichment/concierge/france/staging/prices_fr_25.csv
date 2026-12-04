@@ -1,0 +1,118 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1431,Jean Sulpice,dinner_menu,8 étapes,320,€,8,,,,https://www.perebise.com/restaurant-jean-sulpice/carte-et-menus-gastronomiques/,2026-12-04,confirmed,
+rest_1431,Jean Sulpice,other,6 étapes,280,€,6,,,,https://www.perebise.com/restaurant-jean-sulpice/carte-et-menus-gastronomiques/,2026-12-04,confirmed,"Page prints 'Uniquement au déjeuner hors weekend et jours fériés' after the two menus; which menu it applies to is not clear, so kind left as other."
+rest_1431,Jean Sulpice,pairing,Accord Vin 8 verres,230,€,,,yes,,https://www.perebise.com/restaurant-jean-sulpice/carte-et-menus-gastronomiques/,2026-12-04,confirmed,8 glasses of wine
+rest_1431,Jean Sulpice,pairing,Accord Vin 6 verres,200,€,,,yes,,https://www.perebise.com/restaurant-jean-sulpice/carte-et-menus-gastronomiques/,2026-12-04,confirmed,6 glasses of wine
+rest_1432,L'Auberge de Montmin,dinner_menu,Menu unique,300,€,,yes,,,https://aubergedemontmin.com/fr/situation-acces.html,2026-12-04,confirmed,Single menu served at lunch and dinner; seasonal page also says 300 euros per person
+rest_1567,L'Or Bleu,dinner_menu,Menu L'Or Bleu,165,€,6,yes,,,https://tiara-miramar-beach-resort.com/wp-content/uploads/2026/02/Menu-LOr-Bleu-2026.pdf,2026-12-04,confirmed,"Tarifs 2026, per person, taxes and service included. Pairing of figure to menu corroborated by the site's gift voucher range L'Or Bleu Gourmet 165 to 280 €."
+rest_1567,L'Or Bleu,dinner_menu,Menu Signature,195,€,8,yes,,,https://tiara-miramar-beach-resort.com/wp-content/uploads/2026/02/Menu-LOr-Bleu-2026.pdf,2026-12-04,confirmed,Tarifs 2026. Corroborated by gift voucher range L'Or Bleu Signature 195 to 330 €.
+rest_1567,L'Or Bleu,pairing,Menu L'Or Bleu avec accord mets et vins,280,€,6,yes,yes,,https://tiara-miramar-beach-resort.com/wp-content/uploads/2026/02/Menu-LOr-Bleu-2026.pdf,2026-12-04,confirmed,"Total price of the menu with food and wine pairing, not the pairing alone"
+rest_1567,L'Or Bleu,pairing,Menu Signature avec accord mets et vins,330,€,8,yes,yes,,https://tiara-miramar-beach-resort.com/wp-content/uploads/2026/02/Menu-LOr-Bleu-2026.pdf,2026-12-04,confirmed,"Total price of the menu with food and wine pairing, not the pairing alone"
+rest_1306,Mareluna,other,Yes I Know My Way,175,none,6,yes,,,https://hapi.mmcreation.com/hapidam/e7e622c0-8e85-46f2-8c93-726b471559ae/Carte%20Mareluna.pdf.pdf.pdf,2026-12-04,confirmed,PDF prints '175 par personne' with no currency sign; prix nets TTC service compris
+rest_1306,Mareluna,other,Je So Pazz,210,none,8,yes,,,https://hapi.mmcreation.com/hapidam/e7e622c0-8e85-46f2-8c93-726b471559ae/Carte%20Mareluna.pdf.pdf.pdf,2026-12-04,confirmed,No currency sign on the page
+rest_1306,Mareluna,other,Terra Mia,145,none,6,yes,,,https://hapi.mmcreation.com/hapidam/e7e622c0-8e85-46f2-8c93-726b471559ae/Carte%20Mareluna.pdf.pdf.pdf,2026-12-04,confirmed,No currency sign on the page; theme of the menu not stated
+rest_1160,Ursus,dinner_menu,3653 m,208,€,,,,,https://maison-bouvier.com/assets/cartes/carte-ursus-ete-26.pdf,2026-12-04,unclear,Menu PDF file is named carte-ursus-ete-26 (summer 2026); unclear whether it applies to the winter season that opens 5 December. Course count not stated.
+rest_1160,Ursus,dinner_menu,1874 m,168,€,,,,,https://maison-bouvier.com/assets/cartes/carte-ursus-ete-26.pdf,2026-12-04,unclear,Same caveat: PDF file named for summer 2026.
+rest_0895,Assiette Champenoise,other,Saveur,295,€,6,,,,https://www.assiettechampenoise.com/restaurant/,2026-12-04,confirmed,Six items listed including cheese and dessert; menus change regularly
+rest_0895,Assiette Champenoise,pairing,"Saveur, Expérience Champagne et vins de grands vignerons français",185,€,,,yes,,https://www.assiettechampenoise.com/restaurant/,2026-12-04,confirmed,Pairing for Saveur
+rest_0895,Assiette Champenoise,other,Saveur Potagère (végétarien),295,€,6,,,,https://www.assiettechampenoise.com/restaurant/,2026-12-04,confirmed,Vegetarian menu
+rest_0895,Assiette Champenoise,pairing,"Saveur Potagère, Expérience Champagne et vins",185,€,,,yes,,https://www.assiettechampenoise.com/restaurant/,2026-12-04,confirmed,
+rest_0895,Assiette Champenoise,other,Truffe blanche d'Alba,595,€,6,,,,https://www.assiettechampenoise.com/restaurant/,2026-12-04,confirmed,Seasonal white truffle menu
+rest_0895,Assiette Champenoise,lunch_menu,,175,€,,,,,https://www.assiettechampenoise.com/restaurant/,2026-12-04,confirmed,"Menu composed by the market, 'valable uniquement le midi en semaine (lundi, jeudi et vendredi)'; menu name not printed beside the price (tab list suggests Goût, not matched)"
+rest_0895,Assiette Champenoise,pairing,Accord vins (lunch menu),85,€,,,yes,,https://www.assiettechampenoise.com/restaurant/,2026-12-04,unclear,Printed directly after the weekday lunch menu; attribution by position only
+rest_0895,Assiette Champenoise,other,,395,€,,,,,https://www.assiettechampenoise.com/restaurant/,2026-12-04,unclear,"Price printed under 'Composé au gré du marché, de la nature', menu name not beside it (tabs Émotion, Saveur, Goût, Expérience Krug, Saveur Potagère, Truffe blanche); not matched by order"
+rest_0895,Assiette Champenoise,pairing,Expérience champagnes et vins de grands vignerons adorés,255,€,,,yes,,https://www.assiettechampenoise.com/restaurant/,2026-12-04,unclear,Pairing whose menu is not named beside it
+rest_1340,Shanael,lunch_menu,"L'éphémère, entrée/plat ou plat/dessert",49,€,2,,,,https://www.shanael.com/la-carte/,2026-12-04,confirmed,"Weekday lunch, menu presented orally"
+rest_1340,Shanael,lunch_menu,"L'éphémère, entrée/plat/dessert",59,€,3,,,,https://www.shanael.com/la-carte/,2026-12-04,confirmed,Weekday lunch
+rest_1340,Shanael,dinner_menu,L'instant,95,€,4,,,,https://www.shanael.com/la-carte/,2026-12-04,confirmed,Evenings on weekdays and Saturday; cheese supplement 21 €
+rest_1340,Shanael,pairing,"L'instant, accord mets & vins",58,€,,,yes,,https://www.shanael.com/la-carte/,2026-12-04,confirmed,Sur 3 temps
+rest_1340,Shanael,dinner_menu,L'expression,135,€,5,,,,https://www.shanael.com/la-carte/,2026-12-04,confirmed,
+rest_1340,Shanael,pairing,"L'expression, accord mets & vins",69,€,,,yes,,https://www.shanael.com/la-carte/,2026-12-04,confirmed,Sur 4 temps
+rest_1340,Shanael,dinner_menu,L'expérience,165,€,7,,,,https://www.shanael.com/la-carte/,2026-12-04,confirmed,
+rest_1340,Shanael,pairing,"L'expérience, accord mets & vins",90,€,,,yes,,https://www.shanael.com/la-carte/,2026-12-04,confirmed,Sur 5 temps
+rest_1313,Acte 2 Yannick Delpech,lunch_menu,Menus déjeuner,48,€,,,,,https://yannickdelpech-acte2.fr/,2026-12-04,confirmed,"Printed as 'Menus déjeuner 48 € / 72 €', courses not stated"
+rest_1313,Acte 2 Yannick Delpech,lunch_menu,Menus déjeuner,72,€,,,,,https://yannickdelpech-acte2.fr/,2026-12-04,confirmed,Second lunch menu price
+rest_1313,Acte 2 Yannick Delpech,lunch_menu,Formule déjeuner du vendredi,58,€,3,,yes,,https://yannickdelpech-acte2.fr/,2026-12-04,confirmed,"Entrée/plat/dessert, 1 glass of wine, filtered water and coffee included; Friday only"
+rest_1313,Acte 2 Yannick Delpech,other,Balade gustative (menu découverte),135,€,,,,,https://yannickdelpech-acte2.fr/,2026-12-04,confirmed,Listed at lunch and at dinner
+rest_1313,Acte 2 Yannick Delpech,pairing,Accords mets-vins 3 verres,48,€,,,yes,,https://yannickdelpech-acte2.fr/,2026-12-04,confirmed,
+rest_1313,Acte 2 Yannick Delpech,pairing,Accords mets-vins 4 verres,58,€,,,yes,,https://yannickdelpech-acte2.fr/,2026-12-04,confirmed,
+rest_1317,Agapes,other,Menu du moment 6 Temps,75,€,6,,,,https://www.agapes-toulouse.fr/a-manger/,2026-12-04,confirmed,Site states the menu price becomes 84 € from January
+rest_1317,Agapes,lunch_menu,Menu du moment 4 Temps,59,€,4,,,,https://www.agapes-toulouse.fr/a-manger/,2026-12-04,confirmed,Uniquement samedi midi
+rest_1311,L'Écorce,lunch_menu,Saveurs du marché,39,€,3,,,,https://www.lecorce.com/carte-restaurant-gastronomique-toulouse/,2026-12-04,confirmed,"Tuesday to Friday lunch only, not Wednesday, not public holidays"
+rest_1311,L'Écorce,other,Initiation,69,€,4,,,,https://www.lecorce.com/carte-restaurant-gastronomique-toulouse/,2026-12-04,confirmed,"Lunch and dinner, 4 actes"
+rest_1311,L'Écorce,other,Gourmet,81,€,5,,,,https://www.lecorce.com/carte-restaurant-gastronomique-toulouse/,2026-12-04,confirmed,"Lunch and dinner, 5 actes"
+rest_1311,L'Écorce,other,Dégustation,94,€,6,,,,https://www.lecorce.com/carte-restaurant-gastronomique-toulouse/,2026-12-04,confirmed,"Lunch and dinner, 6 actes"
+rest_1311,L'Écorce,pairing,Accords mets et boissons 3 verres avec alcool,35,€,,,yes,,https://www.lecorce.com/carte-restaurant-gastronomique-toulouse/,2026-12-04,confirmed,
+rest_1311,L'Écorce,pairing,Accords mets et boissons 3 verres sans alcool,32,€,,,yes,,https://www.lecorce.com/carte-restaurant-gastronomique-toulouse/,2026-12-04,confirmed,Non-alcoholic
+rest_1311,L'Écorce,pairing,Accords mets et boissons 4 verres avec alcool,45,€,,,yes,,https://www.lecorce.com/carte-restaurant-gastronomique-toulouse/,2026-12-04,confirmed,
+rest_1311,L'Écorce,pairing,Accords mets et boissons 4 verres sans alcool,42,€,,,yes,,https://www.lecorce.com/carte-restaurant-gastronomique-toulouse/,2026-12-04,confirmed,Non-alcoholic
+rest_1314,Michel Sarran,lunch_menu,Capitole,85,€,3,,yes,,https://www.michel-sarran.com/fr/la-carte/,2026-12-04,confirmed,"Lunch only, not public holidays; wine and coffee included"
+rest_1314,Michel Sarran,dinner_menu,Les Soirées d'Automne,100,€,3,,no,,https://www.michel-sarran.com/fr/la-carte/,2026-12-04,confirmed,"Monday, Tuesday and Wednesday evenings; entrée, plat, dessert; hors boissons"
+rest_1314,Michel Sarran,other,Saveurs Occitanes,160,€,5,,,,https://www.michel-sarran.com/fr/la-carte/,2026-12-04,confirmed,
+rest_1314,Michel Sarran,other,"Surprise, La dégustation surprise",215,€,7,,,,https://www.michel-sarran.com/fr/la-carte/,2026-12-04,confirmed,"Four dishes, a cheese tasting and two desserts, for the whole table"
+rest_1314,Michel Sarran,pairing,"Surprise, L'accord mets, vins",305,€,7,,yes,,https://www.michel-sarran.com/fr/la-carte/,2026-12-04,confirmed,"Price of the Surprise menu with food and wine pairing (total, not the pairing alone)"
+rest_1318,SEPT,lunch_menu,Menu Découverte,98,€,,,,,https://www.restaurant-sept.fr/,2026-12-04,confirmed,Le midi
+rest_1318,SEPT,dinner_menu,Menu Dégustation,158,€,,,,,https://www.restaurant-sept.fr/,2026-12-04,confirmed,Le soir
+rest_1315,Stéphane Tournié - Les Jardins de l'Opéra,other,Menu Capitoul,82,€,4,,no,,https://lesjardinsdelopera.fr/restaurant-etoile/,2026-12-04,confirmed,Lunch and dinner; prix TTC hors boissons
+rest_1315,Stéphane Tournié - Les Jardins de l'Opéra,other,Menu Saveurs,122,€,7,,no,,https://lesjardinsdelopera.fr/restaurant-etoile/,2026-12-04,confirmed,"Whole table only, lunch and dinner"
+rest_1315,Stéphane Tournié - Les Jardins de l'Opéra,lunch_menu,Menu Opéra,52,€,3,,no,,https://lesjardinsdelopera.fr/restaurant-etoile/,2026-12-04,confirmed,"Entrée, terre ou mer et douceur; lunch Wednesday to Friday only"
+rest_1194,Le Puy Tilleul,other,Menu Tilia,70,Euros,3,,,,https://laboriedhelipse.com/wp-content/uploads/pdf/carte-le-puy-tilleul-automne-3-dec-2026-2.pdf,2026-12-04,confirmed,"Entrée, plat, dessert; cheese supplement 15 Euros"
+rest_1194,Le Puy Tilleul,other,Menu Aubier,100,Euros,6,,,,https://laboriedhelipse.com/wp-content/uploads/pdf/carte-le-puy-tilleul-automne-3-dec-2026-2.pdf,2026-12-04,confirmed,"Two starters, fish, meat, cheeses, dessert"
+rest_1194,Le Puy Tilleul,other,Menu Homard,130,Euros,,yes,,,https://laboriedhelipse.com/wp-content/uploads/pdf/carte-le-puy-tilleul-automne-3-dec-2026-2.pdf,2026-12-04,confirmed,"Lobster menu, course count not stated"
+rest_1194,Le Puy Tilleul,pairing,"Menu Homard, sélection de cinq verres de vins et champagnes",85,Euros,,yes,yes,,https://laboriedhelipse.com/wp-content/uploads/pdf/carte-le-puy-tilleul-automne-3-dec-2026-2.pdf,2026-12-04,confirmed,Five glasses
+rest_1194,Le Puy Tilleul,other,Table du Chef,130,Euros,6,yes,,,https://laboriedhelipse.com/wp-content/uploads/pdf/carte-le-puy-tilleul-automne-3-dec-2026-2.pdf,2026-12-04,confirmed,"In the kitchen, max 4 guests, reservation required"
+rest_1194,Le Puy Tilleul,lunch_menu,Menu Charmille,47,Euros,2,,,,https://laboriedhelipse.com/wp-content/uploads/pdf/carte-le-puy-tilleul-automne-3-dec-2026-2.pdf,2026-12-04,unclear,"Entrée/plat or plat/dessert; PDF says Thursday and Friday only, web page says Wednesday, Thursday and Friday; lunch or dinner not stated"
+rest_1141,Aux Terrasses,other,Menu Mets Encore...,135,€,8,,,,https://www.aux-terrasses.com/fr/restaurant-gastronomique-tournus/,2026-12-04,confirmed,
+rest_1141,Aux Terrasses,pairing,"Mets Encore, Hors des sentiers battus",220,€,8,,yes,,https://www.aux-terrasses.com/fr/restaurant-gastronomique-tournus/,2026-12-04,confirmed,Total price of the menu with that food and wine pairing
+rest_1141,Aux Terrasses,pairing,"Mets Encore, Jolis Climats",295,€,8,,yes,,https://www.aux-terrasses.com/fr/restaurant-gastronomique-tournus/,2026-12-04,confirmed,Total price of the menu with that food and wine pairing
+rest_1141,Aux Terrasses,pairing,"Mets Encore, Botanique (sans alcool)",190,€,8,,yes,,https://www.aux-terrasses.com/fr/restaurant-gastronomique-tournus/,2026-12-04,confirmed,Total price of the menu with that food and wine pairing; alcohol-free
+rest_1141,Aux Terrasses,other,Menu Pourquoi Pas...,95,€,6,,,,https://www.aux-terrasses.com/fr/restaurant-gastronomique-tournus/,2026-12-04,confirmed,Not served Saturday evening
+rest_1141,Aux Terrasses,pairing,"Pourquoi Pas, Hors des sentiers battus",160,€,6,,yes,,https://www.aux-terrasses.com/fr/restaurant-gastronomique-tournus/,2026-12-04,confirmed,Total price of the menu with that food and wine pairing
+rest_1141,Aux Terrasses,pairing,"Pourquoi Pas, Jolis Climats",215,€,6,,yes,,https://www.aux-terrasses.com/fr/restaurant-gastronomique-tournus/,2026-12-04,confirmed,Total price of the menu with that food and wine pairing
+rest_1141,Aux Terrasses,pairing,"Pourquoi Pas, Botanique (sans alcool)",135,€,6,,yes,,https://www.aux-terrasses.com/fr/restaurant-gastronomique-tournus/,2026-12-04,confirmed,Total price of the menu with that food and wine pairing; alcohol-free
+rest_1141,Aux Terrasses,lunch_menu,Menu Prémices,70,€,4,,,,https://www.aux-terrasses.com/fr/restaurant-gastronomique-tournus/,2026-12-04,confirmed,Tuesday to Friday lunch only
+rest_1141,Aux Terrasses,pairing,Menu Prémices avec Accord Mets/Vins,110,€,4,,yes,,https://www.aux-terrasses.com/fr/restaurant-gastronomique-tournus/,2026-12-04,confirmed,Total price of the menu with that food and wine pairing
+rest_1140,L'Écrin de Yohann Chapuis,other,"Menu Instant Surprise, Entrée + Plat + Epoisses ou Dessert",85,€,3,,,,https://www.restaurant-greuze.fr/lecrin-de-yohann-chapuis/,2026-12-04,confirmed,Not served on public holidays or feast days
+rest_1140,L'Écrin de Yohann Chapuis,other,"Menu Instant Surprise, Entrée + Plat + Epoisses et Dessert",100,€,4,,,,https://www.restaurant-greuze.fr/lecrin-de-yohann-chapuis/,2026-12-04,confirmed,Not served on public holidays or feast days
+rest_1140,L'Écrin de Yohann Chapuis,other,Menu Écrin,130,€,4,,,,https://www.restaurant-greuze.fr/lecrin-de-yohann-chapuis/,2026-12-04,confirmed,Quatre temps
+rest_1140,L'Écrin de Yohann Chapuis,other,Menu Signature,190,€,6,,,,https://www.restaurant-greuze.fr/lecrin-de-yohann-chapuis/,2026-12-04,confirmed,Six dishes listed
+rest_1140,L'Écrin de Yohann Chapuis,other,Menu Truffe Blanche d'Alba,295,€,5,,,,https://www.restaurant-greuze.fr/lecrin-de-yohann-chapuis/,2026-12-04,confirmed,"Seasonal, ephemeral"
+rest_1140,L'Écrin de Yohann Chapuis,other,Menu Gibiers,215,€,5,,,,https://www.restaurant-greuze.fr/lecrin-de-yohann-chapuis/,2026-12-04,confirmed,Game season menu
+rest_1295,Faventia,dinner_menu,"Tastes of the garrigue, 5 courses vegetarian menu",140,€,5,,no,,https://application.terre-blanche.com/restauration/le-faventia/diner/menus,2026-12-04,confirmed,"2026 season menu; service included, beverages in addition"
+rest_1295,Faventia,dinner_menu,"Mediterranean pathway, 5 courses menu",165,€,5,,no,,https://application.terre-blanche.com/restauration/le-faventia/diner/menus,2026-12-04,confirmed,2026 season menu
+rest_1295,Faventia,dinner_menu,"Mediterranean pathway, 7 courses menu",195,€,7,,no,,https://application.terre-blanche.com/restauration/le-faventia/diner/menus,2026-12-04,confirmed,2026 season menu; served for the whole table
+rest_1569,Manoir de Lan-Kerellec,other,Menu Découverte,125,€,5,,,,https://lankerellec.com/en/dining.html,2026-12-04,confirmed,"2 first courses, 2 main courses, 1 dessert"
+rest_1569,Manoir de Lan-Kerellec,other,Menu Dégustation,165,€,7,,,,https://lankerellec.com/en/dining.html,2026-12-04,confirmed,Includes lobster
+rest_1569,Manoir de Lan-Kerellec,other,Menu MLK,115,€,3,,,,https://lankerellec.com/en/dining.html,2026-12-04,confirmed,"One first course, one main, dessert or cheese"
+rest_1569,Manoir de Lan-Kerellec,lunch_menu,Menu Lunch,44,€,,,,from,https://lankerellec.com/en/dining.html,2026-12-04,confirmed,"'Started from 44 €', 2 or 3 courses, Thursday to Saturday except holidays"
+rest_1212,Le Vieux Logis,lunch_menu,Menu Éphémère,80,Euros,,yes,,,https://www.vieux-logis.com/wp-content/uploads/2026/10/Carte-et-menus-10.pdf,2026-12-04,confirmed,"Single menu for weekday lunch (Monday to Friday, not weekends), whole table"
+rest_1212,Le Vieux Logis,other,Balade Automnale,130,Euros,,,,,https://www.vieux-logis.com/wp-content/uploads/2026/10/Carte-et-menus-10.pdf,2026-12-04,confirmed,"Weekday dinner, weekend lunch and dinner"
+rest_1212,Le Vieux Logis,pairing,"Balade Automnale, la sélection des vins de notre sommelier",30,Euros,,,yes,,https://www.vieux-logis.com/wp-content/uploads/2026/10/Carte-et-menus-10.pdf,2026-12-04,confirmed,
+rest_1212,Le Vieux Logis,other,Balade Automnale sans le plat (*),100,Euros,,,,,https://www.vieux-logis.com/wp-content/uploads/2026/10/Carte-et-menus-10.pdf,2026-12-04,confirmed,Shorter version of the menu
+rest_1212,Le Vieux Logis,pairing,"Balade Automnale sans le plat, sélection du sommelier",25,Euros,,,yes,,https://www.vieux-logis.com/wp-content/uploads/2026/10/Carte-et-menus-10.pdf,2026-12-04,confirmed,
+rest_1212,Le Vieux Logis,other,Caprice Gourmand,160,Euros,7,,no,,https://www.vieux-logis.com/wp-content/uploads/2026/10/Carte-et-menus-10.pdf,2026-12-04,confirmed,"Two starters, two mains, cheese, two desserts; whole table; hors boissons"
+rest_1212,Le Vieux Logis,pairing,"Caprice Gourmand, Accord Mets et Vins",60,Euros,,,yes,,https://www.vieux-logis.com/wp-content/uploads/2026/10/Carte-et-menus-10.pdf,2026-12-04,confirmed,
+rest_1212,Le Vieux Logis,other,Cent pour Cent Végétal,90,Euros,,,no,,https://www.vieux-logis.com/wp-content/uploads/2026/10/Carte-et-menus-10.pdf,2026-12-04,confirmed,"Plant-based menu, hors boissons"
+rest_1568,La Table de L'Incomparable,lunch_menu,Menu Prélude,79,€,3,,,,https://hotel-lincomparable.com/fr/gastronomie.html,2026-12-04,confirmed,Lunch Thursday to Friday
+rest_1568,La Table de L'Incomparable,other,Menu Source,119,€,5,,,,https://hotel-lincomparable.com/fr/gastronomie.html,2026-12-04,confirmed,"Lunch Thursday to Sunday, dinner Thursday to Saturday"
+rest_1568,La Table de L'Incomparable,other,Menu Racine,149,€,8,,,,https://hotel-lincomparable.com/fr/gastronomie.html,2026-12-04,confirmed,"Dinner Thursday to Saturday, lunch Saturday and Sunday"
+rest_0914,Auberge de la Grive,lunch_menu,Menu Migration,55,€,3,,,,https://aubergedelagrive.com/media/original/carte-pour-site-2026-2027.pdf,2026-12-04,confirmed,"Lunch only, Wednesday to Friday"
+rest_0914,Auberge de la Grive,other,Menu Plume,85,€,4,,,,https://aubergedelagrive.com/media/original/carte-pour-site-2026-2027.pdf,2026-12-04,confirmed,Not Friday or Saturday evening
+rest_0914,Auberge de la Grive,other,Menu Grive,116,€,6,,,,https://aubergedelagrive.com/media/original/carte-pour-site-2026-2027.pdf,2026-12-04,confirmed,
+rest_1178,Maison Aribert,lunch_menu,Chemins de Traverses,170,€,,,no,,https://maisonaribert.com/la-table/menus-et-carte-gastronomique/,2026-12-04,confirmed,Friday lunch only
+rest_1178,Maison Aribert,other,Sentiers alpins,210,€,,,no,,https://maisonaribert.com/la-table/menus-et-carte-gastronomique/,2026-12-04,confirmed,Légume & Poisson
+rest_1178,Maison Aribert,other,Hauts plateaux,250,€,,,no,,https://maisonaribert.com/la-table/menus-et-carte-gastronomique/,2026-12-04,confirmed,"Légume, Poisson & Viande"
+rest_1238,La Table d'Uzès,lunch_menu,Petite Balade,65,€,4,,,,https://media.h8-collection.com/lmu/lamaisonduzes-menu-mars-2025.pdf,2026-12-04,confirmed,"Wednesday to Saturday lunch only, not public holidays"
+rest_1238,La Table d'Uzès,other,"Balade en Occitanie, 6 escales",135,€,6,,,,https://media.h8-collection.com/lmu/lamaisonduzes-menu-mars-2025.pdf,2026-12-04,confirmed,
+rest_1238,La Table d'Uzès,other,"Balade en Occitanie, 8 escales",165,€,8,,,,https://media.h8-collection.com/lmu/lamaisonduzes-menu-mars-2025.pdf,2026-12-04,confirmed,
+rest_1238,La Table d'Uzès,pairing,Accord mets et vins en 4 accords (8cl),80,€,,,yes,,https://media.h8-collection.com/lmu/lamaisonduzes-menu-mars-2025.pdf,2026-12-04,confirmed,
+rest_1238,La Table d'Uzès,pairing,Accord mets et vins en 6 accords,110,€,,,yes,,https://media.h8-collection.com/lmu/lamaisonduzes-menu-mars-2025.pdf,2026-12-04,confirmed,
+rest_1570,Frédéric Molina à Forêt Ivre,other,Les voies du Chablais,155,€,8,,,,https://maisonmolina.fr/la-carte-de-foret-ivre/,2026-12-04,confirmed,8 tableaux; all services except special evenings
+rest_1570,Frédéric Molina à Forêt Ivre,pairing,"Les voies du Chablais, accord mets et vins",95,€,,,yes,,https://maisonmolina.fr/la-carte-de-foret-ivre/,2026-12-04,confirmed,
+rest_1570,Frédéric Molina à Forêt Ivre,pairing,"Les voies du Chablais, accord mets et jus",85,€,,,yes,,https://maisonmolina.fr/la-carte-de-foret-ivre/,2026-12-04,confirmed,Juice pairing
+rest_1570,Frédéric Molina à Forêt Ivre,other,Explorer les sommets,135,€,6,,,,https://maisonmolina.fr/la-carte-de-foret-ivre/,2026-12-04,confirmed,Lunch and dinner except Friday and Saturday evening and special evenings
+rest_1570,Frédéric Molina à Forêt Ivre,pairing,"Explorer les sommets, accord mets et vins",85,€,,,yes,,https://maisonmolina.fr/la-carte-de-foret-ivre/,2026-12-04,confirmed,
+rest_1570,Frédéric Molina à Forêt Ivre,pairing,"Explorer les sommets, accord mets et jus",75,€,,,yes,,https://maisonmolina.fr/la-carte-de-foret-ivre/,2026-12-04,confirmed,Juice pairing
+rest_1570,Frédéric Molina à Forêt Ivre,lunch_menu,Au fil du Brevon,90,€,4,,,,https://maisonmolina.fr/la-carte-de-foret-ivre/,2026-12-04,confirmed,"Friday and Saturday lunch, not public holidays"
+rest_1570,Frédéric Molina à Forêt Ivre,pairing,"Au fil du Brevon, accord mets et vins",55,€,,,yes,,https://maisonmolina.fr/la-carte-de-foret-ivre/,2026-12-04,confirmed,
+rest_1570,Frédéric Molina à Forêt Ivre,pairing,"Au fil du Brevon, accord mets et jus",45,€,,,yes,,https://maisonmolina.fr/la-carte-de-foret-ivre/,2026-12-04,confirmed,Juice pairing

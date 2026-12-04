@@ -1,0 +1,41 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1436,Chalet Flachaire,has_rooms,yes,text,La partie hébergement du Chalet Flachaire offre tout le confort d'un hôtel de luxe,https://www.chaletflachaire.fr/o/a-propos/,2026-12-04,
+rest_1363,Ithurria,has_rooms,yes,text,Réservez facilement votre chambre ou votre table,https://www.ithurria.com/restaurant,2026-12-04,Hôtel Ithurria
+rest_1363,Ithurria,own_produce,yes,text,en accord avec la saisonnalité et les récoltes de notre potager,https://www.ithurria.com/restaurant,2026-12-04,
+rest_1363,Ithurria,sharing_plates,yes,text,"A partager (pour deux personnes, selon arrivage) Le canard col vert",https://www.ithurria.com/restaurant,2026-12-04,one dish for two
+rest_1294,Étude,wheelchair_access,yes,text,Wheelchair accessible,https://etude-aix.fr/en,2026-12-04,site attribute list
+rest_1294,Étude,dogs_welcome,no,text,No pets allowed,https://etude-aix.fr/en,2026-12-04,site attribute list
+rest_1292,La Table de Pierre Reboul,open_kitchen,yes,text,"Entièrement ouverte sur la salle, elle s’expose avec sincérité. Chaque assiette se construit sous vos yeux",https://latabledepierrereboul.com/fr/,2026-12-04,
+rest_1284,Le Art - Château de la Gaude,has_rooms,yes,text,Hôtel et Spa · Hôtel 5* · Villa 5 suites · Réservez un séjour,https://chateaudelagaude.com/restaurant,2026-12-04,Château de la Gaude estate offers rooms; site navigation
+rest_1189,Mandibule,,,text,,https://www.mandibulerestaurant.com/,2026-12-04,One-page site with hours and contact only; no stated facts
+rest_1196,Le Haut-Allier,has_rooms,yes,text,Nous vous accueillons dans des chambres confortables et élégantes,https://www.hotel-lehautallier.com/fr/,2026-12-04,
+rest_1196,Le Haut-Allier,view,countryside,text,"De la salle, vous pourrez profiter d’une vue panoramique sur la nature environnante",https://www.hotel-lehautallier.com/fr/,2026-12-04,gorges de l’Allier
+rest_1196,Le Haut-Allier,own_produce,yes,text,Les herbes aromatiques que nous utilisons ... proviennent de notre jardin ou de notre cueillette dans les forêts environnantes,https://www.hotel-lehautallier.com/fr/,2026-12-04,herbs only
+rest_1202,Cueillette,has_rooms,yes,text,Découvrez les 5 chambres de la maison offrant une vue sur le jardin ou la vallée de la Dordogne.,https://restaurant-cueillette.fr/,2026-12-04,
+rest_1132,Château de Pray,has_rooms,yes,text,"19 chambres de charme au cœur de la Vallée de la Loire, entre le château et ses dépendances.",https://www.chateaudepray.fr/,2026-12-04,
+rest_1132,Château de Pray,wheelchair_access,yes,text,Notre restaurant étoilé est ouvert du mercredi soir au dimanche midi. ... Accessible aux personnes à mobilité réduite.,https://www.chateaudepray.fr/,2026-12-04,
+rest_1132,Château de Pray,children_welcome,yes,text,Menu enfant au restaurant.,https://www.chateaudepray.fr/,2026-12-04,
+rest_1085,Restaurant Julien Binz,,,text,,https://restaurantjulienbinz.com/|https://restaurantjulienbinz.com/reservations/,2026-12-04,No stated fact for the deep features list
+rest_1437,Lait Thym Sel,,,text,,https://laitthymsel.com/|https://laitthymsel.com/les-menus/|https://laitthymsel.com/fanny-gaetan-morvan/,2026-12-04,No stated fact for the deep features list
+rest_1438,L'Esquisse,,,text,,https://esquisse-annecy.fr/fr/|https://esquisse-annecy.fr/fr/carte-menus.html,2026-12-04,"No stated fact for the deep features list (terrace appears only in meta description, not used)"
+rest_1439,La Rotonde des Trésoms,has_rooms,yes,text,Bienvenue à l'Hôtel Les Trésoms ... Nos Chambres ... Nos Villas,https://www.lestresoms.com/,2026-12-04,hotel restaurant
+rest_1405,Le Clos des Sens,own_produce,yes,text,"à travers le maraîchage, la cueillette sauvage et notre propre jardin",https://closdessens.com/la-table/,2026-12-04,
+rest_1405,Le Clos des Sens,has_rooms,yes,text,Accueil pour les nuitées du mardi au samedi inclus.,https://closdessens.com/contact/,2026-12-04,hotel on site
+rest_1412,Maison Benoît Vidal,,,text,,https://www.maison-benoit-vidal.com/|https://www.maison-benoit-vidal.com/la-table/,2026-12-04,No stated fact for the deep features list
+rest_1263,Garrigue,,,text,,https://www.garrigue-restaurant.fr/,2026-12-04,No stated fact for the deep features list
+rest_1302,Les Pêcheurs,view,water,text,"Par la vaste baie vitrée ou depuis la terrasse, une vue plongeante s’offre sur la côte.",https://capdantibes-beachhotel.com/restaurant-les-pecheurs,2026-12-04,over the Mediterranean
+rest_1302,Les Pêcheurs,has_rooms,yes,text,"Le Beach Hotel, 35 chambres et 5 étoiles.",https://capdantibes-beachhotel.com/,2026-12-04,hotel restaurant
+rest_1304,Louroc - Hôtel du Cap-Eden-Roc,dress_code,smart,text,"Tenue Vestimentaire Elégante. Pour les messieurs, chemise à manches longues, pantalon et chaussures fermées.",https://www.oetkerhotels.com/fr/hotels/hotel-du-cap-eden-roc/restaurants-bars/louroc-restaurant/,2026-12-04,"stated as ""Elégante""; mapped to smart, review"
+rest_1304,Louroc - Hôtel du Cap-Eden-Roc,dogs_welcome,no,text,Nous ne pouvons autoriser la venue de nos amis les animaux au sein de notre établissement.,https://www.oetkerhotels.com/fr/hotels/hotel-du-cap-eden-roc/restaurants-bars/louroc-restaurant/,2026-12-04,
+rest_1304,Louroc - Hôtel du Cap-Eden-Roc,wine_by_glass,yes,text,Vins de dessert au verre (10cl),https://www.oetkerhotels.com/fr/hotels/hotel-du-cap-eden-roc/restaurant-louroc/,2026-12-04,dessert wines only
+rest_1304,Louroc - Hôtel du Cap-Eden-Roc,sharing_plates,yes,text,Bouillabaisse “Eden-Roc” pour 2 personnes. Un rituel gourmand à partager,https://www.oetkerhotels.com/fr/hotels/hotel-du-cap-eden-roc/restaurant-louroc/,2026-12-04,dishes for two
+rest_1304,Louroc - Hôtel du Cap-Eden-Roc,has_rooms,yes,text,nos 111 chambres et suites cultivent un art de vivre d’exception,https://www.oetkerhotels.com/fr/hotels/hotel-du-cap-eden-roc/,2026-12-04,hotel restaurant
+rest_1265,Le Patio,own_produce,yes,text,citron caviar du jardin ... main de Bouddha du jardin,https://www.lepatio-thierryrenou.com/les-menus/,2026-12-04,garden citrus only
+rest_1354,Moulin d'Alotz,,,text,,https://www.moulindalotz.com/|https://www.moulindalotz.com/nos-menus,2026-12-04,No stated fact for the deep features list
+rest_1440,La Table - Christophe Hay,own_produce,yes,text,"agrumes de notre serre, bouquet du jardin ... NOIX DE VEAU DE NOTRE ÉLEVAGE",https://www.latable-orleans.com/wp-content/uploads/menu_chef.pdf,2026-12-04,
+rest_1257,Nacre,,,text,,https://www.restaurant-nacre.com/|https://www.restaurant-nacre.com/notre-cuisine/,2026-12-04,No stated fact for the deep features list (terrace appears only in an Instagram post title)
+rest_1095,La Renaissance,has_rooms,yes,text,L’Hostellerie de La Renaissance est un hôtel de charme en Normandie ... Chambres et suites,https://www.arnaudviel.com/fr/,2026-12-04,
+rest_1095,La Renaissance,own_produce,yes,text,émulsion légère aux herbes du jardin,https://www.arnaudviel.com/media/original/menu-au-jour-le-jour-26.10.2026.pdf,2026-12-04,garden herbs only; hotel has a 2.5 ha garden
+rest_1282,La Chassagnette,own_produce,yes,text,"Ici, notre jardin potager est le maître du tempo créatif.",https://www.chassagnette.fr/,2026-12-04,
+rest_1282,La Chassagnette,children_welcome,yes,text,MENU ENFANT Disponible jusqu'à 12 ans,https://www.chassagnette.fr/,2026-12-04,
+rest_1413,Cyril Attrazic,,,text,,https://cyrilattrazic.fr/|https://cyrilattrazic.fr/restaurant-gastronomique/,2026-12-04,No stated fact for the deep features list

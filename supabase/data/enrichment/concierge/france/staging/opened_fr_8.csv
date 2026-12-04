@@ -1,0 +1,7 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1472,Auberge du Cep,2015-11-01,month,la reprise et la réouverture de L’Auberge du Cep en novembre 2015,https://aubergeducep.com/fr/,2026-12-04,confirmed,"Reopening under Aurélien Merot and Camille; the inn itself is older (""implantée depuis plus d’un siècle"")."
+rest_1054,Ruche,2019-01-01,year,"Ils ont également rénové la bâtisse qui date de 1850 pour ouvrir 5 chambres d’hôtes et RUCHE, le restaurant à l’automne 2019.",https://domainelesbruyeres.com/ruche-le-restaurant/,2026-12-04,confirmed,Autumn 2019.
+rest_1045,Le Jardin des Plumes,2012-01-01,year,"En 2012, un siècle jour pour jour après la pose de la première pierre de la maison par Armand Picard, Éric Guérin ouvre le « Jardin des Plumes »",https://jardindesplumes.fr/fr/,2026-12-04,confirmed,David Gallienne joined 2017 and became owner in early 2020.
+rest_1182,Les Cèdres,1988-01-01,year,"Créé en 1988, le restaurant les Cèdres doit sa notoriété",https://www.restaurantlescedres.fr/fr/,2026-12-04,confirmed,
+rest_1475,Maison Tiegezh,2013-01-01,year,Retour au pays et inauguration de son “grand restaurant” à Guer en 2013.,https://maisontiegezh.fr/fr/restaurant-gastronomique.html,2026-12-04,confirmed,Family culinary business since 1972.
+rest_1476,Mont Blanc Restaurant & Goûter,2018-01-01,year,2018 : Création & ouverture « Mont Blanc Restaurant & Goûter »,https://www.montblanc-restaurant.com/le-restaurant-une-etoile-michelin/,2026-12-04,confirmed,In a hotel building from the late 19th century.

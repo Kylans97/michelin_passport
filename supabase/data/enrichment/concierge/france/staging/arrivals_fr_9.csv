@@ -1,0 +1,9 @@
+restaurant_code,name,weekday,slot,wording,first_time,last_time,quote,source_url,checked_on,certainty,notes
+rest_1406,Les Morainières,4,1,arrival,12:15,12:30,Ouverture : du Jeudi au Dimanche de 12h15 à 12h30 et de 19h30 à 20h,https://www.les-morainieres.com/fr/situation-et-acces.html,2026-12-04,confirmed,
+rest_1406,Les Morainières,5,1,arrival,12:15,12:30,Ouverture : du Jeudi au Dimanche de 12h15 à 12h30 et de 19h30 à 20h,https://www.les-morainieres.com/fr/situation-et-acces.html,2026-12-04,confirmed,
+rest_1406,Les Morainières,6,1,arrival,12:15,12:30,Ouverture : du Jeudi au Dimanche de 12h15 à 12h30 et de 19h30 à 20h,https://www.les-morainieres.com/fr/situation-et-acces.html,2026-12-04,confirmed,
+rest_1406,Les Morainières,7,1,arrival,12:15,12:30,Ouverture : du Jeudi au Dimanche de 12h15 à 12h30 et de 19h30 à 20h,https://www.les-morainieres.com/fr/situation-et-acces.html,2026-12-04,confirmed,
+rest_1406,Les Morainières,4,2,arrival,19:30,20:00,Ouverture : du Jeudi au Dimanche de 12h15 à 12h30 et de 19h30 à 20h,https://www.les-morainieres.com/fr/situation-et-acces.html,2026-12-04,confirmed,
+rest_1406,Les Morainières,5,2,arrival,19:30,20:00,Ouverture : du Jeudi au Dimanche de 12h15 à 12h30 et de 19h30 à 20h,https://www.les-morainieres.com/fr/situation-et-acces.html,2026-12-04,confirmed,
+rest_1406,Les Morainières,6,2,arrival,19:30,20:00,Ouverture : du Jeudi au Dimanche de 12h15 à 12h30 et de 19h30 à 20h,https://www.les-morainieres.com/fr/situation-et-acces.html,2026-12-04,confirmed,
+rest_1406,Les Morainières,7,2,arrival,19:30,20:00,Ouverture : du Jeudi au Dimanche de 12h15 à 12h30 et de 19h30 à 20h,https://www.les-morainieres.com/fr/situation-et-acces.html,2026-12-04,confirmed,

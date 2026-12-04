@@ -1,0 +1,151 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_1488,Le 1201 - Abbaye de Villeneuve,3,1,,,https://www.abbayedevilleneuve.com/fr/restaurant-gastronomique-le-1201/,2026-12-04,confirmed,"Site gives 'Service : De 12h à 13h & de 19h00 à 20h45, Du mercredi midi au dimanche midi inclus'. Service times, not opening hours."
+rest_1488,Le 1201 - Abbaye de Villeneuve,3,2,,,https://www.abbayedevilleneuve.com/fr/restaurant-gastronomique-le-1201/,2026-12-04,confirmed,"Site gives 'Service : De 12h à 13h & de 19h00 à 20h45, Du mercredi midi au dimanche midi inclus'. Service times, not opening hours."
+rest_1488,Le 1201 - Abbaye de Villeneuve,4,1,,,https://www.abbayedevilleneuve.com/fr/restaurant-gastronomique-le-1201/,2026-12-04,confirmed,"Site gives 'Service : De 12h à 13h & de 19h00 à 20h45, Du mercredi midi au dimanche midi inclus'. Service times, not opening hours."
+rest_1488,Le 1201 - Abbaye de Villeneuve,4,2,,,https://www.abbayedevilleneuve.com/fr/restaurant-gastronomique-le-1201/,2026-12-04,confirmed,"Site gives 'Service : De 12h à 13h & de 19h00 à 20h45, Du mercredi midi au dimanche midi inclus'. Service times, not opening hours."
+rest_1488,Le 1201 - Abbaye de Villeneuve,5,1,,,https://www.abbayedevilleneuve.com/fr/restaurant-gastronomique-le-1201/,2026-12-04,confirmed,"Site gives 'Service : De 12h à 13h & de 19h00 à 20h45, Du mercredi midi au dimanche midi inclus'. Service times, not opening hours."
+rest_1488,Le 1201 - Abbaye de Villeneuve,5,2,,,https://www.abbayedevilleneuve.com/fr/restaurant-gastronomique-le-1201/,2026-12-04,confirmed,"Site gives 'Service : De 12h à 13h & de 19h00 à 20h45, Du mercredi midi au dimanche midi inclus'. Service times, not opening hours."
+rest_1488,Le 1201 - Abbaye de Villeneuve,6,1,,,https://www.abbayedevilleneuve.com/fr/restaurant-gastronomique-le-1201/,2026-12-04,confirmed,"Site gives 'Service : De 12h à 13h & de 19h00 à 20h45, Du mercredi midi au dimanche midi inclus'. Service times, not opening hours."
+rest_1488,Le 1201 - Abbaye de Villeneuve,6,2,,,https://www.abbayedevilleneuve.com/fr/restaurant-gastronomique-le-1201/,2026-12-04,confirmed,"Site gives 'Service : De 12h à 13h & de 19h00 à 20h45, Du mercredi midi au dimanche midi inclus'. Service times, not opening hours."
+rest_1488,Le 1201 - Abbaye de Villeneuve,7,1,,,https://www.abbayedevilleneuve.com/fr/restaurant-gastronomique-le-1201/,2026-12-04,confirmed,"Site gives 'Service : De 12h à 13h & de 19h00 à 20h45, Du mercredi midi au dimanche midi inclus'. Service times, not opening hours."
+rest_1489,Likoké,3,2,19:00,20:15,https://likoke.fr/en/contact,2026-12-04,confirmed,"Times from the site's hours table; windows are short and look like seating times, not labelled as such."
+rest_1489,Likoké,4,1,12:00,12:45,https://likoke.fr/en/contact,2026-12-04,confirmed,"Times from the site's hours table; windows are short and look like seating times, not labelled as such."
+rest_1489,Likoké,4,2,19:00,19:45,https://likoke.fr/en/contact,2026-12-04,confirmed,"Times from the site's hours table; windows are short and look like seating times, not labelled as such."
+rest_1489,Likoké,5,1,12:00,12:45,https://likoke.fr/en/contact,2026-12-04,confirmed,"Times from the site's hours table; windows are short and look like seating times, not labelled as such."
+rest_1489,Likoké,5,2,19:00,19:45,https://likoke.fr/en/contact,2026-12-04,confirmed,"Times from the site's hours table; windows are short and look like seating times, not labelled as such."
+rest_1489,Likoké,6,1,12:00,12:45,https://likoke.fr/en/contact,2026-12-04,confirmed,"Times from the site's hours table; windows are short and look like seating times, not labelled as such."
+rest_1489,Likoké,6,2,19:00,19:45,https://likoke.fr/en/contact,2026-12-04,confirmed,"Times from the site's hours table; windows are short and look like seating times, not labelled as such."
+rest_1127,Table de Levernois,1,2,,,https://www.levernois.com/fr/la-table-de-levernois.html,2026-12-04,confirmed,"Seasonal: 'Fermé les mardis et mercredis de début Septembre à fin Juin' applies now. Site gives 'Horaires de service : de 12h15 à 13h30 au déjeuner (le dimanche) et de 19h15 à 21h00 au diner'; service times, left empty."
+rest_1127,Table de Levernois,4,2,,,https://www.levernois.com/fr/la-table-de-levernois.html,2026-12-04,confirmed,"Seasonal: 'Fermé les mardis et mercredis de début Septembre à fin Juin' applies now. Site gives 'Horaires de service : de 12h15 à 13h30 au déjeuner (le dimanche) et de 19h15 à 21h00 au diner'; service times, left empty."
+rest_1127,Table de Levernois,5,2,,,https://www.levernois.com/fr/la-table-de-levernois.html,2026-12-04,confirmed,"Seasonal: 'Fermé les mardis et mercredis de début Septembre à fin Juin' applies now. Site gives 'Horaires de service : de 12h15 à 13h30 au déjeuner (le dimanche) et de 19h15 à 21h00 au diner'; service times, left empty."
+rest_1127,Table de Levernois,6,2,,,https://www.levernois.com/fr/la-table-de-levernois.html,2026-12-04,confirmed,"Seasonal: 'Fermé les mardis et mercredis de début Septembre à fin Juin' applies now. Site gives 'Horaires de service : de 12h15 à 13h30 au déjeuner (le dimanche) et de 19h15 à 21h00 au diner'; service times, left empty."
+rest_1127,Table de Levernois,7,2,,,https://www.levernois.com/fr/la-table-de-levernois.html,2026-12-04,confirmed,"Seasonal: 'Fermé les mardis et mercredis de début Septembre à fin Juin' applies now. Site gives 'Horaires de service : de 12h15 à 13h30 au déjeuner (le dimanche) et de 19h15 à 21h00 au diner'; service times, left empty."
+rest_1127,Table de Levernois,7,1,,,https://www.levernois.com/fr/la-table-de-levernois.html,2026-12-04,confirmed,"Seasonal: 'Fermé les mardis et mercredis de début Septembre à fin Juin' applies now. Site gives 'Horaires de service : de 12h15 à 13h30 au déjeuner (le dimanche) et de 19h15 à 21h00 au diner'; service times, left empty."
+rest_0908,Ginko,,,,,https://www.ginkorestaurant.fr/reservations-bons-cadeau,2026-12-04,unclear,"Site: 'Nous accueillons le midi de 12h15 à 13h (fermeture 16h) et le soir de 19h30 à 21h (fermeture 00h)'. Opening days not stated plainly (lunch menus Thursday and Friday, Harmonie menus Tuesday to Saturday lunch, Ginko menus 'tous les soirs et en semaine'). Opening time not stated."
+rest_0906,Le Restaurant du Cerisier,1,1,12:15,13:15,https://www.lecerisier.com/restaurant-gastronomique-etoile-lille/,2026-12-04,confirmed,Labelled 'Nos nouveaux jours d'ouverture et horaires'.
+rest_0906,Le Restaurant du Cerisier,5,1,12:15,13:15,https://www.lecerisier.com/restaurant-gastronomique-etoile-lille/,2026-12-04,confirmed,Labelled 'Nos nouveaux jours d'ouverture et horaires'.
+rest_0906,Le Restaurant du Cerisier,1,2,19:15,20:30,https://www.lecerisier.com/restaurant-gastronomique-etoile-lille/,2026-12-04,confirmed,Labelled 'Nos nouveaux jours d'ouverture et horaires'.
+rest_0906,Le Restaurant du Cerisier,4,2,19:15,20:30,https://www.lecerisier.com/restaurant-gastronomique-etoile-lille/,2026-12-04,confirmed,Labelled 'Nos nouveaux jours d'ouverture et horaires'.
+rest_0906,Le Restaurant du Cerisier,5,2,19:15,20:30,https://www.lecerisier.com/restaurant-gastronomique-etoile-lille/,2026-12-04,confirmed,Labelled 'Nos nouveaux jours d'ouverture et horaires'.
+rest_0906,Le Restaurant du Cerisier,6,2,19:15,20:30,https://www.lecerisier.com/restaurant-gastronomique-etoile-lille/,2026-12-04,confirmed,Labelled 'Nos nouveaux jours d'ouverture et horaires'.
+rest_0906,Le Restaurant du Cerisier,7,2,19:15,20:30,https://www.lecerisier.com/restaurant-gastronomique-etoile-lille/,2026-12-04,confirmed,Labelled 'Nos nouveaux jours d'ouverture et horaires'.
+rest_0906,Le Restaurant du Cerisier,6,1,12:15,13:00,https://www.lecerisier.com/restaurant-gastronomique-etoile-lille/,2026-12-04,confirmed,Labelled 'Nos nouveaux jours d'ouverture et horaires'.
+rest_0906,Le Restaurant du Cerisier,7,1,12:15,13:00,https://www.lecerisier.com/restaurant-gastronomique-etoile-lille/,2026-12-04,confirmed,Labelled 'Nos nouveaux jours d'ouverture et horaires'.
+rest_0909,Pureté,2,2,19:30,21:15,https://www.restaurant-purete.com/fr/situation-acces.html,2026-12-04,confirmed,
+rest_0909,Pureté,3,1,12:15,13:00,https://www.restaurant-purete.com/fr/situation-acces.html,2026-12-04,confirmed,
+rest_0909,Pureté,3,2,19:30,21:15,https://www.restaurant-purete.com/fr/situation-acces.html,2026-12-04,confirmed,
+rest_0909,Pureté,4,1,12:15,13:00,https://www.restaurant-purete.com/fr/situation-acces.html,2026-12-04,confirmed,
+rest_0909,Pureté,4,2,19:30,21:15,https://www.restaurant-purete.com/fr/situation-acces.html,2026-12-04,confirmed,
+rest_0909,Pureté,5,1,12:15,13:00,https://www.restaurant-purete.com/fr/situation-acces.html,2026-12-04,confirmed,
+rest_0909,Pureté,5,2,19:30,21:15,https://www.restaurant-purete.com/fr/situation-acces.html,2026-12-04,confirmed,
+rest_0909,Pureté,6,1,12:15,13:00,https://www.restaurant-purete.com/fr/situation-acces.html,2026-12-04,confirmed,
+rest_0909,Pureté,6,2,19:30,21:15,https://www.restaurant-purete.com/fr/situation-acces.html,2026-12-04,confirmed,
+rest_1142,Arbore & Sens,3,2,19:15,21:00,https://restaurant-arbore-et-sens.fr/contact-acces/,2026-12-04,confirmed,Seasonal: headed 'NOS HORAIRES D'HIVER' (winter hours).
+rest_1142,Arbore & Sens,4,1,12:00,14:00,https://restaurant-arbore-et-sens.fr/contact-acces/,2026-12-04,confirmed,Seasonal: headed 'NOS HORAIRES D'HIVER' (winter hours).
+rest_1142,Arbore & Sens,4,2,19:00,21:00,https://restaurant-arbore-et-sens.fr/contact-acces/,2026-12-04,confirmed,Seasonal: headed 'NOS HORAIRES D'HIVER' (winter hours).
+rest_1142,Arbore & Sens,5,1,12:00,14:00,https://restaurant-arbore-et-sens.fr/contact-acces/,2026-12-04,confirmed,Seasonal: headed 'NOS HORAIRES D'HIVER' (winter hours).
+rest_1142,Arbore & Sens,5,2,19:00,21:00,https://restaurant-arbore-et-sens.fr/contact-acces/,2026-12-04,confirmed,Seasonal: headed 'NOS HORAIRES D'HIVER' (winter hours).
+rest_1142,Arbore & Sens,6,1,12:00,14:00,https://restaurant-arbore-et-sens.fr/contact-acces/,2026-12-04,confirmed,Seasonal: headed 'NOS HORAIRES D'HIVER' (winter hours).
+rest_1142,Arbore & Sens,6,2,19:00,21:00,https://restaurant-arbore-et-sens.fr/contact-acces/,2026-12-04,confirmed,Seasonal: headed 'NOS HORAIRES D'HIVER' (winter hours).
+rest_1155,Louise,3,1,12:00,13:30,https://www.restaurantlouise.fr/,2026-12-04,confirmed,
+rest_1155,Louise,3,2,19:30,21:00,https://www.restaurantlouise.fr/,2026-12-04,confirmed,
+rest_1155,Louise,4,1,12:00,13:30,https://www.restaurantlouise.fr/,2026-12-04,confirmed,
+rest_1155,Louise,4,2,19:30,21:00,https://www.restaurantlouise.fr/,2026-12-04,confirmed,
+rest_1155,Louise,5,1,12:00,13:30,https://www.restaurantlouise.fr/,2026-12-04,confirmed,
+rest_1155,Louise,5,2,19:30,21:00,https://www.restaurantlouise.fr/,2026-12-04,confirmed,
+rest_1155,Louise,6,1,12:00,13:30,https://www.restaurantlouise.fr/,2026-12-04,confirmed,
+rest_1155,Louise,6,2,19:30,21:00,https://www.restaurantlouise.fr/,2026-12-04,confirmed,
+rest_1223,Le Prince Noir - Vivien Durand,2,1,12:00,13:30,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,
+rest_1223,Le Prince Noir - Vivien Durand,2,2,19:30,21:30,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,
+rest_1223,Le Prince Noir - Vivien Durand,3,1,12:00,13:30,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,
+rest_1223,Le Prince Noir - Vivien Durand,3,2,19:30,21:30,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,
+rest_1223,Le Prince Noir - Vivien Durand,4,1,12:00,13:30,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,
+rest_1223,Le Prince Noir - Vivien Durand,4,2,19:30,21:30,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,
+rest_1223,Le Prince Noir - Vivien Durand,5,1,12:00,13:30,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,
+rest_1223,Le Prince Noir - Vivien Durand,5,2,19:30,21:30,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,
+rest_1491,L'Auberge de Lucinges,4,2,,,https://www.laubergedelucinges.fr/,2026-12-04,confirmed,"Site gives 'Dimanche midi 12H-13H30 (dernière commande)' and 'Du jeudi au samedi Soir 19H-21H00 (dernière commande)'. Last order times, not opening hours."
+rest_1491,L'Auberge de Lucinges,5,2,,,https://www.laubergedelucinges.fr/,2026-12-04,confirmed,"Site gives 'Dimanche midi 12H-13H30 (dernière commande)' and 'Du jeudi au samedi Soir 19H-21H00 (dernière commande)'. Last order times, not opening hours."
+rest_1491,L'Auberge de Lucinges,6,2,,,https://www.laubergedelucinges.fr/,2026-12-04,confirmed,"Site gives 'Dimanche midi 12H-13H30 (dernière commande)' and 'Du jeudi au samedi Soir 19H-21H00 (dernière commande)'. Last order times, not opening hours."
+rest_1491,L'Auberge de Lucinges,7,1,,,https://www.laubergedelucinges.fr/,2026-12-04,confirmed,"Site gives 'Dimanche midi 12H-13H30 (dernière commande)' and 'Du jeudi au samedi Soir 19H-21H00 (dernière commande)'. Last order times, not opening hours."
+rest_1049,Château d'Adoménil,4,2,,,https://adomenil.com/fr/reservation-restaurant.html,2026-12-04,confirmed,"Site states closed Sunday evening, Monday, Tuesday and weekday lunches, and Wednesday from October to May (applies now, seasonal). Only reservation slots shown (lunch 12H15 to 13H30, dinner 19H30 to 21H15)."
+rest_1049,Château d'Adoménil,5,2,,,https://adomenil.com/fr/reservation-restaurant.html,2026-12-04,confirmed,"Site states closed Sunday evening, Monday, Tuesday and weekday lunches, and Wednesday from October to May (applies now, seasonal). Only reservation slots shown (lunch 12H15 to 13H30, dinner 19H30 to 21H15)."
+rest_1049,Château d'Adoménil,6,1,,,https://adomenil.com/fr/reservation-restaurant.html,2026-12-04,confirmed,"Site states closed Sunday evening, Monday, Tuesday and weekday lunches, and Wednesday from October to May (applies now, seasonal). Only reservation slots shown (lunch 12H15 to 13H30, dinner 19H30 to 21H15)."
+rest_1049,Château d'Adoménil,6,2,,,https://adomenil.com/fr/reservation-restaurant.html,2026-12-04,confirmed,"Site states closed Sunday evening, Monday, Tuesday and weekday lunches, and Wednesday from October to May (applies now, seasonal). Only reservation slots shown (lunch 12H15 to 13H30, dinner 19H30 to 21H15)."
+rest_1049,Château d'Adoménil,7,1,,,https://adomenil.com/fr/reservation-restaurant.html,2026-12-04,confirmed,"Site states closed Sunday evening, Monday, Tuesday and weekday lunches, and Wednesday from October to May (applies now, seasonal). Only reservation slots shown (lunch 12H15 to 13H30, dinner 19H30 to 21H15)."
+rest_1493,Au 14 Février,2,2,19:30,20:30,https://www.ly-au14fevrier.com/,2026-12-04,confirmed,"Site: 'Du mardi au samedi de 19h30 à 20h30, le vendredi et samedi de 12h à 13h.' Short windows, possibly seating times."
+rest_1493,Au 14 Février,3,2,19:30,20:30,https://www.ly-au14fevrier.com/,2026-12-04,confirmed,"Site: 'Du mardi au samedi de 19h30 à 20h30, le vendredi et samedi de 12h à 13h.' Short windows, possibly seating times."
+rest_1493,Au 14 Février,4,2,19:30,20:30,https://www.ly-au14fevrier.com/,2026-12-04,confirmed,"Site: 'Du mardi au samedi de 19h30 à 20h30, le vendredi et samedi de 12h à 13h.' Short windows, possibly seating times."
+rest_1493,Au 14 Février,5,2,19:30,20:30,https://www.ly-au14fevrier.com/,2026-12-04,confirmed,"Site: 'Du mardi au samedi de 19h30 à 20h30, le vendredi et samedi de 12h à 13h.' Short windows, possibly seating times."
+rest_1493,Au 14 Février,6,2,19:30,20:30,https://www.ly-au14fevrier.com/,2026-12-04,confirmed,"Site: 'Du mardi au samedi de 19h30 à 20h30, le vendredi et samedi de 12h à 13h.' Short windows, possibly seating times."
+rest_1493,Au 14 Février,5,1,12:00,13:00,https://www.ly-au14fevrier.com/,2026-12-04,confirmed,"Site: 'Du mardi au samedi de 19h30 à 20h30, le vendredi et samedi de 12h à 13h.' Short windows, possibly seating times."
+rest_1493,Au 14 Février,6,1,12:00,13:00,https://www.ly-au14fevrier.com/,2026-12-04,confirmed,"Site: 'Du mardi au samedi de 19h30 à 20h30, le vendredi et samedi de 12h à 13h.' Short windows, possibly seating times."
+rest_1494,Burgundy by Matthieu,2,1,12:00,13:15,https://burgundybym.fr/fr/,2026-12-04,confirmed,
+rest_1494,Burgundy by Matthieu,2,2,19:15,21:00,https://burgundybym.fr/fr/,2026-12-04,confirmed,
+rest_1494,Burgundy by Matthieu,3,1,12:00,13:15,https://burgundybym.fr/fr/,2026-12-04,confirmed,
+rest_1494,Burgundy by Matthieu,3,2,19:15,21:00,https://burgundybym.fr/fr/,2026-12-04,confirmed,
+rest_1494,Burgundy by Matthieu,4,1,12:00,13:15,https://burgundybym.fr/fr/,2026-12-04,confirmed,
+rest_1494,Burgundy by Matthieu,4,2,19:15,21:00,https://burgundybym.fr/fr/,2026-12-04,confirmed,
+rest_1494,Burgundy by Matthieu,5,1,12:00,13:15,https://burgundybym.fr/fr/,2026-12-04,confirmed,
+rest_1494,Burgundy by Matthieu,5,2,19:15,21:00,https://burgundybym.fr/fr/,2026-12-04,confirmed,
+rest_1494,Burgundy by Matthieu,6,1,12:00,13:15,https://burgundybym.fr/fr/,2026-12-04,confirmed,
+rest_1494,Burgundy by Matthieu,6,2,19:15,21:00,https://burgundybym.fr/fr/,2026-12-04,confirmed,
+rest_1495,Circle,2,1,,,https://circlelyon.fr/,2026-12-04,confirmed,Site: 'Du mardi au samedi (hors mercredi midi et jeudi midi). Réservations de 12h à 13h15 et de 20h à 21h15'. Reservation times only; see arrivals.
+rest_1495,Circle,2,2,,,https://circlelyon.fr/,2026-12-04,confirmed,Site: 'Du mardi au samedi (hors mercredi midi et jeudi midi). Réservations de 12h à 13h15 et de 20h à 21h15'. Reservation times only; see arrivals.
+rest_1495,Circle,3,2,,,https://circlelyon.fr/,2026-12-04,confirmed,Site: 'Du mardi au samedi (hors mercredi midi et jeudi midi). Réservations de 12h à 13h15 et de 20h à 21h15'. Reservation times only; see arrivals.
+rest_1495,Circle,4,2,,,https://circlelyon.fr/,2026-12-04,confirmed,Site: 'Du mardi au samedi (hors mercredi midi et jeudi midi). Réservations de 12h à 13h15 et de 20h à 21h15'. Reservation times only; see arrivals.
+rest_1495,Circle,5,1,,,https://circlelyon.fr/,2026-12-04,confirmed,Site: 'Du mardi au samedi (hors mercredi midi et jeudi midi). Réservations de 12h à 13h15 et de 20h à 21h15'. Reservation times only; see arrivals.
+rest_1495,Circle,5,2,,,https://circlelyon.fr/,2026-12-04,confirmed,Site: 'Du mardi au samedi (hors mercredi midi et jeudi midi). Réservations de 12h à 13h15 et de 20h à 21h15'. Reservation times only; see arrivals.
+rest_1495,Circle,6,1,,,https://circlelyon.fr/,2026-12-04,confirmed,Site: 'Du mardi au samedi (hors mercredi midi et jeudi midi). Réservations de 12h à 13h15 et de 20h à 21h15'. Reservation times only; see arrivals.
+rest_1495,Circle,6,2,,,https://circlelyon.fr/,2026-12-04,confirmed,Site: 'Du mardi au samedi (hors mercredi midi et jeudi midi). Réservations de 12h à 13h15 et de 20h à 21h15'. Reservation times only; see arrivals.
+rest_1420,Le Neuvième Art,2,2,19:30,21:00,https://leneuviemeart.com/fr/,2026-12-04,confirmed,"Open from Tuesday evening to Saturday evening; closed Sunday, Monday and Tuesday lunch."
+rest_1420,Le Neuvième Art,3,1,12:00,13:00,https://leneuviemeart.com/fr/,2026-12-04,confirmed,
+rest_1420,Le Neuvième Art,3,2,19:30,21:00,https://leneuviemeart.com/fr/,2026-12-04,confirmed,
+rest_1420,Le Neuvième Art,4,1,12:00,13:00,https://leneuviemeart.com/fr/,2026-12-04,confirmed,
+rest_1420,Le Neuvième Art,4,2,19:30,21:00,https://leneuviemeart.com/fr/,2026-12-04,confirmed,
+rest_1420,Le Neuvième Art,5,1,12:00,13:00,https://leneuviemeart.com/fr/,2026-12-04,confirmed,
+rest_1420,Le Neuvième Art,5,2,19:30,21:00,https://leneuviemeart.com/fr/,2026-12-04,confirmed,
+rest_1420,Le Neuvième Art,6,1,12:00,13:00,https://leneuviemeart.com/fr/,2026-12-04,confirmed,
+rest_1420,Le Neuvième Art,6,2,19:30,21:00,https://leneuviemeart.com/fr/,2026-12-04,confirmed,
+rest_1497,Les Loges,2,2,,,https://courdesloges.com/fr/,2026-12-04,confirmed,"Site: 'Ouvert du mardi au samedi soir inclus, accueil de 19h15 à 20h45'. Arrival window only; see arrivals."
+rest_1497,Les Loges,3,2,,,https://courdesloges.com/fr/,2026-12-04,confirmed,"Site: 'Ouvert du mardi au samedi soir inclus, accueil de 19h15 à 20h45'. Arrival window only; see arrivals."
+rest_1497,Les Loges,4,2,,,https://courdesloges.com/fr/,2026-12-04,confirmed,"Site: 'Ouvert du mardi au samedi soir inclus, accueil de 19h15 à 20h45'. Arrival window only; see arrivals."
+rest_1497,Les Loges,5,2,,,https://courdesloges.com/fr/,2026-12-04,confirmed,"Site: 'Ouvert du mardi au samedi soir inclus, accueil de 19h15 à 20h45'. Arrival window only; see arrivals."
+rest_1497,Les Loges,6,2,,,https://courdesloges.com/fr/,2026-12-04,confirmed,"Site: 'Ouvert du mardi au samedi soir inclus, accueil de 19h15 à 20h45'. Arrival window only; see arrivals."
+rest_1421,Mère Brazier,1,1,12:00,13:15,https://lamerebrazier.fr/fr/,2026-12-04,confirmed,
+rest_1421,Mère Brazier,1,2,19:45,21:15,https://lamerebrazier.fr/fr/,2026-12-04,confirmed,
+rest_1421,Mère Brazier,2,1,12:00,13:15,https://lamerebrazier.fr/fr/,2026-12-04,confirmed,
+rest_1421,Mère Brazier,2,2,19:45,21:15,https://lamerebrazier.fr/fr/,2026-12-04,confirmed,
+rest_1421,Mère Brazier,3,1,12:00,13:15,https://lamerebrazier.fr/fr/,2026-12-04,confirmed,
+rest_1421,Mère Brazier,3,2,19:45,21:15,https://lamerebrazier.fr/fr/,2026-12-04,confirmed,
+rest_1421,Mère Brazier,4,1,12:00,13:15,https://lamerebrazier.fr/fr/,2026-12-04,confirmed,
+rest_1421,Mère Brazier,4,2,19:45,21:15,https://lamerebrazier.fr/fr/,2026-12-04,confirmed,
+rest_1421,Mère Brazier,5,1,12:00,13:15,https://lamerebrazier.fr/fr/,2026-12-04,confirmed,
+rest_1421,Mère Brazier,5,2,19:45,21:15,https://lamerebrazier.fr/fr/,2026-12-04,confirmed,
+rest_1498,Miraflores,2,2,,,https://www.restaurant-miraflores.com/menu-gastronomique-miraflores/,2026-12-04,confirmed,"Conflicting hours on the same page: 'Du mardi au samedi 19:30 > 20:30', a table with 12:00 > 13:30 and 19:30 > 23:00 Tuesday to Saturday, and a banner 'déjeuners vendredi et samedi de 12h00 à 14h30'. Times left empty; lunch rows only for Friday and Saturday where both agree."
+rest_1498,Miraflores,3,2,,,https://www.restaurant-miraflores.com/menu-gastronomique-miraflores/,2026-12-04,confirmed,"Conflicting hours on the same page: 'Du mardi au samedi 19:30 > 20:30', a table with 12:00 > 13:30 and 19:30 > 23:00 Tuesday to Saturday, and a banner 'déjeuners vendredi et samedi de 12h00 à 14h30'. Times left empty; lunch rows only for Friday and Saturday where both agree."
+rest_1498,Miraflores,4,2,,,https://www.restaurant-miraflores.com/menu-gastronomique-miraflores/,2026-12-04,confirmed,"Conflicting hours on the same page: 'Du mardi au samedi 19:30 > 20:30', a table with 12:00 > 13:30 and 19:30 > 23:00 Tuesday to Saturday, and a banner 'déjeuners vendredi et samedi de 12h00 à 14h30'. Times left empty; lunch rows only for Friday and Saturday where both agree."
+rest_1498,Miraflores,5,2,,,https://www.restaurant-miraflores.com/menu-gastronomique-miraflores/,2026-12-04,confirmed,"Conflicting hours on the same page: 'Du mardi au samedi 19:30 > 20:30', a table with 12:00 > 13:30 and 19:30 > 23:00 Tuesday to Saturday, and a banner 'déjeuners vendredi et samedi de 12h00 à 14h30'. Times left empty; lunch rows only for Friday and Saturday where both agree."
+rest_1498,Miraflores,6,2,,,https://www.restaurant-miraflores.com/menu-gastronomique-miraflores/,2026-12-04,confirmed,"Conflicting hours on the same page: 'Du mardi au samedi 19:30 > 20:30', a table with 12:00 > 13:30 and 19:30 > 23:00 Tuesday to Saturday, and a banner 'déjeuners vendredi et samedi de 12h00 à 14h30'. Times left empty; lunch rows only for Friday and Saturday where both agree."
+rest_1498,Miraflores,5,1,,,https://www.restaurant-miraflores.com/menu-gastronomique-miraflores/,2026-12-04,confirmed,"Conflicting hours on the same page: 'Du mardi au samedi 19:30 > 20:30', a table with 12:00 > 13:30 and 19:30 > 23:00 Tuesday to Saturday, and a banner 'déjeuners vendredi et samedi de 12h00 à 14h30'. Times left empty; lunch rows only for Friday and Saturday where both agree."
+rest_1498,Miraflores,6,1,,,https://www.restaurant-miraflores.com/menu-gastronomique-miraflores/,2026-12-04,confirmed,"Conflicting hours on the same page: 'Du mardi au samedi 19:30 > 20:30', a table with 12:00 > 13:30 and 19:30 > 23:00 Tuesday to Saturday, and a banner 'déjeuners vendredi et samedi de 12h00 à 14h30'. Times left empty; lunch rows only for Friday and Saturday where both agree."
+rest_1499,Ombellule,1,1,,,https://www.ombellule.fr/,2026-12-04,confirmed,"Site gives 'Service du déjeuner : 12h à 13h00 (sauf mardi midi), Service du dîner : 19h30 à 20h30', Monday to Friday. Service times, left empty."
+rest_1499,Ombellule,1,2,,,https://www.ombellule.fr/,2026-12-04,confirmed,"Site gives 'Service du déjeuner : 12h à 13h00 (sauf mardi midi), Service du dîner : 19h30 à 20h30', Monday to Friday. Service times, left empty."
+rest_1499,Ombellule,2,2,,,https://www.ombellule.fr/,2026-12-04,confirmed,"Site gives 'Service du déjeuner : 12h à 13h00 (sauf mardi midi), Service du dîner : 19h30 à 20h30', Monday to Friday. Service times, left empty."
+rest_1499,Ombellule,3,1,,,https://www.ombellule.fr/,2026-12-04,confirmed,"Site gives 'Service du déjeuner : 12h à 13h00 (sauf mardi midi), Service du dîner : 19h30 à 20h30', Monday to Friday. Service times, left empty."
+rest_1499,Ombellule,3,2,,,https://www.ombellule.fr/,2026-12-04,confirmed,"Site gives 'Service du déjeuner : 12h à 13h00 (sauf mardi midi), Service du dîner : 19h30 à 20h30', Monday to Friday. Service times, left empty."
+rest_1499,Ombellule,4,1,,,https://www.ombellule.fr/,2026-12-04,confirmed,"Site gives 'Service du déjeuner : 12h à 13h00 (sauf mardi midi), Service du dîner : 19h30 à 20h30', Monday to Friday. Service times, left empty."
+rest_1499,Ombellule,4,2,,,https://www.ombellule.fr/,2026-12-04,confirmed,"Site gives 'Service du déjeuner : 12h à 13h00 (sauf mardi midi), Service du dîner : 19h30 à 20h30', Monday to Friday. Service times, left empty."
+rest_1499,Ombellule,5,1,,,https://www.ombellule.fr/,2026-12-04,confirmed,"Site gives 'Service du déjeuner : 12h à 13h00 (sauf mardi midi), Service du dîner : 19h30 à 20h30', Monday to Friday. Service times, left empty."
+rest_1499,Ombellule,5,2,,,https://www.ombellule.fr/,2026-12-04,confirmed,"Site gives 'Service du déjeuner : 12h à 13h00 (sauf mardi midi), Service du dîner : 19h30 à 20h30', Monday to Friday. Service times, left empty."
+rest_1500,Prairial,5,1,12:00,13:15,https://www.prairial-restaurant.fr/en,2026-12-04,confirmed,"From the English page: 'Friday and Saturday noon till 1:15pm, Tuesday to Saturday 8pm till 9:15pm'. Lunch orders until 12:30."
+rest_1500,Prairial,6,1,12:00,13:15,https://www.prairial-restaurant.fr/en,2026-12-04,confirmed,"From the English page: 'Friday and Saturday noon till 1:15pm, Tuesday to Saturday 8pm till 9:15pm'. Lunch orders until 12:30."
+rest_1500,Prairial,2,2,20:00,21:15,https://www.prairial-restaurant.fr/en,2026-12-04,confirmed,"From the English page: 'Friday and Saturday noon till 1:15pm, Tuesday to Saturday 8pm till 9:15pm'. Lunch orders until 12:30."
+rest_1500,Prairial,3,2,20:00,21:15,https://www.prairial-restaurant.fr/en,2026-12-04,confirmed,"From the English page: 'Friday and Saturday noon till 1:15pm, Tuesday to Saturday 8pm till 9:15pm'. Lunch orders until 12:30."
+rest_1500,Prairial,4,2,20:00,21:15,https://www.prairial-restaurant.fr/en,2026-12-04,confirmed,"From the English page: 'Friday and Saturday noon till 1:15pm, Tuesday to Saturday 8pm till 9:15pm'. Lunch orders until 12:30."
+rest_1500,Prairial,5,2,20:00,21:15,https://www.prairial-restaurant.fr/en,2026-12-04,confirmed,"From the English page: 'Friday and Saturday noon till 1:15pm, Tuesday to Saturday 8pm till 9:15pm'. Lunch orders until 12:30."
+rest_1500,Prairial,6,2,20:00,21:15,https://www.prairial-restaurant.fr/en,2026-12-04,confirmed,"From the English page: 'Friday and Saturday noon till 1:15pm, Tuesday to Saturday 8pm till 9:15pm'. Lunch orders until 12:30."
+rest_1501,Rustique,3,2,20:00,20:30,https://www.rustiquelyon.fr/,2026-12-04,confirmed,"Site hours table; 30 minute windows, possibly arrival times."
+rest_1501,Rustique,4,2,20:00,20:30,https://www.rustiquelyon.fr/,2026-12-04,confirmed,"Site hours table; 30 minute windows, possibly arrival times."
+rest_1501,Rustique,5,2,20:00,20:30,https://www.rustiquelyon.fr/,2026-12-04,confirmed,"Site hours table; 30 minute windows, possibly arrival times."
+rest_1501,Rustique,6,1,12:15,12:45,https://www.rustiquelyon.fr/,2026-12-04,confirmed,"Site hours table; 30 minute windows, possibly arrival times."
+rest_1501,Rustique,6,2,20:00,20:30,https://www.rustiquelyon.fr/,2026-12-04,confirmed,"Site hours table; 30 minute windows, possibly arrival times."

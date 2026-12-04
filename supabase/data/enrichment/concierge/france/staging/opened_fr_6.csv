@@ -1,0 +1,5 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1416,Paul Bocuse,1924-01-01,year,« Maison de famille depuis 1924 »,https://bocuse.fr/fr/,2026-12-04,confirmed,Plaque at the entrance; site also calls 2024 'année du centenaire de notre Maison'.
+rest_1089,JY'S,2020-10-01,month,déménager dans un nouvel écrin Parc du Champ de Mars en octobre 2020,https://jean-yves-schillinger.com/jys/restaurant/,2026-12-04,confirmed,Date of the move to the current site; JY'S first opened in 2004 in a building on the Lauch ('L'année 2004 marque le retour').
+rest_0930,Auberge de la Brie,1991-10-01,month,"Depuis octobre 1991, Alain et Céline Pavard vous accueillent à l'Auberge de la brie",https://www.aubergedelabrie.net/,2026-12-04,confirmed,
+rest_1467,Le Farçon,1990-12-27,day,L'histoire du Farçon débute le 27 décembre 1990,https://www.lefarcon.fr/,2026-12-04,confirmed,Chef Julien Machet arrived in 2000; the former crêperie changed its menu radically in 2003.

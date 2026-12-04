@@ -1,0 +1,36 @@
+restaurant_code,name,weekday,slot,wording,first_time,last_time,quote,source_url,checked_on,certainty,notes
+rest_0300,Table by Bruno Verjus,2,1,arrival,12:00,,Première réservation à 12 h 00 au déjeuner,https://table.paris/,2026-12-04,confirmed,first booking time; no latest arrival stated
+rest_0300,Table by Bruno Verjus,2,2,arrival,19:30,,Première réservation à 12 h 00 au déjeuner et 19 h 30 au dîner,https://table.paris/,2026-12-04,confirmed,first booking time; no latest arrival stated
+rest_0300,Table by Bruno Verjus,3,1,arrival,12:00,,Première réservation à 12 h 00 au déjeuner,https://table.paris/,2026-12-04,confirmed,first booking time; no latest arrival stated
+rest_0300,Table by Bruno Verjus,3,2,arrival,19:30,,Première réservation à 12 h 00 au déjeuner et 19 h 30 au dîner,https://table.paris/,2026-12-04,confirmed,first booking time; no latest arrival stated
+rest_0300,Table by Bruno Verjus,4,1,arrival,12:00,,Première réservation à 12 h 00 au déjeuner,https://table.paris/,2026-12-04,confirmed,first booking time; no latest arrival stated
+rest_0300,Table by Bruno Verjus,4,2,arrival,19:30,,Première réservation à 12 h 00 au déjeuner et 19 h 30 au dîner,https://table.paris/,2026-12-04,confirmed,first booking time; no latest arrival stated
+rest_0300,Table by Bruno Verjus,5,1,arrival,12:00,,Première réservation à 12 h 00 au déjeuner,https://table.paris/,2026-12-04,confirmed,first booking time; no latest arrival stated
+rest_0300,Table by Bruno Verjus,5,2,arrival,19:30,,Première réservation à 12 h 00 au déjeuner et 19 h 30 au dîner,https://table.paris/,2026-12-04,confirmed,first booking time; no latest arrival stated
+rest_1026,Tour d'Argent,2,1,arrival,12:00,13:15,Mardi au Samedi de 12h00 à 13h15,https://tourdargent.com/la-tour/,2026-12-04,confirmed,restaurant closes its doors at 16h after lunch
+rest_1026,Tour d'Argent,2,2,arrival,19:00,21:00,& de 19h00 à 21h00,https://tourdargent.com/la-tour/,2026-12-04,confirmed,restaurant closes at 00:30 after dinner
+rest_1026,Tour d'Argent,3,1,arrival,12:00,13:15,Mardi au Samedi de 12h00 à 13h15,https://tourdargent.com/la-tour/,2026-12-04,confirmed,restaurant closes its doors at 16h after lunch
+rest_1026,Tour d'Argent,3,2,arrival,19:00,21:00,& de 19h00 à 21h00,https://tourdargent.com/la-tour/,2026-12-04,confirmed,restaurant closes at 00:30 after dinner
+rest_1026,Tour d'Argent,4,1,arrival,12:00,13:15,Mardi au Samedi de 12h00 à 13h15,https://tourdargent.com/la-tour/,2026-12-04,confirmed,restaurant closes its doors at 16h after lunch
+rest_1026,Tour d'Argent,4,2,arrival,19:00,21:00,& de 19h00 à 21h00,https://tourdargent.com/la-tour/,2026-12-04,confirmed,restaurant closes at 00:30 after dinner
+rest_1026,Tour d'Argent,5,1,arrival,12:00,13:15,Mardi au Samedi de 12h00 à 13h15,https://tourdargent.com/la-tour/,2026-12-04,confirmed,restaurant closes its doors at 16h after lunch
+rest_1026,Tour d'Argent,5,2,arrival,19:00,21:00,& de 19h00 à 21h00,https://tourdargent.com/la-tour/,2026-12-04,confirmed,restaurant closes at 00:30 after dinner
+rest_1026,Tour d'Argent,6,1,arrival,12:00,13:15,Mardi au Samedi de 12h00 à 13h15,https://tourdargent.com/la-tour/,2026-12-04,confirmed,restaurant closes its doors at 16h after lunch
+rest_1026,Tour d'Argent,6,2,arrival,19:00,21:00,& de 19h00 à 21h00,https://tourdargent.com/la-tour/,2026-12-04,confirmed,restaurant closes at 00:30 after dinner
+rest_1303,Restaurant De Lauzun,2,1,start,12:00,,Du mardi au samedi à partir de 12h,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,
+rest_1303,Restaurant De Lauzun,2,2,start,20:00,,& le soir à partir de 20h,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,
+rest_1303,Restaurant De Lauzun,3,1,start,12:00,,Du mardi au samedi à partir de 12h,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,
+rest_1303,Restaurant De Lauzun,3,2,start,20:00,,& le soir à partir de 20h,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,
+rest_1303,Restaurant De Lauzun,4,1,start,12:00,,Du mardi au samedi à partir de 12h,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,
+rest_1303,Restaurant De Lauzun,4,2,start,20:00,,& le soir à partir de 20h,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,
+rest_1303,Restaurant De Lauzun,5,1,start,12:00,,Du mardi au samedi à partir de 12h,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,
+rest_1303,Restaurant De Lauzun,5,2,start,20:00,,& le soir à partir de 20h,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,
+rest_1303,Restaurant De Lauzun,6,1,start,12:00,,Du mardi au samedi à partir de 12h,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,
+rest_1303,Restaurant De Lauzun,6,2,start,20:00,,& le soir à partir de 20h,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,
+rest_1152,La Table de La Butte,3,2,arrival,19:00,20:30,"ouvert le mercredi soir, jeudi soir, vendredi soir et du samedi midi au dimanche soir, de 12h00 à 13h30 et de 19h à 20h30",https://labutte.fr/restaurant-gastronomique/,2026-12-04,confirmed,
+rest_1152,La Table de La Butte,4,2,arrival,19:00,20:30,"ouvert le mercredi soir, jeudi soir, vendredi soir et du samedi midi au dimanche soir, de 12h00 à 13h30 et de 19h à 20h30",https://labutte.fr/restaurant-gastronomique/,2026-12-04,confirmed,
+rest_1152,La Table de La Butte,5,2,arrival,19:00,20:30,"ouvert le mercredi soir, jeudi soir, vendredi soir et du samedi midi au dimanche soir, de 12h00 à 13h30 et de 19h à 20h30",https://labutte.fr/restaurant-gastronomique/,2026-12-04,confirmed,
+rest_1152,La Table de La Butte,6,1,arrival,12:00,13:30,"du samedi midi au dimanche soir, de 12h00 à 13h30 et de 19h à 20h30. fermeture du restaurant à 23h30.",https://labutte.fr/restaurant-gastronomique/,2026-12-04,confirmed,
+rest_1152,La Table de La Butte,6,2,arrival,19:00,20:30,"ouvert le mercredi soir, jeudi soir, vendredi soir et du samedi midi au dimanche soir, de 12h00 à 13h30 et de 19h à 20h30",https://labutte.fr/restaurant-gastronomique/,2026-12-04,confirmed,
+rest_1152,La Table de La Butte,7,1,arrival,12:00,13:30,"du samedi midi au dimanche soir, de 12h00 à 13h30 et de 19h à 20h30. fermeture du restaurant à 23h30.",https://labutte.fr/restaurant-gastronomique/,2026-12-04,confirmed,
+rest_1152,La Table de La Butte,7,2,arrival,19:00,20:30,"ouvert le mercredi soir, jeudi soir, vendredi soir et du samedi midi au dimanche soir, de 12h00 à 13h30 et de 19h à 20h30",https://labutte.fr/restaurant-gastronomique/,2026-12-04,confirmed,

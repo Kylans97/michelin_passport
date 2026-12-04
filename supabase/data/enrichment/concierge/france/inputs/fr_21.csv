@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_1544,Auberge du Pont,Pont-du-Château,FR,https://auberge-du-pont.com/,1,yes,yes,yes
+rest_1545,L'Or Q'idée,Pontoise,FR,https://www.lorqidee.fr,1,yes,yes,yes
+rest_1546,Avel Vor,Port-Louis,FR,https://www.avelvor.com,1,yes,yes,yes
+rest_1364,Le Charlie,Porticcio,FR,https://menus.fr/porticcio/le-charlie,1,yes,yes,yes
+rest_1365,Casadelmar,Porto-Vecchio,FR,https://www.casadelmar.fr,2,yes,yes,yes
+rest_1547,Restaurant de la Loire,Pouilly-sous-Charlieu,FR,https://www.restaurantdelaloire.fr,1,yes,yes,yes
+rest_1103,Auberge de la Charme,Prenois,FR,https://aubergedelacharme.com,1,yes,yes,yes
+rest_1327,Le Puits Saint Jacques,Pujaudran,FR,https://lepuitssaintjacques.fr/,1,yes,yes,yes
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,Pujaut,FR,https://www.maison-chenet.com,1,yes,yes,yes
+rest_1131,La Table du Grapiot,Pupillin,FR,https://legrapiot.com,1,yes,yes,yes
+rest_1341,La Maison Despouès,Puylausic,FR,https://lamaisondespoues.fr/,1,yes,yes,yes
+rest_1548,Aumì,Puymoyen,FR,https://www.aumirestaurant.com,1,yes,yes,yes
+rest_1429,Le Skiff Club,Pyla-sur-Mer,FR,https://haaitza.com/,2,yes,yes,yes
+rest_1175,Allium,Quimper,FR,https://www.restaurant-allium.fr,1,yes,yes,yes
+rest_1316,En Pleine Nature,Quint-Fonsegrives,FR,https://www.en-pleine-nature.com,1,yes,yes,yes
+rest_1336,La Voile - La Réserve Ramatuelle,Ramatuelle,FR,https://www.lareserve-ramatuelle.com/restaurant/restaurant-gastronomique-saint-tropez/,2,yes,yes,yes
+rest_0919,Arbane,Reims,FR,https://www.arbane-philippe-mille.com,2,yes,yes,yes
+rest_0918,Le Millénaire,Reims,FR,https://www.restaurant-lemillenaire.com/,1,yes,yes,yes
+rest_0921,Le Parc Les Crayères,Reims,FR,https://lescrayeres.com/restaurant-le-parc.html,2,yes,yes,yes
+rest_0920,Racine,Reims,FR,https://www.racine.re/,2,yes,yes,yes
+rest_1549,Ima,Rennes,FR,https://ima.restaurant/,1,yes,yes,yes
+rest_1550,Racines,Rennes,FR,https://www.racines-restaurant.fr/,1,yes,yes,yes
+rest_1551,La Huchette,Replonges,FR,https://la-huchette.com,1,yes,yes,yes
+rest_1077,Au Vieux Couvent,Rhinau,FR,https://www.auvieuxcouvent.fr,1,yes,yes,yes
+rest_1080,La Table du Gourmet,Riquewihr,FR,https://jlbrendel.com/,1,yes,yes,yes

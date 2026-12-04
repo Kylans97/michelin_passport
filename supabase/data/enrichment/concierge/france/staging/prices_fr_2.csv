@@ -1,0 +1,128 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1329,En Marge,lunch_menu,Menu Bouche à Oreille,52,€,,,,,https://www.restaurantenmarge.com/le-restaurant/menus/,2026-12-04,confirmed,"Served lunch only, Tuesday to Friday; dishes change weekly."
+rest_1329,En Marge,lunch_menu,Menu Bouche à Oreille avec 2 verres de vin et café,79,€,,,yes,,https://www.restaurantenmarge.com/le-restaurant/menus/,2026-12-04,confirmed,Same lunch menu with two glasses of wine and coffee.
+rest_1329,En Marge,dinner_menu,Menu Inspirations,92,€,,,,,https://www.restaurantenmarge.com/le-restaurant/menus/,2026-12-04,confirmed,"Served weekday dinner and Saturday lunch, excluding public holidays."
+rest_1329,En Marge,dinner_menu,Menu Bijoux,122,€,,,,,https://www.restaurantenmarge.com/le-restaurant/menus/,2026-12-04,confirmed,Served lunch and dinner.
+rest_1329,En Marge,dinner_menu,Menu du Chef,158,€,,,,,https://www.restaurantenmarge.com/le-restaurant/menus/,2026-12-04,confirmed,Served lunch and dinner.
+rest_1179,Palégrié Chez l'Henri,lunch_menu,Menu Voie douce,75,€,,,,,https://palegrie.fr/,2026-12-04,confirmed,"Served Monday lunch to Friday lunch, excluding public holidays."
+rest_1179,Palégrié Chez l'Henri,dinner_menu,Menu Chemin lauzé,95,€,,,,,https://palegrie.fr/,2026-12-04,confirmed,Served at every service.
+rest_1179,Palégrié Chez l'Henri,dinner_menu,Menu GR,155,€,,,,,https://palegrie.fr/,2026-12-04,confirmed,"Whole table only. From September on Saturday evening only Menu GR is served, long version 155."
+rest_1179,Palégrié Chez l'Henri,dinner_menu,Menu GR version courte,120,€,,,,,https://palegrie.fr/,2026-12-04,confirmed,"Saturday evening from September, short version of Menu GR."
+rest_1441,Pollen,lunch_menu,Menu Carte blanche déjeuner,60,€,,,,,https://www.pollen-restaurant.fr/,2026-12-04,confirmed,
+rest_1441,Pollen,pairing,Accord mets et vins (Carte blanche déjeuner),30,€,,,,,https://www.pollen-restaurant.fr/,2026-12-04,confirmed,
+rest_1441,Pollen,dinner_menu,Menu Carte blanche,120,€,,,,,https://www.pollen-restaurant.fr/,2026-12-04,confirmed,Offered at lunch and dinner.
+rest_1441,Pollen,pairing,Accord mets et vins (Carte blanche),60,€,,,,,https://www.pollen-restaurant.fr/,2026-12-04,confirmed,
+rest_1441,Pollen,dinner_menu,Grand menu Carte blanche,150,€,,,,,https://www.pollen-restaurant.fr/,2026-12-04,confirmed,Dinner.
+rest_1441,Pollen,pairing,Accord mets et vins (Grand menu),70,€,,,,,https://www.pollen-restaurant.fr/,2026-12-04,confirmed,
+rest_1442,Auberge Pom'Poire,lunch_menu,"Éphémère, menu en 3 temps",62,€,3,,,,https://aubergepompoire.fr/la-table/nos-menus/,2026-12-04,confirmed,"Weekday lunch only, excluding public holidays. Prix nets, service compris."
+rest_1442,Auberge Pom'Poire,dinner_menu,"Envie, menu en 5 temps",92,€,5,,,,https://aubergepompoire.fr/la-table/nos-menus/,2026-12-04,confirmed,Menu for the whole table.
+rest_1442,Auberge Pom'Poire,pairing,Accords Mets et Boissons (Envie),58,€,,,,,https://aubergepompoire.fr/la-table/nos-menus/,2026-12-04,confirmed,4 services de vins.
+rest_1442,Auberge Pom'Poire,dinner_menu,"Sensation, menu en 7 temps",117,€,7,,,,https://aubergepompoire.fr/la-table/nos-menus/,2026-12-04,confirmed,
+rest_1442,Auberge Pom'Poire,pairing,Accords Mets et Boissons (Sensation),68,€,,,,,https://aubergepompoire.fr/la-table/nos-menus/,2026-12-04,confirmed,5 services de vins.
+rest_1442,Auberge Pom'Poire,dinner_menu,"Caractère, menu en 9 temps",152,€,9,,,,https://aubergepompoire.fr/la-table/nos-menus/,2026-12-04,confirmed,
+rest_1442,Auberge Pom'Poire,pairing,Accords Mets et Boissons (Caractère),98,€,,,,,https://aubergepompoire.fr/la-table/nos-menus/,2026-12-04,confirmed,7 services de vins.
+rest_1443,Le Gavrinis,lunch_menu,Terroir,49,€,,,,,https://www.gavrinis.fr/wp-content/uploads/2026/11/menus_gavrinis-04.11.2026.pdf,2026-12-04,confirmed,Uniquement le midi du mercredi au vendredi. Taxes and service included.
+rest_1443,Le Gavrinis,dinner_menu,Izenah,85,€,,,,,https://www.gavrinis.fr/wp-content/uploads/2026/11/menus_gavrinis-04.11.2026.pdf,2026-12-04,confirmed,
+rest_1443,Le Gavrinis,dinner_menu,Enez,105,€,,,,,https://www.gavrinis.fr/wp-content/uploads/2026/11/menus_gavrinis-04.11.2026.pdf,2026-12-04,confirmed,"Selon disponibilité; menu for the whole table, order before 12h15 and 20h."
+rest_1443,Le Gavrinis,dinner_menu,Tañvadenn,125,€,,,,,https://www.gavrinis.fr/wp-content/uploads/2026/11/menus_gavrinis-04.11.2026.pdf,2026-12-04,confirmed,Menu for the whole table.
+rest_0934,L'Arnsbourg,lunch_menu,Menu Plaisir,68,€,,,,,https://www.arnsbourg.com/media/original/menu-plaisir-2026.pdf,2026-12-04,confirmed,"Thursday and Friday lunch only, excluding public holidays."
+rest_0934,L'Arnsbourg,dinner_menu,"Menu Partition, 3 plats",95,€,3,,,,https://www.arnsbourg.com/media/original/menu-automne-partition-2026..pdf,2026-12-04,confirmed,
+rest_0934,L'Arnsbourg,dinner_menu,"Menu Partition, 5 plats",135,€,5,,,,https://www.arnsbourg.com/media/original/menu-automne-partition-2026..pdf,2026-12-04,confirmed,
+rest_0934,L'Arnsbourg,dinner_menu,Menu Intuition,165,€,,,,,https://www.arnsbourg.com/media/original/menu-automne-intuition-2026.pdf,2026-12-04,confirmed,Served only if chosen by the whole table.
+rest_1444,Le Manoir du Lys,dinner_menu,En 3 Chemins,98,€,3,,,,https://www.manoir-du-lys.fr/media/original/6970e9c3695e8/6970e9dd0b650/69723e7fe77fa/fr-carte-restaurant-novembre-2026-manoir-du-lys.pdf,2026-12-04,confirmed,"Entrée, plat, dessert chosen from the carte."
+rest_1444,Le Manoir du Lys,dinner_menu,En 5 Chemins or En 7 Chemins,130,€,,,,,https://www.manoir-du-lys.fr/media/original/6970e9c3695e8/6970e9dd0b650/69723e7fe77fa/fr-carte-restaurant-novembre-2026-manoir-du-lys.pdf,2026-12-04,unclear,PDF prints 130€ and 150€ beneath the 5 and 7 chemins headings without pairing them; not matched by order.
+rest_1444,Le Manoir du Lys,dinner_menu,En 5 Chemins or En 7 Chemins,150,€,,,,,https://www.manoir-du-lys.fr/media/original/6970e9c3695e8/6970e9dd0b650/69723e7fe77fa/fr-carte-restaurant-novembre-2026-manoir-du-lys.pdf,2026-12-04,unclear,See 130 row; not matched by order.
+rest_1444,Le Manoir du Lys,pairing,"Accords mets & vins, 5 verres or 3 verres",75,€,,,yes,,https://www.manoir-du-lys.fr/media/original/6970e9c3695e8/6970e9dd0b650/69723e7fe77fa/fr-carte-restaurant-novembre-2026-manoir-du-lys.pdf,2026-12-04,unclear,PDF prints 75€ and 50€ beside 5 verres (10cl) and 3 verres (12cl) without clear pairing.
+rest_1444,Le Manoir du Lys,pairing,"Accords mets & vins, 5 verres or 3 verres",50,€,,,yes,,https://www.manoir-du-lys.fr/media/original/6970e9c3695e8/6970e9dd0b650/69723e7fe77fa/fr-carte-restaurant-novembre-2026-manoir-du-lys.pdf,2026-12-04,unclear,See 75 row.
+rest_1337,Les Oliviers,dinner_menu,Horizon,90,€,3,yes,no,,https://www.restaurant-les-oliviers-bandol.fr/,2026-12-04,confirmed,"Menu dégustation for the whole table; prix nets TTC par personne, hors boissons."
+rest_1337,Les Oliviers,pairing,Accords mets et vins (Horizon),35,€,,,,,https://www.restaurant-les-oliviers-bandol.fr/,2026-12-04,confirmed,
+rest_1337,Les Oliviers,dinner_menu,Écume,110,€,4,yes,no,,https://www.restaurant-les-oliviers-bandol.fr/,2026-12-04,confirmed,"Menu dégustation for the whole table; prix nets TTC par personne, hors boissons."
+rest_1337,Les Oliviers,pairing,Accords mets et vins (Écume),45,€,,,,,https://www.restaurant-les-oliviers-bandol.fr/,2026-12-04,confirmed,
+rest_1337,Les Oliviers,dinner_menu,Immersion,150,€,5,yes,no,,https://www.restaurant-les-oliviers-bandol.fr/,2026-12-04,confirmed,"Menu dégustation for the whole table; prix nets TTC par personne, hors boissons."
+rest_1337,Les Oliviers,pairing,Accords mets et vins (Immersion),55,€,,,,,https://www.restaurant-les-oliviers-bandol.fr/,2026-12-04,confirmed,
+rest_1337,Les Oliviers,dinner_menu,Évasion,190,€,6,yes,no,,https://www.restaurant-les-oliviers-bandol.fr/,2026-12-04,confirmed,"Menu dégustation for the whole table; prix nets TTC par personne, hors boissons."
+rest_1337,Les Oliviers,pairing,Accords mets et vins (Évasion),65,€,,,,,https://www.restaurant-les-oliviers-bandol.fr/,2026-12-04,confirmed,
+rest_1337,Les Oliviers,dinner_menu,Évasion Sublime,240,€,6,yes,no,,https://www.restaurant-les-oliviers-bandol.fr/,2026-12-04,confirmed,"Menu dégustation for the whole table; prix nets TTC par personne, hors boissons."
+rest_1337,Les Oliviers,pairing,Accords mets et vins (Évasion Sublime),75,€,,,,,https://www.restaurant-les-oliviers-bandol.fr/,2026-12-04,confirmed,
+rest_1247,Ineffable,dinner_menu,Menu Ineffable,105,€,,,,,https://restaurant-ineffable.fr/media/original/menu-ineffable.pdf,2026-12-04,confirmed,105€ TTC; Wagyu course supplement 30€.
+rest_1247,Ineffable,dinner_menu,Menu Dégustation sans Wagyu,125,€,,,,,https://restaurant-ineffable.fr/media/original/menu-degustation.pdf,2026-12-04,confirmed,
+rest_1247,Ineffable,dinner_menu,Menu Dégustation avec Wagyu,155,€,,,,,https://restaurant-ineffable.fr/media/original/menu-degustation.pdf,2026-12-04,confirmed,
+rest_1073,Enfin,lunch_menu,Menu Flânerie,78,EUR,,,,,https://www.enfin-barr.com/menus-themes/,2026-12-04,confirmed,"Weekday lunch, excluding weekends and public holidays; menus page says Friday lunch. Price written as 78 euros."
+rest_1073,Enfin,lunch_menu,Menu Balade Rythmée,98,EUR,,,,,https://www.enfin-barr.com/menus-themes/,2026-12-04,confirmed,Weekday lunch.
+rest_1073,Enfin,dinner_menu,Menu Flore,110,EUR,,,,,https://www.enfin-barr.com/menus-themes/,2026-12-04,confirmed,"Evenings, weekends and public holidays."
+rest_1073,Enfin,dinner_menu,Menu Faune et Flore,125,EUR,,,,,https://www.enfin-barr.com/menus-themes/,2026-12-04,confirmed,
+rest_1073,Enfin,dinner_menu,Menu Saison,145,EUR,,,,,https://www.enfin-barr.com/menus-themes/,2026-12-04,confirmed,
+rest_1073,Enfin,pairing,Accords vins,58,EUR,5,,yes,,https://www.enfin-barr.com/menus-themes/,2026-12-04,confirmed,58 euros en 5 temps.
+rest_1073,Enfin,pairing,Accords sans alcool,45,EUR,5,,yes,,https://www.enfin-barr.com/menus-themes/,2026-12-04,confirmed,45 euros en 5 temps.
+rest_1287,Le Restaurant des Rois - La Réserve de Beaulieu,dinner_menu,Mediterranean Stroll,195,€,,,,,https://cdn.groupedelion.com/rb/doc/restaurant-rois-carte-menus-en.pdf?v=1796382885,2026-12-04,confirmed,"Four dishes listed. Net prices, VAT and service included."
+rest_1287,Le Restaurant des Rois - La Réserve de Beaulieu,dinner_menu,French Escape,225,€,,,,,https://cdn.groupedelion.com/rb/doc/restaurant-rois-carte-menus-en.pdf?v=1796382885,2026-12-04,confirmed,Six dishes listed.
+rest_1287,Le Restaurant des Rois - La Réserve de Beaulieu,dinner_menu,Chef menu (unnamed),295,€,,,,,https://cdn.groupedelion.com/rb/doc/restaurant-rois-carte-menus-en.pdf?v=1796382885,2026-12-04,confirmed,"Menu reflecting the chef desires, no name or course count given."
+rest_1126,Le Carmin,lunch_menu,"Formule déjeuner entrée, plat, fromage ou dessert",50,€,3,,,,https://restaurant-lecarmin.com/carte-menus/,2026-12-04,confirmed,"Lunch only, excluding public holidays."
+rest_1126,Le Carmin,lunch_menu,"Formule déjeuner entrée, plat, fromage et dessert",59,€,4,,,,https://restaurant-lecarmin.com/carte-menus/,2026-12-04,confirmed,"Lunch only, excluding public holidays."
+rest_1126,Le Carmin,dinner_menu,Menu Petit Pasumot,118,€,4,,,,https://restaurant-lecarmin.com/carte-menus/,2026-12-04,confirmed,En 4 services.
+rest_1126,Le Carmin,dinner_menu,Menu Grand Pasumot,148,€,5,,,,https://restaurant-lecarmin.com/carte-menus/,2026-12-04,confirmed,En 5 services.
+rest_1126,Le Carmin,dinner_menu,Menu Inspiration du Chef,178,€,6,,,,https://restaurant-lecarmin.com/carte-menus/,2026-12-04,confirmed,En 6 services.
+rest_1216,Vieux Pont,dinner_menu,Gourmandise,92,€,,yes,,,https://www.restaurant-belcastel.com/restaurant-du-vieux-pont/les-menus/,2026-12-04,confirmed,Par personne; drinks not included per menu PDF.
+rest_1216,Vieux Pont,pairing,Accord mets/vins (Gourmandise),50,EUR,,,yes,,https://www.restaurant-belcastel.com/restaurant-du-vieux-pont/les-menus/,2026-12-04,confirmed,"4 verres de 10cl, pour 50 euros."
+rest_1216,Vieux Pont,dinner_menu,Saveur,78,€,,yes,,,https://www.restaurant-belcastel.com/restaurant-du-vieux-pont/les-menus/,2026-12-04,confirmed,"Page says 1er et 3ème plat, fromages, dessert; menu PDF says 1er et 2ème ou 3ème plat, fromages, dessert."
+rest_1216,Vieux Pont,dinner_menu,Plaisir,125,€,,yes,,,https://www.restaurant-belcastel.com/restaurant-du-vieux-pont/les-menus/,2026-12-04,confirmed,Served from 2 persons per menu PDF.
+rest_1216,Vieux Pont,pairing,Accord mets/vins (Plaisir),75,EUR,,,yes,,https://www.restaurant-belcastel.com/restaurant-du-vieux-pont/les-menus/,2026-12-04,confirmed,"5 verres de 10cl, pour 75 euros."
+rest_0928,La Grange de Belle-Église,lunch_menu,Menu du Marché,35,€,3,,,,https://www.lagrangedebelleeglise.com/carte-menu.php,2026-12-04,confirmed,"Imposed entrée, plat, dessert; weekday lunch 12h00 to 13h00, excluding public holidays; whole table."
+rest_0928,La Grange de Belle-Église,lunch_menu,Menu Affaires,49,€,,,yes,,https://www.lagrangedebelleeglise.com/carte-menu.php,2026-12-04,confirmed,"Menu du Marché with San Pellegrino or Vittel, wine from the starter and coffee."
+rest_0928,La Grange de Belle-Église,dinner_menu,Menu Découverte,84,€,,,,,https://www.lagrangedebelleeglise.com/carte-menu.php,2026-12-04,confirmed,Whole table; served 12h00 to 13h00 and 19h30 to 20h30. Five dishes listed.
+rest_0928,La Grange de Belle-Église,pairing,Accord de Vins au Verre (Découverte),72,€,,,yes,,https://www.lagrangedebelleeglise.com/carte-menu.php,2026-12-04,confirmed,8cl glasses.
+rest_0928,La Grange de Belle-Église,dinner_menu,Menu Plaisirs,108,€,,,,,https://www.lagrangedebelleeglise.com/carte-menu.php,2026-12-04,confirmed,Whole table; served 12h00 to 13h00 and 19h30 to 20h30.
+rest_0928,La Grange de Belle-Église,pairing,Accord de Vins au Verre (Plaisirs),86,€,,,yes,,https://www.lagrangedebelleeglise.com/carte-menu.php,2026-12-04,confirmed,8cl glasses.
+rest_1445,La Table de la Bergerie,lunch_menu,"Menu Impro, entrée & plat ou plat & dessert",39,€,2,,,,https://www.latable-bergerie.fr/cuisine-menu/,2026-12-04,confirmed,"Weekday lunch, excluding public holidays."
+rest_1445,La Table de la Bergerie,lunch_menu,"Menu Impro, entrée, plat et dessert",43,€,3,,,,https://www.latable-bergerie.fr/cuisine-menu/,2026-12-04,confirmed,"Weekday lunch, excluding public holidays."
+rest_1445,La Table de la Bergerie,dinner_menu,Menu Gastronomique 4 plats,70,€,4,,,,https://www.latable-bergerie.fr/cuisine-menu/,2026-12-04,confirmed,Lunch and dinner all week.
+rest_1445,La Table de la Bergerie,dinner_menu,Menu dégustation 6 plats,110,€,6,,,,https://www.latable-bergerie.fr/cuisine-menu/,2026-12-04,confirmed,Lunch and dinner all week.
+rest_1324,Calice,lunch_menu,Déjeuner,65,€,3,,,,https://restaurantcalice.fr/,2026-12-04,confirmed,"3 séquences, Wednesday to Friday lunch."
+rest_1324,Calice,dinner_menu,Menu 4 séquences,85,€,4,,,,https://restaurantcalice.fr/,2026-12-04,confirmed,Lunch and dinner.
+rest_1324,Calice,dinner_menu,Menu 5 séquences,115,€,5,,,,https://restaurantcalice.fr/,2026-12-04,confirmed,Lunch and dinner.
+rest_1324,Calice,dinner_menu,Menu Confidence,115,€,,,,from,https://restaurantcalice.fr/,2026-12-04,confirmed,À partir de 115 €; 3 to 8 séquences composed with the chef; book 48 hours ahead.
+rest_1325,L'Alter-Native,lunch_menu,"Menu déjeuner, amuse-bouche, entrée, plat, dessert",75,€,,,,,https://lalternativegoujon.fr/nos-menusqr/,2026-12-04,confirmed,"Tuesday to Friday, excluding public holidays."
+rest_1325,L'Alter-Native,lunch_menu,"Menu déjeuner, amuse-bouche, entrée, plat ou plat, dessert",55,€,,,,,https://lalternativegoujon.fr/nos-menusqr/,2026-12-04,confirmed,"Tuesday to Friday, excluding public holidays."
+rest_1325,L'Alter-Native,dinner_menu,Parenthèse gourmande,99,€,5,,,,https://lalternativegoujon.fr/nos-menusqr/,2026-12-04,confirmed,5 séquences; cheese trolley supplement 15€.
+rest_1325,L'Alter-Native,pairing,Accord mets et vins (Parenthèse gourmande),55,€,,,yes,,https://lalternativegoujon.fr/nos-menusqr/,2026-12-04,confirmed,
+rest_1325,L'Alter-Native,pairing,Accord mets et vins sans alcool (Parenthèse gourmande),35,€,,,yes,,https://lalternativegoujon.fr/nos-menusqr/,2026-12-04,confirmed,
+rest_1325,L'Alter-Native,dinner_menu,Evocation gastronomique,129,€,7,,,,https://lalternativegoujon.fr/nos-menusqr/,2026-12-04,confirmed,7 séquences.
+rest_1325,L'Alter-Native,pairing,Accord mets et vins (Evocation gastronomique),75,€,,,yes,,https://lalternativegoujon.fr/nos-menusqr/,2026-12-04,confirmed,
+rest_1325,L'Alter-Native,pairing,Accord mets et vins sans alcool (Evocation gastronomique),45,€,,,yes,,https://lalternativegoujon.fr/nos-menusqr/,2026-12-04,confirmed,
+rest_1352,L'Impertinent,dinner_menu,Menu carte blanche du chef,90,€,5,yes,,,https://www.l-impertinent.fr/carte-du-soir,2026-12-04,confirmed,"5 services, par personne, for the whole table, evening only."
+rest_1351,La Table d'Aurélien Largeau,dinner_menu,Menu 27.8,150,€,,,,,https://www.latabledaurelienlargeau.fr/,2026-12-04,confirmed,
+rest_1351,La Table d'Aurélien Largeau,dinner_menu,Menu 27.8 Signature,180,€,,,,,https://www.latabledaurelienlargeau.fr/,2026-12-04,confirmed,
+rest_1446,Lore Ttipia - Auberge Ostape,dinner_menu,Menu Mont-Baïgura,138,€,,,,,https://www.ostape.com/assets/uploads/2024/09/CARTE-GASTRO-12.11-INTERNET-1.pdf,2026-12-04,confirmed,Whole table; until 13h00 and 20h30. Taxes and service included.
+rest_1446,Lore Ttipia - Auberge Ostape,pairing,Accord mets et vins Découverte (Mont-Baïgura),66,€,,,yes,,https://www.ostape.com/assets/uploads/2024/09/CARTE-GASTRO-12.11-INTERNET-1.pdf,2026-12-04,confirmed,
+rest_1446,Lore Ttipia - Auberge Ostape,pairing,Accord mets et vins Prestige (Mont-Baïgura),110,€,,,yes,,https://www.ostape.com/assets/uploads/2024/09/CARTE-GASTRO-12.11-INTERNET-1.pdf,2026-12-04,confirmed,
+rest_1446,Lore Ttipia - Auberge Ostape,dinner_menu,Menu Signature,190,€,,,,,https://www.ostape.com/assets/uploads/2024/09/CARTE-GASTRO-12.11-INTERNET-1.pdf,2026-12-04,unclear,"PDF block priced 190 has no printed menu name; web page lists Mont Baigura, Signature and Immersion."
+rest_1446,Lore Ttipia - Auberge Ostape,pairing,Accord mets et vins Découverte (190 menu),95,€,,,yes,,https://www.ostape.com/assets/uploads/2024/09/CARTE-GASTRO-12.11-INTERNET-1.pdf,2026-12-04,unclear,
+rest_1446,Lore Ttipia - Auberge Ostape,pairing,Accord mets et vins Prestige (190 menu),145,€,,,yes,,https://www.ostape.com/assets/uploads/2024/09/CARTE-GASTRO-12.11-INTERNET-1.pdf,2026-12-04,unclear,
+rest_1446,Lore Ttipia - Auberge Ostape,dinner_menu,Menu Immersion,238,€,,,,,https://www.ostape.com/assets/uploads/2024/09/CARTE-GASTRO-12.11-INTERNET-1.pdf,2026-12-04,confirmed,"Three creations added to the Menu Signature, as described on the web page."
+rest_1357,Les Frères Ibarboure,lunch_menu,Menu Coup de Cœur,69,€,,,,,https://freresibarboure.com/media/1220/download/Coup%20de%20Coeur.pdf?v=1&inline=1,2026-12-04,confirmed,"Menu du déjeuner, hors week-end et jours de fêtes."
+rest_1357,Les Frères Ibarboure,dinner_menu,Menu Dégustation,164,€,,,,,https://freresibarboure.com/media/1258/download/LE%20MENU%20DEGUSTATION.pdf?v=1&inline=1,2026-12-04,confirmed,
+rest_1357,Les Frères Ibarboure,dinner_menu,Menu Dégustation avec accord mets & vins,249,€,,,yes,,https://freresibarboure.com/media/1258/download/LE%20MENU%20DEGUSTATION.pdf?v=1&inline=1,2026-12-04,confirmed,Total price including wine pairing.
+rest_1357,Les Frères Ibarboure,dinner_menu,Menu Dégustation avec accord mets & sans alcool,229,€,,,yes,,https://freresibarboure.com/media/1258/download/LE%20MENU%20DEGUSTATION.pdf?v=1&inline=1,2026-12-04,confirmed,Total price including alcohol free pairing.
+rest_1357,Les Frères Ibarboure,dinner_menu,Menu Émotion,120,€,,,,,https://freresibarboure.com/media/1258/download/LE%20MENU%20DEGUSTATION.pdf?v=1&inline=1,2026-12-04,confirmed,Shorter version of the Dégustation without one main course and the chocolate dessert.
+rest_1357,Les Frères Ibarboure,dinner_menu,Menu Émotion avec accord mets & vins,180,€,,,yes,,https://freresibarboure.com/media/1258/download/LE%20MENU%20DEGUSTATION.pdf?v=1&inline=1,2026-12-04,confirmed,Total price including wine pairing.
+rest_1357,Les Frères Ibarboure,dinner_menu,Menu Émotion avec accord mets & sans alcool,164,€,,,yes,,https://freresibarboure.com/media/1258/download/LE%20MENU%20DEGUSTATION.pdf?v=1&inline=1,2026-12-04,confirmed,Total price including alcohol free pairing.
+rest_1447,La Table d'Asten,lunch_menu,Menu du Marché,45,€,3,,,,https://www.asten-restaurant.fr/,2026-12-04,confirmed,"Entrée, plat, dessert; exclusively at lunch, excluding weekends and public holidays."
+rest_1447,La Table d'Asten,pairing,Accord du déjeuner,15,€,,,yes,,https://www.asten-restaurant.fr/,2026-12-04,confirmed,"Glass of wine, water and coffee."
+rest_1447,La Table d'Asten,dinner_menu,Menu du sentier,69,€,3,,,,https://www.asten-restaurant.fr/table-asten-etoile/,2026-12-04,confirmed,3 escales; whole table.
+rest_1447,La Table d'Asten,dinner_menu,Menu de nos côtes,98,€,5,,,,https://www.asten-restaurant.fr/table-asten-etoile/,2026-12-04,confirmed,5 escales; whole table.
+rest_1447,La Table d'Asten,dinner_menu,Menu de la baie,159,€,6,,,,https://www.asten-restaurant.fr/table-asten-etoile/,2026-12-04,confirmed,6 escales; whole table.
+rest_1296,Les Terraillers,dinner_menu,Surprise Menu,175,€,8,yes,,,https://www.lesterraillers.fr/wp-content/uploads/2026/12/MENU-ENG-SITE.pdf,2026-12-04,confirmed,"Chef surprise, 8 courses for the whole table; last order 1.30 pm lunch and 9.30 pm dinner."
+rest_1296,Les Terraillers,pairing,Sommelier wine pairing (Surprise Menu),90,€,,,yes,,https://www.lesterraillers.fr/wp-content/uploads/2026/12/MENU-ENG-SITE.pdf,2026-12-04,confirmed,
+rest_1296,Les Terraillers,lunch_menu,Lunch menu Rivage & Jardin,69,€,3,yes,,,https://www.lesterraillers.fr/wp-content/uploads/2026/12/MENU-ENG-SITE.pdf,2026-12-04,confirmed,"Wednesday to Saturday lunch, excluding holidays; renewed weekly."
+rest_1296,Les Terraillers,dinner_menu,Discovery menu in 3 courses,107,€,3,yes,,,https://www.lesterraillers.fr/wp-content/uploads/2026/12/MENU-ENG-SITE.pdf,2026-12-04,confirmed,Wednesday to Sunday.
+rest_1296,Les Terraillers,dinner_menu,Discovery menu in 4 courses,127,€,4,yes,,,https://www.lesterraillers.fr/wp-content/uploads/2026/12/MENU-ENG-SITE.pdf,2026-12-04,confirmed,Wednesday to Sunday.
+rest_1296,Les Terraillers,pairing,Wine pairing (3 courses),50,€,,,yes,,https://www.lesterraillers.fr/wp-content/uploads/2026/12/MENU-ENG-SITE.pdf,2026-12-04,confirmed,
+rest_1296,Les Terraillers,pairing,Wine pairing (4 courses),69,€,,,yes,,https://www.lesterraillers.fr/wp-content/uploads/2026/12/MENU-ENG-SITE.pdf,2026-12-04,confirmed,
+rest_1116,Le Mascaret,lunch_menu,La Petite Table du Mascaret,31.90,€,3,,,,https://lemascaret.fr/les-menus-2/,2026-12-04,confirmed,"Every lunch Tuesday to Saturday, excluding public holidays and long weekends."
+rest_1116,Le Mascaret,pairing,Accord Mets & Vins (Petite Table),22,EUR,,,yes,,https://lemascaret.fr/les-menus-2/,2026-12-04,confirmed,"2 verres de vins, 22 euros par convive."
+rest_1116,Le Mascaret,dinner_menu,Les Croquis de Blainville,63.90,€,3,,,,https://lemascaret.fr/les-menus-2/,2026-12-04,confirmed,
+rest_1116,Le Mascaret,pairing,Accord Mets & Vins (Croquis de Blainville),33,EUR,,,yes,,https://lemascaret.fr/les-menus-2/,2026-12-04,confirmed,"3 verres de vins, 33 euros par convive."
+rest_1116,Le Mascaret,dinner_menu,Envie de Tout,96.90,€,,,,,https://lemascaret.fr/les-menus-2/,2026-12-04,confirmed,Five dishes listed; cheese trolley supplement 14 €.
+rest_1116,Le Mascaret,pairing,Accord Mets & Vins (Envie de Tout),44,EUR,,,yes,,https://lemascaret.fr/les-menus-2/,2026-12-04,confirmed,"4 verres de vins, 44 euros par convive."
+rest_1116,Le Mascaret,dinner_menu,Grand Voyage,149,€,7,,,,https://lemascaret.fr/les-menus-2/,2026-12-04,confirmed,En 7 plats.
+rest_1116,Le Mascaret,pairing,Accord Mets & Vins (Grand Voyage),66,EUR,,,yes,,https://lemascaret.fr/les-menus-2/,2026-12-04,confirmed,"6 verres de vins, 66 euros par convive."

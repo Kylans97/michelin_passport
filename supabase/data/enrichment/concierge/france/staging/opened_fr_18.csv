@@ -1,0 +1,8 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_0975,Le Grand Restaurant - Jean-François Piège,2015-01-01,year,"Ouvert en 2015, en plein cœur du Triangle d’Or parisien",https://xn--jeanfranoispiege-jpb.com/le-grand-restaurant,2026-12-04,confirmed,
+rest_1022,Lucas Carton,1880-01-01,year,La maison devient « Lucas » en 1880,https://lucascarton.com/,2026-12-04,confirmed,Founding of the house; renamed Lucas Carton in 1924; current Cyril Lignac era undated on site
+rest_1533,Mavrommatis,1993-01-01,year,la référence en matière de gastronomie hellénique à Paris depuis 1993,https://www.mavrommatis.com/le-mavrommatis/,2026-12-04,confirmed,
+rest_1040,MoSuke,2020-01-01,year,Chef and owner of Mosuke since it opened in 2020,https://www.mosuke-restaurant.com/,2026-12-04,confirmed,
+rest_1035,Nakatani,2014-09-09,day,"le 9 septembre 2014, il a ouvert le restaurant ""NAKATANI""",https://restaurant-nakatani.com/,2026-12-04,confirmed,
+rest_1034,Neige d'Été,2014-01-01,year,"He opens his first solo restaurant restaurant in 2014, Neige d’été",https://www.neigedete.fr/,2026-12-04,confirmed,
+rest_0953,Omar Dhiab,2022-01-01,year,"En 2022, il ouvre son restaurant éponyme à deux pas de la place des Victoires",https://omardhiab.com/,2026-12-04,confirmed,

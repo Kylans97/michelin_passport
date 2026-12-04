@@ -1,0 +1,6 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1024,Ze Kitchen Galerie,2001-01-01,year,l’inclassable premier restaurant de William Ledeuil a ouvert ses portes en 2001,https://zekitchengalerie.fr/restaurant/ze-kitchen-galerie/,2026-12-04,confirmed,
+rest_1349,La Galinette,2000-01-01,year,De retour sur sa terre natale en 2000 il ouvre la Galinette,https://www.restaurant-galinette.com/,2026-12-04,confirmed,
+rest_1540,Nuance,2022-07-01,month,Ouvert en juillet 2022 par Jules Rolland,https://www.nuance-restaurant.fr/fr/,2026-12-04,confirmed,
+rest_1183,Hostellerie de la Pointe Saint-Mathieu,1954-01-01,year,"Tout commence en 1954, quand Francine et Emile Corre rachètent cette maison de caractère du XIVe siècle pour y établir leur restaurant, tabac, épicerie.",https://www.pointe-saint-mathieu.com/,2026-12-04,confirmed,Family house history; the gastronomic restaurant under Nolwenn Corre is the later form of this business.
+rest_1152,La Table de La Butte,1952-01-01,year,"Elle a commencé en 1952, quand la grand-mère de Solène, Jeanne-Yvonne, fait le choix de changer de vie.",https://labutte.fr/,2026-12-04,unclear,"Date of the original auberge, not of the present gastronomic Table."

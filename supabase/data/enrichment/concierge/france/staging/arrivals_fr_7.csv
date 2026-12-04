@@ -1,0 +1,13 @@
+restaurant_code,name,weekday,slot,wording,first_time,last_time,quote,source_url,checked_on,certainty,notes
+rest_0924,L'Orée de la Forêt,4,1,arrival,,13:30,nous vous accueillons jusqu'à 13h30 au déjeuner et à 20h30 le soir,https://www.loreedelaforet.fr/menus.html,2026-12-04,confirmed,
+rest_0924,L'Orée de la Forêt,4,2,arrival,,20:30,nous vous accueillons jusqu'à 13h30 au déjeuner et à 20h30 le soir,https://www.loreedelaforet.fr/menus.html,2026-12-04,confirmed,
+rest_0924,L'Orée de la Forêt,5,1,arrival,,13:30,nous vous accueillons jusqu'à 13h30 au déjeuner et à 20h30 le soir,https://www.loreedelaforet.fr/menus.html,2026-12-04,confirmed,
+rest_0924,L'Orée de la Forêt,5,2,arrival,,20:30,nous vous accueillons jusqu'à 13h30 au déjeuner et à 20h30 le soir,https://www.loreedelaforet.fr/menus.html,2026-12-04,confirmed,
+rest_0924,L'Orée de la Forêt,6,1,arrival,,13:30,nous vous accueillons jusqu'à 13h30 au déjeuner et à 20h30 le soir,https://www.loreedelaforet.fr/menus.html,2026-12-04,confirmed,
+rest_0924,L'Orée de la Forêt,6,2,arrival,,20:30,nous vous accueillons jusqu'à 13h30 au déjeuner et à 20h30 le soir,https://www.loreedelaforet.fr/menus.html,2026-12-04,confirmed,
+rest_0924,L'Orée de la Forêt,7,1,arrival,,13:30,nous vous accueillons jusqu'à 13h30 au déjeuner et à 20h30 le soir,https://www.loreedelaforet.fr/menus.html,2026-12-04,confirmed,
+rest_1577,Les Fresques - Hôtel Royal,2,2,start,19:30,,Open Tuesday to Saturday from 7.30 pm,https://hotel-royal.evianresort.com/en/bars-restaurants/les-fresques,2026-12-04,confirmed,
+rest_1577,Les Fresques - Hôtel Royal,3,2,start,19:30,,Open Tuesday to Saturday from 7.30 pm,https://hotel-royal.evianresort.com/en/bars-restaurants/les-fresques,2026-12-04,confirmed,
+rest_1577,Les Fresques - Hôtel Royal,4,2,start,19:30,,Open Tuesday to Saturday from 7.30 pm,https://hotel-royal.evianresort.com/en/bars-restaurants/les-fresques,2026-12-04,confirmed,
+rest_1577,Les Fresques - Hôtel Royal,5,2,start,19:30,,Open Tuesday to Saturday from 7.30 pm,https://hotel-royal.evianresort.com/en/bars-restaurants/les-fresques,2026-12-04,confirmed,
+rest_1577,Les Fresques - Hôtel Royal,6,2,start,19:30,,Open Tuesday to Saturday from 7.30 pm,https://hotel-royal.evianresort.com/en/bars-restaurants/les-fresques,2026-12-04,confirmed,

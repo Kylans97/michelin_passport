@@ -1,0 +1,39 @@
+restaurant_code,name,weekday,slot,wording,first_time,last_time,quote,source_url,checked_on,certainty,notes
+rest_1448,Assa,1,2,arrival,19:30,20:15,7:30 • 8.15 p.m,https://www.assarestaurant.com/en/home/,2026-12-04,unclear,"Site calls it ""Restaurant timetable"" without saying arrival; window read as arrival times, needs a human check"
+rest_1448,Assa,4,2,arrival,19:30,20:15,7:30 • 8.15 p.m,https://www.assarestaurant.com/en/home/,2026-12-04,unclear,"Site calls it ""Restaurant timetable"" without saying arrival; window read as arrival times, needs a human check"
+rest_1448,Assa,5,2,arrival,19:30,20:15,7:30 • 8.15 p.m,https://www.assarestaurant.com/en/home/,2026-12-04,unclear,"Site calls it ""Restaurant timetable"" without saying arrival; window read as arrival times, needs a human check"
+rest_1448,Assa,6,2,arrival,19:30,20:15,7:30 • 8.15 p.m,https://www.assarestaurant.com/en/home/,2026-12-04,unclear,"Site calls it ""Restaurant timetable"" without saying arrival; window read as arrival times, needs a human check"
+rest_1448,Assa,7,2,arrival,19:30,20:15,7:30 • 8.15 p.m,https://www.assarestaurant.com/en/home/,2026-12-04,unclear,"Site calls it ""Restaurant timetable"" without saying arrival; window read as arrival times, needs a human check"
+rest_1448,Assa,5,1,arrival,12:15,12:45,12:15 • 12:45,https://www.assarestaurant.com/en/home/,2026-12-04,unclear,"Site calls it ""Restaurant timetable"" without saying arrival; needs a human check"
+rest_1448,Assa,6,1,arrival,12:15,12:45,12:15 • 12:45,https://www.assarestaurant.com/en/home/,2026-12-04,unclear,"Site calls it ""Restaurant timetable"" without saying arrival; needs a human check"
+rest_1448,Assa,7,1,arrival,12:15,12:45,12:15 • 12:45,https://www.assarestaurant.com/en/home/,2026-12-04,unclear,"Site calls it ""Restaurant timetable"" without saying arrival; needs a human check"
+rest_0907,Auberge du Vert Mont,2,2,arrival,19:00,20:00,Et nous vous accueillons au restaurant entre 19h et 20h.,https://www.vertmont.fr/,2026-12-04,confirmed,"Sentence sits in the rooms section; days from ""Du Mardi au samedi"" and ""fermé les lundi et dimanche"""
+rest_0907,Auberge du Vert Mont,3,2,arrival,19:00,20:00,Et nous vous accueillons au restaurant entre 19h et 20h.,https://www.vertmont.fr/,2026-12-04,confirmed,"Sentence sits in the rooms section; days from ""Du Mardi au samedi"" and ""fermé les lundi et dimanche"""
+rest_0907,Auberge du Vert Mont,4,2,arrival,19:00,20:00,Et nous vous accueillons au restaurant entre 19h et 20h.,https://www.vertmont.fr/,2026-12-04,confirmed,"Sentence sits in the rooms section; days from ""Du Mardi au samedi"" and ""fermé les lundi et dimanche"""
+rest_0907,Auberge du Vert Mont,5,2,arrival,19:00,20:00,Et nous vous accueillons au restaurant entre 19h et 20h.,https://www.vertmont.fr/,2026-12-04,confirmed,"Sentence sits in the rooms section; days from ""Du Mardi au samedi"" and ""fermé les lundi et dimanche"""
+rest_0907,Auberge du Vert Mont,6,2,arrival,19:00,20:00,Et nous vous accueillons au restaurant entre 19h et 20h.,https://www.vertmont.fr/,2026-12-04,confirmed,"Sentence sits in the rooms section; days from ""Du Mardi au samedi"" and ""fermé les lundi et dimanche"""
+rest_1367,Finestra by Italo Bassi,1,2,start,19:30,,Service à partir de 19h30,https://finestra-d-amore.fr/contact/,2026-12-04,confirmed,Seasonal: closed until spring 2027
+rest_1367,Finestra by Italo Bassi,2,2,start,19:30,,Service à partir de 19h30,https://finestra-d-amore.fr/contact/,2026-12-04,confirmed,Seasonal: closed until spring 2027
+rest_1367,Finestra by Italo Bassi,4,2,start,19:30,,Service à partir de 19h30,https://finestra-d-amore.fr/contact/,2026-12-04,confirmed,Seasonal: closed until spring 2027
+rest_1367,Finestra by Italo Bassi,5,2,start,19:30,,Service à partir de 19h30,https://finestra-d-amore.fr/contact/,2026-12-04,confirmed,Seasonal: closed until spring 2027
+rest_1367,Finestra by Italo Bassi,6,2,start,19:30,,Service à partir de 19h30,https://finestra-d-amore.fr/contact/,2026-12-04,confirmed,Seasonal: closed until spring 2027
+rest_1367,Finestra by Italo Bassi,7,2,start,19:30,,Service à partir de 19h30,https://finestra-d-amore.fr/contact/,2026-12-04,confirmed,Seasonal: closed until spring 2027
+rest_1248,La Table des Amis,3,2,start,19:30,,Votre soirée débutera à 19h30 autour d’un apéritif ... votre diner débutera vers 20 h 15.,https://www.leseydins.com/restaurant-gastronomique-etoile-michelin-mof-provence,2026-12-04,confirmed,
+rest_1248,La Table des Amis,4,2,start,19:30,,Votre soirée débutera à 19h30 autour d’un apéritif ... votre diner débutera vers 20 h 15.,https://www.leseydins.com/restaurant-gastronomique-etoile-michelin-mof-provence,2026-12-04,confirmed,
+rest_1248,La Table des Amis,5,2,start,19:30,,Votre soirée débutera à 19h30 autour d’un apéritif ... votre diner débutera vers 20 h 15.,https://www.leseydins.com/restaurant-gastronomique-etoile-michelin-mof-provence,2026-12-04,confirmed,
+rest_1248,La Table des Amis,6,2,start,19:30,,Votre soirée débutera à 19h30 autour d’un apéritif ... votre diner débutera vers 20 h 15.,https://www.leseydins.com/restaurant-gastronomique-etoile-michelin-mof-provence,2026-12-04,confirmed,
+rest_1248,La Table des Amis,7,2,start,19:30,,Votre soirée débutera à 19h30 autour d’un apéritif ... votre diner débutera vers 20 h 15.,https://www.leseydins.com/restaurant-gastronomique-etoile-michelin-mof-provence,2026-12-04,confirmed,
+rest_1235,La Table d'Hôtes - Le Quatrième Mur,3,2,start,19:15,19:15,Au dîner Du mercredi au samedi service unique à 19h15.,https://quatrieme-mur.com/table-d-hotes/,2026-12-04,confirmed,
+rest_1235,La Table d'Hôtes - Le Quatrième Mur,4,2,start,19:15,19:15,Au dîner Du mercredi au samedi service unique à 19h15.,https://quatrieme-mur.com/table-d-hotes/,2026-12-04,confirmed,
+rest_1235,La Table d'Hôtes - Le Quatrième Mur,5,2,start,19:15,19:15,Au dîner Du mercredi au samedi service unique à 19h15.,https://quatrieme-mur.com/table-d-hotes/,2026-12-04,confirmed,
+rest_1235,La Table d'Hôtes - Le Quatrième Mur,6,2,start,19:15,19:15,Au dîner Du mercredi au samedi service unique à 19h15.,https://quatrieme-mur.com/table-d-hotes/,2026-12-04,confirmed,
+rest_1235,La Table d'Hôtes - Le Quatrième Mur,4,1,start,12:00,12:00,Au déjeuner Du jeudi au samedi service unique à 12h00.,https://quatrieme-mur.com/table-d-hotes/,2026-12-04,confirmed,
+rest_1235,La Table d'Hôtes - Le Quatrième Mur,5,1,start,12:00,12:00,Au déjeuner Du jeudi au samedi service unique à 12h00.,https://quatrieme-mur.com/table-d-hotes/,2026-12-04,confirmed,
+rest_1235,La Table d'Hôtes - Le Quatrième Mur,6,1,start,12:00,12:00,Au déjeuner Du jeudi au samedi service unique à 12h00.,https://quatrieme-mur.com/table-d-hotes/,2026-12-04,confirmed,
+rest_1227,Maison Nouvelle,2,2,start,19:00,,Au dîner Du mardi au samedi à partir de 19h00.,https://maison-nouvelle.fr/,2026-12-04,confirmed,
+rest_1227,Maison Nouvelle,3,2,start,19:00,,Au dîner Du mardi au samedi à partir de 19h00.,https://maison-nouvelle.fr/,2026-12-04,confirmed,
+rest_1227,Maison Nouvelle,4,2,start,19:00,,Au dîner Du mardi au samedi à partir de 19h00.,https://maison-nouvelle.fr/,2026-12-04,confirmed,
+rest_1227,Maison Nouvelle,5,2,start,19:00,,Au dîner Du mardi au samedi à partir de 19h00.,https://maison-nouvelle.fr/,2026-12-04,confirmed,
+rest_1227,Maison Nouvelle,6,2,start,19:00,,Au dîner Du mardi au samedi à partir de 19h00.,https://maison-nouvelle.fr/,2026-12-04,confirmed,
+rest_1227,Maison Nouvelle,5,1,start,12:00,,Au déjeuner Vendredi et samedi à partir de 12h00.,https://maison-nouvelle.fr/,2026-12-04,confirmed,
+rest_1227,Maison Nouvelle,6,1,start,12:00,,Au déjeuner Vendredi et samedi à partir de 12h00.,https://maison-nouvelle.fr/,2026-12-04,confirmed,

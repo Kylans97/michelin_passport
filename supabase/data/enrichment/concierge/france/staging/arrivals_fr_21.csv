@@ -1,0 +1,6 @@
+restaurant_code,name,weekday,slot,wording,first_time,last_time,quote,source_url,checked_on,certainty,notes
+rest_1429,Le Skiff Club,3,2,start,19:00,,DU MERCREDI AU SAMEDI À PARTIR DE 19H ET LE SAMEDI À PARTIR DE 12H,https://haaitza.com/les-restaurants-cafe-bar-brasserie-restaurant-etoile-arcachon/,2026-12-04,confirmed,
+rest_1429,Le Skiff Club,4,2,start,19:00,,DU MERCREDI AU SAMEDI À PARTIR DE 19H ET LE SAMEDI À PARTIR DE 12H,https://haaitza.com/les-restaurants-cafe-bar-brasserie-restaurant-etoile-arcachon/,2026-12-04,confirmed,
+rest_1429,Le Skiff Club,5,2,start,19:00,,DU MERCREDI AU SAMEDI À PARTIR DE 19H ET LE SAMEDI À PARTIR DE 12H,https://haaitza.com/les-restaurants-cafe-bar-brasserie-restaurant-etoile-arcachon/,2026-12-04,confirmed,
+rest_1429,Le Skiff Club,6,2,start,19:00,,DU MERCREDI AU SAMEDI À PARTIR DE 19H ET LE SAMEDI À PARTIR DE 12H,https://haaitza.com/les-restaurants-cafe-bar-brasserie-restaurant-etoile-arcachon/,2026-12-04,confirmed,
+rest_1429,Le Skiff Club,6,1,start,12:00,,DU MERCREDI AU SAMEDI À PARTIR DE 19H ET LE SAMEDI À PARTIR DE 12H,https://haaitza.com/les-restaurants-cafe-bar-brasserie-restaurant-etoile-arcachon/,2026-12-04,confirmed,

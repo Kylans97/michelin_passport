@@ -1,0 +1,38 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1488,Le 1201 - Abbaye de Villeneuve,,,,,,2026-12-04,https://www.abbayedevilleneuve.com/fr/restaurant-gastronomique-le-1201/
+rest_1489,Likoké,wheelchair_access,yes,text,Wheelchair accessible,https://likoke.fr/en/contact,2026-12-04,
+rest_1489,Likoké,dogs_welcome,no,text,No pets allowed,https://likoke.fr/en/contact,2026-12-04,
+rest_1490,Le Grand Cap,view,water,text,offre une vue panoramique inégalable sur la mer Méditerranée,https://www.restaurant-grand-cap.fr/fr/,2026-12-04,
+rest_1490,Le Grand Cap,wheelchair_access,yes,text,Notre établissement dispose d’un parking ainsi que d’un accès par ascenseur pour les personnes à mobilité réduite.,https://www.restaurant-grand-cap.fr/fr/situation-acces.html,2026-12-04,
+rest_1127,Table de Levernois,dress_code,smart,text,"Code vestimentaire: Chic & Décontracté. Messieurs, la veste et la cravate ne sont pas obligatoires mais le pantalon est de rigueur.",https://www.levernois.com/fr/la-table-de-levernois.html,2026-12-04,
+rest_1127,Table de Levernois,view,garden,text,avec vue sur le parc et ses arbres centenaires,https://www.levernois.com/fr/la-table-de-levernois.html,2026-12-04,Park view.
+rest_1127,Table de Levernois,own_produce,yes,text,"même directement cultivés par Baptiste, notre maraicher",https://www.levernois.com/fr/la-table-de-levernois.html,2026-12-04,Also 'le potager de la maison'.
+rest_0908,Ginko,,,,,,2026-12-04,https://www.ginkorestaurant.fr/
+rest_0906,Le Restaurant du Cerisier,open_kitchen,yes,text,La cuisine est ouverte avec une atmosphère tamisée.,https://www.lecerisier.com/restaurant-gastronomique-etoile-lille/,2026-12-04,
+rest_0909,Pureté,,,,,,2026-12-04,https://www.restaurant-purete.com/fr/
+rest_1142,Arbore & Sens,own_produce,yes,text,dans son potager situé à quelques lieues du restaurant,https://restaurant-arbore-et-sens.fr/arbore-sens/,2026-12-04,
+rest_1142,Arbore & Sens,children_welcome,yes,text,"Le menu ""Petit Gastronome"" en 3 temps ... Réservé aux enfants de 3 à 11 ans.",https://restaurant-arbore-et-sens.fr/carte-menus/,2026-12-04,Children's menu.
+rest_1305,Bruno,children_welcome,yes,text,Nous disposons d’un menu enfant,https://www.restaurantbruno.com/menus,2026-12-04,
+rest_1305,Bruno,has_rooms,yes,text,Chambres intimes et décorées dans le style provençal.,https://www.restaurantbruno.com/,2026-12-04,
+rest_1155,Louise,,,,,,2026-12-04,https://www.restaurantlouise.fr/
+rest_1223,Le Prince Noir - Vivien Durand,view,water,text,"Situé à Lormont, face à la Garonne et au pont d’Aquitaine",https://www.leprincenoir-restaurant.com/,2026-12-04,Also a view over the park.
+rest_1491,L'Auberge de Lucinges,dogs_welcome,no,text,Veuillez noter que nos amis les animaux ne sont pas acceptés dans notre restaurant.,https://www.laubergedelucinges.fr/lauberge-de-lucinges-1337,2026-12-04,
+rest_1492,A Casa di Mà,,,,,,2026-12-04,https://www.acasadima.com/
+rest_1049,Château d'Adoménil,view,garden,text,En salle avec vue sur le jardin,https://adomenil.com/fr/restaurant.html,2026-12-04,
+rest_1049,Château d'Adoménil,has_rooms,yes,text,nous possédons 14 chambres & appartements ou duplex authentiques et spacieux,https://adomenil.com/fr/,2026-12-04,
+rest_1049,Château d'Adoménil,children_welcome,yes,text,"MENU Enfant ... Ce Menu, proposé tous les jours, est composé d’un plat complet + un dessert",https://adomenil.com/media/original/carteetmenu.pdf,2026-12-04,Children's menu.
+rest_1493,Au 14 Février,dogs_welcome,no,text,"Suite au problème d’allergie, les animaux ne sont pas admis dans notre restaurant",https://www.ly-au14fevrier.com/reservation/,2026-12-04,
+rest_1493,Au 14 Février,children_welcome,yes,text,Les enfants sont autorisés à partir de 10ans,https://www.ly-au14fevrier.com/reservation/,2026-12-04,From age 10 only.
+rest_1494,Burgundy by Matthieu,open_kitchen,yes,text,"nous travaillons sous vos yeux, dans la cuisine ouverte",https://burgundybym.fr/fr/,2026-12-04,
+rest_1495,Circle,,,,,,2026-12-04,https://circlelyon.fr/
+rest_1496,L'Atelier des Augustins,wheelchair_access,yes,text,La salle est de plain-pied et répond aux normes d'accessibilité ERP,https://latelierdesaugustins.com/fr/faq.html,2026-12-04,
+rest_1496,L'Atelier des Augustins,wine_by_glass,yes,text,"Des vins au verre sont disponibles, notamment dans le cadre des accords mets & vins.",https://latelierdesaugustins.com/fr/faq.html,2026-12-04,
+rest_1496,L'Atelier des Augustins,own_produce,yes,text,de la production maraîchère de notre jardin,https://latelierdesaugustins.com/fr/,2026-12-04,
+rest_1420,Le Neuvième Art,dress_code,smart,text,"Par respect pour nos hôtes, une tenue élégante est demandée.",https://leneuviemeart.com/fr/,2026-12-04,Elegant attire requested; mapped to smart.
+rest_1497,Les Loges,,,,,,2026-12-04,https://courdesloges.com/fr/
+rest_1421,Mère Brazier,,,,,,2026-12-04,https://lamerebrazier.fr/fr/
+rest_1498,Miraflores,,,,,,2026-12-04,https://www.restaurant-miraflores.com/menu-gastronomique-miraflores/
+rest_1499,Ombellule,,,,,,2026-12-04,https://www.ombellule.fr/
+rest_1500,Prairial,open_kitchen,yes,text,The dining room is arranged around a fully open kitchen,https://www.prairial-restaurant.fr/en,2026-12-04,English version of the site.
+rest_1501,Rustique,wheelchair_access,yes,text,Accès aux personnes à mobilité réduite,https://www.rustiquelyon.fr/,2026-12-04,
+rest_1501,Rustique,dogs_welcome,no,text,Interdit aux chiens,https://www.rustiquelyon.fr/,2026-12-04,

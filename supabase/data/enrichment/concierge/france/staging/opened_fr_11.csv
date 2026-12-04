@@ -1,0 +1,4 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1420,Le Neuvième Art,2014-06-01,month,qui a ouvert ses portes en juin 2014,https://leneuviemeart.com/fr/,2026-12-04,confirmed,Also 'Depuis juin 2014'.
+rest_1421,Mère Brazier,1921-01-01,year,ouvrir son propre restaurant en 1921,https://lamerebrazier.fr/fr/,2026-12-04,confirmed,Opening by Eugénie Brazier; Mathieu Viannay took over in 2018.
+rest_1500,Prairial,2015-01-01,year,"In 2015, he founded Prairial in Lyon with Céline Boinon.",https://www.prairial-restaurant.fr/en,2026-12-04,confirmed,"English page. Site says it now evolves in a new place, so the current address is later than 2015."

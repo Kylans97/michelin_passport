@@ -1,0 +1,26 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_1161,La Table de l'Ours,https://widget.thefork.com/fr/f7cddec2-153a-46f4-8e91-b26e3b5d9a0c,thefork,https://www.hotellesbarmes.com/trois-restaurants/,2026-12-04,confirmed,
+rest_1171,Les Explorateurs - Hôtel Pashmina,https://widget.thefork.com/fr/f660d3a7-1279-4041-bfc0-0c4cac58d950,thefork,https://www.hotelpashmina.com/fr/se-restaurer-restaurant-a-val-thorens/les-explorateurs,2026-12-04,confirmed,
+rest_1246,Auberge de la Roche,,,https://www.laubergedelaroche.com/,2026-12-04,unclear,No table booking link on the site; only groups over 4 asked to write to reservationaubergedelaroche@gmail.com
+rest_1191,Épithèque,,phone_only,https://baptistepoinot.com/,2026-12-04,confirmed,"""RESERVATION By phone only"", 04 75 56 08 40; form for groups of 8 or more"
+rest_1190,La Cachette,https://bookings.zenchef.com/results?rid=358122&fullscreen=1,zenchef,https://www.lacachette-valence.fr/fr/la-cachette-valence.html,2026-12-04,confirmed,also by phone +33 4 75 55 24 13
+rest_1192,Pic,https://bookings.zenchef.com/results?rid=354068&pid=1001&lang=en,zenchef,https://www.anne-sophie-pic.com/en/restaurant-pic,2026-12-04,confirmed,also +33 (0)4 75 44 15 32 or email
+rest_0933,Maison Caillet,https://bookings.zenchef.com/results?rid=348456&lang=fr&type=web&pid=1001,zenchef,https://maisoncaillet.com/fr/,2026-12-04,confirmed,table en cuisine booked by phone
+rest_1145,La Table - Domaine du Liziec,https://ib.guestonline.fr/instabook/bookings/fFge82j/selection,other,https://ledomaineduliziec.com/fr/restaurant-bar/restaurant-gastronomique.html,2026-12-04,confirmed,Guestonline
+rest_1147,La Tête en l'air,https://www.lateteenlair-vannes.com/fr/,zenchef,https://www.lateteenlair-vannes.com/fr/,2026-12-04,confirmed,Zenchef widget embedded on the site; card imprint for dinner
+rest_1101,Le Valucien - Château de Vault-de-Lugny,https://bookings.zenchef.com/results?rid=377401&fullscreen=1,zenchef,https://lugny.fr/gastronomie/restaurant-gastronomique/,2026-12-04,confirmed,separate Zenchef link for 2027 reservations: rid=377402
+rest_1571,Auberge de Clochemerle,https://module.lafourchette.com/fr_FR/module/2755-e8387,thefork,https://www.aubergedeclochemerle.fr/fr/gastronomie.html,2026-12-04,confirmed,
+rest_1572,Dan B.,https://www.danb.fr/contact-et-reservation/,thefork,https://www.danb.fr/contact-et-reservation/,2026-12-04,confirmed,TheFork widget embedded on the contact page; also 04 42 28 79 33 or resa@danb.fr
+rest_1573,Le M - Domaine de Montagne,https://bookings.zenchef.com/results?rid=386546,zenchef,https://domainedemontagne.com/fr/restaurants.html,2026-12-04,confirmed,also by phone +33 (0)3 29 28 20 01
+rest_1050,Ducasse au Château de Versailles - Le Grand Contrôle,https://www.sevenrooms.com/explore/legrandcontrole/reservations/create/search/,sevenrooms,https://airelles.com/fr/destination/chateau-de-versailles-hotel/restaurants/chef-alain-ducasse,2026-12-04,confirmed,
+rest_1051,Gordon Ramsay au Trianon,"https://www.sevenrooms.com/reservations/gordonramsayautrianon?venues=gordonramsayautrianon,laverandafrance,jardindutrianon,peacockalleyversailles",sevenrooms,https://waldorfastoriaversailles.fr/la-gastronomie/gordon-ramsay-au-trianon/,2026-12-04,confirmed,also by phone 01 30 84 51 20
+rest_1052,La Table du 11,,phone_only,https://www.latabledu11.com/reservations,2026-12-04,confirmed,"""RÉSERVATIONS PAR TELEPHONE 09 83 34 76 00"", Tuesday to Saturday 9:30 to 12:00 and 18:00 to 20:00; no online booking link seen"
+rest_1574,La Bòria,https://bookings.zenchef.com/results?rid=356803&fullscreen=1,zenchef,https://www.la-boria.com/,2026-12-04,confirmed,
+rest_1434,La Table de Yoann Conte,https://widget.thefork.com/fr/aabf2054-ebd3-4c80-ba69-27fffeab4f76?step=date&utm_source=website,thefork,https://yoann-conte.com/la-table-de-yoann-conte/,2026-12-04,confirmed,
+rest_1575,Maison Decoret,https://bookings.zenchef.com/results?rid=363867,zenchef,https://www.maisondecoret.com/fr/,2026-12-04,confirmed,
+rest_1150,La Pyramide - Maison Henriroux,https://module.lafourchette.com/fr_FR/module/5445-09fb2#/38388/pdh,thefork,https://www.lapyramide.com/fr/gastronomie/restaurant-gastronomique.html,2026-12-04,confirmed,also +33 4 74 53 01 96 or email
+rest_1047,Le Corot,https://bookings.zenchef.com/results?rid=363892&pid=1001,zenchef,https://www.etangs-corot.com/fr/restaurant-hotel-restaurant-versailles/restaurant-corot-restaurant-a-versailles/le-restaurant.html,2026-12-04,confirmed,
+rest_0901,Harmonie,https://bookings.zenchef.com/results?rid=377817&pid=1001,zenchef,https://harmonie.restaurant/,2026-12-04,confirmed,
+rest_0932,La Vieille Auberge,https://bookings.zenchef.com/results?rid=361025&pid=1001,zenchef,https://la-vieille-auberge-77.com/,2026-12-04,confirmed,
+rest_1242,Le Prieuré,https://bookings.zenchef.com/results?rid=376118&pid=1001,zenchef,https://www.leprieure.com/,2026-12-04,confirmed,
+rest_0897,Alcôve,https://www.beauvallon.com/briqueterie-champagne/restaurants-bar,,https://www.beauvallon.com/briqueterie-champagne/restaurants-bar,2026-12-04,unclear,"Booking is an embedded online widget (""Alcôve - Réservation en ligne"") whose platform was not identified"

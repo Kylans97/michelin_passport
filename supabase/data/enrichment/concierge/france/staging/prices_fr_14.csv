@@ -1,0 +1,114 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_0902,Villa9Trois,lunch_menu,Menu Déjeuner,49,€,3,,,,https://villa9trois.com/carte/,2026-12-04,confirmed,"Wednesday to Friday lunch, not on public holidays; served to the whole table"
+rest_0902,Villa9Trois,dinner_menu,Menu des Saveurs,89,€,4,,,,https://villa9trois.com/carte/,2026-12-04,confirmed,Four courses per homepage (en quatre temps); lunch and dinner
+rest_0902,Villa9Trois,dinner_menu,Menu Dégustation,129,€,6,,,,https://villa9trois.com/carte/,2026-12-04,confirmed,Six courses per homepage (en six temps); lunch and dinner
+rest_1149,La Chabotterie,lunch_menu,Menu Découverte,58,EUR,3,,,,https://lachabotterie.com/fr/menus.html,2026-12-04,confirmed,"Monday, Thursday and Friday lunch, not public holidays nor July/August; price written as Euros"
+rest_1149,La Chabotterie,dinner_menu,Menu Tentation,98,EUR,4,,no,,https://lachabotterie.com/fr/menus.html,2026-12-04,confirmed,Prix nets hors boissons; price written as Euros
+rest_1149,La Chabotterie,dinner_menu,Menu Prestige,128,EUR,6,,no,,https://lachabotterie.com/fr/menus.html,2026-12-04,confirmed,Prix nets hors boissons; price written as Euros
+rest_1256,La Bastide de Moustiers,other,Entrée + Plat + Dessert,95,EUR,3,,,,https://www.bastide-moustiers.com/media/original/640eff89ce21e/2026_10_18-bastide-de-moustiers.pdf,2026-12-04,confirmed,Menu PDF October 2026; prix nets en euro; choice menu
+rest_1256,La Bastide de Moustiers,other,Entrée + Plat + Fromage + Dessert,110,EUR,4,,,,https://www.bastide-moustiers.com/media/original/640eff89ce21e/2026_10_18-bastide-de-moustiers.pdf,2026-12-04,confirmed,Menu PDF October 2026
+rest_1256,La Bastide de Moustiers,other,Au Jardin de la Bastide,120,EUR,,,,,https://www.bastide-moustiers.com/media/original/640eff89ce21e/2026_10_18-bastide-de-moustiers.pdf,2026-12-04,confirmed,Menu PDF October 2026; course count not stated
+rest_1096,Il Cortile,lunch_menu,Avanti !,39,€,,,,,https://www.ilcortile-mulhouse.fr/programme-menus/,2026-12-04,confirmed,"Lunch only, Tuesday to Friday"
+rest_1096,Il Cortile,dinner_menu,Dolce Vita,98,€,,,,,https://www.ilcortile-mulhouse.fr/programme-menus/,2026-12-04,confirmed,Course count not stated
+rest_1096,Il Cortile,dinner_menu,Cortile,128,€,,,,,https://www.ilcortile-mulhouse.fr/programme-menus/,2026-12-04,confirmed,Course count not stated
+rest_1096,Il Cortile,other,Ultimo dell'anno,200,€,,,,,https://www.ilcortile-mulhouse.fr/programme-menus/,2026-12-04,confirmed,31 December only
+rest_1515,Auberge Grand'Maison,other,Menu Armor et Argoat,67,€,,,,,https://www.auberge-grand-maison.com/fr/carte-restaurant,2026-12-04,confirmed,Cheese supplement 15 euros; course count not stated
+rest_1515,Auberge Grand'Maison,other,Menu Saveurs & Plaisirs,87,€,,,,,https://www.auberge-grand-maison.com/fr/carte-restaurant,2026-12-04,confirmed,Cheese supplement 15 euros; course count not stated
+rest_0931,La Maison dans le Parc,lunch_menu,Suggestion du Déjeuner,60,€,3,,,,https://lamaisondansleparc.com/media/original/635bfe7aafbb7/suggestiondudejeuner.pdf,2026-12-04,confirmed,"Entrée, plat et dessert"
+rest_0931,La Maison dans le Parc,pairing,Suggestion du Déjeuner avec 2 verres de vin dédiés,75,€,3,,yes,,https://lamaisondansleparc.com/media/original/635bfe7aafbb7/suggestiondudejeuner.pdf,2026-12-04,confirmed,Total price of menu with two glasses
+rest_0931,La Maison dans le Parc,dinner_menu,Menu du Moment,82,€,3,,,,https://lamaisondansleparc.com/media/original/635bfe7aafbb7/menudumoment.pdf,2026-12-04,confirmed,"Entrée, plat et dessert au choix"
+rest_0931,La Maison dans le Parc,pairing,Menu du Moment avec 2 verres de vin dédiés,107,€,3,,yes,,https://lamaisondansleparc.com/media/original/635bfe7aafbb7/menudumoment.pdf,2026-12-04,confirmed,Total price of menu with two glasses
+rest_0931,La Maison dans le Parc,pairing,Menu du Moment avec 2 verres de vin prestiges,127,€,3,,yes,,https://lamaisondansleparc.com/media/original/635bfe7aafbb7/menudumoment.pdf,2026-12-04,confirmed,Total price of menu with two prestige glasses
+rest_0931,La Maison dans le Parc,dinner_menu,Menu Dégustation,110,€,6,,,,https://lamaisondansleparc.com/media/original/635bfe7aafbb7/menudegustation.pdf,2026-12-04,confirmed,Six services
+rest_0931,La Maison dans le Parc,pairing,Menu Dégustation avec 4 verres de vins dédiés,159,€,6,,yes,,https://lamaisondansleparc.com/media/original/635bfe7aafbb7/menudegustation.pdf,2026-12-04,confirmed,Total price of menu with four glasses
+rest_0931,La Maison dans le Parc,pairing,Menu Dégustation avec 4 verres de vins prestiges,195,€,6,,yes,,https://lamaisondansleparc.com/media/original/635bfe7aafbb7/menudegustation.pdf,2026-12-04,confirmed,Total price of menu with four prestige glasses
+rest_1516,Freia,dinner_menu,Menu Freia Soir 8 temps,120,€,8,yes,,,https://www.freia-restaurant.com/menu,2026-12-04,confirmed,Prix par couvert
+rest_1516,Freia,dinner_menu,Menu Freia Soir 6 temps,80,€,6,yes,,,https://www.freia-restaurant.com/menu,2026-12-04,confirmed,Prix par couvert
+rest_1516,Freia,lunch_menu,Menu Freia Midi 4 temps,50,€,4,yes,,,https://www.freia-restaurant.com/menu,2026-12-04,confirmed,Prix par couvert
+rest_1516,Freia,lunch_menu,Menu Freia Midi 6 temps,70,€,6,yes,,,https://www.freia-restaurant.com/menu,2026-12-04,confirmed,Prix par couvert
+rest_1517,L'Atlantide 1874 - Maison Guého,lunch_menu,Déjeuner de l'Hermitage,55,€,,,,,https://www.atlantide1874.fr/la-carte-nantes-michelin-loire-vue/,2026-12-04,confirmed,"Lunch only Tuesday to Friday, not on public holidays"
+rest_1517,L'Atlantide 1874 - Maison Guého,pairing,"Déjeuner de l'Hermitage, un verre de vin",12,€,,,yes,,https://www.atlantide1874.fr/la-carte-nantes-michelin-loire-vue/,2026-12-04,confirmed,"Supplement on top of the lunch menu, one glass selected by the sommelier"
+rest_1517,L'Atlantide 1874 - Maison Guého,pairing,"Déjeuner de l'Hermitage, deux verres de vin",24,€,,,yes,,https://www.atlantide1874.fr/la-carte-nantes-michelin-loire-vue/,2026-12-04,confirmed,"Supplement on top of the lunch menu, two glasses selected by the sommelier"
+rest_1517,L'Atlantide 1874 - Maison Guého,other,Menu des Epicuriens A,95,€,,,,,https://www.atlantide1874.fr/la-carte-nantes-michelin-loire-vue/,2026-12-04,confirmed,"Tuesday to Saturday lunch and dinner, for the whole table"
+rest_1517,L'Atlantide 1874 - Maison Guého,other,Menu des Epicuriens B,135,€,,,,,https://www.atlantide1874.fr/la-carte-nantes-michelin-loire-vue/,2026-12-04,confirmed,"Tuesday to Saturday lunch and dinner, for the whole table"
+rest_1518,Le Manoir de la Régate,lunch_menu,Régate,55,€,,,,,https://www.manoirdelaregate.com/le-menu/,2026-12-04,confirmed,"Lunch only, Tuesday to Friday"
+rest_1518,Le Manoir de la Régate,other,Chantrerie,95,€,,,,,https://www.manoirdelaregate.com/le-menu/,2026-12-04,confirmed,Servi midi et soir (hors vendredi) du mardi au vendredi; unavailable Saturdays
+rest_1518,Le Manoir de la Régate,other,Gachet,135,€,,,,,https://www.manoirdelaregate.com/le-menu/,2026-12-04,confirmed,Lunch and dinner Tuesday to Saturday
+rest_1518,Le Manoir de la Régate,other,Erdre,160,€,,,,,https://www.manoirdelaregate.com/le-menu/,2026-12-04,confirmed,Lunch and dinner Tuesday to Saturday
+rest_1519,Les Cadets,lunch_menu,Déjeuner en 4 séquences,41,€,4,,,,https://www.restaurantlescadets.fr/wp-content/uploads/2026/12/LESCADETS_MenuMidi-web.pdf,2026-12-04,confirmed,"Tuesday to Friday, not public holidays; homepage also says 41€"
+rest_1519,Les Cadets,dinner_menu,Carte Blanche 5 services,85,€,5,,,,https://www.restaurantlescadets.fr/,2026-12-04,confirmed,
+rest_1519,Les Cadets,dinner_menu,Carte Blanche 7 services,105,€,7,,,,https://www.restaurantlescadets.fr/,2026-12-04,confirmed,
+rest_1520,LuluRouget,lunch_menu,Initiations,60,€,3,,,,https://www.lulurouget.fr/fr/les-menus/,2026-12-04,confirmed,Thursday and Friday lunch
+rest_1520,LuluRouget,other,Prémices,85,€,5,,,,https://www.lulurouget.fr/fr/les-menus/,2026-12-04,confirmed,"Lunch Thursday to Saturday, dinner Tuesday to Thursday"
+rest_1520,LuluRouget,other,À Mi-chemin,115,€,6,,,,https://www.lulurouget.fr/fr/les-menus/,2026-12-04,confirmed,"Lunch Thursday to Saturday, dinner Tuesday to Saturday"
+rest_1520,LuluRouget,other,Les Intemporels,135,€,,,,,https://www.lulurouget.fr/fr/les-menus/,2026-12-04,confirmed,"Saturday lunch, dinner Tuesday to Saturday; course count not stated"
+rest_1521,Omija,lunch_menu,Découverte,37,€,3,,,,https://www.omija.fr/menus,2026-12-04,confirmed,entrée / plat / dessert
+rest_1521,Omija,lunch_menu,Omija (déjeuner),80,€,4,,,,https://www.omija.fr/menus,2026-12-04,confirmed,"entrée / poisson / viande / dessert, for the whole table and before 12h45"
+rest_1521,Omija,dinner_menu,Menu Omija,108,€,6,,,,https://www.omija.fr/menus,2026-12-04,confirmed,2 Entrées / Poisson / Viande / Pré-Dessert / Dessert; cheese supplement 15 euros
+rest_1521,Omija,pairing,Accords Mets et Vins 5 verres,52,€,,,yes,,https://www.omija.fr/menus,2026-12-04,confirmed,Supplement to the dinner menu
+rest_1521,Omija,pairing,Accords Mets et Thés 4 verres,42,€,,,,,https://www.omija.fr/menus,2026-12-04,confirmed,Tea pairing supplement
+rest_1425,La Table Lionel Giraud,other,Petite Balade en Occitanie,125,€,,yes,,,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,"Prémices, 4 inspirations, fromages, desserts; par personne"
+rest_1425,La Table Lionel Giraud,pairing,"Accord mets et vins, Petite Balade",75,€,,,yes,,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,Pairing price for this menu
+rest_1425,La Table Lionel Giraud,other,Grande Balade en Occitanie,165,€,,yes,,,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,"Prémices, 6 inspirations, fromages, desserts; par personne"
+rest_1425,La Table Lionel Giraud,pairing,"Accord mets et vins, Grande Balade",95,€,,,yes,,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,Pairing price for this menu
+rest_1425,La Table Lionel Giraud,other,La Balade d'Exception,225,€,,yes,,,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,"Prémices, 5 inspirations aux mets d exception, fromages, desserts; par personne"
+rest_1425,La Table Lionel Giraud,pairing,"Accord mets et vins, Balade d'Exception",105,€,,,yes,,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,Pairing price for this menu
+rest_1173,Ar Men Du,other,Menu végétarien,69,€,5,,,,https://www.men-du.com/le-restaurant/menus-et-cartes/,2026-12-04,confirmed,Can be served in 5 services according to the table
+rest_1173,Ar Men Du,other,Menu Signature Iodée 5 services,95,€,5,,,,https://www.men-du.com/le-restaurant/menus-et-cartes/,2026-12-04,confirmed,Served for the whole table
+rest_1173,Ar Men Du,pairing,Accords mets et vins 4 verres,52,€,,,yes,,https://www.men-du.com/le-restaurant/menus-et-cartes/,2026-12-04,confirmed,With Signature Iodée 5 services
+rest_1173,Ar Men Du,pairing,Accords mets et vins 5 verres,65,€,,,yes,,https://www.men-du.com/le-restaurant/menus-et-cartes/,2026-12-04,confirmed,With Signature Iodée 5 services or Menu Ar Men Du
+rest_1173,Ar Men Du,other,Menu Signature Iodée 6 services,119,€,6,,,,https://www.men-du.com/le-restaurant/menus-et-cartes/,2026-12-04,confirmed,
+rest_1173,Ar Men Du,pairing,Accord mets et vins 6 verres,78,€,,,yes,,https://www.men-du.com/le-restaurant/menus-et-cartes/,2026-12-04,confirmed,With 6-service menus
+rest_1173,Ar Men Du,other,Menu Ar Men Du,150,€,,,,,https://www.men-du.com/le-restaurant/menus-et-cartes/,2026-12-04,confirmed,"3 entrées, 2 plats, 1 dessert; served for the whole table"
+rest_1288,Épicentre,dinner_menu,Menu 7 Épices,99,€,,,no,,https://restaurant-epicentre.com/epicentre.html,2026-12-04,confirmed,"Served to the whole table; prix nets en euros, boissons non comprises"
+rest_1288,Épicentre,dinner_menu,Menu 9 Épices,139,€,,,no,,https://restaurant-epicentre.com/epicentre.html,2026-12-04,confirmed,Served to the whole table
+rest_1288,Épicentre,dinner_menu,Grand Menu Shingenchi (table du chef),169,€,,,no,,https://restaurant-epicentre.com/epicentre.html,2026-12-04,confirmed,Chef s table in the kitchen
+rest_1280,Flaveur,dinner_menu,Menu Exploration 6 services,235,€,6,,,,https://www.restaurant-flaveur.com/,2026-12-04,confirmed,
+rest_1280,Flaveur,dinner_menu,Menu Exploration 7 services,290,€,7,,,,https://www.restaurant-flaveur.com/,2026-12-04,confirmed,
+rest_1280,Flaveur,lunch_menu,Déjeuner 4 services,195,€,4,,,,https://www.restaurant-flaveur.com/,2026-12-04,confirmed,As printed: Déjeuner (4 services): 195€
+rest_1280,Flaveur,dinner_menu,Menu Toutes Latitudes 9 services,330,€,9,,,,https://www.restaurant-flaveur.com/,2026-12-04,confirmed,
+rest_1280,Flaveur,pairing,Accord Mets et Vins 3 verres,85,€,,,yes,,https://www.restaurant-flaveur.com/,2026-12-04,confirmed,3 glasses of 12cl
+rest_1280,Flaveur,pairing,Accord Mets et Vins 4 verres,110,€,,,yes,,https://www.restaurant-flaveur.com/,2026-12-04,confirmed,4 glasses of 12cl
+rest_1280,Flaveur,pairing,Accord Mets et Vins 6 verres,160,€,,,yes,,https://www.restaurant-flaveur.com/,2026-12-04,confirmed,6 glasses of 10cl or 3cl
+rest_1522,JAN,dinner_menu,Classique,165,€,4,,,,https://janonline.com/fr/restaurantjan/,2026-12-04,confirmed,4-course menu plus arrival snacks and mignardises; MARIA cheese not included
+rest_1522,JAN,dinner_menu,Signature,195,€,6,,,,https://janonline.com/fr/restaurantjan/,2026-12-04,confirmed,"6-course menu plus arrival snacks, MARIA cheese and mignardises"
+rest_1522,JAN,pairing,Accord Classique,115,€,,,yes,,https://janonline.com/fr/restaurantjan/,2026-12-04,confirmed,4 glasses
+rest_1522,JAN,pairing,Accord Signature,145,€,,,yes,,https://janonline.com/fr/restaurantjan/,2026-12-04,confirmed,5 glasses
+rest_1522,JAN,pairing,Accord Prestige,180,€,,,yes,,https://janonline.com/fr/restaurantjan/,2026-12-04,confirmed,
+rest_1290,L'Aromate,dinner_menu,Menu 5 services,130,€,5,,,,https://laromate.fr/en/restaurant-aromate-nice-mickael-gracieux-english/,2026-12-04,confirmed,
+rest_1290,L'Aromate,dinner_menu,Menu 7 services,180,€,7,,,,https://laromate.fr/en/restaurant-aromate-nice-mickael-gracieux-english/,2026-12-04,confirmed,
+rest_1290,L'Aromate,pairing,PERSIL 4 glasses 10cl,75,€,,,yes,,https://laromate.fr/en/restaurant-aromate-nice-mickael-gracieux-english/,2026-12-04,confirmed,
+rest_1290,L'Aromate,pairing,BASILIC 6 glasses 10cl,105,€,,,yes,,https://laromate.fr/en/restaurant-aromate-nice-mickael-gracieux-english/,2026-12-04,confirmed,
+rest_1286,Le Chantecler,dinner_menu,Le Chant d'Automne,140,€,3,yes,no,,https://www.lenegresco.com/file/menu-le-chantecler,2026-12-04,confirmed,"Entrée, plat, dessert selected by the cheffe; currency sign garbled in PDF text, shown as euro sign"
+rest_1286,Le Chantecler,dinner_menu,Le Chant des Saveurs,210,€,5,yes,no,,https://www.lenegresco.com/file/menu-le-chantecler,2026-12-04,confirmed,5 séquences
+rest_1286,Le Chantecler,pairing,Mare Nostrum,180,€,,,yes,,https://www.lenegresco.com/file/menu-le-chantecler,2026-12-04,confirmed,5 glasses of 10 cl
+rest_1286,Le Chantecler,dinner_menu,Le Chant du Coq,280,€,8,yes,no,,https://www.lenegresco.com/file/menu-le-chantecler,2026-12-04,confirmed,8 séquences
+rest_1286,Le Chantecler,pairing,Cellarium Visita,250,€,,,yes,,https://www.lenegresco.com/file/menu-le-chantecler,2026-12-04,confirmed,8 glasses of 10 cl
+rest_1289,Les Agitateurs,lunch_menu,Menu d'affaire ou rien a faire,95,€,,,,,https://lesagitateurs.com/menu,2026-12-04,confirmed,Lunch Saturday and Sunday
+rest_1289,Les Agitateurs,lunch_menu,Eclat de saison,145,€,,,,,https://lesagitateurs.com/menu,2026-12-04,confirmed,"Lunch only, Saturday and Sunday"
+rest_1289,Les Agitateurs,dinner_menu,Premier voyage,135,€,,,,,https://lesagitateurs.com/menu,2026-12-04,confirmed,Dinner only
+rest_1289,Les Agitateurs,dinner_menu,Horizons infinis,185,€,,,,,https://lesagitateurs.com/menu,2026-12-04,confirmed,Dinner only
+rest_1289,Les Agitateurs,other,Menu de fêtes du 31 décembre,250,€,,,no,,https://lesagitateurs.com/menu,2026-12-04,confirmed,"31 December, hors boissons"
+rest_1291,ONICE,dinner_menu,Menu dégustation 5 séquences,125,€,5,,no,,https://www.restaurantonice.com/onice,2026-12-04,confirmed,"Prix nets, boisson non comprise"
+rest_1291,ONICE,dinner_menu,Menu dégustation 7 séquences,145,€,7,,no,,https://www.restaurantonice.com/onice,2026-12-04,confirmed,
+rest_1291,ONICE,dinner_menu,Menu dégustation 9 séquences,195,€,9,,no,,https://www.restaurantonice.com/onice,2026-12-04,confirmed,
+rest_1291,ONICE,dinner_menu,Menu Découverte 5 temps,85,€,5,,no,,https://www.restaurantonice.com/onice,2026-12-04,confirmed,Marked with an asterisk; condition not captured
+rest_1291,ONICE,dinner_menu,Menu Découverte 7 temps,105,€,7,,no,,https://www.restaurantonice.com/onice,2026-12-04,confirmed,Marked with an asterisk; condition not captured
+rest_1291,ONICE,other,Réveillon de la Saint Sylvestre 2026,250,€,,yes,no,,https://www.restaurantonice.com/onice,2026-12-04,confirmed,"31 December, menu unique par personne, hors boissons"
+rest_1285,Racines - Bruno Cirino,dinner_menu,Le chant de la Terre du moment,85,€,,,,,https://www.restaurant-racines-nice.com/menu,2026-12-04,unclear,Menu de la semaine; restaurant stated closed for the 2026 season
+rest_1151,La Chapelle Saint-Martin,lunch_menu,Balade Gourmande three courses,85,€,3,,,,https://www.chapellesaintmartin.com/download/144264,2026-12-04,confirmed,Lunch only
+rest_1151,La Chapelle Saint-Martin,other,Balade Gourmande four courses,115,€,4,,,,https://www.chapellesaintmartin.com/download/144264,2026-12-04,confirmed,Lunch and dinner
+rest_1151,La Chapelle Saint-Martin,other,Grande Escapade tasting menu with Cheese Table,160,€,,,,,https://www.chapellesaintmartin.com/download/144265,2026-12-04,confirmed,Served to the entire table
+rest_1151,La Chapelle Saint-Martin,other,Grande Escapade tasting menu with a cheese dish,145,€,,,,,https://www.chapellesaintmartin.com/download/144265,2026-12-04,confirmed,Served to the entire table
+rest_1151,La Chapelle Saint-Martin,pairing,Wine pairing 3 glasses,65,€,,yes,yes,,https://www.chapellesaintmartin.com/download/144265,2026-12-04,confirmed,"Per person, with the tasting menu"
+rest_1151,La Chapelle Saint-Martin,pairing,Wine pairing 4 glasses,85,€,,yes,yes,,https://www.chapellesaintmartin.com/download/144265,2026-12-04,confirmed,"Per person, with the tasting menu"
+rest_1249,Duende,lunch_menu,Le Déjeuner du DUENDE,130,€,,,no,,https://www.maison-albar-hotels-l-imperator.com/fr/page/restaurant-etoile-nimes.5196.html,2026-12-04,confirmed,"Friday and Saturday lunch; mises en bouche, entrée, plat, desserts; hors boissons et vins"
+rest_1249,Duende,dinner_menu,Le Menu,195,€,,,,,https://hapi.mmcreation.com/hapidam/c4397247-14a6-401b-b51f-5084e2356224/DUENDE-Menu.pdf.pdf?size=,2026-12-04,confirmed,Price printed on the current menu PDF; cheese supplement 18 euros
+rest_1249,Duende,other,Menu de Noël 7 temps,250,€,7,yes,no,,https://www.maison-albar-hotels-l-imperator.com/fr/page/restaurant-etoile-nimes.5196.html,2026-12-04,confirmed,Dinner 24 December and lunch 25 December
+rest_1249,Duende,other,Réveillon du Nouvel An 8 temps,320,€,8,yes,no,,https://www.maison-albar-hotels-l-imperator.com/fr/page/restaurant-etoile-nimes.5196.html,2026-12-04,confirmed,Dinner 31 December
+rest_1524,Jérôme Nutile,lunch_menu,Menu du Marché,58,€,3,,,,https://www.jerome-nutile.com/media/original/6274edb8c5f1c/menu-marche-dejeuner-gourmand.pdf,2026-12-04,confirmed,"Weekday lunch only, dated 1 to 4 December 2026"
+rest_1524,Jérôme Nutile,pairing,Formule Boissons (Menu du Marché),25,€,,yes,yes,,https://www.jerome-nutile.com/media/original/6274edb8c5f1c/menu-marche-dejeuner-gourmand.pdf,2026-12-04,confirmed,"2 glasses of wine, half water, hot drink"
+rest_1524,Jérôme Nutile,lunch_menu,Déjeuner Gourmand,85,EUR,,,,,https://www.jerome-nutile.com/media/original/6274edb8c5f1c/menu-marche-dejeuner-gourmand.pdf,2026-12-04,confirmed,Weekday lunch only; price written as euros
+rest_1524,Jérôme Nutile,other,Menu Garrigue en 3 Escapades,125,EUR,,,,,https://www.jerome-nutile.com/media/original/carte-gastro-automne-2026.pdf,2026-12-04,confirmed,"Escapades followed by cheese, pre-dessert, dessert; price written as Euros"
+rest_1524,Jérôme Nutile,other,Menu Camargue en 4 Escapades,150,EUR,,,,,https://www.jerome-nutile.com/media/original/carte-gastro-automne-2026.pdf,2026-12-04,confirmed,Price written as Euros
+rest_1524,Jérôme Nutile,other,Menu Cévennes et Méditerranée en 6 Escapades,195,EUR,,,,,https://www.jerome-nutile.com/media/original/carte-gastro-automne-2026.pdf,2026-12-04,confirmed,For the whole table; served until 13h at lunch and 20h30 at dinner

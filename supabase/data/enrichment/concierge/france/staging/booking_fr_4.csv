@@ -1,0 +1,26 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_1176,Les Genêts,https://bookings.zenchef.com/results?rid=363184&pid=1001,zenchef,https://www.restaurant-les-genets.fr/,2026-12-04,confirmed,
+rest_1172,L'Embrun,https://www.lembrunrestaurant.fr/index.php/reservez-en-ligne.html,,https://www.lembrunrestaurant.fr/index.php/reservez-en-ligne.html,2026-12-04,confirmed,Own page with an embedded widget whose platform is not named on the page; phone also offered.
+rest_1452,Jean-Marc Pérochon,https://www.lesbrisants.com/reserver-une-table,thefork,https://www.lesbrisants.com/reserver-une-table,2026-12-04,confirmed,Own page embeds the TheFork (lafourchette) booking module.
+rest_1199,La Table d'Olivier,,,,2026-12-04,unclear,No website in input; not researched.
+rest_0911,Le Camélia,https://bookings.zenchef.com/results?rid=373898&pid=1001,zenchef,https://www.lecameliadebry.com/,2026-12-04,confirmed,
+rest_0912,La Table de Christophe Dufossé,https://widget.thefork.com/fr/3bfcd3e0-34ae-486e-9511-dc142bc8d8a3?utm_source=Website,thefork,https://www.ledomainedebeaulieu.fr/fr/la-table.html,2026-12-04,confirmed,Salon Privé du Chef booked by email separately.
+rest_1076,Symbiose,https://bookings.zenchef.com/results?rid=363049&pid=1001,zenchef,https://www.symbiose-cabourg.com/reserver/,2026-12-04,confirmed,Groups over six and privatisation by phone.
+rest_1262,Le Goût du Bonheur - La Fenière,https://aubergelafeniere.com/,zenchef,https://aubergelafeniere.com/,2026-12-04,confirmed,Zenchef widget embedded on the homepage (Rendu possible par Zenchef). Six or more by phone or email.
+rest_1091,Ivan Vautier,,,https://www.ivanvautier.com/,2026-12-04,unclear,No table booking link for a gastronomic restaurant found; site shows only hotel booking and phone. Restaurant identity unclear (Bistrozza).
+rest_1298,La Bastide Bourrelly - Mathias Dandine,https://bookings.zenchef.com/results?rid=362295&fullscreen=1,zenchef,https://labastidebourrelly.com/fr/restaurant-gastronomique.html,2026-12-04,confirmed,
+rest_1258,Monique,https://www.monique-restaurant.com/,,https://www.monique-restaurant.com/,2026-12-04,confirmed,Own page with embedded booking widget; platform not named. Phone bookings 10:00 to 11:45 and 17:00 to 19:00 on opening days.
+rest_1135,La Table Breizh Café,https://bookings.zenchef.com/results?fullscreen=1&rid=357276,zenchef,https://www.breizhcafe.com/la-table-breizh-cafe,2026-12-04,confirmed,
+rest_1301,La Palme d'Or,https://widget.thefork.com/fr/b6be90f3-13c1-4fee-b2e5-44fc3f52249c,thefork,https://www.lapalmedor-restaurant.fr/,2026-12-04,confirmed,
+rest_1453,Nicolas Carro - Hôtel de Carantec,https://www.hotel-carantec.fr/reserver/,,https://www.hotel-carantec.fr/reserver/,2026-12-04,confirmed,Own page with embedded table booking widget; platform not named.
+rest_1342,La Table de Franck Putelat,https://bookings.zenchef.com/results?rid=370512&lang=fr,zenchef,https://latable.franckputelat.com/,2026-12-04,confirmed,Table d'hôte by phone only.
+rest_1154,Côté Cuisine,https://ib.guestonline.fr/instabook/bookings/xJ6Bm7v?locale=fr,other,https://www.lannroz.fr/fr/restaurant-gastronomique-etoile-carnac-morbihan,2026-12-04,confirmed,Platform: Guestonline.
+rest_1310,L'Oursin,https://bookings.zenchef.com/results?rid=365763&pid=1001,zenchef,https://www.hotelbleucarry.com/en/restaurant-and-bar.html,2026-12-04,confirmed,
+rest_0910,Haut Bonheur de la Table,,phone_only,https://www.hautbonheurdelatable.com/,2026-12-04,confirmed,Reservations only by phone 03.28.40.51.03 or by email; 'Nous n'avons pas de réservation en ligne'.
+rest_1328,La Villa Madie,https://widget.thefork.com/fr/773d1824-5b41-4d62-ae16-e84f83efea99?step=date,thefork,https://www.lavillamadie.com/fr/,2026-12-04,confirmed,Groups and events through a separate request page.
+rest_1123,Granica,https://www.granica.fr/,zenchef,https://www.granica.fr/,2026-12-04,confirmed,Zenchef built site with embedded booking (CGU link bookings.zenchef.com rid=354495).
+rest_1362,Fario,https://www.farioceret.fr/,zenchef,https://www.farioceret.fr/,2026-12-04,confirmed,Zenchef built site with embedded booking (CGU link bookings.zenchef.com rid=367635).
+rest_1129,Maison Lameloise,https://module.lafourchette.com/fr_FR/module/458191-a4b6e,thefork,https://www.lameloise.fr/reserver-lameloise/,2026-12-04,confirmed,
+rest_1454,La Table de Chaintré,https://widget.thefork.com/34abf951-5c37-488f-a6c5-943f7adabae1,thefork,https://www.latabledechaintre.com/fr/,2026-12-04,confirmed,
+rest_0925,Jérôme Feck,https://www.hotel-dangleterre.fr/fr/reservation/,own_site,https://www.hotel-dangleterre.fr/fr/restaurant/,2026-12-04,confirmed,Reservation request page; site also says réservez par téléphone and the carte page shows an online widget whose platform is not named.
+rest_1455,Radio,https://www.hotel-radio.fr/en/booking/,own_site,https://www.hotel-radio.fr/en/booking/,2026-12-04,confirmed,Booking request form on the hotel site (English page).

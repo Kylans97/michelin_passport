@@ -1,0 +1,5 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1444,Le Manoir du Lys,1984-01-01,year,"Fondé en 1984 à Bagnoles-de-l'Orne, le Manoir du Lys est un hôtel 4 étoiles et restaurant étoilé Michelin",https://www.manoir-du-lys.fr/fr/,2026-12-04,confirmed,Founding year of the Manoir (hotel and restaurant).
+rest_1287,Le Restaurant des Rois - La Réserve de Beaulieu,1880-01-01,year,the establishment has been perpetuating its reputation for excellence since 1880,https://www.reservebeaulieu.com/luxury-hotel/french-gastronomic-restaurant/the-restaurant-des-rois/,2026-12-04,confirmed,English page; refers to the restaurant within La Réserve de Beaulieu.
+rest_0928,La Grange de Belle-Église,1989-01-01,year,Fondé depuis 1989,https://www.lagrangedebelleeglise.com/,2026-12-04,confirmed,
+rest_1445,La Table de la Bergerie,2010-01-01,year,Installés depuis 2010,https://www.latable-bergerie.fr/,2026-12-04,confirmed,

@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_1176,Les Genêts,Brem-sur-Mer,FR,https://www.restaurant-les-genets.fr/,1,yes,yes,yes
+rest_1172,L'Embrun,Brest,FR,https://www.lembrunrestaurant.fr,1,yes,yes,yes
+rest_1452,Jean-Marc Pérochon,Brétignolles-sur-Mer,FR,https://www.lesbrisants.com,1,yes,yes,yes
+rest_1199,La Table d'Olivier,Brive-la-Gaillarde,FR,,1,yes,yes,yes
+rest_0911,Le Camélia,Bry,FR,https://www.lecameliadebry.com/,1,yes,yes,yes
+rest_0912,La Table de Christophe Dufossé,Busnes,FR,https://www.ledomainedebeaulieu.fr,2,yes,yes,yes
+rest_1076,Symbiose,Cabourg,FR,https://www.symbiose-cabourg.com/,1,yes,yes,yes
+rest_1262,Le Goût du Bonheur - La Fenière,Cadenet,FR,https://aubergelafeniere.com/,1,yes,yes,yes
+rest_1091,Ivan Vautier,Caen,FR,http://www.ivanvautier.com/,1,yes,yes,yes
+rest_1298,La Bastide Bourrelly - Mathias Dandine,Calas-Cabriès,FR,https://labastidebourrelly.com,1,yes,yes,yes
+rest_1258,Monique,Calvisson,FR,https://www.monique-restaurant.com,1,yes,yes,yes
+rest_1135,La Table Breizh Café,Cancale,FR,https://www.breizhcafe.com/la-table-breizh-cafe,1,yes,yes,yes
+rest_1301,La Palme d'Or,Cannes,FR,https://www.lapalmedor-restaurant.fr/,1,yes,yes,yes
+rest_1453,Nicolas Carro - Hôtel de Carantec,Carantec,FR,https://www.hotel-carantec.fr/,1,yes,yes,yes
+rest_1342,La Table de Franck Putelat,Carcassonne,FR,https://franckputelat.com/,2,yes,yes,yes
+rest_1154,Côté Cuisine,Carnac,FR,https://www.lannroz.fr/fr/restaurant-gastronomique-etoile-carnac-morbihan,1,yes,yes,yes
+rest_1310,L'Oursin,Carry-le-Rouet,FR,https://www.hotelbleucarry.com,1,yes,yes,yes
+rest_0910,Haut Bonheur de la Table,Cassel,FR,https://www.hautbonheurdelatable.com/,1,yes,yes,yes
+rest_1328,La Villa Madie,Cassis,FR,https://lavillamadie.com/,3,yes,yes,yes
+rest_1123,Granica,Cellettes,FR,https://www.granica.fr,1,yes,yes,yes
+rest_1362,Fario,Céret,FR,https://www.farioceret.fr,1,yes,yes,yes
+rest_1129,Maison Lameloise,Chagny,FR,https://www.lameloise.fr/,3,yes,yes,yes
+rest_1454,La Table de Chaintré,Chaintré,FR,https://www.latabledechaintre.com,1,yes,yes,yes
+rest_0925,Jérôme Feck,Châlons-en-Champagne,FR,https://www.hotel-dangleterre.fr/fr/restaurant/,1,yes,yes,yes
+rest_1455,Radio,Chamalières,FR,https://www.hotel-radio.fr/,1,yes,yes,yes

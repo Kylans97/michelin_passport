@@ -1,0 +1,105 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1070,L'Essentiel,lunch_menu,Menu déjeuner,48,€,3,,,fixed,https://lessentieldeauville.com/menus/,2026-12-04,confirmed,Entrée + Plat + Dessert; cheese +9 euros
+rest_1070,L'Essentiel,dinner_menu,Menu l'essentiel,80,€,3,,,fixed,https://lessentieldeauville.com/menus/,2026-12-04,confirmed,Entrée + Plat + Dessert; cheese +9 euros; service not stated as dinner only
+rest_1070,L'Essentiel,dinner_menu,Menu découverte,99,€,6,,,fixed,https://lessentieldeauville.com/menus/,2026-12-04,confirmed,"6 services, for the whole table"
+rest_1070,L'Essentiel,dinner_menu,Menu inspiration,137,€,9,,,fixed,https://lessentieldeauville.com/menus/,2026-12-04,confirmed,"9 services, whole table, 48 hours advance booking"
+rest_1106,CIBO,lunch_menu,Balade en 4 séquences,80,€,4,,,fixed,https://www.cibo.restaurant/menus-restaurant-cibo/,2026-12-04,confirmed,Déjeuner
+rest_1106,CIBO,lunch_menu,Balade en 5 séquences,100,€,5,,,fixed,https://www.cibo.restaurant/menus-restaurant-cibo/,2026-12-04,confirmed,Déjeuner
+rest_1106,CIBO,dinner_menu,Balade en 7 séquences,160,€,7,,,fixed,https://www.cibo.restaurant/menus-restaurant-cibo/,2026-12-04,confirmed,Dîner
+rest_1107,L'Aspérule,lunch_menu,Déjeuner 2 plats,43,EUR,2,,,fixed,https://restaurant-asperule.fr/fr/page/dijon,2026-12-04,confirmed,Uniquement les midis; written as euros
+rest_1107,L'Aspérule,lunch_menu,Déjeuner 3 plats,48,EUR,3,,,fixed,https://restaurant-asperule.fr/fr/page/dijon,2026-12-04,confirmed,Uniquement les midis; written as euros
+rest_1107,L'Aspérule,dinner_menu,Dégustation Découverte 6 plats,100,EUR,6,,,fixed,https://restaurant-asperule.fr/fr/page/dijon,2026-12-04,confirmed,Servi le midi et le soir; written as euros
+rest_1107,L'Aspérule,dinner_menu,Dégustation Découverte 7 plats,125,EUR,7,,,fixed,https://restaurant-asperule.fr/fr/page/dijon,2026-12-04,confirmed,Uniquement le soir; written as euros
+rest_1109,La Maison des Cariatides,dinner_menu,Menu en 7 temps,119,€,7,,,fixed,https://www.maisondescariatides.com/fr/menus/,2026-12-04,confirmed,"Menu gastronomique, soirées"
+rest_1109,La Maison des Cariatides,dinner_menu,Menu en 8 temps,139,€,8,,,fixed,https://www.maisondescariatides.com/fr/menus/,2026-12-04,confirmed,"Menu gastronomique, soirées"
+rest_1109,La Maison des Cariatides,lunch_menu,Menu en 5 temps,59,€,5,,,fixed,https://www.maisondescariatides.com/fr/menus/,2026-12-04,confirmed,"Déjeuner, mercredi au samedi hors jours fériés"
+rest_1109,La Maison des Cariatides,lunch_menu,Menu en 6 temps,79,€,6,,,fixed,https://www.maisondescariatides.com/fr/menus/,2026-12-04,confirmed,"Déjeuner, mercredi au samedi hors jours fériés"
+rest_1109,La Maison des Cariatides,pairing,Accord Héritage,120,€,,,yes,fixed,https://www.maisondescariatides.com/fr/menus/,2026-12-04,confirmed,avec vins d'exception
+rest_1109,La Maison des Cariatides,pairing,Accord Épure,80,€,,,yes,fixed,https://www.maisondescariatides.com/fr/menus/,2026-12-04,confirmed,
+rest_1104,Loiseau des Ducs,other,Menu de la Saint Sylvestre,250,€,,,no,fixed,https://www.bernard-loiseau.com/download/20261023-CarteLDDMenuSaintSylvestre.pdf,2026-12-04,confirmed,31 December only; nos menus sont hors boissons
+rest_1104,Loiseau des Ducs,other,Entrée & Plat ou Plat & Dessert,40,€,2,,no,fixed,https://www.bernard-loiseau.com/download/20261023-CarteLDDMenuSaintSylvestre.pdf,2026-12-04,unclear,PDF layout garbled: not clear whether this belongs to the Talmay lunch menu or the Vauban menu. Prices 55 € and 120 € also appear but cannot be matched to a menu.
+rest_1104,Loiseau des Ducs,other,"3 services entrée, poisson ou viande, dessert",95,€,3,,no,fixed,https://www.bernard-loiseau.com/download/20261023-CarteLDDMenuSaintSylvestre.pdf,2026-12-04,unclear,PDF layout garbled: not clear which menu (Vauban or Talmay) this price belongs to.
+rest_1108,Origine,dinner_menu,Nature Gourmande 5 services,140,€,5,,,fixed,https://restaurantorigine.fr/,2026-12-04,confirmed,Lunch or dinner not stated
+rest_1108,Origine,dinner_menu,Nature Gourmande 4 services,110,€,4,,,fixed,https://restaurantorigine.fr/,2026-12-04,confirmed,Lunch or dinner not stated
+rest_1108,Origine,dinner_menu,Nature Gourmande 3 services,90,€,3,,,fixed,https://restaurantorigine.fr/,2026-12-04,confirmed,hors samedi soir
+rest_1108,Origine,dinner_menu,Végétal & Local,90,€,,,,fixed,https://restaurantorigine.fr/,2026-12-04,confirmed,menu végétarien; courses not stated
+rest_1108,Origine,lunch_menu,Déjeuner Surprise,55,€,,,,fixed,https://restaurantorigine.fr/,2026-12-04,confirmed,"jeudi & vendredi midi, hors fériés"
+rest_1108,Origine,pairing,Accord mets & vins 3 verres,69,€,,,yes,fixed,https://restaurantorigine.fr/,2026-12-04,confirmed,
+rest_1108,Origine,pairing,Accord mets & vins 4 verres,89,€,,,yes,fixed,https://restaurantorigine.fr/,2026-12-04,confirmed,
+rest_1108,Origine,pairing,Accord mets & vins 5 verres,119,€,,,yes,fixed,https://restaurantorigine.fr/,2026-12-04,confirmed,
+rest_1108,Origine,pairing,Accord mets & sans alcool 2 boissons,30,€,,,yes,fixed,https://restaurantorigine.fr/,2026-12-04,confirmed,non-alcoholic
+rest_1108,Origine,pairing,Accord mets & sans alcool 3 boissons,40,€,,,yes,fixed,https://restaurantorigine.fr/,2026-12-04,confirmed,non-alcoholic
+rest_1108,Origine,pairing,Accord mets & sans alcool 4 boissons,50,€,,,yes,fixed,https://restaurantorigine.fr/,2026-12-04,confirmed,non-alcoholic
+rest_1108,Origine,other,Menu de la Saint-Sylvestre,250,€,,yes,,fixed,https://restaurantorigine.fr/,2026-12-04,confirmed,"31 décembre, par personne, sur place"
+rest_1105,William Frachot,dinner_menu,Menu EMOTIONS en quatre services,125,€,4,,,fixed,https://www.chapeau-rouge.fr/experiences-culinaires-restaurant-gastronomique-dijon/,2026-12-04,confirmed,
+rest_1105,William Frachot,dinner_menu,Menu ESPRIT en cinq services,198,€,5,,,fixed,https://www.chapeau-rouge.fr/experiences-culinaires-restaurant-gastronomique-dijon/,2026-12-04,confirmed,
+rest_1105,William Frachot,dinner_menu,Menu ESPRIT (second listing),245,€,,,,fixed,https://www.chapeau-rouge.fr/experiences-culinaires-restaurant-gastronomique-dijon/,2026-12-04,unclear,"Page lists ESPRIT en cinq services twice, at 198 and 245; privatisation section mentions an ESPRIT en huit services. Course count for 245 not certain."
+rest_1468,Pourquoi Pas,dinner_menu,Lord Hamilton,95,€,4,,,fixed,https://www.castelbrac.com/download/menupourquoipas2026fr-prix-octnov2026.pdf,2026-12-04,confirmed,Menu dated octobre-novembre 2026; served lunch and dinner not stated separately
+rest_1468,Pourquoi Pas,pairing,Accords mets et vins Lord Hamilton (3 verres),48,€,,,yes,fixed,https://www.castelbrac.com/download/menupourquoipas2026fr-prix-octnov2026.pdf,2026-12-04,confirmed,
+rest_1468,Pourquoi Pas,dinner_menu,Lyona Faber,115,€,6,,,fixed,https://www.castelbrac.com/download/menupourquoipas2026fr-prix-octnov2026.pdf,2026-12-04,confirmed,
+rest_1468,Pourquoi Pas,pairing,Accords mets et vins Lyona Faber (5 verres),80,€,,,yes,fixed,https://www.castelbrac.com/download/menupourquoipas2026fr-prix-octnov2026.pdf,2026-12-04,confirmed,
+rest_1468,Pourquoi Pas,dinner_menu,Jean-Baptiste Charcot,135,€,8,,,fixed,https://www.castelbrac.com/download/menupourquoipas2026fr-prix-octnov2026.pdf,2026-12-04,confirmed,"établi pour l'ensemble des convives, not served after 13h30 and 21h"
+rest_1468,Pourquoi Pas,pairing,Accords mets et vins Jean-Baptiste Charcot (7 verres),95,€,,,yes,fixed,https://www.castelbrac.com/download/menupourquoipas2026fr-prix-octnov2026.pdf,2026-12-04,confirmed,
+rest_1121,La Chaumière,dinner_menu,Menu Émotion,120,€,7,yes,,fixed,https://www.lachaumiere-dole.fr/media/original/gastro.pdf,2026-12-04,confirmed,"120€/personne, 7 séquences"
+rest_1121,La Chaumière,dinner_menu,Menu Passion,160,€,9,yes,,fixed,https://www.lachaumiere-dole.fr/media/original/gastro.pdf,2026-12-04,confirmed,"160€/personne, 9 séquences"
+rest_1121,La Chaumière,other,Menu Découverte,95,€,,yes,,fixed,https://www.lachaumiere-dole.fr/media/original/gastro.pdf,2026-12-04,confirmed,Uniquement le vendredi soir et le samedi midi; courses not stated
+rest_1121,La Chaumière,pairing,Accord 4 verres régionaux sans alcool,25,€,,,yes,fixed,https://www.lachaumiere-dole.fr/media/original/gastro.pdf,2026-12-04,confirmed,non-alcoholic
+rest_1121,La Chaumière,pairing,Accord 3 verres de vin,48,€,,,yes,fixed,https://www.lachaumiere-dole.fr/media/original/gastro.pdf,2026-12-04,confirmed,
+rest_1121,La Chaumière,pairing,Accord 4 verres de vin,65,€,,,yes,fixed,https://www.lachaumiere-dole.fr/media/original/gastro.pdf,2026-12-04,confirmed,
+rest_1469,Ô Flaveurs,lunch_menu,Menu spécial midi,88,€,,,,fixed,https://oflaveurs.com/,2026-12-04,confirmed,"Le midi en semaine et hors jours fériés. Menus page describes the lunch menu as three courses with a glass of wine or iced infusion, but the 88 € and that description are on different pages, so courses and drinks are not filled."
+rest_1053,Au Gourmet,lunch_menu,Déjeuner Saveurs,44,€,3,,,fixed,https://www.au-gourmet.fr/media/original/menu-ds-26-s48-format-apiyou.pdf,2026-12-04,confirmed,"Entrée, Plat et Dessert; jeudi au samedi midi hors jours fériés; menu of 3 to 5 December"
+rest_1053,Au Gourmet,dinner_menu,Escapade gourmande 4 escales,84,€,4,,,fixed,https://www.au-gourmet.fr/media/original/menu-ds-26-s48-format-apiyou.pdf,2026-12-04,confirmed,Same menu for the whole table
+rest_1053,Au Gourmet,dinner_menu,Escapade gourmande 5 escales,98,€,5,,,fixed,https://www.au-gourmet.fr/media/original/menu-ds-26-s48-format-apiyou.pdf,2026-12-04,confirmed,Same menu for the whole table
+rest_1053,Au Gourmet,dinner_menu,Les 6 partitions,129,€,6,,,fixed,https://www.au-gourmet.fr/media/original/menu-ds-26-s48-format-apiyou.pdf,2026-12-04,confirmed,Same menu for the whole table
+rest_1053,Au Gourmet,other,Menu de Noël,119,€,,,,fixed,https://www.au-gourmet.fr/media/original/menu-ds-26-s48-format-apiyou.pdf,2026-12-04,confirmed,24 to 27 December
+rest_1053,Au Gourmet,other,Menu de la Saint Sylvestre,179,€,,,,fixed,https://www.au-gourmet.fr/media/original/menu-ds-26-s48-format-apiyou.pdf,2026-12-04,confirmed,Dinner of 31 December only
+rest_1576,Saisons,dinner_menu,Menu Saisons (Découverte en 9 temps),150,EUR,9,,,fixed,https://www.saisons-restaurant.fr/menus-carte/,2026-12-04,confirmed,"Pour l'ensemble de la table, uniquement au dîner, servi jusqu'à 20h30; fromage compris"
+rest_1576,Saisons,dinner_menu,Menu Château du Vivier,120,EUR,,,,fixed,https://www.saisons-restaurant.fr/menus-carte/,2026-12-04,confirmed,Courses not stated as a number
+rest_1576,Saisons,lunch_menu,Menu Château de la Roseraie,90,EUR,,,,fixed,https://www.saisons-restaurant.fr/menus-carte/,2026-12-04,confirmed,Uniquement pour le déjeuner hors jours fériés
+rest_1576,Saisons,lunch_menu,Menu Solstice,65,EUR,3,,,fixed,https://www.saisons-restaurant.fr/menus-carte/,2026-12-04,confirmed,"Lundi au jeudi, déjeuner, réservation téléphonique"
+rest_1576,Saisons,lunch_menu,Menu Eclosion,90,EUR,5,,yes,fixed,https://www.saisons-restaurant.fr/menus-carte/,2026-12-04,confirmed,"Moins de 30 ans; lundi au jeudi déjeuner; 2 verres de vin, eau et boisson chaude inclus"
+rest_1576,Saisons,other,Canard à la presse,280,EUR,2,no,,fixed,https://www.saisons-restaurant.fr/menus-carte/,2026-12-04,confirmed,Prix pour 4 personnes; sur commande 7 jours avant; septembre à fin mai
+rest_1576,Saisons,pairing,Accord Feuillaison (Château de la Roseraie),55,EUR,,,yes,fixed,https://www.saisons-restaurant.fr/menus-carte/,2026-12-04,confirmed,
+rest_1576,Saisons,pairing,Accord Floraison (Château du Vivier),65,EUR,,,yes,fixed,https://www.saisons-restaurant.fr/menus-carte/,2026-12-04,confirmed,
+rest_1576,Saisons,pairing,Accord Nouaison (Château du Vivier),85,EUR,,,yes,fixed,https://www.saisons-restaurant.fr/menus-carte/,2026-12-04,confirmed,
+rest_1576,Saisons,pairing,Accord Véraison (Menu Saisons),75,EUR,,,yes,fixed,https://www.saisons-restaurant.fr/menus-carte/,2026-12-04,confirmed,
+rest_1576,Saisons,pairing,Accord Maturité (Menu Saisons),95,EUR,,,yes,fixed,https://www.saisons-restaurant.fr/menus-carte/,2026-12-04,confirmed,
+rest_1576,Saisons,pairing,Infusions vivantes (Château de la Roseraie),35,EUR,,,yes,fixed,https://www.saisons-restaurant.fr/menus-carte/,2026-12-04,confirmed,non-alcoholic
+rest_1576,Saisons,pairing,Infusions vivantes (Château du Vivier),45,EUR,,,yes,fixed,https://www.saisons-restaurant.fr/menus-carte/,2026-12-04,confirmed,non-alcoholic
+rest_1576,Saisons,pairing,Infusions vivantes (Menu Saisons),55,EUR,,,yes,fixed,https://www.saisons-restaurant.fr/menus-carte/,2026-12-04,confirmed,non-alcoholic
+rest_1094,L'Orchidée,lunch_menu,Menu déjeuner,60,€,3,,,fixed,https://hotelrestaurant-lorchidee.fr/fr/,2026-12-04,confirmed,"Entrée + Plats + Dessert; mardi au vendredi déjeuner, sauf jours fériés"
+rest_1094,L'Orchidée,pairing,Accord 2 verres de vins (menu déjeuner),30,€,,,yes,fixed,https://hotelrestaurant-lorchidee.fr/fr/,2026-12-04,confirmed,+30 €
+rest_1094,L'Orchidée,dinner_menu,Menu Évasion 4 plats,110,€,4,,,fixed,https://hotelrestaurant-lorchidee.fr/fr/,2026-12-04,confirmed,Servi au dîner et déjeuner; whole table
+rest_1094,L'Orchidée,pairing,Accord Vin 3 Verres,45,€,,,yes,fixed,https://hotelrestaurant-lorchidee.fr/fr/,2026-12-04,confirmed,For Évasion or Création
+rest_1094,L'Orchidée,dinner_menu,Menu Création 6 plats,135,€,6,,,fixed,https://hotelrestaurant-lorchidee.fr/fr/,2026-12-04,confirmed,Whole table
+rest_1094,L'Orchidée,pairing,Accord Vin 5 Verres (Création),75,€,,,yes,fixed,https://hotelrestaurant-lorchidee.fr/fr/,2026-12-04,confirmed,
+rest_1094,L'Orchidée,pairing,Accord Vin 6 Verres (Création),90,€,,,yes,fixed,https://hotelrestaurant-lorchidee.fr/fr/,2026-12-04,confirmed,
+rest_1074,Les Ducs de Lorraine,lunch_menu,Menu Plaisir,65,EUR,,,,fixed,https://www.restaurant-ducsdelorraine.com/restaurant-les-ducs-de-lorraine/?mod=actu&cat=carte,2026-12-04,confirmed,"Mardi, mercredi midi, jeudi et vendredi midi, jeudi soir, sauf jours fériés; written as euros"
+rest_1074,Les Ducs de Lorraine,lunch_menu,Menu Plaisir avec fromages,80,EUR,,,,fixed,https://www.restaurant-ducsdelorraine.com/restaurant-les-ducs-de-lorraine/?mod=actu&cat=carte,2026-12-04,confirmed,Same service days as Menu Plaisir
+rest_1074,Les Ducs de Lorraine,dinner_menu,Menu Cadet Roussel,105,EUR,,,,fixed,https://www.restaurant-ducsdelorraine.com/restaurant-les-ducs-de-lorraine/?mod=actu&cat=carte,2026-12-04,confirmed,Service days not stated
+rest_1074,Les Ducs de Lorraine,dinner_menu,Menu Chat Botté,155,EUR,,,,fixed,https://www.restaurant-ducsdelorraine.com/restaurant-les-ducs-de-lorraine/?mod=actu&cat=carte,2026-12-04,confirmed,"Whole table; lunch 12h00 to 12h45, dinner 19h30 to 20h30"
+rest_1358,Choko Ona,lunch_menu,Le Mondarrain,48,€,,,,fixed,https://choko-ona.fr/restaurant-gastronomique-espelette/,2026-12-04,confirmed,"Au déjeuner uniquement, hors samedis et jours fériés"
+rest_1358,Choko Ona,pairing,Accord mets et vins Le Mondarrain,30,€,,,yes,fixed,https://choko-ona.fr/restaurant-gastronomique-espelette/,2026-12-04,confirmed,+30 €
+rest_1358,Choko Ona,dinner_menu,La Promenade,96,€,5,,,fixed,https://choko-ona.fr/restaurant-gastronomique-espelette/,2026-12-04,confirmed,Notre menu en cinq services
+rest_1358,Choko Ona,pairing,Accord mets et vins La Promenade,50,€,,,yes,fixed,https://choko-ona.fr/restaurant-gastronomique-espelette/,2026-12-04,confirmed,+50 €
+rest_0924,L'Orée de la Forêt,dinner_menu,Menu plaisir,150,€,,,no,fixed,https://www.loreedelaforet.fr/menus.html,2026-12-04,confirmed,sans les vins; whole table
+rest_0924,L'Orée de la Forêt,dinner_menu,Menu Terre mer,130,€,,,no,fixed,https://www.loreedelaforet.fr/menus.html,2026-12-04,confirmed,"Trois entrées et un plat au choix, le fromage et les desserts; sans les vins"
+rest_0924,L'Orée de la Forêt,lunch_menu,Menu Au fil de l'eau,110,€,,,no,fixed,https://www.loreedelaforet.fr/menus.html,2026-12-04,confirmed,"Deux entrées et un plat, fromage et desserts; servi uniquement en semaine au déjeuner hors jours fériés"
+rest_0924,L'Orée de la Forêt,other,Menu Saisonnier,70,€,4,,no,fixed,https://www.loreedelaforet.fr/menus.html,2026-12-04,confirmed,"Une entrée, un plat, le fromage et un dessert au choix; service days not stated"
+rest_1344,L'Orangerie,other,Menu Terroir Sublime,155,€,,,yes,fixed,https://lespresdeugenie.com/menu-carte/lorangerie-fr/,2026-12-04,confirmed,TTC; inclut l'accord mets & vins du Domaine (3 verres); menu PDF titled Été 2026
+rest_1344,L'Orangerie,pairing,Accord mets & vins de France (3 verres) en substitution,32,€,,,yes,fixed,https://lespresdeugenie.com/menu-carte/lorangerie-fr/,2026-12-04,confirmed,+32 € supplement replacing the Domaine pairing
+rest_1343,Les Prés d'Eugénie - Michel Guérard,dinner_menu,Palais Enchanté,350,€,9,,,fixed,https://lespresdeugenie.com/en/menu-carte/le-restaurant-etoile-fr/,2026-12-04,confirmed,Autumn 2026 menu; 9 services per FAQ
+rest_1343,Les Prés d'Eugénie - Michel Guérard,dinner_menu,Jour de Fête,305,€,7,,,fixed,https://lespresdeugenie.com/en/menu-carte/le-restaurant-etoile-fr/,2026-12-04,confirmed,Autumn 2026 menu; 7 services per FAQ
+rest_1279,Château Eza,lunch_menu,Menu du Château,90,€,3,,,fixed,https://storage.googleapis.com/cdn.paraty.es/stein-chateau-eza/files/MENU_DEJEUNER_1126GB.pdf,2026-12-04,confirmed,Served exclusively for lunch; dated 11/26
+rest_1279,Château Eza,dinner_menu,Embruns de Méditerranée,200,€,,yes,no,fixed,https://storage.googleapis.com/cdn.paraty.es/stein-chateau-eza/files/MENU_DEGU_GB_1126.pdf,2026-12-04,confirmed,"Served exclusively for dinner, excluding beverages, for all guests at the table until 21h00; cheese +25 €"
+rest_1283,La Chèvre d'Or,dinner_menu,Menu dégustation (indicative range),200,€,,yes,no,from,https://www.chevredor.fr/restaurant-gastronomique-chevre-dor/,2026-12-04,confirmed,"FAQ: à titre indicatif, menu dégustation entre 200 € et 350 € par personne; no named menus with prices published"
+rest_1277,La Table du Cap Estel,dinner_menu,Menu en 5 temps,215,€,5,,,fixed,https://www.capestel.com/media/original/65aa49a6b379d/la-table-fr.pdf,2026-12-04,confirmed,
+rest_1277,La Table du Cap Estel,dinner_menu,Menu en 7 temps,250,€,7,,,fixed,https://www.capestel.com/media/original/65aa49a6b379d/la-table-fr.pdf,2026-12-04,confirmed,
+rest_1277,La Table du Cap Estel,pairing,Accords mets & vins 5 verres,120,€,,,yes,fixed,https://www.capestel.com/media/original/65aa49a6b379d/la-table-fr.pdf,2026-12-04,confirmed,10 cl
+rest_1277,La Table du Cap Estel,pairing,Accords mets & vins 7 verres,160,€,,,yes,fixed,https://www.capestel.com/media/original/65aa49a6b379d/la-table-fr.pdf,2026-12-04,confirmed,8 cl
+rest_1277,La Table du Cap Estel,pairing,Accords sans alcool 5 verres,70,€,,,yes,fixed,https://www.capestel.com/media/original/65aa49a6b379d/la-table-fr.pdf,2026-12-04,confirmed,non-alcoholic
+rest_1277,La Table du Cap Estel,pairing,Accords sans alcool 7 verres,90,€,,,yes,fixed,https://www.capestel.com/media/original/65aa49a6b379d/la-table-fr.pdf,2026-12-04,confirmed,non-alcoholic
+rest_1470,Toya,lunch_menu,Menu Plaisir,80,€,3,,,fixed,http://toya-restaurant.fr/portfolio/nos-menus,2026-12-04,confirmed,"Entrée, viande, dessert; déjeuners mercredi, jeudi, vendredi"
+rest_1470,Toya,dinner_menu,Menu Histoire,130,€,5,,,fixed,http://toya-restaurant.fr/portfolio/nos-menus,2026-12-04,confirmed,"Entrée, poisson, viande, dessert, dessert"
+rest_1470,Toya,dinner_menu,Terre vivante,130,€,7,,,fixed,http://toya-restaurant.fr/portfolio/nos-menus,2026-12-04,confirmed,Menu végétal en 7 services
+rest_1470,Toya,dinner_menu,Menu Nature,170,€,7,,,fixed,http://toya-restaurant.fr/portfolio/nos-menus,2026-12-04,confirmed,"Entrée, poisson, poisson, légumes, viande, dessert, dessert"

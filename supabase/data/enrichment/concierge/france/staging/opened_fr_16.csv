@@ -1,0 +1,5 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_0997,Auguste,2005-01-01,year,Il s’est ouvert début 2005.,https://www.restaurantauguste.fr/le-restaurant/,2026-12-04,confirmed,"""début 2005"", so year precision"
+rest_1530,ES,2012-01-01,year,avant d'ouvrir son restaurant à Paris en 2012,https://es-restaurant.fr/,2026-12-04,confirmed,
+rest_0947,Frédéric Simonin,2010-01-01,year,Chef de mon restaurant éponyme depuis 2010,https://fredericsimonin.com/,2026-12-04,confirmed,
+rest_0962,Frenchie,2009-01-01,year,"Depuis 2009, Frenchie raconte son histoire.",https://www.frenchie-restaurant.com/,2026-12-04,unclear,"Group portal sentence about the Frenchie family, not explicitly the Rue du Nil restaurant opening"

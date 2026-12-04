@@ -1,0 +1,122 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1552,G.a. au Manoir de Rétival,dinner_menu,Menu de la semaine et l accord mets et vins,165.00,EUR,,yes,yes,,https://www.restaurant-ga.fr/fr/le-restaurant-ga,2026-12-04,confirmed,"""Euro par personne"", price includes the food and wine pairing; supplements for Champagne, water, coffee"
+rest_1552,G.a. au Manoir de Rétival,dinner_menu,Menu Dégustation et l accord mets et vins,225.00,EUR,,yes,yes,,https://www.restaurant-ga.fr/fr/le-restaurant-ga,2026-12-04,confirmed,price includes wine pairing
+rest_1552,G.a. au Manoir de Rétival,dinner_menu,Grand Menu Cuisine et l accord mets et vins,275.00,EUR,,yes,yes,from,https://www.restaurant-ga.fr/fr/le-restaurant-ga,2026-12-04,confirmed,"""à partir de 275,00 Euro par personne"""
+rest_1097,Le 7ème Continent,dinner_menu,Menu dégustation,165,€,7,,,,https://www.le7emecontinent.com/la-carte,2026-12-04,confirmed,servi à l'ensemble de la table jusqu'à 13h00
+rest_1097,Le 7ème Continent,pairing,Menu dégustation: 5 verres de vin en accord,70,€,,,yes,,https://www.le7emecontinent.com/la-carte,2026-12-04,confirmed,
+rest_1097,Le 7ème Continent,dinner_menu,Menu inspiration,130,€,5,,,,https://www.le7emecontinent.com/la-carte,2026-12-04,confirmed,5 plats choisis par le chef
+rest_1097,Le 7ème Continent,pairing,Menu inspiration: 3 verres de vin en accord,42,€,,,yes,,https://www.le7emecontinent.com/la-carte,2026-12-04,confirmed,
+rest_1097,Le 7ème Continent,lunch_menu,Menu du marché,55,€,3,,,,https://www.le7emecontinent.com/la-carte,2026-12-04,confirmed,"Entrée, plat et dessert; uniquement le midi du mardi au vendredi, hors jours fériés"
+rest_1215,Restaurant Hervé Busset,lunch_menu,Premier pas,65,€,3,,,,https://restaurant-herve-busset.fr/fr/la-carte.html,2026-12-04,confirmed,servi uniquement le midi en semaine sauf jours fériés
+rest_1215,Restaurant Hervé Busset,dinner_menu,Empreinte Végétale,95,€,5,,,,https://restaurant-herve-busset.fr/fr/la-carte.html,2026-12-04,confirmed,lunch and dinner
+rest_1215,Restaurant Hervé Busset,dinner_menu,Voyage Botanique,125,€,6,,,,https://restaurant-herve-busset.fr/fr/la-carte.html,2026-12-04,confirmed,lunch and dinner
+rest_1215,Restaurant Hervé Busset,other,Escapade Gourmande en Aveyron,390,€,5,,,,https://restaurant-herve-busset.fr/fr/la-carte.html,2026-12-04,unclear,"Listed with the menus; page does not say what the price covers (likely a package), held back"
+rest_1215,Restaurant Hervé Busset,other,Séjour Gastronomique,450,€,6,,,,https://restaurant-herve-busset.fr/fr/la-carte.html,2026-12-04,unclear,"Listed with the menus; page does not say what the price covers (likely a package), held back"
+rest_1046,Le Panoramique - Domaine de la Corniche,dinner_menu,Menu 3 services (Beaucoup),64,€,3,,,,https://hapi.mmcreation.com/hapidam/48558eb7-5c3b-4053-9316-68c4e564ed00/Menu%20du%20panoramique%2030%20Octobre.pdf,2026-12-04,confirmed,"""disponible midi et soir (Hors vendredi et samedi soir, dimanches, ponts et jours fériés)"""
+rest_1046,Le Panoramique - Domaine de la Corniche,dinner_menu,Menu 5 services (Passionnément),94,€,5,,,,https://hapi.mmcreation.com/hapidam/48558eb7-5c3b-4053-9316-68c4e564ed00/Menu%20du%20panoramique%2030%20Octobre.pdf,2026-12-04,confirmed,
+rest_1046,Le Panoramique - Domaine de la Corniche,dinner_menu,Menu 7 services (A la folie),118,€,7,,,,https://hapi.mmcreation.com/hapidam/48558eb7-5c3b-4053-9316-68c4e564ed00/Menu%20du%20panoramique%2030%20Octobre.pdf,2026-12-04,confirmed,cheese trolley supplement 16 €
+rest_1128,Grand Hôtel du Lion d'Or,dinner_menu,Menu Signature 3 Temps,98,€,3,,,,https://www.liondor1774.com/restauration/le-clos-1774-restaurant-romorantin/,2026-12-04,confirmed,
+rest_1128,Grand Hôtel du Lion d'Or,dinner_menu,Menu Signature 4 Temps,149,€,4,,,,https://www.liondor1774.com/restauration/le-clos-1774-restaurant-romorantin/,2026-12-04,confirmed,
+rest_1128,Grand Hôtel du Lion d'Or,dinner_menu,Menu Signature 6 Temps,195,€,6,,,,https://www.liondor1774.com/restauration/le-clos-1774-restaurant-romorantin/,2026-12-04,confirmed,
+rest_1128,Grand Hôtel du Lion d'Or,pairing,Accords mets et vins 2 verres,35,€,,,yes,,https://www.liondor1774.com/restauration/le-clos-1774-restaurant-romorantin/,2026-12-04,confirmed,
+rest_1128,Grand Hôtel du Lion d'Or,pairing,Accords mets et vins 3 verres,55,€,,,yes,,https://www.liondor1774.com/restauration/le-clos-1774-restaurant-romorantin/,2026-12-04,confirmed,
+rest_1128,Grand Hôtel du Lion d'Or,pairing,Accords mets et vins 4 verres,,€,,,yes,,https://www.liondor1774.com/restauration/le-clos-1774-restaurant-romorantin/|https://media.nao-collection.com/liondor1774/L1774-Menu-menu-fr-2026.pdf,2026-12-04,unclear,"Conflict: restaurant page says 55 €, menu PDF says 75 €"
+rest_1128,Grand Hôtel du Lion d'Or,other,Menu du Nouvel An,289,€,,yes,,,https://www.liondor1774.com/restauration/le-clos-1774-restaurant-romorantin/,2026-12-04,confirmed,"New Year 2027 menu, one-off"
+rest_1128,Grand Hôtel du Lion d'Or,other,Menu enfant,25,€,2,,,,https://www.liondor1774.com/contact-et-acces/,2026-12-04,confirmed,"jusqu'à 12 ans, plat et dessert"
+rest_1553,Nori,dinner_menu,Découverte du chef en 3 escales,98,€,3,,,,https://www.hotel-brittany.com/restauration/nori-restaurant-etoile/,2026-12-04,confirmed,
+rest_1553,Nori,dinner_menu,Voyage en 5 escales,165,€,5,,,,https://www.hotel-brittany.com/restauration/nori-restaurant-etoile/,2026-12-04,confirmed,
+rest_1553,Nori,dinner_menu,Voyage en 6 escales,208,€,6,,,,https://www.hotel-brittany.com/restauration/nori-restaurant-etoile/,2026-12-04,confirmed,Breton cheeses supplement 16 €
+rest_1553,Nori,other,Menu Enfants 3 plats,22,€,3,,,,https://www.hotel-brittany.com/restauration/nori-restaurant-etoile/,2026-12-04,confirmed,jusqu'à moins de 10 ans; plat et dessert 16 €
+rest_0904,L'Odas,lunch_menu,Le temps d'un déjeuner,50,€,3,yes,no,,https://lodas.fr/la-carte-odas/,2026-12-04,confirmed,"déjeuner uniquement, hors jours fériés"
+rest_0904,L'Odas,dinner_menu,Prendre son temps en 5 services,95,€,5,yes,no,,https://lodas.fr/la-carte-odas/,2026-12-04,confirmed,
+rest_0904,L'Odas,dinner_menu,Prendre son temps en 7 services,120,€,7,yes,no,,https://lodas.fr/la-carte-odas/,2026-12-04,confirmed,
+rest_0904,L'Odas,dinner_menu,Signature Truffe,220,€,5,yes,no,,https://lodas.fr/la-carte-odas/,2026-12-04,confirmed,"autour de la truffe, selon disponibilité"
+rest_1055,Burnel,dinner_menu,Menu Plaisir,65,€,,,,,https://www.burnel.fr/restaurant-hotel-proche-mirecourt-vosges,2026-12-04,confirmed,servi du mardi soir au vendredi midi uniquement
+rest_1055,Burnel,dinner_menu,Menu Balade,95,€,5,,,,"https://www.burnel.fr/menus-cartes-restaurant-hotel-proche-mirecourt-vosges,menu-balade,4112",2026-12-04,confirmed,for the whole table; courses counted from the five listed dishes
+rest_1055,Burnel,dinner_menu,Menu Escapade,135,€,,,,,https://www.burnel.fr/restaurant-hotel-proche-mirecourt-vosges,2026-12-04,confirmed,"servi uniquement le week-end, for the whole table"
+rest_1055,Burnel,other,Menu de Noël,150,€,,,no,,https://www.burnel.fr/restaurant-hotel-proche-mirecourt-vosges,2026-12-04,confirmed,"24 December dinner and 25 December lunch 2026, on privatisation for about ten guests"
+rest_1032,Ochre,lunch_menu,Menu Déjeuner Entrée Plat Dessert,55,€,3,,no,,https://redirect.tiptoque.com/OCRMENU1/OCRMENU1,2026-12-04,confirmed,"menu PDF dated 25/11/2026; dishes also à la carte (entrée 22, plat 30, dessert 18)"
+rest_1032,Ochre,pairing,Menu Déjeuner: Accord mets & vins 3 verres,50,€,,,yes,,https://redirect.tiptoque.com/OCRMENU1/OCRMENU1,2026-12-04,confirmed,
+rest_1032,Ochre,dinner_menu,Menu Signature,90,€,3,,no,,https://redirect.tiptoque.com/OCRMENU1/OCRMENU1,2026-12-04,confirmed,"""Menu Signature en 3 temps"" on booking page"
+rest_1032,Ochre,pairing,Menu Signature: Accord mets & vins 3 verres,55,€,,,yes,,https://redirect.tiptoque.com/OCRMENU1/OCRMENU1,2026-12-04,confirmed,
+rest_1032,Ochre,dinner_menu,Menu Sienne,130,€,5,,no,,https://redirect.tiptoque.com/OCRMENU1/OCRMENU1,2026-12-04,confirmed,
+rest_1032,Ochre,pairing,Menu Sienne: Accord mets & vins 5 verres,85,€,,,yes,,https://redirect.tiptoque.com/OCRMENU1/OCRMENU1,2026-12-04,confirmed,
+rest_1032,Ochre,dinner_menu,Menu Ochre,170,€,7,,no,,https://redirect.tiptoque.com/OCRMENU1/OCRMENU1,2026-12-04,confirmed,
+rest_1032,Ochre,pairing,Menu Ochre: Accord mets & vins 7 verres,110,€,,,yes,,https://redirect.tiptoque.com/OCRMENU1/OCRMENU1,2026-12-04,confirmed,
+rest_1032,Ochre,dinner_menu,Menu Havane en 5 temps (Végétarien),130,€,5,yes,,,https://ochre.fr/pages/reserver,2026-12-04,confirmed,
+rest_1032,Ochre,dinner_menu,Menu Havane en 7 temps (Végétarien),170,€,7,yes,,,https://ochre.fr/pages/reserver,2026-12-04,confirmed,
+rest_1220,Le Cèdre de Montcaud,dinner_menu,Menu en 5 temps,135,EUR,5,yes,,,https://www.chateaudemontcaud.com/fr/restaurants/le-cedre-de-montcaud,2026-12-04,confirmed,
+rest_1220,Le Cèdre de Montcaud,dinner_menu,Menu en 7 temps,185,EUR,7,yes,,,https://www.chateaudemontcaud.com/fr/restaurants/le-cedre-de-montcaud,2026-12-04,confirmed,
+rest_1220,Le Cèdre de Montcaud,pairing,Accord mets et vins 4 verres,66,EUR,,yes,yes,,https://www.chateaudemontcaud.com/fr/restaurants/le-cedre-de-montcaud,2026-12-04,confirmed,
+rest_1220,Le Cèdre de Montcaud,pairing,Accord mets et vins 6 verres,88,EUR,,yes,yes,,https://www.chateaudemontcaud.com/fr/restaurants/le-cedre-de-montcaud,2026-12-04,confirmed,
+rest_1143,Auberge du XIIème Siècle,lunch_menu,Menu Découverte,50,€,3,,,,https://www.auberge12emesiecle.fr/cartes,2026-12-04,confirmed,"lunch only, not on public holidays; children (up to 12) reduced portions 28 €"
+rest_1143,Auberge du XIIème Siècle,dinner_menu,Menu Balzac,82,€,5,,,,https://www.auberge12emesiecle.fr/cartes,2026-12-04,confirmed,
+rest_1143,Auberge du XIIème Siècle,dinner_menu,Menu Balzac avec accord mets et vins (5 verres de 6cl),127,€,5,,yes,,https://www.auberge12emesiecle.fr/cartes,2026-12-04,confirmed,total price with pairing
+rest_1143,Auberge du XIIème Siècle,dinner_menu,Menu Calder,106,€,8,,,,https://www.auberge12emesiecle.fr/cartes,2026-12-04,confirmed,
+rest_1143,Auberge du XIIème Siècle,dinner_menu,Menu Calder avec accord mets et vins (7 verres de 6cl),165,€,8,,yes,,https://www.auberge12emesiecle.fr/cartes,2026-12-04,confirmed,total price with pairing
+rest_1143,Auberge du XIIème Siècle,other,Saint-Sylvestre dinner,210,€,,,,,https://www.auberge12emesiecle.fr/cartes,2026-12-04,confirmed,New Year s Eve 2026 only
+rest_1143,Auberge du XIIème Siècle,other,Déjeuner du 1er janvier,120,€,,,,,https://www.auberge12emesiecle.fr/cartes,2026-12-04,confirmed,1 January only
+rest_1554,L'Émulsion,dinner_menu,Une belle balade dans notre région,130,€,,,,,https://www.lemulsion-restaurant.com/fr/carte-et-menus/,2026-12-04,confirmed,
+rest_1554,L'Émulsion,dinner_menu,Une belle balade dans notre région avec accord mets & vins,200,€,,,yes,,https://www.lemulsion-restaurant.com/fr/carte-et-menus/,2026-12-04,confirmed,total with wine pairing; 185 € with soft pairing
+rest_1554,L'Émulsion,dinner_menu,Un petit tour,65,€,,,,,https://www.lemulsion-restaurant.com/fr/carte-et-menus/,2026-12-04,confirmed,"not Friday evening, Saturday, eves or public holidays"
+rest_1554,L'Émulsion,dinner_menu,Un petit tour avec accord mets & vins,105,€,,,yes,,https://www.lemulsion-restaurant.com/fr/carte-et-menus/,2026-12-04,confirmed,total with wine pairing; 90 € with soft pairing
+rest_1554,L'Émulsion,other,La promenade des -35ans,95,€,,,,,https://www.lemulsion-restaurant.com/fr/carte-et-menus/,2026-12-04,confirmed,"for under-35s, Tue, Wed, Thu on reservation, whole table; 145 € with wines, 135 € with softs"
+rest_1555,Le Pressoir,dinner_menu,Suggestion,65,€,,,,,https://www.le-pressoir.fr/media/original/la-carte.pdf,2026-12-04,confirmed,cheese supplement 13 €
+rest_1555,Le Pressoir,pairing,Suggestion: accord mets et vins,29,€,,,yes,,https://www.le-pressoir.fr/media/original/la-carte.pdf,2026-12-04,confirmed,
+rest_1555,Le Pressoir,dinner_menu,Saveurs,88,€,,,,,https://www.le-pressoir.fr/media/original/la-carte.pdf,2026-12-04,confirmed,
+rest_1555,Le Pressoir,pairing,Saveurs: accord mets et vins,39,€,,,yes,,https://www.le-pressoir.fr/media/original/la-carte.pdf,2026-12-04,confirmed,
+rest_1555,Le Pressoir,dinner_menu,Collection en trois plats et dessert (sans le homard),105,€,4,,,,https://www.le-pressoir.fr/media/original/la-carte.pdf,2026-12-04,confirmed,served evenings and weekends only
+rest_1555,Le Pressoir,pairing,Collection 3 plats: accord mets et vins,39,€,,,yes,,https://www.le-pressoir.fr/media/original/la-carte.pdf,2026-12-04,confirmed,
+rest_1555,Le Pressoir,dinner_menu,Collection en quatre plats et dessert,130,€,5,,,,https://www.le-pressoir.fr/media/original/la-carte.pdf,2026-12-04,confirmed,served evenings and weekends only
+rest_1555,Le Pressoir,pairing,Collection 4 plats: accord mets et vins,48,€,,,yes,,https://www.le-pressoir.fr/media/original/la-carte.pdf,2026-12-04,confirmed,
+rest_1177,Restaurant Marcon,dinner_menu,Menu Vellave,250,€,,,,,https://www.lesmaisonsmarcon.fr/restaurant-regis-et-jacques-marcon/,2026-12-04,confirmed,service et taxe inclus
+rest_1177,Restaurant Marcon,dinner_menu,Menu Entre Velay et Vivarais (Menu Dégustation),330,€,,,,,https://www.lesmaisonsmarcon.fr/restaurant-regis-et-jacques-marcon/,2026-12-04,confirmed,service et taxe inclus
+rest_1556,Aux Pesked,dinner_menu,L'ensemble du Menu,135,€,7,,,,https://www.auxpesked.com/les-menus/,2026-12-04,confirmed,"5 plats + 2 desserts, served to all guests"
+rest_1556,Aux Pesked,pairing,L'ensemble du Menu: 4 verres de vins en accord,55,€,,,yes,,https://www.auxpesked.com/les-menus/,2026-12-04,confirmed,
+rest_1556,Aux Pesked,dinner_menu,Menu Aquatique et Végétal,95,€,5,,,,https://www.auxpesked.com/les-menus/,2026-12-04,confirmed,4 plats + 1 dessert au choix
+rest_1556,Aux Pesked,pairing,Menu Aquatique et Végétal: 3 verres de vin en accord,39,€,,,yes,,https://www.auxpesked.com/les-menus/,2026-12-04,confirmed,4 verres 55 €
+rest_1556,Aux Pesked,lunch_menu,Menu Pesked & Végétal,60,€,3,,,,https://www.auxpesked.com/les-menus/,2026-12-04,confirmed,"2 plats + 1 dessert, en semaine midis et soirs"
+rest_1556,Aux Pesked,pairing,Menu Pesked & Végétal: 2 verres de vin en accord,26,€,,,yes,,https://www.auxpesked.com/les-menus/,2026-12-04,confirmed,
+rest_1556,Aux Pesked,dinner_menu,Le Menu D'Exception (Homard ou Coquilles Saint-Jacques),115,€,,,,,https://www.auxpesked.com/les-menus/,2026-12-04,confirmed,"order at booking; lobster in spring/summer, scallops in four services autumn/winter"
+rest_1271,Le Mas Bottero,lunch_menu,Menu Déjeuner,65,€,3,,,,https://lemasbottero.com/wp-content/uploads/2026/12/Menu-Dejeuner-du-02-au-06-dec-2026-fond-automnal.pdf,2026-12-04,confirmed,midi hors week-end et jours fériés; cheese option 7 €; courses counted from listed dishes
+rest_1271,Le Mas Bottero,dinner_menu,Menu Saison,95,€,5,,,,https://lemasbottero.com/wp-content/uploads/2026/11/Menu-Saison-11.11.26.pdf,2026-12-04,confirmed,courses counted from listed dishes
+rest_1271,Le Mas Bottero,dinner_menu,Menu Inspirations,130,€,7,,,,https://lemasbottero.com/wp-content/uploads/2026/11/Menu-Inspirations-14.11.26.pdf,2026-12-04,confirmed,courses counted from listed dishes
+rest_1557,Les Trois Soleils de Montal,lunch_menu,Menu Idées du jour,48,€,3,,,,https://www.3soleils.fr/3-soleils/,2026-12-04,confirmed,"Thursday and Friday lunch, not on holidays; entrée, plat, dessert"
+rest_1557,Les Trois Soleils de Montal,dinner_menu,Menu Saveurs,78,€,,,,,https://www.3soleils.fr/3-soleils/,2026-12-04,confirmed,"every day lunch and dinner, not on holidays"
+rest_1557,Les Trois Soleils de Montal,dinner_menu,Menu Découverte,125,€,,,,,https://www.3soleils.fr/3-soleils/,2026-12-04,confirmed,every day lunch and dinner
+rest_1350,L'Almandin,lunch_menu,Midis de L Almandin,55,€,,,,,https://www.almandin.fr/carte/,2026-12-04,confirmed,"amuse-bouche, entrée, plat, dessert; every lunch except weekends and public holidays"
+rest_1350,L'Almandin,dinner_menu,Retour du marché,75,€,,,,,https://www.almandin.fr/carte/,2026-12-04,confirmed,"amuse-bouche, entrée, plat, dessert; weekday evenings, lunch and dinner at weekends"
+rest_1350,L'Almandin,dinner_menu,Menu végétal,65,€,,,,,https://www.almandin.fr/carte/,2026-12-04,confirmed,55 € at lunch
+rest_1350,L'Almandin,dinner_menu,Menu Signature,165,€,,,,,https://www.almandin.fr/carte/,2026-12-04,confirmed,"amuse-bouche, two starters, two mains, pre-dessert, dessert"
+rest_1350,L'Almandin,pairing,Accord mets et vins 3 verres,39,€,,yes,yes,,https://www.almandin.fr/carte/,2026-12-04,confirmed,
+rest_1350,L'Almandin,pairing,Accord mets et vins 4 verres,54,€,,yes,yes,,https://www.almandin.fr/carte/,2026-12-04,confirmed,
+rest_1350,L'Almandin,pairing,Accord mets et vins 5 verres,66,€,,yes,yes,,https://www.almandin.fr/carte/,2026-12-04,confirmed,
+rest_1148,Ambroisie,dinner_menu,Menu Expériences 6 séquences,125,€,6,,,,https://www.restaurant-ambroisie.fr/fr/cartes-et-menus.html,2026-12-04,confirmed,same number of sequences for the whole table
+rest_1148,Ambroisie,dinner_menu,Menu Expériences 8 séquences,155,€,8,,,,https://www.restaurant-ambroisie.fr/fr/cartes-et-menus.html,2026-12-04,confirmed,
+rest_1148,Ambroisie,dinner_menu,Menu Truffe de saison,185,€,5,,,,https://www.restaurant-ambroisie.fr/fr/cartes-et-menus.html,2026-12-04,confirmed,"five listed courses: eggs, potato, pigeon, Brie, dessert"
+rest_1217,La Table de Pavie,dinner_menu,Esprit de Pavie,160,€,5,yes,no,,https://hoteldepavie.com/download/143940,2026-12-04,confirmed,"from 3 November, lunch and dinner except Saturday dinner and public holidays; courses counted; cheese 25 €"
+rest_1217,La Table de Pavie,dinner_menu,Empreinte Végétalisée,265,€,7,yes,no,,https://hoteldepavie.com/download/143940,2026-12-04,confirmed,"courses counted; includes red mullet, not vegetarian"
+rest_1217,La Table de Pavie,dinner_menu,Table de Pavie,315,€,8,yes,no,,https://hoteldepavie.com/download/143940,2026-12-04,confirmed,courses counted
+rest_1217,La Table de Pavie,pairing,"Sélection de vins de Bordeaux, 2 verres",40,€,,yes,yes,,https://hoteldepavie.com/download/143940,2026-12-04,confirmed,
+rest_1217,La Table de Pavie,pairing,"Tour des Vignobles, 2 verres",55,€,,yes,yes,,https://hoteldepavie.com/download/143940,2026-12-04,confirmed,
+rest_1217,La Table de Pavie,pairing,"Tour des Vignobles, 3 verres",85,€,,yes,yes,,https://hoteldepavie.com/download/143940,2026-12-04,confirmed,
+rest_1217,La Table de Pavie,pairing,"Tour des Vignobles, 4 verres",115,€,,yes,yes,,https://hoteldepavie.com/download/143940,2026-12-04,confirmed,
+rest_1217,La Table de Pavie,pairing,"Tour des Vignobles, 5 verres",145,€,,yes,yes,,https://hoteldepavie.com/download/143940,2026-12-04,confirmed,
+rest_1217,La Table de Pavie,pairing,"Tour des Vignobles, 6 verres",175,€,,yes,yes,,https://hoteldepavie.com/download/143940,2026-12-04,confirmed,
+rest_1558,Les Belles Perdrix de Troplong Mondot,lunch_menu,Moment Suspendu,58,€,,,,,https://www.troplong-mondot.com/restaurant,2026-12-04,confirmed,"lunch, not weekends or public holidays"
+rest_1558,Les Belles Perdrix de Troplong Mondot,dinner_menu,Echappée Belle,120,€,5,,,,https://www.troplong-mondot.com/restaurant,2026-12-04,confirmed,lunch and dinner; courses counted from menu PDF
+rest_1558,Les Belles Perdrix de Troplong Mondot,pairing,Echappée Belle: accord mets-vins 5 verres,110,€,,,yes,,https://www.troplong-mondot.com/media/site/d26adf2ad1-1793890113/menus-saison-automne-hiver-2026.pdf,2026-12-04,confirmed,Grande Sélection 220 €
+rest_1558,Les Belles Perdrix de Troplong Mondot,dinner_menu,L'Envol,165,€,7,,,,https://www.troplong-mondot.com/restaurant,2026-12-04,confirmed,"dinner and Saturday lunch, whole table; courses counted from menu PDF"
+rest_1558,Les Belles Perdrix de Troplong Mondot,pairing,L'Envol: accord mets-vins 6 verres,135,€,,,yes,,https://www.troplong-mondot.com/media/site/d26adf2ad1-1793890113/menus-saison-automne-hiver-2026.pdf,2026-12-04,confirmed,Grande Sélection 260 €
+rest_1219,Logis de la Cadène,lunch_menu,Menu du Marché,65,EUR,3,,,,https://www.logisdelacadene.fr/media/original/ldlc-dejeuner-francais-decembre.pdf,2026-12-04,confirmed,"""65 euros""; lunch only except public holidays; with 2 glasses of wine 120 euros"
+rest_1219,Logis de la Cadène,dinner_menu,L'Harmonieux,140,EUR,5,,,,https://www.logisdelacadene.fr/media/original/ldlc-menu-diner-francais-novembre.pdf,2026-12-04,confirmed,"courses counted; with 5 glasses 265 euros, prestige pairing 375 euros"
+rest_1219,Logis de la Cadène,dinner_menu,L'Harmonieux avec accord mets et vins (5 verres de 10cl),265,EUR,5,,yes,,https://www.logisdelacadene.fr/media/original/ldlc-menu-diner-francais-novembre.pdf,2026-12-04,confirmed,total price with wine
+rest_1219,Logis de la Cadène,dinner_menu,Le Généreux,180,EUR,7,,,,https://www.logisdelacadene.fr/media/original/ldlc-menu-diner-francais-novembre.pdf,2026-12-04,confirmed,"courses counted; with 6 glasses 335 euros, prestige pairing 485 euros"
+rest_1219,Logis de la Cadène,dinner_menu,Le Généreux avec accord mets et vins (6 verres de 10cl),335,EUR,7,,yes,,https://www.logisdelacadene.fr/media/original/ldlc-menu-diner-francais-novembre.pdf,2026-12-04,confirmed,total price with wine
+rest_1219,Logis de la Cadène,other,Table de la Cave,480,€,,yes,yes,,https://www.logisdelacadene.fr/fr/la-table-gastronomique-du-logis-de-la-cadene.html,2026-12-04,confirmed,"cellar table up to 4 guests, Monday to Friday lunch and dinner, booked by email"
+rest_1146,La Source,dinner_menu,Walk in 6 stages,80,€,6,,,,https://lacharpiniere.com/en/gastronomic-restaurant-la-source/,2026-12-04,confirmed,page last updated 2023; whole table
+rest_1146,La Source,dinner_menu,Walk in 8 stages,95,€,8,,,,https://lacharpiniere.com/en/gastronomic-restaurant-la-source/,2026-12-04,confirmed,page last updated 2023; whole table
+rest_1146,La Source,dinner_menu,Walk in 10 stages,120,€,10,,,,https://lacharpiniere.com/en/gastronomic-restaurant-la-source/,2026-12-04,confirmed,page last updated 2023; served until 13:15 at lunch and 21:15 at dinner
+rest_1559,L'Étape Dorée,dinner_menu,Menu « l'Etape Dorée »,125,€,,,,,https://etapedoree.fr/menu-diner/,2026-12-04,confirmed,"single menu, lunch and dinner"
+rest_1559,L'Étape Dorée,pairing,Accord mets et Vins 5 verres (total 50 cl),75,€,,,yes,,https://etapedoree.fr/menu-diner/,2026-12-04,confirmed,
+rest_1559,L'Étape Dorée,pairing,Accords sans alcool 5 variétés,46,€,,,yes,,https://etapedoree.fr/menu-diner/,2026-12-04,confirmed,non-alcoholic pairing

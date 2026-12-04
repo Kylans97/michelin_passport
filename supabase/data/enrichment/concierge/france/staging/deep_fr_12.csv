@@ -1,0 +1,41 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1422,Takao Takano,,,,,https://www.takaotakano.com/le-restaurant-takao-takano,2026-12-04,Site states none of the deep-read facts.
+rest_1502,Têtedoie,dress_code,smart,text,le restaurant gastronomique requiert le port d’une tenue correcte. Les messieurs sont priés de porter un pantalon et des chaussures fermées.,https://tetedoie.fr/,2026-12-04,
+rest_1502,Têtedoie,view,city,text,Bénéficiant d'une vue panoramique sur la ville de Lyon depuis la colline de Fourvière,https://tetedoie.fr/,2026-12-04,Heading text runs words together on the page; spaces restored.
+rest_0929,La Licorne Royale,,,,,,2026-12-04,"No website given in the batch input, so nothing was read. Not searched by name (name matching is forbidden)."
+rest_1503,Le Refuge des Gourmets,children_welcome,yes,text,"Pour les enfants : entrée, plat, dessert : 39 €. Jusqu'à 10 ans.",https://refugedesgourmets.com/fr/cartes-menus.html,2026-12-04,
+rest_1503,Le Refuge des Gourmets,own_produce,yes,text,"la truffe mélanosporum de la famille Chanove, récoltée dans la Drôme",https://refugedesgourmets.com/fr/cartes-menus.html,2026-12-04,Family truffle harvest used in the winter truffle menu.
+rest_1346,Relais de la Poste,has_rooms,yes,text,ses 16 chambres et suites luxueuses,https://www.relaisposte.com/fr/,2026-12-04,
+rest_1346,Relais de la Poste,own_produce,yes,text,une vigne expérimentale où la famille Coussau produit le vin des landes de la Petite Lagune depuis 25 ans,https://www.relaisposte.com/fr/,2026-12-04,
+rest_1209,Le Colombier,children_welcome,yes,text,MENU ENFANT (-14 ans) 39,https://domaine-colombier.com/media/original/6419ac915df71/menu_le_colombier_francais_prix.pdf,2026-12-04,
+rest_1209,Le Colombier,own_produce,yes,text,Notre Potager en permaculture Le Liby à Bourg-Saint-Andéol (07),https://domaine-colombier.com/media/original/6419ac915df71/menu_le_colombier_francais_prix.pdf,2026-12-04,
+rest_1209,Le Colombier,has_rooms,yes,text,"une bastide du XIVᵉ siècle abrite 21 chambres, 4 suites et trois restaurants",https://domaine-colombier.com/fr/,2026-12-04,
+rest_1134,Le Bon Accueil,wine_by_glass,yes,text,Notre service du vin au verre…45€ (3 verres de 10 cl et 1 verre de 5 cl),https://www.le-bon-accueil.fr/media/original/l-automne2026-n5.pdf,2026-12-04,
+rest_1134,Le Bon Accueil,children_welcome,yes,text,Notre Menu jeunes enfants à 18€,https://www.le-bon-accueil.fr/media/original/l-automne2026-n5.pdf,2026-12-04,
+rest_1134,Le Bon Accueil,has_rooms,yes,text,l’une des 12 chambres spacieuses de l’hôtel,https://www.le-bon-accueil.fr/fr/,2026-12-04,
+rest_0915,Alexis Baudin,dogs_welcome,no,text,Nos amis à 4 pattes ne sont pas admis dans notre établissement.,https://alexisbaudin.fr/reservation-restaurant-alexis-baudin/,2026-12-04,
+rest_1299,Bessem,,,,,https://www.bessem-restaurant.com/,2026-12-04,Site states none of the deep-read facts (terrace is in features).
+rest_1245,Le Feuillée - Le Couvent des Minimes,,,,,https://www.couventdesminimes-hotelspa.com/fr/la-restauration/restaurant-gastronomique-le-feuillee.html,2026-12-04,Restaurant page states none of the deep-read facts (terrace and sommelier are in features).
+rest_1254,Restaurant Pierre Grein,,,,,https://restaurantpierregrein.fr/,2026-12-04,Site states none of the deep-read facts.
+rest_1423,Rozó,,,,,https://restaurant-rozo.fr/fr/,2026-12-04,Site states none of the deep-read facts.
+rest_1159,Maison Desamy,,,,,https://www.restaurant-maisondesamy.fr/les-menus-du-restaurant-maison-desamy,2026-12-04,Site states none of the deep-read facts.
+rest_1504,Séchex Nous,has_rooms,yes,text,trois chambres sont également disponibles sur place,https://www.sechex-nous.com/fr/,2026-12-04,
+rest_1504,Séchex Nous,own_produce,yes,text,les herbes cueillies au jardin ou dans les forêts alentour,https://www.sechex-nous.com/fr/,2026-12-04,
+rest_1505,Le Cerf,children_welcome,yes,text,Menu du Petit Gourmet Pour les enfants jusqu'à 12 ans,https://www.lecerf.com/le-restaurant-gastronomique/nos-menus/,2026-12-04,
+rest_1505,Le Cerf,has_rooms,yes,text,Ressourcez-vous dans notre Hôtel 4*,https://www.lecerf.com/,2026-12-04,
+rest_1326,AM par Alexandre Mazzia,open_kitchen,yes,text,"Une succession d’escales autour de la fumée, des épices et de la mer, au rythme de la cuisine ouverte.",https://www.alexandre-mazzia.com/alexandre-mazzia-vol/les-voyages/,2026-12-04,
+rest_1322,Auffo,,,,,https://www.auffo-restaurant.com/_files/ugd/15be20_1b3a4e75bb014948a57b23ffcf4139b5.pdf,2026-12-04,Pages read state none of the deep-read facts.
+rest_1323,Belle de Mars,,,,,https://belledemars.fr/,2026-12-04,Site states none of the deep-read facts.
+rest_1321,Le Petit Nice,view,water,text,"Surplombant la mer, faisant face à l’horizon",https://www.passedat.fr/fr/le-petit-nice/restaurant-3-etoiles-marseille-bord-de-mer,2026-12-04,
+rest_1321,Le Petit Nice,has_rooms,yes,text,Hotel 5 étoiles entre ciel et mer,https://www.passedat.fr/fr/le-petit-nice/restaurant-3-etoiles-marseille-bord-de-mer,2026-12-04,
+rest_1319,Une Table au Sud,,,,,https://www.unetableausud.com/,2026-12-04,Site states none of the deep-read facts.
+rest_1424,La Grand'Vigne - Les Sources de Caudalie,dress_code,smart,text,Une tenue soignée est requise pour sublimer l’expérience.,https://www.sources-hotels.com/bordeaux/restaurants/restaurant-grand-vigne/,2026-12-04,
+rest_1424,La Grand'Vigne - Les Sources de Caudalie,dogs_welcome,no,text,les animaux ne sont pas autorisés au sein de notre restaurant,https://www.sources-hotels.com/bordeaux/restaurants/restaurant-grand-vigne/,2026-12-04,
+rest_1424,La Grand'Vigne - Les Sources de Caudalie,children_welcome,yes,text,Menu proposé exclusivement aux enfants de moins de 12 ans.,https://www.sources-hotels.com/bordeaux/restaurants/restaurant-grand-vigne/,2026-12-04,
+rest_1424,La Grand'Vigne - Les Sources de Caudalie,own_produce,yes,text,"La carte fait la part belle aux végétaux issus de notre potager bio en permaculture, installé aux portes du restaurant",https://www.sources-hotels.com/bordeaux/restaurants/restaurant-grand-vigne/,2026-12-04,
+rest_1169,Dyades au Domaine des Étangs,,,,,,2026-12-04,"No website given in the batch input, so nothing was read. Not searched by name (name matching is forbidden)."
+rest_1125,L'Éveil des Sens,,,,,https://www.restaurant-leveildessens.fr/restaurant-mayenne_la-rencontre_informations-utiles.phtml,2026-12-04,Site states none of the deep-read facts.
+rest_1408,Flocons de Sel,dress_code,smart,text,"Une tenue ""décontractée chic"" est demandée.",https://www.floconsdesel.com/fr/table-gastronomique-megeve.html,2026-12-04,
+rest_1408,Flocons de Sel,view,countryside,text,"ces grandes baies vitrées qui laissent entrer le soleil, ouvertes sur les jardins et les sommets",https://www.floconsdesel.com/fr/table-gastronomique-megeve.html,2026-12-04,
+rest_1408,Flocons de Sel,has_rooms,yes,text,"dix chambres en tout (des chambres, suites et mazots chaleureux)",https://www.floconsdesel.com/fr/,2026-12-04,
+rest_1506,Vous,open_kitchen,yes,text,"autour d’un comptoir de 15 places, ouvert sur la cuisine",https://www.juliengatillon.fr/vous/,2026-12-04,

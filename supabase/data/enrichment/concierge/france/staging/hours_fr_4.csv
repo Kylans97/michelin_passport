@@ -1,0 +1,165 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_1176,Les Genêts,3,1,12:15,13:15,https://www.restaurant-les-genets.fr/,2026-12-04,confirmed,"Homepage: le midi de 12h15 à 13h15; closed Sunday evening, Monday and Tuesday."
+rest_1176,Les Genêts,4,1,12:15,13:15,https://www.restaurant-les-genets.fr/,2026-12-04,confirmed,"Homepage: le midi de 12h15 à 13h15; closed Sunday evening, Monday and Tuesday."
+rest_1176,Les Genêts,5,1,12:15,13:15,https://www.restaurant-les-genets.fr/,2026-12-04,confirmed,"Homepage: le midi de 12h15 à 13h15; closed Sunday evening, Monday and Tuesday."
+rest_1176,Les Genêts,6,1,12:15,13:15,https://www.restaurant-les-genets.fr/,2026-12-04,confirmed,"Homepage: le midi de 12h15 à 13h15; closed Sunday evening, Monday and Tuesday."
+rest_1176,Les Genêts,7,1,12:15,13:15,https://www.restaurant-les-genets.fr/,2026-12-04,confirmed,"Homepage: le midi de 12h15 à 13h15; closed Sunday evening, Monday and Tuesday."
+rest_1176,Les Genêts,3,2,19:30,21:00,https://www.restaurant-les-genets.fr/,2026-12-04,confirmed,"Homepage: le soir de 19h30 à 21h00; closed Sunday evening, Monday and Tuesday."
+rest_1176,Les Genêts,4,2,19:30,21:00,https://www.restaurant-les-genets.fr/,2026-12-04,confirmed,"Homepage: le soir de 19h30 à 21h00; closed Sunday evening, Monday and Tuesday."
+rest_1176,Les Genêts,5,2,19:30,21:00,https://www.restaurant-les-genets.fr/,2026-12-04,confirmed,"Homepage: le soir de 19h30 à 21h00; closed Sunday evening, Monday and Tuesday."
+rest_1176,Les Genêts,6,2,19:30,21:00,https://www.restaurant-les-genets.fr/,2026-12-04,confirmed,"Homepage: le soir de 19h30 à 21h00; closed Sunday evening, Monday and Tuesday."
+rest_1172,L'Embrun,3,1,12:00,14:00,https://www.lembrunrestaurant.fr/index.php/contact.html,2026-12-04,confirmed,"Contact page: closed Sunday, Monday and Tuesday lunch. Carte page says the Retour du marché lunch menu runs Monday to Saturday, which conflicts with Monday closed."
+rest_1172,L'Embrun,4,1,12:00,14:00,https://www.lembrunrestaurant.fr/index.php/contact.html,2026-12-04,confirmed,"Contact page: closed Sunday, Monday and Tuesday lunch. Carte page says the Retour du marché lunch menu runs Monday to Saturday, which conflicts with Monday closed."
+rest_1172,L'Embrun,5,1,12:00,14:00,https://www.lembrunrestaurant.fr/index.php/contact.html,2026-12-04,confirmed,"Contact page: closed Sunday, Monday and Tuesday lunch. Carte page says the Retour du marché lunch menu runs Monday to Saturday, which conflicts with Monday closed."
+rest_1172,L'Embrun,6,1,12:00,14:00,https://www.lembrunrestaurant.fr/index.php/contact.html,2026-12-04,confirmed,"Contact page: closed Sunday, Monday and Tuesday lunch. Carte page says the Retour du marché lunch menu runs Monday to Saturday, which conflicts with Monday closed."
+rest_1172,L'Embrun,2,2,19:30,21:00,https://www.lembrunrestaurant.fr/index.php/contact.html,2026-12-04,confirmed,Contact page: du mardi soir au samedi soir.
+rest_1172,L'Embrun,3,2,19:30,21:00,https://www.lembrunrestaurant.fr/index.php/contact.html,2026-12-04,confirmed,Contact page: du mardi soir au samedi soir.
+rest_1172,L'Embrun,4,2,19:30,21:00,https://www.lembrunrestaurant.fr/index.php/contact.html,2026-12-04,confirmed,Contact page: du mardi soir au samedi soir.
+rest_1172,L'Embrun,5,2,19:30,21:00,https://www.lembrunrestaurant.fr/index.php/contact.html,2026-12-04,confirmed,Contact page: du mardi soir au samedi soir.
+rest_1172,L'Embrun,6,2,19:30,21:00,https://www.lembrunrestaurant.fr/index.php/contact.html,2026-12-04,confirmed,Contact page: du mardi soir au samedi soir.
+rest_1452,Jean-Marc Pérochon,3,1,,,https://www.lesbrisants.com/,2026-12-04,confirmed,"Conflicting pages: header and footer 12h15 à 13h45, FAQ 12h15 à 14h00. Annual closure 15 Nov to 16 Dec 2026 inclusive and 14 Feb to 17 Mar 2027 inclusive."
+rest_1452,Jean-Marc Pérochon,4,1,,,https://www.lesbrisants.com/,2026-12-04,confirmed,"Conflicting pages: header and footer 12h15 à 13h45, FAQ 12h15 à 14h00. Annual closure 15 Nov to 16 Dec 2026 inclusive and 14 Feb to 17 Mar 2027 inclusive."
+rest_1452,Jean-Marc Pérochon,5,1,,,https://www.lesbrisants.com/,2026-12-04,confirmed,"Conflicting pages: header and footer 12h15 à 13h45, FAQ 12h15 à 14h00. Annual closure 15 Nov to 16 Dec 2026 inclusive and 14 Feb to 17 Mar 2027 inclusive."
+rest_1452,Jean-Marc Pérochon,6,1,,,https://www.lesbrisants.com/,2026-12-04,confirmed,"Conflicting pages: header and footer 12h15 à 13h45, FAQ 12h15 à 14h00. Annual closure 15 Nov to 16 Dec 2026 inclusive and 14 Feb to 17 Mar 2027 inclusive."
+rest_1452,Jean-Marc Pérochon,7,1,,,https://www.lesbrisants.com/,2026-12-04,confirmed,"Conflicting pages: header and footer 12h15 à 13h45, FAQ 12h15 à 14h00. Annual closure 15 Nov to 16 Dec 2026 inclusive and 14 Feb to 17 Mar 2027 inclusive."
+rest_1452,Jean-Marc Pérochon,3,2,,,https://www.lesbrisants.com/,2026-12-04,confirmed,"Conflicting pages: header and footer 19h30 à 21h00, FAQ 19h30 à 20h45. Annual closure 15 Nov to 16 Dec 2026 inclusive and 14 Feb to 17 Mar 2027 inclusive."
+rest_1452,Jean-Marc Pérochon,4,2,,,https://www.lesbrisants.com/,2026-12-04,confirmed,"Conflicting pages: header and footer 19h30 à 21h00, FAQ 19h30 à 20h45. Annual closure 15 Nov to 16 Dec 2026 inclusive and 14 Feb to 17 Mar 2027 inclusive."
+rest_1452,Jean-Marc Pérochon,5,2,,,https://www.lesbrisants.com/,2026-12-04,confirmed,"Conflicting pages: header and footer 19h30 à 21h00, FAQ 19h30 à 20h45. Annual closure 15 Nov to 16 Dec 2026 inclusive and 14 Feb to 17 Mar 2027 inclusive."
+rest_1452,Jean-Marc Pérochon,6,2,,,https://www.lesbrisants.com/,2026-12-04,confirmed,"Conflicting pages: header and footer 19h30 à 21h00, FAQ 19h30 à 20h45. Annual closure 15 Nov to 16 Dec 2026 inclusive and 14 Feb to 17 Mar 2027 inclusive."
+rest_1452,Jean-Marc Pérochon,7,2,,,https://www.lesbrisants.com/,2026-12-04,unclear,"Sunday dinner disputed: footer lists Wednesday to Sunday evenings, header lists Wednesday to Saturday and FAQ says closed Sunday evening."
+rest_1076,Symbiose,3,1,,,https://www.symbiose-cabourg.com/,2026-12-04,confirmed,"Only days stated: lunch and dinner Wednesday to Sunday, closed Monday and Tuesday hors saison (seasonal, current season not stated). Menu Dégustation served at lunch before 13h. Closed 2 Nov to 4 Dec 2026 lunch, reopened 4 Dec 2026 dinner."
+rest_1076,Symbiose,4,1,,,https://www.symbiose-cabourg.com/,2026-12-04,confirmed,"Only days stated: lunch and dinner Wednesday to Sunday, closed Monday and Tuesday hors saison (seasonal, current season not stated). Menu Dégustation served at lunch before 13h. Closed 2 Nov to 4 Dec 2026 lunch, reopened 4 Dec 2026 dinner."
+rest_1076,Symbiose,5,1,,,https://www.symbiose-cabourg.com/,2026-12-04,confirmed,"Only days stated: lunch and dinner Wednesday to Sunday, closed Monday and Tuesday hors saison (seasonal, current season not stated). Menu Dégustation served at lunch before 13h. Closed 2 Nov to 4 Dec 2026 lunch, reopened 4 Dec 2026 dinner."
+rest_1076,Symbiose,6,1,,,https://www.symbiose-cabourg.com/,2026-12-04,confirmed,"Only days stated: lunch and dinner Wednesday to Sunday, closed Monday and Tuesday hors saison (seasonal, current season not stated). Menu Dégustation served at lunch before 13h. Closed 2 Nov to 4 Dec 2026 lunch, reopened 4 Dec 2026 dinner."
+rest_1076,Symbiose,7,1,,,https://www.symbiose-cabourg.com/,2026-12-04,confirmed,"Only days stated: lunch and dinner Wednesday to Sunday, closed Monday and Tuesday hors saison (seasonal, current season not stated). Menu Dégustation served at lunch before 13h. Closed 2 Nov to 4 Dec 2026 lunch, reopened 4 Dec 2026 dinner."
+rest_1076,Symbiose,3,2,,,https://www.symbiose-cabourg.com/,2026-12-04,confirmed,"Only days stated: lunch and dinner Wednesday to Sunday, closed Monday and Tuesday hors saison (seasonal). Menu Dégustation served at dinner before 21h. Reopened 4 Dec 2026 dinner after renovation."
+rest_1076,Symbiose,4,2,,,https://www.symbiose-cabourg.com/,2026-12-04,confirmed,"Only days stated: lunch and dinner Wednesday to Sunday, closed Monday and Tuesday hors saison (seasonal). Menu Dégustation served at dinner before 21h. Reopened 4 Dec 2026 dinner after renovation."
+rest_1076,Symbiose,5,2,,,https://www.symbiose-cabourg.com/,2026-12-04,confirmed,"Only days stated: lunch and dinner Wednesday to Sunday, closed Monday and Tuesday hors saison (seasonal). Menu Dégustation served at dinner before 21h. Reopened 4 Dec 2026 dinner after renovation."
+rest_1076,Symbiose,6,2,,,https://www.symbiose-cabourg.com/,2026-12-04,confirmed,"Only days stated: lunch and dinner Wednesday to Sunday, closed Monday and Tuesday hors saison (seasonal). Menu Dégustation served at dinner before 21h. Reopened 4 Dec 2026 dinner after renovation."
+rest_1076,Symbiose,7,2,,,https://www.symbiose-cabourg.com/,2026-12-04,confirmed,"Only days stated: lunch and dinner Wednesday to Sunday, closed Monday and Tuesday hors saison (seasonal). Menu Dégustation served at dinner before 21h. Reopened 4 Dec 2026 dinner after renovation."
+rest_1262,Le Goût du Bonheur - La Fenière,4,2,,,https://aubergelafeniere.com/,2026-12-04,confirmed,"Le Goût du Bonheur: Thursday to Sunday, two fixed sittings at 19h30 and 20h30 (15 covers each); no opening hours. See arrivals."
+rest_1262,Le Goût du Bonheur - La Fenière,5,2,,,https://aubergelafeniere.com/,2026-12-04,confirmed,"Le Goût du Bonheur: Thursday to Sunday, two fixed sittings at 19h30 and 20h30 (15 covers each); no opening hours. See arrivals."
+rest_1262,Le Goût du Bonheur - La Fenière,6,2,,,https://aubergelafeniere.com/,2026-12-04,confirmed,"Le Goût du Bonheur: Thursday to Sunday, two fixed sittings at 19h30 and 20h30 (15 covers each); no opening hours. See arrivals."
+rest_1262,Le Goût du Bonheur - La Fenière,7,2,,,https://aubergelafeniere.com/,2026-12-04,confirmed,"Le Goût du Bonheur: Thursday to Sunday, two fixed sittings at 19h30 and 20h30 (15 covers each); no opening hours. See arrivals."
+rest_1298,La Bastide Bourrelly - Mathias Dandine,2,1,12:00,13:45,https://labastidebourrelly.com/fr/restaurant-gastronomique.html,2026-12-04,confirmed,"Le restaurant est ouvert du mardi au samedi, déjeuner de 12h à 13h45."
+rest_1298,La Bastide Bourrelly - Mathias Dandine,3,1,12:00,13:45,https://labastidebourrelly.com/fr/restaurant-gastronomique.html,2026-12-04,confirmed,"Le restaurant est ouvert du mardi au samedi, déjeuner de 12h à 13h45."
+rest_1298,La Bastide Bourrelly - Mathias Dandine,4,1,12:00,13:45,https://labastidebourrelly.com/fr/restaurant-gastronomique.html,2026-12-04,confirmed,"Le restaurant est ouvert du mardi au samedi, déjeuner de 12h à 13h45."
+rest_1298,La Bastide Bourrelly - Mathias Dandine,5,1,12:00,13:45,https://labastidebourrelly.com/fr/restaurant-gastronomique.html,2026-12-04,confirmed,"Le restaurant est ouvert du mardi au samedi, déjeuner de 12h à 13h45."
+rest_1298,La Bastide Bourrelly - Mathias Dandine,6,1,12:00,13:45,https://labastidebourrelly.com/fr/restaurant-gastronomique.html,2026-12-04,confirmed,"Le restaurant est ouvert du mardi au samedi, déjeuner de 12h à 13h45."
+rest_1298,La Bastide Bourrelly - Mathias Dandine,2,2,19:30,21:00,https://labastidebourrelly.com/fr/restaurant-gastronomique.html,2026-12-04,confirmed,Dîner de 19h30 à 21h.
+rest_1298,La Bastide Bourrelly - Mathias Dandine,3,2,19:30,21:00,https://labastidebourrelly.com/fr/restaurant-gastronomique.html,2026-12-04,confirmed,Dîner de 19h30 à 21h.
+rest_1298,La Bastide Bourrelly - Mathias Dandine,4,2,19:30,21:00,https://labastidebourrelly.com/fr/restaurant-gastronomique.html,2026-12-04,confirmed,Dîner de 19h30 à 21h.
+rest_1298,La Bastide Bourrelly - Mathias Dandine,5,2,19:30,21:00,https://labastidebourrelly.com/fr/restaurant-gastronomique.html,2026-12-04,confirmed,Dîner de 19h30 à 21h.
+rest_1298,La Bastide Bourrelly - Mathias Dandine,6,2,19:30,21:00,https://labastidebourrelly.com/fr/restaurant-gastronomique.html,2026-12-04,confirmed,Dîner de 19h30 à 21h.
+rest_1258,Monique,4,1,12:00,13:15,https://www.monique-restaurant.com/,2026-12-04,confirmed,"Du mercredi soir au samedi; fermé lundi, mardi, mercredi midi, dimanche."
+rest_1258,Monique,5,1,12:00,13:15,https://www.monique-restaurant.com/,2026-12-04,confirmed,"Du mercredi soir au samedi; fermé lundi, mardi, mercredi midi, dimanche."
+rest_1258,Monique,6,1,12:00,13:15,https://www.monique-restaurant.com/,2026-12-04,confirmed,"Du mercredi soir au samedi; fermé lundi, mardi, mercredi midi, dimanche."
+rest_1258,Monique,3,2,19:15,21:00,https://www.monique-restaurant.com/,2026-12-04,confirmed,"Du mercredi soir au samedi; fermé lundi, mardi, mercredi midi, dimanche."
+rest_1258,Monique,4,2,19:15,21:00,https://www.monique-restaurant.com/,2026-12-04,confirmed,"Du mercredi soir au samedi; fermé lundi, mardi, mercredi midi, dimanche."
+rest_1258,Monique,5,2,19:15,21:00,https://www.monique-restaurant.com/,2026-12-04,confirmed,"Du mercredi soir au samedi; fermé lundi, mardi, mercredi midi, dimanche."
+rest_1258,Monique,6,2,19:15,21:00,https://www.monique-restaurant.com/,2026-12-04,confirmed,"Du mercredi soir au samedi; fermé lundi, mardi, mercredi midi, dimanche."
+rest_1135,La Table Breizh Café,5,1,12:00,13:30,https://www.breizhcafe.com/la-table-breizh-cafe,2026-12-04,confirmed,"Friday, Saturday, Sunday lunch 12h-13h30; closed Tuesday and Wednesday."
+rest_1135,La Table Breizh Café,6,1,12:00,13:30,https://www.breizhcafe.com/la-table-breizh-cafe,2026-12-04,confirmed,"Friday, Saturday, Sunday lunch 12h-13h30; closed Tuesday and Wednesday."
+rest_1135,La Table Breizh Café,7,1,12:00,13:30,https://www.breizhcafe.com/la-table-breizh-cafe,2026-12-04,confirmed,"Friday, Saturday, Sunday lunch 12h-13h30; closed Tuesday and Wednesday."
+rest_1135,La Table Breizh Café,1,2,19:30,21:00,https://www.breizhcafe.com/la-table-breizh-cafe,2026-12-04,confirmed,Monday and Thursday dinner only; Friday to Sunday 19h30-21h00.
+rest_1135,La Table Breizh Café,4,2,19:30,21:00,https://www.breizhcafe.com/la-table-breizh-cafe,2026-12-04,confirmed,Monday and Thursday dinner only; Friday to Sunday 19h30-21h00.
+rest_1135,La Table Breizh Café,5,2,19:30,21:00,https://www.breizhcafe.com/la-table-breizh-cafe,2026-12-04,confirmed,Monday and Thursday dinner only; Friday to Sunday 19h30-21h00.
+rest_1135,La Table Breizh Café,6,2,19:30,21:00,https://www.breizhcafe.com/la-table-breizh-cafe,2026-12-04,confirmed,Monday and Thursday dinner only; Friday to Sunday 19h30-21h00.
+rest_1135,La Table Breizh Café,7,2,19:30,21:00,https://www.breizhcafe.com/la-table-breizh-cafe,2026-12-04,confirmed,Monday and Thursday dinner only; Friday to Sunday 19h30-21h00.
+rest_1301,La Palme d'Or,2,2,19:30,21:30,https://www.lapalmedor-restaurant.fr/,2026-12-04,confirmed,Mardi au samedi au dîner. Closures 1 to 26 Nov 2026 and 1 Jan to 1 Mar 2027 inclusive.
+rest_1301,La Palme d'Or,3,2,19:30,21:30,https://www.lapalmedor-restaurant.fr/,2026-12-04,confirmed,Mardi au samedi au dîner. Closures 1 to 26 Nov 2026 and 1 Jan to 1 Mar 2027 inclusive.
+rest_1301,La Palme d'Or,4,2,19:30,21:30,https://www.lapalmedor-restaurant.fr/,2026-12-04,confirmed,Mardi au samedi au dîner. Closures 1 to 26 Nov 2026 and 1 Jan to 1 Mar 2027 inclusive.
+rest_1301,La Palme d'Or,5,2,19:30,21:30,https://www.lapalmedor-restaurant.fr/,2026-12-04,confirmed,Mardi au samedi au dîner. Closures 1 to 26 Nov 2026 and 1 Jan to 1 Mar 2027 inclusive.
+rest_1301,La Palme d'Or,6,2,19:30,21:30,https://www.lapalmedor-restaurant.fr/,2026-12-04,confirmed,Mardi au samedi au dîner. Closures 1 to 26 Nov 2026 and 1 Jan to 1 Mar 2027 inclusive.
+rest_1342,La Table de Franck Putelat,2,1,,,https://latable.franckputelat.com/,2026-12-04,confirmed,"Site gives only last order times: déjeuner de 12 h à 13 h 15, dernière commande. Not used as opening hours."
+rest_1342,La Table de Franck Putelat,3,1,,,https://latable.franckputelat.com/,2026-12-04,confirmed,"Site gives only last order times: déjeuner de 12 h à 13 h 15, dernière commande. Not used as opening hours."
+rest_1342,La Table de Franck Putelat,4,1,,,https://latable.franckputelat.com/,2026-12-04,confirmed,"Site gives only last order times: déjeuner de 12 h à 13 h 15, dernière commande. Not used as opening hours."
+rest_1342,La Table de Franck Putelat,5,1,,,https://latable.franckputelat.com/,2026-12-04,confirmed,"Site gives only last order times: déjeuner de 12 h à 13 h 15, dernière commande. Not used as opening hours."
+rest_1342,La Table de Franck Putelat,6,1,,,https://latable.franckputelat.com/,2026-12-04,confirmed,"Site gives only last order times: déjeuner de 12 h à 13 h 15, dernière commande. Not used as opening hours."
+rest_1342,La Table de Franck Putelat,2,2,,,https://latable.franckputelat.com/,2026-12-04,confirmed,"Site gives only last order times: dîner de 19 h 30 à 20 h 45, dernière commande. Not used as opening hours."
+rest_1342,La Table de Franck Putelat,3,2,,,https://latable.franckputelat.com/,2026-12-04,confirmed,"Site gives only last order times: dîner de 19 h 30 à 20 h 45, dernière commande. Not used as opening hours."
+rest_1342,La Table de Franck Putelat,4,2,,,https://latable.franckputelat.com/,2026-12-04,confirmed,"Site gives only last order times: dîner de 19 h 30 à 20 h 45, dernière commande. Not used as opening hours."
+rest_1342,La Table de Franck Putelat,5,2,,,https://latable.franckputelat.com/,2026-12-04,confirmed,"Site gives only last order times: dîner de 19 h 30 à 20 h 45, dernière commande. Not used as opening hours."
+rest_1342,La Table de Franck Putelat,6,2,,,https://latable.franckputelat.com/,2026-12-04,confirmed,"Site gives only last order times: dîner de 19 h 30 à 20 h 45, dernière commande. Not used as opening hours."
+rest_1154,Côté Cuisine,2,1,12:00,13:30,https://www.lannroz.fr/fr/hotel-restaurant-carnac-morbihan,2026-12-04,confirmed,Ouvert du mardi au samedi 12h à 13h30.
+rest_1154,Côté Cuisine,3,1,12:00,13:30,https://www.lannroz.fr/fr/hotel-restaurant-carnac-morbihan,2026-12-04,confirmed,Ouvert du mardi au samedi 12h à 13h30.
+rest_1154,Côté Cuisine,4,1,12:00,13:30,https://www.lannroz.fr/fr/hotel-restaurant-carnac-morbihan,2026-12-04,confirmed,Ouvert du mardi au samedi 12h à 13h30.
+rest_1154,Côté Cuisine,5,1,12:00,13:30,https://www.lannroz.fr/fr/hotel-restaurant-carnac-morbihan,2026-12-04,confirmed,Ouvert du mardi au samedi 12h à 13h30.
+rest_1154,Côté Cuisine,6,1,12:00,13:30,https://www.lannroz.fr/fr/hotel-restaurant-carnac-morbihan,2026-12-04,confirmed,Ouvert du mardi au samedi 12h à 13h30.
+rest_1154,Côté Cuisine,2,2,19:30,21:30,https://www.lannroz.fr/fr/hotel-restaurant-carnac-morbihan,2026-12-04,confirmed,Ouvert du mardi au samedi 19h30 à 21h30.
+rest_1154,Côté Cuisine,3,2,19:30,21:30,https://www.lannroz.fr/fr/hotel-restaurant-carnac-morbihan,2026-12-04,confirmed,Ouvert du mardi au samedi 19h30 à 21h30.
+rest_1154,Côté Cuisine,4,2,19:30,21:30,https://www.lannroz.fr/fr/hotel-restaurant-carnac-morbihan,2026-12-04,confirmed,Ouvert du mardi au samedi 19h30 à 21h30.
+rest_1154,Côté Cuisine,5,2,19:30,21:30,https://www.lannroz.fr/fr/hotel-restaurant-carnac-morbihan,2026-12-04,confirmed,Ouvert du mardi au samedi 19h30 à 21h30.
+rest_1154,Côté Cuisine,6,2,19:30,21:30,https://www.lannroz.fr/fr/hotel-restaurant-carnac-morbihan,2026-12-04,confirmed,Ouvert du mardi au samedi 19h30 à 21h30.
+rest_1310,L'Oursin,5,1,12:15,13:30,https://www.hotelbleucarry.com/en/restaurant-and-bar.html,2026-12-04,confirmed,English page: lunch Friday to Sunday 12:15 pm to 1:30 pm.
+rest_1310,L'Oursin,6,1,12:15,13:30,https://www.hotelbleucarry.com/en/restaurant-and-bar.html,2026-12-04,confirmed,English page: lunch Friday to Sunday 12:15 pm to 1:30 pm.
+rest_1310,L'Oursin,7,1,12:15,13:30,https://www.hotelbleucarry.com/en/restaurant-and-bar.html,2026-12-04,confirmed,English page: lunch Friday to Sunday 12:15 pm to 1:30 pm.
+rest_1310,L'Oursin,4,2,19:15,21:15,https://www.hotelbleucarry.com/en/restaurant-and-bar.html,2026-12-04,confirmed,English page: dinner Thursday to Saturday 7:15 pm to 9:15 pm.
+rest_1310,L'Oursin,5,2,19:15,21:15,https://www.hotelbleucarry.com/en/restaurant-and-bar.html,2026-12-04,confirmed,English page: dinner Thursday to Saturday 7:15 pm to 9:15 pm.
+rest_1310,L'Oursin,6,2,19:15,21:15,https://www.hotelbleucarry.com/en/restaurant-and-bar.html,2026-12-04,confirmed,English page: dinner Thursday to Saturday 7:15 pm to 9:15 pm.
+rest_0910,Haut Bonheur de la Table,4,1,,,https://www.hautbonheurdelatable.com/les-menus.php,2026-12-04,confirmed,"Open jeudi, vendredi, samedi, dimanche midi et lundi midi. Only start times given (déjeuner ouverture à 12h15); see arrivals."
+rest_0910,Haut Bonheur de la Table,5,1,,,https://www.hautbonheurdelatable.com/les-menus.php,2026-12-04,confirmed,"Open jeudi, vendredi, samedi, dimanche midi et lundi midi. Only start times given (déjeuner ouverture à 12h15); see arrivals."
+rest_0910,Haut Bonheur de la Table,6,1,,,https://www.hautbonheurdelatable.com/les-menus.php,2026-12-04,confirmed,"Open jeudi, vendredi, samedi, dimanche midi et lundi midi. Only start times given (déjeuner ouverture à 12h15); see arrivals."
+rest_0910,Haut Bonheur de la Table,7,1,,,https://www.hautbonheurdelatable.com/les-menus.php,2026-12-04,confirmed,"Open jeudi, vendredi, samedi, dimanche midi et lundi midi. Only start times given (déjeuner ouverture à 12h15); see arrivals."
+rest_0910,Haut Bonheur de la Table,1,1,,,https://www.hautbonheurdelatable.com/les-menus.php,2026-12-04,confirmed,"Open jeudi, vendredi, samedi, dimanche midi et lundi midi. Only start times given (déjeuner ouverture à 12h15); see arrivals."
+rest_0910,Haut Bonheur de la Table,4,2,,,https://www.hautbonheurdelatable.com/les-menus.php,2026-12-04,confirmed,"Open jeudi, vendredi, samedi evenings. Only start times given (dîner ouverture à 19h30); see arrivals."
+rest_0910,Haut Bonheur de la Table,5,2,,,https://www.hautbonheurdelatable.com/les-menus.php,2026-12-04,confirmed,"Open jeudi, vendredi, samedi evenings. Only start times given (dîner ouverture à 19h30); see arrivals."
+rest_0910,Haut Bonheur de la Table,6,2,,,https://www.hautbonheurdelatable.com/les-menus.php,2026-12-04,confirmed,"Open jeudi, vendredi, samedi evenings. Only start times given (dîner ouverture à 19h30); see arrivals."
+rest_1328,La Villa Madie,4,1,,,https://www.lavillamadie.com/fr/,2026-12-04,confirmed,"Conflicting pages: footer hours 12h15 - 13h, menus page says lunch menus until 13h15."
+rest_1328,La Villa Madie,5,1,,,https://www.lavillamadie.com/fr/,2026-12-04,confirmed,"Conflicting pages: footer hours 12h15 - 13h, menus page says lunch menus until 13h15."
+rest_1328,La Villa Madie,6,1,,,https://www.lavillamadie.com/fr/,2026-12-04,confirmed,"Conflicting pages: footer hours 12h15 - 13h, menus page says lunch menus until 13h15."
+rest_1328,La Villa Madie,7,1,,,https://www.lavillamadie.com/fr/,2026-12-04,confirmed,"Conflicting pages: footer hours 12h15 - 13h, menus page says lunch menus until 13h15."
+rest_1328,La Villa Madie,4,2,,,https://www.lavillamadie.com/fr/,2026-12-04,confirmed,"Conflicting pages: footer hours 19h45 - 20h45, menus page says dinner menu until 21h15. Sunday dinner closed November to March (seasonal); currently closed."
+rest_1328,La Villa Madie,5,2,,,https://www.lavillamadie.com/fr/,2026-12-04,confirmed,"Conflicting pages: footer hours 19h45 - 20h45, menus page says dinner menu until 21h15. Sunday dinner closed November to March (seasonal); currently closed."
+rest_1328,La Villa Madie,6,2,,,https://www.lavillamadie.com/fr/,2026-12-04,confirmed,"Conflicting pages: footer hours 19h45 - 20h45, menus page says dinner menu until 21h15. Sunday dinner closed November to March (seasonal); currently closed."
+rest_1123,Granica,3,1,12:15,13:00,https://www.granica.fr/,2026-12-04,confirmed,Mer - Sam 12h15 - 13h00.
+rest_1123,Granica,4,1,12:15,13:00,https://www.granica.fr/,2026-12-04,confirmed,Mer - Sam 12h15 - 13h00.
+rest_1123,Granica,5,1,12:15,13:00,https://www.granica.fr/,2026-12-04,confirmed,Mer - Sam 12h15 - 13h00.
+rest_1123,Granica,6,1,12:15,13:00,https://www.granica.fr/,2026-12-04,confirmed,Mer - Sam 12h15 - 13h00.
+rest_1123,Granica,2,2,19:30,20:30,https://www.granica.fr/,2026-12-04,confirmed,Mardi and Mer - Sam 19h30 - 20h30.
+rest_1123,Granica,3,2,19:30,20:30,https://www.granica.fr/,2026-12-04,confirmed,Mardi and Mer - Sam 19h30 - 20h30.
+rest_1123,Granica,4,2,19:30,20:30,https://www.granica.fr/,2026-12-04,confirmed,Mardi and Mer - Sam 19h30 - 20h30.
+rest_1123,Granica,5,2,19:30,20:30,https://www.granica.fr/,2026-12-04,confirmed,Mardi and Mer - Sam 19h30 - 20h30.
+rest_1123,Granica,6,2,19:30,20:30,https://www.granica.fr/,2026-12-04,confirmed,Mardi and Mer - Sam 19h30 - 20h30.
+rest_1362,Fario,3,1,12:00,13:30,https://www.farioceret.fr/,2026-12-04,confirmed,Mer - Sam 12h00 - 13h30.
+rest_1362,Fario,4,1,12:00,13:30,https://www.farioceret.fr/,2026-12-04,confirmed,Mer - Sam 12h00 - 13h30.
+rest_1362,Fario,5,1,12:00,13:30,https://www.farioceret.fr/,2026-12-04,confirmed,Mer - Sam 12h00 - 13h30.
+rest_1362,Fario,6,1,12:00,13:30,https://www.farioceret.fr/,2026-12-04,confirmed,Mer - Sam 12h00 - 13h30.
+rest_1362,Fario,2,2,19:30,21:00,https://www.farioceret.fr/,2026-12-04,confirmed,Mardi and Mer - Sam 19h30 - 21h00.
+rest_1362,Fario,3,2,19:30,21:00,https://www.farioceret.fr/,2026-12-04,confirmed,Mardi and Mer - Sam 19h30 - 21h00.
+rest_1362,Fario,4,2,19:30,21:00,https://www.farioceret.fr/,2026-12-04,confirmed,Mardi and Mer - Sam 19h30 - 21h00.
+rest_1362,Fario,5,2,19:30,21:00,https://www.farioceret.fr/,2026-12-04,confirmed,Mardi and Mer - Sam 19h30 - 21h00.
+rest_1362,Fario,6,2,19:30,21:00,https://www.farioceret.fr/,2026-12-04,confirmed,Mardi and Mer - Sam 19h30 - 21h00.
+rest_1129,Maison Lameloise,1,,,,https://www.lameloise.fr/reserver-lameloise/,2026-12-04,confirmed,"Only closed days stated (mardi and mercredi); services per day and times not given. Last seating 13h00 lunch and 21h00 dinner per menus PDF. Annual closure 21 Dec 2026 to 21 Jan 2027, reopening 22 Jan 2027 at dinner."
+rest_1129,Maison Lameloise,4,,,,https://www.lameloise.fr/reserver-lameloise/,2026-12-04,confirmed,"Only closed days stated (mardi and mercredi); services per day and times not given. Last seating 13h00 lunch and 21h00 dinner per menus PDF. Annual closure 21 Dec 2026 to 21 Jan 2027, reopening 22 Jan 2027 at dinner."
+rest_1129,Maison Lameloise,5,,,,https://www.lameloise.fr/reserver-lameloise/,2026-12-04,confirmed,"Only closed days stated (mardi and mercredi); services per day and times not given. Last seating 13h00 lunch and 21h00 dinner per menus PDF. Annual closure 21 Dec 2026 to 21 Jan 2027, reopening 22 Jan 2027 at dinner."
+rest_1129,Maison Lameloise,6,,,,https://www.lameloise.fr/reserver-lameloise/,2026-12-04,confirmed,"Only closed days stated (mardi and mercredi); services per day and times not given. Last seating 13h00 lunch and 21h00 dinner per menus PDF. Annual closure 21 Dec 2026 to 21 Jan 2027, reopening 22 Jan 2027 at dinner."
+rest_1129,Maison Lameloise,7,,,,https://www.lameloise.fr/reserver-lameloise/,2026-12-04,confirmed,"Only closed days stated (mardi and mercredi); services per day and times not given. Last seating 13h00 lunch and 21h00 dinner per menus PDF. Annual closure 21 Dec 2026 to 21 Jan 2027, reopening 22 Jan 2027 at dinner."
+rest_1454,La Table de Chaintré,3,1,,,https://www.latabledechaintre.com/fr/la-table.html,2026-12-04,confirmed,"No times on site; only closures stated: dimanche soir, lundi et mardi."
+rest_1454,La Table de Chaintré,4,1,,,https://www.latabledechaintre.com/fr/la-table.html,2026-12-04,confirmed,"No times on site; only closures stated: dimanche soir, lundi et mardi."
+rest_1454,La Table de Chaintré,5,1,,,https://www.latabledechaintre.com/fr/la-table.html,2026-12-04,confirmed,"No times on site; only closures stated: dimanche soir, lundi et mardi."
+rest_1454,La Table de Chaintré,6,1,,,https://www.latabledechaintre.com/fr/la-table.html,2026-12-04,confirmed,"No times on site; only closures stated: dimanche soir, lundi et mardi."
+rest_1454,La Table de Chaintré,7,1,,,https://www.latabledechaintre.com/fr/la-table.html,2026-12-04,confirmed,"No times on site; only closures stated: dimanche soir, lundi et mardi."
+rest_1454,La Table de Chaintré,3,2,,,https://www.latabledechaintre.com/fr/la-table.html,2026-12-04,confirmed,"No times on site; only closures stated: dimanche soir, lundi et mardi."
+rest_1454,La Table de Chaintré,4,2,,,https://www.latabledechaintre.com/fr/la-table.html,2026-12-04,confirmed,"No times on site; only closures stated: dimanche soir, lundi et mardi."
+rest_1454,La Table de Chaintré,5,2,,,https://www.latabledechaintre.com/fr/la-table.html,2026-12-04,confirmed,"No times on site; only closures stated: dimanche soir, lundi et mardi."
+rest_1454,La Table de Chaintré,6,2,,,https://www.latabledechaintre.com/fr/la-table.html,2026-12-04,confirmed,"No times on site; only closures stated: dimanche soir, lundi et mardi."
+rest_0925,Jérôme Feck,2,1,12:00,13:15,https://www.hotel-dangleterre.fr/fr/restaurant/,2026-12-04,confirmed,Côté restaurants: mardi - vendredi 12h - 13h15. Hours block is shared with the bistrot.
+rest_0925,Jérôme Feck,3,1,12:00,13:15,https://www.hotel-dangleterre.fr/fr/restaurant/,2026-12-04,confirmed,Côté restaurants: mardi - vendredi 12h - 13h15. Hours block is shared with the bistrot.
+rest_0925,Jérôme Feck,4,1,12:00,13:15,https://www.hotel-dangleterre.fr/fr/restaurant/,2026-12-04,confirmed,Côté restaurants: mardi - vendredi 12h - 13h15. Hours block is shared with the bistrot.
+rest_0925,Jérôme Feck,5,1,12:00,13:15,https://www.hotel-dangleterre.fr/fr/restaurant/,2026-12-04,confirmed,Côté restaurants: mardi - vendredi 12h - 13h15. Hours block is shared with the bistrot.
+rest_0925,Jérôme Feck,2,2,19:00,21:00,https://www.hotel-dangleterre.fr/fr/restaurant/,2026-12-04,confirmed,Mardi - vendredi 19h - 21h; samedi 19h - 21h. Hours block is shared with the bistrot.
+rest_0925,Jérôme Feck,3,2,19:00,21:00,https://www.hotel-dangleterre.fr/fr/restaurant/,2026-12-04,confirmed,Mardi - vendredi 19h - 21h; samedi 19h - 21h. Hours block is shared with the bistrot.
+rest_0925,Jérôme Feck,4,2,19:00,21:00,https://www.hotel-dangleterre.fr/fr/restaurant/,2026-12-04,confirmed,Mardi - vendredi 19h - 21h; samedi 19h - 21h. Hours block is shared with the bistrot.
+rest_0925,Jérôme Feck,5,2,19:00,21:00,https://www.hotel-dangleterre.fr/fr/restaurant/,2026-12-04,confirmed,Mardi - vendredi 19h - 21h; samedi 19h - 21h. Hours block is shared with the bistrot.
+rest_0925,Jérôme Feck,6,2,19:00,21:00,https://www.hotel-dangleterre.fr/fr/restaurant/,2026-12-04,confirmed,Mardi - vendredi 19h - 21h; samedi 19h - 21h. Hours block is shared with the bistrot.
+rest_1455,Radio,2,1,,,https://www.hotel-radio.fr/en/menus-2/,2026-12-04,confirmed,"No times on site; menus page: closed Saturday lunch, Sunday and Monday all day."
+rest_1455,Radio,3,1,,,https://www.hotel-radio.fr/en/menus-2/,2026-12-04,confirmed,"No times on site; menus page: closed Saturday lunch, Sunday and Monday all day."
+rest_1455,Radio,4,1,,,https://www.hotel-radio.fr/en/menus-2/,2026-12-04,confirmed,"No times on site; menus page: closed Saturday lunch, Sunday and Monday all day."
+rest_1455,Radio,5,1,,,https://www.hotel-radio.fr/en/menus-2/,2026-12-04,confirmed,"No times on site; menus page: closed Saturday lunch, Sunday and Monday all day."
+rest_1455,Radio,2,2,,,https://www.hotel-radio.fr/en/menus-2/,2026-12-04,confirmed,"No times on site; menus page: closed Saturday lunch, Sunday and Monday all day."
+rest_1455,Radio,3,2,,,https://www.hotel-radio.fr/en/menus-2/,2026-12-04,confirmed,"No times on site; menus page: closed Saturday lunch, Sunday and Monday all day."
+rest_1455,Radio,4,2,,,https://www.hotel-radio.fr/en/menus-2/,2026-12-04,confirmed,"No times on site; menus page: closed Saturday lunch, Sunday and Monday all day."
+rest_1455,Radio,5,2,,,https://www.hotel-radio.fr/en/menus-2/,2026-12-04,confirmed,"No times on site; menus page: closed Saturday lunch, Sunday and Monday all day."
+rest_1455,Radio,6,2,,,https://www.hotel-radio.fr/en/menus-2/,2026-12-04,confirmed,"No times on site; menus page: closed Saturday lunch, Sunday and Monday all day."
+rest_1455,Radio,1,2,,,https://www.hotel-radio.fr/en/booking/,2026-12-04,unclear,"Conflict: booking page says closed Monday lunch only, menus page says closed Monday all day."

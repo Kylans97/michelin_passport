@@ -1,0 +1,71 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1564,Colette,dogs_welcome,yes,text,Dogs are welcome (-10kg),https://www.colettesainttropez.com/en/,2026-12-04,"only on the outside terrace, on a lead, per FAQ"
+rest_1564,Colette,children_welcome,yes,text,"Yes, the restaurant is family-friendly and suitable for children.",https://www.colettesainttropez.com/en/faq,2026-12-04,
+rest_1564,Colette,dress_code,smart,text,The restaurant requires smart casual attire. Shorts and Bermuda shorts are not accepted.,https://www.colettesainttropez.com/en/faq,2026-12-04,home page says Casual Chic
+rest_1564,Colette,wheelchair_access,yes,text,"Yes, the restaurant has been designed to accommodate people with reduced mobility.",https://www.colettesainttropez.com/en/faq,2026-12-04,
+rest_1564,Colette,open_kitchen,yes,text,You can even watch the show in the kitchen through windows,https://www.colettesainttropez.com/en/,2026-12-04,
+rest_1564,Colette,live_music,yes,text,"hosts live music evenings every Monday evening or Thursday evening (in July and August), from 8pm to 10pm",https://www.colettesainttropez.com/en/faq,2026-12-04,
+rest_1564,Colette,has_rooms,yes,text,"Enter the doors of the Hotel Sezz Saint-Tropez, where both hotel guests and casual visitors are equally welcome",https://www.colettesainttropez.com/en/,2026-12-04,rooms belong to Hotel Sezz
+rest_1564,Colette,wine_by_glass,yes,text,sipping a glass of wine,https://www.colettesainttropez.com/en/,2026-12-04,also wine pairing by the glass
+rest_1332,La Terrasse - Cheval Blanc St-Tropez,,,,,https://www.chevalblanc.com/fr/maison/st-tropez,2026-12-04,site content did not render for the scraper; no facts read
+rest_1330,La Vague d'Or - Cheval Blanc St-Tropez,,,,,https://www.chevalblanc.com/fr/maison/st-tropez,2026-12-04,site content did not render for the scraper; no facts read
+rest_1348,Le Hittau,dogs_welcome,no,text,NOS AMIS LES ANIMAUX NE SONT PAS ADMIS DANS L'ENCEINTE DE L'ETABLISSEMENT,https://www.restaurant-lehittau.fr/carte-et-menus,2026-12-04,
+rest_1348,Le Hittau,view,garden,text,La terrasse vous offrira une vue des plus agréable sur le jardin.,https://www.restaurant-lehittau.fr/un-lieu-charge-d-envies,2026-12-04,
+rest_1348,Le Hittau,own_produce,yes,text,"Attenant à la maison, se cache un jardin d’herbes aromatiques. Le chef y vient chaque jour",https://www.restaurant-lehittau.fr/,2026-12-04,herb garden
+rest_1348,Le Hittau,wine_by_glass,yes,text,Nous vous proposons d’accompagner le menus Ganivelles et Echasses par une sélection de verres de vin,https://www.restaurant-lehittau.fr/carte-et-menus,2026-12-04,
+rest_1383,Le Doyenné,has_rooms,yes,text,"Le restaurant, et les 11 chambres réservées à nos clients",https://ledoyennerestaurant.com/fr/lieu/,2026-12-04,
+rest_1383,Le Doyenné,own_produce,yes,text,Le potager est le cœur de notre restaurant.,https://ledoyennerestaurant.com/fr/restaurant-2/,2026-12-04,
+rest_1383,Le Doyenné,view,garden,text,les convives pourront découvrir une vue panoramique du potager,https://ledoyennerestaurant.com/fr/lieu/,2026-12-04,vegetable garden
+rest_1383,Le Doyenné,children_welcome,yes,text,Oui les enfants sont les bienvenus,https://ledoyennerestaurant.com/fr/faq-2/,2026-12-04,
+rest_1383,Le Doyenné,dogs_welcome,yes,text,Les chiens sont également les bienvenus dans le restaurant,https://ledoyennerestaurant.com/fr/faq-2/,2026-12-04,
+rest_1383,Le Doyenné,dinner_minutes,180,text,Comptez un minimum de 2.30 heures pour le déjeuner et 3 heures pour le dîner.,https://ledoyennerestaurant.com/fr/faq-2/,2026-12-04,minimum
+rest_1383,Le Doyenné,sharing_plates,yes,text,"nous offrirons parfois aux convives d’une même table des moments de partage, autour d’un plat principal",https://ledoyennerestaurant.com/fr/restaurant-2/,2026-12-04,
+rest_1268,Villa Salone,dogs_welcome,no,text,Nos amis les animaux ne sont pas admis au restaurant,https://villa-salone.com/,2026-12-04,
+rest_1117,Château du Mont Joly,has_rooms,yes,text,Ses 7 chambres spacieuses et confortables,https://www.chateaumontjoly.com/fr/,2026-12-04,4-star hotel
+rest_1117,Château du Mont Joly,dogs_welcome,no,text,Les animaux ne sont pas admis.,https://www.chateaumontjoly.com/fr/,2026-12-04,
+rest_1117,Château du Mont Joly,dress_code,smart,text,Une tenue correcte au restaurant est demandée.,https://www.chateaumontjoly.com/fr/,2026-12-04,"""tenue correcte"""
+rest_1117,Château du Mont Joly,wheelchair_access,yes,text,Restaurant accessible aux personnes à mobilité réduite,https://www.chateaumontjoly.com/fr/,2026-12-04,
+rest_1117,Château du Mont Joly,children_welcome,yes,text,"Équipements pour enfants (lits, chaises hautes, baby-sitting sur demande)",https://www.chateaumontjoly.com/fr/,2026-12-04,hotel services list
+rest_1117,Château du Mont Joly,view,garden,text,"salle à manger, baignée de lumière grâce à ses larges baies vitrées ouvertes sur le parc",https://www.chateaumontjoly.com/fr/,2026-12-04,park
+rest_1117,Château du Mont Joly,sharing_plates,yes,text,Poulette de Bresse « Percée du Vin jaune » pour 2 personnes,https://www.chateaumontjoly.com/media/original/carte-novembre-derniere-version.pdf,2026-12-04,one dish for two
+rest_1115,La Pomme d'Or,,,,,,2026-12-04,no stated deep facts found on pages read
+rest_0927,Auberge Saint-Walfrid,has_rooms,yes,text,"Our establishment offers 22 charming, spacious and bright rooms and suites.",https://www.stwalfrid.fr/en/,2026-12-04,
+rest_0927,Auberge Saint-Walfrid,wheelchair_access,yes,text,Disabled access.,https://www.stwalfrid.fr/en/restaurant-sarreguemines,2026-12-04,
+rest_0927,Auberge Saint-Walfrid,view,garden,text,enjoy our beautiful shaded terrace overlooking the wooded park,https://www.stwalfrid.fr/en/restaurant-sarreguemines,2026-12-04,park
+rest_0927,Auberge Saint-Walfrid,wine_by_glass,yes,text,"Magnum, bottle, half bottle or by the glass, we have your favourite wine in our cellar",https://www.stwalfrid.fr/en/restaurant-sarreguemines,2026-12-04,
+rest_0927,Auberge Saint-Walfrid,own_produce,yes,text,"Breads, charcuterie, desserts and ice creams are all homemade.",https://www.stwalfrid.fr/en/restaurant-sarreguemines,2026-12-04,"homemade products and house-distilled spirits, not a farm; review"
+rest_1366,La Table de la Ferme,children_welcome,no,text,nos restaurants accueillent les enfants à partir de 12 ans uniquement,https://www.murtoli.com/fr/tables/la-table-michelin-de-laurent-renard-1,2026-12-04,from 12 years only
+rest_1366,La Table de la Ferme,dress_code,smart,text,Au dîner : chic - pantalon et chaussures fermées sont obligatoires pour les hommes - tenue chic pour femme.,https://www.murtoli.com/fr/tables/la-table-michelin-de-laurent-renard-1,2026-12-04,stated chic at dinner
+rest_1366,La Table de la Ferme,own_produce,yes,text,"produits, tous insulaires, plantés, élevés, récoltés sur le domaine et en Corse",https://www.murtoli.com/fr/tables/la-table-michelin-de-laurent-renard-1,2026-12-04,estate farm
+rest_1366,La Table de la Ferme,has_rooms,yes,text,la priorité est donnée à nos hôtes en séjour,https://www.murtoli.com/fr/tables/la-ferme,2026-12-04,Domaine de Murtoli hotel
+rest_1366,La Table de la Ferme,sharing_plates,yes,text,L'esprit de partage par excellence ... vous pourrez toujours déguster nos petites assiettes,https://www.murtoli.com/fr/tables/la-ferme,2026-12-04,I Piattini small plates
+rest_1111,La Côte d'Or,has_rooms,yes,text,"Le Relais Bernard Loiseau ... Relais & Châteaux Hotel*****, Restaurant**, Spa & Boutique",https://www.bernard-loiseau.com/en/bernardloiseau.html,2026-12-04,
+rest_1111,La Côte d'Or,wine_by_glass,yes,text,Our state-of-the-art oenothèque allows you to taste up to 25 wines by the glass.,https://www.bernard-loiseau.com/en/bernardloiseau-gastronomy.html,2026-12-04,
+rest_1111,La Côte d'Or,sharing_plates,yes,text,Saint-Honoré “made to order” with Chiboust cream (for 2 guests – to be ordered at the start of the meal),https://www.bernard-loiseau.com/download/143840,2026-12-04,one dessert for two
+rest_1565,Le Cercle Guiraud,view,countryside,text,Le Cercle Guiraud offre une vue panoramique sur les vignes,https://www.lecercleguiraud.com/fr/,2026-12-04,vineyards
+rest_1565,Le Cercle Guiraud,wine_by_glass,yes,text,ACCORD METS ET VINS 3 verres de 10 cl 40€,https://www.lecercleguiraud.com/assets/uploads/2026/11/261101-LCG_MENU_FR.pdf.pdf,2026-12-04,pairing by the glass
+rest_1347,Villa de l'Étang Blanc,has_rooms,yes,text,Confort et repos garantis au sein des 6 chambres et suites de l’hôtel,https://www.villaetangblanc.fr/fr/,2026-12-04,
+rest_1347,Villa de l'Étang Blanc,dogs_welcome,no,text,"Nos amis les animaux ne sont pas admis dans l'enceinte de l'établissement, quelle que soit leur taille.",https://www.villaetangblanc.fr/fr/la-carte,2026-12-04,
+rest_1347,Villa de l'Étang Blanc,dress_code,smart,text,"Le soir, un pantalon long et des chaussures fermées sont demandées aux messieurs.",https://www.villaetangblanc.fr/fr/la-carte,2026-12-04,"""tenue élégante"""
+rest_1347,Villa de l'Étang Blanc,children_welcome,yes,text,Menu Dégustation unique ( à partir de 6 ans ),https://www.villaetangblanc.fr/fr/la-carte,2026-12-04,from 6 years
+rest_1347,Villa de l'Étang Blanc,view,water,text,"la salle qui vous offrira une vue sur l’étang, sa faune et sa flore",https://www.villaetangblanc.fr/fr/la-table,2026-12-04,lake
+rest_4226,Chez Hugo,view,countryside,text,notre restaurant dispose d’une terrasse avec une magnifique vue sur le massif de l’Estérel,https://www.chezhugo.fr/,2026-12-04,Estérel massif
+rest_1072,La Madeleine,open_kitchen,yes,text,"elle réunit une cuisine ouverte, un cadre élégant et un accueil attentif",https://www.restaurant-lamadeleine.fr/,2026-12-04,
+rest_1072,La Madeleine,view,water,text,La Madeleine s’ouvre sur la rivière et laisse entrer la lumière jusque dans la salle,https://www.restaurant-lamadeleine.fr/,2026-12-04,river Yonne
+rest_1072,La Madeleine,has_rooms,yes,text,Réserver une chambre,https://www.restaurant-lamadeleine.fr/,2026-12-04,room booking link on home page; review
+rest_1130,Auberge Sauvage,has_rooms,yes,text,"Trois chambres complètent la visite à L’auberge Sauvage : Passiflore, Berce et Mélisse.",https://aubergesauvage.fr/,2026-12-04,
+rest_1130,Auberge Sauvage,dogs_welcome,no,text,Nous ne sommes pas en mesure d’accueillir les animaux.,https://aubergesauvage.fr/,2026-12-04,
+rest_1130,Auberge Sauvage,own_produce,yes,text,"au cœur d’un domaine où l’on écoute, cultive, cuisine et partage cette richesse terrestre",https://aubergesauvage.fr/,2026-12-04,review: cultivation stated in general terms
+rest_1566,Kern,has_rooms,yes,text,"Kern, restaurant gastronomique et chambres d'hôtes à Seytroux",https://restaurant-kern.fr/,2026-12-04,page title; Chambres d’hôtes menu item
+rest_1566,Kern,wheelchair_access,yes,text,Structures d'accès pour personnes handicapées et à mobilité réduite,https://restaurant-kern.fr/horaires-et-acces/,2026-12-04,
+rest_1102,Auberge Saint-Laurent,has_rooms,yes,text,l’une des 10 chambres de l’hôtel 4 étoiles,https://www.auberge-saintlaurent.fr/fr/,2026-12-04,
+rest_1102,Auberge Saint-Laurent,children_welcome,yes,text,"A l’intention de vos enfants de moins de douze ans, le Chef compose un menu adapté à leur appétit",https://www.auberge-saintlaurent.fr/fr/la-table-gastronomique-de-lauberge.html,2026-12-04,
+rest_1102,Auberge Saint-Laurent,wine_by_glass,yes,text,accompagnez votre dessert d’un verre (10 cl),https://www.auberge-saintlaurent.fr/fr/la-table-gastronomique-de-lauberge.html,2026-12-04,dessert wines by the glass
+rest_1071,Auberge Chez Guth,wine_by_glass,yes,text,Ce menu est proposé avec 3 verres de vin en accord avec vos mets (10cl),https://auberge-chez-guth.fr/menu/,2026-12-04,
+rest_1061,1741,open_kitchen,yes,text,"au coeur du restaurant, la cuisine ouverte offre un regard privilégié sur le travail des équipes",https://www.1741.fr/fr/Restaurant/,2026-12-04,
+rest_1060,Au Crocodile,,,,,,2026-12-04,no stated deep facts found on pages read
+rest_1065,de:ja,,,,,https://www.deja-restaurant.com/fr/Restaurant-Gastronomique-DeJa/,2026-12-04,no stated deep facts beyond menu length range
+rest_1059,Guillaume Scheer - Les Plaisirs Gourmands,,,,,https://les-plaisirs-gourmands.com/restaurant-1-etoile-michelin-guillaume-scheer-strasbourg/,2026-12-04,no stated deep facts on pages read
+rest_1063,Les Funambules,children_welcome,yes,text,Menu enfant : 21 euros,https://www.restaurantlesfunambules.com/,2026-12-04,
+rest_1063,Les Funambules,wine_by_glass,yes,text,Les vins de la semaine servis au verre (10cl) 10euros,https://www.restaurantlesfunambules.com/,2026-12-04,
+rest_1062,Umami,,,,,https://www.restaurant-umami.com/,2026-12-04,no stated deep facts on pages read

@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_1564,Colette,Saint-Tropez,FR,https://www.colettesainttropez.com,1,yes,yes,yes
+rest_1332,La Terrasse - Cheval Blanc St-Tropez,Saint-Tropez,FR,https://www.chevalblanc.com/fr/maison/st-tropez,1,yes,yes,yes
+rest_1330,La Vague d'Or - Cheval Blanc St-Tropez,Saint-Tropez,FR,https://www.chevalblanc.com/fr/maison/st-tropez,3,yes,yes,yes
+rest_1348,Le Hittau,Saint-Vincent-de-Tyrosse,FR,https://www.restaurant-lehittau.fr/,1,yes,yes,yes
+rest_1383,Le Doyenné,Saint-Vrain,FR,https://ledoyennerestaurant.com/,,yes,yes,yes
+rest_1268,Villa Salone,Salon-de-Provence,FR,https://villa-salone.com,1,yes,yes,yes
+rest_1117,Château du Mont Joly,Sampans,FR,https://www.chateaumontjoly.com,1,yes,yes,yes
+rest_1115,La Pomme d'Or,Sancerre,FR,https://lapommedorsancerre.fr,1,yes,yes,yes
+rest_0927,Auberge Saint-Walfrid,Sarreguemines,FR,https://www.stwalfrid.fr/,1,yes,yes,yes
+rest_1366,La Table de la Ferme,Sartène,FR,https://www.murtoli.com/,1,yes,yes,yes
+rest_1111,La Côte d'Or,Saulieu,FR,https://www.bernard-loiseau.com/,2,yes,yes,yes
+rest_1565,Le Cercle Guiraud,Sauternes,FR,https://www.lecercleguiraud.com/,1,yes,yes,yes
+rest_1347,Villa de l'Étang Blanc,Seignosse,FR,https://www.villaetangblanc.fr,1,yes,yes,yes
+rest_4226,Chez Hugo,Seillans,FR,https://www.chezhugo.fr/,,,yes,
+rest_1072,La Madeleine,Sens,FR,https://www.restaurant-lamadeleine.fr/,1,yes,yes,yes
+rest_1130,Auberge Sauvage,Servon,FR,https://aubergesauvage.fr,1,yes,yes,yes
+rest_1566,Kern,Seytroux,FR,https://restaurant-kern.fr,1,yes,yes,yes
+rest_1102,Auberge Saint-Laurent,Sierentz,FR,https://www.auberge-saintlaurent.fr/,1,yes,yes,yes
+rest_1071,Auberge Chez Guth,Steige,FR,https://auberge-chez-guth.fr/,1,yes,yes,yes
+rest_1061,1741,Strasbourg,FR,https://www.1741.fr,1,yes,yes,yes
+rest_1060,Au Crocodile,Strasbourg,FR,https://www.au-crocodile.com/Restaurant/,1,yes,yes,yes
+rest_1065,de:ja,Strasbourg,FR,https://www.deja-restaurant.com,1,yes,yes,yes
+rest_1059,Guillaume Scheer - Les Plaisirs Gourmands,Strasbourg,FR,https://les-plaisirs-gourmands.com/,1,yes,yes,yes
+rest_1063,Les Funambules,Strasbourg,FR,https://www.restaurantlesfunambules.com/,1,yes,yes,yes
+rest_1062,Umami,Strasbourg,FR,https://www.restaurant-umami.com,1,yes,yes,yes

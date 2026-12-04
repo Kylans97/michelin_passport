@@ -1,0 +1,114 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1309,Chez Jeannette,other,Menu Bourgeon,70,€,,,,,https://www.peyrassol.com/wp-content/uploads/MENU_FOOD_JEANNETTE-FR-Site-internet-6.pdf,2026-12-04,confirmed,Lunch or dinner not stated. Choice of dishes within the menu.
+rest_1309,Chez Jeannette,pairing,Accord Mets et Vins (Menu Bourgeon),40,€,,,yes,,https://www.peyrassol.com/wp-content/uploads/MENU_FOOD_JEANNETTE-FR-Site-internet-6.pdf,2026-12-04,confirmed,
+rest_1309,Chez Jeannette,other,"Menu Bourgeon, version végétarienne",60,€,,,,,https://www.peyrassol.com/wp-content/uploads/MENU_FOOD_JEANNETTE-FR-Site-internet-6.pdf,2026-12-04,confirmed,"""ce menu se décline également en version végétarienne – 60 €"""
+rest_1309,Chez Jeannette,other,Menu En Fleurs,120,€,,,,,https://www.peyrassol.com/wp-content/uploads/MENU_FOOD_JEANNETTE-FR-Site-internet-6.pdf,2026-12-04,confirmed,Lunch or dinner not stated.
+rest_1309,Chez Jeannette,pairing,Accord Mets et Vins (Menu En Fleurs),60,€,,,yes,,https://www.peyrassol.com/wp-content/uploads/MENU_FOOD_JEANNETTE-FR-Site-internet-6.pdf,2026-12-04,confirmed,
+rest_1309,Chez Jeannette,other,"Menu En Fleurs, version végétarienne",100,€,,,,,https://www.peyrassol.com/wp-content/uploads/MENU_FOOD_JEANNETTE-FR-Site-internet-6.pdf,2026-12-04,confirmed,
+rest_1471,Le Jardin de Berne,dinner_menu,Découverte du Var,155,€,5,,,,https://www.chateauberne.com/wp-content/uploads/2026/10/Menu-Jardin-De-Berne-SEPT-2026-fr-prix.pdf,2026-12-04,confirmed,"""Séquence en cinq actes"""
+rest_1471,Le Jardin de Berne,dinner_menu,Voyage en Provence,195,€,7,,,,https://www.chateauberne.com/wp-content/uploads/2026/10/Menu-Jardin-De-Berne-SEPT-2026-fr-prix.pdf,2026-12-04,confirmed,"""Séquence en sept actes"""
+rest_1471,Le Jardin de Berne,other,"La table du Chef, Découverte du Var",210,€,5,,,,https://www.chateauberne.com/wp-content/uploads/2026/10/Menu-Jardin-De-Berne-SEPT-2026-fr-prix.pdf,2026-12-04,confirmed,Chef's table price for the five course menu.
+rest_1471,Le Jardin de Berne,other,"La table du Chef, Voyage en Provence",250,€,7,,,,https://www.chateauberne.com/wp-content/uploads/2026/10/Menu-Jardin-De-Berne-SEPT-2026-fr-prix.pdf,2026-12-04,confirmed,Chef's table price for the seven course menu.
+rest_1471,Le Jardin de Berne,other,"La table du Pass, Découverte du Var",200,€,5,,,,https://www.chateauberne.com/wp-content/uploads/2026/10/Menu-Jardin-De-Berne-SEPT-2026-fr-prix.pdf,2026-12-04,confirmed,Counter seat facing the kitchen.
+rest_1471,Le Jardin de Berne,other,"La table du Pass, Voyage en Provence",230,€,7,,,,https://www.chateauberne.com/wp-content/uploads/2026/10/Menu-Jardin-De-Berne-SEPT-2026-fr-prix.pdf,2026-12-04,confirmed,Counter seat facing the kitchen.
+rest_1472,Auberge du Cep,other,Menu Marguerite Chabert,85,€,6,,,,https://aubergeducep.com/media/original/61efbaf6dd462/menu-marguerite-chabert-automne-2026.pdf,2026-12-04,confirmed,"""85,00€ (en 6 temps)"". Lunch or dinner not stated; served to the whole table."
+rest_1472,Auberge du Cep,pairing,"Accords mets et vins, 3 verres",42,€,,,yes,,https://aubergeducep.com/media/original/61efbaf6dd462/menu-marguerite-chabert-automne-2026.pdf,2026-12-04,confirmed,Offered with Marguerite Chabert and Il était une fois le Cep.
+rest_1472,Auberge du Cep,pairing,"Accords mets et vins, 5 verres",70,€,,,yes,,https://aubergeducep.com/media/original/61efbaf6dd462/menu-marguerite-chabert-automne-2026.pdf,2026-12-04,confirmed,Offered with Marguerite Chabert and Il était une fois le Cep.
+rest_1472,Auberge du Cep,other,Il était une fois le Cep,67,€,5,,,,https://aubergeducep.com/media/original/61efbaf6dd462/menu-il-etait-une-fois-le-cep-automne-2026.pdf,2026-12-04,confirmed,"""67,00€ (en 5 temps)"". Lunch or dinner not stated."
+rest_1472,Auberge du Cep,other,Menu Découverte en 8 services,120,€,8,,,,https://aubergeducep.com/media/original/menu-decouverte-automne-2026.pdf,2026-12-04,confirmed,Lunch or dinner not stated; served to the whole table.
+rest_1472,Auberge du Cep,lunch_menu,"Menu du Marché, entrée plat ou plat dessert",35,€,2,,,,https://aubergeducep.com/media/original/menu-suggestion-marche-2025.pdf,2026-12-04,confirmed,"""Servi tous les midis sauf samedis et jours fériés"". PDF filename says 2025."
+rest_1472,Auberge du Cep,lunch_menu,"Menu du Marché, entrée plat dessert",40,€,3,,,,https://aubergeducep.com/media/original/menu-suggestion-marche-2025.pdf,2026-12-04,confirmed,PDF filename says 2025.
+rest_1226,Holodeck,lunch_menu,Balade du midi,88,€,,,,,https://chambert.com/en/restaurant-holodeck.html,2026-12-04,confirmed,"""your gastronomic lunch (88€)"""
+rest_1226,Holodeck,other,Petit Holodeck,110,€,,,,,https://chambert.com/en/restaurant-holodeck.html,2026-12-04,confirmed,
+rest_1226,Holodeck,other,Holodeck,145,€,,,,,https://chambert.com/en/restaurant-holodeck.html,2026-12-04,confirmed,
+rest_1226,Holodeck,other,Destination,159,€,,,yes,,https://chambert.com/en/restaurant-holodeck.html,2026-12-04,confirmed,"""All-inclusive Petit Holodeck menu (a selection of food & beverage - 159€) with themed wines from Chambert"""
+rest_1226,Holodeck,other,Grand Destination,194,€,,,yes,,https://chambert.com/en/restaurant-holodeck.html,2026-12-04,confirmed,"""All-inclusive Holodeck menu (a selection of food & beverage - 194€)"""
+rest_1137,L'Opidom,lunch_menu,Avant-Goût,55,€,3,,,,https://www.lopidom.fr/media/original/menu-avant-gout-site.pdf,2026-12-04,confirmed,"""CE MENU EST SERVI AU DÉJEUNER DU MARDI AU VENDREDI""; ""Menu en 3 séquences""."
+rest_1137,L'Opidom,lunch_menu,Avant-Goût avec fromage et dessert,69,€,,,,,https://www.lopidom.fr/media/original/menu-avant-gout-site.pdf,2026-12-04,confirmed,"""Menu proposé avec le fromage et le dessert à 69€"""
+rest_1137,L'Opidom,other,Reflet,82,€,3,,,,https://www.lopidom.fr/fr/carte-et-menu.html,2026-12-04,confirmed,"""Menu « signature » en 3 séquences"". Service not stated."
+rest_1137,L'Opidom,other,Voyage,110,€,6,,,,https://www.lopidom.fr/media/original/menu-voyage-site.pdf,2026-12-04,confirmed,"""110 € en 6 escales""; served to the whole table."
+rest_1137,L'Opidom,other,Grand Voyage,140,€,8,,,,https://www.lopidom.fr/media/original/menu-voyage-site.pdf,2026-12-04,confirmed,"""140 € en 8 escales""; served to the whole table."
+rest_1137,L'Opidom,pairing,"Accord mets et vins, 5 verres",50,€,,,yes,,https://www.lopidom.fr/media/original/menu-voyage-site.pdf,2026-12-04,confirmed,Glasses of 8 cl.
+rest_1137,L'Opidom,pairing,"Accord mets et vins, 7 verres",70,€,,,yes,,https://www.lopidom.fr/media/original/menu-voyage-site.pdf,2026-12-04,confirmed,Glasses of 8 cl.
+rest_1064,L'Axel,lunch_menu,Balade en 3 haltes,70,€,3,,,,https://www.laxel-restaurant.com/media/original/dejeuner-octobre-prix.pdf,2026-12-04,confirmed,"""Pour le déjeuner en semaine (hors jours fériés)""."
+rest_1064,L'Axel,lunch_menu,Balade en 4 haltes,95,€,4,,,,https://www.laxel-restaurant.com/media/original/dejeuner-octobre-prix.pdf,2026-12-04,confirmed,Listed under DÉJEUNER.
+rest_1064,L'Axel,pairing,"Harmonie Mets & Vins, 4 verres (Balade)",65,€,,,yes,,https://www.laxel-restaurant.com/media/original/dejeuner-octobre-prix.pdf,2026-12-04,confirmed,4 glasses of 8 cl.
+rest_1064,L'Axel,pairing,"Accord Néphalies, 4 verres (Balade)",55,€,,,no,,https://www.laxel-restaurant.com/media/original/dejeuner-octobre-prix.pdf,2026-12-04,confirmed,Non-alcoholic drinks pairing.
+rest_1064,L'Axel,dinner_menu,Promenade en 5 haltes,135,€,5,,,,https://www.laxel-restaurant.com/media/original/diner-nov-prix-.pdf,2026-12-04,confirmed,Also on the lunch menu PDF.
+rest_1064,L'Axel,pairing,"Harmonie Mets & Vins, 5 verres (Promenade)",85,€,,,yes,,https://www.laxel-restaurant.com/media/original/diner-nov-prix-.pdf,2026-12-04,confirmed,
+rest_1064,L'Axel,pairing,"Accord Néphalies, 5 verres (Promenade)",75,€,,,no,,https://www.laxel-restaurant.com/media/original/diner-nov-prix-.pdf,2026-12-04,confirmed,Non-alcoholic.
+rest_1064,L'Axel,dinner_menu,Inspiration au Voyage en 8 haltes,185,€,8,,,,https://www.laxel-restaurant.com/media/original/diner-nov-prix-.pdf,2026-12-04,confirmed,"""Pour l’ensemble de la table jusqu’à 13h au déjeuner et 21h au dîner"". Also at lunch."
+rest_1064,L'Axel,pairing,"Harmonie Mets & Vins, 7 verres (Voyage)",120,€,,,yes,,https://www.laxel-restaurant.com/media/original/diner-nov-prix-.pdf,2026-12-04,confirmed,
+rest_1064,L'Axel,pairing,"Accord Néphalies, 5 verres (Voyage)",75,€,,,no,,https://www.laxel-restaurant.com/media/original/diner-nov-prix-.pdf,2026-12-04,confirmed,Non-alcoholic.
+rest_1473,Fontevraud L'Ermitage,other,Menu découverte,55,€,3,,,,https://www.fontevraud.fr/fontevraud-lermitage/le-restaurant-de-fontevraud-lermitage/,2026-12-04,confirmed,"""un menu en trois temps (entrée, plat, dessert)"". Service not stated."
+rest_1345,Auberge du Vieux Puits,other,Air de fêtes en Corbières,328,€,,,,,https://www.aubergeduvieuxpuits.fr/fr/carte-menu.html,2026-12-04,confirmed,"""dégustation de 4 plats, fromages et dessert""; ""Menu servi par table entière""."
+rest_1345,Auberge du Vieux Puits,pairing,Accord mets et vins (Air de fêtes en Corbières),185,€,,,yes,,https://www.aubergeduvieuxpuits.fr/fr/carte-menu.html,2026-12-04,confirmed,
+rest_1345,Auberge du Vieux Puits,other,Quelques pas dans la Garrigue,298,€,,,,,https://www.aubergeduvieuxpuits.fr/fr/carte-menu.html,2026-12-04,confirmed,
+rest_1345,Auberge du Vieux Puits,pairing,Accord mets et vins (Quelques pas dans la Garrigue),155,€,,,yes,,https://www.aubergeduvieuxpuits.fr/fr/carte-menu.html,2026-12-04,confirmed,
+rest_1474,L'O des Vignes,lunch_menu,"Menu du marché, entrée plat ou plat dessert",39,€,2,,,,https://lodesvignes.fr/fr/restaurant.html,2026-12-04,confirmed,"""servi hors week-end et jour férié"", lunch."
+rest_1474,L'O des Vignes,lunch_menu,"Menu du marché, entrée plat dessert",45,€,3,,,,https://lodesvignes.fr/fr/restaurant.html,2026-12-04,confirmed,
+rest_1474,L'O des Vignes,other,Menu Ôrigine,77,€,,,,,https://lodesvignes.fr/fr/restaurant.html,2026-12-04,confirmed,"""(déjeuner et dîner)"""
+rest_1474,L'O des Vignes,other,"Menu Ôdace, 6 services",107,€,6,,,,https://lodesvignes.fr/fr/restaurant.html,2026-12-04,confirmed,"""(déjeuner et dîner)"""
+rest_1474,L'O des Vignes,other,"Menu Ôdace, 8 services",133,€,8,,,,https://lodesvignes.fr/fr/restaurant.html,2026-12-04,confirmed,"""(déjeuner et dîner)"""
+rest_1474,L'O des Vignes,pairing,"Accord mets et vins (Ôdace), six verres",70,€,,,yes,,https://lodesvignes.fr/fr/restaurant.html,2026-12-04,confirmed,Six glasses of 10 cl.
+rest_1054,Ruche,other,Air de campagne,95,€,5,,,,https://domainelesbruyeres.com/ruche-le-restaurant/,2026-12-04,confirmed,"""Déjeuner et Dîner* en 5 temps""; dinner only on Thursday."
+rest_1054,Ruche,pairing,Accord Mets & Vins (Air de campagne),65,€,,,yes,,https://domainelesbruyeres.com/ruche-le-restaurant/,2026-12-04,confirmed,
+rest_1054,Ruche,pairing,Accord Elixirs Non-Alcoolisés (Air de campagne),50,€,,,no,,https://domainelesbruyeres.com/ruche-le-restaurant/,2026-12-04,confirmed,Non-alcoholic.
+rest_1054,Ruche,other,La Traversée,120,€,7,,,,https://domainelesbruyeres.com/ruche-le-restaurant/,2026-12-04,confirmed,"""Déjeuner et Dîner en 7 temps"""
+rest_1054,Ruche,pairing,Accord Mets & Vins (La Traversée),75,€,,,yes,,https://domainelesbruyeres.com/ruche-le-restaurant/,2026-12-04,confirmed,
+rest_1054,Ruche,pairing,Accord Elixirs Non-Alcoolisés (La Traversée),60,€,,,no,,https://domainelesbruyeres.com/ruche-le-restaurant/,2026-12-04,confirmed,Non-alcoholic.
+rest_1054,Ruche,lunch_menu,L'Envolée,55,€,3,,,,https://domainelesbruyeres.com/ruche-le-restaurant/,2026-12-04,confirmed,"""Disponible uniquement le vendredi midi sauf les jours fériés"""
+rest_1260,Michel Kayser - Restaurant Alexandre,lunch_menu,Menu Quintessence 5 émotions,165,€,5,,no,,https://www.michelkayser.com/fr/nos-cartes-et-menus.html,2026-12-04,confirmed,"""Servi uniquement au déjeuner, hors week-end et jours fériés""; whole table."
+rest_1260,Michel Kayser - Restaurant Alexandre,lunch_menu,Menu Quintessence 5 émotions avec 2 verres de vin,203,€,5,,yes,,https://www.michelkayser.com/fr/nos-cartes-et-menus.html,2026-12-04,confirmed,193€ with two non-alcoholic drinks.
+rest_1260,Michel Kayser - Restaurant Alexandre,other,8 émotions,240,€,8,,no,,https://www.michelkayser.com/fr/nos-cartes-et-menus.html,2026-12-04,confirmed,Whole table.
+rest_1260,Michel Kayser - Restaurant Alexandre,other,8 émotions avec 4 verres de vin,316,€,8,,yes,,https://www.michelkayser.com/fr/nos-cartes-et-menus.html,2026-12-04,confirmed,296€ with four non-alcoholic drinks.
+rest_1260,Michel Kayser - Restaurant Alexandre,other,10 émotions,285,€,10,,no,,https://www.michelkayser.com/fr/nos-cartes-et-menus.html,2026-12-04,confirmed,"""Servi au déjeuner jusqu’à 13h et au dîner jusqu’à 21h"""
+rest_1260,Michel Kayser - Restaurant Alexandre,other,10 émotions avec 5 verres de vin,380,€,10,,yes,,https://www.michelkayser.com/fr/nos-cartes-et-menus.html,2026-12-04,confirmed,355€ with five non-alcoholic drinks.
+rest_1320,La Magdeleine - Mathias Dandine,other,"Menu Découverte, Les Agapes et 4 Actes",98,€,,,,,https://www.relais-magdeleine.com/fr/restaurant-mathias-dandine/,2026-12-04,confirmed,"Homepage offer: ""Déjeuner ou dîner du mardi au samedi""."
+rest_1320,La Magdeleine - Mathias Dandine,other,"Menu Découverte, Les Agapes et 5 Actes",135,€,,,,,https://www.relais-magdeleine.com/fr/restaurant-mathias-dandine/,2026-12-04,confirmed,
+rest_1320,La Magdeleine - Mathias Dandine,other,"Le Grand Menu, Les Agapes et 5 Actes",160,€,,,,,https://www.relais-magdeleine.com/fr/restaurant-mathias-dandine/,2026-12-04,confirmed,
+rest_1320,La Magdeleine - Mathias Dandine,other,"Le Grand Menu, Les Agapes et 6 Actes",190,€,,,,,https://www.relais-magdeleine.com/fr/restaurant-mathias-dandine/,2026-12-04,confirmed,
+rest_1113,La Table d'Hôtes - La Rôtisserie du Chambertin,lunch_menu,Menu Midi,68,€,,yes,,,https://www.rotisserie-chambertin.com/la-table-dhote/,2026-12-04,confirmed,"""Menu Midi – 68€ par personne TTC"", cheese extra 15€. ""Tarifs 2026""."
+rest_1113,La Table d'Hôtes - La Rôtisserie du Chambertin,dinner_menu,Menu Soir,110,€,,yes,,,https://www.rotisserie-chambertin.com/la-table-dhote/,2026-12-04,confirmed,"""Menu Soir – 110€ par personne TTC"", cheese extra 15€."
+rest_1113,La Table d'Hôtes - La Rôtisserie du Chambertin,pairing,"Accord mets et vins, 3 verres",50,€,,,yes,,https://www.rotisserie-chambertin.com/la-table-dhote/,2026-12-04,confirmed,Offered at lunch and dinner.
+rest_1113,La Table d'Hôtes - La Rôtisserie du Chambertin,pairing,"Accord mets et vins, 7 verres",90,€,,,yes,,https://www.rotisserie-chambertin.com/la-table-dhote/,2026-12-04,confirmed,Dinner menu.
+rest_1045,Le Jardin des Plumes,lunch_menu,Le Jardin de l'Artiste,170,€,5,,,,https://jardindesplumes.fr/media/original/novembre-2026.pdf,2026-12-04,confirmed,"""EN 5 TABLEAUX - 170€ UNIQUEMENT POUR LE DÉJEUNER"""
+rest_1045,Le Jardin des Plumes,other,La Promenade,190,€,7,,,,https://jardindesplumes.fr/media/original/novembre-2026.pdf,2026-12-04,confirmed,"""en 7 tableaux - 190€""; service not stated."
+rest_1045,Le Jardin des Plumes,pairing,Accords mets et vins (Le Jardin de l'Artiste),85,€,,,yes,,https://jardindesplumes.fr/media/original/novembre-2026.pdf,2026-12-04,confirmed,
+rest_1045,Le Jardin des Plumes,pairing,Accords mets et vins (La Promenade),110,€,,,yes,,https://jardindesplumes.fr/media/original/novembre-2026.pdf,2026-12-04,confirmed,
+rest_1045,Le Jardin des Plumes,pairing,Accords sans alcool La Cuisine à boire (Le Jardin de l'Artiste),65,€,,,no,,https://jardindesplumes.fr/media/original/novembre-2026.pdf,2026-12-04,confirmed,Non-alcoholic.
+rest_1045,Le Jardin des Plumes,pairing,Accords sans alcool La Cuisine à boire (La Promenade),90,€,,,no,,https://jardindesplumes.fr/media/original/novembre-2026.pdf,2026-12-04,confirmed,Non-alcoholic.
+rest_1201,Le Kléber - La Maison Bonnet,other,Menu Curiosité,150,€,,,,,https://lamaisonbonnet.fr/fr/restaurant-gastronomique-le-kleber.html,2026-12-04,confirmed,Valid 05/11/2026 to 03/01/2027.
+rest_1201,Le Kléber - La Maison Bonnet,other,Au Gré Des Sens,85,€,,,,,https://lamaisonbonnet.fr/fr/restaurant-gastronomique-le-kleber.html,2026-12-04,confirmed,"""85€ / 110€"", valid 05/11/2026 to 03/01/2027; the difference between the two prices is not stated on the page."
+rest_1201,Le Kléber - La Maison Bonnet,other,Au Gré Des Sens,110,€,,,,,https://lamaisonbonnet.fr/fr/restaurant-gastronomique-le-kleber.html,2026-12-04,confirmed,"""85€ / 110€""; difference not stated on the page."
+rest_1182,Les Cèdres,other,Carte du restaurant,130,€,,,,,https://www.restaurantlescedres.fr/fr/carte-menu-restaurant-etoile-drome.html,2026-12-04,confirmed,"""Choix entre 3 entrées, 3 poissons et 3 viandes 130€ ou 160€""; what distinguishes the two prices is not stated."
+rest_1182,Les Cèdres,other,Carte du restaurant,160,€,,,,,https://www.restaurantlescedres.fr/fr/carte-menu-restaurant-etoile-drome.html,2026-12-04,confirmed,See 130€ row.
+rest_1174,Maison Fantin Latour - Stéphane Froidevaux,dinner_menu,Découverte (menu végétarien),90,EUR,5,,,,https://www.maisonfantinlatour.fr/media/original/menus-restaurant-gastronomique.pdf,2026-12-04,confirmed,"""En 5 temps à 90 euros""; vegetarian menu per the restaurant page."
+rest_1174,Maison Fantin Latour - Stéphane Froidevaux,dinner_menu,Origine,110,EUR,7,,,,https://www.maisonfantinlatour.fr/media/original/menus-restaurant-gastronomique.pdf,2026-12-04,unclear,"""En 7 temps à 110 euros""; PDF columns are scrambled, so the price to menu match is not certain."
+rest_1174,Maison Fantin Latour - Stéphane Froidevaux,dinner_menu,Stéphane Froidevaux,125,EUR,8,,,,https://www.maisonfantinlatour.fr/media/original/menus-restaurant-gastronomique.pdf,2026-12-04,unclear,"""En 8 temps à 125 euros""; PDF columns are scrambled, so the price to menu match is not certain."
+rest_1210,Le Clair de la Plume,other,L'Initiation,95,€,3,,,,https://www.clairplume.com/le-clair-de-la-plume-table-gastronomique/,2026-12-04,confirmed,"""en 3 instants : 95€"""
+rest_1210,Le Clair de la Plume,other,Premiers Pas,135,€,5,,,,https://www.clairplume.com/le-clair-de-la-plume-table-gastronomique/,2026-12-04,confirmed,"""en 5 instants : 135€"""
+rest_1210,Le Clair de la Plume,other,La Balade,165,€,7,,,,https://www.clairplume.com/le-clair-de-la-plume-table-gastronomique/,2026-12-04,confirmed,"""en 7 instants : 165€"""
+rest_1210,Le Clair de la Plume,other,Le Voyage,185,€,9,,,,https://www.clairplume.com/le-clair-de-la-plume-table-gastronomique/,2026-12-04,confirmed,"""en 9 instants : 185€"""
+rest_1210,Le Clair de la Plume,other,Petit Gastronome (moins de 12 ans),55,€,2,,yes,,https://www.clairplume.com/le-clair-de-la-plume-table-gastronomique/,2026-12-04,confirmed,"Children under 12: one dish, one dessert and a drink."
+rest_1356,Briketenia,other,Le Diamant Noir,145,€,,,,,https://www.briketenia.com/fr/restaurant-briketenia/,2026-12-04,confirmed,"Linked PDF is named ""le-grand-menu""."
+rest_1356,Briketenia,other,Menu de saison,92,€,,,,,https://www.briketenia.com/fr/restaurant-briketenia/,2026-12-04,confirmed,
+rest_1356,Briketenia,other,Retour du marché,52,€,,,,,https://www.briketenia.com/fr/restaurant-briketenia/,2026-12-04,confirmed,Service not stated on the page.
+rest_0922,Quai des Saveurs,lunch_menu,Le temps d’un voyage en 3 services,55,€,3,yes,,,https://www.quaidessaveurs.com/fr/menus-restaurant-proche-metz.html,2026-12-04,confirmed,"""Uniquement du mercredi midi au vendredi hors jours fériés."""
+rest_0922,Quai des Saveurs,other,Le temps d’un voyage en 5 services,90,€,5,yes,,,https://www.quaidessaveurs.com/fr/menus-restaurant-proche-metz.html,2026-12-04,confirmed,
+rest_0922,Quai des Saveurs,other,Le temps d’un voyage en 7 services,130,€,7,yes,,,https://www.quaidessaveurs.com/fr/menus-restaurant-proche-metz.html,2026-12-04,confirmed,
+rest_0922,Quai des Saveurs,other,Le temps d’un voyage en 9 services,165,€,9,yes,,,https://www.quaidessaveurs.com/fr/menus-restaurant-proche-metz.html,2026-12-04,confirmed,"""servi au déjeuner jusqu’à 12h30, et au diner jusqu’à 20h"""
+rest_0922,Quai des Saveurs,pairing,Emotion Vin (menu 5 services),40,€,,yes,yes,,https://www.quaidessaveurs.com/fr/menus-restaurant-proche-metz.html,2026-12-04,confirmed,
+rest_0922,Quai des Saveurs,pairing,Emotion Prestige (menu 7 services),70,€,,yes,yes,,https://www.quaidessaveurs.com/fr/menus-restaurant-proche-metz.html,2026-12-04,confirmed,
+rest_0922,Quai des Saveurs,pairing,"Illusion du vin, boissons végétales",35,€,,yes,no,,https://www.quaidessaveurs.com/fr/menus-restaurant-proche-metz.html,2026-12-04,confirmed,Non-alcoholic plant-based drinks.
+rest_1353,La Maison de Pierre,other,Découverte,105,€,5,,,,https://www.lamaisondepierre.fr/,2026-12-04,confirmed,"""5 services"""
+rest_1353,La Maison de Pierre,pairing,Accord mets et vins (Découverte),50,€,,,yes,,https://www.lamaisondepierre.fr/,2026-12-04,confirmed,
+rest_1353,La Maison de Pierre,other,Dégustation,130,€,6,,,,https://www.lamaisondepierre.fr/,2026-12-04,confirmed,"""6 services"""
+rest_1353,La Maison de Pierre,pairing,Accord mets et vins (Dégustation),60,€,,,yes,,https://www.lamaisondepierre.fr/,2026-12-04,confirmed,
+rest_1353,La Maison de Pierre,other,Expérience,150,€,7,,,,https://www.lamaisondepierre.fr/,2026-12-04,confirmed,"""7 services"""
+rest_1353,La Maison de Pierre,pairing,Accord mets et vins (Expérience),70,€,,,yes,,https://www.lamaisondepierre.fr/,2026-12-04,confirmed,
+rest_1353,La Maison de Pierre,other,Initiation (pour les petits gastronomes),40,€,,,,,https://www.lamaisondepierre.fr/,2026-12-04,confirmed,Children's menu.
+rest_1476,Mont Blanc Restaurant & Goûter,other,Menu Circus,110,€,5,,,,https://www.montblanc-restaurant.com/le-restaurant-une-etoile-michelin/,2026-12-04,confirmed,"""en 5 étapes"""
+rest_1476,Mont Blanc Restaurant & Goûter,pairing,Accord 4 verres 10cl (Circus),60,€,,,yes,,https://www.montblanc-restaurant.com/le-restaurant-une-etoile-michelin/,2026-12-04,confirmed,
+rest_1476,Mont Blanc Restaurant & Goûter,other,Menu Bélène,150,€,7,,,,https://www.montblanc-restaurant.com/le-restaurant-une-etoile-michelin/,2026-12-04,confirmed,"""en 7 étapes"""
+rest_1476,Mont Blanc Restaurant & Goûter,pairing,Accord 5 verres 10cl (Bélène),70,€,,,yes,,https://www.montblanc-restaurant.com/le-restaurant-une-etoile-michelin/,2026-12-04,confirmed,

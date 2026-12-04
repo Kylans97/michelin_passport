@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_1431,Jean Sulpice,Talloires-Montmin,FR,https://www.perebise.com,2,yes,yes,yes
+rest_1432,L'Auberge de Montmin,Talloires-Montmin,FR,https://aubergedemontmin.com/,2,yes,yes,yes
+rest_1567,L'Or Bleu,Théoule-sur-Mer,FR,https://tiara-miramar-beach-resort.com,1,yes,yes,yes
+rest_1306,Mareluna,Théoule-sur-Mer,FR,https://chateau-de-theoule.com/page/mareluna.29631.html,1,yes,yes,yes
+rest_1160,Ursus,Tignes,FR,https://maison-bouvier.com/restaurant-ursus/,1,yes,yes,yes
+rest_0895,Assiette Champenoise,Tinqueux,FR,https://www.assiettechampenoise.com,3,yes,yes,yes
+rest_1340,Shanael,Toulon,FR,https://www.shanael.com,1,yes,yes,yes
+rest_1313,Acte 2 Yannick Delpech,Toulouse,FR,https://yannickdelpech-acte2.fr,1,yes,yes,yes
+rest_1317,Agapes,Toulouse,FR,https://www.agapes-toulouse.fr,1,yes,yes,yes
+rest_1311,L'Écorce,Toulouse,FR,https://www.lecorce.com,1,yes,yes,yes
+rest_1314,Michel Sarran,Toulouse,FR,https://www.michel-sarran.com,1,yes,yes,yes
+rest_1433,Py-r,Toulouse,FR,https://www.py-r.com/,2,yes,yes,yes
+rest_1318,SEPT,Toulouse,FR,https://www.restaurant-sept.fr/,1,yes,yes,yes
+rest_1315,Stéphane Tournié - Les Jardins de l'Opéra,Toulouse,FR,https://www.lesjardinsdelopera.fr,1,yes,yes,yes
+rest_1194,Le Puy Tilleul,Tournemire,FR,https://laboriedhelipse.com/restaurant-hotel-cantal,1,yes,yes,yes
+rest_1141,Aux Terrasses,Tournus,FR,https://www.aux-terrasses.com,1,yes,yes,yes
+rest_1140,L'Écrin de Yohann Chapuis,Tournus,FR,https://www.restaurant-greuze.fr,1,yes,yes,yes
+rest_1295,Faventia,Tourrettes,FR,https://www.terre-blanche.com/,1,yes,yes,yes
+rest_1569,Manoir de Lan-Kerellec,Trébeurden,FR,https://lankerellec.com/,1,yes,yes,yes
+rest_1212,Le Vieux Logis,Trémolat,FR,https://www.vieux-logis.com/,1,yes,yes,yes
+rest_1568,La Table de L'Incomparable,Tresserve,FR,https://hotel-lincomparable.com/,1,yes,yes,yes
+rest_0914,Auberge de la Grive,Trosly-Loire,FR,https://aubergedelagrive.com,1,yes,yes,yes
+rest_1178,Maison Aribert,Uriage-les-Bains,FR,https://www.maisonaribert.com,2,yes,yes,yes
+rest_1238,La Table d'Uzès,Uzès,FR,https://www.latableduzes.fr/,1,yes,yes,yes
+rest_1570,Frédéric Molina à Forêt Ivre,Vailly,FR,https://foretivre.com,1,yes,yes,yes

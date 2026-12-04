@@ -1,0 +1,20 @@
+restaurant_code,name,weekday,slot,wording,first_time,last_time,quote,source_url,checked_on,certainty,notes
+rest_1409,Troisgros - Le Bois sans Feuilles,4,1,arrival,,13:00,Vous pouvez arriver jusqu’à 13h00 au déjeuner et 21h le soir.,https://www.troisgros.fr/foire-aux-questions/?search=&category=le-bois-sans-feuilles,2026-12-04,confirmed,Latest arrival only
+rest_1409,Troisgros - Le Bois sans Feuilles,5,1,arrival,,13:00,Vous pouvez arriver jusqu’à 13h00 au déjeuner et 21h le soir.,https://www.troisgros.fr/foire-aux-questions/?search=&category=le-bois-sans-feuilles,2026-12-04,confirmed,Latest arrival only
+rest_1409,Troisgros - Le Bois sans Feuilles,6,1,arrival,,13:00,Vous pouvez arriver jusqu’à 13h00 au déjeuner et 21h le soir.,https://www.troisgros.fr/foire-aux-questions/?search=&category=le-bois-sans-feuilles,2026-12-04,confirmed,Latest arrival only
+rest_1409,Troisgros - Le Bois sans Feuilles,7,1,arrival,,13:00,Vous pouvez arriver jusqu’à 13h00 au déjeuner et 21h le soir.,https://www.troisgros.fr/foire-aux-questions/?search=&category=le-bois-sans-feuilles,2026-12-04,confirmed,Latest arrival only
+rest_1409,Troisgros - Le Bois sans Feuilles,3,2,arrival,,21:00,Vous pouvez arriver jusqu’à 13h00 au déjeuner et 21h le soir.,https://www.troisgros.fr/foire-aux-questions/?search=&category=le-bois-sans-feuilles,2026-12-04,confirmed,Latest arrival only
+rest_1409,Troisgros - Le Bois sans Feuilles,4,2,arrival,,21:00,Vous pouvez arriver jusqu’à 13h00 au déjeuner et 21h le soir.,https://www.troisgros.fr/foire-aux-questions/?search=&category=le-bois-sans-feuilles,2026-12-04,confirmed,Latest arrival only
+rest_1409,Troisgros - Le Bois sans Feuilles,5,2,arrival,,21:00,Vous pouvez arriver jusqu’à 13h00 au déjeuner et 21h le soir.,https://www.troisgros.fr/foire-aux-questions/?search=&category=le-bois-sans-feuilles,2026-12-04,confirmed,Latest arrival only
+rest_1409,Troisgros - Le Bois sans Feuilles,6,2,arrival,,21:00,Vous pouvez arriver jusqu’à 13h00 au déjeuner et 21h le soir.,https://www.troisgros.fr/foire-aux-questions/?search=&category=le-bois-sans-feuilles,2026-12-04,confirmed,Latest arrival only
+rest_1409,Troisgros - Le Bois sans Feuilles,7,2,arrival,,21:00,Vous pouvez arriver jusqu’à 13h00 au déjeuner et 21h le soir.,https://www.troisgros.fr/foire-aux-questions/?search=&category=le-bois-sans-feuilles,2026-12-04,confirmed,Latest arrival only
+rest_0977,Alliance,1,1,start,12:00,,à partir de12h00,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,
+rest_0977,Alliance,2,1,start,12:00,,à partir de12h00,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,
+rest_0977,Alliance,3,1,start,12:00,,à partir de12h00,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,
+rest_0977,Alliance,4,1,start,12:00,,à partir de12h00,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,
+rest_0977,Alliance,5,1,start,12:00,,à partir de12h00,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,
+rest_0977,Alliance,1,2,start,19:30,,à partir de 19h30,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,
+rest_0977,Alliance,2,2,start,19:30,,à partir de 19h30,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,
+rest_0977,Alliance,3,2,start,19:30,,à partir de 19h30,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,
+rest_0977,Alliance,4,2,start,19:30,,à partir de 19h30,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,
+rest_0977,Alliance,5,2,start,19:30,,à partir de 19h30,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,

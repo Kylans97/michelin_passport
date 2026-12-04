@@ -1,0 +1,45 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_0300,Table by Bruno Verjus,dogs_welcome,yes,text,Les animaux de compagnie sont acceptés.,https://table.paris/,2026-12-04,
+rest_0300,Table by Bruno Verjus,dinner_minutes,150,text,"Environ dix à quatorze plats, pour une durée minimum de deux heures trente.",https://table.paris/,2026-12-04,stated as a minimum length
+rest_1020,Tomy & Co,wine_by_glass,yes,text,Les Vins au verre / Servis au verre 15 cl,https://tomygousset.com/tomy-and-co/la-carte/,2026-12-04,
+rest_1020,Tomy & Co,sharing_plates,yes,text,Sole meunière de 1 kg du Guilvinec pour 2 personnes 120 euros,https://tomygousset.com/tomy-and-co/la-carte/,2026-12-04,one dish for two
+rest_1026,Tour d'Argent,view,city,text,"notre restaurant gastronomique surplombe la Seine, Notre-Dame et l'Ile Saint-Louis",https://tourdargent.com/la-tour/,2026-12-04,6th floor; Seine also visible
+rest_1026,Tour d'Argent,open_kitchen,yes,text,"En cuisine, désormais ouverte sur la salle, le Chef Yannick Franques réinterprète",https://tourdargent.com/la-tour/,2026-12-04,
+rest_1026,Tour d'Argent,sharing_plates,yes,text,CANETON FRÉDÉRIC DELAIR {pour deux personnes en deux services},https://tourdargent.com/wp-content/uploads/2026/11/TDA-Novembre-2026-Menu-FR.pdf,2026-12-04,one dish for two
+rest_0969,Trente-Trois,dogs_welcome,yes,text,Petits chiens admis,https://www.restaurant-trente-trois.com/,2026-12-04,small dogs only
+rest_0969,Trente-Trois,dress_code,smart,text,Dress code : Tenue élégante exigée,https://www.restaurant-trente-trois.com/,2026-12-04,"""tenue élégante"" read as smart"
+rest_0964,Vaisseau,,,,,,2026-12-04,site states none of the deep-read facts
+rest_1013,Virtus,,,,,,2026-12-04,site states none of the deep-read facts
+rest_0991,Yoshinori,,,,,,2026-12-04,site states none of the deep-read facts
+rest_1024,Ze Kitchen Galerie,open_kitchen,yes,text,Les convives suivent le spectacle qui se joue dans la cuisine ouverte.,https://zekitchengalerie.fr/restaurant/ze-kitchen-galerie/,2026-12-04,
+rest_0987,Zostera,,,,,,2026-12-04,site states none of the deep-read facts
+rest_1537,Les Jardins,,,,,,2026-12-04,site states none of the deep-read facts
+rest_1307,Villa Pinewood,children_welcome,no,text,Notre table œnologique et gastronomique est réservée aux adultes,https://villapinewood.com/menu/,2026-12-04,
+rest_1307,Villa Pinewood,dogs_welcome,no,text,Les animaux de compagnies ne sont pas admis au sein de l'établissement,https://villapinewood.com/menu/,2026-12-04,
+rest_1307,Villa Pinewood,own_produce,yes,text,Oeufs de nos poules,https://villapinewood.com/menu/,2026-12-04,also wild herbs growing around the villa
+rest_1203,L'Essentiel,,,,,,2026-12-04,site states none of the deep-read facts
+rest_1538,Le Charlemagne,view,countryside,text,vous ne vous lassez pas de la vue panoramique sur le vignoble et la Colline de Corton Charlemagne,https://www.lecharlemagne.fr/fr/,2026-12-04,vineyard view at lunch
+rest_1538,Le Charlemagne,wine_by_glass,yes,text,Nous proposons une belle sélection de vins au verre,https://www.lecharlemagne.fr/fr/carte-et-menu.html,2026-12-04,
+rest_1349,La Galinette,own_produce,yes,text,"Une sélection de variétés locales et mondiales, cultivée par nos soins, sur notre terrain.",https://www.restaurant-galinette.com/,2026-12-04,two-hectare garden
+rest_1303,Restaurant De Lauzun,has_rooms,yes,text,LES CHAMBRES DU PRIEURÉ,https://www.restaurant-delauzun.com/,2026-12-04,
+rest_1303,Restaurant De Lauzun,wheelchair_access,yes,text,Établissement accessible aux personnes à mobilité réduite,https://www.restaurant-delauzun.com/,2026-12-04,
+rest_1303,Restaurant De Lauzun,wine_by_glass,yes,text,La dégustation de vins au verre est étudiée pour être en accord avec les plats,https://www.restaurant-delauzun.com/les-restaurants/restaurant,2026-12-04,
+rest_1539,La Table des Pères - Domaine du Château des Pères,has_rooms,yes,text,"Hôtel 4 étoiles, Spa et Parc des Sculptures",https://www.chateaudesperes.fr/restaurant-gastro-proche-rennes,2026-12-04,estate hotel
+rest_1541,La Vieille Tour,children_welcome,yes,text,MENU ENFANT 25€ Entrée / Plat / Dessert pour les petits épicuriens de moins de 12 ans,https://www.la-vieille-tour.com/les-menus,2026-12-04,
+rest_1540,Nuance,,,,,,2026-12-04,site states none of the deep-read facts
+rest_1170,L'Auberge des Glazicks,dogs_welcome,no,text,Nous informons notre aimable clientèle que nous n'acceptons pas les chiens.,https://www.aubergedesglazick.com/fr/le-restaurant-olivier-bellin.html,2026-12-04,
+rest_1170,L'Auberge des Glazicks,has_rooms,yes,text,Hôtel face à la mer à Plomodiern,https://www.aubergedesglazick.com/fr/,2026-12-04,Relais & Châteaux hotel
+rest_1170,L'Auberge des Glazicks,view,water,text,"à travers la large baie vitrée, la route des nuages sur la baie de Douarnenez",https://www.aubergedesglazick.com/fr/le-restaurant-olivier-bellin.html,2026-12-04,
+rest_1183,Hostellerie de la Pointe Saint-Mathieu,has_rooms,yes,text,Nos chambres & Nos suites,https://www.pointe-saint-mathieu.com/,2026-12-04,
+rest_1183,Hostellerie de la Pointe Saint-Mathieu,wheelchair_access,yes,text,accessible PMR,https://www.pointe-saint-mathieu.com/,2026-12-04,listed among the hotel services
+rest_1152,La Table de La Butte,view,water,text,La salle bénéficie d’une vue exceptionnelle sur la mer et la campagne.,https://labutte.fr/restaurant-gastronomique/,2026-12-04,
+rest_1152,La Table de La Butte,dogs_welcome,no,text,Animaux domestiques non acceptés,https://labutte.fr/restaurant-gastronomique/,2026-12-04,
+rest_1152,La Table de La Butte,wheelchair_access,yes,text,Établissement accessible aux personnes à mobilité réduite,https://labutte.fr/restaurant-gastronomique/,2026-12-04,
+rest_1152,La Table de La Butte,has_rooms,yes,text,Chambres & Suites,https://labutte.fr/,2026-12-04,
+rest_1124,Auprès du Clocher,wheelchair_access,no,text,le restaurant ne dispose pas d’accès pour les personnes à mobilité réduite.,https://aupresduclocher.com/,2026-12-04,"first floor, no lift"
+rest_1124,Auprès du Clocher,dress_code,smart,text,"Une tenue élégante est appréciée; les vêtements de sports, short et tong ne sont pas autorisées.",https://aupresduclocher.com/,2026-12-04,
+rest_1542,AinTimiste,open_kitchen,yes,text,La cuisine ouverte dans la salle principale permet un échange direct entre les clients et le Chef,https://aintimiste.fr/fr/,2026-12-04,
+rest_1542,AinTimiste,dogs_welcome,no,text,Interdit aux animaux,https://aintimiste.fr/fr/carte-menus.html,2026-12-04,
+rest_1542,AinTimiste,children_welcome,yes,text,Gastro’môme (pour les gourmets de 5 à 10 ans),https://aintimiste.fr/fr/carte-menus.html,2026-12-04,
+rest_1168,Rosmadec Le Moulin,wine_by_glass,yes,text,"Au verre ou à la bouteille, la sélection permet d’explorer la cave",https://www.rosmadec.com/la-carte,2026-12-04,
+rest_1543,Le Raisin,children_welcome,yes,text,Menu Enfant servi jusqu’à 12 ans 18 €,https://www.leraisin.com/carte-et-menus-restaurant-le-raisin/,2026-12-04,

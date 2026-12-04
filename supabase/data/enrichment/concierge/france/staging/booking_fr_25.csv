@@ -1,0 +1,26 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_1431,Jean Sulpice,https://www.perebise.com/reserver/reserver-une-table-au-restaurant-jean-sulpice/,zenchef,https://www.perebise.com/reserver/,2026-12-04,confirmed,Zenchef widget embedded (bookings.zenchef.com rid 378666)
+rest_1432,L'Auberge de Montmin,https://bookings.zenchef.com/results?rid=360366&fullscreen=1,zenchef,https://aubergedemontmin.com/,2026-12-04,confirmed,Direct Zenchef link from the 'Réserver une table' button
+rest_1567,L'Or Bleu,https://widget.thefork.com/fr/c9f1fef4-00f2-4317-a4b0-40400ba65854,thefork,https://tiara-miramar-beach-resort.com/restaurants/lor-bleu-1-etoile-michelin/,2026-12-04,confirmed,TheFork widget link given on the restaurant page
+rest_1306,Mareluna,https://bookings.zenchef.com/results?rid=357743&pid=1001,zenchef,https://chateau-de-theoule.com/fr/page/decouvrez-mareluna-restaurant-etoile-a-theoule-sur-mer.29631.html,2026-12-04,confirmed,Link labelled 'Réserver au restaurant Mareluna' in the site menu; a second Zenchef rid 357752 is La Plage Blanche
+rest_1160,Ursus,https://bookings.zenchef.com/results?rid=352862,zenchef,https://maison-bouvier.com/restaurant-ursus/,2026-12-04,confirmed,
+rest_0895,Assiette Champenoise,https://bookings.zenchef.com/results?rid=352775&fullscreen,zenchef,https://www.assiettechampenoise.com,2026-12-04,confirmed,
+rest_1340,Shanael,https://www.shanael.com/,opentable,https://www.shanael.com/,2026-12-04,confirmed,OpenTable widget (ot- reservation widget) embedded on the homepage; phone 04 94 36 07 47 also given
+rest_1313,Acte 2 Yannick Delpech,https://yannickdelpech-acte2.fr/,zenchef,https://yannickdelpech-acte2.fr/,2026-12-04,confirmed,Zenchef booking widget embedded on the homepage ('Rendu possible par Zenchef'); phone 06 79 92 77 30
+rest_1317,Agapes,https://bookings.zenchef.com/results?rid=362649&pid=1001,zenchef,https://www.agapes-toulouse.fr/,2026-12-04,confirmed,
+rest_1311,L'Écorce,https://bookings.zenchef.com/results?rid=378743,zenchef,https://www.lecorce.com/,2026-12-04,confirmed,Phone 05 34 30 47 99 also given
+rest_1314,Michel Sarran,https://reservation.michel-sarran.com/fr/,own_site,https://www.michel-sarran.com/fr/,2026-12-04,confirmed,Own reservation request site on the restaurant's subdomain
+rest_1433,Py-r,http://ib.guestonline.fr/instabook/bookings/mxBa3kf,other,https://www.py-r.com/RestaurantPy-R.html,2026-12-04,confirmed,Guestonline (instabook) link from the restaurant page
+rest_1318,SEPT,https://widget.thefork.com/fr/96f5d1e6-8eec-4fcf-a85d-9193a5aee2b1,thefork,https://www.restaurant-sept.fr/,2026-12-04,confirmed,
+rest_1315,Stéphane Tournié - Les Jardins de l'Opéra,https://lesjardinsdelopera.fr/reserver-une-table/,zenchef,https://lesjardinsdelopera.fr/,2026-12-04,confirmed,Zenchef widget (rid 352920) embedded; phone 05 61 23 07 76
+rest_1194,Le Puy Tilleul,https://laboriedhelipse.com/restaurant-hotel-cantal#reserver-table,own_site,https://laboriedhelipse.com/restaurant-hotel-cantal,2026-12-04,confirmed,Reservation request form on the hotel site; phone +33 4 71 47 45 43
+rest_1141,Aux Terrasses,https://bookings.zenchef.com/results?rid=388704,zenchef,https://www.aux-terrasses.com/fr/,2026-12-04,confirmed,Restaurant temporarily closed until around 20 January 2027
+rest_1140,L'Écrin de Yohann Chapuis,https://bookings.zenchef.com/results?rid=358224&fullscreen=1,zenchef,https://www.restaurant-greuze.fr/lecrin-de-yohann-chapuis/,2026-12-04,confirmed,
+rest_1295,Faventia,https://bookings.zenchef.com/results?rid=363822&pid=1001,zenchef,https://www.terre-blanche.com/restaurants-var/le-faventia,2026-12-04,confirmed,'Demande de réservation' link
+rest_1569,Manoir de Lan-Kerellec,tel:+33296150000,phone_only,https://lankerellec.com/en/dining.html,2026-12-04,confirmed,Restaurant page offers only 'Book by phone'; the online link is for hotel rooms
+rest_1212,Le Vieux Logis,tel:+33553228006,phone_only,https://www.vieux-logis.com/restaurant/,2026-12-04,unclear,Restaurant page gives only phone and email; the 'Réserver' button goes to the hotel room engine (Synxis)
+rest_1568,La Table de L'Incomparable,https://widget.thefork.com/fr/90a4a82c-0dea-4147-9210-b28c72889066?step=date,thefork,https://hotel-lincomparable.com/fr/gastronomie.html,2026-12-04,confirmed,
+rest_0914,Auberge de la Grive,https://aubergedelagrive.app/reservation,own_site,https://aubergedelagrive.com/,2026-12-04,confirmed,Own booking app on aubergedelagrive.app (titled Res'Up); payment via Stripe
+rest_1178,Maison Aribert,https://maisonaribert.com/reserver-maison-aribert/,thefork,https://maisonaribert.com/la-table/,2026-12-04,confirmed,Reservation page carries two TheFork widgets (gastronomic restaurant and Café A); which widget is the restaurant's is not labelled in the scraped links. Phone 04 58 17 48 30
+rest_1238,La Table d'Uzès,https://bookings.zenchef.com/results?rid=357872,zenchef,https://www.latableduzes.fr/,2026-12-04,confirmed,
+rest_1570,Frédéric Molina à Forêt Ivre,https://bookings.zenchef.com/results?rid=360538,zenchef,https://maisonmolina.fr/foret-ivre/,2026-12-04,confirmed,

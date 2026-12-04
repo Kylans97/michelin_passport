@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_1004,Hakuba,Paris,FR,https://www.chevalblanc.com/fr/maison/paris/restaurants-et-bars/hakuba/,2,yes,yes,yes
+rest_1014,HANADA,Paris,FR,https://sushihanada.com,1,yes,yes,yes
+rest_0936,Héritages,Paris,FR,https://heritagesparis.fr/,1,yes,yes,yes
+rest_1007,Il Carpaccio,Paris,FR,https://restaurantsandbars.accor.com/fr/restaurant/A5D5_R001?utm_source=google+Maps&utm_medium=seo+maps&utm_campaign=seo+maps,1,yes,yes,yes
+rest_0984,Imperial Treasure,Paris,FR,https://www.imperialtreasure.com/france/,1,yes,yes,yes
+rest_0937,Irwin,Paris,FR,https://irwin.paris,1,yes,yes,yes
+rest_0945,Jacques Faussat,Paris,FR,https://www.jacquesfaussat.com,1,yes,yes,yes
+rest_1000,Jin,Paris,FR,https://jin-paris.com/,1,yes,yes,yes
+rest_0973,Kei,Paris,FR,https://restaurant-kei.fr/,3,yes,yes,yes
+rest_1010,L'Abysse Paris,Paris,FR,https://www.yannick-alleno.com/les-etablissements-du-groupe/abysse-paris,2,yes,yes,yes
+rest_1012,L'Ambroisie,Paris,FR,https://www.ambroisie-paris.com/,2,yes,yes,yes
+rest_1036,L'Archeste,Paris,FR,https://www.archeste.fr/,1,yes,yes,yes
+rest_0990,L'Arôme,Paris,FR,https://larome-paris.com/,1,yes,yes,yes
+rest_1531,L'Atelier de Joël Robuchon - Étoile,Paris,FR,https://atelier-robuchon-etoile.com/,1,yes,yes,yes
+rest_1427,L'Oiseau Blanc,Paris,FR,https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2,yes,yes,yes
+rest_1428,L'Orangerie,Paris,FR,https://www.fourseasons.com/fr/paris/dining/restaurants/l-orangerie/,2,yes,yes,yes
+rest_1532,La Grande Cascade,Paris,FR,https://www.restaurantsparisiens.com/la-grande-cascade/,1,yes,yes,yes
+rest_0972,La Grande Table du Plaza Athénée,Paris,FR,https://www.dorchestercollection.com/fr/paris/hotel-plaza-athenee/restaurants-bars/la-grande-table-du-plaza-athenee,1,yes,yes,yes
+rest_0974,La Scène,Paris,FR,https://www.la-scene.paris/,2,yes,yes,yes
+rest_0995,La Scène Thélème,Paris,FR,,1,yes,yes,yes
+rest_0999,Lasserre,Paris,FR,https://www.restaurant-lasserre.com,1,yes,yes,yes
+rest_0970,Le Baudelaire,Paris,FR,https://www.leburgundy.com/fr/restaurant-le-baudelaire.html,1,yes,yes,yes
+rest_1003,Le Cinq,Paris,FR,https://www.fourseasons.com/fr/paris/dining/restaurants/le_cinq/,3,yes,yes,yes
+rest_0979,Le Clarence,Paris,FR,https://www.le-clarence.paris/la-table/,2,yes,yes,yes
+rest_0939,Le Faham,Paris,FR,https://lefaham.com/,1,yes,yes,yes

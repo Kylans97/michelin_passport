@@ -1,0 +1,5 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1076,Symbiose,2023-10-01,month,La maison a ouvert en octobre 2023,https://www.symbiose-cabourg.com/notre-histoire/,2026-12-04,confirmed,Menu PDF also says Créé en Octobre 2023.
+rest_1342,La Table de Franck Putelat,2006-01-01,year,"2006 Ouverture du Restaurant Le Parc, au pied de la Cité. Il deviendra La Table de Franck Putelat.",https://franckputelat.com/,2026-12-04,confirmed,"Opened as Le Parc, later renamed La Table de Franck Putelat."
+rest_1154,Côté Cuisine,2012-01-01,year,"En 2012, changement de cap, direction Carnac avec le restaurant Côté Cuisine.",https://www.lannroz.fr/fr/restaurant-gastronomique-etoile-carnac-morbihan,2026-12-04,confirmed,
+rest_1129,Maison Lameloise,1921-01-01,year,"Depuis 1921, la Maison Lameloise transmet avec générosité l'art de recevoir.",https://www.lameloise.fr/,2026-12-04,confirmed,"Year the Lameloise family took over the Hôtel du Commerce in Chagny; the house, not the current chef."

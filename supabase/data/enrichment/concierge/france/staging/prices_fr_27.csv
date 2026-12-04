@@ -1,0 +1,35 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_0944,L'Ours,lunch_menu,Le Pilier,70,€,3,,,,https://loursrestaurant.com/,2026-12-04,confirmed,"'Trois temps'. Lunch only, Tue to Fri, not on public holidays. Prix nets, service compris."
+rest_0944,L'Ours,lunch_menu,L’Aubinière,130,€,5,,,,https://loursrestaurant.com/,2026-12-04,confirmed,'Cinq temps'. Lunch only.
+rest_0944,L'Ours,dinner_menu,La Roche-aux-Fées,90,€,3,,,,https://loursrestaurant.com/,2026-12-04,confirmed,"'Trois temps'. Dinner only, Tue to Thu, not on public holidays."
+rest_0944,L'Ours,dinner_menu,Le Theil-de-Bretagne,170,€,6,,,,https://loursrestaurant.com/,2026-12-04,confirmed,'Six temps'. No service restriction stated on the page.
+rest_0944,L'Ours,dinner_menu,La Sapinière,270,€,8,,,,https://loursrestaurant.com/,2026-12-04,confirmed,"'Huit temps autour de produits d’exception'. No service restriction stated. Pairing offered by the sommelier, price not shown."
+rest_1435,Georges Blanc,dinner_menu,Menu en 5 séquences,290,€,5,,no,,https://www.georgesblanc.com/media/original/651bee94c8c85/carte-restaurant-georges-blanc.pdf,2026-12-04,confirmed,"Carte et menu PDF, Automne 2026, 'menu hors boissons'. Page does not restrict it to dinner."
+rest_1435,Georges Blanc,dinner_menu,Menu en 6 séquences,350,€,6,,no,,https://www.georgesblanc.com/media/original/651bee94c8c85/carte-restaurant-georges-blanc.pdf,2026-12-04,confirmed,'menu hors boissons'. Page does not restrict it to dinner.
+rest_1435,Georges Blanc,dinner_menu,La Nature dans l’Assiette (végétarien) 5 séquences,190,€,5,,,,https://www.georgesblanc.com/media/original/651bee94c8c85/carte-restaurant-georges-blanc.pdf,2026-12-04,confirmed,Vegetarian version.
+rest_1435,Georges Blanc,dinner_menu,La Nature dans l’Assiette (végétarien) 6 séquences,220,€,6,,,,https://www.georgesblanc.com/media/original/651bee94c8c85/carte-restaurant-georges-blanc.pdf,2026-12-04,confirmed,Vegetarian version.
+rest_1435,Georges Blanc,pairing,In Vino Veritas 5 séquences,210,€,5,yes,yes,,https://www.georgesblanc.com/media/original/651bee94c8c85/carte-restaurant-georges-blanc.pdf,2026-12-04,confirmed,"'+210 €' supplement. Prices per person, including mineral water and hot drinks, excluding aperitif."
+rest_1435,Georges Blanc,pairing,In Vino Veritas 6 séquences,250,€,6,yes,yes,,https://www.georgesblanc.com/media/original/651bee94c8c85/carte-restaurant-georges-blanc.pdf,2026-12-04,confirmed,'+250 €' supplement.
+rest_1435,Georges Blanc,pairing,In Acqua Sanitas 5 séquences,110,€,5,yes,yes,,https://www.georgesblanc.com/media/original/651bee94c8c85/carte-restaurant-georges-blanc.pdf,2026-12-04,confirmed,"Non-alcoholic pairing, '+110 €'."
+rest_1435,Georges Blanc,pairing,In Acqua Sanitas 6 séquences,130,€,6,yes,yes,,https://www.georgesblanc.com/media/original/651bee94c8c85/carte-restaurant-georges-blanc.pdf,2026-12-04,confirmed,"Non-alcoholic pairing, '+130 €'."
+rest_1435,Georges Blanc,pairing,La Sélection du Sommelier (3 verres),140,€,,yes,yes,,https://www.georgesblanc.com/media/original/651bee94c8c85/carte-restaurant-georges-blanc.pdf,2026-12-04,confirmed,Three glasses chosen by the head sommelier.
+rest_1435,Georges Blanc,lunch_menu,L’Escale Bressane en Bord de Veyle,195,€,,,no,,https://www.georgesblanc.com/media/original/64ef00039154a/gb-formule-dejeuner.pdf,2026-12-04,confirmed,"'(Hors boisson)'. Lunch only, on reservation, not on holidays and their eves. Course count not stated as a number."
+rest_1087,La Nouvelle Auberge,dinner_menu,Menu Inspiration Végétale,69.5,EUR,4,,,,https://www.nauberge.com/menus/,2026-12-04,confirmed,"'69,5 euros', 'Trois plats et un dessert'. Page does not restrict it to lunch or dinner."
+rest_1087,La Nouvelle Auberge,pairing,Accords Menu Inspiration Végétale,29,EUR,,,yes,,https://www.nauberge.com/menus/,2026-12-04,confirmed,"3 glasses, not on dessert."
+rest_1087,La Nouvelle Auberge,dinner_menu,Menu Plaisir,69.5,EUR,,,,,https://www.nauberge.com/menus/,2026-12-04,confirmed,"'69,5 euros'."
+rest_1087,La Nouvelle Auberge,pairing,Accords Menu Plaisir,19,EUR,,,yes,,https://www.nauberge.com/menus/,2026-12-04,confirmed,"2 glasses, not on dessert."
+rest_1087,La Nouvelle Auberge,dinner_menu,Menu Découverte,90,EUR,,,,,https://www.nauberge.com/menus/,2026-12-04,confirmed,
+rest_1087,La Nouvelle Auberge,pairing,Accords Menu Découverte,29,EUR,,,yes,,https://www.nauberge.com/menus/,2026-12-04,confirmed,"3 glasses, not on dessert."
+rest_1087,La Nouvelle Auberge,dinner_menu,Menu Gourmand 4 plats,120,EUR,4,,,,https://www.nauberge.com/menus/,2026-12-04,confirmed,
+rest_1087,La Nouvelle Auberge,dinner_menu,Menu Gourmand 5 plats,135,EUR,5,,,,https://www.nauberge.com/menus/,2026-12-04,confirmed,
+rest_1087,La Nouvelle Auberge,pairing,Accords Menu Gourmand 3 verres,32,EUR,,,yes,,https://www.nauberge.com/menus/,2026-12-04,confirmed,
+rest_1087,La Nouvelle Auberge,pairing,Accords Menu Gourmand 4 verres,40,EUR,,,yes,,https://www.nauberge.com/menus/,2026-12-04,confirmed,
+rest_1087,La Nouvelle Auberge,other,Menu Enfant,25,EUR,,,,,https://www.nauberge.com/menus/,2026-12-04,confirmed,Children's menu.
+rest_0898,Villa René Lalique,lunch_menu,Inspiration,110,€,,,,,https://villarenelalique.com/fr/gastronomie/restaurant-gastronomique-alsacecarte-menus.html,2026-12-04,confirmed,"Lunch only, Tue, Thu, Fri, not on public holidays. Tarifs 2026."
+rest_0898,Villa René Lalique,dinner_menu,Valse à 3 temps,175,€,3,,,,https://villarenelalique.com/fr/gastronomie/restaurant-gastronomique-alsacecarte-menus.html,2026-12-04,confirmed,"Not offered Fri dinner or Sat lunch and dinner, nor holidays, their eves or special evenings. Tarifs 2026. Courses from the menu name."
+rest_0898,Villa René Lalique,dinner_menu,Valse à 4 temps,240,€,4,,,,https://villarenelalique.com/fr/gastronomie/restaurant-gastronomique-alsacecarte-menus.html,2026-12-04,confirmed,Tarifs 2026. Courses from the menu name.
+rest_0898,Villa René Lalique,dinner_menu,Menu René Lalique 8 plats,285,none,8,,,,https://villarenelalique.com/fr/gastronomie/restaurant-gastronomique-alsacecarte-menus.html,2026-12-04,confirmed,"'Menu en 8 plats : 285', no currency sign on that line."
+rest_0898,Villa René Lalique,dinner_menu,Menu René Lalique 6 plats,250,none,6,,,,https://villarenelalique.com/fr/gastronomie/restaurant-gastronomique-alsacecarte-menus.html,2026-12-04,confirmed,'Menu en 6 plats (sans Foie gras et sans Chou) : 250'.
+rest_0898,Villa René Lalique,dinner_menu,Caviar et Truffe 6 plats,385,none,6,,,,https://villarenelalique.com/fr/gastronomie/restaurant-gastronomique-alsacecarte-menus.html,2026-12-04,confirmed,
+rest_0898,Villa René Lalique,dinner_menu,Caviar et Truffe 5 plats,325,none,5,,,,https://villarenelalique.com/fr/gastronomie/restaurant-gastronomique-alsacecarte-menus.html,2026-12-04,confirmed,
+rest_0898,Villa René Lalique,dinner_menu,Caviar et Truffe 4 plats,265,none,4,,,,https://villarenelalique.com/fr/gastronomie/restaurant-gastronomique-alsacecarte-menus.html,2026-12-04,confirmed,

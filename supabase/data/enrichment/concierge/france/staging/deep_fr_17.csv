@@ -1,0 +1,34 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1004,Hakuba,,,text,,https://www.chevalblanc.com/fr/maison/paris/restaurants-et-bars/hakuba/,2026-12-04,No listed feature stated in words on the page.
+rest_1014,HANADA,,,text,,https://sushihanada.com,2026-12-04,No listed feature stated in words on the page.
+rest_0936,Héritages,,,text,,https://heritagesparis.fr/,2026-12-04,"Site in maintenance, nothing readable."
+rest_1007,Il Carpaccio,garden,yes,text,"En saison, profitez de la terrasse du jardin conçue par l'inimitable Philippe Starck.",https://restaurantsandbars.accor.com/fr/restaurant/A5D5_R001,2026-12-04,
+rest_1007,Il Carpaccio,wheelchair_access,yes,text,Accessibilité aux personnes à mobilité réduite,https://restaurantsandbars.accor.com/fr/restaurant/A5D5_R001,2026-12-04,
+rest_0984,Imperial Treasure,,,text,,https://www.imperialtreasure.com/france/restaurant/imperial_treasure_fine_chinese_cuisine_france,2026-12-04,No listed feature stated in words on the pages read.
+rest_0937,Irwin,,,text,,https://www.irwin.paris/,2026-12-04,No listed feature stated in words on the pages read.
+rest_0945,Jacques Faussat,,,text,,https://www.jacquesfaussat.com/,2026-12-04,No listed feature stated in words on the pages read.
+rest_1000,Jin,dogs_welcome,no,text,Pets are not allowed.,https://jin-paris.com/,2026-12-04,
+rest_0973,Kei,dress_code,smart,text,Dress code : Casual Chic.,https://restaurant-kei.fr/,2026-12-04,Stated as casual chic.
+rest_0973,Kei,dogs_welcome,no,text,Animaux non admis.,https://restaurant-kei.fr/,2026-12-04,
+rest_1010,L'Abysse Paris,dress_code,smart,text,Tenue correcte exigée,https://www.yannick-alleno.com/les-etablissements-du-groupe/abysse-paris,2026-12-04,
+rest_1012,L'Ambroisie,,,text,,https://www.ambroisie-paris.com/,2026-12-04,No listed feature stated in words on the page.
+rest_1036,L'Archeste,wheelchair_access,yes,text,"Wifi, Privatisation, Climatisation, Accès aux personnes à mobilité réduite",https://www.archeste.fr/,2026-12-04,
+rest_0990,L'Arôme,,,text,,https://larome-paris.com/,2026-12-04,No listed feature stated in words on the pages read.
+rest_1531,L'Atelier de Joël Robuchon - Étoile,,,text,,https://atelier-robuchon-etoile.com/,2026-12-04,No listed feature stated in words on the pages read.
+rest_1427,L'Oiseau Blanc,rooftop,yes,text,"Sur le toit de l'hôtel, restaurant accessible aux personnes en situation de handicap.",https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,
+rest_1427,L'Oiseau Blanc,wheelchair_access,yes,text,"Sur le toit de l'hôtel, restaurant accessible aux personnes en situation de handicap.",https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,
+rest_1427,L'Oiseau Blanc,view,city,text,"un cadre panoramique au-dessus de Paris, témoin de sa beauté et de sa magie, de jour comme de nuit",https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,
+rest_1427,L'Oiseau Blanc,dogs_welcome,yes,text,Nous accueillons votre compagnon à quatre pattes (un chien par personne) jusqu'à 7 kg.,https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,"Dogs up to 7 kg, one per person."
+rest_1427,L'Oiseau Blanc,dress_code,smart,text,Chic et élégante.,https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,Stated under Tenue vestimentaire.
+rest_1428,L'Orangerie,,,text,,https://www.fourseasons.com/fr/paris/dining/restaurants/l-orangerie/,2026-12-04,No listed feature stated in words on the pages read.
+rest_1532,La Grande Cascade,wine_by_glass,yes,text,une jolie carte de vins de propriété proposés au verre,https://www.restaurantsparisiens.com/la-grande-cascade/,2026-12-04,Mentioned for the second shaded terrace.
+rest_0972,La Grande Table du Plaza Athénée,dress_code,smart,text,"Une tenue soignée est ainsi souhaitée. Pour les messieurs, le port de la veste est recommandé.",https://www.dorchestercollection.com/fr/paris/hotel-plaza-athenee/restaurants-bars/la-grande-table-du-plaza-athenee,2026-12-04,
+rest_0972,La Grande Table du Plaza Athénée,children_welcome,yes,text,"Les enfants sont les bienvenus, sous réserve d'un comportement approprié.",https://www.dorchestercollection.com/fr/paris/hotel-plaza-athenee/restaurants-bars/la-grande-table-du-plaza-athenee,2026-12-04,
+rest_0974,La Scène,,,text,,https://www.la-scene.paris/,2026-12-04,No listed feature stated in words on the pages read.
+rest_0995,La Scène Thélème,,,text,,,2026-12-04,No website in the input.
+rest_0999,Lasserre,dress_code,smart,text,Une tenue élégante est demandée au sein de notre restaurant. Le port de la veste est recommandé pour les messieurs.,https://www.restaurant-lasserre.com/fr,2026-12-04,
+rest_0970,Le Baudelaire,dress_code,smart,text,Tenue élégante & chic demandée.,https://www.leburgundy.com/fr/restaurant-le-baudelaire.html,2026-12-04,
+rest_0970,Le Baudelaire,dogs_welcome,no,text,Les compagnons à quatre pattes ne pourront pas vous tenir compagnie dans le restaurant.,https://www.leburgundy.com/fr/restaurant-le-baudelaire.html,2026-12-04,
+rest_1003,Le Cinq,,,text,,https://www.fourseasons.com/fr/paris/dining/restaurants/le_cinq/,2026-12-04,No listed feature stated in words on the pages read.
+rest_0979,Le Clarence,,,text,,https://www.le-clarence.paris/la-table/,2026-12-04,"No listed feature stated; dress: ""Aucun code vestimentaire n'est imposé"", so no dress_code row. Children from 8 years only."
+rest_0939,Le Faham,dogs_welcome,no,text,les animaux de compagnie ne sont pas autorisés dans l'enceinte du restaurant.,https://lefaham.com/,2026-12-04,

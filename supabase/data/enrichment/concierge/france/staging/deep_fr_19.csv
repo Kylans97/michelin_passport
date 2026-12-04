@@ -1,0 +1,35 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_0982,Origines Restaurant,,,text,,https://www.origines-restaurant.com/,2026-12-04,No stated deep feature found on homepage or menu page
+rest_1536,Ōrtensia,dress_code,smart,text,"Le ""chic-décontracté"" est toujours de mise dans les établissements étoilés.",https://www.restaurantortensia.com/paris,2026-12-04,"No shorts, open or sports shoes for men"
+rest_1536,Ōrtensia,dogs_welcome,no,text,Veuillez considérer que notre établissement n’est pas adapté pour accueillir vos amis les animaux.,https://www.restaurantortensia.com/paris,2026-12-04,
+rest_1536,Ōrtensia,dinner_minutes,150,text,"Menu en 7 services, pour l’ensemble de la table durée : 2h30 environ",https://www.restaurantortensia.com/paris,2026-12-04,"Signature menu Ōrtensia; Saison 7 courses ""2h00 minimum"", lunch ""1h30 environ"""
+rest_1019,Oxte,,,text,,https://www.restaurant-oxte.com/en/menus,2026-12-04,No stated deep feature found
+rest_0994,Pages,,,text,,,2026-12-04,No website in the batch input
+rest_0981,Pantagruel,,,text,,https://www.restaurant-pantagruel.com/menus,2026-12-04,No stated deep feature found
+rest_1018,Pavyllon Paris,open_kitchen,yes,text,l’emblématique Comptoir donnant sur la cuisine ouverte,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,
+rest_1018,Pavyllon Paris,dress_code,smart,text,Tenue correcte exigée,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,"Mapped ""tenue correcte exigée"" to smart"
+rest_1018,Pavyllon Paris,garden,yes,text,"la terrasse de Pavyllon Paris devient un chalet d'hiver, au cœur des jardins du Pavillon Ledoyen",https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,
+rest_1018,Pavyllon Paris,sharing_plates,yes,text,Le Chef Yannick Alléno y propose une carte de partage aux accents alpins,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,Winter chalet on the terrace until end of February
+rest_1018,Pavyllon Paris,wine_by_glass,yes,text,NOS VERRES DE CHAMPAGNE ( 15 cl ),https://cdn.prod.website-files.com/66daade3585c0d5f40bc4f5c/6b118acce0dd0ddeca923b7e_Carte%20Pavyllon%20F%C3%AAtes%202026%20FR%20V19.pdf,2026-12-04,"Also ""Le verre de brève"" on the lunch menu"
+rest_0996,Pertinence,,,text,,https://www.restaurantpertinence.com/,2026-12-04,No stated deep feature found
+rest_1009,Pierre Gagnaire,,,text,,https://pierregagnaire-lerestaurant.com/,2026-12-04,No stated deep feature found
+rest_1031,Pilgrim,,,text,,https://www.pilgrimparis.com/menu,2026-12-04,No stated deep feature found
+rest_0304,Plénitude,,,text,,https://www.chevalblanc.com/en/maison/paris/restaurants-and-bars/plenitude/,2026-12-04,No stated deep feature for the restaurant itself; rooms belong to the hotel
+rest_1016,Prévelle,,,text,,https://prevelle.fr/,2026-12-04,No stated deep feature found
+rest_1535,Pur' - Jean-François Rouquette,open_kitchen,yes,text,Dans une élégante salle à manger pensée comme une résidence privée par l’artiste-architecte Hugo Toro et ouverte sur la cuisine,https://www.paris-restaurant-pur.fr,2026-12-04,
+rest_1535,Pur' - Jean-François Rouquette,wine_by_glass,yes,text,Accord mets et vins - 5 verres (10cl),https://www.paris-restaurant-pur.fr/s/Menu-PUR-novembre.pdf,2026-12-04,Pairings by the 10cl glass only; no by-the-glass list seen
+rest_0946,Qui Plume la Lune,open_kitchen,yes,text,"LA SALLE MINÉRALE : un espace chaleureux pouvant accueillir jusqu’à 24 convives, avec une alcôve intime pour 4 personnes. Profitez d’une vue sur notre cuisine ouverte.",https://quiplumelalune.fr/,2026-12-04,
+rest_0946,Qui Plume la Lune,children_welcome,yes,text,Menu enfant moins de 10 ans 35 €,https://quiplumelalune.fr/,2026-12-04,Children's menu offered
+rest_1037,Quinsou,,,text,,https://quinsourestaurant.fr/en,2026-12-04,No stated deep feature in the venue's own sentences; template attribute icons ignored
+rest_1025,Relais Louis XIII,,,text,,https://relaislouis13.fr/,2026-12-04,No stated deep feature found
+rest_0989,Restaurant H,,,text,,https://restauranth.com/,2026-12-04,No stated deep feature found
+rest_0968,Restaurant Le Meurice Alain Ducasse,dress_code,formal,text,Dress code Elégant,https://www.dorchestercollection.com/fr/paris/le-meurice/restaurants-bars/restaurant-le-meurice-alain-ducasse,2026-12-04,"""Elégant"" mapped to formal; review"
+rest_0322,Septime,,,text,,https://www.septime-charonne.fr/,2026-12-04,No stated deep feature found
+rest_0960,Shabour,dinner_minutes,150,text,Ne manquez pas le départ à l’heure convenue pour une durée de 2h30.,https://www.restaurantshabour.com/levoyagediner,2026-12-04,
+rest_1029,Sola,,,text,,https://www.restaurant-sola.com/en/reservation,2026-12-04,No stated deep feature found
+rest_1039,Solstice,,,text,,https://solsticeparis.com/,2026-12-04,No stated deep feature found
+rest_0985,Substance,,,text,,https://www.substance.paris/,2026-12-04,No stated deep feature in the venue's own words
+rest_0949,Sushi B,children_welcome,yes,text,Nous acceptons avec plaisir les enfants qui peuvent apprécier le menu fixe et sont respectueux des autres convives.,https://sushi-b-fr.com/reservation/,2026-12-04,No children's menu or high chair
+rest_0949,Sushi B,dogs_welcome,no,text,"Pour le confort de tous, les animaux de compagnies ne sont malheureusement pas acceptés.",https://sushi-b-fr.com/reservation/,2026-12-04,
+rest_0965,Sushi Shunei,,,text,,https://www.sushishunei.com/,2026-12-04,"No stated deep feature found; meal length given only as ""un peu moins de deux heures"""
+rest_0957,Sushi Yoshinaga,dinner_minutes,120,text,"L’expérience dure environ deux heures, et dans la tradition japonaise, nous vous demandons d’arriver à l’heure.",https://www.27quatre.com/sushi-yoshinaga,2026-12-04,

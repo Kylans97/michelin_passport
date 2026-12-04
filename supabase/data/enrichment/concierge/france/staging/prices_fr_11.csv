@@ -1,0 +1,111 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1488,Le 1201 - Abbaye de Villeneuve,dinner_menu,Menu,95,€,,,,,https://cdn-files.api-and-you.com/50509a340d02709a02724880aa813a653a6220cc3ef8b536cdebf20d21f42e3c/document/1201_Carte_fran%C3%A7aise_octobre_2026.pdf,2026-12-04,confirmed,"Menu PDF dated October 2026; served at lunch and dinner, not split on the page. Prix nets, service compris."
+rest_1488,Le 1201 - Abbaye de Villeneuve,dinner_menu,Menu,125,€,,,,,https://cdn-files.api-and-you.com/50509a340d02709a02724880aa813a653a6220cc3ef8b536cdebf20d21f42e3c/document/1201_Carte_fran%C3%A7aise_octobre_2026.pdf,2026-12-04,confirmed,Menu PDF dated October 2026; cheese trolley 22 euros extra.
+rest_1489,Likoké,lunch_menu,Lunch menu,59,€,,,,,https://likoke.fr/en/menu/our-menus,2026-12-04,confirmed,Lunchtime and on request only; unavailable 20 May to 23 September 2026 and on public holidays.
+rest_1489,Likoké,dinner_menu,Chiquillo menu,89,€,3,,,,https://likoke.fr/en/menu/our-menus,2026-12-04,confirmed,'3-sequence menu'. Not on Saturday evenings and not 30 June to 5 September.
+rest_1489,Likoké,dinner_menu,Chaparro Menu,115,€,4,,,,https://likoke.fr/en/menu/our-menus,2026-12-04,confirmed,Not on Thursday and Friday evenings in July and August.
+rest_1489,Likoké,dinner_menu,Menu Bonche,165,€,7,,,,https://likoke.fr/en/menu/our-menus,2026-12-04,confirmed,Always available.
+rest_1490,Le Grand Cap,dinner_menu,L'Écume,75,€,,,,,https://www.restaurant-grand-cap.fr/fr/carte-menus.html,2026-12-04,confirmed,'(sauf jour férié)'. Lunch or dinner not stated.
+rest_1490,Le Grand Cap,dinner_menu,Mar I Munt,98,€,,,,,https://www.restaurant-grand-cap.fr/fr/carte-menus.html,2026-12-04,confirmed,Cheese 15 euros extra.
+rest_1490,Le Grand Cap,dinner_menu,Les Embruns,130,€,7,,,,https://www.restaurant-grand-cap.fr/fr/carte-menus.html,2026-12-04,confirmed,"'En 7 services, servi pour l'ensemble de la table'."
+rest_1490,Le Grand Cap,dinner_menu,Une envie de crustacés...,159,€,,,,,https://www.restaurant-grand-cap.fr/fr/carte-menus.html,2026-12-04,confirmed,
+rest_0908,Ginko,pairing,Accords mets et boissons avec alcool 8cl,60,€,,,yes,,https://www.ginkorestaurant.fr/menus,2026-12-04,confirmed,"Site lists '60€, 50€ ou 40€ttc' without saying which menu each belongs to."
+rest_0908,Ginko,pairing,Accords mets et boissons avec alcool 8cl,50,€,,,yes,,https://www.ginkorestaurant.fr/menus,2026-12-04,confirmed,"Site lists '60€, 50€ ou 40€ttc' without saying which menu each belongs to."
+rest_0908,Ginko,pairing,Accords mets et boissons avec alcool 8cl,40,€,,,yes,,https://www.ginkorestaurant.fr/menus,2026-12-04,confirmed,"Site lists '60€, 50€ ou 40€ttc' without saying which menu each belongs to."
+rest_0908,Ginko,pairing,Accords mets et boissons sans alcool 8cl,50,€,,,yes,,https://www.ginkorestaurant.fr/menus,2026-12-04,confirmed,"Site lists '50€, 42€ ou 32€ ttc' without saying which menu each belongs to."
+rest_0908,Ginko,pairing,Accords mets et boissons sans alcool 8cl,42,€,,,yes,,https://www.ginkorestaurant.fr/menus,2026-12-04,confirmed,"Site lists '50€, 42€ ou 32€ ttc' without saying which menu each belongs to."
+rest_0908,Ginko,pairing,Accords mets et boissons sans alcool 8cl,32,€,,,yes,,https://www.ginkorestaurant.fr/menus,2026-12-04,confirmed,"Site lists '50€, 42€ ou 32€ ttc' without saying which menu each belongs to."
+rest_0906,Le Restaurant du Cerisier,lunch_menu,Menu Griotte,80,€,3,,,,https://www.lecerisier.com/content/uploads/2026/11/NOUVEAUX-menus-gastro-A6-39.pdf,2026-12-04,confirmed,"'En 3 services'. Monday, Friday and Saturday lunch and Sunday evening."
+rest_0906,Le Restaurant du Cerisier,dinner_menu,Menu Amarelle,125,€,6,,,,https://www.lecerisier.com/content/uploads/2026/11/NOUVEAUX-menus-gastro-A6-39.pdf,2026-12-04,confirmed,'En 6 services'. All services.
+rest_0906,Le Restaurant du Cerisier,dinner_menu,Menu Burlat,150,€,8,,,,https://www.lecerisier.com/content/uploads/2026/11/NOUVEAUX-menus-gastro-A6-39.pdf,2026-12-04,confirmed,'En 8 services'. Evenings until 20:30 and Sunday lunch until 13:00.
+rest_0906,Le Restaurant du Cerisier,other,Menu Griotte végétarien,70,€,,,,,https://www.lecerisier.com/content/uploads/2026/11/NOUVEAUX-menus-gastro-A6-39.pdf,2026-12-04,confirmed,Vegetarian version of Griotte.
+rest_0906,Le Restaurant du Cerisier,other,Menu Amarelle végétarien,105,€,,,,,https://www.lecerisier.com/content/uploads/2026/11/NOUVEAUX-menus-gastro-A6-39.pdf,2026-12-04,confirmed,Vegetarian version of Amarelle.
+rest_0906,Le Restaurant du Cerisier,pairing,Accord 2 verres (Griotte),20,€,,,yes,,https://www.lecerisier.com/content/uploads/2026/11/NOUVEAUX-menus-gastro-A6-39.pdf,2026-12-04,confirmed,
+rest_0909,Pureté,lunch_menu,Instinct,55,€,,,,,https://www.restaurant-purete.com/fr/menus.html,2026-12-04,confirmed,'Hors week-end & Jours fériés'.
+rest_0909,Pureté,lunch_menu,Pur,80,€,,,,,https://www.restaurant-purete.com/fr/menus.html,2026-12-04,confirmed,
+rest_0909,Pureté,dinner_menu,Brut,100,€,,,,,https://www.restaurant-purete.com/fr/menus.html,2026-12-04,confirmed,Listed at both lunch and dinner.
+rest_0909,Pureté,dinner_menu,Matière,120,€,,,,,https://www.restaurant-purete.com/fr/menus.html,2026-12-04,confirmed,
+rest_0909,Pureté,pairing,Accord mets et vins Instinct,40,€,,,yes,,https://www.restaurant-purete.com/fr/menus.html,2026-12-04,confirmed,
+rest_0909,Pureté,pairing,Accord mets et vins Pur,55,€,,,yes,,https://www.restaurant-purete.com/fr/menus.html,2026-12-04,confirmed,
+rest_0909,Pureté,pairing,Accord mets et vins Brut,65,€,,,yes,,https://www.restaurant-purete.com/fr/menus.html,2026-12-04,confirmed,
+rest_0909,Pureté,pairing,Accord mets et vins Matière,75,€,,,yes,,https://www.restaurant-purete.com/fr/menus.html,2026-12-04,confirmed,
+rest_1142,Arbore & Sens,dinner_menu,ACTE 1 Voyage initiatique,88,€,,yes,,,https://restaurant-arbore-et-sens.fr/carte-menus/,2026-12-04,confirmed,'88 € par personne'.
+rest_1142,Arbore & Sens,pairing,Accord mets & vins ACTE 1,54,€,,,yes,,https://restaurant-arbore-et-sens.fr/carte-menus/,2026-12-04,confirmed,
+rest_1142,Arbore & Sens,dinner_menu,ACTE 2 L'Odyssée,125,€,,yes,,,https://restaurant-arbore-et-sens.fr/carte-menus/,2026-12-04,confirmed,'125 € par personne'.
+rest_1142,Arbore & Sens,pairing,Accord mets & vins ACTE 2,80,€,,,yes,,https://restaurant-arbore-et-sens.fr/carte-menus/,2026-12-04,confirmed,
+rest_1142,Arbore & Sens,lunch_menu,Premiers Pas,55,EUR,3,,,,https://restaurant-arbore-et-sens.fr/carte-menus/,2026-12-04,confirmed,"'55 euros'. Weekday lunch, not on public holidays or school holidays."
+rest_1142,Arbore & Sens,other,Petit Gastronome,35,EUR,3,,,,https://restaurant-arbore-et-sens.fr/carte-menus/,2026-12-04,confirmed,'35 euros'. Children aged 3 to 11.
+rest_1305,Bruno,dinner_menu,Menu du jour,98,€,,,,,https://www.restaurantbruno.com/menus,2026-12-04,confirmed,Price with Tuber uncinatum or aestivum. Prices vary with the truffle season.
+rest_1305,Bruno,dinner_menu,Menu du jour,137,€,,,,,https://www.restaurantbruno.com/menus,2026-12-04,confirmed,Price two dishes with uncinatum or aestivum and one with melanosporum. Prices vary with the truffle season.
+rest_1305,Bruno,dinner_menu,Menu du jour,187,€,,,,,https://www.restaurantbruno.com/menus,2026-12-04,confirmed,Price three dishes with Tuber melanosporum. Prices vary with the truffle season.
+rest_1305,Bruno,dinner_menu,Menu dégustation,218,€,,,,,https://www.restaurantbruno.com/menus,2026-12-04,confirmed,
+rest_1305,Bruno,other,Menu végétarien,98,€,,,,,https://www.restaurantbruno.com/menus,2026-12-04,confirmed,Vegetarian menu; same three truffle price levels as the Menu du jour.
+rest_1305,Bruno,other,Menu végétarien,137,€,,,,,https://www.restaurantbruno.com/menus,2026-12-04,confirmed,Vegetarian menu; same three truffle price levels as the Menu du jour.
+rest_1305,Bruno,other,Menu végétarien,187,€,,,,,https://www.restaurantbruno.com/menus,2026-12-04,confirmed,Vegetarian menu; same three truffle price levels as the Menu du jour.
+rest_1305,Bruno,other,Menu enfant,25,€,,,,,https://www.restaurantbruno.com/menus,2026-12-04,confirmed,Children's menu.
+rest_1155,Louise,lunch_menu,Mer / Ville,35,€,3,,,,https://www.restaurantlouise.fr/les-menus/,2026-12-04,confirmed,"Blind menu, lunch only, not weekends or public holidays. Entrée Plat Dessert."
+rest_1155,Louise,dinner_menu,Bilgroix,75,€,5,,,,https://www.restaurantlouise.fr/les-menus/,2026-12-04,confirmed,"'5 ancrages'. Blind menu, seafood only. Lunch or dinner not stated."
+rest_1155,Louise,dinner_menu,Tadorne,115,€,8,,,,https://www.restaurantlouise.fr/les-menus/,2026-12-04,confirmed,"'8 ancrages'. Blind menu, seafood only. Lunch or dinner not stated."
+rest_1223,Le Prince Noir - Vivien Durand,dinner_menu,Menu Signature,160,€,8,,,,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,Site: 'Chaque menu en 8 services'.
+rest_1223,Le Prince Noir - Vivien Durand,pairing,Menu Signature avec Accords Mets & Vins,240,€,,,yes,,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,"Total with menu, as read from the text."
+rest_1223,Le Prince Noir - Vivien Durand,pairing,Menu Signature avec accords sans alcool,220,€,,,yes,,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,"Total with menu, as read from the text."
+rest_1223,Le Prince Noir - Vivien Durand,other,Menu Végétal,110,€,8,,,,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,Site: 'Chaque menu en 8 services'. Plant based menu.
+rest_1223,Le Prince Noir - Vivien Durand,pairing,Menu Végétal accordé aux vins,190,€,,,yes,,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,
+rest_1223,Le Prince Noir - Vivien Durand,pairing,Menu Végétal sans alcool,170,€,,,yes,,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,
+rest_1223,Le Prince Noir - Vivien Durand,dinner_menu,Menu Expérience,130,€,8,,,,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,Site: 'Chaque menu en 8 services'.
+rest_1223,Le Prince Noir - Vivien Durand,pairing,Accord Mets & Vins (Menu Expérience),80,€,,,yes,,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,'80 € en supplément'.
+rest_1223,Le Prince Noir - Vivien Durand,pairing,Accord sans alcool (Menu Expérience),60,€,,,yes,,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,
+rest_1223,Le Prince Noir - Vivien Durand,lunch_menu,Menu Découverte,60,€,,,,,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,Lunch only.
+rest_1223,Le Prince Noir - Vivien Durand,pairing,Accord 3 verres (Menu Découverte),30,€,,,yes,,https://www.leprincenoir-restaurant.com/,2026-12-04,confirmed,
+rest_1491,L'Auberge de Lucinges,dinner_menu,Menu Éléments,95,€,8,,,,https://www.laubergedelucinges.fr/uploads/contents/ACTE%2021ter.pdf,2026-12-04,confirmed,'8 séquences'. Water included in the experience per the menu.
+rest_1491,L'Auberge de Lucinges,dinner_menu,Menu Éléments-Terre,135,€,10,,,,https://www.laubergedelucinges.fr/uploads/contents/ACTE%2021ter.pdf,2026-12-04,confirmed,'10 séquences'.
+rest_1049,Château d'Adoménil,other,Carte Adoménil en liberté,135,€,,,,,https://adomenil.com/media/original/carteetmenu.pdf,2026-12-04,confirmed,Choice of 3 savoury sequences; cheese and desserts extra. PDF dated 13.05.2026.
+rest_1049,Château d'Adoménil,dinner_menu,Menu Impression,185,€,,,,,https://adomenil.com/media/original/carteetmenu.pdf,2026-12-04,confirmed,"Every day, preferably for the whole table. PDF dated 13.05.2026."
+rest_1049,Château d'Adoménil,dinner_menu,Menu Emmanuel Héré,97,€,4,,,,https://adomenil.com/media/original/carteetmenu.pdf,2026-12-04,confirmed,"'3 plats salés + 1 dessert'. Every day except Saturday evening, Sunday and public holidays. PDF dated 13.05.2026."
+rest_1049,Château d'Adoménil,other,Menu Enfant,39,none,,,,,https://adomenil.com/media/original/carteetmenu.pdf,2026-12-04,confirmed,Children: one main and one dessert.
+rest_1049,Château d'Adoménil,other,Menu Enfant avec foie gras,49,none,,,,,https://adomenil.com/media/original/carteetmenu.pdf,2026-12-04,confirmed,"Children: foie gras, main and dessert."
+rest_1494,Burgundy by Matthieu,lunch_menu,Menu Déjeuner,68,€,,,,,https://burgundybym.fr/media/original/5ed4dffd97fe1/burgundy-by-matthieu-carte.pdf,2026-12-04,confirmed,"Mises en bouche + 1 entrée + 1 plat + 1 dessert. Tuesday to Friday, not public holidays."
+rest_1494,Burgundy by Matthieu,lunch_menu,Menu Découverte,100,€,3,,,,https://burgundybym.fr/media/original/5ed4dffd97fe1/burgundy-by-matthieu-carte.pdf,2026-12-04,confirmed,Lunch only.
+rest_1494,Burgundy by Matthieu,dinner_menu,Menu Intuition,125,€,4,,,,https://burgundybym.fr/media/original/5ed4dffd97fe1/burgundy-by-matthieu-carte.pdf,2026-12-04,confirmed,Lunch and dinner.
+rest_1494,Burgundy by Matthieu,dinner_menu,Menu Dégustation,159,€,5,,,,https://burgundybym.fr/media/original/5ed4dffd97fe1/burgundy-by-matthieu-carte.pdf,2026-12-04,confirmed,Dinner only; cheese included.
+rest_1495,Circle,dinner_menu,Interlude,80,€,6,,,,https://circlelyon.fr/,2026-12-04,confirmed,Lunch and dinner. Blind menu.
+rest_1495,Circle,dinner_menu,Selfcare,100,€,8,,,,https://circlelyon.fr/,2026-12-04,confirmed,Lunch and dinner. Blind menu.
+rest_1495,Circle,pairing,Accord Interlude 4 verres,45,€,,,yes,,https://circlelyon.fr/,2026-12-04,confirmed,
+rest_1495,Circle,pairing,Accord Selfcare 5 verres,55,€,,,yes,,https://circlelyon.fr/,2026-12-04,confirmed,
+rest_1495,Circle,pairing,Accord Interlude 4 verres Deluxe,75,€,,,yes,,https://circlelyon.fr/,2026-12-04,confirmed,
+rest_1495,Circle,pairing,Accord Selfcare 5 verres Deluxe,85,€,,,yes,,https://circlelyon.fr/,2026-12-04,confirmed,
+rest_1495,Circle,pairing,Accord Interlude 4 verres Soft sans alcool,35,€,,,yes,,https://circlelyon.fr/,2026-12-04,confirmed,
+rest_1495,Circle,pairing,Accord Selfcare 5 verres Soft sans alcool,40,€,,,yes,,https://circlelyon.fr/,2026-12-04,confirmed,
+rest_1496,L'Atelier des Augustins,lunch_menu,Déjeuner surprise 3 assiettes,59,€,3,,,,https://latelierdesaugustins.com/fr/cartes-menus.html,2026-12-04,confirmed,Not on public holidays.
+rest_1496,L'Atelier des Augustins,lunch_menu,Déjeuner surprise 4 assiettes,79,€,4,,,,https://latelierdesaugustins.com/fr/cartes-menus.html,2026-12-04,confirmed,
+rest_1496,L'Atelier des Augustins,dinner_menu,Dîner surprise 6 assiettes,124,€,6,,,,https://latelierdesaugustins.com/fr/cartes-menus.html,2026-12-04,confirmed,"Tuesday to Saturday, whole table."
+rest_1496,L'Atelier des Augustins,pairing,Accord mets et vins 3 verres,45,€,,,yes,,https://latelierdesaugustins.com/fr/cartes-menus.html,2026-12-04,confirmed,
+rest_1496,L'Atelier des Augustins,pairing,Accord mets et vins 4 verres,57,€,,,yes,,https://latelierdesaugustins.com/fr/cartes-menus.html,2026-12-04,confirmed,
+rest_1496,L'Atelier des Augustins,pairing,Accord sans alcool 3 ou 4 verres,29,€,,,yes,from,https://latelierdesaugustins.com/fr/cartes-menus.html,2026-12-04,confirmed,Site: '3 verres ou 4 verres 29€ / 37€'.
+rest_1496,L'Atelier des Augustins,pairing,"Accord mets, champagne & vins (dîner)",85,€,,,yes,from,https://latelierdesaugustins.com/fr/cartes-menus.html,2026-12-04,confirmed,'De 85€ à 105€'.
+rest_1496,L'Atelier des Augustins,pairing,Accord sans alcool (dîner),55,€,,,yes,,https://latelierdesaugustins.com/fr/cartes-menus.html,2026-12-04,confirmed,
+rest_1420,Le Neuvième Art,dinner_menu,"L'Art et la Matière (1 entrée, 2 plats)",190,€,,,,,https://leneuviemeart.com/fr/carte-et-menus.html,2026-12-04,confirmed,"'1 entrée, 2 plats, fromages et desserts'. Only Tuesday evening to Friday lunch."
+rest_1420,Le Neuvième Art,dinner_menu,"L'Art et la Matière (1 entrée, 1 plat)",150,€,,,,,https://leneuviemeart.com/fr/carte-et-menus.html,2026-12-04,confirmed,"'1 entrée, 1 plat, fromages et desserts'. Only Tuesday evening to Friday lunch."
+rest_1420,Le Neuvième Art,dinner_menu,Au fil de l'Art (4 plats),220,€,,,,,https://leneuviemeart.com/fr/carte-et-menus.html,2026-12-04,confirmed,"'4 plats, fromages et desserts'. Whole table."
+rest_1420,Le Neuvième Art,pairing,Au fil de l'Art (4 plats) accord mets & vins,350,€,,,yes,,https://leneuviemeart.com/fr/carte-et-menus.html,2026-12-04,confirmed,Total with menu as read from the page.
+rest_1420,Le Neuvième Art,dinner_menu,Au fil de l'Art (5 plats),240,€,,,,,https://leneuviemeart.com/fr/carte-et-menus.html,2026-12-04,confirmed,"'5 plats, fromages et desserts'. Whole table."
+rest_1420,Le Neuvième Art,pairing,Au fil de l'Art (5 plats) accord mets & vins,390,€,,,yes,,https://leneuviemeart.com/fr/carte-et-menus.html,2026-12-04,confirmed,"Total with menu as read from the page. Alcohol free pairing on request, no price."
+rest_1497,Les Loges,dinner_menu,Menu dégustation 5 étapes,145,€,5,,,,https://courdesloges.com/media/original/67570fcdb3475/menu-loges-fr-a-choix-145-178.pdf,2026-12-04,confirmed,Menu PDF titled September 2026.
+rest_1497,Les Loges,dinner_menu,Menu dégustation 8 étapes,178,€,8,,,,https://courdesloges.com/media/original/67570fcdb3475/menu-loges-fr-a-choix-145-178.pdf,2026-12-04,confirmed,Menu PDF titled September 2026.
+rest_1421,Mère Brazier,lunch_menu,Formule du déjeuner,98,€,3,,,,https://lamerebrazier.fr/fr/cartes-et-menus/,2026-12-04,confirmed,"Entrée, plat, dessert from the Eugénie Brazier menu. Lunch only, not public holidays."
+rest_1421,Mère Brazier,dinner_menu,Menu Eugénie Brazier,195,€,,,,,https://lamerebrazier.fr/fr/cartes-et-menus/,2026-12-04,confirmed,
+rest_1421,Mère Brazier,pairing,Menu Eugénie Brazier avec accord mets et vin,335,€,,,yes,,https://lamerebrazier.fr/fr/cartes-et-menus/,2026-12-04,confirmed,Total with menu.
+rest_1421,Mère Brazier,pairing,Menu Eugénie Brazier avec accord sans alcool,245,€,,,yes,,https://lamerebrazier.fr/fr/cartes-et-menus/,2026-12-04,confirmed,Total with menu.
+rest_1421,Mère Brazier,dinner_menu,Menu Dégustation,250,€,,,,,https://lamerebrazier.fr/fr/cartes-et-menus/,2026-12-04,confirmed,Last order 13:00 at lunch and 21:00 at dinner.
+rest_1421,Mère Brazier,pairing,Menu Dégustation avec accord mets et vins,430,€,,,yes,,https://lamerebrazier.fr/fr/cartes-et-menus/,2026-12-04,confirmed,Total with menu.
+rest_1421,Mère Brazier,pairing,Menu Dégustation avec accord sans alcool,320,€,,,yes,,https://lamerebrazier.fr/fr/cartes-et-menus/,2026-12-04,confirmed,Total with menu.
+rest_1498,Miraflores,dinner_menu,Menu Cuzco,90,none,3,,,,https://www.restaurant-miraflores.com/menu-gastronomique-miraflores/,2026-12-04,confirmed,"Entrée, plat, dessert; for the whole table. Also the lunch menu on Friday and Saturday."
+rest_1498,Miraflores,dinner_menu,Menu Machu Picchu,165,none,,,,,https://www.restaurant-miraflores.com/menu-gastronomique-miraflores/,2026-12-04,confirmed,For the whole table.
+rest_1500,Prairial,lunch_menu,Origine,99,€,5,,,,https://www.prairial-restaurant.fr/en,2026-12-04,confirmed,"Lunch only, not public holidays or their eves."
+rest_1500,Prairial,dinner_menu,Territoire,129,€,7,,,,https://www.prairial-restaurant.fr/en,2026-12-04,confirmed,
+rest_1500,Prairial,dinner_menu,Traversée,154,€,8,,,,https://www.prairial-restaurant.fr/en,2026-12-04,confirmed,Only menu on Saturday evenings.
+rest_1500,Prairial,pairing,Food & beverage pairing,45,€,,,yes,,https://www.prairial-restaurant.fr/en,2026-12-04,confirmed,Site lists '45 € / 65 € / 75 €' without saying which menu each belongs to.
+rest_1500,Prairial,pairing,Food & beverage pairing,65,€,,,yes,,https://www.prairial-restaurant.fr/en,2026-12-04,confirmed,Site lists '45 € / 65 € / 75 €' without saying which menu each belongs to.
+rest_1500,Prairial,pairing,Food & beverage pairing,75,€,,,yes,,https://www.prairial-restaurant.fr/en,2026-12-04,confirmed,Site lists '45 € / 65 € / 75 €' without saying which menu each belongs to.
+rest_1501,Rustique,dinner_menu,Echappée belle (dîner),125,EUR,,yes,no,,https://www.rustiquelyon.fr/menus-carte/,2026-12-04,confirmed,"'Prix par personne, hors boissons'. Wednesday to Saturday dinner, whole table."
+rest_1501,Rustique,lunch_menu,Echappée belle (déjeuner),90,EUR,,yes,no,,https://www.rustiquelyon.fr/menus-carte/,2026-12-04,confirmed,"Lighter version, Saturday lunch."

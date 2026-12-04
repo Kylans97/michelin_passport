@@ -1,0 +1,38 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1251,Rouge,has_rooms,yes,text,Profitez d’instants suspendus dans l’intimité et l’élégance de l’une de nos 10 chambres et suites,https://www.margaret-hotelchouleur.com,2026-12-04,"Rooms belong to the host hotel Margaret Hotel Chouleur, in which ROUGE sits"
+rest_1252,Skab,children_welcome,yes,text,Menu Enfant Jusqu'à 10 ans Deux formules au choix en fonction de leur appétit,https://www.restaurant-skab.fr/nos-menus/,2026-12-04,
+rest_1252,Skab,wheelchair_access,yes,text,Notre restaurant est accessible aux personnes handicapées.,https://www.restaurant-skab.fr/reservations/,2026-12-04,
+rest_1523,Auberge du Pont d'Acigné,view,water,text,sur l'une des 3 terrasses avec vue la Vilaine,https://lepontdacigne.com/faq-restaurant-etoile-ille-et-vilaine/,2026-12-04,
+rest_1523,Auberge du Pont d'Acigné,wheelchair_access,yes,text,Notre restaurant est accessible aux personnes à mobilité réduite.,https://lepontdacigne.com/faq-restaurant-etoile-ille-et-vilaine/,2026-12-04,
+rest_1523,Auberge du Pont d'Acigné,children_welcome,yes,text,Notre restaurant est tout à fait adapté aux familles.,https://lepontdacigne.com/faq-restaurant-etoile-ille-et-vilaine/,2026-12-04,
+rest_1523,Auberge du Pont d'Acigné,dogs_welcome,yes,text,Est-ce que les animaux sont autorisés au sein de l’établissement ? Sur demande !,https://lepontdacigne.com/faq-restaurant-etoile-ille-et-vilaine/,2026-12-04,On request
+rest_1068,La Fourchette des Ducs,,,,,https://lafourchettedesducs.com/,2026-12-04,No stated facts from the deep list beyond the terrace
+rest_1067,Thierry Schwartz - Table Naturelle,,,,,https://www.thierry-schwartz.fr/le-restaurant/,2026-12-04,Terrace only (open May to September); no deep list facts stated
+rest_1525,La Verrière,,,,,https://www.hotel-marinca.com/la-verriere,2026-12-04,Site did not render
+rest_1526,Château d'Origny,has_rooms,yes,text,Le Château d’Origny vous propose cinq chambres et suites ouvertes sur le parc.,https://www.chateaudorigny.com/fr/,2026-12-04,
+rest_1526,Château d'Origny,own_produce,yes,text,"Plantes, herbes, légumes et fleurs proviennent du jardin en permaculture du château.",https://www.chateaudorigny.com/fr/,2026-12-04,
+rest_1526,Château d'Origny,open_kitchen,yes,text,"la Salle Principale, ouverte sur la cuisine et sa cheminée authentique",https://www.chateaudorigny.com/fr/,2026-12-04,
+rest_1409,Troisgros - Le Bois sans Feuilles,dress_code,smart,text,"Une tenue élégante sera appréciée, notamment un pantalon long et chaussures fermées pour les messieurs.",https://www.troisgros.fr/foire-aux-questions/?search=&category=le-bois-sans-feuilles,2026-12-04,
+rest_1409,Troisgros - Le Bois sans Feuilles,children_welcome,yes,text,"Oui, nous fournissons une chaise haute sur demande et avons un menu enfant au tarif de 60€",https://www.troisgros.fr/foire-aux-questions/?search=&category=le-bois-sans-feuilles,2026-12-04,
+rest_1409,Troisgros - Le Bois sans Feuilles,dogs_welcome,no,text,les animaux ne sont pas acceptés au restaurant.,https://www.troisgros.fr/foire-aux-questions/?search=&category=le-bois-sans-feuilles,2026-12-04,
+rest_1409,Troisgros - Le Bois sans Feuilles,wheelchair_access,yes,text,Le restaurant est accessible aux personnes à mobilité réduite,https://www.troisgros.fr/le-bois-sans-feuilles/,2026-12-04,
+rest_1409,Troisgros - Le Bois sans Feuilles,dinner_minutes,180,text,Il faut compter 3 à 4 heures pour un menu dégustation en 11 services,https://www.troisgros.fr/foire-aux-questions/?search=&category=le-bois-sans-feuilles,2026-12-04,"Stated range 3 to 4 hours; lower bound written, 6 course menus about 2 hours"
+rest_1409,Troisgros - Le Bois sans Feuilles,own_produce,yes,text,"un verger, un rucher, un potager en permaculture, des kakis, des poivriers",https://www.troisgros.fr/le-bois-sans-feuilles/,2026-12-04,
+rest_1409,Troisgros - Le Bois sans Feuilles,has_rooms,yes,text,Hôtel raffiné en campagne récompensé de deux clefs au guide Michelin.,https://www.troisgros.fr/,2026-12-04,Rooms are the Troisgros hotel Le Bois Dormant on the same estate
+rest_0998,114 Faubourg,open_kitchen,yes,text,Sa cuisine ouverte brise les codes de la gastronomie traditionnelle,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,2026-12-04,Restaurant temporarily closed
+rest_0954,Accents Table Bourse,,,,,https://accents-restaurant.com/,2026-12-04,No deep list facts stated on pages read
+rest_0961,Akrame,,,,,https://www.akrame.com/,2026-12-04,Closed for renovation; no facts
+rest_1021,Alan Geaam,,,,,https://restaurant.alangeaam.fr/,2026-12-04,No deep list facts stated
+rest_0948,Agapé,,,,,https://agape-paris.fr/,2026-12-04,No deep list facts stated by the venue; homepage shows guest reviews only
+rest_1041,Aida,,,,,No website given in input,2026-12-04,
+rest_1017,Aldehyde,,,,,https://aldehyde.paris/,2026-12-04,No deep list facts stated
+rest_1410,Alléno Paris au Pavillon Ledoyen,dress_code,smart,text,Tenue correcte exigée,https://www.yannick-alleno.com/les-etablissements-du-groupe/alleno-paris,2026-12-04,"""Tenue correcte"" read as smart"
+rest_0977,Alliance,open_kitchen,yes,text,la cuisine ouverte permet aux convives d’assister au ballet minutieux de la préparation des plats.,https://www.restaurant-alliance.fr/fr/,2026-12-04,
+rest_1528,Amâlia,,,,,https://amaliarestaurant.com/,2026-12-04,No deep list facts stated
+rest_0008,Anne,has_rooms,yes,text,"The Pavillon de la Reine, located in the heart of the Place des Vosges, invites you to discover its Michelin-starred restaurant.",https://en.pavillon-de-la-reine.com/restaurant,2026-12-04,Rooms belong to the host hotel; quote is from the English page
+rest_0942,Anona,,,,,https://www.anona.fr/,2026-12-04,No deep list facts stated
+rest_1529,Apicius,,,,,https://restaurant-apicius.com/,2026-12-04,No deep list facts stated
+rest_0992,Armani Ristorante,,,,,https://www.armani.com/fr-ch/armani-restaurant/experience/emporio-armani-caffe-ristorante-paris/,2026-12-04,No deep list facts for the restaurant itself; the veranda belongs to the café
+rest_0327,Arpège,own_produce,yes,text,Je cultive mes légumes pour conjuguer la main du cuisinier et du jardinier,https://www.alain-passard.com/,2026-12-04,
+rest_0988,Astrance,sharing_plates,yes,text,"Ces mariages idéaux sont à déguster à plusieurs, et disposés au centre de la table.",https://www.astranceparis.fr/la-carte/,2026-12-04,
+rest_1527,AT,children_welcome,no,text,Les enfants de moins de 11 ans ne sont pas acceptés,https://atsushitanaka.com/,2026-12-04,Children under 11 only

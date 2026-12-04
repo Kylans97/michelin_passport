@@ -1,0 +1,51 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1161,La Table de l'Ours,has_rooms,yes,text,l'une des 76 chambres et suites luxueuses de ce Relais & Châteaux,https://www.hotellesbarmes.com/,2026-12-04,hotel Les Barmes de l'Ours
+rest_1171,Les Explorateurs - Hôtel Pashmina,has_rooms,yes,text,Les Explorateurs est le restaurant gastronomique une étoile au Guide Michelin de l’Hôtel Pashmina,https://www.hotelpashmina.com/fr/se-restaurer-restaurant-a-val-thorens/les-explorateurs,2026-12-04,"restaurant of Hotel Pashmina, 5-star hotel with rooms"
+rest_1246,Auberge de la Roche,has_rooms,yes,text,"515 euros pour les chambres, 550 euros pour les suites",https://www.laubergedelaroche.com/,2026-12-04,"stays include room, dinner and breakfast"
+rest_1191,Épithèque,,,,,https://baptistepoinot.com/,2026-12-04,No stated deep-read facts on the site
+rest_1190,La Cachette,open_kitchen,yes,text,"la salle lumineuse du restaurant, qui s’ouvre sur la cuisine, dévoilant les coulisses de la réalisation des plats par la brigade",https://www.lacachette-valence.fr/fr/la-cachette-valence.html,2026-12-04,
+rest_1192,Pic,dress_code,smart,text,Dress code: elegant attire is recommended in the restaurant (Gentlemen are kindly requested to wear long trousers and closed-toe shoes.),https://www.anne-sophie-pic.com/en/restaurant-pic,2026-12-04,
+rest_1192,Pic,dogs_welcome,yes,text,Small dogs are allowed. Please inform the reservation department in advance.,https://www.anne-sophie-pic.com/en/restaurant-pic,2026-12-04,"small dogs, subject to confirmation"
+rest_1192,Pic,own_produce,yes,text,"On 400 m², fresh flowers and herbs (tansy, sage, marigold) nourish the Chef's creativity.",https://www.anne-sophie-pic.com/en/restaurant-pic,2026-12-04,aromatic gardens
+rest_1192,Pic,has_rooms,yes,text,Hotel Pic***** Relais & Châteaux,https://www.anne-sophie-pic.com/en/restaurant-pic,2026-12-04,
+rest_0933,Maison Caillet,has_rooms,yes,text,"La Maison Caillet, ce sont 5 chambres de charme",https://maisoncaillet.com/fr/,2026-12-04,
+rest_0933,Maison Caillet,own_produce,yes,text,"la très grande partie des légumes, herbes, fleurs et fruits utilisés en cuisine vient de notre jardin potager",https://maisoncaillet.com/fr/restaurant.html,2026-12-04,
+rest_0933,Maison Caillet,view,water,text,Du mois de mai au mois d'octobre profitez également de notre terrasse avec vue sur l'étang.,https://maisoncaillet.com/fr/restaurant.html,2026-12-04,"terrace view, May to October"
+rest_1145,La Table - Domaine du Liziec,has_rooms,yes,text,"71 chambres haut de gamme, dont 12 suites luxueuses",https://ledomaineduliziec.com/fr/,2026-12-04,hotel MGallery Domaine du Liziec
+rest_1145,La Table - Domaine du Liziec,own_produce,yes,text,s’enrichissent des récoltes de nos jardins et de nos vergers,https://ledomaineduliziec.com/fr/restaurant-bar/restaurant-gastronomique.html,2026-12-04,
+rest_1147,La Tête en l'air,,,,,https://www.lateteenlair-vannes.com/fr/,2026-12-04,No stated deep-read facts on the pages read
+rest_1101,Le Valucien - Château de Vault-de-Lugny,has_rooms,yes,text,CHÂTEAU DE VAULT-DE-LUGNY HÔTEL & RESTAURANT GASTRONOMIQUE,https://lugny.fr/wp-content/uploads/2026/02/menu-nov-FR-26.pdf,2026-12-04,
+rest_1101,Le Valucien - Château de Vault-de-Lugny,own_produce,yes,text,les grands produits français – dont certains issus du potager du Château,https://lugny.fr/gastronomie/restaurant-gastronomique/,2026-12-04,
+rest_1571,Auberge de Clochemerle,has_rooms,yes,text,Hôtel de charme composé de 10 chambres haut-de-gamme,https://www.aubergedeclochemerle.fr/fr/,2026-12-04,
+rest_1571,Auberge de Clochemerle,wheelchair_access,yes,text,Accessible aux personnes à mobilité réduite,https://www.aubergedeclochemerle.fr/fr/,2026-12-04,listed among services of the hotel-restaurant
+rest_1572,Dan B.,,,,,https://www.danb.fr/tarifs/,2026-12-04,No stated deep-read facts in the venue's own words; descriptive page is a press reprint
+rest_1573,Le M - Domaine de Montagne,has_rooms,yes,text,Réserver une chambre ou une suite,https://domainedemontagne.com/fr/le-m.html,2026-12-04,Domaine de Montagne hotel
+rest_1573,Le M - Domaine de Montagne,own_produce,yes,text,Panacotta crémeuse relevée au miel de nos ruches,https://domainedemontagne.com/fr/le-m.html,2026-12-04,honey from the estate hives (Les Ruches du Domaine de Montagne)
+rest_1050,Ducasse au Château de Versailles - Le Grand Contrôle,dress_code,formal,text,"Dress code: tenue élégante requise, les hommes sont priés de porter une veste de costume",https://airelles.com/fr/destination/chateau-de-versailles-hotel/restaurants/festin-royal-alain-ducasse-le-grand-controle,2026-12-04,dinner; jacket required for men
+rest_1050,Ducasse au Château de Versailles - Le Grand Contrôle,own_produce,yes,text,agrémentées d’herbes fraîchement coupées dans le potager du Grand Contrôle,https://airelles.com/fr/destination/chateau-de-versailles-hotel/restaurants/le-dejeuner,2026-12-04,
+rest_1050,Ducasse au Château de Versailles - Le Grand Contrôle,view,garden,text,offre de magnifiques vues sur les jardins de l'Orangerie,https://airelles.com/fr/destination/chateau-de-versailles-hotel/restaurants/festin-royal-alain-ducasse-le-grand-controle,2026-12-04,from the Marie-Antoinette cabinet
+rest_1050,Ducasse au Château de Versailles - Le Grand Contrôle,has_rooms,yes,text,Que vous soyez résident de l'hôtel ou visiteur d'un jour,https://airelles.com/fr/destination/chateau-de-versailles-hotel/restaurants/chef-alain-ducasse,2026-12-04,"Airelles Château de Versailles, Le Grand Contrôle hotel"
+rest_1051,Gordon Ramsay au Trianon,dress_code,smart,text,Tenue élégante exigée : shorts et tenues de sport non admis.,https://waldorfastoriaversailles.fr/la-gastronomie/gordon-ramsay-au-trianon/,2026-12-04,
+rest_1051,Gordon Ramsay au Trianon,dogs_welcome,no,text,Les animaux de compagnie ne sont pas acceptés au restaurant.,https://waldorfastoriaversailles.fr/la-gastronomie/gordon-ramsay-au-trianon/,2026-12-04,
+rest_1051,Gordon Ramsay au Trianon,view,garden,text,"Deux menus dégustation, en cinq ou sept services, vous invitent à découvrir l’univers de la maison, face aux jardins.",https://waldorfastoriaversailles.fr/la-gastronomie/gordon-ramsay-au-trianon/,2026-12-04,
+rest_1051,Gordon Ramsay au Trianon,has_rooms,yes,text,dans l’écrin historique du Waldorf Astoria Versailles – Trianon Palace,https://waldorfastoriaversailles.fr/la-gastronomie/gordon-ramsay-au-trianon/,2026-12-04,hotel restaurant
+rest_1052,La Table du 11,,,,,https://www.latabledu11.com/,2026-12-04,No stated deep-read facts on the pages read
+rest_1574,La Bòria,children_welcome,yes,text,"Per li pichot – Pour les petits: Entrée, plat et dessert en portions réduites 25€",https://www.la-boria.com/restaurant/,2026-12-04,children's menus
+rest_1434,La Table de Yoann Conte,view,water,text,"Situé en face du lac d’Annecy, notre restaurant gastronomique reflète notre passion",https://yoann-conte.com/la-table-de-yoann-conte/,2026-12-04,
+rest_1434,La Table de Yoann Conte,wine_by_glass,yes,text,Médaille d’or de la meilleure sélection de vins au verre,https://yoann-conte.com/la-table-de-yoann-conte/,2026-12-04,
+rest_1434,La Table de Yoann Conte,has_rooms,yes,text,Hôtel La Maison Bleue,https://yoann-conte.com/,2026-12-04,5-star hotel at the same address
+rest_1575,Maison Decoret,wine_by_glass,yes,text,"Avec une cinquantaine de propositions, la carte des vins au verre est superbe",https://www.maisondecoret.com/fr/restaurant.html,2026-12-04,
+rest_1575,Maison Decoret,own_produce,yes,text,ont développé leurs propres productions grâce notamment au toit végétal qui surplombe Maison Decoret ainsi que les vergers et jardins,https://www.maisondecoret.com/fr/restaurant.html,2026-12-04,
+rest_1575,Maison Decoret,children_welcome,yes,text,"Menu Petit Voyage, Enfants de moins de 10 ans",https://www.maisondecoret.com/fr/cartes-et-menus.html,2026-12-04,children's menu
+rest_1575,Maison Decoret,has_rooms,yes,text,hôtel de charme à Vichy avec cinq chambres,https://www.maisondecoret.com/fr/,2026-12-04,
+rest_1150,La Pyramide - Maison Henriroux,dress_code,smart,text,"Une tenue correcte est exigée au restaurant gastronomique (pas de tenues de sport, de shorts et de tong).",https://www.lapyramide.com/fr/gastronomie/restaurant-gastronomique.html,2026-12-04,
+rest_1150,La Pyramide - Maison Henriroux,has_rooms,yes,text,Réservez votre séjour,https://www.lapyramide.com/fr/gastronomie/restaurant-gastronomique.html,2026-12-04,"hotel La Pyramide, suites"
+rest_1047,Le Corot,dogs_welcome,no,text,Les chiens ne sont pas acceptés au sein du restaurant.,https://www.etangs-corot.com/fr/restaurant-hotel-restaurant-versailles/restaurant-corot-restaurant-a-versailles/le-restaurant.html,2026-12-04,
+rest_1047,Le Corot,children_welcome,yes,text,MENU ENFANT (12 ans maximum) 85 euros,https://www.etangs-corot.com/uploads/media/etangs-corot-ville-d-avray-195818.pdf,2026-12-04,children's menu
+rest_0901,Harmonie,,,,,https://harmonie.restaurant/,2026-12-04,No stated deep-read facts on the pages read
+rest_0932,La Vieille Auberge,,,,,https://la-vieille-auberge-77.com/,2026-12-04,No stated deep-read facts on the pages read
+rest_1242,Le Prieuré,has_rooms,yes,text,Chambres et suites,https://www.leprieure.com/,2026-12-04,"Hôtel Le Prieuré-Baumanière, 5-star"
+rest_0897,Alcôve,dress_code,smart,text,Une tenue élégante et adaptée au cadre de l’établissement est exigée dans l’ensemble de nos restaurants,https://www.beauvallon.com/briqueterie-champagne/restaurants-bar,2026-12-04,
+rest_0897,Alcôve,dogs_welcome,no,text,nos compagnons à quatre pattes ne sont pas admis au sein de notre restaurant,https://www.beauvallon.com/briqueterie-champagne/restaurants-bar,2026-12-04,
+rest_0897,Alcôve,own_produce,yes,text,les herbes du jardin apportent leur juste fraîcheur,https://www.beauvallon.com/briqueterie-champagne/restaurants-bar,2026-12-04,herbs from the hotel garden
+rest_0897,Alcôve,has_rooms,yes,text,"Hostellerie Briqueterie & Spa, Chambres & Suites",https://www.beauvallon.com/briqueterie-champagne/restaurants-bar,2026-12-04,

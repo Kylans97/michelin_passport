@@ -1,0 +1,94 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_0896,Le Royal,dinner_menu,Seven-dish menu (name not readable),315,EUR,,,,,https://royalchampagne.com/download/144420,2026-12-04,unclear,Menu PDF text is scrambled; price to menu assignment not certain. '315. Servi pour l'ensemble de la table. Dernière prise de commande à 20h30'. 'Prix nets en euros'.
+rest_0896,Le Royal,pairing,Seven-glass wine pairing,170,EUR,,,yes,,https://royalchampagne.com/download/144420,2026-12-04,unclear,Menu PDF text is scrambled; price to menu assignment not certain. English page: 'seven suggested wine pairings. 170.'
+rest_0896,Le Royal,dinner_menu,Effervescence (champagne excluded),230,EUR,,,,,https://royalchampagne.com/download/144420,2026-12-04,unclear,Menu PDF text is scrambled; price to menu assignment not certain. 'Hors champagnes -230. Servi pour l'ensemble de la table'.
+rest_0896,Le Royal,pairing,Effervescence champagne pairing,195,EUR,,,yes,,https://royalchampagne.com/download/144420,2026-12-04,unclear,Menu PDF text is scrambled; price to menu assignment not certain. 'Accord mets et champagnes proposé au tarif de 195.'
+rest_0896,Le Royal,dinner_menu,Whole-table menu (name not readable),185,EUR,,,,,https://royalchampagne.com/download/144420,2026-12-04,unclear,Menu PDF text is scrambled; price to menu assignment not certain. '185. Servi pour l'ensemble de la table'.
+rest_0926,Le Verbois,dinner_menu,Menu Prestige,185,€,7,,,,https://www.leverbois.fr/restaurant-etoile-oise/,2026-12-04,confirmed,'En sept temps'.
+rest_0926,Le Verbois,dinner_menu,Menu Évasion,145,€,6,,,,https://www.leverbois.fr/restaurant-etoile-oise/,2026-12-04,confirmed,'En six temps'.
+rest_0926,Le Verbois,dinner_menu,Menu découverte,110,€,5,,,,https://www.leverbois.fr/restaurant-etoile-oise/,2026-12-04,confirmed,'En cinq temps'.
+rest_0926,Le Verbois,lunch_menu,Menu Itinéraire,60,€,3,,,,https://www.leverbois.fr/restaurant-etoile-oise/,2026-12-04,confirmed,'Au déjeuner hors week-end et jours fériés'.
+rest_1198,Le Carré d'Alethius,dinner_menu,Menu Alethius,135,€,,,,,https://www.lecarredalethius.com/fr/restaurant.html,2026-12-04,confirmed,"Dinner Tuesday to Saturday, also lunch Saturday and holidays."
+rest_1198,Le Carré d'Alethius,dinner_menu,Menu Grand Carré,94,€,,,,,https://www.lecarredalethius.com/fr/restaurant.html,2026-12-04,confirmed,"Lunch and dinner, Tuesday to Saturday."
+rest_1198,Le Carré d'Alethius,dinner_menu,Menu Carré,74,€,,,,,https://www.lecarredalethius.com/fr/restaurant.html,2026-12-04,confirmed,"Lunch and dinner, Tuesday to Saturday."
+rest_1198,Le Carré d'Alethius,lunch_menu,Menu Tentation,44,€,,,,,https://www.lecarredalethius.com/fr/restaurant.html,2026-12-04,confirmed,"Lunch Wednesday to Friday, excluding holidays."
+rest_1414,Frédéric Doucet,dinner_menu,L'incursion Charolaise,90,€,3,,no,,https://maison-doucet.com/media/original/570cb319eaf09/l-incursion-charolaise-fr.pdf,2026-12-04,confirmed,"'Menu en 3 plats'; served on weekdays except Friday evening, Saturday and Sunday lunch; cheese trolley and drinks not included."
+rest_1414,Frédéric Doucet,dinner_menu,Dans les pas du bœuf Charolais,225,€,,,no,,https://maison-doucet.com/media/original/570cb319eaf09/dans-les-pas-du-boeuf-charolais-fr.pdf,2026-12-04,confirmed,'225 € hors boissons'.
+rest_1414,Frédéric Doucet,pairing,"Dans les pas du bœuf Charolais, Clé en vins",465,€,,,yes,,https://maison-doucet.com/media/original/570cb319eaf09/dans-les-pas-du-boeuf-charolais-fr.pdf,2026-12-04,confirmed,"Total price of menu with 6 glasses (8cl), not a pairing supplement."
+rest_1414,Frédéric Doucet,dinner_menu,L'immersion Bourguignonne,190,€,,,no,,https://maison-doucet.com/media/original/570cb319eaf09/immersion-bourguignonne-fr.pdf,2026-12-04,confirmed,'190 € hors boissons'.
+rest_1414,Frédéric Doucet,pairing,"L'immersion Bourguignonne, Clé en vins",390,€,,,yes,,https://maison-doucet.com/media/original/570cb319eaf09/immersion-bourguignonne-fr.pdf,2026-12-04,confirmed,"Total price of menu with 5 glasses (8cl), not a pairing supplement."
+rest_1205,Lavandin - Château Les Oliviers de Salettes,lunch_menu,Déjeuner en 3 services,95,€,3,,,,https://www.chateaulesoliviersdesalettes.com/wp-content/uploads/2026/10/LAVANDIN-26-OCT-26.pdf,2026-12-04,confirmed,"Entrée, plat et dessert au choix. Prix TTC service compris."
+rest_1205,Lavandin - Château Les Oliviers de Salettes,dinner_menu,Déjeuner ou dîner en 6 services,125,€,6,,,,https://www.chateaulesoliviersdesalettes.com/wp-content/uploads/2026/10/LAVANDIN-26-OCT-26.pdf,2026-12-04,confirmed,Lunch or dinner.
+rest_1205,Lavandin - Château Les Oliviers de Salettes,dinner_menu,Dîner en 8 services,155,€,8,,,,https://www.chateaulesoliviersdesalettes.com/wp-content/uploads/2026/10/LAVANDIN-26-OCT-26.pdf,2026-12-04,confirmed,
+rest_1205,Lavandin - Château Les Oliviers de Salettes,pairing,Accord mets et vins en trois temps,65,€,,,yes,,https://www.chateaulesoliviersdesalettes.com/wp-content/uploads/2026/10/LAVANDIN-26-OCT-26.pdf,2026-12-04,confirmed,"3 glasses of wine, water and coffee."
+rest_1205,Lavandin - Château Les Oliviers de Salettes,pairing,Accord mets et vins en cinq temps,95,€,,,yes,,https://www.chateaulesoliviersdesalettes.com/wp-content/uploads/2026/10/LAVANDIN-26-OCT-26.pdf,2026-12-04,confirmed,"5 glasses of wine, water and coffee."
+rest_1079,Le Georges,lunch_menu,Menu Impromptu,65,EUR,3,,,,https://www.grand-monarque.com/media/original/carte-exterieure-automne-2.0-2026-le-georges.pdf,2026-12-04,confirmed,"Listed under DÉJEUNER; entrée, plat, dessert. Price written as 'euros'."
+rest_1079,Le Georges,lunch_menu,Menu Impromptu en 2 services,52,EUR,2,,,,https://www.grand-monarque.com/media/original/carte-exterieure-automne-2.0-2026-le-georges.pdf,2026-12-04,confirmed,Entrée et plat ou plat et dessert.
+rest_1079,Le Georges,dinner_menu,Menu Intemporel,98,EUR,4,,,,https://www.grand-monarque.com/media/original/carte-exterieure-automne-2.0-2026-le-georges.pdf,2026-12-04,confirmed,Lunch and dinner. With truffle 125 euros.
+rest_1079,Le Georges,dinner_menu,Menu Empreinte,126,EUR,4,,,,https://www.grand-monarque.com/media/original/carte-exterieure-automne-2.0-2026-le-georges.pdf,2026-12-04,confirmed,With truffle 150 euros.
+rest_1079,Le Georges,dinner_menu,Menu des Agapes,155,EUR,6,,,,https://www.grand-monarque.com/media/original/carte-exterieure-automne-2.0-2026-le-georges.pdf,2026-12-04,confirmed,"Whole table, served until 21h. With truffle 190 euros."
+rest_1457,Ed.Em,lunch_menu,Les Chênes,45,€,3,,,,https://restaurant-edem.com/fr/carte-menus.html,2026-12-04,confirmed,Menu en 3 services au déjeuner.
+rest_1457,Ed.Em,other,Les Chênes with wine and coffee,70,€,3,,yes,,https://restaurant-edem.com/fr/carte-menus.html,2026-12-04,confirmed,Same menu with a glass of Chassagne-Montrachet village blanc and a coffee.
+rest_1457,Ed.Em,dinner_menu,Les Chenevottes,80,€,3,,,,https://restaurant-edem.com/fr/carte-menus.html,2026-12-04,confirmed,
+rest_1457,Ed.Em,dinner_menu,La Romanée,120,€,5,,,,https://restaurant-edem.com/fr/carte-menus.html,2026-12-04,confirmed,
+rest_1457,Ed.Em,dinner_menu,Le Montrachet,165,€,7,,,,https://restaurant-edem.com/fr/carte-menus.html,2026-12-04,confirmed,
+rest_1458,Guy Lassausaie,dinner_menu,Menu à 95 €,95,€,,,,,https://www.guy-lassausaie.com/menus,2026-12-04,confirmed,Prix nets service compris.
+rest_1458,Guy Lassausaie,dinner_menu,Menu à 130 €,130,€,,,,,https://www.guy-lassausaie.com/menus,2026-12-04,confirmed,
+rest_1458,Guy Lassausaie,dinner_menu,Menu dégustation,150,€,,,,,https://www.guy-lassausaie.com/menus,2026-12-04,confirmed,Minimum 2 personnes.
+rest_1092,Erre,dinner_menu,Menu Tracé,95,€,4,,,,https://roncemay.com/media/original/5ee7925fee783/menu-erre.pdf,2026-12-04,confirmed,'sauf samedi soir'.
+rest_1092,Erre,dinner_menu,Menu Alliance,130,€,6,,,,https://roncemay.com/media/original/5ee7925fee783/menu-erre.pdf,2026-12-04,confirmed,
+rest_1092,Erre,dinner_menu,Menu Erre,175,€,8,,,,https://roncemay.com/media/original/5ee7925fee783/menu-erre.pdf,2026-12-04,confirmed,
+rest_1225,La Bonne Étape,dinner_menu,"Saison, expérience en 5 temps",95,€,5,,,,https://bonneetape.com/wp-content/uploads/2026/09/260930_CARTE-BE-avec-prix-1.pdf,2026-12-04,confirmed,Printed '95 €uros'.
+rest_1225,La Bonne Étape,dinner_menu,"Saison, expérience en 8 temps",135,€,8,,,,https://bonneetape.com/wp-content/uploads/2026/09/260930_CARTE-BE-avec-prix-1.pdf,2026-12-04,confirmed,Printed '135 €uros'.
+rest_1225,La Bonne Étape,dinner_menu,Jarlandin,175,€,,,,,https://bonneetape.com/wp-content/uploads/2026/09/260930_CARTE-BE-avec-prix-1.pdf,2026-12-04,confirmed,'LES DERNIERS PARFUMS 175 €uros' at the end of the Jarlandin section.
+rest_1225,La Bonne Étape,dinner_menu,Saveurs Végétales,155,€,,,,,https://bonneetape.com/wp-content/uploads/2026/09/260930_CARTE-BE-avec-prix-1.pdf,2026-12-04,confirmed,'LES DERNIERS PARFUMS 155 €uros' at the end of the Saveurs Végétales section.
+rest_1462,L'Impulsif,lunch_menu,Voyage en Quatre Étapes,50,€,4,,,,https://limpulsif-restaurant.com/media/original/menu-omakase.pdf,2026-12-04,confirmed,"Weekday lunch only, excluding holidays. Prix nets."
+rest_1462,L'Impulsif,dinner_menu,Voyage en Six Étapes,105,€,6,,,,https://limpulsif-restaurant.com/media/original/menu-omakase.pdf,2026-12-04,confirmed,"Served Thursday lunch to Friday lunch and Sunday evening, excluding holidays."
+rest_1462,L'Impulsif,pairing,Voyage en Six Étapes avec accords mets & vins,175,€,,,yes,,https://limpulsif-restaurant.com/media/original/menu-omakase.pdf,2026-12-04,confirmed,Total price with pairing.
+rest_1462,L'Impulsif,dinner_menu,Voyage en Huit Étapes,145,€,8,,,,https://limpulsif-restaurant.com/media/original/menu-omakase.pdf,2026-12-04,confirmed,
+rest_1462,L'Impulsif,pairing,Voyage en Huit Étapes avec accords mets & vins,240,€,,,yes,,https://limpulsif-restaurant.com/media/original/menu-omakase.pdf,2026-12-04,confirmed,Total price with pairing.
+rest_1200,Serge Vieira,dinner_menu,"Menu Dégustation ""M""",246,€,,yes,,,https://www.sergevieira.com/fr/menus-serge-vieira.html,2026-12-04,confirmed,"Crackers, mises en bouche, 2 entrées, 2 plats, cheese, dessert, mignardises."
+rest_1200,Serge Vieira,pairing,"Menu ""M"" avec accord mets et vins",372,€,,yes,yes,,https://www.sergevieira.com/fr/menus-serge-vieira.html,2026-12-04,confirmed,Total price with pairing.
+rest_1200,Serge Vieira,dinner_menu,"Menu ""S""",146,€,,yes,,,https://www.sergevieira.com/fr/menus-serge-vieira.html,2026-12-04,confirmed,"Crackers, mises en bouche, 1 entrée, 1 plat, cheese, dessert, mignardises."
+rest_1200,Serge Vieira,pairing,"Menu ""S"" avec accord mets et vins",241,€,,yes,yes,,https://www.sergevieira.com/fr/menus-serge-vieira.html,2026-12-04,confirmed,Total price with pairing.
+rest_1459,Château Blanchard,dinner_menu,Menu Inspiration,91,€,,,,from,https://www.hotel-chateau-blanchard.com/restaurant-gastronomique-chazelles-sur-lyon,2026-12-04,confirmed,Printed '91.00 € ou 115.00 €'; difference between the two prices not stated.
+rest_1459,Château Blanchard,dinner_menu,Menu Carte Blanche,131,€,,,,from,https://www.hotel-chateau-blanchard.com/restaurant-gastronomique-chazelles-sur-lyon,2026-12-04,confirmed,Printed '131.00 € ou 145.00 €'; difference not stated. Served for the whole table.
+rest_1099,Le Pily,dinner_menu,Menu Violette,72,EUR,,,no,,https://www.restaurant-le-pily.com/menus-restaurant.php,2026-12-04,confirmed,Hors boisson. Served to all guests at the table. Price written as 'euros'.
+rest_1099,Le Pily,pairing,Menu Violette avec accord mets et vins,102,EUR,,,yes,,https://www.restaurant-le-pily.com/menus-restaurant.php,2026-12-04,confirmed,Total with 2 glasses.
+rest_1099,Le Pily,other,Menu Violette version complète,120,EUR,,,yes,,https://www.restaurant-le-pily.com/menus-restaurant.php,2026-12-04,confirmed,"Apéritif, 2 glasses of wine and hot drink."
+rest_1099,Le Pily,dinner_menu,Menu Janne,104,EUR,,,no,,https://www.restaurant-le-pily.com/menus-restaurant.php,2026-12-04,confirmed,Hors boisson.
+rest_1099,Le Pily,pairing,Menu Janne avec accord mets et vins,149,EUR,,,yes,,https://www.restaurant-le-pily.com/menus-restaurant.php,2026-12-04,confirmed,Total with 3 glasses.
+rest_1099,Le Pily,other,Menu Janne version complète,167,EUR,,,yes,,https://www.restaurant-le-pily.com/menus-restaurant.php,2026-12-04,confirmed,Apéritif with 3 glasses of wine and hot drink.
+rest_1460,Le Favori - Les Sources de Cheverny,dinner_menu,Menu en 3 étapes,90,€,3,,,,https://www.sources-hotels.com/valdeloire/restaurants/restaurant-le-favori/,2026-12-04,confirmed,
+rest_1460,Le Favori - Les Sources de Cheverny,dinner_menu,Menu en 4 étapes,120,€,4,,,,https://www.sources-hotels.com/valdeloire/restaurants/restaurant-le-favori/,2026-12-04,confirmed,
+rest_1460,Le Favori - Les Sources de Cheverny,dinner_menu,Menu en 6 étapes,180,€,6,,,,https://www.sources-hotels.com/valdeloire/restaurants/restaurant-le-favori/,2026-12-04,confirmed,
+rest_1461,La Table de Philippe Girardon,lunch_menu,Menu Plaisirs du Déjeuner,48,€,,,,,https://domaine-de-clairefontaine.fr/fr/la-maison/la-maison-restaurant-gastronomique.html,2026-12-04,confirmed,"Thursday, Friday and Saturday lunch, tables up to 5 people."
+rest_1461,La Table de Philippe Girardon,dinner_menu,"Au fil des Saisons, 6 services",,€,6,,,,https://domaine-de-clairefontaine.fr/fr/la-maison/la-maison-restaurant-gastronomique.html,2026-12-04,unclear,"Conflict on the same page: text says '98€ (6 services)', menu card says '99€ en 6 services'."
+rest_1461,La Table de Philippe Girardon,dinner_menu,"Au fil des Saisons, 8 services",125,€,8,,,,https://domaine-de-clairefontaine.fr/fr/la-maison/la-maison-restaurant-gastronomique.html,2026-12-04,confirmed,
+rest_1461,La Table de Philippe Girardon,dinner_menu,L'esprit de la Maison,165,€,,,,,https://domaine-de-clairefontaine.fr/fr/la-maison/la-maison-restaurant-gastronomique.html,2026-12-04,confirmed,
+rest_1361,Ekaitza,lunch_menu,Découverte,85,€,3,,,,https://www.restaurant-ekaitza.fr/fr/les-menus,2026-12-04,confirmed,"Lunch only, excluding weekends and holidays."
+rest_1361,Ekaitza,dinner_menu,Confiance,150,€,5,,,,https://www.restaurant-ekaitza.fr/fr/les-menus,2026-12-04,confirmed,
+rest_1361,Ekaitza,dinner_menu,Signature,175,€,7,,,,https://www.restaurant-ekaitza.fr/fr/les-menus,2026-12-04,confirmed,
+rest_1463,Apicius,lunch_menu,Déjeuner d'affaires,39,€,,,,,https://apicius-clermont.com/fr/cartes-et-menus.html,2026-12-04,confirmed,"Mise en bouche, plat et dessert; whole table; Wednesday to Friday lunch only."
+rest_1463,Apicius,dinner_menu,"Menu Apicius (entrée, plat, dessert)",99,€,3,yes,,,https://apicius-clermont.com/fr/cartes-et-menus.html,2026-12-04,confirmed,
+rest_1463,Apicius,pairing,"Menu Apicius, 3 verres",39,€,,yes,yes,,https://apicius-clermont.com/fr/cartes-et-menus.html,2026-12-04,confirmed,Selection of 3 glasses (8cl).
+rest_1463,Apicius,dinner_menu,"Menu Apicius (entrée, plat, fromages)",109,€,3,yes,,,https://apicius-clermont.com/fr/cartes-et-menus.html,2026-12-04,confirmed,
+rest_1463,Apicius,dinner_menu,"Menu Apicius (entrée, plat, dessert, fromages)",125,€,4,yes,,,https://apicius-clermont.com/fr/cartes-et-menus.html,2026-12-04,confirmed,
+rest_1463,Apicius,pairing,"Menu Apicius, 4 verres",50,€,,yes,yes,,https://apicius-clermont.com/fr/cartes-et-menus.html,2026-12-04,confirmed,Selection of 4 glasses (8cl).
+rest_1463,Apicius,dinner_menu,Menu Apostrophe,145,€,8,yes,,,https://apicius-clermont.com/fr/cartes-et-menus.html,2026-12-04,confirmed,"Whole table. Variants without dessert with cheese 150 €, with cheese 162 €."
+rest_1463,Apicius,pairing,"Menu Apostrophe, 5 verres",57,€,,yes,yes,,https://apicius-clermont.com/fr/cartes-et-menus.html,2026-12-04,confirmed,
+rest_1463,Apicius,pairing,"Menu Apostrophe, 6 verres",67,€,,yes,yes,,https://apicius-clermont.com/fr/cartes-et-menus.html,2026-12-04,confirmed,
+rest_1464,Jean-Claude Leclerc,dinner_menu,Plaisir,120,€,,yes,,,https://restaurant-jcl.com/menus/,2026-12-04,confirmed,Whole table. Vegetarian alternative on request 95 €.
+rest_1464,Jean-Claude Leclerc,dinner_menu,"Plaisir (entrée, poisson ou viande, dessert)",100,€,3,,,,https://restaurant-jcl.com/menus/,2026-12-04,confirmed,
+rest_1464,Jean-Claude Leclerc,dinner_menu,Epicurien,142,€,,yes,,,https://restaurant-jcl.com/menus/,2026-12-04,confirmed,Whole table. Vegetarian alternative on request 110 €.
+rest_1464,Jean-Claude Leclerc,lunch_menu,"Déjeuner en ville, 2 plats",40,€,2,yes,,,https://restaurant-jcl.com/menus/,2026-12-04,confirmed,"Tuesday to Friday lunch only, whole table."
+rest_1464,Jean-Claude Leclerc,lunch_menu,"Déjeuner en ville, 3 plats",47,€,3,yes,,,https://restaurant-jcl.com/menus/,2026-12-04,confirmed,
+rest_1464,Jean-Claude Leclerc,lunch_menu,Déjeuner en ville avec vin et café,57,€,3,yes,yes,,https://restaurant-jcl.com/menus/,2026-12-04,confirmed,"1 glass of wine, half mineral water, 1 coffee."
+rest_1465,L'Ostal,dinner_menu,Carte blanche 9 services,125,€,9,yes,,,https://lostal-restaurant.fr/menu/,2026-12-04,confirmed,Lunch and dinner.
+rest_1465,L'Ostal,dinner_menu,Carte blanche 7 services,95,€,7,yes,,,https://lostal-restaurant.fr/menu/,2026-12-04,confirmed,Lunch and dinner.
+rest_1465,L'Ostal,lunch_menu,Carte blanche 4 services,49,€,4,yes,,,https://lostal-restaurant.fr/menu/,2026-12-04,confirmed,"Lunch only, excluding holidays and special menus."
+rest_1415,Le Pré - Xavier Beaudiment,dinner_menu,Randonnée,199,€,,,,,https://www.restaurant-lepre.com/,2026-12-04,confirmed,Automne dans nos montagnes; whole table.
+rest_1415,Le Pré - Xavier Beaudiment,dinner_menu,Dîner dans nos plaines,79,€,,,,,https://www.restaurant-lepre.com/,2026-12-04,confirmed,Thursday and Sunday evening.
+rest_1415,Le Pré - Xavier Beaudiment,lunch_menu,Déjeuner dans nos plaines,59,€,,,,,https://www.restaurant-lepre.com/,2026-12-04,confirmed,Thursday and Friday lunch.
+rest_1197,Notes,dinner_menu,La Nouvelle,95,€,5,,,,https://almae-collection.com/lanauve/wp-content/uploads/sites/4/2026/11/Menu-internet-FR-06.11.2026.pdf,2026-12-04,confirmed,Whole table. Cheese course supplement 20 €. Prix nets.
+rest_1197,Notes,dinner_menu,Le Récit,135,€,7,,,,https://almae-collection.com/lanauve/wp-content/uploads/sites/4/2026/11/Menu-internet-FR-06.11.2026.pdf,2026-12-04,confirmed,Whole table.

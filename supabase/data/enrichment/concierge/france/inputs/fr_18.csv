@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_0060,Le Gabriel - La Reserve Paris,Paris,FR,https://www.lareserve-paris.com/en/restaurants-bars/restaurant-le-gabriel/,3,yes,yes,yes
+rest_1006,Le George,Paris,FR,https://www.fourseasons.com/fr/paris/dining/restaurants/le_george/,1,yes,yes,yes
+rest_0975,Le Grand Restaurant - Jean-François Piège,Paris,FR,https://jeanfrançoispiege.com/le-grand-restaurant,2,yes,yes,yes
+rest_1038,Le Jules Verne,Paris,FR,https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne.html,2,yes,yes,yes
+rest_1411,Le Pré Catelan,Paris,FR,https://leprecatelan.paris/,3,yes,yes,yes
+rest_1001,Le Sergent Recruteur,Paris,FR,https://www.lesergentrecruteur.fr,1,yes,yes,yes
+rest_0976,Le Taillevent,Paris,FR,https://www.letaillevent.com/,2,yes,yes,yes
+rest_1008,Le Tout-Paris,Paris,FR,https://www.chevalblanc.com/fr/maison/paris/restaurants-et-bars/le-tout-paris/,1,yes,yes,yes
+rest_0993,Le Violon d'Ingres,Paris,FR,https://leviolondingres.paris/,1,yes,yes,yes
+rest_1022,Lucas Carton,Paris,FR,https://lucascarton.com/,1,yes,yes,yes
+rest_0955,Maison Dubois,Paris,FR,,1,yes,yes,yes
+rest_0935,Maison Rostang,Paris,FR,https://www.maisonrostang.com,2,yes,yes,yes
+rest_0958,Maison Ruggieri Palais Royal,Paris,FR,https://maisonruggieri.com/,1,yes,yes,yes
+rest_1028,Mallory Gabsi,Paris,FR,https://mallory-gabsi.com/,1,yes,yes,yes
+rest_0978,Marsan par Hélène Darroze,Paris,FR,https://www.marsanhelenedarroze.com,2,yes,yes,yes
+rest_1533,Mavrommatis,Paris,FR,https://www.mavrommatis.com,1,yes,yes,yes
+rest_1015,Monsieur Dior by Yannick Alléno,Paris,FR,https://www.dior.com/fr_fr/fashion/30-montaigne/le-restaurant-monsieur-dior,1,yes,yes,yes
+rest_1040,MoSuke,Paris,FR,https://www.mosuke-restaurant.com,1,yes,yes,yes
+rest_1035,Nakatani,Paris,FR,https://restaurant-nakatani.com/,1,yes,yes,yes
+rest_1034,Neige d'Été,Paris,FR,https://www.neigedete.fr/,1,yes,yes,yes
+rest_0938,NESO,Paris,FR,https://www.neso.paris,1,yes,yes,yes
+rest_0956,Nhome,Paris,FR,https://nhomeparis.com/,1,yes,yes,yes
+rest_1534,Nomicos,Paris,FR,https://www.nomicos.fr,1,yes,yes,yes
+rest_0953,Omar Dhiab,Paris,FR,https://omardhiab.com/,1,yes,yes,yes
+rest_0952,Onor,Paris,FR,https://www.onor-thierrymarx.com/,1,yes,yes,yes

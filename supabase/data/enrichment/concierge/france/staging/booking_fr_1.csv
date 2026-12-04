@@ -1,0 +1,26 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_1436,Chalet Flachaire,https://www.chaletflachaire.fr/,zenchef,https://www.chaletflachaire.fr/,2026-12-04,confirmed,Zenchef booking widget on the own site (Réserver)
+rest_1363,Ithurria,https://module.lafourchette.com/fr_FR/module/378-c06dc,thefork,https://www.ithurria.com/restaurant,2026-12-04,confirmed,Also by phone 05 59 29 92 11 or email hotel@ithurria.com
+rest_1294,Étude,https://etude-aix.fr/en/reservation,own_site,https://etude-aix.fr/en/reservation,2026-12-04,confirmed,Booking widget embedded on own reservation page (CentralApp site); underlying platform not identified
+rest_1292,La Table de Pierre Reboul,https://widget.thefork.com/fr/8c702ce7-ec0e-4cc8-ae98-6ecdb64df902?utm_source=website,thefork,https://latabledepierrereboul.com/fr/,2026-12-04,confirmed,
+rest_1284,Le Art - Château de la Gaude,https://chateaudelagaude.com/fr/reservation-restaurant-le-art,own_site,https://chateaudelagaude.com/restaurant,2026-12-04,confirmed,Own reservation page for Le Art (widget platform not identified); also phone 04 84 930 930 and reservation@chateaudelagaude.com
+rest_1189,Mandibule,https://widget.thefork.com/fr/8eb9505a-bf0f-49ae-8ce7-061e0d41e8c7?step=date,thefork,https://www.mandibulerestaurant.com/,2026-12-04,confirmed,
+rest_1196,Le Haut-Allier,https://bookings.zenchef.com/results?rid=rpid_Q6Q56DNE,zenchef,https://www.hotel-lehautallier.com/fr/,2026-12-04,confirmed,Closed for winter until 27 Mar 2027
+rest_1202,Cueillette,https://bookings.zenchef.com/results?rid=363079&pid=1001,zenchef,https://restaurant-cueillette.fr/,2026-12-04,confirmed,
+rest_1132,Château de Pray,https://bookings.zenchef.com/results?rid=387594,zenchef,https://www.chateaudepray.fr/,2026-12-04,confirmed,
+rest_1085,Restaurant Julien Binz,https://restaurantjulienbinz.com/reservations/,thefork,https://restaurantjulienbinz.com/reservations/,2026-12-04,confirmed,TheFork (lafourchette.com) widget embedded on own reservations page; also phone 03 89 22 98 23 and email
+rest_1437,Lait Thym Sel,https://laitthymsel.com/reservation/,zenchef,https://laitthymsel.com/reservation/,2026-12-04,confirmed,Zenchef widget on own reservation page
+rest_1438,L'Esquisse,https://bookings.zenchef.com/results?rid=386158,zenchef,https://esquisse-annecy.fr/fr/,2026-12-04,confirmed,
+rest_1439,La Rotonde des Trésoms,https://app.overfull.fr/booking-v2?key_id=Wdzp3A3ZABf&source=Web&lang=fr,other,https://www.lestresoms.com/fr/page/restaurant-gastronomique-annecy.24586.html,2026-12-04,confirmed,Platform: Overfull (app.overfull.fr)
+rest_1405,Le Clos des Sens,https://bookings.zenchef.com/results?rid=357602,zenchef,https://closdessens.com/la-table/,2026-12-04,confirmed,
+rest_1412,Maison Benoît Vidal,https://www.maison-benoit-vidal.com/reserver/,own_site,https://www.maison-benoit-vidal.com/,2026-12-04,unclear,Own Réserver page not read; underlying platform not identified
+rest_1263,Garrigue,https://widget.thefork.com/a3287dd3-bdcc-4954-9ddb-7ca84deb6a32,thefork,https://www.garrigue-restaurant.fr/,2026-12-04,confirmed,Site link is an emea01.safelinks.protection.outlook.com redirect wrapping this TheFork widget URL
+rest_1302,Les Pêcheurs,https://widget.thefork.com/fr/4f8f3a24-777a-493f-85b8-6bb924475606,thefork,https://capdantibes-beachhotel.com/restaurant-les-pecheurs,2026-12-04,confirmed,Seasonal; hotel reopens 26 March 2027
+rest_1304,Louroc - Hôtel du Cap-Eden-Roc,https://www.sevenrooms.com/reservations/lourocrestaurant,sevenrooms,https://www.oetkerhotels.com/fr/hotels/hotel-du-cap-eden-roc/restaurants-bars/louroc-restaurant/,2026-12-04,confirmed,Closed until 18 April 2027
+rest_1265,Le Patio,https://www.lepatio-thierryrenou.com/,own_site,https://www.lepatio-thierryrenou.com/,2026-12-04,confirmed,"Online booking widget embedded on own site (""LE PATIO - Réservation en ligne""); platform not named on page, layout resembles Zenchef; also phone and email"
+rest_1354,Moulin d'Alotz,https://bookings.zenchef.com/results?rid=356660&pid=1001,zenchef,https://www.moulindalotz.com/,2026-12-04,confirmed,Also by phone 05 59 43 04 54
+rest_1440,La Table - Christophe Hay,https://www.latable-orleans.com/#section_reservation,thefork,https://www.latable-orleans.com/,2026-12-04,confirmed,Booking wizard embedded on own page; page metadata names The Fork (module.lafourchette.com). Also phone 02 38 61 48 07
+rest_1257,Nacre,https://www.restaurant-nacre.com/je-reserve/,zenchef,https://www.restaurant-nacre.com/,2026-12-04,confirmed,"Zenchef widget (""Rendu possible par Zenchef"")"
+rest_1095,La Renaissance,https://module.lafourchette.com/fr_FR/module/748590-b5a7f,thefork,https://www.arnaudviel.com/fr/restaurant.html,2026-12-04,confirmed,
+rest_1282,La Chassagnette,https://www.chassagnette.fr/fr/reservation-en-ligne,thefork,https://www.chassagnette.fr/,2026-12-04,confirmed,Own reservation page; menu buttons link widget.thefork.com
+rest_1413,Cyril Attrazic,https://app.overfull.fr/booking-v2/?key_id=xfAQVjKLXsa&source=Web,other,https://cyrilattrazic.fr/restaurant-gastronomique/,2026-12-04,confirmed,Platform: Overfull (app.overfull.fr); also phone +33 4 66 42 86 14 and reservation@cyrilattrazic.fr

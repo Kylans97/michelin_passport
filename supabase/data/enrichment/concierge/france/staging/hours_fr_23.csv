@@ -1,0 +1,160 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_1207,Auberge de Montfleury,3,1,,,https://auberge-de-montfleury.fr/fr/,2026-12-04,confirmed,"Site lists De 12h00 à 13h15 et de 19h30 à 21h00 and separately says lunch service ends at 15h and dinner at midnight; read as arrival windows, times left empty"
+rest_1207,Auberge de Montfleury,4,1,,,https://auberge-de-montfleury.fr/fr/,2026-12-04,confirmed,"Site lists De 12h00 à 13h15 et de 19h30 à 21h00 and separately says lunch service ends at 15h and dinner at midnight; read as arrival windows, times left empty"
+rest_1207,Auberge de Montfleury,5,1,,,https://auberge-de-montfleury.fr/fr/,2026-12-04,confirmed,"Site lists De 12h00 à 13h15 et de 19h30 à 21h00 and separately says lunch service ends at 15h and dinner at midnight; read as arrival windows, times left empty"
+rest_1207,Auberge de Montfleury,6,1,,,https://auberge-de-montfleury.fr/fr/,2026-12-04,confirmed,"Site lists De 12h00 à 13h15 et de 19h30 à 21h00 and separately says lunch service ends at 15h and dinner at midnight; read as arrival windows, times left empty"
+rest_1207,Auberge de Montfleury,7,1,,,https://auberge-de-montfleury.fr/fr/,2026-12-04,confirmed,"Site lists De 12h00 à 13h15 et de 19h30 à 21h00 and separately says lunch service ends at 15h and dinner at midnight; read as arrival windows, times left empty"
+rest_1207,Auberge de Montfleury,3,2,,,https://auberge-de-montfleury.fr/fr/,2026-12-04,confirmed,"Site lists 19h30 à 21h00 and says dinner service ends at midnight; read as arrival window, times left empty. Closed Sun evening, Mon, Tue"
+rest_1207,Auberge de Montfleury,4,2,,,https://auberge-de-montfleury.fr/fr/,2026-12-04,confirmed,"Site lists 19h30 à 21h00 and says dinner service ends at midnight; read as arrival window, times left empty. Closed Sun evening, Mon, Tue"
+rest_1207,Auberge de Montfleury,5,2,,,https://auberge-de-montfleury.fr/fr/,2026-12-04,confirmed,"Site lists 19h30 à 21h00 and says dinner service ends at midnight; read as arrival window, times left empty. Closed Sun evening, Mon, Tue"
+rest_1207,Auberge de Montfleury,6,2,,,https://auberge-de-montfleury.fr/fr/,2026-12-04,confirmed,"Site lists 19h30 à 21h00 and says dinner service ends at midnight; read as arrival window, times left empty. Closed Sun evening, Mon, Tue"
+rest_1560,La Table d'Armante,1,1,,,https://almae-collection.com/armancette/restaurants/la-table-darmante/,2026-12-04,confirmed,"Days given without times: open Mon and Tue lunch and dinner, Fri and Sat dinner, Sun lunch. Closed until reopening on 11 December 2026"
+rest_1560,La Table d'Armante,1,2,,,https://almae-collection.com/armancette/restaurants/la-table-darmante/,2026-12-04,confirmed,"Days given without times: open Mon and Tue lunch and dinner, Fri and Sat dinner, Sun lunch. Closed until reopening on 11 December 2026"
+rest_1560,La Table d'Armante,2,1,,,https://almae-collection.com/armancette/restaurants/la-table-darmante/,2026-12-04,confirmed,"Days given without times: open Mon and Tue lunch and dinner, Fri and Sat dinner, Sun lunch. Closed until reopening on 11 December 2026"
+rest_1560,La Table d'Armante,2,2,,,https://almae-collection.com/armancette/restaurants/la-table-darmante/,2026-12-04,confirmed,"Days given without times: open Mon and Tue lunch and dinner, Fri and Sat dinner, Sun lunch. Closed until reopening on 11 December 2026"
+rest_1560,La Table d'Armante,5,2,,,https://almae-collection.com/armancette/restaurants/la-table-darmante/,2026-12-04,confirmed,"Days given without times: open Mon and Tue lunch and dinner, Fri and Sat dinner, Sun lunch. Closed until reopening on 11 December 2026"
+rest_1560,La Table d'Armante,6,2,,,https://almae-collection.com/armancette/restaurants/la-table-darmante/,2026-12-04,confirmed,"Days given without times: open Mon and Tue lunch and dinner, Fri and Sat dinner, Sun lunch. Closed until reopening on 11 December 2026"
+rest_1560,La Table d'Armante,7,1,,,https://almae-collection.com/armancette/restaurants/la-table-darmante/,2026-12-04,confirmed,"Days given without times: open Mon and Tue lunch and dinner, Fri and Sat dinner, Sun lunch. Closed until reopening on 11 December 2026"
+rest_1430,Maison Ronan Kervarrec,2,1,,,https://maisonkervarrec.com/fr/,2026-12-04,confirmed,"Site gives 12h15 à 13h00 and 19h15 à 20h30 with the house closing at 00h30; read as arrival windows, times left empty"
+rest_1430,Maison Ronan Kervarrec,2,2,,,https://maisonkervarrec.com/fr/,2026-12-04,confirmed,"Site gives 19h15 à 20h30 with the house closing at 00h30; read as arrival window, times left empty"
+rest_1430,Maison Ronan Kervarrec,3,1,,,https://maisonkervarrec.com/fr/,2026-12-04,confirmed,"Site gives 12h15 à 13h00 and 19h15 à 20h30 with the house closing at 00h30; read as arrival windows, times left empty"
+rest_1430,Maison Ronan Kervarrec,3,2,,,https://maisonkervarrec.com/fr/,2026-12-04,confirmed,"Site gives 19h15 à 20h30 with the house closing at 00h30; read as arrival window, times left empty"
+rest_1430,Maison Ronan Kervarrec,4,1,,,https://maisonkervarrec.com/fr/,2026-12-04,confirmed,"Site gives 12h15 à 13h00 and 19h15 à 20h30 with the house closing at 00h30; read as arrival windows, times left empty"
+rest_1430,Maison Ronan Kervarrec,4,2,,,https://maisonkervarrec.com/fr/,2026-12-04,confirmed,"Site gives 19h15 à 20h30 with the house closing at 00h30; read as arrival window, times left empty"
+rest_1430,Maison Ronan Kervarrec,5,1,,,https://maisonkervarrec.com/fr/,2026-12-04,confirmed,"Site gives 12h15 à 13h00 and 19h15 à 20h30 with the house closing at 00h30; read as arrival windows, times left empty"
+rest_1430,Maison Ronan Kervarrec,5,2,,,https://maisonkervarrec.com/fr/,2026-12-04,confirmed,"Site gives 19h15 à 20h30 with the house closing at 00h30; read as arrival window, times left empty"
+rest_1430,Maison Ronan Kervarrec,6,1,,,https://maisonkervarrec.com/fr/,2026-12-04,confirmed,"Site gives 12h15 à 13h00 and 19h15 à 20h30 with the house closing at 00h30; read as arrival windows, times left empty"
+rest_1430,Maison Ronan Kervarrec,6,2,,,https://maisonkervarrec.com/fr/,2026-12-04,confirmed,"Site gives 19h15 à 20h30 with the house closing at 00h30; read as arrival window, times left empty"
+rest_1240,La Belle Vie,,,,,https://www.labellevie-hotel.com/menus,2026-12-04,unclear,No opening days or times found on the site; only that the 49 EUR lunch menu runs every lunch except weekends and holidays
+rest_1224,Le Saint Hilaire,4,1,,,https://lesainthilaire.com/fr/,2026-12-04,confirmed,"Days given without times: ""Ouvert du jeudi au dimanche, au déjeuner et au dîner""; one Sunday evening a month from October to March"
+rest_1224,Le Saint Hilaire,4,2,,,https://lesainthilaire.com/fr/,2026-12-04,confirmed,"Days given without times: ""Ouvert du jeudi au dimanche, au déjeuner et au dîner""; one Sunday evening a month from October to March"
+rest_1224,Le Saint Hilaire,5,1,,,https://lesainthilaire.com/fr/,2026-12-04,confirmed,"Days given without times: ""Ouvert du jeudi au dimanche, au déjeuner et au dîner""; one Sunday evening a month from October to March"
+rest_1224,Le Saint Hilaire,5,2,,,https://lesainthilaire.com/fr/,2026-12-04,confirmed,"Days given without times: ""Ouvert du jeudi au dimanche, au déjeuner et au dîner""; one Sunday evening a month from October to March"
+rest_1224,Le Saint Hilaire,6,1,,,https://lesainthilaire.com/fr/,2026-12-04,confirmed,"Days given without times: ""Ouvert du jeudi au dimanche, au déjeuner et au dîner""; one Sunday evening a month from October to March"
+rest_1224,Le Saint Hilaire,6,2,,,https://lesainthilaire.com/fr/,2026-12-04,confirmed,"Days given without times: ""Ouvert du jeudi au dimanche, au déjeuner et au dîner""; one Sunday evening a month from October to March"
+rest_1224,Le Saint Hilaire,7,1,,,https://lesainthilaire.com/fr/,2026-12-04,confirmed,"Days given without times: ""Ouvert du jeudi au dimanche, au déjeuner et au dîner""; one Sunday evening a month from October to March"
+rest_1224,Le Saint Hilaire,7,2,,,https://lesainthilaire.com/fr/,2026-12-04,confirmed,"Days given without times: ""Ouvert du jeudi au dimanche, au déjeuner et au dîner""; one Sunday evening a month from October to March"
+rest_1293,Le Cap,,,,,https://www.fourseasons.com/fr/capferrat/dining/restaurants/le_cap/,2026-12-04,unclear,"No opening hours on the page; restaurant temporarily closed, hotel reopens 5 March 2027"
+rest_1222,L'Auberge Saint Jean,4,1,12:15,13:15,https://www.aubergesaintjean.com/,2026-12-04,confirmed,
+rest_1222,L'Auberge Saint Jean,4,2,19:30,21:15,https://www.aubergesaintjean.com/,2026-12-04,confirmed,
+rest_1222,L'Auberge Saint Jean,5,1,12:15,13:15,https://www.aubergesaintjean.com/,2026-12-04,confirmed,
+rest_1222,L'Auberge Saint Jean,5,2,19:30,21:15,https://www.aubergesaintjean.com/,2026-12-04,confirmed,
+rest_1222,L'Auberge Saint Jean,6,1,12:15,13:15,https://www.aubergesaintjean.com/,2026-12-04,confirmed,
+rest_1222,L'Auberge Saint Jean,6,2,19:30,21:15,https://www.aubergesaintjean.com/,2026-12-04,confirmed,
+rest_1222,L'Auberge Saint Jean,7,1,12:15,13:30,https://www.aubergesaintjean.com/,2026-12-04,confirmed,"Closed Mon to Wed; Au fil de l'eau menu last order 13h00 lunch, 20h30 dinner"
+rest_1360,Le Kaïku,2,1,,,https://www.kaiku.fr/contact,2026-12-04,confirmed,"Service 12h30 to 13h30 with doors closing at 16h; read as arrival window, times left empty"
+rest_1360,Le Kaïku,2,2,,,https://www.kaiku.fr/contact,2026-12-04,confirmed,"Service 19h30 to 21h00 with doors closing at midnight; read as arrival window, times left empty"
+rest_1360,Le Kaïku,3,1,,,https://www.kaiku.fr/contact,2026-12-04,confirmed,"Service 12h30 to 13h30 with doors closing at 16h; read as arrival window, times left empty"
+rest_1360,Le Kaïku,3,2,,,https://www.kaiku.fr/contact,2026-12-04,confirmed,"Service 19h30 to 21h00 with doors closing at midnight; read as arrival window, times left empty"
+rest_1360,Le Kaïku,4,1,,,https://www.kaiku.fr/contact,2026-12-04,confirmed,"Service 12h30 to 13h30 with doors closing at 16h; read as arrival window, times left empty"
+rest_1360,Le Kaïku,4,2,,,https://www.kaiku.fr/contact,2026-12-04,confirmed,"Service 19h30 to 21h00 with doors closing at midnight; read as arrival window, times left empty"
+rest_1360,Le Kaïku,5,1,,,https://www.kaiku.fr/contact,2026-12-04,confirmed,"Service 12h30 to 13h30 with doors closing at 16h; read as arrival window, times left empty"
+rest_1360,Le Kaïku,5,2,,,https://www.kaiku.fr/contact,2026-12-04,confirmed,"Service 19h30 to 21h00 with doors closing at midnight; read as arrival window, times left empty"
+rest_1360,Le Kaïku,6,1,,,https://www.kaiku.fr/contact,2026-12-04,confirmed,"Service 12h30 to 13h30 with doors closing at 16h; read as arrival window, times left empty"
+rest_1360,Le Kaïku,6,2,,,https://www.kaiku.fr/contact,2026-12-04,confirmed,"Service 19h30 to 21h00 with doors closing at midnight; read as arrival window, times left empty"
+rest_1144,La Mare aux Oiseaux,4,1,,,https://mareauxoiseaux.fr/fr/,2026-12-04,confirmed,"Lunch given as 12h00 à 13h00 on the homepage and 12h00 à 13h30 on the restaurant page, closing at midnight; read as arrival window, times left empty"
+rest_1144,La Mare aux Oiseaux,5,1,,,https://mareauxoiseaux.fr/fr/,2026-12-04,confirmed,"Lunch given as 12h00 à 13h00 on the homepage and 12h00 à 13h30 on the restaurant page, closing at midnight; read as arrival window, times left empty"
+rest_1144,La Mare aux Oiseaux,6,1,,,https://mareauxoiseaux.fr/fr/,2026-12-04,confirmed,"Lunch given as 12h00 à 13h00 on the homepage and 12h00 à 13h30 on the restaurant page, closing at midnight; read as arrival window, times left empty"
+rest_1144,La Mare aux Oiseaux,7,1,,,https://mareauxoiseaux.fr/fr/,2026-12-04,confirmed,"Lunch given as 12h00 à 13h00 on the homepage and 12h00 à 13h30 on the restaurant page, closing at midnight; read as arrival window, times left empty"
+rest_1144,La Mare aux Oiseaux,3,2,,,https://mareauxoiseaux.fr/fr/,2026-12-04,confirmed,"Dinner 19h00 à 20h30 with closing at midnight; read as arrival window, times left empty"
+rest_1144,La Mare aux Oiseaux,4,2,,,https://mareauxoiseaux.fr/fr/,2026-12-04,confirmed,"Dinner 19h00 à 20h30 with closing at midnight; read as arrival window, times left empty"
+rest_1144,La Mare aux Oiseaux,5,2,,,https://mareauxoiseaux.fr/fr/,2026-12-04,confirmed,"Dinner 19h00 à 20h30 with closing at midnight; read as arrival window, times left empty"
+rest_1144,La Mare aux Oiseaux,6,2,,,https://mareauxoiseaux.fr/fr/,2026-12-04,confirmed,"Dinner 19h00 à 20h30 with closing at midnight; read as arrival window, times left empty"
+rest_1144,La Mare aux Oiseaux,7,2,,,https://mareauxoiseaux.fr/fr/,2026-12-04,confirmed,"Dinner 19h00 à 20h30 with closing at midnight; read as arrival window, times left empty"
+rest_1204,Le Petit Léon,2,2,19:30,21:00,https://www.restaurantlepetitleon.fr/,2026-12-04,confirmed,"Seasonal: season 2 April to 17 October 2026, now closed"
+rest_1204,Le Petit Léon,3,2,19:30,21:00,https://www.restaurantlepetitleon.fr/,2026-12-04,confirmed,"Seasonal: season 2 April to 17 October 2026, now closed"
+rest_1204,Le Petit Léon,4,2,19:30,21:00,https://www.restaurantlepetitleon.fr/,2026-12-04,confirmed,"Seasonal: season 2 April to 17 October 2026, now closed"
+rest_1204,Le Petit Léon,5,2,19:30,21:00,https://www.restaurantlepetitleon.fr/,2026-12-04,confirmed,"Seasonal: season 2 April to 17 October 2026, now closed"
+rest_1204,Le Petit Léon,6,2,19:30,21:00,https://www.restaurantlepetitleon.fr/,2026-12-04,confirmed,"Seasonal: season 2 April to 17 October 2026, now closed"
+rest_1204,Le Petit Léon,4,1,12:00,14:00,https://www.restaurantlepetitleon.fr/,2026-12-04,confirmed,"Seasonal: season 2 April to 17 October 2026, now closed"
+rest_1204,Le Petit Léon,5,1,12:00,14:00,https://www.restaurantlepetitleon.fr/,2026-12-04,confirmed,"Seasonal: season 2 April to 17 October 2026, now closed"
+rest_1204,Le Petit Léon,6,1,12:00,14:00,https://www.restaurantlepetitleon.fr/,2026-12-04,confirmed,"Seasonal: season 2 April to 17 October 2026, now closed"
+rest_1561,Intuition,4,1,,,https://www.restaurant-intuition.fr/,2026-12-04,confirmed,"Open lunch and dinner Thursday, Friday, Saturday; only reservation times given (12h00 à 13h00), times left empty"
+rest_1561,Intuition,4,2,,,https://www.restaurant-intuition.fr/,2026-12-04,confirmed,"Only reservation times given (19h30 à 21h00), times left empty"
+rest_1561,Intuition,5,1,,,https://www.restaurant-intuition.fr/,2026-12-04,confirmed,"Open lunch and dinner Thursday, Friday, Saturday; only reservation times given (12h00 à 13h00), times left empty"
+rest_1561,Intuition,5,2,,,https://www.restaurant-intuition.fr/,2026-12-04,confirmed,"Only reservation times given (19h30 à 21h00), times left empty"
+rest_1561,Intuition,6,1,,,https://www.restaurant-intuition.fr/,2026-12-04,confirmed,"Open lunch and dinner Thursday, Friday, Saturday; only reservation times given (12h00 à 13h00), times left empty"
+rest_1561,Intuition,6,2,,,https://www.restaurant-intuition.fr/,2026-12-04,confirmed,"Only reservation times given (19h30 à 21h00), times left empty"
+rest_1139,Le Saint Placide,3,1,,,https://www.st-placide.com/reserver/,2026-12-04,confirmed,"Days without times; ""ouvert du mardi soir au samedi pour le déjeuner et le dîner"". Tuesday dinner left out because other pages say closed Monday and Tuesday. Annual closure 1 to 18 January 2027"
+rest_1139,Le Saint Placide,3,2,,,https://www.st-placide.com/reserver/,2026-12-04,confirmed,"Days without times; ""ouvert du mardi soir au samedi pour le déjeuner et le dîner"". Tuesday dinner left out because other pages say closed Monday and Tuesday. Annual closure 1 to 18 January 2027"
+rest_1139,Le Saint Placide,4,1,,,https://www.st-placide.com/reserver/,2026-12-04,confirmed,"Days without times; ""ouvert du mardi soir au samedi pour le déjeuner et le dîner"". Tuesday dinner left out because other pages say closed Monday and Tuesday. Annual closure 1 to 18 January 2027"
+rest_1139,Le Saint Placide,4,2,,,https://www.st-placide.com/reserver/,2026-12-04,confirmed,"Days without times; ""ouvert du mardi soir au samedi pour le déjeuner et le dîner"". Tuesday dinner left out because other pages say closed Monday and Tuesday. Annual closure 1 to 18 January 2027"
+rest_1139,Le Saint Placide,5,1,,,https://www.st-placide.com/reserver/,2026-12-04,confirmed,"Days without times; ""ouvert du mardi soir au samedi pour le déjeuner et le dîner"". Tuesday dinner left out because other pages say closed Monday and Tuesday. Annual closure 1 to 18 January 2027"
+rest_1139,Le Saint Placide,5,2,,,https://www.st-placide.com/reserver/,2026-12-04,confirmed,"Days without times; ""ouvert du mardi soir au samedi pour le déjeuner et le dîner"". Tuesday dinner left out because other pages say closed Monday and Tuesday. Annual closure 1 to 18 January 2027"
+rest_1139,Le Saint Placide,6,1,,,https://www.st-placide.com/reserver/,2026-12-04,confirmed,"Days without times; ""ouvert du mardi soir au samedi pour le déjeuner et le dîner"". Tuesday dinner left out because other pages say closed Monday and Tuesday. Annual closure 1 to 18 January 2027"
+rest_1139,Le Saint Placide,6,2,,,https://www.st-placide.com/reserver/,2026-12-04,confirmed,"Days without times; ""ouvert du mardi soir au samedi pour le déjeuner et le dîner"". Tuesday dinner left out because other pages say closed Monday and Tuesday. Annual closure 1 to 18 January 2027"
+rest_1167,René et Maxime Meilleur,4,1,12:00,13:45,https://www.la-bouitte.com/fr/restaurant/carte-et-menus.html,2026-12-04,confirmed,Seasonal: winter season 5 December 2026 to 18 April 2027
+rest_1167,René et Maxime Meilleur,5,1,12:00,13:45,https://www.la-bouitte.com/fr/restaurant/carte-et-menus.html,2026-12-04,confirmed,Seasonal: winter season 5 December 2026 to 18 April 2027
+rest_1167,René et Maxime Meilleur,6,1,12:00,13:45,https://www.la-bouitte.com/fr/restaurant/carte-et-menus.html,2026-12-04,confirmed,Seasonal: winter season 5 December 2026 to 18 April 2027
+rest_1167,René et Maxime Meilleur,7,1,12:00,13:45,https://www.la-bouitte.com/fr/restaurant/carte-et-menus.html,2026-12-04,confirmed,Seasonal: winter season 5 December 2026 to 18 April 2027
+rest_1167,René et Maxime Meilleur,1,1,12:00,13:45,https://www.la-bouitte.com/fr/restaurant/carte-et-menus.html,2026-12-04,confirmed,Seasonal: winter season 5 December 2026 to 18 April 2027
+rest_1167,René et Maxime Meilleur,3,2,19:15,20:45,https://www.la-bouitte.com/fr/restaurant/carte-et-menus.html,2026-12-04,confirmed,Seasonal: winter season 5 December 2026 to 18 April 2027
+rest_1167,René et Maxime Meilleur,4,2,19:15,20:45,https://www.la-bouitte.com/fr/restaurant/carte-et-menus.html,2026-12-04,confirmed,Seasonal: winter season 5 December 2026 to 18 April 2027
+rest_1167,René et Maxime Meilleur,5,2,19:15,20:45,https://www.la-bouitte.com/fr/restaurant/carte-et-menus.html,2026-12-04,confirmed,Seasonal: winter season 5 December 2026 to 18 April 2027
+rest_1167,René et Maxime Meilleur,6,2,19:15,20:45,https://www.la-bouitte.com/fr/restaurant/carte-et-menus.html,2026-12-04,confirmed,Seasonal: winter season 5 December 2026 to 18 April 2027
+rest_1167,René et Maxime Meilleur,7,2,19:15,20:45,https://www.la-bouitte.com/fr/restaurant/carte-et-menus.html,2026-12-04,confirmed,Seasonal: winter season 5 December 2026 to 18 April 2027
+rest_1167,René et Maxime Meilleur,1,2,19:15,20:45,https://www.la-bouitte.com/fr/restaurant/carte-et-menus.html,2026-12-04,confirmed,Seasonal: winter season 5 December 2026 to 18 April 2027
+rest_1166,Le Clocher des Pères,4,1,,,https://www.chambres-d-hote-maurienne-le-clocher-des-peres.fr/fr/p_25_restaurant-le-clocher-des-peres-la-chambre.php,2026-12-04,confirmed,"Days given without times: ""Le jeudi midi et soir, Le vendredi midi et soir, Le samedi midi et soir"""
+rest_1166,Le Clocher des Pères,4,2,,,https://www.chambres-d-hote-maurienne-le-clocher-des-peres.fr/fr/p_25_restaurant-le-clocher-des-peres-la-chambre.php,2026-12-04,confirmed,"Days given without times: ""Le jeudi midi et soir, Le vendredi midi et soir, Le samedi midi et soir"""
+rest_1166,Le Clocher des Pères,5,1,,,https://www.chambres-d-hote-maurienne-le-clocher-des-peres.fr/fr/p_25_restaurant-le-clocher-des-peres-la-chambre.php,2026-12-04,confirmed,"Days given without times: ""Le jeudi midi et soir, Le vendredi midi et soir, Le samedi midi et soir"""
+rest_1166,Le Clocher des Pères,5,2,,,https://www.chambres-d-hote-maurienne-le-clocher-des-peres.fr/fr/p_25_restaurant-le-clocher-des-peres-la-chambre.php,2026-12-04,confirmed,"Days given without times: ""Le jeudi midi et soir, Le vendredi midi et soir, Le samedi midi et soir"""
+rest_1166,Le Clocher des Pères,6,1,,,https://www.chambres-d-hote-maurienne-le-clocher-des-peres.fr/fr/p_25_restaurant-le-clocher-des-peres-la-chambre.php,2026-12-04,confirmed,"Days given without times: ""Le jeudi midi et soir, Le vendredi midi et soir, Le samedi midi et soir"""
+rest_1166,Le Clocher des Pères,6,2,,,https://www.chambres-d-hote-maurienne-le-clocher-des-peres.fr/fr/p_25_restaurant-le-clocher-des-peres-la-chambre.php,2026-12-04,confirmed,"Days given without times: ""Le jeudi midi et soir, Le vendredi midi et soir, Le samedi midi et soir"""
+rest_1218,Le Gindreau,3,1,,,https://www.legindreau.com/infos-pratiques,2026-12-04,confirmed,"Seasonal, September to December schedule; days given without times"
+rest_1218,Le Gindreau,4,1,,,https://www.legindreau.com/infos-pratiques,2026-12-04,confirmed,"Seasonal, September to December schedule; days given without times"
+rest_1218,Le Gindreau,4,2,,,https://www.legindreau.com/infos-pratiques,2026-12-04,confirmed,"Seasonal, September to December schedule; days given without times"
+rest_1218,Le Gindreau,5,1,,,https://www.legindreau.com/infos-pratiques,2026-12-04,confirmed,"Seasonal, September to December schedule; days given without times"
+rest_1218,Le Gindreau,5,2,,,https://www.legindreau.com/infos-pratiques,2026-12-04,confirmed,"Seasonal, September to December schedule; days given without times"
+rest_1218,Le Gindreau,6,1,,,https://www.legindreau.com/infos-pratiques,2026-12-04,confirmed,"Seasonal, September to December schedule; days given without times"
+rest_1218,Le Gindreau,6,2,,,https://www.legindreau.com/infos-pratiques,2026-12-04,confirmed,"Seasonal, September to December schedule; days given without times"
+rest_1218,Le Gindreau,7,1,,,https://www.legindreau.com/infos-pratiques,2026-12-04,confirmed,"Seasonal, September to December schedule; days given without times"
+rest_1136,Le Coquillage,2,1,,,https://www.maisons-de-bricourt.com/fr/page/le-coquillage,2026-12-04,confirmed,"Days given without times: ""ouvert du mardi au samedi pour le déjeuner et le dîner"""
+rest_1136,Le Coquillage,2,2,,,https://www.maisons-de-bricourt.com/fr/page/le-coquillage,2026-12-04,confirmed,"Days given without times: ""ouvert du mardi au samedi pour le déjeuner et le dîner"""
+rest_1136,Le Coquillage,3,1,,,https://www.maisons-de-bricourt.com/fr/page/le-coquillage,2026-12-04,confirmed,"Days given without times: ""ouvert du mardi au samedi pour le déjeuner et le dîner"""
+rest_1136,Le Coquillage,3,2,,,https://www.maisons-de-bricourt.com/fr/page/le-coquillage,2026-12-04,confirmed,"Days given without times: ""ouvert du mardi au samedi pour le déjeuner et le dîner"""
+rest_1136,Le Coquillage,4,1,,,https://www.maisons-de-bricourt.com/fr/page/le-coquillage,2026-12-04,confirmed,"Days given without times: ""ouvert du mardi au samedi pour le déjeuner et le dîner"""
+rest_1136,Le Coquillage,4,2,,,https://www.maisons-de-bricourt.com/fr/page/le-coquillage,2026-12-04,confirmed,"Days given without times: ""ouvert du mardi au samedi pour le déjeuner et le dîner"""
+rest_1136,Le Coquillage,5,1,,,https://www.maisons-de-bricourt.com/fr/page/le-coquillage,2026-12-04,confirmed,"Days given without times: ""ouvert du mardi au samedi pour le déjeuner et le dîner"""
+rest_1136,Le Coquillage,5,2,,,https://www.maisons-de-bricourt.com/fr/page/le-coquillage,2026-12-04,confirmed,"Days given without times: ""ouvert du mardi au samedi pour le déjeuner et le dîner"""
+rest_1136,Le Coquillage,6,1,,,https://www.maisons-de-bricourt.com/fr/page/le-coquillage,2026-12-04,confirmed,"Days given without times: ""ouvert du mardi au samedi pour le déjeuner et le dîner"""
+rest_1136,Le Coquillage,6,2,,,https://www.maisons-de-bricourt.com/fr/page/le-coquillage,2026-12-04,confirmed,"Days given without times: ""ouvert du mardi au samedi pour le déjeuner et le dîner"""
+rest_0903,Bacôve,,,,,https://restaurant-bacove.com/fr/,2026-12-04,unclear,"No opening days or times found on the site; homepage says it receives guests ""au déjeuner comme au dîner""; Baudequin lunch menu Wednesday to Friday lunch"
+rest_1278,La Table de Pierre,2,2,19:00,22:00,https://www.lemasdepierre.com/restaurants-bars/restaurant-table-de-pierre/,2026-12-04,confirmed,Closed until 17 March 2027
+rest_1278,La Table de Pierre,3,2,19:00,22:00,https://www.lemasdepierre.com/restaurants-bars/restaurant-table-de-pierre/,2026-12-04,confirmed,Closed until 17 March 2027
+rest_1278,La Table de Pierre,4,2,19:00,22:00,https://www.lemasdepierre.com/restaurants-bars/restaurant-table-de-pierre/,2026-12-04,confirmed,Closed until 17 March 2027
+rest_1278,La Table de Pierre,5,2,19:00,22:00,https://www.lemasdepierre.com/restaurants-bars/restaurant-table-de-pierre/,2026-12-04,confirmed,Closed until 17 March 2027
+rest_1278,La Table de Pierre,6,2,19:00,22:00,https://www.lemasdepierre.com/restaurants-bars/restaurant-table-de-pierre/,2026-12-04,confirmed,Closed until 17 March 2027
+rest_1359,La Table de Cédric Béchade - L'Auberge Basque,4,2,19:15,21:30,https://www.aubergebasque.com/horaires-ouvertures/,2026-12-04,confirmed,Gastronomic dinner Thursday to Saturday; closed 12 to 26 December 2026 and 3 to 21 January 2027 (homepage gives 12 to 25 December and 4 to 22 January). Café Basque lunch 12h15 to 13h30 Thursday to Sunday not included
+rest_1359,La Table de Cédric Béchade - L'Auberge Basque,5,2,19:15,21:30,https://www.aubergebasque.com/horaires-ouvertures/,2026-12-04,confirmed,Gastronomic dinner Thursday to Saturday; closed 12 to 26 December 2026 and 3 to 21 January 2027 (homepage gives 12 to 25 December and 4 to 22 January). Café Basque lunch 12h15 to 13h30 Thursday to Sunday not included
+rest_1359,La Table de Cédric Béchade - L'Auberge Basque,6,2,19:15,21:30,https://www.aubergebasque.com/horaires-ouvertures/,2026-12-04,confirmed,Gastronomic dinner Thursday to Saturday; closed 12 to 26 December 2026 and 3 to 21 January 2027 (homepage gives 12 to 25 December and 4 to 22 January). Café Basque lunch 12h15 to 13h30 Thursday to Sunday not included
+rest_1562,La Pomme d'Api,2,1,12:30,13:30,https://www.lapommedapi.com/fr/restaurant-la-pomme-dapi/,2026-12-04,confirmed,Sundays lunch and dinner added in July and August
+rest_1562,La Pomme d'Api,2,2,19:30,20:45,https://www.lapommedapi.com/fr/restaurant-la-pomme-dapi/,2026-12-04,confirmed,
+rest_1562,La Pomme d'Api,3,1,12:30,13:30,https://www.lapommedapi.com/fr/restaurant-la-pomme-dapi/,2026-12-04,confirmed,Sundays lunch and dinner added in July and August
+rest_1562,La Pomme d'Api,3,2,19:30,20:45,https://www.lapommedapi.com/fr/restaurant-la-pomme-dapi/,2026-12-04,confirmed,
+rest_1562,La Pomme d'Api,4,1,12:30,13:30,https://www.lapommedapi.com/fr/restaurant-la-pomme-dapi/,2026-12-04,confirmed,Sundays lunch and dinner added in July and August
+rest_1562,La Pomme d'Api,4,2,19:30,20:45,https://www.lapommedapi.com/fr/restaurant-la-pomme-dapi/,2026-12-04,confirmed,
+rest_1562,La Pomme d'Api,5,1,12:30,13:30,https://www.lapommedapi.com/fr/restaurant-la-pomme-dapi/,2026-12-04,confirmed,Sundays lunch and dinner added in July and August
+rest_1562,La Pomme d'Api,5,2,19:30,20:45,https://www.lapommedapi.com/fr/restaurant-la-pomme-dapi/,2026-12-04,confirmed,
+rest_1562,La Pomme d'Api,6,1,12:30,13:30,https://www.lapommedapi.com/fr/restaurant-la-pomme-dapi/,2026-12-04,confirmed,Sundays lunch and dinner added in July and August
+rest_1562,La Pomme d'Api,6,2,19:30,20:45,https://www.lapommedapi.com/fr/restaurant-la-pomme-dapi/,2026-12-04,confirmed,
+rest_1133,Cédric Burtin,,,,,https://cedricburtin.com/fr/,2026-12-04,unclear,No opening days or times found; menus mention lunch Wednesday to Friday (Rouage n°5) and Wednesday and Thursday evening (under-35 menu)
+rest_1255,L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid,2,2,,,https://www.aubergesaintremy.com/fr/,2026-12-04,confirmed,"Days given without times: ""ouvert du mardi au samedi pour le dîner, du Jeudi au samedi pour le déjeuner""; annual closure 10 January to 3 March 2027"
+rest_1255,L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid,3,2,,,https://www.aubergesaintremy.com/fr/,2026-12-04,confirmed,"Days given without times: ""ouvert du mardi au samedi pour le dîner, du Jeudi au samedi pour le déjeuner""; annual closure 10 January to 3 March 2027"
+rest_1255,L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid,4,2,,,https://www.aubergesaintremy.com/fr/,2026-12-04,confirmed,"Days given without times: ""ouvert du mardi au samedi pour le dîner, du Jeudi au samedi pour le déjeuner""; annual closure 10 January to 3 March 2027"
+rest_1255,L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid,5,2,,,https://www.aubergesaintremy.com/fr/,2026-12-04,confirmed,"Days given without times: ""ouvert du mardi au samedi pour le dîner, du Jeudi au samedi pour le déjeuner""; annual closure 10 January to 3 March 2027"
+rest_1255,L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid,6,2,,,https://www.aubergesaintremy.com/fr/,2026-12-04,confirmed,"Days given without times: ""ouvert du mardi au samedi pour le dîner, du Jeudi au samedi pour le déjeuner""; annual closure 10 January to 3 March 2027"
+rest_1255,L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid,4,1,,,https://www.aubergesaintremy.com/fr/,2026-12-04,confirmed,Days given without times; annual closure 10 January to 3 March 2027
+rest_1255,L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid,5,1,,,https://www.aubergesaintremy.com/fr/,2026-12-04,confirmed,Days given without times; annual closure 10 January to 3 March 2027
+rest_1255,L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid,6,1,,,https://www.aubergesaintremy.com/fr/,2026-12-04,confirmed,Days given without times; annual closure 10 January to 3 March 2027
+rest_1563,La Table de Tourrel,,,,,https://www.detourrel.com/fr/restaurant/,2026-12-04,unclear,No restaurant content on the site; possible rename or closure
+rest_1188,Maltacina,1,1,12:00,15:00,https://www.maltacina.com/,2026-12-04,confirmed,Closed Tuesday and Wednesday
+rest_1188,Maltacina,1,2,19:00,23:00,https://www.maltacina.com/,2026-12-04,confirmed,
+rest_1188,Maltacina,4,1,12:00,15:00,https://www.maltacina.com/,2026-12-04,confirmed,Closed Tuesday and Wednesday
+rest_1188,Maltacina,4,2,19:00,23:00,https://www.maltacina.com/,2026-12-04,confirmed,
+rest_1188,Maltacina,5,1,12:00,15:00,https://www.maltacina.com/,2026-12-04,confirmed,Closed Tuesday and Wednesday
+rest_1188,Maltacina,5,2,19:00,23:00,https://www.maltacina.com/,2026-12-04,confirmed,
+rest_1188,Maltacina,6,1,12:00,15:00,https://www.maltacina.com/,2026-12-04,confirmed,Closed Tuesday and Wednesday
+rest_1188,Maltacina,6,2,19:00,23:00,https://www.maltacina.com/,2026-12-04,confirmed,
+rest_1188,Maltacina,7,1,12:00,15:00,https://www.maltacina.com/,2026-12-04,confirmed,Closed Tuesday and Wednesday
+rest_1188,Maltacina,7,2,19:00,23:00,https://www.maltacina.com/,2026-12-04,confirmed,
+rest_1331,Arnaud Donckele & Maxime Frédéric at Louis Vuitton,,,,,,2026-12-04,unclear,No website in the input

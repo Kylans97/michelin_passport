@@ -1,0 +1,9 @@
+restaurant_code,name,weekday,slot,wording,first_time,last_time,quote,source_url,checked_on,certainty,notes
+rest_0963,Datil,1,2,arrival,19:15,20:45,Horaires d'ouverture (heures d'arrivée) Du lundi au vendredi de 19h15 à 20h45,https://www.datil-restaurant.fr/,2026-12-04,confirmed,
+rest_0963,Datil,2,2,arrival,19:15,20:45,Horaires d'ouverture (heures d'arrivée) Du lundi au vendredi de 19h15 à 20h45,https://www.datil-restaurant.fr/,2026-12-04,confirmed,
+rest_0963,Datil,3,2,arrival,19:15,20:45,Horaires d'ouverture (heures d'arrivée) Du lundi au vendredi de 19h15 à 20h45,https://www.datil-restaurant.fr/,2026-12-04,confirmed,
+rest_0963,Datil,4,2,arrival,19:15,20:45,Horaires d'ouverture (heures d'arrivée) Du lundi au vendredi de 19h15 à 20h45,https://www.datil-restaurant.fr/,2026-12-04,confirmed,
+rest_0963,Datil,5,2,arrival,19:15,20:45,Horaires d'ouverture (heures d'arrivée) Du lundi au vendredi de 19h15 à 20h45,https://www.datil-restaurant.fr/,2026-12-04,confirmed,
+rest_0963,Datil,3,1,arrival,12:15,13:30,Horaires d'ouverture (heures d'arrivée) Du mercredi au vendredi de 12h15 à 13h30,https://www.datil-restaurant.fr/,2026-12-04,confirmed,Also open for lunch on 22 and 29 December
+rest_0963,Datil,4,1,arrival,12:15,13:30,Horaires d'ouverture (heures d'arrivée) Du mercredi au vendredi de 12h15 à 13h30,https://www.datil-restaurant.fr/,2026-12-04,confirmed,Also open for lunch on 22 and 29 December
+rest_0963,Datil,5,1,arrival,12:15,13:30,Horaires d'ouverture (heures d'arrivée) Du mercredi au vendredi de 12h15 à 13h30,https://www.datil-restaurant.fr/,2026-12-04,confirmed,Also open for lunch on 22 and 29 December

@@ -1,0 +1,126 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1544,Auberge du Pont,lunch_menu,Menu « Retour du Marché »,43,€,3,,,,https://auberge-du-pont.com/menus/,2026-12-04,confirmed,"Lunch only Tue, Thu, Fri except public holidays; entrée, plat, fromage ou dessert"
+rest_1544,Auberge du Pont,dinner_menu,Menu « D’Ici et d’Ailleurs »,73,€,3,,,,https://auberge-du-pont.com/menus/,2026-12-04,confirmed,"Starter, main, dessert; service days not restricted on page; cheese 12 € supplement"
+rest_1544,Auberge du Pont,dinner_menu,Balade des côtes Bretonnes aux monts d’Auvergne en 4 étapes,125,€,4,,,,https://auberge-du-pont.com/menus/,2026-12-04,confirmed,
+rest_1544,Auberge du Pont,pairing,Balade en 4 étapes avec accord mets-vins,170,€,4,,yes,,https://auberge-du-pont.com/menus/,2026-12-04,confirmed,Total price of the 4-step menu with 4 glasses of 10 cl
+rest_1544,Auberge du Pont,dinner_menu,Le voyage en 7 étapes,175,€,7,,,,https://auberge-du-pont.com/menus/,2026-12-04,confirmed,Served to the whole table
+rest_1544,Auberge du Pont,pairing,Le voyage en 7 étapes avec accord mets-vins,235,€,7,,yes,,https://auberge-du-pont.com/menus/,2026-12-04,confirmed,Total price of the 7-step menu with 6 glasses of 8 cl
+rest_1545,L'Or Q'idée,lunch_menu,L'instant de L'or Q'idée,62,€,3,,,,https://www.lorqidee.fr/carte,2026-12-04,confirmed,"Lunch only Tue, Wed, Thu except public holidays"
+rest_1545,L'Or Q'idée,dinner_menu,Menu dégustation Carte Blanche en 6 services,120,€,6,,,,https://www.lorqidee.fr/carte,2026-12-04,confirmed,"Lunch and dinner, whole table; blue lobster supplement 22 €"
+rest_1545,L'Or Q'idée,pairing,L’accord mets & vins (6 verres de 7 cl),60,€,,,yes,,https://www.lorqidee.fr/carte,2026-12-04,confirmed,For the tasting menu
+rest_1546,Avel Vor,lunch_menu,Menu du marché,42,€,,,,,https://www.avelvor.com/menus/,2026-12-04,confirmed,"Lunch Wed to Fri, September to June, excluding school holidays and public holidays"
+rest_1546,Avel Vor,dinner_menu,Menu premiers pas,75,€,,,,,https://www.avelvor.com/menus/,2026-12-04,confirmed,Whole table
+rest_1546,Avel Vor,pairing,Menu premiers pas en harmonie des vins,110,€,,,yes,,https://www.avelvor.com/menus/,2026-12-04,confirmed,Total price of menu with wines
+rest_1546,Avel Vor,dinner_menu,Menu saveurs,95,€,,,,,https://www.avelvor.com/menus/,2026-12-04,confirmed,Whole table
+rest_1546,Avel Vor,pairing,Menu saveurs en harmonie des vins,155,€,,,yes,,https://www.avelvor.com/menus/,2026-12-04,confirmed,Total price of menu with wines
+rest_1546,Avel Vor,dinner_menu,Menu dégustation,130,€,,,,,https://www.avelvor.com/menus/,2026-12-04,confirmed,Whole table
+rest_1546,Avel Vor,pairing,Menu dégustation en harmonie des vins,200,€,,,yes,,https://www.avelvor.com/menus/,2026-12-04,confirmed,Total price of menu with wines
+rest_1364,Le Charlie,dinner_menu,Au coeur de l'automne en 5 temps,115.00,€,5,,,,https://menus.fr/porticcio/le-charlie,2026-12-04,confirmed,An 8-course version is listed but its price was not shown in the page text
+rest_1365,Casadelmar,dinner_menu,Menu Découverte,230,€,4,,,,https://www.casadelmar.fr/uploads/menus_casadelmar_fr_avec_prix_85_.pdf,2026-12-04,confirmed,
+rest_1365,Casadelmar,dinner_menu,Menu Création et Passion,290,€,7,,,,https://www.casadelmar.fr/uploads/menus_casadelmar_fr_avec_prix_85_.pdf,2026-12-04,confirmed,
+rest_1547,Restaurant de la Loire,lunch_menu,Déjeuner,48,€,3,,,,https://www.restaurantdelaloire.fr/,2026-12-04,confirmed,"Lunch only, not weekends or public holidays"
+rest_1547,Restaurant de la Loire,pairing,Déjeuner avec l'accord mets & vins,80,€,3,,yes,,https://www.restaurantdelaloire.fr/,2026-12-04,confirmed,Total with pairing
+rest_1547,Restaurant de la Loire,dinner_menu,A l'ombre des Tilleuls,98,€,5,,,,https://www.restaurantdelaloire.fr/,2026-12-04,confirmed,
+rest_1547,Restaurant de la Loire,pairing,A l'ombre des Tilleuls avec l'accord mets & vins,158,€,5,,yes,,https://www.restaurantdelaloire.fr/,2026-12-04,confirmed,Total with pairing
+rest_1547,Restaurant de la Loire,dinner_menu,Promenade Roannaise,118,€,6,,,,https://www.restaurantdelaloire.fr/,2026-12-04,confirmed,
+rest_1547,Restaurant de la Loire,pairing,Promenade Roannaise avec l'accord mets & vins,188,€,6,,yes,,https://www.restaurantdelaloire.fr/,2026-12-04,confirmed,Total with pairing
+rest_1547,Restaurant de la Loire,dinner_menu,Bords de Loire,128,€,7,,,,https://www.restaurantdelaloire.fr/,2026-12-04,confirmed,
+rest_1547,Restaurant de la Loire,pairing,Bords de Loire avec l'accord mets & vins,208,€,7,,yes,,https://www.restaurantdelaloire.fr/,2026-12-04,confirmed,Total with pairing
+rest_1547,Restaurant de la Loire,other,Première Table,100,€,4,,yes,,https://www.restaurantdelaloire.fr/,2026-12-04,confirmed,Reserved for guests under 35; wine pairing or soft drinks included
+rest_1103,Auberge de la Charme,lunch_menu,"Menu sur-mesure, service en 3 escales",65,€,3,yes,no,,https://aubergedelacharme.com/fr/nos-menus.html,2026-12-04,confirmed,"Thursday, Friday and Saturday lunch only"
+rest_1103,Auberge de la Charme,dinner_menu,"Menu sur-mesure, service en 5 escales",95,€,5,yes,no,,https://aubergedelacharme.com/fr/nos-menus.html,2026-12-04,confirmed,Lunch and dinner
+rest_1103,Auberge de la Charme,dinner_menu,"Menu sur-mesure, service en 7 escales",130,€,7,yes,no,,https://aubergedelacharme.com/fr/nos-menus.html,2026-12-04,confirmed,Lunch and dinner
+rest_1103,Auberge de la Charme,other,Menu Sur-Mesure Table de 6 personnes,150,€,,yes,no,,https://aubergedelacharme.com/fr/nos-menus.html,2026-12-04,confirmed,Private room guaranteed; 215 € per person with a selection of wines by the glass
+rest_1103,Auberge de la Charme,other,Menu Sur-Mesure Table de 8 personnes,140,€,,yes,no,,https://aubergedelacharme.com/fr/nos-menus.html,2026-12-04,confirmed,Private room guaranteed; 205 € per person with wines by the glass
+rest_1103,Auberge de la Charme,other,Menu Sur-Mesure Table de 10 personnes,130,€,,yes,no,,https://aubergedelacharme.com/fr/nos-menus.html,2026-12-04,confirmed,Private room guaranteed; 190 € per person with wines by the glass
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,lunch_menu,Menu du déjeuner,69,€,,,,,https://maison-chenet.com/fr/carte-et-menu.html,2026-12-04,confirmed,"Wednesday, Thursday and Friday lunch only, except public holidays"
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,dinner_menu,Menu Inspiration Père et Fils,120,€,,,,,https://maison-chenet.com/media/original/menu-041226.pdf,2026-12-04,confirmed,"Two amuse-bouches, a starter, fish or meat, and a dessert"
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,dinner_menu,Menu Inspiration Père et Fils,145,€,,,,,https://maison-chenet.com/media/original/menu-041226.pdf,2026-12-04,confirmed,"Two amuse-bouches, a starter, fish and meat, and a dessert"
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,dinner_menu,Menu Confiance en 9 services,180,€,9,,,,https://maison-chenet.com/media/original/menu-041226.pdf,2026-12-04,confirmed,Served to the whole table
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,pairing,"Accord menu Inspiration, 4 verres de vin (8cl)",55,€,,,yes,,https://maison-chenet.com/media/original/menu-041226.pdf,2026-12-04,confirmed,
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,pairing,"Accord menu Inspiration, 5 verres de vin (8cl)",68,€,,,yes,,https://maison-chenet.com/media/original/menu-041226.pdf,2026-12-04,confirmed,
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,pairing,"Accord menu Confiance, 6 verres de vin (8cl)",80,€,,,yes,,https://maison-chenet.com/media/original/menu-041226.pdf,2026-12-04,confirmed,
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,pairing,"Accord menu Confiance, 8 verres de vin (8cl)",95,€,,,yes,,https://maison-chenet.com/media/original/menu-041226.pdf,2026-12-04,confirmed,
+rest_1131,La Table du Grapiot,dinner_menu,Menu Découverte,65,€,3,,,,https://legrapiot.com/media/original/menu-grapiot-12-v1.pdf,2026-12-04,confirmed,No changes possible on this menu
+rest_1131,La Table du Grapiot,dinner_menu,Menu Connaisseur,85,€,5,,,,https://legrapiot.com/media/original/menu-grapiot-12-v1.pdf,2026-12-04,confirmed,
+rest_1131,La Table du Grapiot,dinner_menu,Menu Expérience,98,€,6,,,,https://legrapiot.com/media/original/menu-grapiot-12-v1.pdf,2026-12-04,confirmed,
+rest_1341,La Maison Despouès,dinner_menu,Voyage à l’aveugle en 4 plats,55,€,4,,,,https://lamaisondespoues.fr/la-carte-2/menu-du-jour/,2026-12-04,confirmed,Lunch and dinner
+rest_1341,La Maison Despouès,dinner_menu,Voyage à l’aveugle en 5 plats,77,€,5,,,,https://lamaisondespoues.fr/la-carte-2/menu-du-jour/,2026-12-04,confirmed,Lunch and dinner
+rest_1341,La Maison Despouès,dinner_menu,Voyage à l’aveugle en 7 plats,99,€,7,,,,https://lamaisondespoues.fr/la-carte-2/menu-du-jour/,2026-12-04,confirmed,Lunch and dinner
+rest_1341,La Maison Despouès,pairing,Accord mets et boissons en 3 verres,30,€,,,yes,,https://lamaisondespoues.fr/la-carte-2/menu-du-jour/,2026-12-04,confirmed,
+rest_1341,La Maison Despouès,pairing,Accord mets et boissons en 4 verres,40,€,,,yes,,https://lamaisondespoues.fr/la-carte-2/menu-du-jour/,2026-12-04,confirmed,
+rest_1341,La Maison Despouès,pairing,Accord mets et boissons en 5 verres,50,€,,,yes,,https://lamaisondespoues.fr/la-carte-2/menu-du-jour/,2026-12-04,confirmed,
+rest_1341,La Maison Despouès,lunch_menu,Menu du midi en trois plats,44,€,3,,,,https://lamaisondespoues.fr/la-carte-2/menu-du-jour/,2026-12-04,confirmed,Lunch only Thu to Mon except Sunday and public holidays; dated 26 Nov to 7 Dec 2026
+rest_1341,La Maison Despouès,lunch_menu,Menu du midi en quatre plats,52,€,4,,,,https://lamaisondespoues.fr/la-carte-2/menu-du-jour/,2026-12-04,confirmed,Same conditions
+rest_1341,La Maison Despouès,lunch_menu,Menu du midi en cinq plats,60,€,5,,,,https://lamaisondespoues.fr/la-carte-2/menu-du-jour/,2026-12-04,confirmed,Same conditions
+rest_1548,Aumì,lunch_menu,Menu 3 temps,60,€,3,,,,https://www.aumirestaurant.com/menu,2026-12-04,confirmed,Weekday lunch only; cheese supplement 15 €
+rest_1548,Aumì,dinner_menu,Menu 5 temps « Carte Blanche »,85,€,5,,,,https://www.aumirestaurant.com/menu,2026-12-04,confirmed,
+rest_1548,Aumì,dinner_menu,Menu 7 temps « Carte Blanche »,115,€,7,,,,https://www.aumirestaurant.com/menu,2026-12-04,confirmed,
+rest_1429,Le Skiff Club,dinner_menu,2 plats,180,€,2,,no,,https://haaitza.com/wp-content/uploads/27-11-2026-menu-skiffclub-fr.pdf,2026-12-04,confirmed,Lunch (Saturday) and dinner; drinks not included
+rest_1429,Le Skiff Club,dinner_menu,3 plats,230,€,3,,no,,https://haaitza.com/wp-content/uploads/27-11-2026-menu-skiffclub-fr.pdf,2026-12-04,confirmed,
+rest_1429,Le Skiff Club,dinner_menu,4 plats,270,€,4,,no,,https://haaitza.com/wp-content/uploads/27-11-2026-menu-skiffclub-fr.pdf,2026-12-04,confirmed,
+rest_1175,Allium,lunch_menu,Passion du terroir,45,€,3,,,,https://www.restaurant-allium.fr/fr/menu-restaurant-allium.html,2026-12-04,confirmed,"Tuesday to Friday lunch, not public holidays; up to 10 people"
+rest_1175,Allium,lunch_menu,Au fil des saisons,62,€,3,,,,https://www.restaurant-allium.fr/fr/menu-restaurant-allium.html,2026-12-04,unclear,"Menu card says 62 €, summary list on the same page says 58 €. Lunch Tue to Fri"
+rest_1175,Allium,dinner_menu,Allium,94,€,,,,,https://www.restaurant-allium.fr/fr/menu-restaurant-allium.html,2026-12-04,confirmed,Lunch and dinner
+rest_1175,Allium,dinner_menu,Effet Mer,145,€,,,,,https://www.restaurant-allium.fr/fr/menu-restaurant-allium.html,2026-12-04,unclear,"Menu card says 145 €, summary list on the same page says 142 €. Lunch and dinner"
+rest_1316,En Pleine Nature,lunch_menu,Entrée / plat / dessert,52,€,3,,,,https://www.en-pleine-nature.com/,2026-12-04,confirmed,Lunch
+rest_1316,En Pleine Nature,lunch_menu,Entrée / 2 plats (mer & terre) / Dessert,65,€,4,,,,https://www.en-pleine-nature.com/,2026-12-04,confirmed,Lunch
+rest_1316,En Pleine Nature,pairing,"Accord mets/vins (3 verres de 10 cl), déjeuner",40,€,,,yes,supplement,https://www.en-pleine-nature.com/,2026-12-04,confirmed,Added to the lunch menu; non-alcoholic pairing +35 €
+rest_1316,En Pleine Nature,dinner_menu,Menu « JARDIN et CUEILLETTES » en 5 services,90,€,5,,,,https://www.en-pleine-nature.com/,2026-12-04,confirmed,"Dinner; plant-centred, not vegetarian"
+rest_1316,En Pleine Nature,dinner_menu,Menu « TERRITOIRE D’ICI » en 5 services,105,€,5,,,,https://www.en-pleine-nature.com/,2026-12-04,confirmed,Dinner
+rest_1316,En Pleine Nature,pairing,"Accord mets/vins (4 verres de 10 cl), dîner",50,€,,,yes,supplement,https://www.en-pleine-nature.com/,2026-12-04,confirmed,Added to a dinner menu; non-alcoholic pairing +40 €
+rest_1336,La Voile - La Réserve Ramatuelle,dinner_menu,Menu Dégustation,350,€,,,,,https://www.lareserve-ramatuelle.com/wp-content/uploads/2026/09/lrr_restaurant_lavoile_fr_a4_sept26.pdf,2026-12-04,confirmed,"Served to the whole table; September 2026 menu, restaurant closed until May 2027"
+rest_1336,La Voile - La Réserve Ramatuelle,dinner_menu,Menu Découverte,275,€,,,,,https://www.lareserve-ramatuelle.com/wp-content/uploads/2026/09/lrr_restaurant_lavoile_fr_a4_sept26.pdf,2026-12-04,confirmed,Served to the whole table
+rest_1336,La Voile - La Réserve Ramatuelle,dinner_menu,Menu Jardin,195,€,,,,,https://www.lareserve-ramatuelle.com/wp-content/uploads/2026/09/lrr_restaurant_lavoile_fr_a4_sept26.pdf,2026-12-04,unclear,PDF text order puts 195 € after the Menu Jardin heading and a dish list; pairing of price to menu not certain from extracted text
+rest_0919,Arbane,dinner_menu,Le Millésimé,290,€,6,,,,https://www.arbane-philippe-mille.com/en,2026-12-04,confirmed,Lunch and dinner; whole table
+rest_0919,Arbane,pairing,Le Millésimé food & champagne pairing,200,€,,,yes,,https://www.arbane-philippe-mille.com/en,2026-12-04,confirmed,Non-alcoholic pairing 120 €
+rest_0919,Arbane,dinner_menu,L'âme de la Champagne,190,€,5,,,,https://www.arbane-philippe-mille.com/en,2026-12-04,confirmed,Lunch and dinner
+rest_0919,Arbane,pairing,L'âme de la Champagne food & wine pairing,120,€,,,yes,,https://www.arbane-philippe-mille.com/en,2026-12-04,confirmed,Non-alcoholic pairing 80 €
+rest_0919,Arbane,dinner_menu,Ode à la vigne,250,€,6,,,,https://www.arbane-philippe-mille.com/en,2026-12-04,confirmed,Dinner only
+rest_0919,Arbane,pairing,Ode à la vigne food & wine pairing,160,€,,,yes,,https://www.arbane-philippe-mille.com/en,2026-12-04,confirmed,Non-alcoholic pairing 120 €
+rest_0919,Arbane,lunch_menu,Premier Cru,80,€,3,,,,https://www.arbane-philippe-mille.com/en,2026-12-04,confirmed,Lunch Monday to Friday except public holidays
+rest_0919,Arbane,dinner_menu,Expression végétale,150,€,5,,,,https://www.arbane-philippe-mille.com/en,2026-12-04,confirmed,"Lunch and dinner; plant-based ('vegetal'), not labelled vegetarian"
+rest_0919,Arbane,pairing,Expression végétale food & wine pairing,120,€,,,yes,,https://www.arbane-philippe-mille.com/en,2026-12-04,confirmed,Non-alcoholic pairing 80 €
+rest_0918,Le Millénaire,lunch_menu,La Douzième Heure,75,€,3,,,,https://www.restaurant-lemillenaire.com/nos-menus/,2026-12-04,confirmed,Lunch Tue to Fri except public holidays
+rest_0918,Le Millénaire,pairing,La Douzième Heure accords mets et vins,40,€,,,yes,,https://www.restaurant-lemillenaire.com/nos-menus/,2026-12-04,confirmed,
+rest_0918,Le Millénaire,dinner_menu,"La Flore, menu végétarien en 5 expressions",130,€,5,,,,https://www.restaurant-lemillenaire.com/nos-menus/,2026-12-04,confirmed,Lunch and dinner
+rest_0918,Le Millénaire,pairing,La Flore accords mets et vins,110,€,,,yes,,https://www.restaurant-lemillenaire.com/nos-menus/,2026-12-04,confirmed,Excluding aperitif and digestif
+rest_0918,Le Millénaire,dinner_menu,L’Ancestral en 5 expressions,150,€,5,,,,https://www.restaurant-lemillenaire.com/nos-menus/,2026-12-04,confirmed,Lunch and dinner
+rest_0918,Le Millénaire,pairing,L’Ancestral accords mets et vins,110,€,,,yes,,https://www.restaurant-lemillenaire.com/nos-menus/,2026-12-04,confirmed,
+rest_0918,Le Millénaire,dinner_menu,Le Millénaire en 7 expressions,190,€,7,,,,https://www.restaurant-lemillenaire.com/nos-menus/,2026-12-04,confirmed,Lunch and dinner
+rest_0918,Le Millénaire,pairing,"Le Millénaire accords mets, vins et champagnes",150,€,,,yes,,https://www.restaurant-lemillenaire.com/nos-menus/,2026-12-04,confirmed,
+rest_0918,Le Millénaire,dinner_menu,L'Atemporel en 9 expressions,240,€,9,,,,https://www.restaurant-lemillenaire.com/nos-menus/,2026-12-04,confirmed,Dinner only
+rest_0918,Le Millénaire,pairing,"L'Atemporel accords mets, vins et champagnes",180,€,,,yes,,https://www.restaurant-lemillenaire.com/nos-menus/,2026-12-04,confirmed,
+rest_0921,Le Parc Les Crayères,dinner_menu,Signature,270,€,,,,,https://menumodofiles.s3.amazonaws.com/MENU-MODO-Carte-Parc-2026-GB-avec-prix-08.111794388937.pdf,2026-12-04,confirmed,"Dinner Wed to Fri, lunch and dinner at weekends"
+rest_0921,Le Parc Les Crayères,pairing,Signature wine pairing,180,€,,,yes,,https://menumodofiles.s3.amazonaws.com/MENU-MODO-Carte-Parc-2026-GB-avec-prix-08.111794388937.pdf,2026-12-04,confirmed,Non-alcoholic pairing 110 €
+rest_0921,Le Parc Les Crayères,dinner_menu,Automne,360,€,,,,,https://menumodofiles.s3.amazonaws.com/MENU-MODO-Carte-Parc-2026-GB-avec-prix-08.111794388937.pdf,2026-12-04,confirmed,Whole table
+rest_0921,Le Parc Les Crayères,pairing,Automne champagne pairing,280,€,,,yes,,https://menumodofiles.s3.amazonaws.com/MENU-MODO-Carte-Parc-2026-GB-avec-prix-08.111794388937.pdf,2026-12-04,confirmed,Non-alcoholic pairing 130 €
+rest_0921,Le Parc Les Crayères,dinner_menu,Plaisir de Table,180,€,5,,,,https://menumodofiles.s3.amazonaws.com/MENU-MODO-Carte-Parc-2026-GB-avec-prix-08.111794388937.pdf,2026-12-04,confirmed,Whole table
+rest_0921,Le Parc Les Crayères,pairing,Plaisir de Table wine pairing,120,€,,,yes,,https://menumodofiles.s3.amazonaws.com/MENU-MODO-Carte-Parc-2026-GB-avec-prix-08.111794388937.pdf,2026-12-04,confirmed,Non-alcoholic pairing 80 €
+rest_0921,Le Parc Les Crayères,lunch_menu,Inspiration,120,€,4,,,,https://menumodofiles.s3.amazonaws.com/MENU-MODO-Carte-Parc-2026-GB-avec-prix-08.111794388937.pdf,2026-12-04,confirmed,Lunch Wed to Fri except public holidays
+rest_0921,Le Parc Les Crayères,pairing,Inspiration wine pairing,65,€,,,yes,,https://menumodofiles.s3.amazonaws.com/MENU-MODO-Carte-Parc-2026-GB-avec-prix-08.111794388937.pdf,2026-12-04,confirmed,Non-alcoholic pairing 45 €
+rest_0920,Racine,lunch_menu,Menu Suki en 4 pousses,150,€,4,,,,https://www.racine.re/,2026-12-04,confirmed,"Lunch only, at the table"
+rest_0920,Racine,dinner_menu,Menu Daisuki en 6 pousses,200,€,6,,,,https://www.racine.re/,2026-12-04,confirmed,
+rest_0920,Racine,dinner_menu,Menu Marine en 6 pousses,265,€,6,,,,https://www.racine.re/,2026-12-04,confirmed,
+rest_0920,Racine,dinner_menu,Menu Kazuyuki en 9 pousses,310,€,9,,,,https://www.racine.re/,2026-12-04,confirmed,
+rest_1549,Ima,lunch_menu,PAUSE,60,€,5,,,,https://ima.restaurant/,2026-12-04,confirmed,Lunch except Saturday and public holidays
+rest_1549,Ima,pairing,"PAUSE, l’accord du sommelier",40,€,,,yes,supplement,https://ima.restaurant/,2026-12-04,confirmed,
+rest_1549,Ima,lunch_menu,PARENTHÈSE,80,€,7,,,,https://ima.restaurant/,2026-12-04,confirmed,Lunch
+rest_1549,Ima,pairing,"PARENTHÈSE, l’accord du sommelier",50,€,,,yes,supplement,https://ima.restaurant/,2026-12-04,confirmed,
+rest_1549,Ima,dinner_menu,INTERLUDE,140,€,10,,,,https://ima.restaurant/,2026-12-04,confirmed,Dinner and Saturday lunch
+rest_1549,Ima,pairing,"INTERLUDE, l’accord du sommelier",60,€,,,yes,supplement,https://ima.restaurant/,2026-12-04,confirmed,
+rest_1550,Racines,lunch_menu,"Menu Déjeuner, entrée / plat / dessert",45,€,3,,,,https://www.racines-restaurant.fr/la-carte/menu-dejeuner,2026-12-04,confirmed,Lunch Tuesday to Friday only
+rest_1550,Racines,dinner_menu,"Menu carte, entrée / plat / dessert",75,€,3,,,,https://www.racines-restaurant.fr/la-carte/menu-diner,2026-12-04,confirmed,Lunch Tue to Fri and dinner Tue to Thu
+rest_1550,Racines,dinner_menu,Menu dégustation en 6 services,110,€,6,,,,https://www.racines-restaurant.fr/la-carte/menu-diner,2026-12-04,confirmed,"Every service, lunch and dinner"
+rest_1550,Racines,pairing,Accord mets / vins,50,€,,,yes,,https://www.racines-restaurant.fr/la-carte/menu-diner,2026-12-04,confirmed,Alcohol-free pairing 35 €
+rest_1551,La Huchette,dinner_menu,L’ “Avant Goût” en 3 services,60,€,3,,,,https://la-huchette.com/media/original/carte-du-moment-27.11.2026.pdf,2026-12-04,confirmed,"Amuse-bouche, main and dessert at 60 €, or amuse-bouche, starter and main at 66 €; Tuesday dinner to Friday lunch"
+rest_1551,La Huchette,dinner_menu,L’ “Itinéraire” en 5 services,78,€,5,,,,https://la-huchette.com/media/original/carte-du-moment-27.11.2026.pdf,2026-12-04,confirmed,
+rest_1551,La Huchette,dinner_menu,Le “Goût à fond” en 6 services,100,€,6,,,,https://la-huchette.com/media/original/carte-du-moment-27.11.2026.pdf,2026-12-04,confirmed,
+rest_1551,La Huchette,dinner_menu,Le “Huchette” en 9 services,150,€,9,,,,https://la-huchette.com/media/original/carte-du-moment-27.11.2026.pdf,2026-12-04,confirmed,Surprise menu for the whole table
+rest_1077,Au Vieux Couvent,lunch_menu,Menu Gourmand,57,€,,,,,https://www.auvieuxcouvent.fr/media/original/66c04fdb1ee5e/site-menu-gourmand.pdf,2026-12-04,confirmed,"Except Saturday evening, Sunday lunch, public holidays and theme weeks"
+rest_1077,Au Vieux Couvent,dinner_menu,Menu Plaisir,109,€,,,,,https://www.auvieuxcouvent.fr/media/original/66c04fdb1ee5e/site-menu-plaisir.pdf,2026-12-04,confirmed,135 € with pan-fried goose foie gras
+rest_1077,Au Vieux Couvent,dinner_menu,Menu Dégustation,150,€,,,,,https://www.auvieuxcouvent.fr/media/original/66c04fdb1ee5e/site-menu-degustation.pdf,2026-12-04,confirmed,"Whole table, ordered by 13h00 at lunch and 20h30 at dinner"
+rest_1080,La Table du Gourmet,dinner_menu,"Grande Symphonie, Anthologie (menu intégral)",185,€,,,,,https://jlbrendel.com/media/original/6730e4bd6c9f0/menu-table-decembre-2026-fr.pdf,2026-12-04,confirmed,December 2026 menu
+rest_1080,La Table du Gourmet,dinner_menu,"Grande Symphonie, Premières impressions",128,€,,,,,https://jlbrendel.com/media/original/6730e4bd6c9f0/menu-table-decembre-2026-fr.pdf,2026-12-04,confirmed,Selected dishes; every day except Saturday evening
+rest_1080,La Table du Gourmet,dinner_menu,Les Jardins du Kobelsberg,165,€,7,,,,https://jlbrendel.com/media/original/6730e4bd6c9f0/menu-table-decembre-2026-fr.pdf,2026-12-04,confirmed,"Plant-led, seasoned with fish or meat if needed; not vegetarian"
+rest_1080,La Table du Gourmet,lunch_menu,Premier pas vers Noël,75,€,,,,,https://jlbrendel.com/media/original/6730e4bd6c9f0/menu-table-decembre-2026-fr.pdf,2026-12-04,confirmed,Lunch 27 November to 30 December only

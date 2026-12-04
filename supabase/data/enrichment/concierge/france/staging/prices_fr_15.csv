@@ -1,0 +1,88 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1251,Rouge,dinner_menu,Menu Identité,65,€,3,,,,https://www.margaret-hotelchouleur.com/restaurants/restaurant-nimes/,2026-12-04,confirmed,"Wednesday to Friday, blind menu (""menu à l'aveugle"")"
+rest_1251,Rouge,dinner_menu,Menu Carmin,95,€,4,,,,https://www.margaret-hotelchouleur.com/restaurants/restaurant-nimes/,2026-12-04,confirmed,
+rest_1251,Rouge,dinner_menu,Menu Grenat,135,€,6,,,,https://www.margaret-hotelchouleur.com/restaurants/restaurant-nimes/,2026-12-04,confirmed,
+rest_1252,Skab,dinner_menu,Menu Dégustation,137,€,8,,,,https://www.restaurant-skab.fr/nos-menus/,2026-12-04,confirmed,
+rest_1252,Skab,pairing,Menu Dégustation avec 4 verres de vins,197,€,8,,yes,,https://www.restaurant-skab.fr/nos-menus/,2026-12-04,confirmed,Total price of menu with 4 glasses (10 cl)
+rest_1252,Skab,dinner_menu,Menu Plaisir,102,€,6,,,,https://www.restaurant-skab.fr/nos-menus/,2026-12-04,confirmed,
+rest_1252,Skab,pairing,Menu Plaisir avec 3 verres de vins,147,€,6,,yes,,https://www.restaurant-skab.fr/nos-menus/,2026-12-04,confirmed,Total price of menu with 3 glasses (10 cl)
+rest_1252,Skab,dinner_menu,Menu Inspiration,172,€,10,,,,https://www.restaurant-skab.fr/nos-menus/,2026-12-04,confirmed,"Served to the whole table, lunch until 12h45 and dinner until 20h45"
+rest_1252,Skab,pairing,Menu Inspiration avec 5 verres de vins,242,€,10,,yes,,https://www.restaurant-skab.fr/nos-menus/,2026-12-04,confirmed,Total price of menu with 5 glasses (10 cl)
+rest_1252,Skab,lunch_menu,Menu Instant Gourmand entrée et plat ou plat et dessert,53,€,2,,,,https://www.restaurant-skab.fr/nos-menus/,2026-12-04,confirmed,"Tuesday to Saturday lunch only, not Sundays or holidays"
+rest_1252,Skab,lunch_menu,"Menu Instant Gourmand entrée, plat & dessert",58,€,3,,,,https://www.restaurant-skab.fr/nos-menus/,2026-12-04,confirmed,Tuesday to Saturday lunch only
+rest_1252,Skab,lunch_menu,"Menu Instant Gourmand entrée, plat, fromages & dessert",63,€,4,,,,https://www.restaurant-skab.fr/nos-menus/,2026-12-04,confirmed,Tuesday to Saturday lunch only
+rest_1068,La Fourchette des Ducs,dinner_menu,Terroir Végétal,195,€,,,,,https://lafourchettedesducs.com/carte-menus/,2026-12-04,confirmed,Plant based creative menu taken by the whole table
+rest_1068,La Fourchette des Ducs,dinner_menu,Libre Émotion,255,€,,,,,https://lafourchettedesducs.com/carte-menus/,2026-12-04,confirmed,Taken by the whole table
+rest_1067,Thierry Schwartz - Table Naturelle,lunch_menu,Menu « Abor'table »,65,€,3,yes,no,,https://www.thierry-schwartz.fr/menus-reservation/,2026-12-04,confirmed,"Lunch Wednesday to Friday, not holidays nor 24 to 31 December"
+rest_1067,Thierry Schwartz - Table Naturelle,dinner_menu,Menu de la Prairie,139,€,5,yes,no,,https://www.thierry-schwartz.fr/menus-reservation/,2026-12-04,confirmed,
+rest_1067,Thierry Schwartz - Table Naturelle,dinner_menu,Menu de la Prairie à la Montagne,188,€,9,yes,no,,https://www.thierry-schwartz.fr/menus-reservation/,2026-12-04,confirmed,
+rest_1526,Château d'Origny,lunch_menu,Menu Marché,65,€,,,,,https://www.chateaudorigny.com/fr/menus/,2026-12-04,confirmed,"Lunch only Wednesday, Thursday, Friday; service and taxes included"
+rest_1526,Château d'Origny,dinner_menu,Menu Origny,99,€,,,,,https://www.chateaudorigny.com/fr/menus/,2026-12-04,confirmed,
+rest_1526,Château d'Origny,pairing,Menu Origny avec accord « Au Fil des Vignes »,174,€,,,yes,,https://www.chateaudorigny.com/fr/menus/,2026-12-04,confirmed,Total with five glasses of 10 cl
+rest_1526,Château d'Origny,dinner_menu,Menu Gourmandise,119,€,,,,,https://www.chateaudorigny.com/fr/menus/,2026-12-04,confirmed,
+rest_1526,Château d'Origny,pairing,Menu Gourmandise avec accord « Au Fil des Vignes »,204,€,,,yes,,https://www.chateaudorigny.com/fr/menus/,2026-12-04,confirmed,Total with six glasses of 10 cl
+rest_1526,Château d'Origny,dinner_menu,Menu Découverte,139,€,,,,,https://www.chateaudorigny.com/fr/menus/,2026-12-04,confirmed,
+rest_1526,Château d'Origny,pairing,Menu Découverte avec accord « Au Fil des Vignes »,234,€,,,yes,,https://www.chateaudorigny.com/fr/menus/,2026-12-04,confirmed,Total with seven glasses of 10 cl
+rest_1409,Troisgros - Le Bois sans Feuilles,dinner_menu,Menu “Ce jour-là”,390,€,11,yes,no,,https://www.troisgros.fr/le-bois-sans-feuilles/les-menus-et-la-carte/,2026-12-04,confirmed,
+rest_1409,Troisgros - Le Bois sans Feuilles,pairing,Menu “Ce jour-là” Cousu-Vins,620,€,11,yes,yes,,https://www.troisgros.fr/le-bois-sans-feuilles/les-menus-et-la-carte/,2026-12-04,confirmed,Total with 8 glasses; aperitif not included
+rest_1409,Troisgros - Le Bois sans Feuilles,lunch_menu,"Menu ""Déjeuner en semaine""",170,€,6,yes,no,,https://www.troisgros.fr/le-bois-sans-feuilles/les-menus-et-la-carte/,2026-12-04,confirmed,"Thursday and Friday lunch, not holidays"
+rest_0998,114 Faubourg,lunch_menu,Formule du midi entrée et plat ou plat et dessert,75,€,2,,,,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,2026-12-04,unclear,Lunch Monday to Friday; restaurant temporarily closed
+rest_0998,114 Faubourg,lunch_menu,"Formule du midi entrée, plat, verre de vin et café",100,€,2,,yes,,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,2026-12-04,unclear,Lunch Monday to Friday; restaurant temporarily closed
+rest_0954,Accents Table Bourse,lunch_menu,Menu en 4 Temps,65,€,4,,,,https://accents-restaurant.com/pages/les-menus,2026-12-04,confirmed,Wednesday to Saturday
+rest_0954,Accents Table Bourse,lunch_menu,Menu en 6 Temps,100,€,6,,,,https://accents-restaurant.com/pages/les-menus,2026-12-04,confirmed,Wednesday to Saturday
+rest_0954,Accents Table Bourse,dinner_menu,Menu 7 Temps,150,€,7,,no,,https://accents-restaurant.com/pages/les-menus,2026-12-04,confirmed,
+rest_0954,Accents Table Bourse,dinner_menu,Menu Végétarien 7 Temps,150,€,7,,no,,https://accents-restaurant.com/pages/les-menus,2026-12-04,confirmed,On request at booking
+rest_0954,Accents Table Bourse,pairing,Accords Mets & Vins,85,€,,,yes,,https://accents-restaurant.com/pages/les-menus,2026-12-04,confirmed,"Stated ""85€ ou 115€""; two pairing levels, the lower one"
+rest_0954,Accents Table Bourse,pairing,Accords Mets & Vins,115,€,,,yes,,https://accents-restaurant.com/pages/les-menus,2026-12-04,confirmed,"Stated ""85€ ou 115€""; two pairing levels, the higher one"
+rest_1021,Alan Geaam,lunch_menu,Menu Affaires,58,€,,,,,https://restaurant.alangeaam.fr/,2026-12-04,confirmed,"Monday to Friday lunch, not school holidays or public holidays"
+rest_1021,Alan Geaam,dinner_menu,Menu Saveur,95,€,3,,,,https://restaurant.alangeaam.fr/,2026-12-04,confirmed,Lunch and dinner Monday to Friday
+rest_1021,Alan Geaam,dinner_menu,Menu Découverte,148,€,5,,,,https://restaurant.alangeaam.fr/,2026-12-04,confirmed,
+rest_1021,Alan Geaam,dinner_menu,Menu Signature,180,€,7,,,,https://restaurant.alangeaam.fr/,2026-12-04,confirmed,
+rest_1021,Alan Geaam,pairing,Accords mets & vins,70,€,,,yes,from,https://restaurant.alangeaam.fr/,2026-12-04,confirmed,"""À partir de 70 €"""
+rest_0948,Agapé,lunch_menu,Déjeuner automnal,69,€,3,,,,https://agape-paris.fr/wp-content/uploads/2026/12/Agape_Menus_Bilingues.pdf,2026-12-04,confirmed,"Three course lunch, menus served to whole table; service included"
+rest_0948,Agapé,pairing,« Pensée » accord mets et vins,25,€,,,yes,,https://agape-paris.fr/wp-content/uploads/2026/12/Agape_Menus_Bilingues.pdf,2026-12-04,confirmed,"Pairing for the lunch menu, price of the pairing alone"
+rest_0948,Agapé,dinner_menu,Menu Agapé,119,€,5,,,,https://agape-paris.fr/wp-content/uploads/2026/12/Agape_Menus_Bilingues.pdf,2026-12-04,confirmed,
+rest_0948,Agapé,pairing,« Esprit » accord mets et vins,71,€,,,yes,,https://agape-paris.fr/wp-content/uploads/2026/12/Agape_Menus_Bilingues.pdf,2026-12-04,confirmed,"Pairing for Menu Agapé, price of the pairing alone"
+rest_0948,Agapé,dinner_menu,Menu Carte Blanche,155,€,,,,,https://agape-paris.fr/wp-content/uploads/2026/12/Agape_Menus_Bilingues.pdf,2026-12-04,confirmed,
+rest_0948,Agapé,pairing,« Expression » accord mets et vins,85,€,,,yes,,https://agape-paris.fr/wp-content/uploads/2026/12/Agape_Menus_Bilingues.pdf,2026-12-04,confirmed,"Pairing for Menu Carte Blanche, price of the pairing alone"
+rest_1017,Aldehyde,lunch_menu,Menu déjeuner en 4 étapes,75,€,4,,,,https://aldehyde.paris/menus,2026-12-04,confirmed,
+rest_1017,Aldehyde,dinner_menu,Menu Eclosion,110,€,5,,,,https://aldehyde.paris/menus,2026-12-04,confirmed,
+rest_1017,Aldehyde,dinner_menu,Menu Signature,135,€,7,,,,https://aldehyde.paris/menus,2026-12-04,confirmed,
+rest_1017,Aldehyde,pairing,Accord Mets - Vins menu déjeuner,45,€,,,yes,,https://aldehyde.paris/menus,2026-12-04,confirmed,Pairing price alone
+rest_1017,Aldehyde,pairing,Accord Mets - Vins menu éclosion,60,€,,,yes,,https://aldehyde.paris/menus,2026-12-04,confirmed,Pairing price alone
+rest_1017,Aldehyde,pairing,Accord Mets - Vins menu Signature,80,€,,,yes,,https://aldehyde.paris/menus,2026-12-04,confirmed,Pairing price alone
+rest_1410,Alléno Paris au Pavillon Ledoyen,dinner_menu,La découverte de notre Collection,330,€,,,,,https://www.yannick-alleno.com/les-etablissements-du-groupe/alleno-paris,2026-12-04,confirmed,
+rest_1410,Alléno Paris au Pavillon Ledoyen,pairing,Accords mets & vins Terroirs (Découverte),190,€,,,yes,,https://www.yannick-alleno.com/les-etablissements-du-groupe/alleno-paris,2026-12-04,confirmed,Pairing price alone
+rest_1410,Alléno Paris au Pavillon Ledoyen,pairing,Accords mets & vins d'Exception (Découverte),450,€,,,yes,,https://www.yannick-alleno.com/les-etablissements-du-groupe/alleno-paris,2026-12-04,confirmed,Pairing price alone
+rest_1410,Alléno Paris au Pavillon Ledoyen,dinner_menu,L'intégralité de notre Collection,415,€,,,,,https://www.yannick-alleno.com/les-etablissements-du-groupe/alleno-paris,2026-12-04,confirmed,
+rest_1410,Alléno Paris au Pavillon Ledoyen,pairing,Accords mets & vins Terroirs (Intégralité),220,€,,,yes,,https://www.yannick-alleno.com/les-etablissements-du-groupe/alleno-paris,2026-12-04,confirmed,Pairing price alone
+rest_1410,Alléno Paris au Pavillon Ledoyen,pairing,Accords mets & vins d'Exception (Intégralité),490,€,,,yes,,https://www.yannick-alleno.com/les-etablissements-du-groupe/alleno-paris,2026-12-04,confirmed,Pairing price alone
+rest_1410,Alléno Paris au Pavillon Ledoyen,other,"Expérience ""Saveurs Olfactives"" avec Xerjoff",465,€,,,,,https://www.yannick-alleno.com/les-etablissements-du-groupe/alleno-paris,2026-12-04,confirmed,
+rest_1528,Amâlia,dinner_menu,Au fil des saisons,160,€,,,,,https://redirect.tiptoque.com/AML1MENU/AML1MENU,2026-12-04,confirmed,Menu around plants; from menu PDF linked on site
+rest_1528,Amâlia,dinner_menu,Au fil des saveurs,160,€,,,,,https://redirect.tiptoque.com/AML1MENU/AML1MENU,2026-12-04,confirmed,From menu PDF linked on site
+rest_0008,Anne,lunch_menu,Lunch menu appetizer / fish or meat / dessert,79,€,3,,no,,https://en.pavillon-de-la-reine.com/restaurant,2026-12-04,confirmed,"Tuesday to Friday, not weekends or holidays"
+rest_0008,Anne,lunch_menu,"Lunch menu appetizer, fish, meat and dessert",89,€,4,,no,,https://en.pavillon-de-la-reine.com/restaurant,2026-12-04,confirmed,"Tuesday to Friday, not weekends or holidays"
+rest_0942,Anona,lunch_menu,Menu Petit Étoilé,49,€,,,,,https://www.anona.fr/_files/ugd/32db1c_8786bbdc219c474e8f985a838541efed.pdf,2026-12-04,confirmed,"Lunch, not Saturdays or holidays"
+rest_0942,Anona,lunch_menu,Menu Initiation,69,€,3,,,,https://www.anona.fr/_files/ugd/32db1c_8786bbdc219c474e8f985a838541efed.pdf,2026-12-04,confirmed,
+rest_0942,Anona,dinner_menu,Menu Racine,135,€,,,,,https://www.anona.fr/_files/ugd/32db1c_7120ddd0cedb48cf9ac5d3df7386ecbe.pdf,2026-12-04,confirmed,"Vegetarian menu: 4 vegetarian dishes, 2 desserts; vegan option on request; also at lunch"
+rest_0942,Anona,dinner_menu,Menu Symbiose,150,€,,,,,https://www.anona.fr/_files/ugd/32db1c_7120ddd0cedb48cf9ac5d3df7386ecbe.pdf,2026-12-04,confirmed,Also at lunch
+rest_0942,Anona,pairing,Accord mets et vins en 6 temps Découverte,75,€,,,yes,,https://www.anona.fr/_files/ugd/32db1c_7120ddd0cedb48cf9ac5d3df7386ecbe.pdf,2026-12-04,confirmed,Pairing price alone
+rest_0942,Anona,pairing,Accord mets et vins en 6 temps Prestige,160,€,,,yes,,https://www.anona.fr/_files/ugd/32db1c_7120ddd0cedb48cf9ac5d3df7386ecbe.pdf,2026-12-04,confirmed,Pairing price alone
+rest_0942,Anona,pairing,Accord mets et boissons sans alcool,65,€,,,yes,,https://www.anona.fr/_files/ugd/32db1c_7120ddd0cedb48cf9ac5d3df7386ecbe.pdf,2026-12-04,confirmed,"Non-alcoholic pairing, price alone"
+rest_1529,Apicius,dinner_menu,Menu 4 services,180,none,4,,,,https://restaurant-apicius.com/wp-content/uploads/2026/10/22102026-CARTE-SITE-FINAL-5.pdf,2026-12-04,confirmed,"Served to whole table; prices net in euros, drinks not included"
+rest_1529,Apicius,dinner_menu,Menu 6 services,220,none,6,,,,https://restaurant-apicius.com/wp-content/uploads/2026/10/22102026-CARTE-SITE-FINAL-5.pdf,2026-12-04,confirmed,"Served to whole table; prices net in euros, drinks not included"
+rest_0327,Arpège,lunch_menu,Feuillage & maraîchage à l’Arpège (Déjeuner),260,€,,,,,https://www.alain-passard.com/wp-content/uploads/2026/11/MENU-Dejeuner-.pdf,2026-12-04,confirmed,"Prix net, service compris"
+rest_0327,Arpège,dinner_menu,Feuillage & maraîchage à l’Arpège (Dîner),380,€,,,,,https://www.alain-passard.com/wp-content/uploads/2026/11/MENU-Diner-.pdf,2026-12-04,confirmed,"Prix net, service compris"
+rest_0988,Astrance,lunch_menu,Menu Déjeuner,85,€,,,,,https://www.astranceparis.fr/la-carte/,2026-12-04,confirmed,
+rest_0988,Astrance,lunch_menu,Menu Saison (déjeuner),125,€,,,,,https://www.astranceparis.fr/la-carte/,2026-12-04,confirmed,
+rest_0988,Astrance,pairing,Menu Saison avec vins (déjeuner),175,€,,,yes,,https://www.astranceparis.fr/la-carte/,2026-12-04,confirmed,Total with wines
+rest_0988,Astrance,dinner_menu,Menu Astrance,285,€,,,,,https://www.astranceparis.fr/la-carte/,2026-12-04,confirmed,Lunch and dinner
+rest_0988,Astrance,pairing,Menu Astrance avec vins,395,€,,,yes,,https://www.astranceparis.fr/la-carte/,2026-12-04,confirmed,Total with wines; lunch and dinner
+rest_0988,Astrance,dinner_menu,Menu Saison (dîner),175,€,,,,,https://www.astranceparis.fr/la-carte/,2026-12-04,confirmed,
+rest_0988,Astrance,pairing,Menu Saison avec vins (dîner),250,€,,,yes,,https://www.astranceparis.fr/la-carte/,2026-12-04,confirmed,Total with wines
+rest_1527,AT,lunch_menu,Lunch Menu,85,€,,,,,https://atsushitanaka.com/,2026-12-04,confirmed,Tuesday to Friday only; prices include tax and service
+rest_1527,AT,pairing,Wine Pairing (Lunch),45,€,,,yes,,https://atsushitanaka.com/,2026-12-04,confirmed,Pairing price alone
+rest_1527,AT,dinner_menu,Discovery Menu,135,€,,,,,https://atsushitanaka.com/,2026-12-04,confirmed,
+rest_1527,AT,pairing,Wine Pairing (Discovery),85,€,,,yes,,https://atsushitanaka.com/,2026-12-04,confirmed,Pairing price alone
+rest_1527,AT,dinner_menu,Tasting Menu,195,€,,,,,https://atsushitanaka.com/,2026-12-04,confirmed,
+rest_1527,AT,pairing,Wine Pairing (Tasting),115,€,,,yes,,https://atsushitanaka.com/,2026-12-04,confirmed,Pairing price alone

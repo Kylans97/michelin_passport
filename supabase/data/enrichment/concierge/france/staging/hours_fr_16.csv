@@ -1,0 +1,175 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0997,Auguste,1,1,12:00,14:00,https://www.restaurantauguste.fr/,2026-12-04,confirmed,Du lundi au vendredi
+rest_0997,Auguste,2,1,12:00,14:00,https://www.restaurantauguste.fr/,2026-12-04,confirmed,Du lundi au vendredi
+rest_0997,Auguste,3,1,12:00,14:00,https://www.restaurantauguste.fr/,2026-12-04,confirmed,Du lundi au vendredi
+rest_0997,Auguste,4,1,12:00,14:00,https://www.restaurantauguste.fr/,2026-12-04,confirmed,Du lundi au vendredi
+rest_0997,Auguste,5,1,12:00,14:00,https://www.restaurantauguste.fr/,2026-12-04,confirmed,Du lundi au vendredi
+rest_0997,Auguste,1,2,19:30,22:00,https://www.restaurantauguste.fr/,2026-12-04,confirmed,Du lundi au vendredi
+rest_0997,Auguste,2,2,19:30,22:00,https://www.restaurantauguste.fr/,2026-12-04,confirmed,Du lundi au vendredi
+rest_0997,Auguste,3,2,19:30,22:00,https://www.restaurantauguste.fr/,2026-12-04,confirmed,Du lundi au vendredi
+rest_0997,Auguste,4,2,19:30,22:00,https://www.restaurantauguste.fr/,2026-12-04,confirmed,Du lundi au vendredi
+rest_0997,Auguste,5,2,19:30,22:00,https://www.restaurantauguste.fr/,2026-12-04,confirmed,Du lundi au vendredi
+rest_0940,Automne,4,1,12:00,14:30,https://www.automne-akishige.com/menu/,2026-12-04,confirmed,"Déjeuner : jeudi-dimanche, 12h00-14h30"
+rest_0940,Automne,5,1,12:00,14:30,https://www.automne-akishige.com/menu/,2026-12-04,confirmed,"Déjeuner : jeudi-dimanche, 12h00-14h30"
+rest_0940,Automne,6,1,12:00,14:30,https://www.automne-akishige.com/menu/,2026-12-04,confirmed,"Déjeuner : jeudi-dimanche, 12h00-14h30"
+rest_0940,Automne,7,1,12:00,14:30,https://www.automne-akishige.com/menu/,2026-12-04,confirmed,"Déjeuner : jeudi-dimanche, 12h00-14h30"
+rest_0940,Automne,3,2,19:30,22:30,https://www.automne-akishige.com/menu/,2026-12-04,confirmed,"Dîner : mercredi-dimanche, 19h30-22h30"
+rest_0940,Automne,4,2,19:30,22:30,https://www.automne-akishige.com/menu/,2026-12-04,confirmed,"Dîner : mercredi-dimanche, 19h30-22h30"
+rest_0940,Automne,5,2,19:30,22:30,https://www.automne-akishige.com/menu/,2026-12-04,confirmed,"Dîner : mercredi-dimanche, 19h30-22h30"
+rest_0940,Automne,6,2,19:30,22:30,https://www.automne-akishige.com/menu/,2026-12-04,confirmed,"Dîner : mercredi-dimanche, 19h30-22h30"
+rest_0940,Automne,7,2,19:30,22:30,https://www.automne-akishige.com/menu/,2026-12-04,confirmed,"Dîner : mercredi-dimanche, 19h30-22h30"
+rest_0986,Baieta,1,1,12:00,14:15,https://restaurant-baieta-paris.fr/en,2026-12-04,confirmed,Opening hours block lists every day; lunch menu itself is stated as excluding weekends and public holidays
+rest_0986,Baieta,2,1,12:00,14:15,https://restaurant-baieta-paris.fr/en,2026-12-04,confirmed,Opening hours block lists every day; lunch menu itself is stated as excluding weekends and public holidays
+rest_0986,Baieta,3,1,12:00,14:15,https://restaurant-baieta-paris.fr/en,2026-12-04,confirmed,Opening hours block lists every day; lunch menu itself is stated as excluding weekends and public holidays
+rest_0986,Baieta,4,1,12:00,14:15,https://restaurant-baieta-paris.fr/en,2026-12-04,confirmed,Opening hours block lists every day; lunch menu itself is stated as excluding weekends and public holidays
+rest_0986,Baieta,5,1,12:00,14:15,https://restaurant-baieta-paris.fr/en,2026-12-04,confirmed,Opening hours block lists every day; lunch menu itself is stated as excluding weekends and public holidays
+rest_0986,Baieta,6,1,12:00,14:15,https://restaurant-baieta-paris.fr/en,2026-12-04,confirmed,Opening hours block lists every day; lunch menu itself is stated as excluding weekends and public holidays
+rest_0986,Baieta,7,1,12:00,14:15,https://restaurant-baieta-paris.fr/en,2026-12-04,confirmed,Opening hours block lists every day; lunch menu itself is stated as excluding weekends and public holidays
+rest_0986,Baieta,1,2,19:00,22:15,https://restaurant-baieta-paris.fr/en,2026-12-04,confirmed,
+rest_0986,Baieta,2,2,19:00,22:15,https://restaurant-baieta-paris.fr/en,2026-12-04,confirmed,
+rest_0986,Baieta,3,2,19:00,22:15,https://restaurant-baieta-paris.fr/en,2026-12-04,confirmed,
+rest_0986,Baieta,4,2,19:00,22:15,https://restaurant-baieta-paris.fr/en,2026-12-04,confirmed,
+rest_0986,Baieta,5,2,19:00,22:15,https://restaurant-baieta-paris.fr/en,2026-12-04,confirmed,
+rest_0986,Baieta,6,2,19:00,22:15,https://restaurant-baieta-paris.fr/en,2026-12-04,confirmed,
+rest_0986,Baieta,7,2,19:00,22:15,https://restaurant-baieta-paris.fr/en,2026-12-04,confirmed,
+rest_0971,Bellefeuille - Saint James Paris,1,1,12:00,14:00,https://www.saint-james-paris.com/en/bellefeuille.html,2026-12-04,confirmed,Lunch residents and members only
+rest_0971,Bellefeuille - Saint James Paris,2,1,12:00,14:00,https://www.saint-james-paris.com/en/bellefeuille.html,2026-12-04,confirmed,Lunch residents and members only
+rest_0971,Bellefeuille - Saint James Paris,3,1,12:00,14:00,https://www.saint-james-paris.com/en/bellefeuille.html,2026-12-04,confirmed,Lunch residents and members only
+rest_0971,Bellefeuille - Saint James Paris,4,1,12:00,14:00,https://www.saint-james-paris.com/en/bellefeuille.html,2026-12-04,confirmed,Lunch residents and members only
+rest_0971,Bellefeuille - Saint James Paris,5,1,12:00,14:00,https://www.saint-james-paris.com/en/bellefeuille.html,2026-12-04,confirmed,Lunch residents and members only
+rest_0971,Bellefeuille - Saint James Paris,1,2,19:30,21:30,https://www.saint-james-paris.com/en/bellefeuille.html,2026-12-04,confirmed,Dinner Mon-Fri 7:30pm to 9:30pm
+rest_0971,Bellefeuille - Saint James Paris,2,2,19:30,21:30,https://www.saint-james-paris.com/en/bellefeuille.html,2026-12-04,confirmed,Dinner Mon-Fri 7:30pm to 9:30pm
+rest_0971,Bellefeuille - Saint James Paris,3,2,19:30,21:30,https://www.saint-james-paris.com/en/bellefeuille.html,2026-12-04,confirmed,Dinner Mon-Fri 7:30pm to 9:30pm
+rest_0971,Bellefeuille - Saint James Paris,4,2,19:30,21:30,https://www.saint-james-paris.com/en/bellefeuille.html,2026-12-04,confirmed,Dinner Mon-Fri 7:30pm to 9:30pm
+rest_0971,Bellefeuille - Saint James Paris,5,2,19:30,21:30,https://www.saint-james-paris.com/en/bellefeuille.html,2026-12-04,confirmed,Dinner Mon-Fri 7:30pm to 9:30pm
+rest_1426,Blanc,2,2,19:00,23:30,https://www.blanc-paris.com/en/info,2026-12-04,confirmed,
+rest_1426,Blanc,3,2,19:00,23:30,https://www.blanc-paris.com/en/info,2026-12-04,confirmed,
+rest_1426,Blanc,4,2,19:00,23:30,https://www.blanc-paris.com/en/info,2026-12-04,confirmed,
+rest_1426,Blanc,5,2,19:00,23:30,https://www.blanc-paris.com/en/info,2026-12-04,confirmed,
+rest_1426,Blanc,6,2,19:00,23:30,https://www.blanc-paris.com/en/info,2026-12-04,confirmed,
+rest_1426,Blanc,6,1,12:00,15:00,https://www.blanc-paris.com/en/info,2026-12-04,confirmed,Last Order 1:30 PM
+rest_1033,Comice,2,2,19:00,21:00,https://comice.paris/,2026-12-04,confirmed,Horaires: Dîner mardi - samedi 19h - 21h; may be seating times
+rest_1033,Comice,3,2,19:00,21:00,https://comice.paris/,2026-12-04,confirmed,Horaires: Dîner mardi - samedi 19h - 21h; may be seating times
+rest_1033,Comice,4,2,19:00,21:00,https://comice.paris/,2026-12-04,confirmed,Horaires: Dîner mardi - samedi 19h - 21h; may be seating times
+rest_1033,Comice,5,2,19:00,21:00,https://comice.paris/,2026-12-04,confirmed,Horaires: Dîner mardi - samedi 19h - 21h; may be seating times
+rest_1033,Comice,6,2,19:00,21:00,https://comice.paris/,2026-12-04,confirmed,Horaires: Dîner mardi - samedi 19h - 21h; may be seating times
+rest_0941,Contraste,1,1,12:00,14:00,https://www.contraste.paris/,2026-12-04,confirmed,
+rest_0941,Contraste,1,2,19:00,23:30,https://www.contraste.paris/,2026-12-04,confirmed,Dernière prise de commande à 21h30
+rest_0941,Contraste,2,1,12:00,14:00,https://www.contraste.paris/,2026-12-04,confirmed,
+rest_0941,Contraste,2,2,19:00,23:30,https://www.contraste.paris/,2026-12-04,confirmed,Dernière prise de commande à 21h30
+rest_0941,Contraste,3,1,12:00,14:00,https://www.contraste.paris/,2026-12-04,confirmed,
+rest_0941,Contraste,3,2,19:00,23:30,https://www.contraste.paris/,2026-12-04,confirmed,Dernière prise de commande à 21h30
+rest_0941,Contraste,4,1,12:00,14:00,https://www.contraste.paris/,2026-12-04,confirmed,
+rest_0941,Contraste,4,2,19:00,23:30,https://www.contraste.paris/,2026-12-04,confirmed,Dernière prise de commande à 21h30
+rest_0941,Contraste,5,1,12:00,14:00,https://www.contraste.paris/,2026-12-04,confirmed,
+rest_0941,Contraste,5,2,19:00,23:30,https://www.contraste.paris/,2026-12-04,confirmed,Dernière prise de commande à 21h30
+rest_0963,Datil,1,2,,,https://www.datil-restaurant.fr/,2026-12-04,confirmed,Site gives arrival times only (19h15 to 20h45); see arrivals
+rest_0963,Datil,2,2,,,https://www.datil-restaurant.fr/,2026-12-04,confirmed,Site gives arrival times only (19h15 to 20h45); see arrivals
+rest_0963,Datil,3,2,,,https://www.datil-restaurant.fr/,2026-12-04,confirmed,Site gives arrival times only (19h15 to 20h45); see arrivals
+rest_0963,Datil,4,2,,,https://www.datil-restaurant.fr/,2026-12-04,confirmed,Site gives arrival times only (19h15 to 20h45); see arrivals
+rest_0963,Datil,5,2,,,https://www.datil-restaurant.fr/,2026-12-04,confirmed,Site gives arrival times only (19h15 to 20h45); see arrivals
+rest_0963,Datil,3,1,,,https://www.datil-restaurant.fr/,2026-12-04,confirmed,Site gives arrival times only (12h15 to 13h30); see arrivals
+rest_0963,Datil,4,1,,,https://www.datil-restaurant.fr/,2026-12-04,confirmed,Site gives arrival times only (12h15 to 13h30); see arrivals
+rest_0963,Datil,5,1,,,https://www.datil-restaurant.fr/,2026-12-04,confirmed,Site gives arrival times only (12h15 to 13h30); see arrivals
+rest_0980,David Toutain,1,1,,,https://www.davidtoutain.com/location/horaires-et-localisation/,2026-12-04,confirmed,"Déjeuner de 12h00 à 14h00 (Le Lundi à 12h30); Monday wording ambiguous, times left empty"
+rest_0980,David Toutain,2,1,12:00,14:00,https://www.davidtoutain.com/location/horaires-et-localisation/,2026-12-04,confirmed,Closed Wednesday lunch
+rest_0980,David Toutain,4,1,12:00,14:00,https://www.davidtoutain.com/location/horaires-et-localisation/,2026-12-04,confirmed,Closed Wednesday lunch
+rest_0980,David Toutain,5,1,12:00,14:00,https://www.davidtoutain.com/location/horaires-et-localisation/,2026-12-04,confirmed,Closed Wednesday lunch
+rest_0980,David Toutain,1,2,19:30,21:00,https://www.davidtoutain.com/location/horaires-et-localisation/,2026-12-04,confirmed,
+rest_0980,David Toutain,2,2,19:30,21:00,https://www.davidtoutain.com/location/horaires-et-localisation/,2026-12-04,confirmed,
+rest_0980,David Toutain,3,2,19:30,21:00,https://www.davidtoutain.com/location/horaires-et-localisation/,2026-12-04,confirmed,
+rest_0980,David Toutain,4,2,19:30,21:00,https://www.davidtoutain.com/location/horaires-et-localisation/,2026-12-04,confirmed,
+rest_0980,David Toutain,5,2,19:30,21:00,https://www.davidtoutain.com/location/horaires-et-localisation/,2026-12-04,confirmed,
+rest_1023,Divellec,,,,,https://www.divellec-paris.fr/,2026-12-04,unclear,"Site says the restaurant is closed for works to become a new venue, reopening planned for September 2026; the notice is still online on 2026-12-04. Meanwhile the team receives guests in the gardens of restaurant Apicius. Nothing filled."
+rest_1027,Don Juan II,,,,,https://donjuan2.yachtsdeparis.fr/contact,2026-12-04,confirmed,"Dinner cruise; site gives no service days or departure times. Contact page only gives reservation phone hours (Tue to Sat 9h to 20h30), which are not opening hours."
+rest_0967,Épicure,2,1,12:00,13:30,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/epicure/,2026-12-04,confirmed,"'Déjeuner, du mardi au samedi de 12h00 à 13h30'; tasting menu orders before 13h00."
+rest_0967,Épicure,2,2,19:30,21:30,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/epicure/,2026-12-04,confirmed,"'Dîner, du mardi au samedi de 19h30 à 21h30'; 8-course menu orders before 21h00."
+rest_0967,Épicure,3,1,12:00,13:30,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/epicure/,2026-12-04,confirmed,"'Déjeuner, du mardi au samedi de 12h00 à 13h30'; tasting menu orders before 13h00."
+rest_0967,Épicure,3,2,19:30,21:30,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/epicure/,2026-12-04,confirmed,"'Dîner, du mardi au samedi de 19h30 à 21h30'; 8-course menu orders before 21h00."
+rest_0967,Épicure,4,1,12:00,13:30,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/epicure/,2026-12-04,confirmed,"'Déjeuner, du mardi au samedi de 12h00 à 13h30'; tasting menu orders before 13h00."
+rest_0967,Épicure,4,2,19:30,21:30,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/epicure/,2026-12-04,confirmed,"'Dîner, du mardi au samedi de 19h30 à 21h30'; 8-course menu orders before 21h00."
+rest_0967,Épicure,5,1,12:00,13:30,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/epicure/,2026-12-04,confirmed,"'Déjeuner, du mardi au samedi de 12h00 à 13h30'; tasting menu orders before 13h00."
+rest_0967,Épicure,5,2,19:30,21:30,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/epicure/,2026-12-04,confirmed,"'Dîner, du mardi au samedi de 19h30 à 21h30'; 8-course menu orders before 21h00."
+rest_0967,Épicure,6,1,12:00,13:30,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/epicure/,2026-12-04,confirmed,"'Déjeuner, du mardi au samedi de 12h00 à 13h30'; tasting menu orders before 13h00."
+rest_0967,Épicure,6,2,19:30,21:30,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/epicure/,2026-12-04,confirmed,"'Dîner, du mardi au samedi de 19h30 à 21h30'; 8-course menu orders before 21h00."
+rest_0966,Épisodes,2,2,,,https://www.episodes-paris.fr,2026-12-04,confirmed,"Footer: 'Du mardi au vendredi, Au dîner (19h30-21h30)'. The sister restaurant line next to it labels the same kind of times as booking hours ('heures de réservation'), so 19h30-21h30 may be a booking window; times left empty for review."
+rest_0966,Épisodes,3,2,,,https://www.episodes-paris.fr,2026-12-04,confirmed,"Footer: 'Du mardi au vendredi, Au dîner (19h30-21h30)'. The sister restaurant line next to it labels the same kind of times as booking hours ('heures de réservation'), so 19h30-21h30 may be a booking window; times left empty for review."
+rest_0966,Épisodes,4,2,,,https://www.episodes-paris.fr,2026-12-04,confirmed,"Footer: 'Du mardi au vendredi, Au dîner (19h30-21h30)'. The sister restaurant line next to it labels the same kind of times as booking hours ('heures de réservation'), so 19h30-21h30 may be a booking window; times left empty for review."
+rest_0966,Épisodes,5,2,,,https://www.episodes-paris.fr,2026-12-04,confirmed,"Footer: 'Du mardi au vendredi, Au dîner (19h30-21h30)'. The sister restaurant line next to it labels the same kind of times as booking hours ('heures de réservation'), so 19h30-21h30 may be a booking window; times left empty for review."
+rest_1530,ES,,,,,https://es-restaurant.fr/,2026-12-04,confirmed,"'Fermeture : dimanche et lundi. Service le Soir : Mardi jusqu'au Samedi'. Dinner Tuesday to Saturday, no clock times given."
+rest_1005,Espadon,2,1,18:30,21:30,https://www.ritzparis.com/fr/hotel/paris/bars-restaurants/restaurant-espadon,2026-12-04,confirmed,"Dinner only, du mardi au samedi"
+rest_1005,Espadon,3,1,18:30,21:30,https://www.ritzparis.com/fr/hotel/paris/bars-restaurants/restaurant-espadon,2026-12-04,confirmed,"Dinner only, du mardi au samedi"
+rest_1005,Espadon,4,1,18:30,21:30,https://www.ritzparis.com/fr/hotel/paris/bars-restaurants/restaurant-espadon,2026-12-04,confirmed,"Dinner only, du mardi au samedi"
+rest_1005,Espadon,5,1,18:30,21:30,https://www.ritzparis.com/fr/hotel/paris/bars-restaurants/restaurant-espadon,2026-12-04,confirmed,"Dinner only, du mardi au samedi"
+rest_1005,Espadon,6,1,18:30,21:30,https://www.ritzparis.com/fr/hotel/paris/bars-restaurants/restaurant-espadon,2026-12-04,confirmed,"Dinner only, du mardi au samedi"
+rest_0959,FIEF,1,1,19:00,21:45,https://fiefrestaurant.fr/en/contact,2026-12-04,confirmed,Dinner only; slot 1 is dinner
+rest_0959,FIEF,2,1,19:00,21:45,https://fiefrestaurant.fr/en/contact,2026-12-04,confirmed,Dinner only; slot 1 is dinner
+rest_0959,FIEF,3,1,19:00,21:45,https://fiefrestaurant.fr/en/contact,2026-12-04,confirmed,Dinner only; slot 1 is dinner
+rest_0959,FIEF,4,1,19:00,21:45,https://fiefrestaurant.fr/en/contact,2026-12-04,confirmed,Dinner only; slot 1 is dinner
+rest_0959,FIEF,5,1,19:00,21:45,https://fiefrestaurant.fr/en/contact,2026-12-04,confirmed,Dinner only; slot 1 is dinner
+rest_0943,Fleur de Pavé,1,1,12:30,13:30,https://fleurdepave.com/en/contact,2026-12-04,confirmed,
+rest_0943,Fleur de Pavé,1,2,19:00,21:00,https://fleurdepave.com/en/contact,2026-12-04,confirmed,
+rest_0943,Fleur de Pavé,2,1,12:30,13:30,https://fleurdepave.com/en/contact,2026-12-04,confirmed,
+rest_0943,Fleur de Pavé,2,2,19:00,21:00,https://fleurdepave.com/en/contact,2026-12-04,confirmed,
+rest_0943,Fleur de Pavé,3,1,12:30,13:30,https://fleurdepave.com/en/contact,2026-12-04,confirmed,
+rest_0943,Fleur de Pavé,3,2,19:00,21:00,https://fleurdepave.com/en/contact,2026-12-04,confirmed,
+rest_0943,Fleur de Pavé,4,1,12:30,13:30,https://fleurdepave.com/en/contact,2026-12-04,confirmed,
+rest_0943,Fleur de Pavé,4,2,19:00,21:00,https://fleurdepave.com/en/contact,2026-12-04,confirmed,
+rest_0943,Fleur de Pavé,5,1,12:30,13:30,https://fleurdepave.com/en/contact,2026-12-04,confirmed,
+rest_0943,Fleur de Pavé,5,2,19:00,21:00,https://fleurdepave.com/en/contact,2026-12-04,confirmed,
+rest_0943,Fleur de Pavé,6,1,19:00,21:00,https://fleurdepave.com/en/contact,2026-12-04,confirmed,Saturday dinner only; slot 1 is dinner
+rest_0947,Frédéric Simonin,1,1,12:00,14:00,https://fredericsimonin.com/,2026-12-04,confirmed,
+rest_0947,Frédéric Simonin,1,2,19:30,22:00,https://fredericsimonin.com/,2026-12-04,confirmed,
+rest_0947,Frédéric Simonin,2,1,12:00,14:00,https://fredericsimonin.com/,2026-12-04,confirmed,
+rest_0947,Frédéric Simonin,2,2,19:30,22:00,https://fredericsimonin.com/,2026-12-04,confirmed,
+rest_0947,Frédéric Simonin,3,1,12:00,14:00,https://fredericsimonin.com/,2026-12-04,confirmed,
+rest_0947,Frédéric Simonin,3,2,19:30,22:00,https://fredericsimonin.com/,2026-12-04,confirmed,
+rest_0947,Frédéric Simonin,4,1,12:00,14:00,https://fredericsimonin.com/,2026-12-04,confirmed,
+rest_0947,Frédéric Simonin,4,2,19:30,22:00,https://fredericsimonin.com/,2026-12-04,confirmed,
+rest_0947,Frédéric Simonin,5,1,12:00,14:00,https://fredericsimonin.com/,2026-12-04,confirmed,
+rest_0947,Frédéric Simonin,5,2,19:30,22:00,https://fredericsimonin.com/,2026-12-04,confirmed,
+rest_0962,Frenchie,1,1,18:30,21:15,https://www.frenchie-ruedunil.com/,2026-12-04,confirmed,"Dinner only, Lundi a Dimanche 18H30 21H15. An embedded Instagram caption says 18h30 to 21h30; site text used"
+rest_0962,Frenchie,2,1,18:30,21:15,https://www.frenchie-ruedunil.com/,2026-12-04,confirmed,"Dinner only, Lundi a Dimanche 18H30 21H15. An embedded Instagram caption says 18h30 to 21h30; site text used"
+rest_0962,Frenchie,3,1,18:30,21:15,https://www.frenchie-ruedunil.com/,2026-12-04,confirmed,"Dinner only, Lundi a Dimanche 18H30 21H15. An embedded Instagram caption says 18h30 to 21h30; site text used"
+rest_0962,Frenchie,4,1,18:30,21:15,https://www.frenchie-ruedunil.com/,2026-12-04,confirmed,"Dinner only, Lundi a Dimanche 18H30 21H15. An embedded Instagram caption says 18h30 to 21h30; site text used"
+rest_0962,Frenchie,5,1,18:30,21:15,https://www.frenchie-ruedunil.com/,2026-12-04,confirmed,"Dinner only, Lundi a Dimanche 18H30 21H15. An embedded Instagram caption says 18h30 to 21h30; site text used"
+rest_0962,Frenchie,6,1,18:30,21:15,https://www.frenchie-ruedunil.com/,2026-12-04,confirmed,"Dinner only, Lundi a Dimanche 18H30 21H15. An embedded Instagram caption says 18h30 to 21h30; site text used"
+rest_0962,Frenchie,7,1,18:30,21:15,https://www.frenchie-ruedunil.com/,2026-12-04,confirmed,"Dinner only, Lundi a Dimanche 18H30 21H15. An embedded Instagram caption says 18h30 to 21h30; site text used"
+rest_0983,Gaya par Pierre Gagnaire,2,1,12:00,14:30,https://restaurantgaya.com/pages/informations-et-contact,2026-12-04,confirmed,"""accueil des clients"" times. Also closed the first Tuesday of each month. Exceptional closures: 24 Dec dinner to 28 Dec, and 31 Dec dinner to 6 Jan lunch."
+rest_0983,Gaya par Pierre Gagnaire,2,2,19:00,23:00,https://restaurantgaya.com/pages/informations-et-contact,2026-12-04,confirmed,"""accueil des clients"" times. Also closed the first Tuesday of each month. Exceptional closures: 24 Dec dinner to 28 Dec, and 31 Dec dinner to 6 Jan lunch."
+rest_0983,Gaya par Pierre Gagnaire,3,1,12:00,14:30,https://restaurantgaya.com/pages/informations-et-contact,2026-12-04,confirmed,"""accueil des clients"" times. Also closed the first Tuesday of each month. Exceptional closures: 24 Dec dinner to 28 Dec, and 31 Dec dinner to 6 Jan lunch."
+rest_0983,Gaya par Pierre Gagnaire,3,2,19:00,23:00,https://restaurantgaya.com/pages/informations-et-contact,2026-12-04,confirmed,"""accueil des clients"" times. Also closed the first Tuesday of each month. Exceptional closures: 24 Dec dinner to 28 Dec, and 31 Dec dinner to 6 Jan lunch."
+rest_0983,Gaya par Pierre Gagnaire,4,1,12:00,14:30,https://restaurantgaya.com/pages/informations-et-contact,2026-12-04,confirmed,"""accueil des clients"" times. Also closed the first Tuesday of each month. Exceptional closures: 24 Dec dinner to 28 Dec, and 31 Dec dinner to 6 Jan lunch."
+rest_0983,Gaya par Pierre Gagnaire,4,2,19:00,23:00,https://restaurantgaya.com/pages/informations-et-contact,2026-12-04,confirmed,"""accueil des clients"" times. Also closed the first Tuesday of each month. Exceptional closures: 24 Dec dinner to 28 Dec, and 31 Dec dinner to 6 Jan lunch."
+rest_0983,Gaya par Pierre Gagnaire,5,1,12:00,14:30,https://restaurantgaya.com/pages/informations-et-contact,2026-12-04,confirmed,"""accueil des clients"" times. Also closed the first Tuesday of each month. Exceptional closures: 24 Dec dinner to 28 Dec, and 31 Dec dinner to 6 Jan lunch."
+rest_0983,Gaya par Pierre Gagnaire,5,2,19:00,23:00,https://restaurantgaya.com/pages/informations-et-contact,2026-12-04,confirmed,"""accueil des clients"" times. Also closed the first Tuesday of each month. Exceptional closures: 24 Dec dinner to 28 Dec, and 31 Dec dinner to 6 Jan lunch."
+rest_0983,Gaya par Pierre Gagnaire,6,1,12:00,14:30,https://restaurantgaya.com/pages/informations-et-contact,2026-12-04,confirmed,"""accueil des clients"" times. Also closed the first Tuesday of each month. Exceptional closures: 24 Dec dinner to 28 Dec, and 31 Dec dinner to 6 Jan lunch."
+rest_0983,Gaya par Pierre Gagnaire,6,2,19:00,23:00,https://restaurantgaya.com/pages/informations-et-contact,2026-12-04,confirmed,"""accueil des clients"" times. Also closed the first Tuesday of each month. Exceptional closures: 24 Dec dinner to 28 Dec, and 31 Dec dinner to 6 Jan lunch."
+rest_1030,Geoélia,1,1,12:00,13:30,https://geoelia.com/,2026-12-04,confirmed,"Heures d'ouverture: ""Le midi de 12h à 13h30"""
+rest_1030,Geoélia,1,2,19:30,21:00,https://geoelia.com/,2026-12-04,confirmed,"Heures d'ouverture: ""Le soir de 19h30 à 21h"""
+rest_1030,Geoélia,2,1,12:00,13:30,https://geoelia.com/,2026-12-04,confirmed,"Heures d'ouverture: ""Le midi de 12h à 13h30"""
+rest_1030,Geoélia,2,2,19:30,21:00,https://geoelia.com/,2026-12-04,confirmed,"Heures d'ouverture: ""Le soir de 19h30 à 21h"""
+rest_1030,Geoélia,3,1,12:00,13:30,https://geoelia.com/,2026-12-04,confirmed,"Heures d'ouverture: ""Le midi de 12h à 13h30"""
+rest_1030,Geoélia,3,2,19:30,21:00,https://geoelia.com/,2026-12-04,confirmed,"Heures d'ouverture: ""Le soir de 19h30 à 21h"""
+rest_1030,Geoélia,4,1,12:00,13:30,https://geoelia.com/,2026-12-04,confirmed,"Heures d'ouverture: ""Le midi de 12h à 13h30"""
+rest_1030,Geoélia,4,2,19:30,21:00,https://geoelia.com/,2026-12-04,confirmed,"Heures d'ouverture: ""Le soir de 19h30 à 21h"""
+rest_1030,Geoélia,5,1,12:00,13:30,https://geoelia.com/,2026-12-04,confirmed,"Heures d'ouverture: ""Le midi de 12h à 13h30"""
+rest_1030,Geoélia,5,2,19:30,21:00,https://geoelia.com/,2026-12-04,confirmed,"Heures d'ouverture: ""Le soir de 19h30 à 21h"""
+rest_1002,Granite,1,1,12:00,13:30,https://granite.paris/,2026-12-04,confirmed,Service times given as the horaires in the FAQ. Site also says doors close at 16:00 after lunch and at midnight after dinner.
+rest_1002,Granite,1,2,19:00,21:30,https://granite.paris/,2026-12-04,confirmed,Service times given as the horaires in the FAQ. Site also says doors close at 16:00 after lunch and at midnight after dinner.
+rest_1002,Granite,2,1,12:00,13:30,https://granite.paris/,2026-12-04,confirmed,Service times given as the horaires in the FAQ. Site also says doors close at 16:00 after lunch and at midnight after dinner.
+rest_1002,Granite,2,2,19:00,21:30,https://granite.paris/,2026-12-04,confirmed,Service times given as the horaires in the FAQ. Site also says doors close at 16:00 after lunch and at midnight after dinner.
+rest_1002,Granite,3,1,12:00,13:30,https://granite.paris/,2026-12-04,confirmed,Service times given as the horaires in the FAQ. Site also says doors close at 16:00 after lunch and at midnight after dinner.
+rest_1002,Granite,3,2,19:00,21:30,https://granite.paris/,2026-12-04,confirmed,Service times given as the horaires in the FAQ. Site also says doors close at 16:00 after lunch and at midnight after dinner.
+rest_1002,Granite,4,1,12:00,13:30,https://granite.paris/,2026-12-04,confirmed,Service times given as the horaires in the FAQ. Site also says doors close at 16:00 after lunch and at midnight after dinner.
+rest_1002,Granite,4,2,19:00,21:30,https://granite.paris/,2026-12-04,confirmed,Service times given as the horaires in the FAQ. Site also says doors close at 16:00 after lunch and at midnight after dinner.
+rest_1002,Granite,5,1,12:00,13:30,https://granite.paris/,2026-12-04,confirmed,Service times given as the horaires in the FAQ. Site also says doors close at 16:00 after lunch and at midnight after dinner.
+rest_1002,Granite,5,2,19:00,21:30,https://granite.paris/,2026-12-04,confirmed,Service times given as the horaires in the FAQ. Site also says doors close at 16:00 after lunch and at midnight after dinner.
+rest_1011,Guy Savoy,3,1,12:00,13:30,https://www.guysavoy.com/,2026-12-04,confirmed,"Extra December openings, lunch and dinner: Tue 8, Tue 15, Mon 21, Tue 22, Wed 23. Saturday lunch adds classic French dishes."
+rest_1011,Guy Savoy,3,2,19:00,22:00,https://www.guysavoy.com/,2026-12-04,confirmed,"Extra December openings, lunch and dinner: Tue 8, Tue 15, Mon 21, Tue 22, Wed 23."
+rest_1011,Guy Savoy,4,1,12:00,13:30,https://www.guysavoy.com/,2026-12-04,confirmed,"Extra December openings, lunch and dinner: Tue 8, Tue 15, Mon 21, Tue 22, Wed 23. Saturday lunch adds classic French dishes."
+rest_1011,Guy Savoy,4,2,19:00,22:00,https://www.guysavoy.com/,2026-12-04,confirmed,"Extra December openings, lunch and dinner: Tue 8, Tue 15, Mon 21, Tue 22, Wed 23."
+rest_1011,Guy Savoy,5,1,12:00,13:30,https://www.guysavoy.com/,2026-12-04,confirmed,"Extra December openings, lunch and dinner: Tue 8, Tue 15, Mon 21, Tue 22, Wed 23. Saturday lunch adds classic French dishes."
+rest_1011,Guy Savoy,5,2,19:00,22:00,https://www.guysavoy.com/,2026-12-04,confirmed,"Extra December openings, lunch and dinner: Tue 8, Tue 15, Mon 21, Tue 22, Wed 23."
+rest_1011,Guy Savoy,6,1,12:00,13:30,https://www.guysavoy.com/,2026-12-04,confirmed,"Extra December openings, lunch and dinner: Tue 8, Tue 15, Mon 21, Tue 22, Wed 23. Saturday lunch adds classic French dishes."
+rest_1011,Guy Savoy,6,2,19:00,22:00,https://www.guysavoy.com/,2026-12-04,confirmed,"Extra December openings, lunch and dinner: Tue 8, Tue 15, Mon 21, Tue 22, Wed 23."

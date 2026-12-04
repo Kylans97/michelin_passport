@@ -1,0 +1,10 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_0944,L'Ours,open_kitchen,yes,text,"tout au fond, la tanière du maître des lieux, une cuisine ouverte avec, pour les plus chanceux une table d’hôtes",https://loursrestaurant.com/,2026-12-04,
+rest_1435,Georges Blanc,dress_code,smart,text,"Une tenue élégante sera appréciée, notamment un pantalon long et chaussures fermées pour les messieurs.",https://www.georgesblanc.com/fr/gastronomie/restaurant-gastronomique-georges-blanc.html,2026-12-04,
+rest_1435,Georges Blanc,own_produce,yes,text,"Avec les Accents de notre Jardin du Bois Blanc, le Veau de Lait et le Ris s’offrent l’Osciètre Royal",https://www.georgesblanc.com/media/original/651bee94c8c85/carte-restaurant-georges-blanc.pdf,2026-12-04,"Site also states the chef's own 17 ha vineyard, Domaine d'Azenay"
+rest_1435,Georges Blanc,has_rooms,yes,text,"Tel un véritable village de nos campagnes, le Village Blanc compte son restaurant gastronomique, sa brasserie l’Ancienne Auberge, son hôtel 5 étoiles",https://www.georgesblanc.com/fr/,2026-12-04,Hotel Georges Blanc Parc & Spa in the same village
+rest_1087,La Nouvelle Auberge,children_welcome,yes,text,Un menu Végétal et un menu Enfant confortent l’esprit de famille du restaurant,https://www.nauberge.com/restaurant/,2026-12-04,
+rest_1087,La Nouvelle Auberge,wheelchair_access,yes,text,"Services: Parking, Accès handicapés, Toilettes handicapées",https://www.nauberge.com/contact/,2026-12-04,
+rest_0898,Villa René Lalique,wheelchair_access,yes,text,Accès PMR,https://villarenelalique.com/fr/contact-acces.html,2026-12-04,
+rest_0898,Villa René Lalique,dogs_welcome,no,text,Animaux non admis,https://villarenelalique.com/fr/contact-acces.html,2026-12-04,
+rest_0898,Villa René Lalique,has_rooms,yes,text,"La Villa René Lalique, hôtel restaurant à Wingen-sur-Moder",https://villarenelalique.com/fr/contact-acces.html,2026-12-04,

@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_0300,Table by Bruno Verjus,Paris,FR,https://table.paris/,2,yes,yes,yes
+rest_1020,Tomy & Co,Paris,FR,https://tomygousset.com/tomy-and-co/,1,yes,yes,yes
+rest_1026,Tour d'Argent,Paris,FR,https://tourdargent.com/,1,yes,yes,yes
+rest_0969,Trente-Trois,Paris,FR,https://www.restaurant-trente-trois.com/,1,yes,yes,yes
+rest_0964,Vaisseau,Paris,FR,https://www.restaurant-vaisseau.com,1,yes,yes,yes
+rest_1013,Virtus,Paris,FR,https://www.virtus-paris.com,2,yes,yes,yes
+rest_0991,Yoshinori,Paris,FR,https://www.yoshinori-paris.com/,1,yes,yes,yes
+rest_1024,Ze Kitchen Galerie,Paris,FR,https://zekitchengalerie.fr/,1,yes,yes,yes
+rest_0987,Zostera,Paris,FR,https://www.zostera.fr,1,yes,yes,yes
+rest_1537,Les Jardins,Parnac,FR,https://restaurant-lesjardins.fr/,1,yes,yes,yes
+rest_1307,Villa Pinewood,Payrin-Augmontel,FR,https://villapinewood.com,1,yes,yes,yes
+rest_1203,L'Essentiel,Périgueux,FR,https://www.restaurant-perigueux.com/,1,yes,yes,yes
+rest_1538,Le Charlemagne,Pernand-Vergelesses,FR,https://www.lecharlemagne.fr/,1,yes,yes,yes
+rest_1349,La Galinette,Perpignan,FR,https://www.restaurant-galinette.com,1,yes,yes,yes
+rest_1303,Restaurant De Lauzun,Pézenas,FR,https://www.restaurant-delauzun.com,1,yes,yes,yes
+rest_1539,La Table des Pères - Domaine du Château des Pères,Piré-Chancé,FR,https://www.chateaudesperes.fr,1,yes,yes,yes
+rest_1541,La Vieille Tour,Plérin,FR,https://www.la-vieille-tour.com,1,yes,yes,yes
+rest_1540,Nuance,Plomeur,FR,https://nuance-restaurant.fr/,1,yes,yes,yes
+rest_1170,L'Auberge des Glazicks,Plomodiern,FR,https://www.aubergedesglazick.com,2,yes,yes,yes
+rest_1183,Hostellerie de la Pointe Saint-Mathieu,Plougonvelin,FR,https://www.pointe-saint-mathieu.com,1,yes,yes,yes
+rest_1152,La Table de La Butte,Plouider,FR,https://labutte.fr/,1,yes,yes,yes
+rest_1124,Auprès du Clocher,Pommard,FR,https://aupresduclocher.com/,1,yes,yes,yes
+rest_1542,AinTimiste,Poncin,FR,https://aintimiste.fr/,1,yes,yes,yes
+rest_1168,Rosmadec Le Moulin,Pont-Aven,FR,https://rosmadec.com/,1,yes,yes,yes
+rest_1543,Le Raisin,Pont-de-Vaux,FR,https://www.leraisin.com/,1,yes,yes,yes

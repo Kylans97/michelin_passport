@@ -1,0 +1,1254 @@
+# French imports: held back and for review (2026-12-04)
+
+Written by build_imports_france_20261204.py. Nothing listed here is in the
+prepared SQL files; each item waits for a decision or a second read.
+
+## Not researched or no confirmed row
+
+Yozora (rest_0899), Les Voiles d'Or (rest_0900), Ginko (rest_0908), Pureté (rest_0909), Le Millénaire (rest_0918), Le Grand Cerf (rest_0923), La Licorne Royale (rest_0929), Héritages (rest_0936), NESO (rest_0938), Contraste (rest_0941), Anona (rest_0942), Géosmine (rest_0951), Onor (rest_0952), Accents Table Bourse (rest_0954), Maison Dubois (rest_0955), FIEF (rest_0959), Frenchie (rest_0962), Datil (rest_0963), Épisodes (rest_0966), Le Grand Restaurant - Jean-François Piège (rest_0975), Gaya par Pierre Gagnaire (rest_0983), Substance (rest_0985), Armani Ristorante (rest_0992), Pages (rest_0994), La Scène Thélème (rest_0995), Granite (rest_1002), HANADA (rest_1014), Aldehyde (rest_1017), Oxte (rest_1019), Aida (rest_1041), Restaurant Julien Binz (rest_1085), Côté Jardin (rest_1098), Auberge de la Charme (rest_1103), Le Sarkara (rest_1157), Sylvestre Wahid - Les Grandes Alpes (rest_1158), Dyades au Domaine des Étangs (rest_1169), L'Écailler (rest_1187), La Table d'Olivier (rest_1199), Le Petit Léon (rest_1204), Le Cèdre de Montcaud (rest_1220), Amicis (rest_1233), Ressources (rest_1237), Flaveur (rest_1280), Bessem (rest_1299), Michel Sarran (rest_1314), Une Table au Sud (rest_1319), La Vague d'Or - Cheval Blanc St-Tropez (rest_1330), Arnaud Donckele & Maxime Frédéric at Louis Vuitton (rest_1331), La Terrasse - Cheval Blanc St-Tropez (rest_1332), Cyril Attrazic (rest_1413), La Villa Archange (rest_1419), Rozó (rest_1423), La Table de Chaintré (rest_1454), L'Ostal (rest_1465), A Casa di Mà (rest_1492), La Verrière (rest_1525), Nomicos (rest_1534), La Table de Tourrel (rest_1563), Dan B. (rest_1572), Saisons (rest_1576)
+
+## Features (262)
+
+- **La Table de Pierre Reboul**: held, the note says some facts come from a quoted guide or review: "il n’existe pas de carte figée": three menus of 3, 4 and 6 "actes". Each menu offered "standard ou veggie" (word veggie, not végétarien, so vegetarian_menu lef
+- **Le Art - Château de la Gaude**: held, the note says some facts come from a quoted guide or review: Three menus of 4, 6 and 8 sequences; 4-sequence menu lunch only, 8 dinner only. Estate also has La Source, Le K, L'Atelier, a 5* hotel and spa. Terrace mentione
+- **Restaurant Julien Binz**: held, the note says some facts come from a quoted guide or review: Two rooms, salle Fragonard and salon Empire, each can be privatised on request. Sommelier selects pairings. Reservation notes invite allergies and "les annivers
+- **La Rotonde des Trésoms**: held, the note says some facts come from a quoted guide or review: Gastronomic restaurant of Hôtel Les Trésoms (also L'Atelier and Le Bar des Trésoms with lake terrace; those are other outlets). Menus of 3, 5 or 9 temps. "notre
+- **La Chassagnette**: held, the note says some facts come from a quoted guide or review: Garden restaurant in the Camargue (Les Maisons d'Arles). Two 6-course menus at 140 €: VÉGÉTAL (vegetable, word végétarien not used, so vegetarian_menu left blan
+- **Cyril Attrazic**: held, the note says some facts come from a quoted guide or review: Gastronomic restaurant in a group with Brasserie La Gabale, Bistrot Linette and Hôtel Camillou (other outlets, not used). "Sur réservation uniquement". 4-course
+- **Le Puits du Trésor**: held, the note says some facts come from a quoted guide or review: Surprise menus only: "Sans carte établie"; pairing "composé par notre sommelier". Menus list several steps (amuse-bouche, entrée, plat, pré-dessert, dessert) so
+- **Origines**: held, the note says some facts come from a quoted guide or review: Chef's table: 'Le Bureau du Chef', table in the wings of the restaurant, max 4 guests, tasting menu only. Private room and max_group 30: 'Les Grandes Tables' pr
+- **La Villa Archange**: held, the note says some facts come from a quoted guide or review: Terrace: 'la belle terrasse ombragée' and a tree-lined inner courtyard in fine weather. Sommelier Axel Dervieux; wine list 'plus de 400 références'. A la carte 
+- **La Table du Castellet**: held, the note says some facts come from a quoted guide or review: Temporarily closed: Restaurant page: 'Réouverture à la mi-avril 2027.' (hotel itself reopens 12 February 2027). Terrace: 'Les convives peuvent également s'insta
+- **L'Auberge de Bagatelle**: held, the note says some facts come from a quoted guide or review: Sommelier: 'Laissez-vous guider par notre sommelier'. Short menu: L'Inspiration lunch in 2 or 3 services, Le Tableau 4 services. Celebrations: FAQ names anniver
+- **La Table de l'Orangerie - Château de Fonscolombe**: held, the note says some facts come from a quoted guide or review: Terrace "donnant sur des jardins enchanteurs classés". Only tasting menus of 5 or 7 services in the current menu PDF. Second menu "De la Fourche à la Fourchette
+- **Cheval Blanc**: held, the note says some facts come from a quoted guide or review: "un salon privé au restaurant gastronomique" for "célébrations personnelles"; site also names romantic dinners, family lunches and business meals. À la carte pl
+- **L'Oustau de Baumanière**: held, the note says some facts come from a quoted guide or review: Wine cellar stated at 50 000 references. The 1987 Menu Légumes is described as sans viande ni poisson but the site never says végétarien, so vegetarian_menu lef
+- **Likoké**: held, the note says some facts come from a quoted guide or review: Site lists Outdoor seating, Wheelchair accessible, No pets allowed. Menus of 3, 4 and 7 courses plus a lunch menu on request. Site links an accommodations page 
+- **Ginko**: held, the note says some facts come from a quoted guide or review: Table d'hote facing the kitchen seats 6 to 8, offered to celebrate a special event with family or friends. Menu prices are not in page text (likely images); onl
+- **Pureté**: held, the note says some facts come from a quoted guide or review: Menus in 3, 4, 5 or 6 temps; site does not say which menu has how many. Seafood stated as central.
+- **A Casa di Mà**: unclear in fr_11: Site returns 503 with 'Notre site web est en cours de maintenance' on 2026-12-04 (retried live). Nothing filled.
+- **La Licorne Royale**: unclear in fr_12: No website given in the batch input, so nothing was read. Not searched by name (name matching is forbidden).
+- **Bessem**: held, the note says some facts come from a quoted guide or review: Terrasse arborée under plane trees. Site names anniversaires among events; privatisation partielle ou complète offered, but no separate private room stated. 35 
+- **Rozó**: held, the note says some facts come from a quoted guide or review: Upstairs salon for 6 to 12 people can be privatised to celebrate with family or friends; max_group is that salon's stated capacity. Une quarantaine de couverts.
+- **Une Table au Sud**: held, the note says some facts come from a quoted guide or review: Weekday lunch menu Les Essentiels and 5 or 8 step menus; same menu for the whole table. Privatisation and events pages exist (not opened).
+- **Dyades au Domaine des Étangs**: unclear in fr_12: No website given in the batch input, so nothing was read. Not searched by name (name matching is forbidden).
+- **Vous**: held, the note says some facts come from a quoted guide or review: Comptoir de 15 places ouvert sur la cuisine; service unique at lunch and dinner. Près de 350 références de vins. Privatisation possible sur demande.
+- **Timilìa**: held, the note says some facts come from a quoted guide or review: Italian pasta-focused restaurant; 100% Italian cellar. Single tasting menu Scoperta Della Pasta in 6 services. Privatisation space up to 12 people on three roun
+- **Yozora**: held, the note says some facts come from a quoted guide or review: Inside Centre Pompidou-Metz. Omakase principle; three menus Ikebana, Yozora, Tsuki. Privatisation of the whole restaurant from 6 people (not a separate private 
+- **Le Grand Cerf**: held, the note says some facts come from a quoted guide or review: Chefs Dominique Giraudeau and Pascal Champion. Private salon from 50 covers, privatisation from 100 covers (minimums, not max_group). 7 or more guests need a si
+- **Le K**: held, the note says some facts come from a quoted guide or review: Gastronomic restaurant of the hotel Domaine de la Klauss (28 rooms). Dinner only. Optional kitchen counter dinner for 2 to 4 guests with Menu Signature commente
+- **Leclère**: held, the note says some facts come from a quoted guide or review: "Cuisine d arrivage". Arrivage menu in 5 steps at lunch and 7 at dinner. Sommelier inferred from a "Contact sommellerie" address (Thomas). ANNUAL CLOSURES: 24 D
+- **L'Aparté**: held, the note says some facts come from a quoted guide or review: Address 21 rue de l Europe, Montrabé (site calls it Toulouse). Chef Jérémy Morin. Wooden terrace under a bioclimatic pergola and a hundred-year-old lime tree. P
+- **La Maison dans le Parc**: held, the note says some facts come from a quoted guide or review: Footer: open Wednesday to Saturday, Sunday for events. Tasting menu served until 13h at lunch and 21h at dinner. Special dates in December (Soirée Truffe 10 Dec
+- **L'Atlantide 1874 - Maison Guého**: held, the note says some facts come from a quoted guide or review: Open Tuesday to Saturday. Summer closure 3 to 24 August 2026. Site invites guests to ask for a vegetarian or vegan meal. Moved in 2015 to the Manoir de l Hermit
+- **Le Manoir de la Régate**: held, the note says some facts come from a quoted guide or review: Chef's table (table d'hôte) in the kitchen for up to 6. Restaurant and its three rooms fully privatisable. Sommelier Théo Tournade; over 350 wine references inc
+- **Ar Men Du**: held, the note says some facts come from a quoted guide or review: Seasonal: open 19 February to 1 November and 18 December to 3 January 2027, so closed on 4 December 2026 until 18 December. Same menu for the whole table. Hotel
+- **Flaveur**: held, the note says some facts come from a quoted guide or review: Run by brothers Gaël and Mickaël Tourteaux. Homepage quotes MICHELIN and Gault et Millau texts (not used). No opening days or hours found on the site. Lobster s
+- **Les Agitateurs**: held, the note says some facts come from a quoted guide or review: Group site also covers Cagnard, Magma, Pirouette and Sous les Pins (not used). Most wines organic, biodynamic or natural vinification. Celebrations (anniversair
+- **Skab**: held, the note says some facts come from a quoted guide or review: Patio/terrasse. Salon Merolli up to 8, Grand Salon up to 16; up to 45 covers for privatisation; average capacity 35 covers. Menu Inspiration served to whole tab
+- **Auberge du Pont d'Acigné**: held, the note says some facts come from a quoted guide or review: 3 indoor salons and 3 terraces on the Vilaine; groups and privatisation possible. FAQ says chef can offer cuisine around vegetables ("cuisine autour du végétal"
+- **La Verrière**: unclear in fr_15: Site page redirects to /gastronomie/la-verriere and returns only "Application error: a client-side exception has occurred" (tried twice, also with stealth proxy
+- **Château d'Origny**: held, the note says some facts come from a quoted guide or review: Three rooms: main room open on kitchen; Ancien Bureau for tables of 6 to 10; Bibliothèque privatisable for groups. Chef sommelier Jean-Noël Rahmani. Open by res
+- **rest_0998**: code not in the French input list; dropped
+- **Accents Table Bourse**: held, the note says some facts come from a quoted guide or review: Menu Végétarien 7 Temps on request at booking. Lunch menus of 4 and 6 courses Wednesday to Saturday. Site has a Privatiser page (not read).
+- **rest_0961**: code not in the French input list; dropped
+- **Aida**: unclear in fr_15: No website in the input file; nothing researched (search for the venue name is not allowed by the brief).
+- **Aldehyde**: held, the note says some facts come from a quoted guide or review: Lunch menu of 4 steps, dinner menus of 5 and 7 steps. Site has a Privatisation page (not read).
+- **Alléno Paris au Pavillon Ledoyen**: held, the note says some facts come from a quoted guide or review: Pavillon Ledoyen has eight salons for events (venue level). Conciergerie de Table: team contacts guests before the visit about the occasion and co-creates the m
+- **Alliance**: held, the note says some facts come from a quoted guide or review: Private Salle à Manger (6 rue de Poissy) for 4 to 12 guests with open kitchen; whole restaurant privatisable up to 26. Wine list of 92 to 120 references dependi
+- **Anona**: held, the note says some facts come from a quoted guide or review: Menu Racine is "4 plats végétariens" with a vegan option on request; all menus except Petit Étoilé can be adapted for vegetarian, vegan, gluten free. Salon 82 f
+- **Armani Ristorante**: unclear in fr_15: Brand page only: Armani/Ristorante is on the first floor above Emporio Armani Caffè, 149 boulevard Saint-Germain; chef Massimo Tringali. The "Menu informations 
+- **Astrance**: held, the note says some facts come from a quoted guide or review: Salon Joël privatisable for 6 to 14 with a mini-bar. Homepage says the restaurant reinvents itself on weekends with simpler cooking, while the hours block says 
+- **Auguste**: held, the note says some facts come from a quoted guide or review: Sommelier Hervé Vika named on team page. Menus Instant Michelin and Signature are served to the whole table. No Amex or cheques.
+- **Contraste**: held, the note says some facts come from a quoted guide or review: Whole restaurant privatisable up to 30 couverts (max_group and room_size from that). Instant Végétal described as entièrement végétal, four courses, contains go
+- **Datil**: held, the note says some facts come from a quoted guide or review: Cuisine essentiellement végétale but animal protein present. Lunch 5-course and dinner 7-course tasting menus only. Privatisation and semi-privatisation from 9 
+- **rest_1023**: code not in the French input list; dropped
+- **Épicure**: held, the note says some facts come from a quoted guide or review: Restaurant of Le Bristol Paris hotel. A la carte with prices plus tasting menus of 6 (lunch only) and 8 courses. A 'Menu Dégustation Végétal' exists (8 or 6 cou
+- **Épisodes**: held, the note says some facts come from a quoted guide or review: 'un cadre intime et chaleureux de 16 convives'. Private rooms shared with sister restaurant Fogo at the same address: salon Alcove 5 covers, salon oenothèque 8 
+- **FIEF**: held, the note says some facts come from a quoted guide or review: chefs_table from the comptoir d hotes guest counter facing the kitchen team, 10 course menu at 20:00 only. max_group from up to 6 guests per table on the 5 cour
+- **Frenchie**: held, the note says some facts come from a quoted guide or review: Input website is the Frenchie group portal (six venues). The starred restaurant is Frenchie Rue du Nil, 5 rue du Nil, linked from the portal to frenchie-rueduni
+- **Gaya par Pierre Gagnaire**: held, the note says some facts come from a quoted guide or review: Two private salons for 6 to 16 guests, restaurant fully privatisable. Capacity conflicts: homepage says 60 seated and 80 for a cocktail, privatisation page says
+- **Geoélia**: held, the note says some facts come from a quoted guide or review: Sommelier pairing offered (Accord mets et vins du sommelier). Wine list size conflicts on the homepage: cellar of more than 300 references in one section, more 
+- **Géosmine**: unclear in fr_16: Site shows only name, address (71 rue de la Folie Mericourt, 75011) and phone, also after a JS wait and a fresh fetch. Nothing to read.
+- **Granite**: held, the note says some facts come from a quoted guide or review: Privatisable on two levels: vaulted cellar for 19 guests, main room 17 covers facing the kitchen; bookable separately or together, combined figure not stated so
+- **Guy Savoy**: held, the note says some facts come from a quoted guide or review: Six named dining rooms and "6 different-sized lounges"; restaurant and lounges can be privatised. Reservation form lets you pick up to 20 guests but no group ma
+- **HANADA**: held, the note says some facts come from a quoted guide or review: "Menu unique - Omakase du Chef - 350€". Hinoki counter mentioned but the site does not say guests are seated at it, so bar_seating left blank. Allergies adapted
+- **Héritages**: unclear in fr_17: Website shows only a maintenance page ("Fermeture temporaire ... site en maintenance") on 2026-12-04; nothing could be read. Not necessarily a restaurant closur
+- **L'Archeste**: held, the note says some facts come from a quoted guide or review: "Privatisation jusqu'à 24 personnes"; online bookings up to 6 guests. Menus "Carte Blanche" only, including 3-course Découverte and lunch menus. Wines from grow
+- **La Grande Cascade**: held, the note says some facts come from a quoted guide or review: Terrace in the Bois de Boulogne plus a second shaded terrace with wines by the glass. Upstairs salons can be privatised. Carte read; the "Nos menus" section was
+- **La Scène Thélème**: unclear in fr_17: No website in the input; nothing researched (searching for the name is not allowed). Held back.
+- **Lasserre**: held, the note says some facts come from a quoted guide or review: "sous l'immense toit mécanique, ou dans nos salons privés"; "Privatisation possible". Carte plus menus of four and six courses. Closed 24 to 28 December inclusi
+- **Le Faham**: held, the note says some facts come from a quoted guide or review: Menus only: Découverte (3 dishes, Wednesday to Friday lunch), Insulaire (4 sequences), Envol (6 sequences). Bookings over 6 guests and privatisation by email; g
+- **Le Grand Restaurant - Jean-François Piège**: held, the note says some facts come from a quoted guide or review: Open Mon to Sat dinner, Thu and Fri lunch. A la carte plus menus; three-course lunch menu Thu and Fri. Carte lists a "Tour de France des Territoires Zéro viande
+- **Le Sergent Recruteur**: held, the note says some facts come from a quoted guide or review: "Uniquement sur réservation" on every service. A la carte, a 5-course Menu Instant de Saison for the whole table, a weekday lunch formula Wed to Fri. Services l
+- **Le Tout-Paris**: held, the note says some facts come from a quoted guide or review: Rooftop brasserie and cocktail bar of Cheval Blanc Paris. Times shown without weekdays: breakfast 07:00-10:30 (hotel residents), Sunday lunch 12:15-14:30, lunch
+- **Maison Dubois**: unclear in fr_18: No website in the input file; nothing researched, per the brief only the venue's own site may be used.
+- **Maison Rostang**: held, the note says some facts come from a quoted guide or review: Whole house privatised up to 50 covers (room_size medium from that figure); salon confidentiel 6; chef's table facing the kitchen for 3. FAQ answers "menu végét
+- **Mallory Gabsi**: held, the note says some facts come from a quoted guide or review: Alcove for five; whole restaurant privatised up to 32. A la carte at lunch only. Lunch menus Mon to Fri; Les Sens (4) and Turquoise (7) at lunch and dinner, wit
+- **NESO**: held, the note says some facts come from a quoted guide or review: One-page site: chef Guillaume Sanchez, contemporary French cuisine; the rest is press and MICHELIN quotes (not used). No hours, menu or prices in the venue's ow
+- **Nomicos**: held, the note says some facts come from a quoted guide or review: "ne compte que trente-huit couverts et peut se diviser à la demande pour une privatisation" (room divisible for private use). Infos page still carries an old li
+- **Onor**: held, the note says some facts come from a quoted guide or review: "Restaurant engagé" by Thierry Marx and Ricardo Silva, 258 rue du Faubourg Saint-Honoré. Lunch service 12h00-13h30, dinner 19h00-21h; open days not stated, so n
+- **Ōrtensia**: held, the note says some facts come from a quoted guide or review: "jusque 20 couverts"; mezzanine table for 3 to 5; privatisation from 8 up to "22 couverts maximum"; tables up to 7. "plus de 600 références". Chef sommelier Rom
+- **Oxte**: held, the note says some facts come from a quoted guide or review: "Chef's Table" listed as an experience; "Events & Private Rentals" offered (privatisation, no separate room stated). Online bookings up to 6 covers, "Au-delà de
+- **Pages**: unclear in fr_19: No website in the batch input; no other source allowed, nothing filled
+- **Qui Plume la Lune**: held, the note says some facts come from a quoted guide or review: Two rooms, each privatisable with a private entrance: Salle minérale up to 24 (with an alcove for 4) and Salle végétale up to 26. Menus of 2 to 6 courses plus C
+- **Substance**: held, the note says some facts come from a quoted guide or review: Menu Immersion Végétale "Six temps, entièrement végétariens". Carte plus menus of 3 to 9 courses; chosen menu served to the whole table. "Substance se privatise
+- **Sushi B**: held, the note says some facts come from a quoted guide or review: "8 places au comptoir à sushi"; "Nos menus sont fixes, il n'y a pas de menu à la carte." Menu SUSHI (amuse-bouche, entrées, sushis, desserts) at lunch Thursday 
+- **Le Gavrinis**: held, the note says some facts come from a quoted guide or review: Terroir menu at weekday lunch has three dishes plus mignardises. Also a three star hotel. Terrace mentioned only inside a quoted MICHELIN review, so left blank.
+- **L'Arnsbourg**: held, the note says some facts come from a quoted guide or review: Partition menu offered in 3 courses. Hotel with 12 rooms and suites (Relais & Chateaux). Terrace listed among hotel services only, left blank. Wine list describ
+- **Le Manoir du Lys**: held, the note says some facts come from a quoted guide or review: Chef sommelier Yvon Lebailly and sommelier Hugo Lebailly; cellar of more than 650 references and 10 000 bottles. Bar lounge Aldo Paolucci in the Manoir serves c
+- **Les Oliviers**: held, the note says some facts come from a quoted guide or review: Service under the bioclimatic pergola in July and August, weather permitting. Salle and sommellerie team named. Horizon and Écume menus can be made VÉGÉTAL; the
+- **Le Restaurant des Rois - La Réserve de Beaulieu**: held, the note says some facts come from a quoted guide or review: Closed for the winter; reopens Thursday 25 March 2027 for dinner. Staff guide choices for dietary restrictions. Other outlets in the hotel (La Table de Julien, 
+- **Vieux Pont**: held, the note says some facts come from a quoted guide or review: Input site is the hotel; the restaurant has its own linked site restaurant-belcastel.com. Sommelier cellar page (La cave du sommelier). Saveur menu: two dishes,
+- **La Grange de Belle-Église**: held, the note says some facts come from a quoted guide or review: A la carte plus menus served to the whole table. The whole restaurant can be privatised. Hours footer also says Restaurant ferme ses portes à 16h00, unclear.
+- **La Table de la Bergerie**: held, the note says some facts come from a quoted guide or review: Two rooms: one can be privatised for up to twelve, the other has 20 seats open onto the kitchen for tables up to six. Meals served indoors only; terrace for apé
+- **La Table des Pères - Domaine du Château des Pères**: unclear in fr_20: Restaurant page renders only navigation, booking links and guest reviews; no restaurant text, menus or hours could be read. Estate is a 4-star hotel with spa, s
+- **L'Or Q'idée**: held, the note says some facts come from a quoted guide or review: À la carte at lunch only; evenings tasting menu only. Site says it no longer serves vegan or vegetarian menus. Wine list about 900 references, strong organic an
+- **Le Charlie**: held, the note says some facts come from a quoted guide or review: Listed website is the restaurant's official menu page on menus.fr ('Carte officielle et à jour'), not a standalone site. Terrace from the page's own feature tag
+- **Auberge de la Charme**: held, the note says some facts come from a quoted guide or review: 'Pas de carte ou de menu ici': surprise menus in 3, 5 or 7 'escales'. Wine list of nearly 600 references. Private salon; whole venue can be privatised. Private 
+- **La Voile - La Réserve Ramatuelle**: held, the note says some facts come from a quoted guide or review: CLOSED FOR THE SEASON: 'Le restaurant est fermé pour la saison. Réouverture en mai 2027.' Seasonal, April to October. Dinner 19h30 to 21h30 but open days not st
+- **Le Millénaire**: held, the note says some facts come from a quoted guide or review: Blind tasting menus, whole table. Groups over 8 and privatisation by email. Lunch menu days differ: menus page Tue to Fri, booking widget note Mon to Fri (resta
+- **La Table du Gourmet**: held, the note says some facts come from a quoted guide or review: Head sommelier Anne Humbrecht; two wine books, Alsace Grands Crus classed by geology. No opening days or hours found on the pages read. 'Premières impressions' 
+- **L'Odas**: held, the note says some facts come from a quoted guide or review: All menus served blind ("se dégustent à l aveugle"); three spaces: dining room facing the kitchen, sheltered terrace, salon (Le Balcon de l Odas) with Cathedral
+- **Le Cèdre de Montcaud**: held, the note says some facts come from a quoted guide or review: "Actuellement fermé pour l hiver" (seasonal closure, no reopening date given); restaurant can be privatised for private events; French wines only; Bistro de Mon
+- **Aux Pesked**: held, the note says some facts come from a quoted guide or review: "Salon privatif pour évènement familiale ou professionnel"; vegetarian menus on notice at booking; Saturday lunch privatisation from 15 people; open on public h
+- **L'Almandin**: held, the note says some facts come from a quoted guide or review: Restaurant of Hôtel L Île de la Lagune; a "Menu végétal" is offered (55 € lunch, 65 €), site does not use the word végétarien so vegetarian_menu left blank; Tab
+- **Logis de la Cadène**: held, the note says some facts come from a quoted guide or review: Chef sommelier Alexandre Cuvillier; cellar "pas moins de mille références"; confidential table in the wine cellar for up to four guests, Mon to Fri, 480 € per p
+- **Maison Ronan Kervarrec**: held, the note says some facts come from a quoted guide or review: Services list includes Terrasse. Salon Bar open to all, to prolong dinner with rums, spirits and champagnes. Nos sommeliers named. From 5 guests a single menu f
+- **Le Petit Léon**: held, the note says some facts come from a quoted guide or review: Seasonal: open 2 April to 17 October 2026, so closed now; sister restaurant robo in Montignac open all year. Only a chef's menu of 5 or 7 courses. Sina Honeyman
+- **René et Maxime Meilleur**: held, the note says some facts come from a quoted guide or review: Gastronomic restaurant of the hotel La Bouitte (Relais & Châteaux). Surprise Carte Blanche menus plus a selection of dishes à la carte; sommeliers offer pairing
+- **La Table de Pierre**: held, the note says some facts come from a quoted guide or review: Gastronomic restaurant of the Domaine du Mas de Pierre (Relais & Châteaux resort). Closed now, reopening 17 March 2027; bistrot Dolce Provenza stays open. Menus
+- **Cédric Burtin**: held, the note says some facts come from a quoted guide or review: In the 19th-century Moulin de Martorey; two dining rooms, one in the mill with its old gears, one a veranda over the river Orbize. Vegetable garden with a full-
+- **La Table de Tourrel**: unclear in fr_23: The listed page is an empty placeholder post dated May 2021 with no restaurant content. The hotel site navigation lists only Rooftop De Tourrel, Charles Bistro 
+- **Maltacina**: held, the note says some facts come from a quoted guide or review: Single menu in three lengths around produce of the Matheysine, served to the whole table ("un menu unique, déclinable en trois vitesses"). Services list Terrass
+- **Arnaud Donckele & Maxime Frédéric at Louis Vuitton**: unclear in fr_23: No website given in the input; nothing researched or filled.
+- **Colette**: held, the note says some facts come from a quoted guide or review: Restaurant of Hotel Sezz Saint-Tropez. Seasonal, open May to October only per FAQ; live music Monday, or Thursday in July and August, 8pm to 10pm. Meat-free 'Or
+- **La Terrasse - Cheval Blanc St-Tropez**: unclear in fr_24: Site is a JavaScript app; scraper received only the page title and no content or links (FR and EN, with wait). Nothing filled.
+- **La Vague d'Or - Cheval Blanc St-Tropez**: unclear in fr_24: Site is a JavaScript app; scraper received only the page title and no content or links (FR and EN, with wait). Nothing filled.
+- **Auberge Saint-Walfrid**: held, the note says some facts come from a quoted guide or review: "Our wine waiter will advise you". Rooms and lounges for hire for family events (weddings, birthdays) or business, up to 20 people. Menu page loads without cont
+- **Le Cercle Guiraud**: held, the note says some facts come from a quoted guide or review: CLOSED for winter: "Le Cercle Guiraud ferme ses portes du 16 novembre 2026 au 23 mars 2027". Winter pop-up L'Aparté at La Chapelle de Guiraud, 15 Dec 2026 to 16
+- **Auberge Saint-Laurent**: held, the note says some facts come from a quoted guide or review: "environ 400 références". Menus Gourmet 68, Tout à votre Choix 105, Surprises et Gourmandises 128 (for the whole table), children under 12 menu 25. A vegetarian
+- **L'Or Bleu**: held, the note says some facts come from a quoted guide or review: Restaurant of the Tiara Miramar Beach Resort (IHG). Two menus only: L'Or Bleu 6 services and Signature 8 services. Site says the chef adapts to vegetarian and v
+- **L'Écorce**: held, the note says some facts come from a quoted guide or review: Open Tuesday to Saturday lunch and dinner, closed Wednesday. Times on the site are order-taking times, so hours left empty. The cellar can be privatised ('priva
+- **Michel Sarran**: held, the note says some facts come from a quoted guide or review: Main room 30 to 38 covers; three private salons of 20, 12 and 8 covers; full privatisation on request. Open Monday to Friday; closed Monday and Wednesday lunch 
+- **Faventia**: held, the note says some facts come from a quoted guide or review: Gastronomic restaurant of Terre Blanche Hotel Spa Golf Resort, chef Quentin André. SEASONAL: dinner only, 19h00 to 21h30; the 2026 schedule listed ends 24 Octob
+- **Le Vieux Logis**: held, the note says some facts come from a quoted guide or review: Hotel restaurant (Relais & Châteaux) in a former tobacco drying barn; chef Vincent Arnould. CLOSURE: establishment closed 1 November to 4 December, reopening 5 
+- **Frédéric Molina à Forêt Ivre**: held, the note says some facts come from a quoted guide or review: foretivre.com redirects to maisonmolina.fr/foret-ivre/. MOVE: Forêt Ivre was created in 2025, less than 1 km from the chef's previous restaurant Le Moulin (de L
+- **Auberge de Clochemerle**: held, the note says some facts come from a quoted guide or review: Restaurant can be privatised for up to 34 people; surprise menus served to the whole table; 5 tea or infusion pairing 30€
+- **Dan B.**: held, the note says some facts come from a quoted guide or review: 40 covers; private salon; full privatisation up to 40; online group booking up to 10; vegetarian menu in four moments on request only; annual closures listed on
+- **Le M - Domaine de Montagne**: held, the note says some facts come from a quoted guide or review: Dinner only; menus served to the whole table; menus on site are examples for a season; a vegetable-led menu (Collection Maraîchère) exists but the site does not
+- **Ducasse au Château de Versailles - Le Grand Contrôle**: held, the note says some facts come from a quoted guide or review: Lunch menu in 3 or 5 courses; dinner is Le Festin Royal; Marie-Antoinette cabinet for up to 4; dining room for events up to 30; Saturday dinner at one shared ta
+- **La Nouvelle Auberge**: held, the note says some facts come from a quoted guide or review: Terrace listed under the house's Services on the contact page. 'Menu Inspiration Végétale' and 'menu Végétal' exist but the site does not say végétarien, so veg
+- **Auberge des Templiers**: held, the note says some facts come from a quoted guide or review: Row describes La Table des Templiers (starred): "on ne choisit pas sur une carte", "un menu végétarien est proposé", "Une trentaine de couverts seulement, du je
+- **Finestra by Italo Bassi**: held, the note says some facts come from a quoted guide or review: Seasonal: closed for the season, "Réouverture Printemps 2027", exact dates not yet announced. "Vingt-cinq couverts par service". Site name is "Finestra"; chefs 
+- **JU - Maison de Cuisine**: held, the note says some facts come from a quoted guide or review: "une terrasse ombragée vous accueille"; "neuf tables pouvant recevoir jusqu’à trente personnes"; "Quatre couverts sont disponibles ... sur le comptoir en bois d
+- **Amicis**: held, the note says some facts come from a quoted guide or review: Two tables at 19 rue Mably: La Table Amicis (starred, dinner, 7-course tasting menu upstairs or à la carte downstairs) and the bistro La Table des Amis (lunch).
+- **Cent33**: held, the note says some facts come from a quoted guide or review: FAQ: cellar "plus de 500 références, majoritairement bio et biodynamiques" (natural_wine_focus left blank); "options végétariennes/végétaliennes sont possible s
+- **L'Oiseau Bleu**: held, the note says some facts come from a quoted guide or review: Services list "Terrasse et jardin", "Privatisation possible", "Repas de groupes sur réservation". Wine list "350 références". Chef François Sauvêtre (chef since
+- **Le Pavillon des Boulevards**: held, the note says some facts come from a quoted guide or review: "Notre équipe de sommellerie"; Découverte and Signature menus "à commander pour l’ensemble de la table". Weekly closing Sunday, Monday and Wednesday evening. An
+- **Le Pressoir d'Argent - Gordon Ramsay**: held, the note says some facts come from a quoted guide or review: First floor of the InterContinental Bordeaux Le Grand Hôtel. "quelques 550 étiquettes de vin" on the Chef Sommelier's advice. No opening days or hours on the pa
+- **Ressources**: held, the note says some facts come from a quoted guide or review: Chef Tanguy Laviale, sommelier Maxime Courvoisier ("carte de vins de vignerons indépendants"). Tasting menus change daily. Can be privatised for an evening. Par
+- **Le Saint-James**: held, the note says some facts come from a quoted guide or review: Gastronomic restaurant of the hotel Le Saint-James, Bouliac (second outlet Orama, bistro; separate bar). Wine list "plus de 1 700 références", Chef Sommelier Fr
+- **L'Embrun**: held, the note says some facts come from a quoted guide or review: Three menus plus a short a la carte. Contact page text about three, five or seven services is a quoted Petit Futé review, not used.
+- **La Table d'Olivier**: unclear in fr_4: No website in the input file; nothing read and nothing filled. Website must be found and verified first.
+- **Le Camélia**: held, the note says some facts come from a quoted guide or review: Single page site. No opening hours published anywhere on the site. Heading says Table avec vue but the site does not say what the view is of.
+- **Symbiose**: held, the note says some facts come from a quoted guide or review: Wine list over 500 references (livre de cave). Menus of 5 and 7 acts only. Closed 2 Nov to 4 Dec 2026 lunch inclusive for renovation, reopened 4 Dec 2026 dinner
+- **rest_1091**: code not in the French input list; dropped
+- **Monique**: held, the note says some facts come from a quoted guide or review: Patio ombragé (shaded patio) taken as terrace. Upstairs 'table de copains, intimiste et privative'. Menu Vaunage is 5 séquences végétales; the site does not use
+- **La Table Breizh Café**: held, the note says some facts come from a quoted guide or review: One seasonal menu at 145 EUR; course count not stated. Faces the port of La Houle and the bay of Mont Saint Michel. Privatisation by email. Breizh Café rooms in
+- **La Palme d'Or**: held, the note says some facts come from a quoted guide or review: La Cabine du Chef is a secret room that can be privatised. Dress code: elegant attire required, no sportswear, shorts or flip flops. No animals. Closures 1 to 2
+- **Nicolas Carro - Hôtel de Carantec**: held, the note says some facts come from a quoted guide or review: No opening hours with times on the site; menus page gives service days per menu only (Découverte and Expression from Wednesday lunch to Sunday, lunch orders unt
+- **La Table de Franck Putelat**: held, the note says some facts come from a quoted guide or review: Input URL is the chef's portal; restaurant details read from latable.franckputelat.com, linked from it. Head sommelier Elsa Daudet; pairings with or without alc
+- **L'Oursin**: held, the note says some facts come from a quoted guide or review: Read on the English pages of the hotel site (L'Hôtel Bleu). Two tasting menus only seen (165 and 195 EUR). Nina Bar Restaurant is a separate outlet.
+- **La Villa Madie**: held, the note says some facts come from a quoted guide or review: FAQ: the table is discovered through tasting menus of four, six or eight acts (no a la carte). Terrace facing the sea. Sommellerie team suggests pairings. Group
+- **Fario**: held, the note says some facts come from a quoted guide or review: Services listed: PMR access, terrasse, privatisation (whole venue, not a private room). From 4 guests one menu for the table. Children under 10 not admitted. No
+- **La Table de Chaintré**: held, the note says some facts come from a quoted guide or review: About 450 wine references. One market menu at 89 EUR. Homepage still carries an old takeaway text; booking via TheFork. Floriane advises on wine; not called som
+- **Albert 1er**: held, the note says some facts come from a quoted guide or review: Hotel restaurant (Hameau Albert 1er). Dinner only, Friday to Tuesday. Winter season opens Friday 4 December 2026, closes 10 April 2027 (summer season ran to 31 
+- **Frédéric Doucet**: held, the note says some facts come from a quoted guide or review: Maison Doucet hotel (15 rooms) with separate Bistrot. 'L'une des salles du restaurant est également privatisable (pour les groupes de 20 personnes maximum).' Ce
+- **L'Ostal**: held, the note says some facts come from a quoted guide or review: Chef Quentin Brunet. 'équipe de salle et de sommellerie'. A Michelin quote on the homepage mentions about twenty covers; not the venue's own words, so room_size
+- **Les Foudres**: held, the note says some facts come from a quoted guide or review: Restaurant of Hôtel Chais Monnet & Spa, Cognac. New chef Fröde Torset (previously at the hotel's La Distillerie), with Charly Marc. Restaurant can host events u
+- **Paul Bocuse**: held, the note says some facts come from a quoted guide or review: Three private salons (Fernand Point up to 22, Raymonde Bocuse 23 to 40, Paul Bocuse up to 10); privatisation up to 50 guests. Six chefs sommeliers named in the 
+- **JY'S**: held, the note says some facts come from a quoted guide or review: Groups up to 24 in a dedicated space within the dining room; whole restaurant can be privatised for up to 70. A six-course 'Menu Végétal' exists but the site sa
+- **Restaurant Girardin**: held, the note says some facts come from a quoted guide or review: 'ne dispose que de 18 couverts'. Menus only in 5 or 7 services. A 'Végétal' tasting menu exists but the site does not say végétarien (it includes cheese), so ve
+- **La Cheneaudière - Le Feuillage**: held, the note says some facts come from a quoted guide or review: 'service limited to 30 guests per evening'. 'Table Expérience': one table per evening for 2 to 5 people with a caviar moment served in the kitchen, +50 EUR per 
+- **Le Sarkara**: unclear in fr_6: No website in the batch input; nothing researched or filled.
+- **Slalom 1850**: held, the note says some facts come from a quoted guide or review: Page says Slalom 1850 was 'récemment distingué d'une deuxième étoile Michelin'. The page's meta description still names 'Le Baumanière 1850' (former name) and t
+- **Sylvestre Wahid - Les Grandes Alpes**: unclear in fr_6: restaurantsylvestre.com redirects to Le Sylvestre at the Mas de l'Amarine, 517 Ancienne Voie Aurelia, 13210 Saint-Rémy-de-Provence ('Au cœur des Alpilles'), coo
+- **Le Pot d'Étain**: held, the note says some facts come from a quoted guide or review: 'Le petit salon est devenu privatif'. A large table d'hôte seats up to 14 'pour profiter des conseils du chef' (not labelled chef's table). Three dining rooms; 
+- **Les Voiles d'Or**: unclear in fr_7: No website in the batch input; nothing researched, per brief (own site only, no name search).
+- **Loiseau des Ducs**: held, the note says some facts come from a quoted guide or review: Three dining rooms; one can be privatised for events (mariage, anniversaire, baptême, communion). Group site bernard-loiseau.com. Menu PDF carries the carte, Va
+- **William Frachot**: held, the note says some facts come from a quoted guide or review: Input URL /fr/restaurant-gastronomique-dijon returns 404; content read from the hotel site chapeau-rouge.fr. Petit salon for 1 to 20, whole restaurant 20 to 50 
+- **La Chaumière**: held, the note says some facts come from a quoted guide or review: Terrace opens onto the garden in fine weather. Several spaces can be privatised (fête de famille, anniversaire, mariage). Same house has the bistro Bagatelle an
+- **Saisons**: held, the note says some facts come from a quoted guide or review: Services listed: Terrasse ensoleillée, Privatisation. Cheffe sommelière Anaïs Pierre; cellar selection signed with Gaëtan Bouvier. À la carte at dinner only. Me
+- **L'Orchidée**: held, the note says some facts come from a quoted guide or review: Thai cuisine, Klanklong family. Évasion and Création menus served for the whole table. Terrace and bar described in the hotel section, not counted for the resta
+- **L'Opidom**: held, the note says some facts come from a quoted guide or review: "propose un salon privatisable" for business meals or family events. Veranda open to the outside (not stated as terrace). "Notre sommelier" proposes pairings. N
+- **L'Axel**: held, the note says some facts come from a quoted guide or review: Cellar of "pas moins de 600 références" selected by Vanessa Blondeau. Group privatisation for birthdays and family events. Non-alcoholic pairing offered. Homepa
+- **Côté Jardin**: held, the note says some facts come from a quoted guide or review: "Notre restaurant ne possède pas de terrasse." Site says the restaurant held a MICHELIN star "de 2015 à 2022"; check against current star data. Menus and wine l
+- **Mont Blanc Restaurant & Goûter**: held, the note says some facts come from a quoted guide or review: SEASONAL: "On est très heureux de vous retrouver cet hiver, à partir du vendredi 11 décembre jusqu'au samedi 17 avril 2027"; closed on 4 December 2026. Surprise
+- **Auberge de l'Ill**: held, the note says some facts come from a quoted guide or review: Terrace used for aperitif ('Accès en terrasse pour l'apéritif'). Le Pigeonnier room 'privatisable'. A 'Menu dégustation Végétal' exists but the site says végéta
+- **La Passagère - Hôtel Belles Rives**: held, the note says some facts come from a quoted guide or review: Terrace with sea view. Chef sommelier pairings. Menus of six to eight courses only on the October 2026 menu. Site mentions 'une cuisine verte et végétarienne' a
+- **La Table d'Olivier Nasti**: held, the note says some facts come from a quoted guide or review: Sommelier Jean-Baptiste Klein (MOF sommellerie). À la carte plus menus. Weekly changing autumn menu and a game menu (Festival de la Chasse) with guest chefs. Ho
+- **Le Vivier**: held, the note says some facts come from a quoted guide or review: Terrace overlooking the Sorgue. Head sommelier Zoé Coussemacker; about 300 wine references, 'principalement biologiques ou naturels', wide choice by the glass. 
+- **La Palmeraie - Château de Valmer**: held, the note says some facts come from a quoted guide or review: Dinner restaurant of Château de Valmer (lunch is served at Le Jardin). Menus of 6 and 4 courses, each with a plant version; the English menu page calls the 4-co
+- **rest_1110**: code not in the French input list; dropped
+- **L'Écailler**: held, the note says some facts come from a quoted guide or review: Taken over by Louis and Arthur ('Ensemble, ils reprennent L’Écailler'), chef and sommelier duo; no date given. Hours block currently shows only Sunday 12h30 to 
+- **Auberge Frankenbourg**: held, the note says some facts come from a quoted guide or review: Family auberge run by chef Sébastien and his sibling. Wine list 'mettant en valeur les vins de producteurs peu interventionnistes'. Terrace used for summer aper
+- **Le Haut-Allier**: own_produce = yes doubted in the note: herbs only
+- **Louroc - Hôtel du Cap-Eden-Roc**: dress_code = smart doubted in the note: stated as "Elégante"; mapped to smart, review
+- **Louroc - Hôtel du Cap-Eden-Roc**: wine_by_glass = yes doubted in the note: dessert wines only
+- **Le Patio**: own_produce = yes doubted in the note: garden citrus only
+- **La Renaissance**: own_produce = yes doubted in the note: garden herbs only; hotel has a 2.5 ha garden
+- **Bulle d'Osier**: children_welcome = yes doubted in the note: Half portion of the 6 or 8 Saveurs menus up to 12
+- **Bulle d'Osier**: dogs_welcome = yes doubted in the note: Small calm animals only
+- **Bulle d'Osier**: dinner_minutes = 180 doubted in the note: Stated for the 6 Saveurs menu as a minimum; 8 Saveurs length not stated
+- **La Merise**: has_rooms = yes doubted in the note: Guesthouse (Maison Merise) linked to an external listing; the Evasion Merise package includes a night in chambre d'hôtes.
+- **Atmosphères**: wheelchair_access = yes doubted in the note: Restaurant only; hotel has stairs.
+- **L'Oursin - Hôtel Les Roches**: dogs_welcome = no doubted in the note: Stated for the whole hotel.
+- **L'Oursin - Hôtel Les Roches**: wheelchair_access = yes doubted in the note: Stated for the whole hotel.
+- **La Promenade - Maison Dallais**: has_rooms = yes doubted in the note: Two guest rooms (chambres d'hôtes) in the house.
+- **Cheval Blanc**: children_welcome = yes doubted in the note: Family lunch named; no kids menu stated. Borderline, review.
+- **Le 1862 - Les Glycines**: view = garden doubted in the note: Summer only, terrace reserved for 1862 diners.
+- **Au 14 Février**: children_welcome = yes doubted in the note: From age 10 only.
+- **Troisgros - Le Bois sans Feuilles**: dinner_minutes = 180 doubted in the note: Stated range 3 to 4 hours; lower bound written, 6 course menus about 2 hours
+- **AT**: children_welcome = no doubted in the note: Children under 11 only
+- **Bellefeuille - Saint James Paris**: dogs_welcome = no doubted in the note: Evening only
+- **Don Juan II**: view = city doubted in the note: Boat on the Seine passing Paris monuments; water could also apply.
+- **Espadon**: dress_code = smart doubted in the note: tenue correcte read as smart; reviewer may prefer blank
+- **FIEF**: dinner_minutes = '' is not a value the database takes; not written
+- **Frédéric Simonin**: wine_by_glass = yes doubted in the note: Pairings sold by the glass; weak evidence, reviewer check
+- **Geoélia**: dogs_welcome = no doubted in the note: Assistance dogs only
+- **Granite**: open_kitchen = yes doubted in the note: Main room faces the kitchen; reviewer may judge whether this counts as open kitchen
+- **Guy Savoy**: dress_code = formal doubted in the note: Jacket required for men; formal chosen for jacket required, reviewer may prefer smart
+- **L'Oiseau Blanc**: dogs_welcome = yes doubted in the note: Dogs up to 7 kg, one per person.
+- **Ōrtensia**: dinner_minutes = 150 doubted in the note: Signature menu Ōrtensia; Saison 7 courses "2h00 minimum", lunch "1h30 environ"
+- **Pur' - Jean-François Rouquette**: wine_by_glass = yes doubted in the note: Pairings by the 10cl glass only; no by-the-glass list seen
+- **Restaurant Le Meurice Alain Ducasse**: dress_code = formal doubted in the note: "Elégant" mapped to formal; review
+- **Le Manoir du Lys**: wine_by_glass = yes doubted in the note: Wine by the glass only as pairing; no general by the glass list read.
+- **Calice**: dogs_welcome = yes doubted in the note: Animals on the terrace only.
+- **Table by Bruno Verjus**: dinner_minutes = 150 doubted in the note: stated as a minimum length
+- **Trente-Trois**: dogs_welcome = yes doubted in the note: small dogs only
+- **Hostellerie de la Pointe Saint-Mathieu**: wheelchair_access = yes doubted in the note: listed among the hotel services
+- **Restaurant de la Loire**: has_rooms = yes doubted in the note: Guest house run with the restaurant
+- **L'Odas**: view = city doubted in the note: private salon only
+- **Restaurant Marcon**: has_rooms = yes doubted in the note: Hotel Marcon in the same house; opening page lists hotel separately
+- **La Table d'Armante**: has_rooms = yes doubted in the note: Hotel restaurant; the view of the Mont Blanc range is stated but mountains are not a listed view value
+- **Le Gindreau**: has_rooms = yes doubted in the note: Guest house at 230 route de la Bastidette, separate from the restaurant
+- **La Pomme d'Api**: has_rooms = yes doubted in the note: Guest rooms of La Pomme d'Api
+- **Colette**: dogs_welcome = yes doubted in the note: only on the outside terrace, on a lead, per FAQ
+- **Le Doyenné**: dinner_minutes = 180 doubted in the note: minimum
+- **Auberge Saint-Walfrid**: own_produce = yes doubted in the note: homemade products and house-distilled spirits, not a farm; review
+- **La Table de la Ferme**: children_welcome = no doubted in the note: from 12 years only
+- **La Madeleine**: has_rooms = yes doubted in the note: room booking link on home page; review
+- **Auberge Sauvage**: own_produce = yes doubted in the note: review: cultivation stated in general terms
+- **Mareluna**: children_welcome = no doubted in the note: Children from 12 years only; under 12 not admitted
+- **Assiette Champenoise**: view = garden doubted in the note: View from the bar terrace
+- **Shanael**: dinner_minutes = 120 doubted in the note: Stated as a minimum of about two hours
+- **Auberge de la Grive**: open_kitchen = yes doubted in the note: Guests sit around a U-shaped table facing the central kitchen island
+- **Maison Caillet**: view = water doubted in the note: terrace view, May to October
+- **Auberge de Clochemerle**: wheelchair_access = yes doubted in the note: listed among services of the hotel-restaurant
+- **Alcôve**: own_produce = yes doubted in the note: herbs from the hotel garden
+- **Lalique**: view = countryside doubted in the note: Vineyard landscape around the glass extension; reviewer may judge whether this states a view
+- **L'Oiseau Bleu**: garden = yes doubted in the note: Only a services tag; reviewer may want a photo check
+- **Le Pavillon des Boulevards**: garden = yes doubted in the note: Site does not say explicitly that guests dine in the garden
+- **Le Pavillon des Boulevards**: own_produce = yes doubted in the note: Only honey from the house beehives; reviewer may judge too thin
+- **Tentazioni**: children_welcome = no doubted in the note: Minimum age 8
+- **Maison Medard**: open_kitchen = yes doubted in the note: Chef's table faces the kitchen; not stated for the whole room
+- **Le Moulin de l'Abbaye**: view = water doubted in the note: Said of the property as a whole, not only the dining room
+- **Haut Bonheur de la Table**: has_rooms = yes doubted in the note: Chambres d'hôtes on a separate site.
+- **Albert 1er**: has_rooms = yes doubted in the note: Restaurant is part of the hotel.
+- **La Balette**: wheelchair_access = no doubted in the note: Statement covers the whole hotel establishment.
+- **Le Chabichou by Stéphane Buron**: children_welcome = yes doubted in the note: Minimum age 6.
+- **Le Pot d'Étain**: children_welcome: no text evidence or no https source; not written
+- **Choko Ona**: own_produce = yes doubted in the note: Guests may walk the restaurant vegetable garden
+- **Château Eza**: view = water doubted in the note: Sea views stated on homepage and gastronomy page
+- **La Chèvre d'Or**: dress_code = smart doubted in the note: Shorts allowed only at lunch; dressier at dinner. Read as smart.
+- **Toya**: own_produce: no text evidence or no https source; not written
+- **Maison Tiegezh**: open_kitchen = yes doubted in the note: Kitchen seen through a large window from a table for up to 4.
+- **Auberge de l'Ill**: has_rooms = yes doubted in the note: Hotel des Berges belongs to the same house
+- **Les Morainières**: has_rooms = yes doubted in the note: Maison des Morainières guest house at Saint-Pierre-de-Curtille, a few minutes away, run by the owners
+- **L'Inattendu - Domaine de Locguénolé**: children_welcome = yes doubted in the note: Children from 6 years only
+- **Couleurs de Shimatani**: children_welcome = yes doubted in the note: Only children aged 6 and over
+- **Christopher Coutanceau**: has_rooms = yes doubted in the note: Separate hotel of the same house, a few steps away
+- **L'Escarbille**: wine_list_size held: "plus de 500 références" was mapped to medium; over 500 is large
+- **Chez Hugo**: already has features in production; not written
+
+## Hours (333)
+
+- **rest_0998**: code not in the French input list; dropped
+- **rest_0961**: code not in the French input list; dropped
+- **rest_1023**: code not in the French input list; dropped
+- **Le Gabriel - La Reserve Paris**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Printed as "Lunch: 12:30pm to 1:30pm, Dinner: 7:30pm to 9:30pm"; may be service windows rather than closing times
+- **Table by Bruno Verjus**: some slots have no clock times on the site. Site: Only a first booking time is stated ("Première réservation à 12 h 00 au déjeuner"); no closing time. Closed the first three weeks of August.
+- **Plénitude**: some slots have no clock times on the site. Site: "Open from Tuesday to Saturday, from 7:30 pm." Start time only, no closing time.
+- **Arpège**: some slots have no clock times on the site. Site: Site: "Le restaurant est ouvert du lundi au vendredi, midi et soir." No clock times.
+- **Le Royal**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: 'Ouvert du mardi au samedi : Dîner de 19h à 21h'. Menu PDF: last order 20h30 for the long menu.
+- **Villa René Lalique**: the hours change with the season; only one season was given: Site gives a welcome window, not opening hours: 'nous vous accueillons entre 12h00 et 13h00 et entre 19h30 et 20h45' (see arrivals). Closed Sun, Mon and Wed lun
+- **Yozora**: some slots have no clock times on the site. Site: Site says "Ouvert uniquement le soir du mercredi au dimanche" without times.
+- **Harmonie**: some slots have no clock times on the site. Site: Home page gives two sets of hours: "Déjeuner du Mercredi au Samedi de 12H15 à 13H30, Dîner du Mardi au Samedi de 19h15 à 21h30" and a footer "Du Mardi au Samedi
+- **Villa9Trois**: some slots have no clock times on the site. Site: Conflicting pages: homepage says lunch 12h to 14h and dinner 19h to 22h; reservation page says lunch 12h00 to 13h30 (doors close 16h00) and dinner 19h00 to 21h3
+- **Arborescence**: some slots have no clock times on the site. Site: 'Nous vous accueillons le midi du vendredi au dimanche, et le soir du mercredi au dimanche.' No clock times.
+- **Auberge du Vert Mont**: some slots have no clock times on the site. Site: Open "Du Mardi au samedi"; lunch menu "Petite balade (uniquement les midis)" but no lunch times given
+- **Haut Bonheur de la Table**: some slots have no clock times on the site. Site: Open jeudi, vendredi, samedi, dimanche midi et lundi midi. Only start times given (déjeuner ouverture à 12h15); see arrivals.
+- **La Grenouillère**: some slots have no clock times on the site. Site: Site gives days only: 'au déjeuner le vendredi, samedi et dimanche (sauf en juillet et août, où le restaurant est ouvert le jeudi, samedi et dimanche midi), au 
+- **Auberge de la Grive**: some slots have no clock times on the site. Site: Site: 'Du mercredi au samedi, midi et soir', no opening times; booking page says no new guests after 12h30 at lunch and 20h30 at dinner
+- **Alexis Baudin**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Le service du midi a lieu du mardi au vendredi de 12h 13h (service window as stated)
+- **Racine**: some slots have no clock times on the site. Site: Days only, no clock times: 'Fermeture le mardi et mercredi ainsi que lundi midi et jeudi midi'
+- **Quai des Saveurs**: some slots have no clock times on the site. Site: Derived from closing days only: "Fermeture le dimanche soir, lundi et mardi." No clock times. 9 course menu served until 12h30 at lunch and 20h at dinner.
+- **L'Orée de la Forêt**: some slots have no clock times on the site. Site: Pratique: ouverts du jeudi au dimanche midi, fermés au dîner les jours fériés. No opening times. Menus page: nous vous accueillons jusqu'à 13h30 au déjeuner et 
+- **La Grange de Belle-Église**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Heures d’ouverture: Mardi 19h30 - 20h30, Mer - Sam 12h00 - 13h00 / 19h30 - 20h30. One hour windows, likely service or seating times; site also says Restaurant f
+- **Auberge de la Brie**: some slots have no clock times on the site. Site: 'Accueil du Mardi soir au Samedi soir, de 12h00-12h45 pour le déjeuner et de 19h30-20h45 pour le dîner' (arrival windows; see arrivals). Closed Sunday, Monday, 
+- **Maison Caillet**: some slots have no clock times on the site. Site: Closed days stated ("Fermé le dimanche soir, le mardi et mercredi toute la journée"); open slots derived from that; no clock times
+- **Qui Plume la Lune**: some slots have no clock times on the site. Site: "du mardi midi au samedi soir"; no clock times on the site. Lunch menus Tuesday to Saturday, Iphigénie at dinner Tuesday to Thursday.
+- **Sushi B**: some slots have no clock times on the site; the note says these times may be an arrival window, kitchen hours or in conflict. Site: Lunch "12h30 – 14h45 ~ 15h": start fixed, end given as a range, so times left empty. Closed Monday, Tuesday, Wednesday lunch and public holidays.
+- **Sushi Yoshinaga**: some slots have no clock times on the site. Site: Two fixed seatings at 19h and 21h30; no closing time stated
+- **Datil**: some slots have no clock times on the site. Site: Site gives arrival times only (19h15 to 20h45); see arrivals
+- **Sushi Shunei**: some slots have no clock times on the site. Site: Two fixed seatings at 19h and 21h30; first seating asked to leave before 21h15. No closing time stated.
+- **Épisodes**: some slots have no clock times on the site. Site: Footer: 'Du mardi au vendredi, Au dîner (19h30-21h30)'. The sister restaurant line next to it labels the same kind of times as booking hours ('heures de réserva
+- **Bellefeuille - Saint James Paris**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Lunch residents and members only
+- **Kei**: some slots have no clock times on the site. Site: Conflicting lines on the contact page: "Mardi et mercredi 19h45-20h45" and "Du mardi au samedi 12h30-13h15 / 19h45-20h45". Times left empty; short windows may b
+- **Le Grand Restaurant - Jean-François Piège**: some slots have no clock times on the site. Site: Site gives reservation times only: "Réservations de 18h00 à 21h30 du lundi au mercredi et le samedi", "de 12h00 à 13h30 et de 19h00 à 21h30 le jeudi et le vendr
+- **Alliance**: some slots have no clock times on the site. Site: Site: "Ouvert du Lundi au Vendredi à partir de 12h00 et à partir de 19h30"; start times only.
+- **Le Clarence**: some slots have no clock times on the site. Site: Days only, no times: "Ouvert du mardi au samedi." Lunch rows Tuesday to Friday from the lunch carte and 3-sequence menu ("du mardi au vendredi"); Saturday lunch
+- **David Toutain**: some slots have no clock times on the site. Site: Déjeuner de 12h00 à 14h00 (Le Lundi à 12h30); Monday wording ambiguous, times left empty
+- **Pantagruel**: some slots have no clock times on the site. Site: "Le restaurant est ouvert du lundi au vendredi"; lunch and dinner menus, no clock times on the site. Closed 19 to 27 December 2026.
+- **Astrance**: some slots have no clock times on the site. Site: Site: Monday to Friday, "De 12h à 14h (dernière commande)" and "De 19h30 à 21H30 (dernière commande)"; last order times, not opening hours. Homepage mentions a 
+- **Pertinence**: some slots have no clock times on the site. Site: "12h15-13h00/ 19h30-20h00 (Dernières arrivées)": arrival windows, not opening hours. Open Tuesday to Saturday, closed Tuesday lunch.
+- **Lasserre**: some slots have no clock times on the site. Site: Start time only: "Dîner du mardi au samedi à partir de 19h." Closed 24 to 28 December inclusive.
+- **Granite**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Service times given as the horaires in the FAQ. Site also says doors close at 16:00 after lunch and at midnight after dinner.
+- **Hakuba**: some slots have no clock times on the site. Site: Days only, no times: "Ouverture du mardi au samedi soir inclus pour le dîner uniquement."
+- **Pierre Gagnaire**: some slots have no clock times on the site. Site: "l'accueil des clients s'effectue au service du déjeuner de 12h00 à 13h30, au service du dîner de 19h30 à 21h30": guest arrival windows, not opening hours. Clos
+- **Prévelle**: some slots have no clock times on the site. Site: "Déjeuner du mardi au vendredi, Dîner du lundi au samedi"; no clock times on the site. Closed 24 to 27 December 2026.
+- **Aldehyde**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Site lists "Au Dîner: Du Mardi au Vendredi 19:30 - 20h30" and "Au Déjeuner: Du Mardi au Vendredi 12:00 - 13:00"; one hour ranges may be seating windows rather t
+- **Lucas Carton**: some slots have no clock times on the site. Site: "Ouvert tous les soirs (7j/7) et à déjeuner du lundi au vendredi"; no clock times given for the restaurant (bar 19h to 2h)
+- **Tour d'Argent**: some slots have no clock times on the site. Site: "Horaires ... de 12h00 à 13h15" while the restaurant "ferme ses portes à 16 heures" after lunch: read as a seating window, so times left empty; see arrivals.
+- **Don Juan II**: some slots have no clock times on the site. Site: Dinner cruise; site gives no service days or departure times. Contact page only gives reservation phone hours (Tue to Sat 9h to 20h30), which are not opening ho
+- **Sola**: some slots have no clock times on the site. Site: "DINNER Every evening, from Tuesday to Saturday" and "LUNCH exclusively on Friday and Saturday"; no clock times on the site.
+- **Comice**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Horaires: Dîner mardi - samedi 19h - 21h; may be seating times
+- **L'Archeste**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Printed as opening hours (Horaires); one-hour windows may in practice be arrival windows.
+- **L'Escarbille**: some slots have no clock times on the site. Site: Site says "Ouvert tous les jours sauf le dimanche et le lundi" without times; Menu Club served Tuesday to Friday lunch. Slot left empty.
+- **La Merise**: some slots have no clock times on the site. Site: Last-order times only: "du jeudi au dimanche de 12h à 14h (dernière prise de commande) et de 19h15 à 21h (dernière prise de commande)". Times left empty per las
+- **Château d'Adoménil**: the hours change with the season; only one season was given: Site states closed Sunday evening, Monday, Tuesday and weekday lunches, and Wednesday from October to May (applies now, seasonal). Only reservation slots shown 
+- **Ducasse au Château de Versailles - Le Grand Contrôle**: some slots have no clock times on the site. Site: "Tous les jours, de 12h à 14h (sauf le dimanche)"
+- **La Table du 11**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Soir du Mardi au Samedi : 19h30 - 21h30"
+- **Au Gourmet**: some slots have no clock times on the site. Site: Footer: Restaurant : Mercredi soir → Dimanche midi. No clock times. Lunch menu valid Thursday to Saturday.
+- **Ruche**: some slots have no clock times on the site. Site: No clock times. Lunch on Friday stated ("Le vendredi, le choix du Menu L’Envolée ou Air de Campagne ou La Traversée").
+- **Le Jardin Secret**: some slots have no clock times on the site. Site: Site gives days only: 'ouverts du mercredi au vendredi midi et soir, le samedi soir & le dimanche midi. Fermeture hebdomadaire le lundi & le mardi.' No clock ti
+- **Le Relais de la Poste**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Site: 'Le mardi de 19h00 à 21h00; du mercredi au samedi de 12h00 à 13h30 et de 19h00 à 21h00'. Last orders 13h15 at lunch and 20h30 at dinner (menus page).
+- **Hostellerie la Montagne**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: 'Service du Midi : 12h15 – 13h45' (labelled service; may be the seating window). 'Fermeture hebdomadaire lundi et mardi'.
+- **Guillaume Scheer - Les Plaisirs Gourmands**: some slots have no clock times on the site. Site: "Du mercredi au samedi au déjeuner et au dîner 12h – 12H45 et 19h – 20h": arrival windows, see arrivals
+- **Au Crocodile**: some slots have no clock times on the site. Site: Days only, no times: "Déjeuner : du Jeudi au Samedi; Dîner : du Mardi au Samedi". Exceptionally open Sundays lunch and dinner during the Christmas markets. Last
+- **Umami**: some slots have no clock times on the site. Site: "Ouvert le soir du jeudi au lundi de 19h30 à 20h30. Fermé le mardi et le mercredi": one-hour evening window read as arrival times, see arrivals
+- **L'Axel**: some slots have no clock times on the site. Site: "Le restaurant est ouvert du mercredi au dîner au dimanche soir inclus." No clock times. Last order for the 8 course menu 21h at dinner.
+- **de:ja**: some slots have no clock times on the site. Site: Days only, no times: "Au dîner du mardi au samedi. Au déjeuner le samedi."
+- **La Cheneaudière - Le Feuillage**: some slots have no clock times on the site. Site: Restaurant page says 'Dinner every evening from 7.15pm to 9pm' but the FAQ says 'arrivals between 7.15 pm and 9.00 pm'; conflicting, times left empty (see arriv
+- **La Fourchette des Ducs**: some slots have no clock times on the site. Site: Site: "Ouvert Le soir du mercredi au samedi et le dimanche midi." No clock times.
+- **Maximin Hellio**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Site: ouverts du Mercredi midi au Dimanche soir; Horaires de service Midi 12h00 à 13h30, Soir 19h00 à 21h00; fermeture lundi et mardi. Labelled horaires de serv
+- **L'Essentiel**: some slots have no clock times on the site. Site: No opening days or hours on site. Menus page says: Le menu est servi de 12h à 13h et de 19h30 à 20h30 (printed under the Inspiration menu; days not given).
+- **Enfin**: the hours change with the season; only one season was given: No clock times. Seasonal: from 25 November to 23 December 2026 open lunch and dinner Wednesday to Sunday; otherwise Wednesday and Thursday dinner, Friday and Sa
+- **Les Ducs de Lorraine**: some slots have no clock times on the site. Site: Homepage: fermé le dimanche et le lundi (toute la journée), le mardi et le mercredi soir. No clock times. Chat Botté menu served at lunch 12h00 to 12h45 and din
+- **Symbiose**: the hours change with the season; only one season was given: Only days stated: lunch and dinner Wednesday to Sunday, closed Monday and Tuesday hors saison (seasonal, current season not stated). Menu Dégustation served at 
+- **Au Vieux Couvent**: some slots have no clock times on the site. Site: Days only: 'Fermé lundi soir, mardi et mercredi'. The site gives only service end times ('le service se termine à 16h30 pour le déjeuner et à 23h45 pour le dîne
+- **Le Georges**: some slots have no clock times on the site. Site: 'fermé du dimanche au mardi midi inclus'; '12h00 à 13h30 (dernière prise de commande à 13h30)'. End is a last-order time, times left empty.
+- **La Côte Saint-Jacques**: some slots have no clock times on the site. Site: Site lists service hours 'de 12:00 à 13:30 et de 19:30 à 20:45'; the menu PDF says 13h30 and 20h45 are the last order times (Dernière prise de commande) for the
+- **La Table d'Olivier Nasti**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Site: 'ouvert pour le déjeuner du vendredi au dimanche de 12h à 13h30, pour le dîner du mercredi au dimanche de 19h à 20h30'. Written as opening hours; the shor
+- **Auberge de l'Ill**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Arrival 12:00 to 13:15 and 19:00 to 20:15; closing of the house 16:30 after lunch and 00:00 after dinner, site says these times may vary with attendance. Closed
+- **Alchémille**: some slots have no clock times on the site. Site: Contact page gives days but no clock times, and conflicts with itself: 'Ouvert mardi, mercredi, vendredi et samedi, midi et soir. Fermeture le jeudi à compter d
+- **Restaurant Julien Binz**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Lundi au vendredi 12h-15h et 19h-23h; Samedi et dimanche 12h-16h et 19h-23h30; Fermeture hebdomadaire : lundi, mardi et le mercredi soir". Last order for Menu 
+- **Bulle d'Osier**: some slots have no clock times on the site. Site: Dinner Tuesday to Saturday; no clock times on site.
+- **L'Atelier du Peintre**: some slots have no clock times on the site. Site: Days: Tuesday evening to Saturday evening. Site gives 'Dîner : 19:30 / 21:00 (dernière commande)'; last-order time, so times left empty. Closed 23 Dec to 5 Jan 
+- **Restaurant Girardin**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Under 'Horaires': 'Du Mardi au Samedi, uniquement à dîner, de 19h00 à 20h45'. 20:45 may be the last seating rather than closing.
+- **Auberge des Templiers**: some slots have no clock times on the site. Site: La Table des Templiers "ouvert exclusivement pour le dîner du jeudi au dimanche"; no clock times on the site
+- **L'Orchidée**: some slots have no clock times on the site. Site: Ouvert du mardi au samedi, midi et soir. No opening times; last orders 13h15 lunch and 20h30 dinner (not opening hours).
+- **Il Cortile**: some slots have no clock times on the site. Site: Start times only: à partir de 12:00 pour le déjeuner et à partir de 19:30 pour le dîner; open mardi au samedi
+- **Le Pily**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: 'Horaires de service : 12h-13h / 19h-20h15'; closed Sunday and Monday. Printed as service hours.
+- **Le Pot d'Étain**: some slots have no clock times on the site. Site: 'Du mardi au samedi, midi et soir'. No clock times.
+- **Le Valucien - Château de Vault-de-Lugny**: the hours change with the season; only one season was given: Lunch Saturday, Sunday and public holidays; Seasonal closure: site shows "Fermeture du 3 .10.2026 au 2.05.2027" and also a banner "Réouverture vendredi 27 Mars"
+- **Auberge de la Charme**: some slots have no clock times on the site. Site: Site says 'Ouvert du jeudi midi au dimanche midi', no clock times
+- **Loiseau des Ducs**: some slots have no clock times on the site. Site: No opening hours on site. Menu PDF only says the Talmay lunch menu is served du mardi au vendredi (hors jours fériés et veille de jours fériés).
+- **CIBO**: some slots have no clock times on the site. Site: No opening days or hours on site. Homepage shows an outdated notice: Durant toute la période du couvre-feu le restaurant ne sera ouvert que pour le déjeuner.
+- **Origine**: some slots have no clock times on the site. Site: Homepage lists only days and services, no clock times: Mardi soir, Mercredi soir, Jeudi/Vendredi/Samedi midi & soir, Lundi fermé, Dimanche 1er du mois midi.
+- **Maison Medard**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Horaires de service"; short span is likely the seating window
+- **La Table d'Hôtes - La Rôtisserie du Chambertin**: some slots have no clock times on the site. Site: "Ouvert les soirs du mardi au vendredi et samedi midi et soir"; no clock times for the Table d’Hôte. Homepage banner: "La Table d’Hôte ouvre désormais le mardi 
+- **Ezia**: the hours change with the season; only one season was given: Seasonal; low season 1 November to 31 March applies now: "L'hôtel et le restaurant sont fermés le dimanche, lundi et mardi". No clock times. High season (1 Apri
+- **La Pomme d'Or**: the hours change with the season; only one season was given: Site gives service windows only: lunch Wednesday to Sunday 12h15 - 13h00, dinner Wednesday to Saturday 19h30 - 20h30 (see arrivals). Winter closure 24 and 25 De
+- **Le Mascaret**: some slots have no clock times on the site. Site: No opening times: site says lunch service ends at 15h and dinner service ends at 23h, closed Sunday evening, Monday and Wednesday. Petite Table served at lunch 
+- **Château du Mont Joly**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "ouvert le mercredi et le jeudi soir, ainsi que du vendredi au dimanche toute la journée"; "Horaires de service" dinner 19h15 – 21h15
+- **L'Auberge de Bagatelle**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Site: 'Du mercredi au dimanche, Déjeuner : 12.00 – 13.00'. FAQ says a meal lasts 1h30 to 2h30, so this reads as a seating window rather than a closing time.
+- **Christophe Hay - Fleur de Loire**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Ouvert du mardi au samedi de 12h15 à 13h et de 19h15 à 20h30"; the short span may be the seating window
+- **Auprès du Clocher**: some slots have no clock times on the site. Site: Open days derived from stated closures "mardi, mercredi, jeudi midi et vendredi midi"; no times. Lunch guests asked to leave by 16h00.
+- **L'Éveil des Sens**: the hours change with the season; only one season was given: Listed as Horaires de Services. Winter closure 21 December 2026 to 8 January 2027, reopening at dinner.
+- **Table de Levernois**: the hours change with the season; only one season was given: Seasonal: 'Fermé les mardis et mercredis de début Septembre à fin Juin' applies now. Site gives 'Horaires de service : de 12h15 à 13h30 au déjeuner (le dimanche
+- **Grand Hôtel du Lion d'Or**: some slots have no clock times on the site. Site: "Pour le déjeuner 12H00 - 13H30" with no days stated; lunch days unknown
+- **Maison Lameloise**: some slots have no clock times on the site. Site: Only closed days stated (mardi and mercredi); services per day and times not given. Last seating 13h00 lunch and 21h00 dinner per menus PDF. Annual closure 21 D
+- **Auberge Sauvage**: some slots have no clock times on the site. Site: Dinner only per site ("Dîner à l'auberge"); "Nous pouvons vous accueillir à partir de 19h". No days stated.
+- **La Table du Grapiot**: the hours change with the season; only one season was given: Thursday conflicts: practical info lists Thursday, but the booking pop-up 'Hiver' schedule says 'Ouvert le vendredi, le samedi midi et soir, et le dimanche midi
+- **Le Bon Accueil**: the hours change with the season; only one season was given: Closures PDF gives days only, no times: fermé le dimanche soir, le lundi, le mardi, le mercredi; ouvert le mercredi soir de mai à fin septembre (seasonal, not c
+- **Le Coquillage**: some slots have no clock times on the site. Site: Days given without times: "ouvert du mardi au samedi pour le déjeuner et le dîner"
+- **Le Saint Placide**: some slots have no clock times on the site. Site: Days without times; "ouvert du mardi soir au samedi pour le déjeuner et le dîner". Tuesday dinner left out because other pages say closed Monday and Tuesday. An
+- **L'Écrin de Yohann Chapuis**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Listed under 'Horaires d'ouverture' as 'Service déjeuner : 12h00 – 13h00 / Service dîner : 19h15 – 20h30'; may be service windows rather than closing times. Ope
+- **Aux Terrasses**: some slots have no clock times on the site. Site: Temporarily closed for works from 18 October 2026, reopening around 20 January 2027. Restaurant closed Sunday, Monday and Thursday lunch; no clock times (FAQ gi
+- **Arbore & Sens**: the hours change with the season; only one season was given: Seasonal: headed 'NOS HORAIRES D'HIVER' (winter hours).
+- **La Mare aux Oiseaux**: some slots have no clock times on the site. Site: Lunch given as 12h00 à 13h00 on the homepage and 12h00 à 13h30 on the restaurant page, closing at midnight; read as arrival window, times left empty
+- **La Pyramide - Maison Henriroux**: the hours change with the season; only one season was given: "Les horaires : 12 h 00 à 13 h 15 et de 19 h 30 à 21 h 15"; Thursday lunch to Sunday dinner in both seasons; Monday also open in high season, which season appli
+- **La Chapelle Saint-Martin**: the hours change with the season; only one season was given: Lunch 12.00p.m to 2.00p.m, Dinner 7.30p.m to 10.00p.m; current period 1 November to 31 December (seasonal): closed Sunday evening, Monday, Tuesday and Wednesday
+- **La Table de La Butte**: some slots have no clock times on the site. Site: "de 19h à 20h30" given alongside "fermeture du restaurant à 23h30": read as a seating window; see arrivals.
+- **L'Inattendu - Domaine de Locguénolé**: some slots have no clock times on the site. Site: Site: 'Service du mardi au samedi de 19h30 à 21h'; the FAQ says 'prise de commande comprise entre 19 h 30 et 21 h', so these are order times, not opening hours.
+- **Les Reflets**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Horaires block: 'Mer - Jeu 19h30 - 20h30 *, Ven - Sam 19h30 - 21h00 *, Dimanche 12h30 - 14h00 *', '* Uniquement sur réservation'. Short windows may be seating t
+- **Ursus**: the hours change with the season; only one season was given: Seasonal: winter season 2026-2027 from 5 December to 1 May, 'Dîner uniquement', closed Sundays; no clock times
+- **Alpage**: some slots have no clock times on the site. Site: 'À partir de 19h30, Dîner uniquement, Du mercredi au dimanche': start time only (see arrivals).
+- **L'Altitude**: the hours change with the season; only one season was given: 'Ouvert au dîner de 19h30 à 22h00' 'Fermé le mercredi'. Season not stated on the page.
+- **Le Clocher des Pères**: some slots have no clock times on the site. Site: Days given without times: "Le jeudi midi et soir, Le vendredi midi et soir, Le samedi midi et soir"
+- **René et Maxime Meilleur**: the hours change with the season; only one season was given: Seasonal: winter season 5 December 2026 to 18 April 2027
+- **Les Explorateurs - Hôtel Pashmina**: the hours change with the season; only one season was given: Seasonal: winter 2026-2027, from 9 Dec 2026 to 24 Apr 2027; closed Sunday except 27 Dec and 14 Feb
+- **L'Embrun**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Contact page: closed Sunday, Monday and Tuesday lunch. Carte page says the Retour du marché lunch menu runs Monday to Saturday, which conflicts with Monday clos
+- **Ar Men Du**: the hours change with the season; only one season was given: Horaires de service: déjeuner de 12h30 à 13h30, dîner de 19h30 à 21h00 (service windows, guests asked to respect them). Wednesday dinner, Thursday to Saturday l
+- **Allium**: the hours change with the season; only one season was given: Seasonal: 'Hiver fermeture le mercredi soir'; site does not say which season applies now
+- **Restaurant Marcon**: the hours change with the season; only one season was given: Seasonal: "De mi-novembre à décembre" closed Monday, Tuesday, Wednesday; annual closure "de mi-décembre à début avril". No clock times published; slots not stat
+- **Maison Aribert**: some slots have no clock times on the site. Site: Opening days only, no clock times: Wednesday and Thursday evening, Friday and Saturday lunch and evening, Sunday lunch
+- **Palégrié Chez l'Henri**: the hours change with the season; only one season was given: Site lists days only: lunch Monday, Thursday, Friday, Saturday and summer Sundays; dinner Monday, Friday, Saturday. No clock times. Menu GR served until 12:30 a
+- **Les Trois Rochers**: the hours change with the season; only one season was given: Seasonal: 'De mars à début novembre (hors juillet-août) : ouvert le samedi midi, et tous les soirs du mardi au samedi.' July and August Monday to Saturday dinne
+- **L'Abissiou**: the hours change with the season; only one season was given: Seasonal. Hors saison du mercredi au samedi 12h - 13h et 19h30 - 21h; période estivale (fin juin à fin août) du mardi au dimanche 19h30 - 21h. December is off s
+- **Hostellerie de la Pointe Saint-Mathieu**: the hours change with the season; only one season was given: Open days derived from stated closures "Lundi, Mardi toute l'année; Mercredi matin (hors période estivale)"; no times. Wednesday lunch open in summer only (seas
+- **Asterales**: some slots have no clock times on the site. Site: 'du jeudi au lundi pour les diners (19h), ainsi que les samedis & dimanches à déjeuner (12h)': start time only. Annual closure until 10 December; reopens 11 Dec
+- **L'Écailler**: the hours change with the season; only one season was given: Hours block: Lun-Mar Fermé, Mer-Sam Fermé, Dimanche 12h30 - 13h30. Probably off-season; not stated.
+- **Épithèque**: some slots have no clock times on the site. Site: Open Wednesday to Saturday lunch and dinner, no clock times stated
+- **Pic**: the hours change with the season; only one season was given: Times are service windows, not opening hours: "Dinner: from 7:00 pm to 8:15 pm", "Lunch: from 12:00 pm to 1:00 pm" and "Service hours are until 13:00 for lunch 
+- **Le Puy Tilleul**: some slots have no clock times on the site. Site: Site: 'ouvert du jeudi au dimanche midi et soir', no clock times; reservation form slots 12h30, 13h00, 19h00, 20h00
+- **Le Haut-Allier**: the hours change with the season; only one season was given: "du jeudi au lundi de 12h15 à 13h30 et de 19h30 à 21h30". Seasonal: closed for winter 29 Nov 2026 to 27 Mar 2027
+- **Notes**: some slots have no clock times on the site. Site: 'ouvert du mercredi au vendredi pour le dîner, ainsi que samedi et dimanche pour le déjeuner et le dîner'. No clock times.
+- **Le Carré d'Alethius**: some slots have no clock times on the site. Site: 'Au déjeuner, du mercredi au samedi de 12h00 à 13h15 (dernière prise de commande)'. Times given as last-order range, left empty.
+- **Le Kléber - La Maison Bonnet**: some slots have no clock times on the site. Site: Only a service window: "Déjeuner : service du jeudi au dimanche entre 12 h et 12 h 45". See arrivals.
+- **Cueillette**: some slots have no clock times on the site. Site: Days only, no times: "Déjeuner du mercredi au samedi / Dîner du mercredi au samedi"
+- **L'Essentiel**: some slots have no clock times on the site. Site: Only "Ouvert du mardi au samedi"; services and times not stated. Exceptional openings Sunday 20 and 27, Monday 28 December.
+- **Le Petit Léon**: the hours change with the season; only one season was given: Seasonal: season 2 April to 17 October 2026, now closed
+- **Auberge de Montfleury**: some slots have no clock times on the site. Site: Site lists De 12h00 à 13h15 et de 19h30 à 21h00 and separately says lunch service ends at 15h and dinner at midnight; read as arrival windows, times left empty
+- **Le Colombier**: the hours change with the season; only one season was given: Site gives days only, no times: ouvert du jeudi au dimanche soir, le vendredi, samedi et dimanche midi ainsi que le lundi soir de mai à septembre. Monday dinner
+- **Le Clair de la Plume**: some slots have no clock times on the site. Site: Only an access window: "vendredi & samedi (accès de 12h00 à 13h30)"; last orders 13h30. See arrivals.
+- **Émilie & Thomas - Moulin de Cambelong**: the hours change with the season; only one season was given: Seasonal, autumn/winter (1 September to 31 December): 'Jeudi au dimanche | Midi & Soir'. Site gives arrival windows only; see arrivals file.
+- **Le Vieux Logis**: the hours change with the season; only one season was given: September to June: Friday to Tuesday, closed Wednesday and Thursday; open daily in July and August. Seasonal closure 1 November to 4 December, reopening 5 Decem
+- **La Tour des Vents**: some slots have no clock times on the site. Site: Site says "Ouvert du mercredi au samedi midi et soir, le dimanche uniquement le midi. Fermé lundi et mardi" without clock times.
+- **Les Fresques - Château des Vigiers**: the hours change with the season; only one season was given: Seasonal schedule for when open; restaurant is in annual closure from 1 November 2026 until 9 April 2027.
+- **Restaurant Hervé Busset**: some slots have no clock times on the site. Site: Site gives days only: "Ouvert le midi du jeudi au dimanche et le soir du mercredi au dimanche"; no clock times
+- **Vieux Pont**: the hours change with the season; only one season was given: December schedule (site gives a table per month): lunch Thursday to Sunday, dinner Thursday to Saturday. Only start times given: service du midi à partir de 12h
+- **La Table de Pavie**: some slots have no clock times on the site. Site: "Service déjeuner à partir de 12h15 et nos derniers menus se commandent à 13h15. Service dîner à partir de 19h30 et nos derniers menus se commandent à 20h45. Fe
+- **Le Gindreau**: the hours change with the season; only one season was given: Seasonal, September to December schedule; days given without times
+- **Logis de la Cadène**: some slots have no clock times on the site. Site: Days only: "Ouvert du mardi midi au vendredi soir, ainsi que le samedi au dîner."; no clock times
+- **Le Cèdre de Montcaud**: the hours change with the season; only one season was given: "Horaires d ouverture: Actuellement fermé pour l hiver"; seasonal, no days or times published
+- **L'Oustalet**: some slots have no clock times on the site. Site: Only reservation times given: "Horaires de réservation 12h00 - 13h30". Lunch Thursday to Saturday.
+- **L'Auberge Saint Jean**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Closed Mon to Wed; Au fil de l'eau menu last order 13h00 lunch, 20h30 dinner
+- **Le Saint Hilaire**: some slots have no clock times on the site. Site: Days given without times: "Ouvert du jeudi au dimanche, au déjeuner et au dîner"; one Sunday evening a month from October to March
+- **Holodeck**: the hours change with the season; only one season was given: Only check-in window given: "All year round Lunch: Friday (12h-13h30)". See arrivals. Seasonal: in July/August lunch also on Thursday.
+- **Maison Nouvelle**: some slots have no clock times on the site. Site: "Au dîner Du mardi au samedi à partir de 19h00"; doors close at 00:00, no opening hours given
+- **Cent33**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Du mardi au samedi de 12h à 13h de 19h30 à 21h30"; short lunch span may be the seating window
+- **Soléna**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Nous vous accueillons" table on the contact page; doors close 15:30 at lunch and 00:00 in the evening, so these spans may be seating times
+- **Le Pavillon des Boulevards**: some slots have no clock times on the site. Site: Open days derived from "Fermeture hebdomadaire: Le Dimanche, Lundi et Mercredi soir"; no clock times on the site
+- **La Table d'Hôtes - Le Quatrième Mur**: some slots have no clock times on the site. Site: "Du mercredi au samedi service unique à 19h15"; doors close at 00:30 but no opening hours, times left empty
+- **Tentazioni**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Ouverture" block on the home page; menus page gives last order for the full menu at 12:30 and 20:30
+- **Ressources**: some slots have no clock times on the site. Site: Dinner Monday to Friday, closed weekends; page gives conflicting times, "Dîner · 19h30 – 23h" in the main block and "Dîner | 19h30 • 21h30" in the footer, so ti
+- **La Table d'Uzès**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Homepage: 'Ouvert du mercredi midi au dimanche midi'; menu PDF: 'Les déjeuners sont servis de 12h15 à 13h15', may be a service window
+- **Maison Chenet - Entre Vigne et Garrigue**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: 'Nos horaires' with weekly closing Monday and Tuesday; Menu Confiance last order 13h30 at lunch, 20h30 at dinner
+- **Auberge Quintessence**: some slots have no clock times on the site. Site: "Aux dîners uniquement, à 19h30. Du Jeudi au Lundi inclus." Start time only, no closing time
+- **Auberge de la Roche**: some slots have no clock times on the site. Site: Dinner days stated (vendredi, samedi, dimanche, lundi) without clock times
+- **La Table des Amis**: some slots have no clock times on the site. Site: "ouverte au dîner du mercredi au dimanche sur réservation"; evening starts 19:30 with an aperitif, dinner "vers 20 h 15"; no closing time
+- **Lalique**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "du jeudi midi au lundi soir de 12h30 à 13h30 et de 19h30 à 21h", closed Tue, Wed and Saturday lunch; stated for 23 Jan to 31 Dec 2026; short span may be the se
+- **Skab**: some slots have no clock times on the site. Site: Site lists lunch Tuesday to Saturday without clock times; Menu Inspiration orders until 12h45 at lunch.
+- **L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid**: some slots have no clock times on the site. Site: Days given without times: "ouvert du mardi au samedi pour le dîner, du Jeudi au samedi pour le déjeuner"; annual closure 10 January to 3 March 2027
+- **La Bastide de Moustiers**: the hours change with the season; only one season was given: Service times only: Horaires des services 12 h à 13 h 15 et de 19 h à 20 h 15. Open every day except Tuesday and Wednesday lunch; seasonal: in April, October an
+- **La Petite Maison de Cucuron**: the hours change with the season; only one season was given: Seasonal (autumn and winter): closed Sunday evening, Monday and Tuesday. 'Accueil de 12h30 à 13h00 au plus tard, Fin de service à 15h30' (arrival window plus en
+- **Michel Kayser - Restaurant Alexandre**: the hours change with the season; only one season was given: Derived from closing days only: "De Septembre à Juin : Le restaurant Alexandre est fermé le dimanche soir, lundi, mardi et mercredi soir." No clock times. Seaso
+- **L'Oustau de Baumanière**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Nous vous accueillons de 12h00 à 14h00 et de 19h30 à 21h00. A partir du 17 novembre 2026, fermeture hebdomadaire tous les mardis, mercredis et jeudis. Homepage 
+- **Le Goût du Bonheur - La Fenière**: some slots have no clock times on the site. Site: Le Goût du Bonheur: Thursday to Sunday, two fixed sittings at 19h30 and 20h30 (15 covers each); no opening hours. See arrivals.
+- **Garrigue**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Du mercredi au samedi: déjeuner 12h15 - 13h00 / diner 19h30 - 20h15"; short ranges likely arrival windows
+- **Auberge Le Prieuré**: some slots have no clock times on the site. Site: Site says "Ouverture le mercredi, jeudi, vendredi, samedi | Midi et soir; Dimanche | Midi" without clock times.
+- **La Table de l'Orangerie - Château de Fonscolombe**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Le restaurant est ouvert du mardi au samedi de 19h30 à 21h30." Times as printed; 21:30 may be the last seating rather than closing, the site does not say.
+- **La Réserve Rimbaud**: some slots have no clock times on the site. Site: "La Réserve Rimbaud vous accueille du lundi au vendredi midi et soir." No clock times.
+- **Le Mas Bottero**: some slots have no clock times on the site. Site: Days only: "Ouvert du Mercredi au Samedi midi & soir et le Dimanche midi. Fermé Dimanche soir, Lundi et Mardi."; no clock times
+- **Reflet d'Obione**: some slots have no clock times on the site. Site: Site "Horaires": "Du mardi au jeudi de 19h30 à 20h30; Vendredi et samedi de 12h à 13h15 et de 19h30 à 20h30". One-hour windows read as arrival times, so hours l
+- **Pastis Restaurant**: some slots have no clock times on the site. Site: "Open for lunch Tuesday to Saturday; Open evenings from Tuesday to Friday". Clock times appear only in the page meta description, not used. Closed 19 Dec 2026 e
+- **Jardin des Sens**: some slots have no clock times on the site. Site: "Au déjeuner les vendredis et samedis" and "Au diner du mardi au samedi"; no clock times.
+- **Leclère**: some slots have no clock times on the site. Site: "Déjeuner du jeudi au samedi", "Dîner du mardi au samedi"; no clock times. Closed 24 Dec 2026 to 4 Jan 2027 and 7 to 14 Feb 2027.
+- **La Table du Cap Estel**: some slots have no clock times on the site. Site: No opening days or hours on the restaurant page or menu.
+- **Château Eza**: the hours change with the season; only one season was given: La Table Gastronomique: Opening Hours From 7:30 PM to 9:30 PM; weekdays not stated. In winter months lunch and dinner are served at La Table Gastronomique (L'Ho
+- **La Chassagnette**: some slots have no clock times on the site. Site: Days only: "Du jeudi au dimanche, à déjeuner; Les vendredis et samedis à dîner; Fermeture hebdomadaire : lundi, mardi et mercredi"
+- **Le Chantecler**: some slots have no clock times on the site. Site: Reservation times only: Ouvert du mercredi au dimanche inclus, Réservations de 19h00 à 21h30
+- **Le Restaurant des Rois - La Réserve de Beaulieu**: the hours change with the season; only one season was given: No opening days or times on the site. Closed for the winter, reopening Thursday 25 March 2027 for dinner.
+- **Épicentre**: some slots have no clock times on the site. Site: Start time only: Le voyage commence à 19h30; Jeudi à Lundi
+- **Les Agitateurs**: some slots have no clock times on the site. Site: Days only, no times: Du jeudi au lundi soir; Samedi et dimanche midi et soir; Fermeture mardi et mercredi
+- **ONICE**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Ouvert du mercredi au dimanche pour le dîner; service le soir de 19h00 à 20h30; le restaurant ferme ses portes à minuit
+- **La Table de Pierre Reboul**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Du mardi au samedi : 12h-13h30 et 19h30-20h45"; the short ranges may be service or arrival windows
+- **Étude**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Listed as opening hours on the site; the short lunch range may be an arrival window
+- **Les Terraillers**: the hours change with the season; only one season was given: Opening (September to June): Wednesday to Saturday lunch 12.00 to 14.00 and dinner 7pm to 10pm; Sunday 12.00 to 14.30; closed Sunday evening, Monday and Tuesday
+- **Granit - La Mécanique des Frères Bonano**: some slots have no clock times on the site. Site: Only 'Déjeuner en semaine (jeudi midi et vendredi midi, hors jours fériés)' is stated for the weekday lunch menu; no times, and no dinner days given.
+- **La Passagère - Hôtel Belles Rives**: the hours change with the season; only one season was given: Ouvert du mercredi au dimanche, de 19h30 à 22h00 (October 2026 menu). Seasonal: closed for winter, reopening April 2027.
+- **Les Pêcheurs**: the hours change with the season; only one season was given: Conflicting times: homepage "de 19h30 à 22h00", restaurant page "de 19h30 à 21h30", menu PDF "Ouvert de 19H30 à 21H15"; "Tous les soirs" on homepage. Seasonal: 
+- **Restaurant De Lauzun**: some slots have no clock times on the site. Site: Start time only: "à partir de 12h"
+- **Louroc - Hôtel du Cap-Eden-Roc**: the hours change with the season; only one season was given: Seasonal: "Tous les soirs 19h30 à 22h00 jusqu'au 17 octobre 2026"; closed for winter, hotel reopens 18 April 2027; times for 2027 not yet published
+- **Villa Pinewood**: some slots have no clock times on the site. Site: Days only: "Soir : jeudi, vendredi, samedi"; no times. Exceptional holiday openings 26 to 31 December 2026; New Year's Eve welcome at 20h.
+- **Auberge de la Forge**: some slots have no clock times on the site. Site: Footer: "JEUDI & VENDREDI : SOIR · SAMEDI : MIDI & SOIR · DIMANCHE : MIDI" then "12H30 – 12H45 & 20H00 – 20H45". The short windows look like arrival slots, not 
+- **Chez Jeannette**: the hours change with the season; only one season was given: Contact page, period 3 Nov to 20 Dec: "Ouvert pour vos déjeuners du jeudi au lundi"; no clock times given. Seasonal: same days 14 Feb to 31 Mar; closed 21 Dec t
+- **L'Écorce**: some slots have no clock times on the site. Site: Order-taking times only ('Horaires de prise de commandes' 12h00 • 13h30 and 19h15 • 20h45), not opening hours; closed Wednesday
+- **Acte 2 Yannick Delpech**: some slots have no clock times on the site. Site: Start time only: 'DÉJEUNER le vendredi et le samedi à partir de 12h'
+- **Michel Sarran**: some slots have no clock times on the site. Site: Site gives 'Heures d'accueil' (welcome hours) Déjeuner 12h00 à 13h45, not opening hours; closed Monday and Wednesday lunch, Saturday and Sunday
+- **Stéphane Tournié - Les Jardins de l'Opéra**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Restaurant page: 'Nous vous accueillons Au déjeuner 12h – 13h15' and 'le restaurant ferme ses portes à 15h30 au déjeuner'; homepage gives lunch 12 h – 13 h 30. 
+- **En Pleine Nature**: some slots have no clock times on the site. Site: Site says 'ouvert du mardi au vendredi, midi et soir', no clock times
+- **Agapes**: some slots have no clock times on the site; the note says these times may be an arrival window, kitchen hours or in conflict. Site: Conflicting: homepage 'Samedi 12.15 – 13.15', restaurant page 'Samedi 12.00 – 13.15'
+- **SEPT**: some slots have no clock times on the site. Site: Site: 'le vendredi et le samedi midi, et du mardi au samedi soir', no clock times
+- **La Magdeleine - Mathias Dandine**: the hours change with the season; only one season was given: "Déjeuner : de 12 h 00 à 13 h 30". Seasonal: mid-June to end of August lunch only Friday and Saturday.
+- **Auffo**: some slots have no clock times on the site. Site: Menu PDF gives days and last service only: 3 plats lunch mardi au vendredi; 4 and 6 plats au déjeuner et au dîner du mardi au samedi; Identité au dîner. Service
+- **L'Alter-Native**: some slots have no clock times on the site. Site: Site says only Mardi - Samedi : Déjeuner et Dîner. No clock times.
+- **Le Puits Saint Jacques**: the hours change with the season; only one season was given: Seasonal: site labels these 'HORAIRES DE DECEMBRE'. Annual leave 02/01/27 to 14/01/27
+- **La Villa Madie**: the hours change with the season; only one season was given: Conflicting pages: footer hours 19h45 - 20h45, menus page says dinner menu until 21h15. Sunday dinner closed November to March (seasonal); currently closed.
+- **En Marge**: some slots have no clock times on the site. Site: Site says only: ouvert du mardi au samedi, midi et soir. No clock times given.
+- **Couleurs de Shimatani**: some slots have no clock times on the site. Site: Lunch only, dine-in. Footer: 'DÉBUT DU SERVICE DE 12h30 À 13h15', but the menu page calls 12H30 - 13H15 the last order time (Dernière commande); no closing time
+- **Les Oliviers**: bad row /2 19:15-22:00. Site: Site says open in the evening from 19h15 to 22h; days of the week not stated.
+- **Shanael**: the hours change with the season; only one season was given: Seasonal: schedule 'Du 21 septembre 2026 au 20 juin 2027' (current); summer 22 June to 18 September 2026 differs
+- **La Table de Franck Putelat**: some slots have no clock times on the site. Site: Site gives only last order times: déjeuner de 12 h à 13 h 15, dernière commande. Not used as opening hours.
+- **Les Prés d'Eugénie - Michel Guérard**: the hours change with the season; only one season was given: Seasonal. Current low season (March to mid July and end August to December): tous les soirs sauf le lundi et le mardi, ainsi que le samedi et le dimanche midi. 
+- **L'Orangerie**: the hours change with the season; only one season was given: Tous les jours, du lundi au dimanche, déjeuner et dîner en Cuisine de Santé exclusivement (sur réservation préalable); carte complète au dîner du mercredi au di
+- **Villa de l'Étang Blanc**: some slots have no clock times on the site. Site: Nov, Dec 2026 and Jan 2027: lunch Thu to Sat (Table du Potager) and Sun (Table Etoilée), dinner Thu to Sat. Only reservation times given ("de 12h à 13h le midi,
+- **Le Hittau**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Horaires de service du mercredi au dimanche, le midi 12h00 - 13h00"; restaurant "ferme ses portes au déjeuner à 15h30". Lunch menu L'Airial stated "du mardi au
+- **L'Almandin**: the hours change with the season; only one season was given: "Ouvert du jeudi soir au dimanche midi jusqu au 23/12"; days only, no clock times; seasonal schedule valid until 23 December
+- **La Maison de Pierre**: some slots have no clock times on the site. Site: "Nous sommes ouverts du jeudi au lundi, prêts à vous accueillir pour les déjeuners et dîners." No clock times. Closed Tuesday and Wednesday.
+- **Moulin d'Alotz**: some slots have no clock times on the site. Site: "Nous vous recevons du mercredi au samedi"; "Le service se termine à 16h pour les déjeuners"; no opening time stated
+- **Choko Ona**: some slots have no clock times on the site. Site: Ouvert le mardi, jeudi, vendredi et samedi, au déjeuner et au dîner. No clock times.
+- **Le Kaïku**: some slots have no clock times on the site. Site: Service 12h30 to 13h30 with doors closing at 16h; read as arrival window, times left empty
+- **Ithurria**: some slots have no clock times on the site. Site: Site gives no opening times, only: "Fermé le mardi midi, le mercredi et le jeudi midi"; lunch guests received until 13h30; tasting menus served until 13h and un
+- **Finestra by Italo Bassi**: the hours change with the season; only one season was given: "Ouvert tous les soirs sauf le mercredi, Service à partir de 19h30"; start time only, no closing time. Seasonal: closed until spring 2027
+- **Le Doyenné**: some slots have no clock times on the site. Site: Days only, no times: December 2026 Thursday dinner, Friday to Sunday lunch and dinner, Monday dinner; January to March 2027 Thursday to Sunday lunch and dinner
+- **Le Clos des Sens**: the hours change with the season; only one season was given: Services only, no times: mardi soir, mercredi midi & soir, jeudi soir, vendredi et samedi midi & soir; seasonal: also "dimanche soirs d’été" (not current season
+- **Les Morainières**: some slots have no clock times on the site. Site: Site gives only arrival windows ('Ouverture : du Jeudi au Dimanche de 12h15 à 12h30 et de 19h30 à 20h'), no closing time. Closed Monday to Wednesday except publ
+- **La Table du Castellet**: some slots have no clock times on the site. Site: Days only, no clock times: 'déjeuner du vendredi au dimanche'. Restaurant page: 'Réouverture à la mi-avril 2027.' (hotel itself reopens 12 February 2027).
+- **Flocons de Sel**: some slots have no clock times on the site. Site: Site gives days only: ouvert au dîner le lundi, jeudi, vendredi, samedi et dimanche; et au déjeuner le dimanche. Fermeture hebdomadaire le mardi et mercredi. No
+- **Troisgros - Le Bois sans Feuilles**: some slots have no clock times on the site. Site: Site: closed Monday, Tuesday and Wednesday lunch; no opening clock times; last seating 13h00 lunch and 21h00 dinner. Annual closure 21 Dec 2026 to 13 Jan 2027.
+- **Maison Benoît Vidal**: some slots have no clock times on the site. Site: Days only for La Table: "Déjeuner du mercredi au dimanche, Dîner du mercredi au samedi"
+- **Cyril Attrazic**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Du mercredi soir au dimanche 12h – 13h15 | 19h – 20h15", reservation only; short ranges likely arrival windows
+- **Frédéric Doucet**: the hours change with the season; only one season was given: Basse saison (current): 'du mercredi midi au dimanche midi (sauf jeudi Midi)'; 'Horaires des services : Midi : 12H15 - 13H30, Soir : 19H30 - 20H30'. Seasonal: h
+- **Le Pré - Xavier Beaudiment**: some slots have no clock times on the site. Site: 'Du jeudi au dimanche midi'. No clock times.
+- **Paul Bocuse**: some slots have no clock times on the site. Site: Site: 'Nous vous accueillons du mercredi au dimanche de 12h00 à 13h15 et de 20h00 à 21h15' (a welcome or arrival window, not opening hours); see arrivals file.
+- **Slalom 1850**: the hours change with the season; only one season was given: 'Lundi - Samedi | 19h00 - 21h30'. Season not stated on the page.
+- **Rozó**: some slots have no clock times on the site. Site: Site gives days only: ouvert du Mardi Soir au Samedi Soir, les midis du mercredi au samedi. No times stated.
+- **La Table Lionel Giraud**: some slots have no clock times on the site. Site: Arrival windows only: Déjeuner arrivées de 12h à 12h45, Dîner arrivées de 19h30 à 20h30; mardi au samedi
+- **Blanc**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Last Order 1:30 PM
+- **Le Skiff Club**: some slots have no clock times on the site. Site: Start time only: 'DU MERCREDI AU SAMEDI À PARTIR DE 19H ET LE SAMEDI À PARTIR DE 12H'
+- **Maison Ronan Kervarrec**: some slots have no clock times on the site. Site: Site gives 12h15 à 13h00 and 19h15 à 20h30 with the house closing at 00h30; read as arrival windows, times left empty
+- **L'Auberge de Montmin**: some slots have no clock times on the site. Site: Site: 'Du mercredi au dimanche au déjeuner et dîner', no clock times
+- **La Table de Yoann Conte**: the hours change with the season; only one season was given: Seasonal, early October to end of May schedule; no clock times stated; "le soir uniquement"
+- **Georges Blanc**: the hours change with the season; only one season was given: Conflicting pages: restaurant page 'de 12h15 à 13h30 et de 19h15 à 20h30', reservations page 'de 12h15 à 13h45 et de 19h15 à 20h45'. Times left empty. Closed Mo
+- **L'Esquisse**: some slots have no clock times on the site. Site: Days only: "Le restaurant est ouvert du mardi au samedi, au déjeuner et au dîner." Arrival before 12h30 / 20h30 wished for the longer menus
+- **La Rotonde des Trésoms**: some slots have no clock times on the site. Site: Days only: "Ouvert au déjeuner et au diner du mardi au samedi, ainsi que le dimanche au déjeuner à partir du 24 janvier 2027"
+- **La Table - Christophe Hay**: some slots have no clock times on the site. Site: Days only: "Du mardi au samedi déjeuner et diner, FERMÉ LE DIMANCHE ET LE LUNDI"; closed 24 and 25 Dec 2026
+- **Le Gavrinis**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Printed under Horaires du Gavrinis as Du mercredi au samedi 12:15 – 13:00 and 19:15 – 20:00; closed Sunday, Monday, Tuesday. Windows are short and may be arriva
+- **Le Manoir du Lys**: the hours change with the season; only one season was given: Seasonal: low season lunch 12h15 to 14h weekends only, dinner 19h30 to 21h30 Tuesday to Saturday, closed Monday; high season lunch 12h15 to 14h weekends only, d
+- **La Table de la Bergerie**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Les midis du mercredi au samedi 12h30 - 13h30; le soir du mardi au samedi 19h30 - 20h30. One hour windows, possibly service times.
+- **Lore Ttipia - Auberge Ostape**: the hours change with the season; only one season was given: Horaires 12h – 13h / 19h – 20h30; gastronomic service Thursday to Sunday lunch and dinner. FAQ says hours vary by season.
+- **Assa**: some slots have no clock times on the site. Site: Site lists dinner as "7:30 • 8.15 p.m", a 45 minute window that reads as a seating window, not opening and closing times; times left empty
+- **Le Moulin de l'Abbaye**: the hours change with the season; only one season was given: "ouverture officielle à dîner du Mercredi au Dimanche" (2026 season from 20 March); no clock times; seasonal, may be closed in winter
+- **Jean-Marc Pérochon**: some slots have no clock times on the site. Site: Conflicting pages: header and footer 12h15 à 13h45, FAQ 12h15 à 14h00. Annual closure 15 Nov to 16 Dec 2026 inclusive and 14 Feb to 17 Mar 2027 inclusive.
+- **La Table de Chaintré**: some slots have no clock times on the site. Site: No times on site; only closures stated: dimanche soir, lundi et mardi.
+- **Radio**: some slots have no clock times on the site. Site: No times on site; menus page: closed Saturday lunch, Sunday and Monday all day.
+- **Albert 1er**: the hours change with the season; only one season was given: 'Restaurant ouvert exclusivement le soir du vendredi au mardi de 19h15 à 21h00'. Seasonal: winter season from Friday 4 Dec 2026, closing 10 Apr 2027.
+- **Guy Lassausaie**: some slots have no clock times on the site. Site: 'Ouverture du jeudi au dimanche, midi et soir.' No clock times.
+- **La Table de Philippe Girardon**: the hours change with the season; only one season was given: 'Pour le diner, nous ouvrons à 19h et fermons à 00h'; orders until 20h30 or 21h. Sunday dinner also open 28 June to 6 Sept 2026 (seasonal).
+- **L'Impulsif**: some slots have no clock times on the site. Site: 'ouvert du jeudi au dimanche midi et soir'. Menu PDF only says lunch service ends at 16h; no opening time.
+- **Jean-Claude Leclerc**: some slots have no clock times on the site. Site: 'Le Restaurant est fermé dimanche, lundi et mercredi soir'. No clock times.
+- **Le Chabichou by Stéphane Buron**: the hours change with the season; only one season was given: 'ouvert du mercredi au dimanche, uniquement les soirs de 19h00 à 20h30'. Hotel open in the winter season.
+- **Le Farçon**: the hours change with the season; only one season was given: Horaires: 'OUVERT LUNDI SOIR de 19h30 à 21h' 'OUVERT du MARDI au SAMEDI : de 12h à 13h et de 19h30 à 21h' 'FERME le DIMANCHE & le LUNDI MIDI'. Header line omits
+- **Pourquoi Pas**: the hours change with the season; only one season was given: Du mercredi soir au dimanche soir inclus; fermeture hebdomadaire lundi, mardi et mercredi midi du 1er juillet 2026 au 4 janvier 2027 (seasonal); déjeuner 12h30 
+- **Toya**: some slots have no clock times on the site. Site: Horaires d'ouverture: Fermé le dimanche, le lundi et le mardi. No times; Menu Plaisir proposé uniquement aux déjeuners des mercredi, jeudi et vendredi. Dinner d
+- **Le Jardin de Berne**: some slots have no clock times on the site. Site: "Ouvert du mercredi au dimanche pour le dîner." No clock times given.
+- **Auberge du Cep**: some slots have no clock times on the site. Site: Conflicting pages: homepage says "Du mardi au samedi : de 12h15 à 13h30 et de 19h30 à 21h00"; menu PDFs say services run "Au déjeuner de 12h15 à 16h00, au dîner
+- **L'O des Vignes**: some slots have no clock times on the site. Site: "de 12 h 00 à 13 h 30 ... (dernière commande passée)": 13h30 is last order, not closing; times left empty. Closed Wednesday, Thursday, Sunday.
+- **Le Puits du Trésor**: some slots have no clock times on the site. Site: Site gives days only: "Ouvert du mercredi au dimanche, Fermé lundi et mardi". No times and no lunch or dinner split stated.
+- **Atmosphères**: some slots have no clock times on the site. Site: Arrival windows only ("l'accueil est assuré de 12h15 à 13h00" / "de 19h15 à 20h00") with "la fin de service est prévue à 15h30 / 23h30". Times left empty; see a
+- **Origines**: the hours change with the season; only one season was given: Site: 'Du mardi au samedi au dîner : de 19h00 à 20h30'. The short window probably describes when guests are received rather than closing time; FAQ adds hours ca
+- **La Promenade - Maison Dallais**: the hours change with the season; only one season was given: Site gives open days without clock times: "du mercredi midi au dimanche midi"; closed Sunday evening, Monday, Tuesday. Seasonal: in summer also Sunday evening (
+- **Cheval Blanc**: some slots have no clock times on the site. Site: Restaurant page: "12h00 – 13 h 30 prise de dernière commande (Menu Epicure jusqu'à 13h) et 19 h 00 à 20h30 (Menu Epicure jusqu'à 20h)". End times are last order
+- **Le 1201 - Abbaye de Villeneuve**: some slots have no clock times on the site. Site: Site gives 'Service : De 12h à 13h & de 19h00 à 20h45, Du mercredi midi au dimanche midi inclus'. Service times, not opening hours.
+- **Likoké**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Times from the site's hours table; windows are short and look like seating times, not labelled as such.
+- **L'Auberge de Lucinges**: some slots have no clock times on the site. Site: Site gives 'Dimanche midi 12H-13H30 (dernière commande)' and 'Du jeudi au samedi Soir 19H-21H00 (dernière commande)'. Last order times, not opening hours.
+- **Au 14 Février**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Site: 'Du mardi au samedi de 19h30 à 20h30, le vendredi et samedi de 12h à 13h.' Short windows, possibly seating times.
+- **Circle**: some slots have no clock times on the site. Site: Site: 'Du mardi au samedi (hors mercredi midi et jeudi midi). Réservations de 12h à 13h15 et de 20h à 21h15'. Reservation times only; see arrivals.
+- **Les Loges**: some slots have no clock times on the site. Site: Site: 'Ouvert du mardi au samedi soir inclus, accueil de 19h15 à 20h45'. Arrival window only; see arrivals.
+- **Miraflores**: some slots have no clock times on the site. Site: Conflicting hours on the same page: 'Du mardi au samedi 19:30 > 20:30', a table with 12:00 > 13:30 and 19:30 > 23:00 Tuesday to Saturday, and a banner 'déjeuner
+- **Ombellule**: some slots have no clock times on the site. Site: Site gives 'Service du déjeuner : 12h à 13h00 (sauf mardi midi), Service du dîner : 19h30 à 20h30', Monday to Friday. Service times, left empty.
+- **Rustique**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Site hours table; 30 minute windows, possibly arrival times.
+- **Le Refuge des Gourmets**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: vous accueille au déjeuner du jeudi au dimanche de 12 h 00 à 12 h 45 (window may be arrival times)
+- **Le Cerf**: some slots have no clock times on the site. Site: Site gives days only: restaurant fermé lundi soir, mardi et mercredi. No opening times; menus are served until 13h30 at lunch and 20h30 at dinner (last order, n
+- **Timilìa**: some slots have no clock times on the site. Site: Site prints "Au dîner du mardi au samedi | 19h30 à 20h30" and "Au déjeuner le samedi | 12h à 13h"; these look like arrival windows, so recorded in arrivals and 
+- **Kasbür**: some slots have no clock times on the site. Site: Conflicting pages: carte-menus page says "Du mercredi au samedi de 12h00 à 13h30 et de 19h00 à 20h30, le dimanche de 12h00 à 13h30" while the menu PDF says the 
+- **La Robe**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Restaurant La Robe: Déjeuner de 12h00 à 13h15 (du mardi au samedi), Dîner de 19h30 à 21h00 (mardi, jeudi, vendredi, samedi)". Signature and Evasion menus: last
+- **La Chapelle - Château Saint-Jean**: some slots have no clock times on the site. Site: "ouverte pour six services hebdomadaires, les mercredis, jeudis, vendredis & samedis soir, ainsi que les samedis & dimanches à midi". No clock times.
+- **L'Aparté**: some slots have no clock times on the site. Site: "Le restaurant est ouvert du mardi au samedi pour le déjeuner et le dîner." No clock times.
+- **Auberge Grand'Maison**: some slots have no clock times on the site. Site: Days only, no times: Nous sommes ouverts du mercredi au dimanche midi
+- **L'Atlantide 1874 - Maison Guého**: some slots have no clock times on the site. Site: au déjeuner de 12 heures à 13h15 (same on reservation and contact pages)
+- **Les Cadets**: some slots have no clock times on the site. Site: Ouvert du mardi au vendredi de 12h15 à 14h00
+- **JAN**: some slots have no clock times on the site. Site: Le restaurant est ouvert cinq jours par semaine pour le dîner; days and times not stated
+- **Jérôme Nutile**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Au déjeuner de 12h00 à 13h30; mardi au samedi
+- **Château d'Origny**: some slots have no clock times on the site. Site: Site: "Ouvert du mercredi au samedi midi et soir, ainsi que le dimanche midi, sur réservation uniquement." No clock times.
+- **Apicius**: some slots have no clock times on the site. Site: Only reservation slots shown in the booking widget (lunch 12:15 to 13:15, dinner 19:15 to 21:15); widget text says Monday to Saturday lunch and dinner. No openi
+- **ES**: some slots have no clock times on the site. Site: 'Fermeture : dimanche et lundi. Service le Soir : Mardi jusqu'au Samedi'. Dinner Tuesday to Saturday, no clock times given.
+- **Ōrtensia**: some slots have no clock times on the site. Site: Site lists "Vendredi et Samedi : 12h30 – 13h00 (dernière commande 13h30)" and "Du Mardi au Samedi : 19h30 – 20h30 (dernière commande 21h00)", and separately "fe
+- **Les Jardins**: some slots have no clock times on the site. Site: Days only: "Vendredi midi et soir, Samedi midi et soir, Dimanche midi, Lundi midi"; no times stated
+- **La Vieille Tour**: some slots have no clock times on the site. Site: Open days derived from stated closures "Samedi midi / Dimanche / Lundi"; no times stated. Annual closure 1 to 12 January 2027; closed 24 December evening, 25 De
+- **Restaurant de la Loire**: some slots have no clock times on the site. Site: Site says 'Ouvert du Jeudi midi au lundi soir inclus (fermé les dimanches soirs)', no clock times
+- **Racines**: some slots have no clock times on the site. Site: Days only, no clock times: 'midi et soir, tous les jours, sauf le samedi midi, dimanche et lundi'
+- **G.a. au Manoir de Rétival**: some slots have no clock times on the site. Site: Site says "du jeudi midi au dimanche midi" with no clock times
+- **Nori**: some slots have no clock times on the site. Site: "Du mardi au dimanche, accueil de 19h15 à 20h30. Fermé à l heure du déjeuner." Arrival window only, see arrivals
+- **Aux Pesked**: some slots have no clock times on the site. Site: Days only: "Ouvert du mardi au vendredi midi et soir et samedi soir"; no clock times. Fermeture 1er au 11 janvier 2027
+- **Les Trois Soleils de Montal**: the hours change with the season; only one season was given: "Fermetures hebdomadaires : lundi midi et soir, mardi midi et dimanche soir. Accueil de : 12h à 13h30, 19h à 20h30" Arrival window only, see arrivals. Closed fo
+- **L'Étape Dorée**: some slots have no clock times on the site. Site: "Du vendredi au samedi midi : 12h → 12h45. Du mardi au samedi soir : 19h30 → 20h15" Short windows read as arrival times, see arrivals
+- **La Table d'Armante**: some slots have no clock times on the site. Site: Days given without times: open Mon and Tue lunch and dinner, Fri and Sat dinner, Sun lunch. Closed until reopening on 11 December 2026
+- **Intuition**: some slots have no clock times on the site. Site: Open lunch and dinner Thursday, Friday, Saturday; only reservation times given (12h00 à 13h00), times left empty
+- **Le Cercle Guiraud**: the hours change with the season; only one season was given: "ouvert du mercredi au dimanche, de 12h à 13h30 et de 19h30 à 21h30". Closed for winter 16 Nov 2026 to 23 Mar 2027
+- **Kern**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Midi/Lunch : 12h - 13h"; "Lundi - Mardi : fermé". Times may be service windows
+- **L'Or Bleu**: some slots have no clock times on the site. Site: Conflicting closing times: web page says 'du mardi au samedi de 19h00 à 21h30', 2026 menu PDF says 'De 19h00 à 21h00'. Dinner only.
+- **Auberge de Clochemerle**: the hours change with the season; only one season was given: Seasonal: "A cette saison, nous vous accueillons du jeudi midi au dimanche soir inclus."; no clock times
+- **Dan B.**: the hours change with the season; only one season was given: Seasonal, 1 Oct to 30 Apr: closed Monday, Tuesday and Sunday evening; open slots derived from stated closures; no clock times
+- **La Bòria**: some slots have no clock times on the site. Site: "Du mercredi au samedi midi et soir"; no clock times
+- **Maison Decoret**: some slots have no clock times on the site. Site: "ouvert tous les jours midi et soir sauf les lundis, mardis et mercredis"; same page also says "du jeudi au lundi", so Monday is conflicting and left out; no cl
+- **Les Fresques - Hôtel Royal**: some slots have no clock times on the site. Site: Open Tuesday to Saturday from 7.30 pm; last orders at 9.30 pm; closed Sundays and Mondays. Start time only, no closing time.
+
+## Arrivals (27)
+
+- **Ginko**: unclear: Weekdays not stated plainly; see hours note.
+- **Auberge de la Grive**: bad row 3/1 arrival -12:30
+- **L'Orée de la Forêt**: bad row 4/1 arrival -13:30
+- **Sushi Yoshinaga**: two seatings a night; one start time would misstate it: Second seating starts 21:30
+- **Sushi Shunei**: two seatings a night; one start time would misstate it: Second seating starts 21:30
+- **Tour d'Argent**: part of the week has no time on the site: restaurant closes at 00:30 after dinner
+- **Neige d'Été**: unclear: Open days not stated; Monday to Friday taken from the 4-course menu availability "( Monday-Friday)", so held for review
+- **Ducasse au Château de Versailles - Le Grand Contrôle**: two seatings a night; one start time would misstate it: single shared table / two fixed seatings, 19:45 and 20:30
+- **Enfin**: bad row 3/1 arrival -13:00
+- **Le Valucien - Château de Vault-de-Lugny**: two seatings a night; one start time would misstate it: Second seating at 20:30 not represented in this row; Seasonal closure: site shows "Fermeture du 3 .10.2026 au 2.05.2027" and also a banner "Réouverture vendredi 27 Mars"; dates conflict. Menu PDF is t
+- **Maison Lameloise**: unclear: Latest seating. Days assumed from closed days (mardi, mercredi); services per day not stated.
+- **Le Suquet - Sébastien Bras**: unclear: Seasonal: closed now until 4 April 2027. Days follow the April to June and September to October 2027 schedule ('Ouvert du mercredi soir au dimanche soir'); July to August opens from Wednesday lunch, N
+- **Holodeck**: bad row 4/2 start 19:45-19:45
+- **La Table d'Hôtes - Le Quatrième Mur**: bad row 3/2 start 19:15-19:15
+- **Le Goût du Bonheur - La Fenière**: bad row 4/2 start 19:30-20:30
+- **Reflet d'Obione**: unclear: Printed as "Horaires"; reading them as arrival windows is an interpretation, held back.
+- **Auberge de la Forge**: unclear: The windows are printed under the opening days but not labelled as arrival times; reviewer to confirm reading.
+- **Acte 2 Yannick Delpech**: unclear: Balade gustative dinner / Le Comptoir; the weekly card on the same page says '18H30 du mardi au samedi', conflicting
+- **Ithurria**: bad row 1/1 arrival -13:30
+- **Troisgros - Le Bois sans Feuilles**: bad row 4/1 arrival -13:00
+- **Assa**: unclear: Site calls it "Restaurant timetable" without saying arrival; needs a human check / Site calls it "Restaurant timetable" without saying arrival; window read as arrival times, needs a human check
+- **Apicius**: unclear: Contact page day list. / Contact page says 'Jeudi : Fermé le midi' but homepage says open 'du mardi soir au samedi midi et soir'. Conflict. / Contact page: Tuesday and Thursday 'Ouverture à 20h le soi
+- **Atmosphères**: unclear: Conflict: a notice on the same pages says "accueil assuré de 12h15 à 13h15" (new arrangements). Last time uncertain. / Conflict: a notice on the same pages says "accueil assuré de 19 h 15 à 20 h15" (n
+- **Timilìa**: unclear: Printed under HORAIRES; reading the one-hour windows as arrival times is an interpretation, held back.
+- **Kasbür**: unclear: Window read as arrival times because the menu PDF gives later closing times (16h, 23h45); interpretation, held back.
+- **Ōrtensia**: a last-order or kitchen time, not an arrival time: Du Mardi au Samedi : 19h30 – 20h30 (dernière commande 21h00) / Vendredi et Samedi : 12h30 – 13h00 (dernière commande 13h30)
+- **L'Étape Dorée**: unclear: site heads these "Horaires"; window read as arrival window, not confirmed by wording
+
+## Prices (412)
+
+- **rest_0998**: code not in the French input list; dropped
+- **Le Gabriel - La Reserve Paris**: Virée or Périple (7 courses) 350 held, the note says it is inferred or a range: Dinner, either menu
+- **Le Gabriel - La Reserve Paris**: Virée or Périple (9 courses) 450 held, the note says it is inferred or a range: Dinner, either menu
+- **Septime**: Menu carte blanche en 5 étapes 85: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Septime**: Accord mets vins (déjeuner) 60: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Septime**: Menu carte blanche en 7 étapes 135: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Septime**: Accord mets vins (dîner) 75: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Assiette Champenoise**: Accord vins (lunch menu) 85 unclear: Printed directly after the weekday lunch menu; attribution by position only
+- **Assiette Champenoise**: other 395 held, the note says it is inferred or a range: Price printed under 'Composé au gré du marché, de la nature', menu name not beside it (tabs Émotion, Saveur, Goût, Expérience Krug, Saveur Potagère, Truffe blan
+- **Assiette Champenoise**: Expérience champagnes et vins de grands vignerons adorés 255 unclear: Pairing whose menu is not named beside it
+- **Le Royal**: Seven-dish menu (name not readable) 315 held, the note says it is inferred or a range: Menu PDF text is scrambled; price to menu assignment not certain. '315. Servi pour l'ensemble de la table. Dernière prise de commande à 20h30'. 'Prix nets en eu
+- **Le Royal**: Seven-glass wine pairing 170 held, the note says it is inferred or a range: Menu PDF text is scrambled; price to menu assignment not certain. English page: 'seven suggested wine pairings. 170.'
+- **Le Royal**: Effervescence (champagne excluded) 230 held, the note says it is inferred or a range: Menu PDF text is scrambled; price to menu assignment not certain. 'Hors champagnes -230. Servi pour l'ensemble de la table'.
+- **Le Royal**: Effervescence champagne pairing 195 held, the note says it is inferred or a range: Menu PDF text is scrambled; price to menu assignment not certain. 'Accord mets et champagnes proposé au tarif de 195.'
+- **Le Royal**: Whole-table menu (name not readable) 185 held, the note says it is inferred or a range: Menu PDF text is scrambled; price to menu assignment not certain. '185. Servi pour l'ensemble de la table'.
+- **Villa René Lalique**: Menu René Lalique 8 plats 285: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Villa René Lalique**: Menu René Lalique 6 plats 250: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Villa René Lalique**: Caviar et Truffe 6 plats 385: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Villa René Lalique**: Caviar et Truffe 5 plats 325: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Villa René Lalique**: Caviar et Truffe 4 plats 265: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le K**: Menu Collection Maraîchère 115 held, the note says it is inferred or a range: Menus shown as seasonal examples, prices indicative.
+- **La Table de Courcelles - Château de Courcelles**: Tasting Menu 160 from menumodofiles.s3.amazonaws.com, not the venue's own site (chateau-de-courcelles.fr)
+- **La Table de Courcelles - Château de Courcelles**: Discovery Menu 110 from menumodofiles.s3.amazonaws.com, not the venue's own site (chateau-de-courcelles.fr)
+- **La Table de Courcelles - Château de Courcelles**: Discovery Menu with cheese trolley 135 from menumodofiles.s3.amazonaws.com, not the venue's own site (chateau-de-courcelles.fr)
+- **Le Parc Les Crayères**: Signature 270 from menumodofiles.s3.amazonaws.com, not the venue's own site (lescrayeres.com)
+- **Le Parc Les Crayères**: Signature wine pairing 180 from menumodofiles.s3.amazonaws.com, not the venue's own site (lescrayeres.com)
+- **Le Parc Les Crayères**: Automne 360 from menumodofiles.s3.amazonaws.com, not the venue's own site (lescrayeres.com)
+- **Le Parc Les Crayères**: Automne champagne pairing 280 from menumodofiles.s3.amazonaws.com, not the venue's own site (lescrayeres.com)
+- **Le Parc Les Crayères**: Plaisir de Table 180 from menumodofiles.s3.amazonaws.com, not the venue's own site (lescrayeres.com)
+- **Le Parc Les Crayères**: Plaisir de Table wine pairing 120 from menumodofiles.s3.amazonaws.com, not the venue's own site (lescrayeres.com)
+- **Le Parc Les Crayères**: Inspiration 120 from menumodofiles.s3.amazonaws.com, not the venue's own site (lescrayeres.com)
+- **Le Parc Les Crayères**: Inspiration wine pairing 65 from menumodofiles.s3.amazonaws.com, not the venue's own site (lescrayeres.com)
+- **Le Faham**: Menu Découverte 54 from redirect.tiptoque.com, not the venue's own site (lefaham.com)
+- **Le Faham**: Menu Insulaire 118 from redirect.tiptoque.com, not the venue's own site (lefaham.com)
+- **Le Faham**: Menu Envol 162 from redirect.tiptoque.com, not the venue's own site (lefaham.com)
+- **Contraste**: Instant Déjeuner avec accords mets et vins, 2 verres 90 unclear: Page reads Accords mets et vins, 2 verres : 90 € under Instant Déjeuner; unclear whether menu plus wine total or pairing alone. Soft version 85 €
+- **Contraste**: Menu de la Saint-Sylvestre 250 held, the note says it is inferred or a range: One-off, 31 December evening only; six temps plus pre-dessert; paid at booking
+- **Fleur de Pavé**: Menu de la Saint Sylvestre 240 held, the note says it is inferred or a range: New Year s Eve only, 240€ par personne
+- **Chez Michèle**: Menu du Marché 45 held, the note says it is inferred or a range: Wording conflicts: 'en semaine midi et soir' then 'du lundi au vendredi midi, sauf jours fériés'.
+- **Omar Dhiab**: Tumulte Parisien (entrée, poisson, viande, dessert) 98 unclear: Menu page says 98 €, homepage says "88€ en 4 services"
+- **Omar Dhiab**: Tumulte Parisien: accord mets et vin, 8 cl 48 unclear: Printed "48 € ou 58 €", which price applies to which menu not stated
+- **Omar Dhiab**: Menu du Nouvel An 248 held, the note says it is inferred or a range: New Year only; wine pairing 98 € per person
+- **Frenchie**: Dîner carte blanche 152 from frenchie-ruedunil.com, not the venue's own site (frenchie-restaurant.com)
+- **Frenchie**: Accord Classique 74 from frenchie-ruedunil.com, not the venue's own site (frenchie-restaurant.com)
+- **Frenchie**: Accord Premium 98 from frenchie-ruedunil.com, not the venue's own site (frenchie-restaurant.com)
+- **Frenchie**: Accord sans alcool 49 from frenchie-ruedunil.com, not the venue's own site (frenchie-restaurant.com)
+- **Datil**: Menu dégustation en 5 temps 95 held, the note says it is inferred or a range: Written out as euros; different festive offer 14 to 31 December
+- **Datil**: Menu dégustation en 7 temps 160 held, the note says it is inferred or a range: Written out as euros; different festive offer 14 to 31 December
+- **Trente-Trois**: 4 actes: accord Signature 65: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Trente-Trois**: 4 actes: accord Prestige 115: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Trente-Trois**: 6 actes: accord Signature 85: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le Baudelaire**: Terre 125 from menumodo.com, not the venue's own site (leburgundy.com)
+- **Le Baudelaire**: Accord mets & vins (Terre) 65 from menumodo.com, not the venue's own site (leburgundy.com)
+- **Le Baudelaire**: Matière & Marée 165 from menumodo.com, not the venue's own site (leburgundy.com)
+- **Le Baudelaire**: Accord mets & vins (Matière & Marée) 90 from menumodo.com, not the venue's own site (leburgundy.com)
+- **Le Baudelaire**: Signature iodée 195 from menumodo.com, not the venue's own site (leburgundy.com)
+- **Le Baudelaire**: Accords mets & vins (Signature iodée) 120 from menumodo.com, not the venue's own site (leburgundy.com)
+- **Bellefeuille - Saint James Paris**: Autumn Menu 2026, 4 course menu 200 from menumodofiles.s3.amazonaws.com, not the venue's own site (saint-james-paris.com)
+- **Bellefeuille - Saint James Paris**: Wine pairing (4 course menu) 100 from menumodofiles.s3.amazonaws.com, not the venue's own site (saint-james-paris.com)
+- **Bellefeuille - Saint James Paris**: Autumn Menu 2026, 6 course menu 250 from menumodofiles.s3.amazonaws.com, not the venue's own site (saint-james-paris.com)
+- **Bellefeuille - Saint James Paris**: Wine pairing (6 course menu) 125 from menumodofiles.s3.amazonaws.com, not the venue's own site (saint-james-paris.com)
+- **Bellefeuille - Saint James Paris**: Game Menu, 5 course menu 320 from menumodofiles.s3.amazonaws.com, not the venue's own site (saint-james-paris.com)
+- **Bellefeuille - Saint James Paris**: Wine pairing (Game Menu) 125 from menumodofiles.s3.amazonaws.com, not the venue's own site (saint-james-paris.com)
+- **Le Grand Restaurant - Jean-François Piège**: Menu déjeuner Tour de France des Territoires & Mijotés Modernes, en trois temps 166 from xn--jeanfranoispiege-jpb.com, not the venue's own site (jeanfrançoispiege.com)
+- **Le Grand Restaurant - Jean-François Piège**: Le Plat de Légende de la Cuisine Française 190 from xn--jeanfranoispiege-jpb.com, not the venue's own site (jeanfrançoispiege.com)
+- **Le Grand Restaurant - Jean-François Piège**: Balade des Territoires de France 246 from xn--jeanfranoispiege-jpb.com, not the venue's own site (jeanfrançoispiege.com)
+- **Le Grand Restaurant - Jean-François Piège**: Tour de France des Territoires & Mijotés Modernes 376 from xn--jeanfranoispiege-jpb.com, not the venue's own site (jeanfrançoispiege.com)
+- **Le Grand Restaurant - Jean-François Piège**: Tour de France des Territoires Zéro viande Zéro poisson 366: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le Grand Restaurant - Jean-François Piège**: Découverte des signatures du Tour de France des Territoires & Mijotés Modernes 466: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le Taillevent**: Au déjeuner 158 from menumodofiles.s3.amazonaws.com, not the venue's own site (letaillevent.com)
+- **Le Taillevent**: n°15 Taillevent 245 from menumodofiles.s3.amazonaws.com, not the venue's own site (letaillevent.com)
+- **Le Taillevent**: Chapitre I 295 from menumodofiles.s3.amazonaws.com, not the venue's own site (letaillevent.com)
+- **Le Taillevent**: Automne 345 from menumodofiles.s3.amazonaws.com, not the venue's own site (letaillevent.com)
+- **Marsan par Hélène Darroze**: Menu Déjeuner 110 from hapi.mmcreation.com, not the venue's own site (marsanhelenedarroze.com)
+- **Marsan par Hélène Darroze**: Menu Déjeuner: accord mets et vins 75 from hapi.mmcreation.com, not the venue's own site (marsanhelenedarroze.com)
+- **Marsan par Hélène Darroze**: Menu Dégustation en 8 services 290 from hapi.mmcreation.com, not the venue's own site (marsanhelenedarroze.com)
+- **Marsan par Hélène Darroze**: Menu en 5 services 225 from hapi.mmcreation.com, not the venue's own site (marsanhelenedarroze.com)
+- **Le Clarence**: Accords Clarence, menu en 3 séquences (déjeuner) 110 held, the note says it is inferred or a range: "A partir de"; en supplément du prix du menu.
+- **Le Clarence**: Accords Clarence, menu en 4 séquences 140 held, the note says it is inferred or a range: "A partir de"; en supplément du prix du menu.
+- **Le Clarence**: Accords Clarence, menu en 6 séquences 210 held, the note says it is inferred or a range: "A partir de"; en supplément du prix du menu.
+- **Le Clarence**: Accords Inspiration, menu en 3 séquences (déjeuner) 390 held, the note says it is inferred or a range: "A partir de"; en supplément du prix du menu.
+- **Le Clarence**: Accords Inspiration, menu en 4 séquences 450 held, the note says it is inferred or a range: "A partir de"; en supplément du prix du menu.
+- **Le Clarence**: Accords Inspiration, menu en 6 séquences 510 held, the note says it is inferred or a range: "A partir de"; en supplément du prix du menu.
+- **Pantagruel**: Dîner de la Saint-Sylvestre (31 décembre 2026) 280 held, the note says it is inferred or a range: One-off New Year's Eve menu; includes a coupe de champagne with mises en bouche
+- **Origines Restaurant**: not valid as written: dinner_menu 'Menu Dégustation en quatre services' 130,00 EUR 4
+- **Origines Restaurant**: not valid as written: dinner_menu 'Menu Dégustation en six services' 160,00 EUR 6
+- **Gaya par Pierre Gagnaire**: Déjeuner du jour Entrée I Plat 69 from redirect.tiptoque.com, not the venue's own site (restaurantgaya.com)
+- **Gaya par Pierre Gagnaire**: Déjeuner du jour Plat I Dessert 66 from redirect.tiptoque.com, not the venue's own site (restaurantgaya.com)
+- **Gaya par Pierre Gagnaire**: Déjeuner du jour Entrée I Plat I Dessert 76 from redirect.tiptoque.com, not the venue's own site (restaurantgaya.com)
+- **Substance**: Menu de la Saint-Sylvestre (31 décembre) 250 held, the note says it is inferred or a range: New Year's Eve dinner, single service, paid at booking
+- **Le Sergent Recruteur**: Menu du Nouvel An 380 held, the note says it is inferred or a range: New Year's Eve 2026 only; 500 EUR with food and wine pairing
+- **Pierre Gagnaire**: Menu Pierre Gagnaire 435 from redirect.tiptoque.com, not the venue's own site (pierregagnaire-lerestaurant.com)
+- **Pierre Gagnaire**: Accord mets et vins (Menu Pierre Gagnaire) 180 from redirect.tiptoque.com, not the venue's own site (pierregagnaire-lerestaurant.com)
+- **Pierre Gagnaire**: Menu de Noël (menu du déjeuner) 265 from redirect.tiptoque.com, not the venue's own site (pierregagnaire-lerestaurant.com)
+- **Pierre Gagnaire**: Accord mets et vins (Menu de Noël) 125 from redirect.tiptoque.com, not the venue's own site (pierregagnaire-lerestaurant.com)
+- **Pierre Gagnaire**: Truffe blanche d'Alba saison 2026 (menu) 795 from redirect.tiptoque.com, not the venue's own site (pierregagnaire-lerestaurant.com)
+- **L'Abysse Paris**: Menu Saiho-ji 115: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **L'Abysse Paris**: Accords découverte (Saiho-ji) 60: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **L'Abysse Paris**: Accords d'exception (Saiho-ji) 150: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **L'Abysse Paris**: Menu Collection 260: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **L'Abysse Paris**: Accords découverte Keitaku-en 130: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **L'Abysse Paris**: Accords découverte Collection 110: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **L'Abysse Paris**: Accords découverte Omakase 180: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **L'Abysse Paris**: Accords exception Keitaku-en 280: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **L'Abysse Paris**: Accords exception Collection 220: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **L'Abysse Paris**: Accords exception Omakase 390: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Prévelle**: not valid as written: lunch_menu 'Menu déjeuner en deux temps' 65,00 € 2
+- **Prévelle**: not valid as written: lunch_menu 'Menu déjeuner en trois temps' 85,00 € 3
+- **Prévelle**: not valid as written: dinner_menu 'Menu dégustation en cinq temps' 155,00 € 5
+- **Prévelle**: not valid as written: dinner_menu 'Menu dégustation en sept temps' 175,00 € 7
+- **Pavyllon Paris**: Menu Champs-Élysées 4 services 145 held, the note says it is inferred or a range: Festive carte 2026; "Prix nets, service compris"; lunch or dinner not stated
+- **Pavyllon Paris**: Menu Champs-Élysées 5 services 175 held, the note says it is inferred or a range: Festive carte 2026
+- **Pavyllon Paris**: Accord mets & vins 4 services 89: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Pavyllon Paris**: Accord mets & vins 5 services 105: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Pavyllon Paris**: Menu Pavyllon 7 services 248 held, the note says it is inferred or a range: Festive carte 2026
+- **Pavyllon Paris**: Accord mets & vins (Menu Pavyllon) 170: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Pavyllon Paris**: Noël (24 et 25 décembre) 360 held, the note says it is inferred or a range: Christmas menu 2026
+- **Pavyllon Paris**: Saint-Sylvestre (31 décembre) 540 held, the note says it is inferred or a range: New Year's Eve 2026
+- **Alan Geaam**: Accords mets & vins 70 held, the note says it is inferred or a range: "À partir de 70 €"
+- **Tour d'Argent**: Temps & Saisons 390 held, the note says it is inferred or a range: "Cinq services", "par convive", for the whole table; menu section not labelled lunch or dinner. Lunch menu price digits garbled in PDF, not recorded.
+- **Tour d'Argent**: Renommées 480: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Geoélia**: Accord mets et vins du sommelier 95 from redirect.tiptoque.com, not the venue's own site (geoelia.com)
+- **Geoélia**: Accord mets et vins prestige 280 from redirect.tiptoque.com, not the venue's own site (geoelia.com)
+- **Pilgrim**: Menu de fêtes (24, 25 et 31 décembre 2026) 180 held, the note says it is inferred or a range: Single festive menu at dinner on those dates; composition to be announced
+- **Ochre**: Menu Déjeuner Entrée Plat Dessert 55 from redirect.tiptoque.com, not the venue's own site (ochre.fr)
+- **Ochre**: Menu Déjeuner: Accord mets & vins 3 verres 50 from redirect.tiptoque.com, not the venue's own site (ochre.fr)
+- **Ochre**: Menu Signature 90 from redirect.tiptoque.com, not the venue's own site (ochre.fr)
+- **Ochre**: Menu Signature: Accord mets & vins 3 verres 55 from redirect.tiptoque.com, not the venue's own site (ochre.fr)
+- **Ochre**: Menu Sienne 130 from redirect.tiptoque.com, not the venue's own site (ochre.fr)
+- **Ochre**: Menu Sienne: Accord mets & vins 5 verres 85 from redirect.tiptoque.com, not the venue's own site (ochre.fr)
+- **Ochre**: Menu Ochre 170 from redirect.tiptoque.com, not the venue's own site (ochre.fr)
+- **Ochre**: Menu Ochre: Accord mets & vins 7 verres 110 from redirect.tiptoque.com, not the venue's own site (ochre.fr)
+- **Nakatani**: Menu Dégustation 175 unclear: Printed as "Dîner 175 / 215€"; what distinguishes the 215 price is not stated, so only the first figure is recorded and held for review
+- **Le Jules Verne**: Menu Dégustation 5 plats 305 held, the note says it is inferred or a range: "à partir de 305 €"; also served at lunch
+- **Le Jules Verne**: Menu Dégustation 7 plats 345 held, the note says it is inferred or a range: "à partir de 345 €"; also served at lunch
+- **Solstice**: Le réveillon (31 décembre) 350 held, the note says it is inferred or a range: New Year's Eve, six services
+- **Maison Avoise**: Le temps d’un déjeuner 64: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Maison Avoise**: Le temps d’un déjeuner, accord mets et vins 46: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Maison Avoise**: Le temps d’un déjeuner, accord mets et sans alcool 36: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Maison Avoise**: Menu Maison 110: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Maison Avoise**: Menu Maison, accord mets et vins 82: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Maison Avoise**: Menu Maison, accord mets et sans alcool 67: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Maison Avoise**: Menu Avoise 150: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Maison Avoise**: Menu Avoise, accord mets et vins 105: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Maison Avoise**: Menu Avoise, accord mets et sans alcool 90: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le Panoramique - Domaine de la Corniche**: Menu 3 services (Beaucoup) 64 from hapi.mmcreation.com, not the venue's own site (domainedelacorniche.com)
+- **Le Panoramique - Domaine de la Corniche**: Menu 5 services (Passionnément) 94 from hapi.mmcreation.com, not the venue's own site (domainedelacorniche.com)
+- **Le Panoramique - Domaine de la Corniche**: Menu 7 services (A la folie) 118 from hapi.mmcreation.com, not the venue's own site (domainedelacorniche.com)
+- **La Merise**: 3 Verres de Vin en Accord (déjeuner) 52 held, the note says it is inferred or a range: Lunch pairings; the page does not say which lunch menu each goes with, not matched by order.
+- **La Merise**: Sans Alcool (déjeuner, après 3 verres) 36 held, the note says it is inferred or a range: Lunch pairings; the page does not say which lunch menu each goes with, not matched by order.
+- **La Merise**: 2 Verres de Vin en Accord (déjeuner) 34 held, the note says it is inferred or a range: Lunch pairings; the page does not say which lunch menu each goes with, not matched by order.
+- **La Merise**: Sans Alcool (déjeuner, après 2 verres) 28 held, the note says it is inferred or a range: Lunch pairings; the page does not say which lunch menu each goes with, not matched by order.
+- **Château d'Adoménil**: Menu Enfant 39: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Château d'Adoménil**: Menu Enfant avec foie gras 49: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Burnel**: Menu Balade 95 held, the note says it is inferred or a range: for the whole table; courses counted from the five listed dishes
+- **Hostellerie la Montagne**: Menu Végétarien sur demande 70 held, the note says it is inferred or a range: 'à partir de 70€'.
+- **Hostellerie la Montagne**: Forfait Boisson 64 held, the note says it is inferred or a range: Glass of champagne, glass of white, glass of red, half bottle of water, coffee or tea. Wine packages of 2 to 6 glasses also listed (36 to 108 €).
+- **Guillaume Scheer - Les Plaisirs Gourmands**: Menu plaisirs ou gourmands (lower price) 134 held, the note says it is inferred or a range: "Menu plaisirs ou gourmands 134/155€": two prices not assigned to a named menu on the page; gourmands includes the cheese trolley; lunch and dinner
+- **Guillaume Scheer - Les Plaisirs Gourmands**: Menu plaisirs ou gourmands (higher price) 155 unclear: see 134 row
+- **Au Crocodile**: L'Instant Déjeuner 72 held, the note says it is inferred or a range: "hors boissons". Thursday and Friday lunch, not during the Christmas market or public holidays
+- **1741**: Menu en 3 Temps 55 held, the note says it is inferred or a range: "Hors boissons". lunch Wed to Fri only, not during the Christmas market
+- **Les Funambules**: Menu "sur le fil" midi 75 unclear: "Menu « sur le fil » à 75/85€ ... en 4/5 temps": not stated which price goes with which length
+- **Les Funambules**: Menu "sur le fil" midi 85 unclear: see 75 row
+- **Les Funambules**: Accord mets et vins, 4 verres 42: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **La Cheneaudière - Le Feuillage**: Tasting menu 175 from wordpress.wihphotels.com, not the venue's own site (cheneaudiere.com)
+- **La Cheneaudière - Le Feuillage**: Vegetable garden 150 from wordpress.wihphotels.com, not the venue's own site (cheneaudiere.com)
+- **Auberge Chez Guth**: Altitude 286, 3 verres 30 unclear: menu page 30,00€; home page says 28,00€
+- **Auberge Chez Guth**: Altitude 350, 4 verres 38 unclear: menu page 38,00€; home page says 36,00€
+- **Auberge Chez Guth**: Menu de la Saint-Sylvestre 200 held, the note says it is inferred or a range: one-off New Year's Eve menu
+- **Auberge Frankenbourg**: Menu La Vancelle, Grande Dégustation 105 unclear: Lunch Saturday and Sunday, dinner Friday to Monday; price printed as split bold digits **1** **05 €**; gift box calls it 8 services. Dishes listed look spring o
+- **La Côte Saint-Jacques**: Grand Menu Jean-Michel Lorain 320 from hapi.mmcreation.com, not the venue's own site (cotesaintjacques.com)
+- **La Côte Saint-Jacques**: Grand Menu Jean-Michel Lorain avec accord mets et vins 450 from hapi.mmcreation.com, not the venue's own site (cotesaintjacques.com)
+- **La Côte Saint-Jacques**: Menu Gourmand 265 from hapi.mmcreation.com, not the venue's own site (cotesaintjacques.com)
+- **La Côte Saint-Jacques**: Menu Gourmand avec accord mets et vins 380 from hapi.mmcreation.com, not the venue's own site (cotesaintjacques.com)
+- **La Côte Saint-Jacques**: Menu Découverte 235 from hapi.mmcreation.com, not the venue's own site (cotesaintjacques.com)
+- **La Côte Saint-Jacques**: Menu Découverte avec accord mets et vins 330 from hapi.mmcreation.com, not the venue's own site (cotesaintjacques.com)
+- **La Côte Saint-Jacques**: Menu déjeuner 1 entrée, 1 plat, 1 dessert 112 from hapi.mmcreation.com, not the venue's own site (cotesaintjacques.com)
+- **La Côte Saint-Jacques**: Menu déjeuner 3 temps avec accord mets et vins 175 from hapi.mmcreation.com, not the venue's own site (cotesaintjacques.com)
+- **La Côte Saint-Jacques**: Menu déjeuner 1 entrée, 2 plats, 1 dessert 132 from hapi.mmcreation.com, not the venue's own site (cotesaintjacques.com)
+- **La Côte Saint-Jacques**: Menu déjeuner 4 temps avec accord mets et vins 200 from hapi.mmcreation.com, not the venue's own site (cotesaintjacques.com)
+- **La Côte Saint-Jacques**: Brunch Gourmand 80 held, the note says it is inferred or a range: Sunday 11:45 to 14:00, 80 € par personne; festive brunch on public holidays 95 €
+- **JY'S**: Business Lunch 96 held, the note says it is inferred or a range: Wednesday to Friday lunch except holidays; during the Christmas market from 2 December only Wednesday and Thursday, not 23, 30, 31 December 2026.
+- **Loiseau des Ducs**: Entrée & Plat ou Plat & Dessert 40 held, the note says it is inferred or a range: PDF layout garbled: not clear whether this belongs to the Talmay lunch menu or the Vauban menu. Prices 55 € and 120 € also appear but cannot be matched to a men
+- **Loiseau des Ducs**: 3 services entrée, poisson ou viande, dessert 95 held, the note says it is inferred or a range: PDF layout garbled: not clear which menu (Vauban or Talmay) this price belongs to.
+- **William Frachot**: Menu ESPRIT (second listing) 245 unclear: Page lists ESPRIT en cinq services twice, at 198 and 245; privatisation section mentions an ESPRIT en huit services. Course count for 245 not certain.
+- **La Côte d'Or**: Chef's table 250 unclear: "Maximum 5 people. Price: 250€." Unclear if per person or per table
+- **Grand Hôtel du Lion d'Or**: Menu du Nouvel An 289 held, the note says it is inferred or a range: New Year 2027 menu, one-off
+- **Auberge du XIIème Siècle**: Saint-Sylvestre dinner 210 held, the note says it is inferred or a range: New Year s Eve 2026 only
+- **La Table - Domaine du Liziec**: not valid as written: dinner_menu 'Lagure Ovale' 155,00 € 7
+- **La Table - Domaine du Liziec**: not valid as written: dinner_menu 'Armérie Maritime' 125,00 € 5
+- **La Table - Domaine du Liziec**: not valid as written: other 'Giroflée des Dunes' 95,00 € 4
+- **Ursus**: 3653 m 208 unclear: Menu PDF file is named carte-ursus-ete-26 (summer 2026); unclear whether it applies to the winter season that opens 5 December. Course count not stated.
+- **Ursus**: 1874 m 168 unclear: Same caveat: PDF file named for summer 2026.
+- **Alpage**: En 5 Temps 275 from lamaisonpinturault.com, not the venue's own site (annapurna-courchevel.com)
+- **Alpage**: En 7 Temps 350 from lamaisonpinturault.com, not the venue's own site (annapurna-courchevel.com)
+- **Maison Fantin Latour - Stéphane Froidevaux**: Origine 110 held, the note says it is inferred or a range: "En 7 temps à 110 euros"; PDF columns are scrambled, so the price to menu match is not certain.
+- **Maison Fantin Latour - Stéphane Froidevaux**: Stéphane Froidevaux 125 held, the note says it is inferred or a range: "En 8 temps à 125 euros"; PDF columns are scrambled, so the price to menu match is not certain.
+- **Allium**: Au fil des saisons 62 unclear: Menu card says 62 €, summary list on the same page says 58 €. Lunch Tue to Fri
+- **Allium**: Effet Mer 145 unclear: Menu card says 145 €, summary list on the same page says 142 €. Lunch and dinner
+- **Les Cèdres**: Carte du restaurant 130 held, the note says it is inferred or a range: "Choix entre 3 entrées, 3 poissons et 3 viandes 130€ ou 160€"; what distinguishes the two prices is not stated.
+- **Pic**: Immersion menu 7 stops 310 held, the note says it is inferred or a range: "310 Euros (excluding drinks)"; Tuesday to Friday lunch only. Tuesday lunch conflicts with "from Tuesday evening" and is not in hours
+- **Pic**: Immersion menu 10 stops 410: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **La Ribaudière**: dinner_menu 69 held, the note says it is inferred or a range: Page lists four menu names (marché, gourmand, découverte, saveurs) but only three priced menus, so the name is not tied to this price; first menu, potimarron so
+- **La Ribaudière**: dinner_menu 85 held, the note says it is inferred or a range: "85 € ou 97 € (avec la seconde entrée *)"; menu name not tied to price on the page
+- **La Ribaudière**: dinner_menu 97 held, the note says it is inferred or a range: Same menu as the 85 € one with the second starter; name not tied to price on the page
+- **La Ribaudière**: dinner_menu 150 held, the note says it is inferred or a range: "150 € (Hors boissons), servi pour l'ensemble de la table"; name not tied to price on the page
+- **Le Puy Tilleul**: not valid as written: other 'Menu Tilia' 70 Euros 3
+- **Le Puy Tilleul**: not valid as written: other 'Menu Aubier' 100 Euros 6
+- **Le Puy Tilleul**: not valid as written: other 'Menu Homard' 130 Euros 
+- **Le Puy Tilleul**: not valid as written: pairing 'Menu Homard, sélection de cinq verres de vins et champagnes' 85 Euros 
+- **Le Puy Tilleul**: not valid as written: other 'Table du Chef' 130 Euros 6
+- **Le Puy Tilleul**: Menu Charmille 47 unclear: Entrée/plat or plat/dessert; PDF says Thursday and Friday only, web page says Wednesday, Thursday and Friday; lunch or dinner not stated
+- **Le Kléber - La Maison Bonnet**: Au Gré Des Sens 85 held, the note says it is inferred or a range: "85€ / 110€", valid 05/11/2026 to 03/01/2027; the difference between the two prices is not stated on the page.
+- **Le Kléber - La Maison Bonnet**: Au Gré Des Sens 110 held, the note says it is inferred or a range: "85€ / 110€"; difference not stated on the page.
+- **Le Petit Léon**: Menu du chef 5 services 115: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le Petit Léon**: Menu du chef 7 services 145: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le Petit Léon**: Accord mets et vins 5 verres 75: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le Petit Léon**: Accord sans alcool 60: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le Colombier**: Accords mets et vins Rhapsodie, Harmonie 80: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le Colombier**: Accords mets et vins Fantaisie 100: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le Colombier**: Accords mets et vins Fantaisie Appellations françaises 145: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le Colombier**: Accords sans alcool Rhapsodie, Harmonie 50: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le Colombier**: Accords sans alcool Fantaisie 70: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le Colombier**: Menu enfant (-14 ans) 39: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le Vieux Logis**: not valid as written: lunch_menu 'Menu Éphémère' 80 Euros 
+- **Le Vieux Logis**: not valid as written: other 'Balade Automnale' 130 Euros 
+- **Le Vieux Logis**: not valid as written: pairing 'Balade Automnale, la sélection des vins de notre sommelier' 30 Euros 
+- **Le Vieux Logis**: not valid as written: other 'Balade Automnale sans le plat (*)' 100 Euros 
+- **Le Vieux Logis**: not valid as written: pairing 'Balade Automnale sans le plat, sélection du sommelier' 25 Euros 
+- **Le Vieux Logis**: not valid as written: other 'Caprice Gourmand' 160 Euros 7
+- **Le Vieux Logis**: not valid as written: pairing 'Caprice Gourmand, Accord Mets et Vins' 60 Euros 
+- **Le Vieux Logis**: not valid as written: other 'Cent pour Cent Végétal' 90 Euros 
+- **Restaurant Hervé Busset**: Escapade Gourmande en Aveyron 390 held, the note says it is inferred or a range: Listed with the menus; page does not say what the price covers (likely a package), held back
+- **Restaurant Hervé Busset**: Séjour Gastronomique 450 held, the note says it is inferred or a range: Listed with the menus; page does not say what the price covers (likely a package), held back
+- **Vieux Pont**: Gourmandise 92 from restaurant-belcastel.com, not the venue's own site (hotelbelcastel.com)
+- **Vieux Pont**: Accord mets/vins (Gourmandise) 50 from restaurant-belcastel.com, not the venue's own site (hotelbelcastel.com)
+- **Vieux Pont**: Saveur 78 from restaurant-belcastel.com, not the venue's own site (hotelbelcastel.com)
+- **Vieux Pont**: Plaisir 125 from restaurant-belcastel.com, not the venue's own site (hotelbelcastel.com)
+- **Vieux Pont**: Accord mets/vins (Plaisir) 75 from restaurant-belcastel.com, not the venue's own site (hotelbelcastel.com)
+- **La Table de Pavie**: Esprit de Pavie 160 held, the note says it is inferred or a range: from 3 November, lunch and dinner except Saturday dinner and public holidays; courses counted; cheese 25 €
+- **La Table de Pavie**: Empreinte Végétalisée 265 held, the note says it is inferred or a range: courses counted; includes red mullet, not vegetarian
+- **La Table de Pavie**: Table de Pavie 315 held, the note says it is inferred or a range: courses counted
+- **Le Gindreau**: Menu partage 59 held, the note says it is inferred or a range: Wednesday, Thursday, Friday lunch, not holidays or festive period
+- **Le Gindreau**: Menu Matières en trois temps 91: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le Gindreau**: Menu Éléments en quatre temps 108: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le Gindreau**: Menu Équilibre 145: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Logis de la Cadène**: L'Harmonieux 140 held, the note says it is inferred or a range: courses counted; with 5 glasses 265 euros, prestige pairing 375 euros
+- **Logis de la Cadène**: Le Généreux 180 held, the note says it is inferred or a range: courses counted; with 6 glasses 335 euros, prestige pairing 485 euros
+- **Soléna**: Un déjeuner, un week-end au Soléna 98 unclear: "Avec accord mets et vins (3 verres de 8cL) 98 €": only one price printed, so it is not clear whether 98 € is the menu alone or with the pairing; "Servi uniquem
+- **La Table d'Uzès**: Petite Balade 65 from media.h8-collection.com, not the venue's own site (latableduzes.fr)
+- **La Table d'Uzès**: Balade en Occitanie, 6 escales 135 from media.h8-collection.com, not the venue's own site (latableduzes.fr)
+- **La Table d'Uzès**: Balade en Occitanie, 8 escales 165 from media.h8-collection.com, not the venue's own site (latableduzes.fr)
+- **La Table d'Uzès**: Accord mets et vins en 4 accords (8cl) 80 from media.h8-collection.com, not the venue's own site (latableduzes.fr)
+- **La Table d'Uzès**: Accord mets et vins en 6 accords 110 from media.h8-collection.com, not the venue's own site (latableduzes.fr)
+- **Le Prieuré**: Menu en 5 temps 145 held, the note says it is inferred or a range: "145 € hors boissons", given as an example
+- **Le Prieuré**: Menu en 7 temps 185 held, the note says it is inferred or a range: "185 € hors boissons", given as an example; served until 21h00
+- **La Table de Xavier Mathieu**: Au gré du marché 95 from hapi.mmcreation.com, not the venue's own site (lephebus.com)
+- **La Table de Xavier Mathieu**: Des parfums et couleurs végétales et marines 145 from hapi.mmcreation.com, not the venue's own site (lephebus.com)
+- **La Table de Xavier Mathieu**: Des classiques et incontournables de notre table provençale 180 from hapi.mmcreation.com, not the venue's own site (lephebus.com)
+- **La Table de Xavier Mathieu**: Accords Mets & Sans Alcool (2 verres) 45 from hapi.mmcreation.com, not the venue's own site (lephebus.com)
+- **La Table de Xavier Mathieu**: Accords Mets & Vins (2 verres) 55 from hapi.mmcreation.com, not the venue's own site (lephebus.com)
+- **La Table de Xavier Mathieu**: Accords Mets & Vins (3 verres) 70 from hapi.mmcreation.com, not the venue's own site (lephebus.com)
+- **La Table de Xavier Mathieu**: Accords Mets & Vins (4 verres) 100 from hapi.mmcreation.com, not the venue's own site (lephebus.com)
+- **Auberge de la Roche**: Menu de saison 95: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Auberge de la Roche**: Menu bistrotier (cuisine du dimanche) 65: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Duende**: Le Menu 195 from hapi.mmcreation.com, not the venue's own site (maison-albar-hotels-l-imperator.com)
+- **Le Goût du Bonheur - La Fenière**: Le Goût du Bonheur 130 held, the note says it is inferred or a range: A partir de 130 €; exact menus not published on readable pages.
+- **L'Aupiho - Domaine de Manville**: other 130 held, the note says it is inferred or a range: à partir de 130€; no menu names or courses published.
+- **Auberge Le Prieuré**: Menu du Marché avec un verre de vin et un café 51: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Auberge Le Prieuré**: Menu Découverte avec 2 verres de vin 109: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Auberge Le Prieuré**: Menu Dégustation avec 4 verres de vin 150: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le Mas Bottero**: Menu Déjeuner 65 held, the note says it is inferred or a range: midi hors week-end et jours fériés; cheese option 7 €; courses counted from listed dishes
+- **Le Mas Bottero**: Menu Saison 95 held, the note says it is inferred or a range: courses counted from listed dishes
+- **Le Mas Bottero**: Menu Inspirations 130 held, the note says it is inferred or a range: courses counted from listed dishes
+- **Reflet d'Obione**: Accord mets et vins vivants 35 held, the note says it is inferred or a range: Range "de 35 à 72 €" depending on menu.
+- **Reflet d'Obione**: Accord boissons sans alcool 35 held, the note says it is inferred or a range: Range "de 35 à 45 €".
+- **Jardin des Sens**: Menu Découverte 75: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Jardin des Sens**: Menu Déjeuner 128: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Jardin des Sens**: Menu Escapade 130: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Jardin des Sens**: Menu Sens & Saveurs 195: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Jardin des Sens**: Menu Signature 240: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Château Eza**: Menu du Château 90 from storage.googleapis.com, not the venue's own site (chateaueza.com)
+- **Château Eza**: Embruns de Méditerranée 200 from storage.googleapis.com, not the venue's own site (chateaueza.com)
+- **Alain Llorca**: Menu Riviera & Jardin 75 from restaurant-llorca.fr, not the venue's own site (alainllorca.com)
+- **Alain Llorca**: La Collection en 4 services 150 from restaurant-llorca.fr, not the venue's own site (alainllorca.com)
+- **Alain Llorca**: La Collection en 5 services 175 from restaurant-llorca.fr, not the venue's own site (alainllorca.com)
+- **Alain Llorca**: La Collection en 9 services 240 from restaurant-llorca.fr, not the venue's own site (alainllorca.com)
+- **Alain Llorca**: Forfait Boissons 43 held, the note says it is inferred or a range: Drinks package à partir de 43 € par personne with La Collection
+- **La Chèvre d'Or**: Menu dégustation (indicative range) 200 held, the note says it is inferred or a range: FAQ: à titre indicatif, menu dégustation entre 200 € et 350 € par personne; no named menus with prices published
+- **Racines - Bruno Cirino**: Le chant de la Terre du moment 85 unclear: Menu de la semaine; restaurant stated closed for the 2026 season
+- **Le Chantecler**: Le Chant d'Automne 140 held, the note says it is inferred or a range: Entrée, plat, dessert selected by the cheffe; currency sign garbled in PDF text, shown as euro sign
+- **La Passagère - Hôtel Belles Rives**: Accords cinq verres (Les Îles de la Méditerranée ou Prestige) 130 unclear: PDF layout does not tie 130 € and 190 € to a named pairing; held back Seasonal closure: site says it reopens in spring 2027 (Réouverture avril 2027).
+- **La Passagère - Hôtel Belles Rives**: Accords cinq verres (Les Îles de la Méditerranée ou Prestige) 190 unclear: PDF layout does not tie 130 € and 190 € to a named pairing; held back Seasonal closure: site says it reopens in spring 2027 (Réouverture avril 2027).
+- **La Palme d'Or**: Long-métrage 5 scènes 240: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **La Palme d'Or**: Long-métrage, Collection 0% 85: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **La Palme d'Or**: Court-métrage 3 scènes 160 held, the note says it is inferred or a range: PDF layout garbled: (160) appears after the pairing lines (vins 90, collection 0% 55); assignment of the figures not certain.
+- **La Palme d'Or**: Court-métrage, accords vins 90 held, the note says it is inferred or a range: PDF layout garbled; held back.
+- **La Palme d'Or**: Court-métrage, Collection 0% 55 held, the note says it is inferred or a range: PDF layout garbled; held back.
+- **Mareluna**: Yes I Know My Way 175: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Mareluna**: Je So Pazz 210: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Mareluna**: Terra Mia 145: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Calice**: Menu Confidence 115 held, the note says it is inferred or a range: À partir de 115 €; 3 to 8 séquences composed with the chef; book 48 hours ahead.
+- **La Villa Madie**: Menu Anse de L'Arène 195 held, the note says it is inferred or a range: Lunch and dinner Thursdays and Fridays. Prix taxes comprises 2026; menu given as example.
+- **La Voile - La Réserve Ramatuelle**: Menu Jardin 195 unclear: PDF text order puts 195 € after the Menu Jardin heading and a dish list; pairing of price to menu not certain from extracted text
+- **La Table de Franck Putelat**: Évasions accords 295 held, the note says it is inferred or a range: Accords à partir de 295 €; unclear whether total or supplement.
+- **La Table de Franck Putelat**: Balades accords 210 held, the note says it is inferred or a range: Accords à partir de 210 €; unclear whether total or supplement.
+- **Villa de l'Étang Blanc**: Saint Sylvestre 2026 195 held, the note says it is inferred or a range: one-off New Year's Eve menu, champagne aperitif included
+- **L'Almandin**: Midis de L Almandin 55 from almandin.fr, not the venue's own site (hotel-ile-lagune.com)
+- **L'Almandin**: Retour du marché 75 from almandin.fr, not the venue's own site (hotel-ile-lagune.com)
+- **L'Almandin**: Menu végétal 65 from almandin.fr, not the venue's own site (hotel-ile-lagune.com)
+- **L'Almandin**: Menu Signature 165 from almandin.fr, not the venue's own site (hotel-ile-lagune.com)
+- **L'Almandin**: Accord mets et vins 3 verres 39 from almandin.fr, not the venue's own site (hotel-ile-lagune.com)
+- **L'Almandin**: Accord mets et vins 4 verres 54 from almandin.fr, not the venue's own site (hotel-ile-lagune.com)
+- **L'Almandin**: Accord mets et vins 5 verres 66 from almandin.fr, not the venue's own site (hotel-ile-lagune.com)
+- **Moulin d'Alotz**: Signature 4 111 held, the note says it is inferred or a range: "à partir de 111€"
+- **Moulin d'Alotz**: Signature 6 131 held, the note says it is inferred or a range: "à partir de 131€"
+- **Moulin d'Alotz**: Signature 6 + (mets & vins) 196 held, the note says it is inferred or a range: "menu en 6 services + cocktail maison, 3 verres de vin, boisson chaude", "à partir de 196€"
+- **Finestra by Italo Bassi**: Un automne en Corse 115 held, the note says it is inferred or a range: Autumn 2026 menu; restaurant now closed until spring 2027, new prices may differ
+- **Finestra by Italo Bassi**: Menu Découverte 175 held, the note says it is inferred or a range: Autumn 2026 menu; restaurant now closed until spring 2027, new prices may differ
+- **Finestra by Italo Bassi**: Menu Odyssée 195 held, the note says it is inferred or a range: Autumn 2026 menu; restaurant now closed until spring 2027, new prices may differ
+- **Flocons de Sel**: Randonnée aux saveurs de l'été 350 unclear: Salés then huit services, for the whole table; 350€ TTC. This is the summer 2026 menu PDF still linked in December, so it may be out of date.
+- **Le Pré Catelan**: Le dîner de la Saint-Sylvestre 950 held, the note says it is inferred or a range: New Year's Eve only; taxes and service included
+- **Slalom 1850**: dinner_menu 290 from hapi.mmcreation.com, not the venue's own site (hotelstrato.com)
+- **Slalom 1850**: dinner_menu 320 from hapi.mmcreation.com, not the venue's own site (hotelstrato.com)
+- **Slalom 1850**: dinner_menu 245 from hapi.mmcreation.com, not the venue's own site (hotelstrato.com)
+- **L'Oiseau Blanc**: L'Envol de saison 125 from qrco.de, not the venue's own site (peninsula.com)
+- **L'Oiseau Blanc**: Le Grand Voyage 425 from qrco.de, not the venue's own site (peninsula.com)
+- **La Table - Christophe Hay**: Les Grandes Bruyères (7 moments) 165 from latable-orleans.com, not the venue's own site (latabledacote.fr)
+- **La Table - Christophe Hay**: Les Grandes Bruyères: Accord mets et vins 100 from latable-orleans.com, not the venue's own site (latabledacote.fr)
+- **La Table - Christophe Hay**: Les Grandes Bruyères: Accord mets et vins prestige 140 from latable-orleans.com, not the venue's own site (latabledacote.fr)
+- **La Table - Christophe Hay**: Les Grandes Bruyères: Accord mets et boissons sans alcool 80 from latable-orleans.com, not the venue's own site (latabledacote.fr)
+- **La Table - Christophe Hay**: Les Blancs Bouleaux (5 moments) 125 from latable-orleans.com, not the venue's own site (latabledacote.fr)
+- **La Table - Christophe Hay**: Les Blancs Bouleaux: Accord mets et vins 70 from latable-orleans.com, not the venue's own site (latabledacote.fr)
+- **La Table - Christophe Hay**: Les Blancs Bouleaux: Accord mets et vins prestige 100 from latable-orleans.com, not the venue's own site (latabledacote.fr)
+- **La Table - Christophe Hay**: Les Blancs Bouleaux: Accord mets et boissons sans alcool 60 from latable-orleans.com, not the venue's own site (latabledacote.fr)
+- **La Table - Christophe Hay**: Les Ardilles (4 moments) 90 from latable-orleans.com, not the venue's own site (latabledacote.fr)
+- **La Table - Christophe Hay**: Les Ardilles: Accord mets et vins 50 from latable-orleans.com, not the venue's own site (latabledacote.fr)
+- **La Table - Christophe Hay**: Les Ardilles: Accord mets et vins prestige 70 from latable-orleans.com, not the venue's own site (latabledacote.fr)
+- **La Table - Christophe Hay**: Les Ardilles: Accord mets et boissons sans alcool 45 from latable-orleans.com, not the venue's own site (latabledacote.fr)
+- **Le Manoir du Lys**: En 5 Chemins or En 7 Chemins 130 held, the note says it is inferred or a range: PDF prints 130€ and 150€ beneath the 5 and 7 chemins headings without pairing them; not matched by order.
+- **Le Manoir du Lys**: En 5 Chemins or En 7 Chemins 150 held, the note says it is inferred or a range: See 130 row; not matched by order.
+- **Le Manoir du Lys**: Accords mets & vins, 5 verres or 3 verres 75 unclear: PDF prints 75€ and 50€ beside 5 verres (10cl) and 3 verres (12cl) without clear pairing.
+- **Le Manoir du Lys**: Accords mets & vins, 5 verres or 3 verres 50 unclear: See 75 row.
+- **Lore Ttipia - Auberge Ostape**: Menu Signature 190 unclear: PDF block priced 190 has no printed menu name; web page lists Mont Baigura, Signature and Immersion.
+- **Lore Ttipia - Auberge Ostape**: Accord mets et vins Découverte (190 menu) 95 unclear: 
+- **Lore Ttipia - Auberge Ostape**: Accord mets et vins Prestige (190 menu) 145 unclear: 
+- **La Bastide**: Menu Luberon 175 unclear: Price from the menu tab on the gastronomy page, whose wine list looks old (2018 to 2021 vintages); the September 2026 PDF prints "Menu à 175 €" and "Menu à 195 
+- **La Bastide**: La sélection de notre sommelière (Menu Luberon) 95 unclear: From the menu tab on the gastronomy page, which may be out of date
+- **La Bastide**: Menu Maraîchers 155 unclear: Price from the menu tab on the gastronomy page; the September 2026 PDF does not show 155 €, so it may be out of date
+- **La Bastide**: La sélection de notre sommelière (Menu Maraîchers) 80 unclear: From the menu tab on the gastronomy page, which may be out of date
+- **Château Blanchard**: Menu Inspiration 91 held, the note says it is inferred or a range: Printed '91.00 € ou 115.00 €'; difference between the two prices not stated.
+- **Château Blanchard**: Menu Carte Blanche 131 held, the note says it is inferred or a range: Printed '131.00 € ou 145.00 €'; difference not stated. Served for the whole table.
+- **Ô Flaveurs**: Menu spécial midi 88 held, the note says it is inferred or a range: Le midi en semaine et hors jours fériés. Menus page describes the lunch menu as three courses with a glass of wine or iced infusion, but the 88 € and that descr
+- **Origines**: Menu Saint Sylvestre 340 held, the note says it is inferred or a range: Single menu for New Year Eve dinner, 31 December only.
+- **L'Atelier des Augustins**: Accord sans alcool 3 ou 4 verres 29 held, the note says it is inferred or a range: Site: '3 verres ou 4 verres 29€ / 37€'.
+- **L'Atelier des Augustins**: Accord mets, champagne & vins (dîner) 85 held, the note says it is inferred or a range: 'De 85€ à 105€'.
+- **Miraflores**: Menu Cuzco 90: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Miraflores**: Menu Machu Picchu 165: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Têtedoie**: Menu du déjeuner 68 from tetedoie.fr, not the venue's own site (tetedoie.com)
+- **Têtedoie**: Menu du déjeuner avec boissons 85 from tetedoie.fr, not the venue's own site (tetedoie.com)
+- **Têtedoie**: Menu Découverte 98 from tetedoie.fr, not the venue's own site (tetedoie.com)
+- **Têtedoie**: Menu Inspiration 126 from tetedoie.fr, not the venue's own site (tetedoie.com)
+- **Têtedoie**: Menu Signature 155 from tetedoie.fr, not the venue's own site (tetedoie.com)
+- **Têtedoie**: Menu Tout Homard 195 from tetedoie.fr, not the venue's own site (tetedoie.com)
+- **Têtedoie**: Menu Douceur du dimanche soir 85 from tetedoie.fr, not the venue's own site (tetedoie.com)
+- **Têtedoie**: Accord mets et boissons 3 verres 50 from tetedoie.fr, not the venue's own site (tetedoie.com)
+- **Têtedoie**: Accord mets et boissons 6 verres 85 from tetedoie.fr, not the venue's own site (tetedoie.com)
+- **Vous**: Suggestion du jour entrée et plat ou plat et dessert 70: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Vous**: Suggestion du jour entrée, plat et dessert 90: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Vous**: Menu Découverte 140: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Vous**: Menu Signature 190: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **L'Aparté**: Accord mets et vins, Dégustation 60: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Amâlia**: Au fil des saisons 160 from redirect.tiptoque.com, not the venue's own site (amaliarestaurant.com)
+- **Amâlia**: Au fil des saveurs 160 from redirect.tiptoque.com, not the venue's own site (amaliarestaurant.com)
+- **Apicius**: Menu 4 services 180: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Apicius**: Menu 6 services 220: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **G.a. au Manoir de Rétival**: Grand Menu Cuisine et l accord mets et vins 275.00 held, the note says it is inferred or a range: "à partir de 275,00 Euro par personne"
+- **Les Belles Perdrix de Troplong Mondot**: Echappée Belle 120 held, the note says it is inferred or a range: lunch and dinner; courses counted from menu PDF
+- **Les Belles Perdrix de Troplong Mondot**: L'Envol 165 held, the note says it is inferred or a range: dinner and Saturday lunch, whole table; courses counted from menu PDF
+- **L'Or Bleu**: Menu L'Or Bleu 165 held, the note says it is inferred or a range: Tarifs 2026, per person, taxes and service included. Pairing of figure to menu corroborated by the site's gift voucher range L'Or Bleu Gourmet 165 to 280 €.
+- **L'Or Bleu**: Menu Signature 195 held, the note says it is inferred or a range: Tarifs 2026. Corroborated by gift voucher range L'Or Bleu Signature 195 to 330 €.
+- **Manoir de Lan-Kerellec**: Menu Lunch 44 held, the note says it is inferred or a range: 'Started from 44 €', 2 or 3 courses, Thursday to Saturday except holidays
+- **Frédéric Molina à Forêt Ivre**: Les voies du Chablais 155 from maisonmolina.fr, not the venue's own site (foretivre.com)
+- **Frédéric Molina à Forêt Ivre**: Les voies du Chablais, accord mets et vins 95 from maisonmolina.fr, not the venue's own site (foretivre.com)
+- **Frédéric Molina à Forêt Ivre**: Les voies du Chablais, accord mets et jus 85 from maisonmolina.fr, not the venue's own site (foretivre.com)
+- **Frédéric Molina à Forêt Ivre**: Explorer les sommets 135 from maisonmolina.fr, not the venue's own site (foretivre.com)
+- **Frédéric Molina à Forêt Ivre**: Explorer les sommets, accord mets et vins 85 from maisonmolina.fr, not the venue's own site (foretivre.com)
+- **Frédéric Molina à Forêt Ivre**: Explorer les sommets, accord mets et jus 75 from maisonmolina.fr, not the venue's own site (foretivre.com)
+- **Frédéric Molina à Forêt Ivre**: Au fil du Brevon 90 from maisonmolina.fr, not the venue's own site (foretivre.com)
+- **Frédéric Molina à Forêt Ivre**: Au fil du Brevon, accord mets et vins 55 from maisonmolina.fr, not the venue's own site (foretivre.com)
+- **Frédéric Molina à Forêt Ivre**: Au fil du Brevon, accord mets et jus 45 from maisonmolina.fr, not the venue's own site (foretivre.com)
+- **Le M - Domaine de Montagne**: Menu Expression 120 held, the note says it is inferred or a range: example menu for a season; prix nets, service compris; cheese trolley supplement 18€
+- **Le M - Domaine de Montagne**: Menu Collection Maraîchère 105 held, the note says it is inferred or a range: example menu for a season
+- **Le M - Domaine de Montagne**: Menu Signature 150 held, the note says it is inferred or a range: example menu for a season
+- **Ginko**: 'accords mets et boissons avec alcool 8cl' has more than one amount (40, 50, 60) and no word on why; none written
+- **Ginko**: 'accords mets et boissons sans alcool 8cl' has more than one amount (32, 42, 50) and no word on why; none written
+- **Auberge de la Brie**: 'menu dégustation' has more than one amount (105, 130) and no word on why; none written
+- **Maison Caillet**: 'menu du jour et formule' has more than one amount (39, 53) and no word on why; none written
+- **Accents Table Bourse**: 'accords mets & vins' has more than one amount (115, 85) and no word on why; none written
+- **David Toutain**: 'mets & vins' has more than one amount (118, 158, 88) and no word on why; none written
+- **David Toutain**: 'soft-pairing (sans alcool)' has more than one amount (118, 158, 88) and no word on why; none written
+- **Hostellerie la Montagne**: 'menu la montagne' has more than one amount (59, 69) and no word on why; none written
+- **Restaurant Girardin**: 'voyage en monde, sensitif' has more than one amount (135, 155) and no word on why; none written
+- **Restaurant Girardin**: 'voyage en monde, végétal' has more than one amount (135, 155) and no word on why; none written
+- **Le Valucien - Château de Vault-de-Lugny**: 'menu harmonie' has more than one amount (69, 98) and no word on why; none written
+- **La Marine**: 'accord mets & vins' has more than one amount (110, 150) and no word on why; none written
+- **Asterales**: 'menu asterales' has more than one amount (78, 98) and no word on why; none written
+- **Maison Chenet - Entre Vigne et Garrigue**: 'menu inspiration père et fils' has more than one amount (120, 145) and no word on why; none written
+- **Bruno**: 'menu du jour' has more than one amount (137, 187, 98) and no word on why; none written
+- **Bruno**: 'menu végétarien' has more than one amount (137, 187, 98) and no word on why; none written
+- **Le 1201 - Abbaye de Villeneuve**: 'menu' has more than one amount (125, 95) and no word on why; none written
+- **Prairial**: 'food & beverage pairing' has more than one amount (45, 65, 75) and no word on why; none written
+
+## Booking (91)
+
+- **rest_0998**: code not in the French input list; dropped
+- **rest_0961**: code not in the French input list; dropped
+- **rest_1023**: code not in the French input list; dropped
+- **rest_1091**: code not in the French input list; dropped
+- **rest_1110**: code not in the French input list; dropped
+- **Alcôve**: unclear: Booking is an embedded online widget ("Alcôve - Réservation en ligne") whose platform was not identified
+- **Les Voiles d'Or**: unclear: No website in the batch input.
+- **Le Restaurant du Cerisier**: unclear: Site links its own reservation page; page not read, provider unknown. Phone +33 3 74 49 49 49.
+- **Auberge du Vert Mont**: unclear: Reservation page embeds an online booking widget that did not render; platform not identified
+- **Ginko**: unclear: Booking widget on this page; provider not named in page text. Gift vouchers run through Zenchef (rid 362450).
+- **La Licorne Royale**: unclear: No website given in the batch input, so nothing was read. Not searched by name (name matching is forbidden).
+- **Héritages**: unclear: Site in maintenance, nothing readable.
+- **Géosmine**: unclear: Site shows only a phone number (09 78 80 48 59) with no booking wording.
+- **Maison Dubois**: unclear: No website in the input file
+- **FIEF**: unclear: Own reservation page with an embedded widget whose provider did not show in the page text; site generator is Stride (centralapp)
+- **Armani Ristorante**: unclear: No booking link rendered
+- **Pages**: unclear: No website in the batch input
+- **La Scène Thélème**: unclear: No website in the input.
+- **L'Ambroisie**: unclear: "RÉSERVER EN LIGNE" button opens an on-page widget; platform not identified in the page text.
+- **Aida**: unclear: No website given
+- **La Merise**: unclear: "Réservez en ligne" opens a popup whose content did not load in the scrape; provider unknown. Phone +33 3 88 90 02 61, reservation@lamerise.alsace.
+- **Le Jardin Secret**: unclear: Réservez en ligne opens a popup widget; provider not identifiable from page text. Also phone 03 88 96 63 44.
+- **Umami**: unclear: Embedded online booking module on own page ("Réservation en ligne"), platform not named
+- **Les Funambules**: unclear: Booking only "via l’onglet de réservations de notre site" and by phone; widget platform not named in text read
+- **de:ja**: unclear: Embedded online booking module on own page ("Réservation en ligne"), platform not named; gift vouchers are sold via a Zenchef shop link
+- **La Cheneaudière - Le Feuillage**: unclear: No table booking link found. Hotel guests receive an email to book online after booking a room; non-residents are welcome 'subject to booking' with a 50 EUR per
+- **La Fourchette des Ducs**: unclear: No online booking link found on pages read; site gives phone +33 3 88 48 33 38 and email info@lafourchettedesducs.com.
+- **Auberge Chez Guth**: unclear: Embedded online booking module on own page ("Réservation en ligne"); platform not named in text
+- **Enfin**: unclear: Réserver links to the reservation page, titled Réservation en ligne, but no booking platform could be identified in the page; email resa@enfin-barr.com given fo
+- **Les Ducs de Lorraine**: unclear: No online booking link on the site; it lists phone 03 29 29 56 00 and an email address, neither labelled as the reservation channel.
+- **Le Georges**: unclear: Conflicting links: restaurant page has TheFork widget and also a Zenchef link (rid=376592); homepage links Guestonline (ib.guestonline.fr/instabook/bookings/oL1
+- **La Nouvelle Auberge**: unclear: Platform: Guestonline, linked from the restaurant page and the main menu. The site menu also has a Zenchef link 'Réservation au restaurant gastronomique ou au B
+- **Le Pily**: unclear: 'par téléphone au 02 33 10 19 29 ou par le module de réservation'; module provider not identified.
+- **Table de Levernois**: unclear: Page has an embedded widget labelled 'Table de Levernois* - Réservation en ligne'; provider not named in page text. Phone +33 3 80 24 73 58.
+- **Auberge Sauvage**: unclear: Embedded booking module on own page ("Réservez votre table à l’aide du module ci-dessous"); platform not named in the text read. Rooms by email
+- **Arbore & Sens**: unclear: Embedded online module labelled 'Arbore & Sens - Réservation en ligne'; provider not named in page text. Phone 09 67 15 00 50.
+- **Louise**: unclear: Embedded widget labelled 'LOUISE - Réservation en ligne', provider not named; footer says reservations by phone 02 97 84 72 12.
+- **Le Sarkara**: unclear: No website in the batch input.
+- **Sylvestre Wahid - Les Grandes Alpes**: unclear: Website redirects to Le Sylvestre at Mas de l'Amarine, Saint-Rémy-de-Provence (Zenchef rid=360196), which does not match Courchevel; not filled.
+- **Maison Desamy**: unclear: Own Réserver page; booking widget did not render (only a Zenchef reviews widget visible), so platform not confirmed. Phone booking 10h30 to 15h and from 18h45, 
+- **Dyades au Domaine des Étangs**: unclear: No website given in the batch input, so nothing was read. Not searched by name (name matching is forbidden).
+- **Restaurant Marcon**: unclear: The "Nos disponibilités" button on the restaurant page points to a gift-voucher content page on the group boutique; no clear table-booking link found
+- **Hostellerie de la Pointe Saint-Mathieu**: unclear: "Réserver une table" opens a popup that did not render; platform unknown. Restaurant phone +33 (0)2 98 89 00 19.
+- **Le Carré d'Alethius**: unclear: 'Réserver votre table' button with no visible link; provider not identified. Phone +33 4 75 78 30 52.
+- **La Table d'Olivier**: unclear: No website in input; not researched.
+- **Serge Vieira**: unclear: Own 'Réserver une table' page; no external provider link seen, email reservation@sergevieira.com present.
+- **Le Vieux Logis**: unclear: Restaurant page gives only phone and email; the 'Réserver' button goes to the hotel room engine (Synxis)
+- **Le Prince Noir - Vivien Durand**: unclear: Booking popup asks to choose Le Prince Noir or La Cuisine du Parc; provider not named. Gift vouchers sold through Zenchef.
+- **Tentazioni**: unclear: Reservation page embeds a widget; Zenchef inferred from the page description "TENTAZIONI, BORDEAUX - Réservation en ligne" and the Zenchef takeaway link, not fr
+- **Auberge de la Roche**: unclear: No table booking link on the site; only groups over 4 asked to write to reservationaubergedelaroche@gmail.com
+- **Restaurant Pierre Grein**: unclear: Réserver button is an in-page anchor; no booking platform readable. Phone 04 92 72 41 86.
+- **L'Aupiho - Domaine de Manville**: unclear: Réserver une table links to the restaurant page itself; no widget or platform visible in the scraped page. Phone +33 (0)4 90 54 40 20 and contact@domainedemanvi
+- **Racines - Bruno Cirino**: unclear: Réserver links to a TheFork widget; restaurant stated closed for the 2026 season
+- **Bessem**: unclear: Link Réserver une table goes to the venue's own formulaire-reservation page; that page was not opened, so the form type is unverified.
+- **Belle de Mars**: unclear: Own Réserver page; widget did not render, platform unknown. Email reservation@belledemars.fr and phone 04 86 68 13 42 on the site.
+- **La Vague d'Or - Cheval Blanc St-Tropez**: unclear: site content did not render; nothing read
+- **Arnaud Donckele & Maxime Frédéric at Louis Vuitton**: unclear: No website in the input
+- **La Terrasse - Cheval Blanc St-Tropez**: unclear: site content did not render; nothing read
+- **La Table de Nans**: unclear: Site embeds an online booking widget (Réservation en ligne, Réserver une table); provider not identifiable from the page text
+- **La Palmeraie - Château de Valmer**: unclear: Table - La Palmeraie opens an embedded booking widget (#table); provider not named in the page text, while La Bastide and Le Jardin anchors are named zenchef
+- **Villa de l'Étang Blanc**: unclear: No booking link found on pages read; phone +33 5 58 72 80 15 and email contact@villaetangblanc.fr. Contact page not read
+- **Le Hittau**: unclear: No booking link on site; only phone +33558771185 and email contact@lehittau.fr shown
+- **Ekaitza**: unclear: 'Réserver' is an on-page anchor; provider not identified.
+- **La Table de la Ferme**: not a web address: mailto:restaurants@murtoli.com
+- **Maison Benoît Vidal**: unclear: Own Réserver page not read; underlying platform not identified
+- **Le Pré - Xavier Beaudiment**: unclear: Only a hotel booking link (Reservit) found; restaurant phone +33 4 73 19 25 00, email contact@restaurant-lepre.com.
+- **Slalom 1850**: unclear: Page has a 'RéSERVER' button but its target was not captured; platform unknown. Restaurant email restaurants@hotelstrato.com is given for breakfast.
+- **Anne de Bretagne**: unclear: Booking page embeds an online widget (ANNE DE BRETAGNE - Réservation en ligne); provider not named in the page text
+- **Takao Takano**: unclear: Own reservation page; its widget did not render, so the platform is unknown. Phone 04 82 31 43 39 on the site.
+- **La Table de la Bergerie**: not a web address: tel:+33241783062
+- **La Bastide**: unclear: Page shows "Réservez en ligne" (script button, platform not identified) and phone +33 (0)4 90 75 89 78
+- **Le Moulin de l'Abbaye**: unclear: "Réserver votre table" on the venue site links to the MICHELIN Guide page (booking via the Guide); phone +33 (0)5 53 05 80 22 and reservation@moulin-abbaye.com 
+- **Albert 1er**: unclear: Réservez opens an on-page popup; provider not identified. The Zenchef link on the homepage is for Maison Carrier, not the Table. Phone +33 4 50 53 05 09.
+- **La Table de Philippe Girardon**: unclear: 'Réserver une table' links only to the homepage; provider not identified.
+- **Jean-Claude Leclerc**: unclear: Reservation page embeds a TheFork booking wizard, but homepage says 'Réservation obligatoire uniquement par téléphone du mardi au samedi de 9h30 à 13h au 04 73 
+- **L'Ostal**: unclear: 'notre module de réservation en ligne' or phone 04 73 27 77 86; provider not identified.
+- **Toya**: unclear: No online booking; site lists reservations@toya-restaurant.fr and phone +33 3 87 89 34 22.
+- **Le Pavillon - Hôtel Westminster**: unclear: "Réserver une table" button on the page; its target or widget provider was not visible in the scrape. FAQ: book "directement via le site ou par téléphone (03210
+- **A Casa di Mà**: unclear: Site down for maintenance (503).
+- **Timilìa**: unclear: Own Shopify page "Timilìa - Réservation en ligne"; embedded widget did not render, platform not identifiable.
+- **L'Aparté**: unclear: Réserver button opens a script widget; platform not identified in page source. Phone 05 34 26 43 44.
+- **JAN**: unclear: FAIRE UNE RÉSERVATION links to own reservations page; platform not identified; email reservation@restaurantjan.com
+- **La Verrière**: unclear: Site did not render
+- **Amâlia**: unclear: Booking page not read; provider not identified
+- **Le Raisin**: unclear: Reservation page content did not render; platform unknown. Phone +33 (0)3 85 30 30 97.
+- **G.a. au Manoir de Rétival**: not a web address: tel:+33650234363
+- **Les Trois Soleils de Montal**: not a web address: tel:+33565101616
+- **Les Belles Perdrix de Troplong Mondot**: unclear: Conflict: header button links Zenchef, the reservation block links Guestonline (https://ib.guestonline.fr/instabook/bookings/IJAQt6C); phone +33 5 57 55 38 28
+- **La Table de Tourrel**: unclear: RÉSERVER UNE TABLE button has no target in the page text; restaurant not found on the site
+- **Manoir de Lan-Kerellec**: not a web address: tel:+33296150000
+- **Chez Hugo**: unclear: Site says to contact the restaurant to book; phone 04 94 85 54 70; contact page not read, may hold a form
+
+## Opened (44)
+
+- **Auberge de la Brie**: 1991-10-01 held back, may not be this restaurant's opening: "Depuis octobre 1991, Alain et Céline Pavard vous accueillent à l'Auberge de la brie" 
+- **Chez Michèle**: 1974-01-01 held back, may not be this restaurant's opening: "l’envie de poursuivre l’aventure commencée en 1974" Founded by Serge and Michèle, parents of Bruno Poiré. Renovated in 2018.
+- **Frenchie**: 2009-01-01 unclear: Group portal sentence about the Frenchie family, not explicitly the Rue du Nil restaurant opening
+- **L'Ambroisie**: 1981-01-01 held back, may not be this restaurant's opening: "Fondée en 1981 par Bernard et Danièle Pacaud" Moved from quai de la Tournelle to the Place des Vosges at the end of 1986.
+- **MoSuke**: 2020-01-01 held back, may not be this restaurant's opening: "Chef and owner of Mosuke since it opened in 2020" 
+- **Le Jardin des Plumes**: 2012-01-01 held back, may not be this restaurant's opening: "En 2012, un siècle jour pour jour après la pose de la première pierre de la maison par Armand Picard, Éric Guérin ouvre " David Gallienne joined 2017 and became owner in early 2020.
+- **Burnel**: 1919-10-16 held back, may not be this restaurant's opening: "Depuis le 16 octobre 1919, notre maison cultive l'art du bien-recevoir" Family house since 1919, began as a village grocery; restaurant extended spring 2024
+- **Guillaume Scheer - Les Plaisirs Gourmands**: 2018-01-01 held back, may not be this restaurant's opening: "il décide en 2018 d’ouvrir avec son épouse Charlotte un lieu à leur image : Les Plaisirs Gourmands" opened 2018 in Schiltigheim; moved to Strasbourg in 2025
+- **Auberge Frankenbourg**: 1985-01-01 held back, may not be this restaurant's opening: "Depuis que nos parents ont repris l’ancienne pension du village en 1985 pour la transformer en Auberge" Parents took over the old village guesthouse in 1985 and turned it into the auberge
+- **JY'S**: 2020-10-01 held back, may not be this restaurant's opening: "déménager dans un nouvel écrin Parc du Champ de Mars en octobre 2020" Date of the move to the current site; JY'S first opened in 2004 in a building on the Lauch ('L'année 2004 marque le reto
+- **Auberge des Templiers**: 1945-01-01 held back, may not be this restaurant's opening: "Maison familiale et indépendante depuis 1945" Date the family house (Auberge des Templiers) has existed; the restaurant states its star since 1952
+- **Le Pily**: 2007-10-01 held back, may not be this restaurant's opening: "En octobre 2007, Pierre et Lydie créent Le Pily" Since moved to rue du Pont Tournant.
+- **Auberge de la Charme**: 2008-06-01 held back, may not be this restaurant's opening: "Les chefs Nicolas Isnard et David Le Comte ont repris l'Auberge de la Charme en juin 2008." Takeover by the current chefs, in a former forge
+- **La Pomme d'Or**: 2022-01-01 held back, may not be this restaurant's opening: "C'est alors en 2022 que nous avons eu l'opportunité de reprendre la Pomme d'Or" current owners took over the historic restaurant in 2022
+- **Château du Mont Joly**: 2007-01-01 unclear: acquisition year of the château, not a stated restaurant opening date
+- **L'Auberge de Bagatelle**: 1886-01-01 held back, may not be this restaurant's opening: "Depuis 1886, l'Auberge de Bagatelle a traversé le temps" Same page: 'Reprise en 2017' by chef Jean-Sébastien Monné and Élodie Busschaert.
+- **Maison Lameloise**: 1921-01-01 held back, may not be this restaurant's opening: "Depuis 1921, la Maison Lameloise transmet avec générosité l'art de recevoir." Year the Lameloise family took over the Hôtel du Commerce in Chagny; the house, not the current chef.
+- **La Table de La Butte**: 1952-01-01 unclear: Date of the original auberge, not of the present gastronomic Table.
+- **Hostellerie de la Pointe Saint-Mathieu**: 1954-01-01 held back, may not be this restaurant's opening: "Tout commence en 1954, quand Francine et Emile Corre rachètent cette maison de caractère du XIVe siècle pour y établir l" Family house history; the gastronomic restaurant under Nolwenn Corre is the later form of this business.
+- **Le 1862 - Les Glycines**: 1862-01-01 unclear: Refers to the founding of the house (hotel), not necessarily the 1862 restaurant itself.
+- **Logis de la Cadène**: 1848-01-01 held back, may not be this restaurant's opening: "Fondé en 1848, Le Logis de la Cadène est le plus ancien restaurant de Saint-Émilion." Boüard de Laforest family since 2013
+- **Le Saint-James**: 1989-01-01 held back, may not be this restaurant's opening: "In 1989, Jean-Marie Amat ... created the Saint-James, the first contemporary hotel restaurant." Founding of the hotel restaurant; the house was renovated and relaunched in 2024
+- **Maison Chenet - Entre Vigne et Garrigue**: 2008-01-01 held back, may not be this restaurant's opening: "le beau mas ancien est devenu, depuis 2008, le lieu privilégié où s’expriment le talent de son fils, le chef Maxime" 
+- **Auberge Quintessence**: 2017-01-01 held back, may not be this restaurant's opening: "C'est au printemps 2017, après quelques mois de travaux acharnés, qu'ils ouvrent l'Auberge Quintessence." spring 2017
+- **Stéphane Tournié - Les Jardins de l'Opéra**: 2006-01-01 unclear: States since when the chef cooks here, not explicitly the opening of the restaurant
+- **Villa de l'Étang Blanc**: 2008-01-01 unclear: year the owners acquired the villa, not a stated opening date
+- **Casadelmar**: 2004-01-01 held back, may not be this restaurant's opening: "qui a rejoint l’aventure Casadelmar dès son ouverture en 2004" Opening of the hotel Casadelmar; chef Fabio Bragagnolo head chef since 2014
+- **Le Doyenné**: 2017-01-01 unclear: refers to the garden project start; restaurant works ran 2019 to 2021, so not the restaurant opening date
+- **Mère Brazier**: 1921-01-01 held back, may not be this restaurant's opening: "ouvrir son propre restaurant en 1921" Opening by Eugénie Brazier; Mathieu Viannay took over in 2018.
+- **Lait Thym Sel**: 2017-01-01 held back, may not be this restaurant's opening: "En 2017, Lait Thym Sel voit le jour." Moved to current address December 2023
+- **Le Manoir du Lys**: 1984-01-01 held back, may not be this restaurant's opening: "Fondé en 1984 à Bagnoles-de-l'Orne, le Manoir du Lys est un hôtel 4 étoiles et restaurant étoilé Michelin" Founding year of the Manoir (hotel and restaurant).
+- **Le Farçon**: 1990-12-27 held back, may not be this restaurant's opening: "L'histoire du Farçon débute le 27 décembre 1990" Chef Julien Machet arrived in 2000; the former crêperie changed its menu radically in 2003.
+- **Auberge du Cep**: 2015-11-01 held back, may not be this restaurant's opening: "la reprise et la réouverture de L’Auberge du Cep en novembre 2015" Reopening under Aurélien Merot and Camille; the inn itself is older ("implantée depuis plus d’un siècle").
+- **Maison Tiegezh**: 2013-01-01 held back, may not be this restaurant's opening: "Retour au pays et inauguration de son “grand restaurant” à Guer en 2013." Family culinary business since 1972.
+- **Mont Blanc Restaurant & Goûter**: 2018-01-01 held back, may not be this restaurant's opening: "2018 : Création & ouverture « Mont Blanc Restaurant & Goûter »" In a hotel building from the late 19th century.
+- **Lamartine**: 1964-01-01 held back, may not be this restaurant's opening: "C'est Jean et Odette Marin qui posent les premières pierres de l'Auberge Lamartine en 1964." Opened as Auberge Lamartine; family house "depuis 1964".
+- **La Promenade - Maison Dallais**: 1960-01-01 held back, may not be this restaurant's opening: "Depuis 1960, trois générations se succèdent" The site dates the family house to 1960; it also says the star has been held since 1989.
+- **Prairial**: 2015-01-01 held back, may not be this restaurant's opening: "In 2015, he founded Prairial in Lyon with Céline Boinon." English page. Site says it now evolves in a new place, so the current address is later than 2015.
+- **Kasbür**: 1999-01-01 held back, may not be this restaurant's opening: "ils décident en 1999 de redonner vie au lieu et d'en faire une table gastronomique" Family bistrot since 1932; gastronomic table from 1999.
+- **La Marande**: 2001-01-01 held back, may not be this restaurant's opening: "C'est en 2001 qu'Élisabeth et Philippe MICHEL décident de reprendre cette belle bâtisse." Year the current owners took over; the house was a hotel restaurant since the 1970s.
+- **L'Ekrin by Laurent Azoulay**: 2013-12-01 unclear: Date the chef took over the kitchen, not the opening of the restaurant itself; held as unclear.
+- **L'Atlantide 1874 - Maison Guého**: 2015-01-01 held back, may not be this restaurant's opening: "En 2015, après plus de 10 ans d'attente et un 1 an de rénovation, L'Atlantide à déménagé au Manoir de l'Hermitage" Date of the move to the current house and name; the original L Atlantide opened earlier (star in 1999 per same page)
+- **Auberge du Pont**: 2005-11-01 held back, may not be this restaurant's opening: "l’installation de Christelle et Rodolphe Regnauld, en novembre 2005" Current owners since November 2005; the inn itself dates from at least 1835
+- **La Huchette**: 2019-05-01 held back, may not be this restaurant's opening: "Après plusieurs mois de travaux, l’établissement ouvre ses portes en mai 2019." Reopening under Didier and Sandra Goiffon; La Huchette itself dates from the late 1950s
+
+## Bios (56)
+
+- **Mandibule**: no bio: Site has only hours, address and a menu image; no descriptive text to base a bio on
+- **Le Puits du Trésor**: held, the note asks for a look: Products taken from the "en ce moment" list on the menus page, which also lists summer produce; reviewer may want to drop the product clause.
+- **L'Oursin - Hôtel Les Roches**: held, the note asks for a look: No dishes named: the current menu PDFs were replaced by a reopening notice, so the bio lacks the required dishes. Seasonal closure: hotel homepage 'Fermeture de l'hôtel le dimanche 4 octobre 2026. Réo
+- **Le Chamarlenc**: no bio: Site says it is in the old town of Le Puy-en-Velay, cooks contemporary food from regional products, offers weekday lunch menus of 4 or 6 courses and evening tasting menus, but names no dish or product
+- **A Casa di Mà**: no bio: Site down for maintenance (503); nothing to write from.
+- **Takao Takano**: no bio: Site names no dishes or products; only menu lengths (4, 6 or 8 tracés) and poetic text.
+- **La Licorne Royale**: no bio: No website given in the batch input, so nothing was read. Not searched by name (name matching is forbidden).
+- **Alexis Baudin**: no bio: Site gives menu lengths and prices but names no dishes or products.
+- **Bessem**: no bio: Site says menus are not known in advance and names no dishes.
+- **Rozó**: no bio: Menu PDF says dish contents are not published in advance; no dishes named.
+- **Belle de Mars**: no bio: Site names no dishes or products; it has moved to 180 rue du Rouet, 13008 Marseille.
+- **Dyades au Domaine des Étangs**: no bio: No website given in the batch input, so nothing was read. Not searched by name (name matching is forbidden).
+- **Leclère**: no bio: Site gives only menu formats, prices and days; no description of the cooking beyond "Cuisine d'arrivage" and no dishes named.
+- **Racines - Bruno Cirino**: held, the note asks for a look: Site states the restaurant is closed for the 2026 season; hold until reopening is confirmed
+- **Auberge du Pont d'Acigné**: no bio: Site describes a restaurant on the Vilaine near Rennes with chef Sylvain Guillemot and local produce, but the menus and dishes did not render in the scrape, so how the menu works cannot be stated.
+- **La Verrière**: no bio: Site did not render (client-side application error)
+- **Aida**: no bio: No website given in input
+- **Armani Ristorante**: no bio: Page gives location, chef and Ecotable label but no menu structure or dishes
+- **Frenchie**: held, the note asks for a look: Dishes come only from embedded Instagram captions on the site, not a current menu; reviewer may drop the last sentence
+- **Géosmine**: no bio: Site shows only address and phone
+- **Héritages**: no bio: Site in maintenance; nothing to read.
+- **Kei**: no bio: Menus are listed by name and price only; the site names no dishes, so a bio meeting the brief cannot be written.
+- **L'Arôme**: no bio: Menus are published as images only; no dishes readable in text, so a bio meeting the brief cannot be written.
+- **La Scène Thélème**: no bio: No website in the input.
+- **Maison Dubois**: no bio: No website in the input file
+- **Neige d'Été**: held, the note asks for a look: Lobster vol-au-vent comes from an Instagram caption embedded on the site
+- **NESO**: no bio: Site gives only a two-line description in its own words; menu structure appears only in quoted press and MICHELIN text
+- **Pages**: no bio: No website in the batch input
+- **Le Gavrinis**: fails the bio checks; not written
+- **La Table des Pères - Domaine du Château des Pères**: no bio: Restaurant page shows no readable text about the restaurant, menus or dishes; too little to write a bio.
+- **Restaurant de la Loire**: held, the note asks for a look: No dishes named on the site (menu previews are external Canva links)
+- **La Table de Tourrel**: no bio: The site has no content for this restaurant; possible rename or closure
+- **Maltacina**: no bio: Site describes a single menu of four, six or eight steps around Matheysine produce, but names no dishes or products, so no bio
+- **Arnaud Donckele & Maxime Frédéric at Louis Vuitton**: no bio: No website in the input
+- **La Terrasse - Cheval Blanc St-Tropez**: no bio: site content did not render for the scraper; no text to base a bio on
+- **La Vague d'Or - Cheval Blanc St-Tropez**: no bio: site content did not render for the scraper; no text to base a bio on
+- **Villa Salone**: no bio: Site says gastronomic tasting menus by Alexandre Lechêne, rooted in Provence, but the current menu is only an image; no dishes or menu structure in text
+- **Py-r**: no bio: Site gives no descriptive text, menus or dishes in text form, only address and contact details
+- **Le Saint-James**: held, the note asks for a look: Site gives no menu format, prices or dish names; bio thin, held for review
+- **Le Moulin de l'Abbaye**: no bio: Site gives no current menu, menu format or dishes for the gastronomic restaurant (only an out-of-date curfew notice and a 2026 opening post); too little for a bio
+- **La Table d'Olivier**: no bio: No website in input; nothing read.
+- **Symbiose**: held, the note asks for a look: Menus are from the October 2026 carte; site warns they may change at the 4 Dec 2026 reopening.
+- **Albert 1er**: no bio: No dishes or products named in readable text; menus are images.
+- **Serge Vieira**: no bio: No dishes or specific products named on the pages read.
+- **La Balette**: no bio: Site gives too little: chef Laurent Lemal and a carte blanche menu 'L'éphè, Mer et Terre' only; no hours, prices or dishes.
+- **L'Altitude**: no bio: Site gives chefs, hours and access only; no menu structure or dishes, too little for a bio.
+- **Le 1947 à Cheval Blanc**: no bio: Site gives chef, hours and setting only; no menu structure or dishes in text, too little for a bio.
+- **Le Chabichou by Stéphane Buron**: held, the note asks for a look: Dishes appear only as photo captions on the site, so none are included.
+- **Le Sarkara**: no bio: No website in the batch input.
+- **Sylvestre Wahid - Les Grandes Alpes**: no bio: Website redirects to Le Sylvestre at Mas de l'Amarine, Saint-Rémy-de-Provence, not Les Grandes Alpes in Courchevel; not written.
+- **Les Voiles d'Or**: no bio: No website in the batch input; no own site text to write from.
+- **Origine**: held, the note asks for a look: Dishes taken from photo captions on the homepage.
+- **L'Oustalet**: no bio: Site gives the chef (Thomas Boirel), the Provençal seasonal approach and 4,000 wines, but no menu format or named dishes; too little for a bio.
+- **Maison Tiegezh**: fails the bio checks; not written
+- **La Maison de Pierre**: no bio: Site gives the move into the Berria hotel at Hasparren and three set menus of 5, 6 and 7 courses, but names no chef and no dishes; too little for a bio.
+- **La Passagère - Hôtel Belles Rives**: held, the note asks for a look: Closed for the winter, reopening April 2027

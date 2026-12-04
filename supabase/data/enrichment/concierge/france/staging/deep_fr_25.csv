@@ -1,0 +1,55 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1431,Jean Sulpice,view,water,text,"Que ce soit à l’abri des larges baies vitrées de la salle ou à l’extrémité de la terrasse, tout à l’Auberge du Père Bise ramène à la vue panoramique ... offerte par ce lac",https://www.perebise.com,2026-12-04,
+rest_1431,Jean Sulpice,wine_by_glass,yes,text,les grands formats et les vins au verre,https://www.perebise.com/restaurant-jean-sulpice/,2026-12-04,
+rest_1431,Jean Sulpice,dogs_welcome,yes,text,"Nous acceptons les animaux dans l’hôtel avec un supplément de 40 € par nuit, et dans nos restaurants sans frais supplémentaire.",https://www.perebise.com/faq/,2026-12-04,animals in general
+rest_1431,Jean Sulpice,has_rooms,yes,text,22 chambres et suites s’y éparpillent entre le bâtiment principal et la maison du jardin,https://www.perebise.com,2026-12-04,
+rest_1432,L'Auberge de Montmin,sharing_plates,yes,text,"Et lorsqu’est servi le plat de Partage, succombez au plaisir enfantin de picorer joyeusement dans chaque plat.",https://aubergedemontmin.com/fr/maison-de-cuisine.html,2026-12-04,a sharing course within the single menu
+rest_1432,L'Auberge de Montmin,view,countryside,text,au cœur des alpages de Talloires-Montmin et en surplomb du lac d’Annecy,https://aubergedemontmin.com/fr/maison-de-cuisine.html,2026-12-04,overlooks Lake Annecy and alpine pastures; water view not stated as from the dining room
+rest_1567,L'Or Bleu,view,water,text,en terrasse avec une vue plongeante sur la baie de Cannes,https://tiara-miramar-beach-resort.com/restaurants/lor-bleu-1-etoile-michelin/,2026-12-04,
+rest_1306,Mareluna,children_welcome,no,text,le restaurant accueille les enfants à partir de 12 ans,https://hapi.mmcreation.com/hapidam/e7e622c0-8e85-46f2-8c93-726b471559ae/Carte%20Mareluna.pdf.pdf.pdf,2026-12-04,Children from 12 years only; under 12 not admitted
+rest_1160,Ursus,,,,,,2026-12-04,The site states none of the deep-read facts in words
+rest_0895,Assiette Champenoise,dress_code,smart,text,Le port de la veste et de la cravate ne sont pas requis mais nous demandons à nos clients de porter une tenue correcte.,https://www.assiettechampenoise.com/infos/,2026-12-04,Bermudas and sportswear not allowed
+rest_0895,Assiette Champenoise,own_produce,yes,text,nous avons installé un potager dans le parc afin d’être au plus près des cuisines,https://www.assiettechampenoise.com/parc/,2026-12-04,Also greenhouse and beehives
+rest_0895,Assiette Champenoise,has_rooms,yes,text,Notre établissement (hôtel et restaurant) est fermé le mardi et le mercredi,https://www.assiettechampenoise.com/infos/,2026-12-04,Five-star hotel in the same house
+rest_0895,Assiette Champenoise,view,garden,text,la terrasse offre une vue élargie sur le Parc de la Maison,https://www.assiettechampenoise.com/bar-et-terrasse/,2026-12-04,View from the bar terrace
+rest_1340,Shanael,wine_by_glass,yes,text,"Notre sélection de vins au verre, pensée pour accompagner votre menu, est proposée à partir de 9 €.",https://www.shanael.com/la-carte/,2026-12-04,
+rest_1340,Shanael,dogs_welcome,no,text,Animaux : Non admis.,https://www.shanael.com/,2026-12-04,
+rest_1340,Shanael,dinner_minutes,120,text,nous vous remercions de prévoir une durée minimale d’environ deux heures.,https://www.shanael.com/la-carte/,2026-12-04,Stated as a minimum of about two hours
+rest_1313,Acte 2 Yannick Delpech,sharing_plates,yes,text,Le Comptoir (Assiettes à partager) du mardi au samedi à partir de 20h,https://yannickdelpech-acte2.fr/,2026-12-04,
+rest_1317,Agapes,,,,,,2026-12-04,The site states none of the deep-read facts in words
+rest_1311,L'Écorce,children_welcome,yes,text,Menu enfant 25 € Élaboré au moment à partir des produits de la carte • Disponible jusqu'à 10 ans,https://www.lecorce.com/carte-restaurant-gastronomique-toulouse/,2026-12-04,
+rest_1314,Michel Sarran,,,,,,2026-12-04,The site states none of the deep-read facts in words
+rest_1433,Py-r,,,,,,2026-12-04,The restaurant page states no qualifying facts in text; content is image-based
+rest_1318,SEPT,,,,,,2026-12-04,The site states none of the deep-read facts in words
+rest_1315,Stéphane Tournié - Les Jardins de l'Opéra,dress_code,smart,text,"Tenue correcte exigée : ni short, ni tenue de sport, ni tongs.",https://lesjardinsdelopera.fr/,2026-12-04,
+rest_1194,Le Puy Tilleul,children_welcome,yes,text,"MENU JEUNE POUSSE Pour Petits Gastronomes 30,00 Euros Menu servi aux enfants jusqu'à 10 ans",https://laboriedhelipse.com/wp-content/uploads/pdf/carte-le-puy-tilleul-automne-3-dec-2026-2.pdf,2026-12-04,
+rest_1194,Le Puy Tilleul,has_rooms,yes,text,Hôtel 4 étoiles avec Restaurants dans le Cantal,https://laboriedhelipse.com/restaurant-hotel-cantal,2026-12-04,Hotel La Borie d'Hélipse
+rest_1141,Aux Terrasses,dogs_welcome,no,text,"Les animaux sont acceptés dans les chambres, mais pas dans les salles de restaurant, bar et petit-déjeuner",https://www.aux-terrasses.com/fr/,2026-12-04,
+rest_1141,Aux Terrasses,has_rooms,yes,text,notre boutique hôtel vous propose 20 chambres et suites,https://www.aux-terrasses.com/fr/,2026-12-04,
+rest_1140,L'Écrin de Yohann Chapuis,,,,,,2026-12-04,The site states none of the deep-read facts in words
+rest_1295,Faventia,dogs_welcome,no,text,Les chiens ne sont pas admis au restaurant gastronomique,https://www.terre-blanche.com/restaurants-var/le-faventia,2026-12-04,
+rest_1295,Faventia,dress_code,smart,text,"Une tenue correcte est exigée : pour le dîner, les messieurs sont priés de porter un pantalon et des chaussures fermées",https://www.terre-blanche.com/restaurants-var/le-faventia,2026-12-04,
+rest_1295,Faventia,view,countryside,text,En terrasse face aux collines et aux villages perchés,https://www.terre-blanche.com/restaurants-var/le-faventia,2026-12-04,
+rest_1295,Faventia,own_produce,yes,text,Green beans and figs from our garden,https://application.terre-blanche.com/restauration/le-faventia/diner/menus,2026-12-04,Menu text in English; herbs and nasturtiums also 'from our garden'
+rest_1295,Faventia,has_rooms,yes,text,Dans l’écrin verdoyant de Terre Blanche Hotel Spa Golf Resort,https://www.terre-blanche.com/restaurants-var/le-faventia,2026-12-04,Resort hotel
+rest_1569,Manoir de Lan-Kerellec,dogs_welcome,no,text,Our pet friends are not allowed.,https://lankerellec.com/en/dining.html,2026-12-04,
+rest_1569,Manoir de Lan-Kerellec,view,water,text,The dining room ... overlooks a Breton landscape comprising wild islands and colours of rare intensity.,https://lankerellec.com/en/dining.html,2026-12-04,Islands and sea
+rest_1569,Manoir de Lan-Kerellec,has_rooms,yes,text,"Manoir de Lan Kerellec, Trébeurden 4-Star Hotel",https://lankerellec.com/en/dining.html,2026-12-04,Page title; rooms pages on the same site
+rest_1212,Le Vieux Logis,children_welcome,yes,text,"Pour les Enfants 35 Euros Un choix entre deux entrées, deux plats et deux desserts",https://www.vieux-logis.com/wp-content/uploads/2026/10/Carte-et-menus-10.pdf,2026-12-04,
+rest_1212,Le Vieux Logis,view,garden,text,Aux beaux jours notre service s’effectue sur la terrasse à l’ombre des tilleuls face à notre magnifique jardin à la française.,https://www.vieux-logis.com/restaurant/,2026-12-04,
+rest_1212,Le Vieux Logis,has_rooms,yes,text,Hôtel 4 étoiles Relais & Châteaux en Dordogne,https://www.vieux-logis.com/restaurant/,2026-12-04,Rooms pages on the same site
+rest_1568,La Table de L'Incomparable,view,water,text,"la terrasse du restaurant offre une vue imprenable sur le Lac du Bourget, sa côte sauvage et les montagnes alentours d'Aix-les-Bains.",https://hotel-lincomparable.com/fr/gastronomie.html,2026-12-04,
+rest_1568,La Table de L'Incomparable,own_produce,yes,text,le Chef imagine des plats à partir de produits locaux en provenance directe du potager de l’hôtel,https://hotel-lincomparable.com/fr/gastronomie.html,2026-12-04,
+rest_1568,La Table de L'Incomparable,has_rooms,yes,text,Réservez une chambre à l'Hôtel Spa L'Incomparable,https://hotel-lincomparable.com/fr/gastronomie.html,2026-12-04,Hotel with rooms and suites
+rest_0914,Auberge de la Grive,open_kitchen,yes,text,"cette cuisine ouverte vous offre les secrets d’une gastronomie sincére, locale et de saison",https://aubergedelagrive.com/fr/manger.html,2026-12-04,Guests sit around a U-shaped table facing the central kitchen island
+rest_0914,Auberge de la Grive,dogs_welcome,no,text,Les animaux de compagnie ne sont pas admis au sein de l'établissement.,https://aubergedelagrive.app/reservation,2026-12-04,
+rest_0914,Auberge de la Grive,own_produce,yes,text,"une sélection de 90 plantes annuelles récoltées dans notre parc, notre forêt ou celles de Saint Gobain",https://aubergedelagrive.com/media/original/carte-pour-site-2026-2027.pdf,2026-12-04,Also a kitchen garden fed by their own compost
+rest_0914,Auberge de la Grive,has_rooms,yes,text,Vous pouvez réserver votre table et notre chambre d’hôte directement sur notre site internet,https://aubergedelagrive.com/media/original/carte-pour-site-2026-2027.pdf,2026-12-04,
+rest_1178,Maison Aribert,has_rooms,yes,text,Notre hôtel vous accueille tous les jours de la semaine.,https://maisonaribert.com/les-horaires-et-le-calendrier-douverture/,2026-12-04,
+rest_1238,La Table d'Uzès,dress_code,smart,text,"nous nous réservons le droit de refuser toute personne n’ayant pas une tenue correcte (casquette, tongs, vêtements de plage ou de sport)",https://www.latableduzes.fr/,2026-12-04,
+rest_1238,La Table d'Uzès,children_welcome,yes,text,MENU ENFANT / CHILDREN'S MENU 38€,https://media.h8-collection.com/lmu/lamaisonduzes-menu-mars-2025.pdf,2026-12-04,
+rest_1570,Frédéric Molina à Forêt Ivre,dogs_welcome,no,text,Nos amis les animaux ne sont pas acceptés dans l’ensemble de notre établissement (hormis les chiens guides).,https://maisonmolina.fr/la-carte-de-foret-ivre/,2026-12-04,
+rest_1570,Frédéric Molina à Forêt Ivre,wheelchair_access,yes,text,accessibilité à notre salle du restaurant par l’ascenseur,https://maisonmolina.fr/foret-ivre/,2026-12-04,
+rest_1570,Frédéric Molina à Forêt Ivre,has_rooms,yes,text,quatre chambres chaleureuses et raffinées vous accueillent face au saisissant panorama alpin des Trois Becs,https://maisonmolina.fr/foret-ivre/,2026-12-04,
+rest_1570,Frédéric Molina à Forêt Ivre,own_produce,yes,text,dont le jardin nourricier ... produit au fil des saisons des merveilles gustatives sublimées en cuisine,https://maisonmolina.fr/foret-ivre/,2026-12-04,
+rest_1570,Frédéric Molina à Forêt Ivre,view,countryside,text,"La bâtisse datant de 1800 s’ouvre sur un panorama saisissant, celui de la fôret ivre ... ainsi que sur les hauts sommets de la région.",https://maisonmolina.fr/foret-ivre/,2026-12-04,

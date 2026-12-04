@@ -1,0 +1,91 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1564,Colette,dinner_menu,Substances,165,€,5,yes,no,,https://www.colettesainttropez.com/en/dinner-menu,2026-12-04,confirmed,"""5 Acts""; prices net per person per menu PDF; menu PDF reached from dinner-menu link, season unclear"
+rest_1564,Colette,dinner_menu,Sense,205,€,7,yes,no,,https://www.colettesainttropez.com/en/dinner-menu,2026-12-04,confirmed,"""7 Acts"""
+rest_1564,Colette,pairing,Wine pairing (Substances),110,€,,yes,yes,,https://www.colettesainttropez.com/en/dinner-menu,2026-12-04,confirmed,
+rest_1564,Colette,pairing,Wine pairing 7 glasses (Sense),145,€,,yes,yes,,https://www.colettesainttropez.com/en/dinner-menu,2026-12-04,confirmed,
+rest_1564,Colette,pairing,Wine pairing 5 glasses (Sense),110,€,,yes,yes,,https://www.colettesainttropez.com/en/dinner-menu,2026-12-04,confirmed,
+rest_1348,Le Hittau,lunch_menu,Menu L'Airial,50,€,3,,,,https://www.restaurant-lehittau.fr/carte-et-menus,2026-12-04,confirmed,"""le midi du mardi au vendredi""; three dishes listed plus amuse-bouches; winter menu"
+rest_1348,Le Hittau,dinner_menu,Menu Ganivelles,100,€,4,,,,https://www.restaurant-lehittau.fr/carte-et-menus,2026-12-04,confirmed,"four dishes listed, winter menu"
+rest_1348,Le Hittau,dinner_menu,Menu Echasses,120,€,7,,,,https://www.restaurant-lehittau.fr/carte-et-menus,2026-12-04,confirmed,"seven dishes listed, winter menu"
+rest_1348,Le Hittau,pairing,Vins & Ganivelles (4 verres),40,EUR,,,yes,,https://www.restaurant-lehittau.fr/carte-et-menus,2026-12-04,confirmed,"""4 verres de vin 40 euros"""
+rest_1348,Le Hittau,pairing,Vins et Echasses (5 verres),50,EUR,,,yes,,https://www.restaurant-lehittau.fr/carte-et-menus,2026-12-04,confirmed,"""5 verres de vin 50 euros"""
+rest_1117,Château du Mont Joly,dinner_menu,Menu Découverte d'Automne,165,€,,,,,https://www.chateaumontjoly.com/media/original/carte-novembre-derniere-version.pdf,2026-12-04,confirmed,"""servi pour l'ensemble de la table""; November 2026 card"
+rest_1117,Château du Mont Joly,dinner_menu,Menu Mont Joly,120,€,4,,,,https://www.chateaumontjoly.com/media/original/carte-novembre-derniere-version.pdf,2026-12-04,confirmed,"""menu en quatre temps"""
+rest_1117,Château du Mont Joly,pairing,"Sélection des Vins, trois temps",44,€,,,yes,,https://www.chateaumontjoly.com/media/original/carte-novembre-derniere-version.pdf,2026-12-04,confirmed,
+rest_1117,Château du Mont Joly,pairing,"Sélection des Vins, cinq temps",67,€,,,yes,,https://www.chateaumontjoly.com/media/original/carte-novembre-derniere-version.pdf,2026-12-04,confirmed,
+rest_1115,La Pomme d'Or,lunch_menu,,50,€,4,,,,https://lapommedorsancerre.fr/menus/,2026-12-04,confirmed,"""Servi uniquement le midi du mercredi au vendredi, hors jours férié""; four dishes listed"
+rest_1115,La Pomme d'Or,dinner_menu,,75,€,5,,,,https://lapommedorsancerre.fr/menus/,2026-12-04,confirmed,"""Proposé à tous les services""; five dishes listed. tabs are named Découverte, Armor and Argoat but names are not printed beside prices, so left blank"
+rest_1115,La Pomme d'Or,dinner_menu,,92,€,7,,,,https://lapommedorsancerre.fr/menus/,2026-12-04,confirmed,"""Proposé à tous les services. Le menu n'est plus servi après 12h45 et 20h15""; seven dishes listed"
+rest_1111,La Côte d'Or,lunch_menu,Lunch menu,155,€,3,,,,https://www.bernard-loiseau.com/download/143840,2026-12-04,confirmed,"""Amuse-bouche, Starter – Main Course – Dessert""; Mon, Thu, Fri lunch until 1 pm, not on public holidays"
+rest_1111,La Côte d'Or,dinner_menu,"Le Goût, 5 courses",220,€,5,,,,https://www.bernard-loiseau.com/download/143840,2026-12-04,confirmed,"every service except Saturday evening, public holidays and eves"
+rest_1111,La Côte d'Or,dinner_menu,"Le Goût, 7 courses",310,€,7,,,,https://www.bernard-loiseau.com/download/143840,2026-12-04,confirmed,every service
+rest_1111,La Côte d'Or,other,Chef's table,250,€,,,,,https://www.bernard-loiseau.com/en/bernardloiseau-gastronomy.html,2026-12-04,unclear,"""Maximum 5 people. Price: 250€."" Unclear if per person or per table"
+rest_1565,Le Cercle Guiraud,lunch_menu,Menu Sauternais,55,€,2,,,,https://www.lecercleguiraud.com/assets/uploads/2026/11/261101-LCG_MENU_FR.pdf.pdf,2026-12-04,confirmed,"Entrée·Plat ou Plat·Dessert, weekday lunch only"
+rest_1565,Le Cercle Guiraud,dinner_menu,Menu Guiraud,75,€,3,,,,https://www.lecercleguiraud.com/assets/uploads/2026/11/261101-LCG_MENU_FR.pdf.pdf,2026-12-04,confirmed,
+rest_1565,Le Cercle Guiraud,dinner_menu,"Menu Grand Cercle, 4 temps",95,€,4,,,,https://www.lecercleguiraud.com/assets/uploads/2026/11/261101-LCG_MENU_FR.pdf.pdf,2026-12-04,confirmed,
+rest_1565,Le Cercle Guiraud,dinner_menu,"Menu Grand Cercle, 6 temps",120,€,6,,,,https://www.lecercleguiraud.com/assets/uploads/2026/11/261101-LCG_MENU_FR.pdf.pdf,2026-12-04,confirmed,
+rest_1565,Le Cercle Guiraud,pairing,"Accord mets et vins, 3 verres",40,€,,,yes,,https://www.lecercleguiraud.com/assets/uploads/2026/11/261101-LCG_MENU_FR.pdf.pdf,2026-12-04,confirmed,3 x 10 cl
+rest_1565,Le Cercle Guiraud,pairing,"Accord mets et vins, 4 verres",55,€,,,yes,,https://www.lecercleguiraud.com/assets/uploads/2026/11/261101-LCG_MENU_FR.pdf.pdf,2026-12-04,confirmed,4 x 10 cl
+rest_1565,Le Cercle Guiraud,pairing,"Accord mets et vins, 6 verres",80,€,,,yes,,https://www.lecercleguiraud.com/assets/uploads/2026/11/261101-LCG_MENU_FR.pdf.pdf,2026-12-04,confirmed,6 x 10 cl
+rest_1347,Villa de l'Étang Blanc,dinner_menu,"La Table Étoilée, menu dégustation",105,EUR,,,,,https://www.villaetangblanc.fr/fr/la-carte,2026-12-04,confirmed,"""105 euros / 120 euros avec le fromage""; 2 starters, 2 mains, dessert per La Table page"
+rest_1347,Villa de l'Étang Blanc,dinner_menu,"La Table Étoilée, avec fromage",120,EUR,,,,,https://www.villaetangblanc.fr/fr/la-carte,2026-12-04,confirmed,with cheese
+rest_1347,Villa de l'Étang Blanc,lunch_menu,La Table du Potager,49,EUR,3,yes,no,,https://www.villaetangblanc.fr/fr/la-carte,2026-12-04,confirmed,"""Entrée / Plat / Dessert ... à 49 euros par personne ( Hors Boissons )"", Thu to Sat lunch"
+rest_1347,Villa de l'Étang Blanc,other,Saint Sylvestre 2026,195,EUR,,yes,,,https://www.villaetangblanc.fr/fr/la-carte,2026-12-04,confirmed,"one-off New Year's Eve menu, champagne aperitif included"
+rest_1072,La Madeleine,lunch_menu,Menu de Saison,79,€,,,,,https://www.restaurant-lamadeleine.fr/les-menus/,2026-12-04,confirmed,"image text: snacks, mise en bouche, assiette de saison, poisson ou viande, dessert; ""servi du mercredi au vendredi midi"""
+rest_1072,La Madeleine,dinner_menu,Menu Lucullus,99,€,,,,,https://www.restaurant-lamadeleine.fr/les-menus/,2026-12-04,confirmed,
+rest_1072,La Madeleine,dinner_menu,Menu Dégustation,140,€,,,,,https://www.restaurant-lamadeleine.fr/les-menus/,2026-12-04,confirmed,"""cinq assiettes et deux desserts composés à la minute, façon omakasé"" per image alt text"
+rest_1072,La Madeleine,dinner_menu,Menu Expérience,178,€,,,,,https://www.restaurant-lamadeleine.fr/les-menus/,2026-12-04,confirmed,
+rest_1130,Auberge Sauvage,dinner_menu,Menu carte blanche,120,€,8,yes,no,,https://aubergesauvage.fr/la-table/,2026-12-04,confirmed,"""8 étapes""; home page: ""120€ (hors boissons et fromage)"", ""120€/pers"" on room offer"
+rest_1566,Kern,lunch_menu,"Menu du midi, 4 temps",64,EUR,4,,,,https://restaurant-kern.fr/menu/,2026-12-04,confirmed,"""64 Euros - 4 temps"""
+rest_1566,Kern,lunch_menu,"Menu du midi, 7 temps",98,EUR,7,,,,https://restaurant-kern.fr/menu/,2026-12-04,confirmed,"""98 Euros - 7 temps"""
+rest_1566,Kern,dinner_menu,"Menu du soir, 7 temps",98,EUR,7,,,,https://restaurant-kern.fr/menu/,2026-12-04,confirmed,
+rest_1102,Auberge Saint-Laurent,dinner_menu,"Le classique Menu du ""Gourmet""",68,€,3,yes,,,https://www.auberge-saintlaurent.fr/fr/la-table-gastronomique-de-lauberge.html,2026-12-04,confirmed,"three dishes listed; prices ""nets par personne en euros"""
+rest_1102,Auberge Saint-Laurent,dinner_menu,"""Tout à votre Choix""",105,€,4,yes,,,https://www.auberge-saintlaurent.fr/fr/la-table-gastronomique-de-lauberge.html,2026-12-04,confirmed,four courses each with a choice
+rest_1102,Auberge Saint-Laurent,dinner_menu,Surprises et Gourmandises,128,€,,yes,,,https://www.auberge-saintlaurent.fr/fr/la-table-gastronomique-de-lauberge.html,2026-12-04,confirmed,"""Menu de Découvertes"" for the whole table"
+rest_1102,Auberge Saint-Laurent,other,Menu Petits Gastronomes,25,€,,,,,https://www.auberge-saintlaurent.fr/fr/la-table-gastronomique-de-lauberge.html,2026-12-04,confirmed,children under 12
+rest_1071,Auberge Chez Guth,lunch_menu,Altitude 286,50,€,,,,,https://auberge-chez-guth.fr/menu/,2026-12-04,confirmed,"""servi au déjeuner du mercredi au vendredi. Hors jours fériés"""
+rest_1071,Auberge Chez Guth,dinner_menu,Altitude 350,89,€,,,,,https://auberge-chez-guth.fr/menu/,2026-12-04,confirmed,
+rest_1071,Auberge Chez Guth,dinner_menu,Altitude 965,132,€,,,,,https://auberge-chez-guth.fr/menu/,2026-12-04,confirmed,"""servi pour l'ensemble des convives, jusqu'à 12h45 pour le déjeuner et 20h15 le dîner"""
+rest_1071,Auberge Chez Guth,pairing,"Altitude 286, 3 verres",30,€,,,yes,,https://auberge-chez-guth.fr/menu/,2026-12-04,unclear,"menu page 30,00€; home page says 28,00€"
+rest_1071,Auberge Chez Guth,pairing,"Altitude 350, 4 verres",38,€,,,yes,,https://auberge-chez-guth.fr/menu/,2026-12-04,unclear,"menu page 38,00€; home page says 36,00€"
+rest_1071,Auberge Chez Guth,pairing,"Altitude 965, 4 verres",40,€,,,yes,,https://auberge-chez-guth.fr/menu/,2026-12-04,confirmed,"both pages 40,00€"
+rest_1071,Auberge Chez Guth,other,Menu de la Saint-Sylvestre,200,€,,yes,,,https://auberge-chez-guth.fr/menu/,2026-12-04,confirmed,one-off New Year's Eve menu
+rest_1061,1741,lunch_menu,Menu en 3 Temps,55,€,3,,no,,https://www.1741.fr/fr/Les-Menus-Et-Les-Accords/,2026-12-04,confirmed,"""Hors boissons"". lunch Wed to Fri only, not during the Christmas market"
+rest_1061,1741,lunch_menu,Menu en 5 Temps,100,€,5,,no,,https://www.1741.fr/fr/Les-Menus-Et-Les-Accords/,2026-12-04,confirmed,"""Hors boissons"". lunch Wed to Fri only"
+rest_1061,1741,dinner_menu,Menu en 7 Temps,143,€,7,,no,,https://www.1741.fr/fr/Les-Menus-Et-Les-Accords/,2026-12-04,confirmed,"""Hors boissons""."
+rest_1061,1741,dinner_menu,Menu en 9 Temps,160,€,9,,no,,https://www.1741.fr/fr/Les-Menus-Et-Les-Accords/,2026-12-04,confirmed,"""Hors boissons""."
+rest_1061,1741,dinner_menu,Menu en 11 Temps,178,€,11,,no,,https://www.1741.fr/fr/Les-Menus-Et-Les-Accords/,2026-12-04,confirmed,"""Hors boissons""."
+rest_1061,1741,other,Menu 5 Temps végétarien,110,€,5,,,,https://www.1741.fr/fr/Les-Menus-Et-Les-Accords/,2026-12-04,confirmed,"""Hors boissons"". ""Un menu en 5 temps peut être adapté pour les végétariens au prix de 110€"""
+rest_1061,1741,pairing,"Accords classiques, 3 verres",42,€,,,yes,,https://www.1741.fr/fr/Les-Menus-Et-Les-Accords/,2026-12-04,confirmed,
+rest_1061,1741,pairing,"Accords classiques, 5 verres",62,€,,,yes,,https://www.1741.fr/fr/Les-Menus-Et-Les-Accords/,2026-12-04,confirmed,
+rest_1061,1741,pairing,"Accords prestiges, 3 verres",62,€,,,yes,,https://www.1741.fr/fr/Les-Menus-Et-Les-Accords/,2026-12-04,confirmed,
+rest_1061,1741,pairing,"Accords prestiges, 5 verres",92,€,,,yes,,https://www.1741.fr/fr/Les-Menus-Et-Les-Accords/,2026-12-04,confirmed,
+rest_1061,1741,pairing,"Accords sans alcools, 3 verres",40,€,,,yes,,https://www.1741.fr/fr/Les-Menus-Et-Les-Accords/,2026-12-04,confirmed,
+rest_1061,1741,pairing,"Accords sans alcools, 5 verres",60,€,,,yes,,https://www.1741.fr/fr/Les-Menus-Et-Les-Accords/,2026-12-04,confirmed,
+rest_1060,Au Crocodile,dinner_menu,Menu Carte sur Table,172,€,8,,no,,https://www.au-crocodile.com/fr/Carte-et-Menus/,2026-12-04,confirmed,"""hors boissons"". ""Dernière prise de commande pour ce menu à 13h15 et 21h00"""
+rest_1060,Au Crocodile,dinner_menu,Menu Dégustation,142,€,6,,no,,https://www.au-crocodile.com/fr/Carte-et-Menus/,2026-12-04,confirmed,"""hors boissons""."
+rest_1060,Au Crocodile,dinner_menu,Menu Découverte,112,€,4,,no,,https://www.au-crocodile.com/fr/Carte-et-Menus/,2026-12-04,confirmed,"""hors boissons""."
+rest_1060,Au Crocodile,lunch_menu,L'Instant Déjeuner,72,€,3,,no,,https://www.au-crocodile.com/fr/Carte-et-Menus/,2026-12-04,confirmed,"""hors boissons"". Thursday and Friday lunch, not during the Christmas market or public holidays"
+rest_1060,Au Crocodile,other,Menu Truffes,242,€,,yes,no,,https://www.au-crocodile.com/fr/Restaurant/,2026-12-04,confirmed,"""hors boissons"". seasonal truffle menu, ""par personne (hors boissons)"""
+rest_1065,de:ja,dinner_menu,Menu Partition,160,€,7,,,,https://www.deja-restaurant.com/fr/Nos-Menus/,2026-12-04,confirmed,"""plats"""
+rest_1065,de:ja,dinner_menu,Menu Sensation,120,€,5,,,,https://www.deja-restaurant.com/fr/Nos-Menus/,2026-12-04,confirmed,"""plats"""
+rest_1065,de:ja,dinner_menu,Menu Légumes et fruits,120,€,,,,,https://www.deja-restaurant.com/fr/Nos-Menus/,2026-12-04,confirmed,vegetable and fruit menu
+rest_1059,Guillaume Scheer - Les Plaisirs Gourmands,dinner_menu,Menu plaisirs ou gourmands (lower price),134,€,,,,,https://les-plaisirs-gourmands.com/carte-et-menus/,2026-12-04,unclear,"""Menu plaisirs ou gourmands 134/155€"": two prices not assigned to a named menu on the page; gourmands includes the cheese trolley; lunch and dinner"
+rest_1059,Guillaume Scheer - Les Plaisirs Gourmands,dinner_menu,Menu plaisirs ou gourmands (higher price),155,€,,,,,https://les-plaisirs-gourmands.com/carte-et-menus/,2026-12-04,unclear,see 134 row
+rest_1059,Guillaume Scheer - Les Plaisirs Gourmands,pairing,"Accord mets et boissons, 4 verres",62,€,,,yes,,https://les-plaisirs-gourmands.com/carte-et-menus/,2026-12-04,confirmed,"""4 VERRES 62 € ou sans alcool 30€"""
+rest_1059,Guillaume Scheer - Les Plaisirs Gourmands,pairing,Accord sans alcool,30,€,,,yes,,https://les-plaisirs-gourmands.com/carte-et-menus/,2026-12-04,confirmed,
+rest_1059,Guillaume Scheer - Les Plaisirs Gourmands,lunch_menu,Menu affaire,62,€,3,,,,https://les-plaisirs-gourmands.com/carte-et-menus/,2026-12-04,confirmed,"lunch Wed to Fri, not on public holidays; starter, main, dessert or cheese"
+rest_1059,Guillaume Scheer - Les Plaisirs Gourmands,pairing,"Menu affaire, 2 verres",22,€,,,yes,,https://les-plaisirs-gourmands.com/carte-et-menus/,2026-12-04,confirmed,2 x 12 cl
+rest_1063,Les Funambules,lunch_menu,Entrée et plat ou plat et dessert,41,€,2,,,,https://www.restaurantlesfunambules.com/,2026-12-04,confirmed,lunch menu 30 Nov to 11 Dec
+rest_1063,Les Funambules,lunch_menu,"Entrée, plat, dessert",45,€,3,,,,https://www.restaurantlesfunambules.com/,2026-12-04,confirmed,
+rest_1063,Les Funambules,lunch_menu,"Menu ""sur le fil"" midi",75,€,,,,,https://www.restaurantlesfunambules.com/,2026-12-04,unclear,"""Menu « sur le fil » à 75/85€ ... en 4/5 temps"": not stated which price goes with which length"
+rest_1063,Les Funambules,lunch_menu,"Menu ""sur le fil"" midi",85,€,,,,,https://www.restaurantlesfunambules.com/,2026-12-04,unclear,see 75 row
+rest_1063,Les Funambules,dinner_menu,"Menu ""sur le fil"", 4 étapes",78,€,,,,,https://www.restaurantlesfunambules.com/,2026-12-04,confirmed,"""4 étapes : 78 €"" (amuse-bouche, entrée, poisson, viande, dessert)"
+rest_1063,Les Funambules,dinner_menu,"Menu ""sur le fil"", 6 étapes",98,€,6,,,,https://www.restaurantlesfunambules.com/,2026-12-04,confirmed,
+rest_1063,Les Funambules,pairing,"Accord mets et vins, 3 verres",34,€,,,yes,,https://www.restaurantlesfunambules.com/,2026-12-04,confirmed,3 x 10 cl
+rest_1063,Les Funambules,pairing,"Accord mets et vins, 4 verres",42,none,,,yes,,https://www.restaurantlesfunambules.com/,2026-12-04,confirmed,"""(4 verres de 10 cl) à 42"" printed without a sign"
+rest_1063,Les Funambules,other,Menu enfant,21,EUR,,,,,https://www.restaurantlesfunambules.com/,2026-12-04,confirmed,"""21 euros"""
+rest_1062,Umami,dinner_menu,Menu Umami,95.00,€,5,,,,https://www.restaurant-umami.com/,2026-12-04,confirmed,"""PRIX NETS"""
+rest_1062,Umami,dinner_menu,Menu Végétarien,78.00,€,5,,,,https://www.restaurant-umami.com/,2026-12-04,confirmed,
+rest_1062,Umami,pairing,4 verres de vins,45,€,,,yes,,https://www.restaurant-umami.com/,2026-12-04,confirmed,"4 x 10 cl, ""+ 45 €"""
+rest_1062,Umami,pairing,4 verres sans alcool,40,€,,,yes,,https://www.restaurant-umami.com/,2026-12-04,confirmed,

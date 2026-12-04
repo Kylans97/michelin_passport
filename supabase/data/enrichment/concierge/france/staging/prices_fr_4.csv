@@ -1,0 +1,95 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1176,Les Genêts,dinner_menu,"Menu gastronomique, ensemble du menu",119,€,,,,,https://www.restaurant-les-genets.fr/gastronomie/menu-gastronomique/,2026-12-04,confirmed,Served Wednesday evening to Sunday lunch. Service compris.
+rest_1176,Les Genêts,pairing,"Menu gastronomique ensemble, avec les vins",169,€,,,yes,menu_with_pairing_total,https://www.restaurant-les-genets.fr/gastronomie/menu-gastronomique/,2026-12-04,confirmed,"Full menu with wines, total price."
+rest_1176,Les Genêts,dinner_menu,"Menu gastronomique entrée, poisson-viande, dessert",85,€,,,,,https://www.restaurant-les-genets.fr/gastronomie/menu-gastronomique/,2026-12-04,confirmed,"Served Wednesday lunch to Sunday lunch and Wednesday to Saturday evening. Course count wording ambiguous, left blank."
+rest_1176,Les Genêts,pairing,"Menu gastronomique 85, avec les vins",125,€,,,yes,menu_with_pairing_total,https://www.restaurant-les-genets.fr/gastronomie/menu-gastronomique/,2026-12-04,confirmed,
+rest_1176,Les Genêts,lunch_menu,"Menu gastronomique entrée, plat, dessert",74,€,3,,,,https://www.restaurant-les-genets.fr/gastronomie/menu-gastronomique/,2026-12-04,confirmed,Served Wednesday to Friday lunch.
+rest_1176,Les Genêts,pairing,"Menu gastronomique 74, avec les vins",104,€,,,yes,menu_with_pairing_total,https://www.restaurant-les-genets.fr/gastronomie/menu-gastronomique/,2026-12-04,confirmed,
+rest_1176,Les Genêts,lunch_menu,"Menu bistronomique entrée, plat, dessert",42,€,3,,,,https://www.restaurant-les-genets.fr/bistronomie/menu-bistronomique/,2026-12-04,confirmed,"Weekday lunch only, not weekends or holidays."
+rest_1176,Les Genêts,lunch_menu,"Menu bistronomique entrée, plat ou plat, dessert",37,€,2,,,,https://www.restaurant-les-genets.fr/bistronomie/menu-bistronomique/,2026-12-04,confirmed,Weekday lunch only.
+rest_1172,L'Embrun,lunch_menu,Retour du marché,45,€,3,,,,https://www.lembrunrestaurant.fr/index.php/carte-1/notre-carte.html,2026-12-04,confirmed,"Entrée, plat et dessert; lunch only, not holidays."
+rest_1172,L'Embrun,dinner_menu,Plaisir,82,€,5,,,,https://www.lembrunrestaurant.fr/index.php/carte-1/notre-carte.html,2026-12-04,confirmed,Service en 5 temps.
+rest_1172,L'Embrun,pairing,"Plaisir, accord mets et vins",40,€,,,yes,supplement,https://www.lembrunrestaurant.fr/index.php/carte-1/notre-carte.html,2026-12-04,confirmed,
+rest_1172,L'Embrun,dinner_menu,Au rythme des saisons,115,€,7,,,,https://www.lembrunrestaurant.fr/index.php/carte-1/notre-carte.html,2026-12-04,confirmed,"Service en 7 temps, servi pour l'ensemble de la table."
+rest_1172,L'Embrun,pairing,"Au rythme des saisons, accord mets et vins",60,€,,,yes,supplement,https://www.lembrunrestaurant.fr/index.php/carte-1/notre-carte.html,2026-12-04,confirmed,
+rest_1172,L'Embrun,dinner_menu,Inspiration,145,€,9,,,,https://www.lembrunrestaurant.fr/index.php/carte-1/notre-carte.html,2026-12-04,confirmed,"Service en 9 temps, servi pour l'ensemble de la table."
+rest_1172,L'Embrun,pairing,"Inspiration, accord mets et vins",80,€,,,yes,supplement,https://www.lembrunrestaurant.fr/index.php/carte-1/notre-carte.html,2026-12-04,confirmed,
+rest_1452,Jean-Marc Pérochon,lunch_menu,Menu déjeuner Face à la mer,42,€,,,,,https://www.lesbrisants.com/les-menus,2026-12-04,confirmed,Wednesday to Friday lunch except holidays. Sample menu shows three dishes; course count not stated.
+rest_1452,Jean-Marc Pérochon,dinner_menu,Menu Tout-Homard,142,€,,,no,,https://www.lesbrisants.com/les-menus,2026-12-04,confirmed,"Prix nets, hors boissons."
+rest_1452,Jean-Marc Pérochon,pairing,Menu Tout-Homard avec accord vins,202,€,,,yes,menu_with_pairing_total,https://www.lesbrisants.com/les-menus,2026-12-04,confirmed,
+rest_1452,Jean-Marc Pérochon,dinner_menu,"Découverte du terroir maritime Vendéen, l'ensemble du menu",155,€,,,,,https://www.lesbrisants.com/les-menus,2026-12-04,confirmed,
+rest_1452,Jean-Marc Pérochon,pairing,"Découverte du terroir maritime Vendéen, avec accord",270,€,,,yes,menu_with_pairing_total,https://www.lesbrisants.com/les-menus,2026-12-04,confirmed,
+rest_1452,Jean-Marc Pérochon,dinner_menu,Au fil des saisons,112,€,4,,,,https://www.lesbrisants.com/les-menus,2026-12-04,confirmed,"2 entrées, 1 plat, 1 dessert."
+rest_1452,Jean-Marc Pérochon,pairing,Au fil des saisons avec accord,172,€,,,yes,menu_with_pairing_total,https://www.lesbrisants.com/les-menus,2026-12-04,confirmed,
+rest_1452,Jean-Marc Pérochon,dinner_menu,Découverte,92,€,3,,,,https://www.lesbrisants.com/les-menus,2026-12-04,confirmed,"1 entrée, 1 plat, 1 dessert."
+rest_1452,Jean-Marc Pérochon,pairing,Découverte avec accord,137,€,,,yes,menu_with_pairing_total,https://www.lesbrisants.com/les-menus,2026-12-04,confirmed,
+rest_0911,Le Camélia,dinner_menu,Le bouquet du Camélia en trois mouvements,47,€,3,,,,https://www.lecameliadebry.com/,2026-12-04,confirmed,Selon l'inspiration du chef; lunch or dinner not stated.
+rest_0911,Le Camélia,dinner_menu,Le bouquet du Camélia en cinq mouvements,69,€,5,,,,https://www.lecameliadebry.com/,2026-12-04,confirmed,Lunch or dinner not stated.
+rest_0912,La Table de Christophe Dufossé,dinner_menu,"Au détour des Saisons, 3 services",130,€,3,,no,,https://www.ledomainedebeaulieu.fr/media/original/carte-cd-novembre-2026.pdf,2026-12-04,confirmed,Hors boissons. Lunch or dinner not stated.
+rest_0912,La Table de Christophe Dufossé,dinner_menu,"Au détour des Saisons, 5 services",180,€,5,,no,,https://www.ledomainedebeaulieu.fr/media/original/carte-cd-novembre-2026.pdf,2026-12-04,confirmed,Hors boissons.
+rest_0912,La Table de Christophe Dufossé,dinner_menu,"Au détour des Saisons, 7 services",230,€,7,,no,,https://www.ledomainedebeaulieu.fr/media/original/carte-cd-novembre-2026.pdf,2026-12-04,confirmed,Hors boissons.
+rest_1076,Symbiose,dinner_menu,Menu Initiation en 5 actes,89,€,5,,,,https://www.symbiose-cabourg.com/documents/carte-restaurant.pdf,2026-12-04,confirmed,"Lunch and dinner. Carte d'octobre 2026; site says menus may change at the 4 Dec 2026 reopening. Prix nets, service compris."
+rest_1076,Symbiose,dinner_menu,Menu Dégustation en 7 actes,125,€,7,,,,https://www.symbiose-cabourg.com/documents/carte-restaurant.pdf,2026-12-04,confirmed,Lunch before 13h and dinner before 21h. Carte d'octobre 2026; may change at reopening.
+rest_1262,Le Goût du Bonheur - La Fenière,dinner_menu,Le Goût du Bonheur,130,€,,,,from,https://aubergelafeniere.com/,2026-12-04,confirmed,A partir de 130 €; exact menus not published on readable pages.
+rest_1298,La Bastide Bourrelly - Mathias Dandine,lunch_menu,Menu du Jour Découverte 3 Actes,85,€,3,,no,,https://labastidebourrelly.com/media/original/65154ff5f1b6a/65154ffe67269/fr-carte-gastronomique-du-21.11.2026.pdf.pdf,2026-12-04,confirmed,Déjeuner et dîner du mardi au samedi; hors boissons.
+rest_1298,La Bastide Bourrelly - Mathias Dandine,other,"Menu du Jour Découverte avec eau, 1 verre de vin 8cl et boisson chaude",92,€,3,,yes,,https://labastidebourrelly.com/media/original/65154ff5f1b6a/65154ffe67269/fr-carte-gastronomique-du-21.11.2026.pdf.pdf,2026-12-04,confirmed,"Water, one 8cl glass of wine and hot drink included."
+rest_1298,La Bastide Bourrelly - Mathias Dandine,dinner_menu,Le grand menu 4 Actes,125,€,4,,no,,https://labastidebourrelly.com/media/original/65154ff5f1b6a/65154ffe67269/fr-carte-gastronomique-du-21.11.2026.pdf.pdf,2026-12-04,confirmed,Served for the whole table. Boissons non comprises.
+rest_1298,La Bastide Bourrelly - Mathias Dandine,dinner_menu,Le grand menu 5 Actes,145,€,5,,no,,https://labastidebourrelly.com/media/original/65154ff5f1b6a/65154ffe67269/fr-carte-gastronomique-du-21.11.2026.pdf.pdf,2026-12-04,confirmed,
+rest_1298,La Bastide Bourrelly - Mathias Dandine,dinner_menu,Le grand menu 6 Actes,165,€,6,,no,,https://labastidebourrelly.com/media/original/65154ff5f1b6a/65154ffe67269/fr-carte-gastronomique-du-21.11.2026.pdf.pdf,2026-12-04,confirmed,
+rest_1258,Monique,lunch_menu,Menu Découverte 3 séquences,65,€,3,,,,https://www.monique-restaurant.com/,2026-12-04,confirmed,Servi le midi sauf samedi et jours fériés.
+rest_1258,Monique,pairing,Menu Découverte accord mets & boissons,25,€,,,yes,supplement,https://www.monique-restaurant.com/,2026-12-04,confirmed,+ 25€.
+rest_1258,Monique,dinner_menu,Menu Vaunage 5 séquences végétales,120,€,5,,,,https://www.monique-restaurant.com/,2026-12-04,confirmed,Midi et soir.
+rest_1258,Monique,pairing,Menu Vaunage accord mets & boissons,60,€,,,yes,supplement,https://www.monique-restaurant.com/,2026-12-04,confirmed,+ 60€.
+rest_1258,Monique,dinner_menu,Menu Monique 5 séquences marines,120,€,5,,,,https://www.monique-restaurant.com/,2026-12-04,confirmed,Midi et soir.
+rest_1258,Monique,pairing,Menu Monique accord mets & boissons,60,€,,,yes,supplement,https://www.monique-restaurant.com/,2026-12-04,confirmed,+ 60€.
+rest_1135,La Table Breizh Café,dinner_menu,Menu de saison,145,€,,,,,https://medias.breizhcafe.com/Menus_FR/Menu_La_Table_11-2026_FR.pdf,2026-12-04,confirmed,"Single seasonal menu, autumn and winter; course count not stated."
+rest_1135,La Table Breizh Café,pairing,Sélection de 2 verres de vin et 1 verre de saké,39,€,,,yes,supplement,https://medias.breizhcafe.com/Menus_FR/Menu_La_Table_11-2026_FR.pdf,2026-12-04,confirmed,
+rest_1135,La Table Breizh Café,pairing,Sélection de 3 verres de saké,49,€,,,yes,supplement,https://medias.breizhcafe.com/Menus_FR/Menu_La_Table_11-2026_FR.pdf,2026-12-04,confirmed,
+rest_1301,La Palme d'Or,dinner_menu,Long-métrage 5 scènes,240,none,5,,,,https://www.lapalmedor-restaurant.fr/s/JCAGH_PALME_DOR_CARTE_NOVEMBRE.pdf,2026-12-04,confirmed,Served for the whole table. Amount printed in brackets without currency sign.
+rest_1301,La Palme d'Or,pairing,"Long-métrage, Collection 0%",85,none,,,yes,supplement,https://www.lapalmedor-restaurant.fr/s/JCAGH_PALME_DOR_CARTE_NOVEMBRE.pdf,2026-12-04,confirmed,Alcohol free pairing; printed in brackets without currency sign.
+rest_1301,La Palme d'Or,dinner_menu,Court-métrage 3 scènes,160,none,3,,,,https://www.lapalmedor-restaurant.fr/s/JCAGH_PALME_DOR_CARTE_NOVEMBRE.pdf,2026-12-04,unclear,"PDF layout garbled: (160) appears after the pairing lines (vins 90, collection 0% 55); assignment of the figures not certain."
+rest_1301,La Palme d'Or,pairing,"Court-métrage, accords vins",90,none,,,yes,,https://www.lapalmedor-restaurant.fr/s/JCAGH_PALME_DOR_CARTE_NOVEMBRE.pdf,2026-12-04,unclear,PDF layout garbled; held back.
+rest_1301,La Palme d'Or,pairing,"Court-métrage, Collection 0%",55,none,,,yes,,https://www.lapalmedor-restaurant.fr/s/JCAGH_PALME_DOR_CARTE_NOVEMBRE.pdf,2026-12-04,unclear,PDF layout garbled; held back.
+rest_1453,Nicolas Carro - Hôtel de Carantec,lunch_menu,L'inspiration,39,€,3,,,,https://www.hotel-carantec.fr/les-menus/,2026-12-04,confirmed,"Wednesday to Saturday lunch, Sunday lunch in autumn and winter, Sunday evening outside summer."
+rest_1453,Nicolas Carro - Hôtel de Carantec,dinner_menu,"La découverte, menu en 4 temps",86,€,4,,no,,https://www.hotel-carantec.fr/les-menus/,2026-12-04,confirmed,Wednesday lunch to Sunday; lunch until 13h15.
+rest_1453,Nicolas Carro - Hôtel de Carantec,dinner_menu,"La découverte, menu en 5 temps",119,€,5,,no,,https://www.hotel-carantec.fr/les-menus/,2026-12-04,confirmed,
+rest_1453,Nicolas Carro - Hôtel de Carantec,dinner_menu,"L'expression, menu en 6 temps",152,€,6,,no,,https://www.hotel-carantec.fr/les-menus/,2026-12-04,confirmed,Servi pour l'ensemble de la table.
+rest_1453,Nicolas Carro - Hôtel de Carantec,pairing,Accord mets & vins 3 verres,50,€,,,yes,supplement,https://www.hotel-carantec.fr/les-menus/,2026-12-04,confirmed,
+rest_1453,Nicolas Carro - Hôtel de Carantec,pairing,Accord mets & vins 4 verres,60,€,,,yes,supplement,https://www.hotel-carantec.fr/les-menus/,2026-12-04,confirmed,
+rest_1453,Nicolas Carro - Hôtel de Carantec,pairing,Accord mets & vins 5 verres,70,€,,,yes,supplement,https://www.hotel-carantec.fr/les-menus/,2026-12-04,confirmed,
+rest_1342,La Table de Franck Putelat,dinner_menu,Évasions,230,€,8,,,,https://latable.franckputelat.com/,2026-12-04,confirmed,Lunch and dinner.
+rest_1342,La Table de Franck Putelat,pairing,Évasions accords,295,€,,,yes,from,https://latable.franckputelat.com/,2026-12-04,confirmed,Accords à partir de 295 €; unclear whether total or supplement.
+rest_1342,La Table de Franck Putelat,dinner_menu,Balades,160,€,5,,,,https://latable.franckputelat.com/,2026-12-04,confirmed,Lunch and dinner.
+rest_1342,La Table de Franck Putelat,pairing,Balades accords,210,€,,,yes,from,https://latable.franckputelat.com/,2026-12-04,confirmed,Accords à partir de 210 €; unclear whether total or supplement.
+rest_1342,La Table de Franck Putelat,lunch_menu,Promenades,58,€,3,,,,https://latable.franckputelat.com/,2026-12-04,confirmed,"Weekday lunch, not holidays."
+rest_1342,La Table de Franck Putelat,pairing,Promenades accords,83,€,,,yes,,https://latable.franckputelat.com/,2026-12-04,confirmed,Accords 83 € ou 88 € (two options); unclear whether total or supplement.
+rest_1342,La Table de Franck Putelat,pairing,"Promenades accords, second option",88,€,,,yes,,https://latable.franckputelat.com/,2026-12-04,confirmed,
+rest_1342,La Table de Franck Putelat,other,Table d'hôte,195,€,,yes,no,,https://latable.franckputelat.com/,2026-12-04,confirmed,"195 € par convive, hors boissons; 4 to 8 guests; phone only."
+rest_1342,La Table de Franck Putelat,other,"Préface, moins de 35 ans",150,€,4,,yes,,https://latable.franckputelat.com/,2026-12-04,confirmed,"Quatre services, tout compris de l'apéritif au digestif; for guests under 35."
+rest_1154,Côté Cuisine,lunch_menu,Menu de saison,50,€,,,,,https://www.lannroz.fr/fr/restaurant-gastronomique-etoile-carnac-morbihan,2026-12-04,confirmed,"Tuesday to Saturday lunch only, not holidays."
+rest_1154,Côté Cuisine,dinner_menu,Menu carte,88,€,,,,,https://www.lannroz.fr/fr/restaurant-gastronomique-etoile-carnac-morbihan,2026-12-04,confirmed,
+rest_1154,Côté Cuisine,dinner_menu,Menu Confiance Carte blanche,120,€,5,,,,https://www.lannroz.fr/fr/restaurant-gastronomique-etoile-carnac-morbihan,2026-12-04,confirmed,Dégustation de 5 plats.
+rest_1154,Côté Cuisine,pairing,Carte blanche accord mets et vins,50,€,,,yes,supplement,https://www.lannroz.fr/fr/restaurant-gastronomique-etoile-carnac-morbihan,2026-12-04,confirmed,
+rest_1310,L'Oursin,dinner_menu,Le Voyage,165,€,,,,,https://www.hotelbleucarry.com/download/menuoursin-en1.pdf,2026-12-04,confirmed,"English menu PDF; net prices, service included."
+rest_1310,L'Oursin,dinner_menu,L'Odyssée,195,€,,,,,https://www.hotelbleucarry.com/download/menuoursin-en1.pdf,2026-12-04,confirmed,"English menu PDF; net prices, service included."
+rest_0910,Haut Bonheur de la Table,dinner_menu,Menu Exploration,62,€,,,,,https://www.hautbonheurdelatable.com/les-menus.php,2026-12-04,confirmed,"Served for the whole table, chosen before arrival; from 4 December."
+rest_0910,Haut Bonheur de la Table,dinner_menu,Menu Révélation,79,€,,,,,https://www.hautbonheurdelatable.com/les-menus.php,2026-12-04,confirmed,Served for the whole table; only menu from 19 Dec to 3 Jan.
+rest_1328,La Villa Madie,dinner_menu,Menu Anse de L'Arène,195,€,4,,,,https://www.lavillamadie.com/fr/cartes-menus-villa-madie/,2026-12-04,confirmed,Lunch and dinner Thursdays and Fridays. Prix taxes comprises 2026; menu given as example.
+rest_1328,La Villa Madie,dinner_menu,Menu L'Espassado Cap Canaille,295,€,6,,,,https://www.lavillamadie.com/fr/cartes-menus-villa-madie/,2026-12-04,confirmed,Lunch and dinner.
+rest_1328,La Villa Madie,dinner_menu,Menu Les Agapes de Soubeyrannes,380,€,8,,,,https://www.lavillamadie.com/fr/cartes-menus-villa-madie/,2026-12-04,confirmed,"Every dinner, and Saturday and Sunday lunch."
+rest_1123,Granica,lunch_menu,Déjeuner,50,EUR,3,,,,https://www.granica.fr/menus-carte/,2026-12-04,confirmed,Wednesday lunch to Friday lunch.
+rest_1123,Granica,dinner_menu,Germination,75,EUR,4,,,,https://www.granica.fr/menus-carte/,2026-12-04,confirmed,Tuesday evening to Saturday.
+rest_1123,Granica,dinner_menu,Eclosion,115,EUR,7,,,,https://www.granica.fr/menus-carte/,2026-12-04,confirmed,Every evening and Saturday lunch.
+rest_1362,Fario,dinner_menu,Menu Del Dia,60,€,,,,,https://www.farioceret.fr/o/menu/,2026-12-04,confirmed,Prix nets.
+rest_1362,Fario,pairing,Menu Del Dia accord mets et vins,40,€,,,yes,supplement,https://www.farioceret.fr/o/menu/,2026-12-04,confirmed,
+rest_1362,Fario,dinner_menu,Menu D'Aqui,105,€,,,,,https://www.farioceret.fr/o/menu/,2026-12-04,confirmed,
+rest_1362,Fario,pairing,Menu D'Aqui accord mets et vins,60,€,,,yes,supplement,https://www.farioceret.fr/o/menu/,2026-12-04,confirmed,
+rest_1362,Fario,dinner_menu,Menu Des De Dalt,150,€,,,,,https://www.farioceret.fr/o/menu/,2026-12-04,confirmed,
+rest_1362,Fario,pairing,Menu Des De Dalt accord mets et vins,95,€,,,yes,supplement,https://www.farioceret.fr/o/menu/,2026-12-04,confirmed,
+rest_1454,La Table de Chaintré,dinner_menu,A la Découverte du marché de Saison 2026,89,€,,,,,https://www.latabledechaintre.com/fr/menu.html,2026-12-04,confirmed,
+rest_0925,Jérôme Feck,dinner_menu,Le menu 19 Tissier,91,€,,,,,https://www.hotel-dangleterre.fr/fr/carte-restaurant-jerome-feck/,2026-12-04,confirmed,
+rest_0925,Jérôme Feck,dinner_menu,Le Menu Attalak,126,€,,,,,https://www.hotel-dangleterre.fr/fr/carte-restaurant-jerome-feck/,2026-12-04,confirmed,
+rest_1455,Radio,dinner_menu,Cuisine Dégustation,129,€,,,no,,https://www.hotel-radio.fr/en/menu/cuisine-degustation-2/,2026-12-04,confirmed,English page. Net prices excluding drinks.
+rest_1455,Radio,lunch_menu,Cuisine Club,40,€,3,,no,,https://www.hotel-radio.fr/en/menu/dejeuner-cuisine-club-2/,2026-12-04,confirmed,"Tuesday to Friday lunch; starter, main, dessert."
+rest_1455,Radio,lunch_menu,Cuisine Club & Vins,55,€,3,,yes,,https://www.hotel-radio.fr/en/menu/dejeuner-cuisine-club-2/,2026-12-04,confirmed,"Two glasses of wine, half bottle of water and coffee included."
+rest_1455,Radio,lunch_menu,Cuisine Privilège,65,€,4,,yes,,https://www.hotel-radio.fr/en/menu/dejeuner-cuisine-club-2/,2026-12-04,confirmed,"Starter, main, cheese trolley, dessert, with two glasses of wine, water and coffee."

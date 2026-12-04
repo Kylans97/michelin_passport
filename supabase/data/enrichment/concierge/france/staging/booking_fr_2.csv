@@ -1,0 +1,26 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_1329,En Marge,https://widget.thefork.com/fr/2dadde64-a675-4dc1-98fb-1f99ca87df0b,thefork,https://www.restaurantenmarge.com/,2026-12-04,confirmed,
+rest_1179,Palégrié Chez l'Henri,https://palegrie.fr/#contact,zenchef,https://palegrie.fr/,2026-12-04,confirmed,Zenchef widget embedded on the homepage; phone and contact form also offered.
+rest_1441,Pollen,https://www.pollen-restaurant.fr/,zenchef,https://www.pollen-restaurant.fr/,2026-12-04,confirmed,Zenchef widget embedded on the homepage.
+rest_1442,Auberge Pom'Poire,https://aubergepompoire.fr/reserver/une-table/,other,https://aubergepompoire.fr/la-table/nos-menus/,2026-12-04,confirmed,Réserver une table link opens the contact form; phone +33 2 47 45 83 00 and email also given. No booking platform detected.
+rest_1443,Le Gavrinis,https://www.gavrinis.fr/reservez-votre-table/,zenchef,https://www.gavrinis.fr/,2026-12-04,confirmed,Zenchef widget on the reservation page; phone and email also accepted. Booking required even for hotel guests.
+rest_0934,L'Arnsbourg,https://app.overfull.fr/booking-v2/?key_id=VpTGQURuo7J&source=Web&lang=fr,other,https://www.arnsbourg.com/fr/restaurant-etoile-moselle.html,2026-12-04,confirmed,Overfull booking link.
+rest_1444,Le Manoir du Lys,https://bookings.zenchef.com/results?rid=372950&pid=1001,zenchef,https://www.manoir-du-lys.fr/fr/restaurant-gastronomique-normandie.html,2026-12-04,confirmed,
+rest_1337,Les Oliviers,https://bookings.zenchef.com/results?rid=356586&pid=1001,zenchef,https://www.restaurant-les-oliviers-bandol.fr/,2026-12-04,confirmed,
+rest_1247,Ineffable,https://bookings.zenchef.com/results?rid=363325&pid=1001,zenchef,https://restaurant-ineffable.fr/fr/situation-acces.html,2026-12-04,confirmed,Email and phone also accepted.
+rest_1073,Enfin,https://www.enfin-barr.com/reservation/,,https://www.enfin-barr.com/,2026-12-04,unclear,"Réserver links to the reservation page, titled Réservation en ligne, but no booking platform could be identified in the page; email resa@enfin-barr.com given for special requests."
+rest_1287,Le Restaurant des Rois - La Réserve de Beaulieu,https://widget.thefork.com/en/55f3615f-85f3-442f-859e-6ae87abd75e2,thefork,https://www.reservebeaulieu.com/luxury-hotel/french-gastronomic-restaurant/the-restaurant-des-rois/,2026-12-04,confirmed,
+rest_1122,Clos du Cèdre,https://www.beauvallon.com/cedre-beaune/restaurants-bar,zenchef,https://www.beauvallon.com/cedre-beaune/restaurants-bar,2026-12-04,confirmed,"Zenchef widgets embedded on the restaurants page (two ids, one per restaurant; which is Clos du Cèdre not confirmed). Reservation required."
+rest_1126,Le Carmin,https://ib.guestonline.fr/instabook/bookings/kiyYLbP,other,https://restaurant-lecarmin.com/,2026-12-04,confirmed,Guestonline booking module behind the Réservez en ligne button.
+rest_1216,Vieux Pont,https://bookings.zenchef.com/results?rid=375202,zenchef,https://www.restaurant-belcastel.com/,2026-12-04,confirmed,Réserver au Vieux Pont link; the bistro has a separate Zenchef id.
+rest_0928,La Grange de Belle-Église,https://bookings.zenchef.com/results?sdk=1&withCloseButton=1&rid=353417&lang=fr,zenchef,https://www.lagrangedebelleeglise.com/,2026-12-04,confirmed,
+rest_1445,La Table de la Bergerie,tel:+33241783062,phone_only,https://www.latable-bergerie.fr/contact/,2026-12-04,confirmed,Site asks guests to book by phone 02 41 78 30 62 or by email latable-bergerie@orange.fr; no online booking.
+rest_1324,Calice,https://bookings.zenchef.com/results?rid=360594&fullscreen=1,zenchef,https://restaurantcalice.fr/,2026-12-04,confirmed,
+rest_1325,L'Alter-Native,https://app.overfull.fr/booking-v2?key_id=w7wEPkDWJgA&source=Web&lang=fr,other,https://lalternativegoujon.fr/,2026-12-04,confirmed,Overfull booking link on the homepage; the reservation page also embeds a Guestonline module (ib.guestonline.fr instabook vgOL7TX).
+rest_1352,L'Impertinent,https://www.l-impertinent.fr/reserver,other,https://www.l-impertinent.fr/,2026-12-04,confirmed,Reservation page embeds a reservations.1001menus.com widget (rid 350040); phone 05 59 51 03 67 also.
+rest_1351,La Table d'Aurélien Largeau,https://bookings.zenchef.com/results?rid=355854&pid=1001,zenchef,https://www.latabledaurelienlargeau.fr/,2026-12-04,confirmed,
+rest_1446,Lore Ttipia - Auberge Ostape,https://widget.thefork.com/fr/75acfcfe-655e-4795-9ff7-51857f6b6ee1?step=date,thefork,https://www.ostape.com/fr/restaurant-lore-ttipia/,2026-12-04,confirmed,
+rest_1357,Les Frères Ibarboure,https://app.overfull.fr/booking-v2/?key_id=RS2eUfd4LRR&source=Web&lang=fr,other,https://freresibarboure.com/fr/menus,2026-12-04,confirmed,Overfull booking link.
+rest_1447,La Table d'Asten,https://www.asten-restaurant.fr/,zenchef,https://www.asten-restaurant.fr/,2026-12-04,confirmed,Zenchef widget embedded on the site (Réserver une table).
+rest_1296,Les Terraillers,https://bookings.zenchef.com/results?rid=359970&fullscreen=1&lang=en,zenchef,https://www.lesterraillers.fr/en/,2026-12-04,confirmed,Phone and email also accepted.
+rest_1116,Le Mascaret,https://module.lafourchette.com/fr_FR/module/387-23f07,thefork,https://lemascaret.fr/,2026-12-04,confirmed,"Site says book via its website, TheFork or phone; the site menu links a LaFourchette (TheFork) module."

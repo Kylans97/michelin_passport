@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_1251,Rouge,Nîmes,FR,https://www.margaret-hotelchouleur.com,1,yes,yes,yes
+rest_1252,Skab,Nîmes,FR,https://www.restaurant-skab.fr/,1,yes,yes,yes
+rest_1523,Auberge du Pont d'Acigné,Noyal-sur-Vilaine,FR,https://lepontdacigne.com/,1,yes,yes,yes
+rest_1068,La Fourchette des Ducs,Obernai,FR,https://lafourchettedesducs.com/,2,yes,yes,yes
+rest_1067,Thierry Schwartz - Table Naturelle,Obernai,FR,https://www.thierry-schwartz.fr/,1,yes,yes,yes
+rest_1525,La Verrière,Olmeto,FR,https://www.hotel-marinca.com/la-verriere,1,yes,yes,yes
+rest_1526,Château d'Origny,Ouches,FR,https://www.chateaudorigny.com,1,yes,yes,yes
+rest_1409,Troisgros - Le Bois sans Feuilles,Ouches,FR,https://www.troisgros.fr/,3,yes,yes,yes
+rest_0998,114 Faubourg,Paris,FR,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,1,yes,yes,yes
+rest_0954,Accents Table Bourse,Paris,FR,https://accents-restaurant.com,1,yes,yes,yes
+rest_0948,Agapé,Paris,FR,https://agape-paris.fr/,1,yes,yes,yes
+rest_1041,Aida,Paris,FR,,1,yes,yes,yes
+rest_0961,Akrame,Paris,FR,https://www.akrame.com/,1,yes,yes,yes
+rest_1021,Alan Geaam,Paris,FR,https://restaurant.alangeaam.fr/,1,yes,yes,yes
+rest_1017,Aldehyde,Paris,FR,https://aldehyde.paris/,1,yes,yes,yes
+rest_1410,Alléno Paris au Pavillon Ledoyen,Paris,FR,https://www.yannick-alleno.com/les-etablissements-du-groupe/alleno-paris,3,yes,yes,yes
+rest_0977,Alliance,Paris,FR,https://www.restaurant-alliance.fr/,2,yes,yes,yes
+rest_1528,Amâlia,Paris,FR,https://amaliarestaurant.com,1,yes,yes,yes
+rest_0008,Anne,Paris,FR,https://www.pavillon-de-la-reine.com/restaurant,1,yes,yes,yes
+rest_0942,Anona,Paris,FR,https://www.anona.fr/,1,yes,yes,yes
+rest_1529,Apicius,Paris,FR,https://restaurant-apicius.com/,1,yes,yes,yes
+rest_0992,Armani Ristorante,Paris,FR,https://www.armani.com/fr-ch/armani-restaurant/experience/emporio-armani-caffe-ristorante-paris/,1,yes,yes,yes
+rest_0327,Arpège,Paris,FR,https://www.alain-passard.com/,3,yes,yes,yes
+rest_0988,Astrance,Paris,FR,https://www.astranceparis.fr,1,yes,yes,yes
+rest_1527,AT,Paris,FR,https://www.atsushitanaka.com/,1,yes,yes,yes

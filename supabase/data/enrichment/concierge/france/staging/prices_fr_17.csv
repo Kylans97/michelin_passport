@@ -1,0 +1,94 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1004,Hakuba,dinner_menu,Menu Yume,420.00,€,,,,,https://www.chevalblanc.com/fr/maison/paris/restaurants-et-bars/hakuba/,2026-12-04,confirmed,"Supplements: temaki oursin +30 €, truffe +95 €. Dinner only."
+rest_1014,HANADA,other,Omakase du Chef,350.00,€,,,,,https://sushihanada.com,2026-12-04,confirmed,"""Menu unique""; the site says a new omakase each evening."
+rest_1007,Il Carpaccio,other,Menu L'Incontro,175.00,€,5,yes,,,https://restaurantsandbars.accor.com/fr/restaurant/A5D5_R001,2026-12-04,confirmed,"""en 5 services 175€ par personne""; service not stated."
+rest_1007,Il Carpaccio,other,Le Menu des Chefs,230.00,€,8,,,,https://restaurantsandbars.accor.com/fr/restaurant/A5D5_R001,2026-12-04,confirmed,"""En 8 services 230€""; service not stated."
+rest_1007,Il Carpaccio,lunch_menu,Menu Déjeuner,80.00,€,,yes,,,https://restaurantsandbars.accor.com/fr/restaurant/A5D5_R001,2026-12-04,confirmed,
+rest_0984,Imperial Treasure,lunch_menu,Menu déjeuner en 6 temps,86.00,€,6,yes,no,,https://www.imperialtreasure.com/france/resources/ck/files/menu/Menu%20IT%20Paris%202026.pdf,2026-12-04,confirmed,Available daily until 14h00.
+rest_0984,Imperial Treasure,pairing,Accord mets & vins (menu déjeuner),44.00,€,,,,,https://www.imperialtreasure.com/france/,2026-12-04,confirmed,Homepage: pairing option for 44€; menu PDF shows the lunch menu with pairing at 130€.
+rest_0984,Imperial Treasure,other,Menu Imperial Signature en 8 temps,175.00,€,8,yes,,,https://www.imperialtreasure.com/france/resources/ck/files/menu/Menu%20IT%20Paris%202026.pdf,2026-12-04,confirmed,Minimum 2 persons; lunch and dinner. With wine pairing 240€.
+rest_0984,Imperial Treasure,other,Menu Imperial Signature en 8 temps avec accord mets & vins,240.00,€,8,yes,yes,,https://www.imperialtreasure.com/france/resources/ck/files/menu/Menu%20IT%20Paris%202026.pdf,2026-12-04,confirmed,Menu including wine pairing; minimum 2 persons.
+rest_0984,Imperial Treasure,other,Menu Trésor Impérial en 10 temps,258.00,€,10,yes,,,https://www.imperialtreasure.com/france/resources/ck/files/menu/Menu%20IT%20Paris%202026.pdf,2026-12-04,confirmed,Lunch and dinner. With wine pairing 300€.
+rest_0984,Imperial Treasure,other,Menu Trésor Impérial en 10 temps avec accord mets & vins,300.00,€,10,yes,yes,,https://www.imperialtreasure.com/france/resources/ck/files/menu/Menu%20IT%20Paris%202026.pdf,2026-12-04,confirmed,Menu including wine pairing.
+rest_0937,Irwin,lunch_menu,Mesnil,75.00,€,3,,,,https://cdn.prod.website-files.com/67bbea7673bb0e445eeccccd/6a0c6e1bff06e240cf72dd51_LA%20CARTE%20BASE%20(5).pdf,2026-12-04,confirmed,"""Servi uniquement le midi, hors jours fériés."" Prix net TTC, service inclus."
+rest_0937,Irwin,other,Rue du Bac,130.00,€,5,,,,https://cdn.prod.website-files.com/67bbea7673bb0e445eeccccd/6a0c6e1bff06e240cf72dd51_LA%20CARTE%20BASE%20(5).pdf,2026-12-04,confirmed,
+rest_0937,Irwin,other,Quai de Conti,175.00,€,7,,,,https://cdn.prod.website-files.com/67bbea7673bb0e445eeccccd/6a0c6e1bff06e240cf72dd51_LA%20CARTE%20BASE%20(5).pdf,2026-12-04,confirmed,
+rest_0945,Jacques Faussat,lunch_menu,Menu de saison (déjeuner),60.00,€,3,,,,https://www.jacquesfaussat.com/menus/,2026-12-04,confirmed,"""60 € au déjeuner - 80 € au dîner""; listed under ""Du Lundi au Vendredi""."
+rest_0945,Jacques Faussat,dinner_menu,Menu de saison (dîner),80.00,€,3,,,,https://www.jacquesfaussat.com/menus/,2026-12-04,confirmed,
+rest_0945,Jacques Faussat,other,Menu Découverte,110.00,€,4,,,,https://www.jacquesfaussat.com/menus/,2026-12-04,confirmed,For all guests at the table.
+rest_0945,Jacques Faussat,pairing,Accord mets-vins (Menu Découverte),55.00,€,,,,,https://www.jacquesfaussat.com/menus/,2026-12-04,confirmed,
+rest_1000,Jin,lunch_menu,Menu Dégustation,150.00,€,,,,,https://jin-paris.com/,2026-12-04,confirmed,
+rest_1000,Jin,lunch_menu,Menu Déjeuner,120.00,€,,,,,https://jin-paris.com/,2026-12-04,confirmed,
+rest_1000,Jin,dinner_menu,Menu JIN,250.00,€,,,,,https://jin-paris.com/,2026-12-04,confirmed,
+rest_0973,Kei,lunch_menu,Menu Découverte,195.00,€,,,,,https://restaurant-kei.fr/pages/degustations-et-menus,2026-12-04,confirmed,"""Uniquement vendredi et samedi au déjeuner"". Prix sous réserve de modifications."
+rest_0973,Kei,other,Menu Dégustation,290.00,€,,,,,https://restaurant-kei.fr/pages/degustations-et-menus,2026-12-04,confirmed,"""Sauf vendredi et samedi au dîner"""
+rest_0973,Kei,other,Menu Prestige,395.00,€,,,,,https://restaurant-kei.fr/pages/degustations-et-menus,2026-12-04,confirmed,Service not stated.
+rest_0973,Kei,other,Menu Horizon,460.00,€,,,,,https://restaurant-kei.fr/pages/degustations-et-menus,2026-12-04,confirmed,Service not stated.
+rest_0973,Kei,other,Menu Grand Horizon,580.00,€,,,,,https://restaurant-kei.fr/pages/degustations-et-menus,2026-12-04,confirmed,Service not stated.
+rest_1010,L'Abysse Paris,lunch_menu,Menu Saiho-ji,115,none,,,,,https://cdn.prod.website-files.com/66daade3585c0d5f40bc4f5c/6afad080ef867c3b4c04d13c_WEB%20Menu%20d%C3%A9jeuner%20ABYSSE%20FR.pdf,2026-12-04,confirmed,"""Uniquement au déjeuner"". No currency sign on the PDF."
+rest_1010,L'Abysse Paris,pairing,Accords découverte (Saiho-ji),60,none,,,,,https://cdn.prod.website-files.com/66daade3585c0d5f40bc4f5c/6afad080ef867c3b4c04d13c_WEB%20Menu%20d%C3%A9jeuner%20ABYSSE%20FR.pdf,2026-12-04,confirmed,
+rest_1010,L'Abysse Paris,pairing,Accords d'exception (Saiho-ji),150,none,,,,,https://cdn.prod.website-files.com/66daade3585c0d5f40bc4f5c/6afad080ef867c3b4c04d13c_WEB%20Menu%20d%C3%A9jeuner%20ABYSSE%20FR.pdf,2026-12-04,confirmed,
+rest_1010,L'Abysse Paris,other,Menu Collection,260,none,,,,,https://cdn.prod.website-files.com/66daade3585c0d5f40bc4f5c/6afc114caf1476d01d214ff4_WEB%20Menu%20ABYSSE%20FR%20(2).pdf,2026-12-04,confirmed,"Collection of nigiri in fourteen movements. Prices of the Keitaku-En and Omakase menus not legible in the PDF text, so not recorded."
+rest_1010,L'Abysse Paris,pairing,Accords découverte Keitaku-en,130,none,,,,,https://cdn.prod.website-files.com/66daade3585c0d5f40bc4f5c/6afc114caf1476d01d214ff4_WEB%20Menu%20ABYSSE%20FR%20(2).pdf,2026-12-04,confirmed,
+rest_1010,L'Abysse Paris,pairing,Accords découverte Collection,110,none,,,,,https://cdn.prod.website-files.com/66daade3585c0d5f40bc4f5c/6afc114caf1476d01d214ff4_WEB%20Menu%20ABYSSE%20FR%20(2).pdf,2026-12-04,confirmed,
+rest_1010,L'Abysse Paris,pairing,Accords découverte Omakase,180,none,,,,,https://cdn.prod.website-files.com/66daade3585c0d5f40bc4f5c/6afc114caf1476d01d214ff4_WEB%20Menu%20ABYSSE%20FR%20(2).pdf,2026-12-04,confirmed,
+rest_1010,L'Abysse Paris,pairing,Accords exception Keitaku-en,280,none,,,,,https://cdn.prod.website-files.com/66daade3585c0d5f40bc4f5c/6afc114caf1476d01d214ff4_WEB%20Menu%20ABYSSE%20FR%20(2).pdf,2026-12-04,confirmed,
+rest_1010,L'Abysse Paris,pairing,Accords exception Collection,220,none,,,,,https://cdn.prod.website-files.com/66daade3585c0d5f40bc4f5c/6afc114caf1476d01d214ff4_WEB%20Menu%20ABYSSE%20FR%20(2).pdf,2026-12-04,confirmed,
+rest_1010,L'Abysse Paris,pairing,Accords exception Omakase,390,none,,,,,https://cdn.prod.website-files.com/66daade3585c0d5f40bc4f5c/6afc114caf1476d01d214ff4_WEB%20Menu%20ABYSSE%20FR%20(2).pdf,2026-12-04,confirmed,
+rest_1012,L'Ambroisie,other,Notre Menu (huit étapes),410,EUR,8,yes,,,https://www.ambroisie-paris.com/,2026-12-04,confirmed,"""410 Euros par convive, pour l'ensemble de la table""; service not stated."
+rest_1036,L'Archeste,other,Menu Prestige,250.00,EUR,5,,,,https://www.archeste.fr/menus-carte/,2026-12-04,confirmed,"Soir et samedi midi. 2 entrées, poisson, viande, desserts."
+rest_1036,L'Archeste,other,Menu Dégustation,175.00,EUR,5,,,,https://www.archeste.fr/menus-carte/,2026-12-04,confirmed,Soir et samedi midi.
+rest_1036,L'Archeste,other,Menu Découverte,120.00,EUR,3,,,,https://www.archeste.fr/menus-carte/,2026-12-04,confirmed,"Soir et samedi midi, uniquement sur réservation (sauf samedi)."
+rest_1036,L'Archeste,other,Menu Découverte Homard,180.00,EUR,3,,,,https://www.archeste.fr/menus-carte/,2026-12-04,confirmed,"Soir et samedi midi, uniquement sur réservation (sauf samedi)."
+rest_1036,L'Archeste,lunch_menu,Menu Déjeuner,90.00,EUR,3,,,,https://www.archeste.fr/menus-carte/,2026-12-04,confirmed,Midi jeudi et vendredi; same menu for the whole table.
+rest_1036,L'Archeste,lunch_menu,Menu Dégustation Midi,150.00,EUR,5,,,,https://www.archeste.fr/menus-carte/,2026-12-04,confirmed,Midi jeudi et vendredi.
+rest_1036,L'Archeste,lunch_menu,Menu Prestige du midi,220.00,EUR,5,,,,https://www.archeste.fr/menus-carte/,2026-12-04,confirmed,Midi jeudi et vendredi.
+rest_1036,L'Archeste,pairing,Accord Mets et 5 Vins,110.00,EUR,,,,,https://www.archeste.fr/menus-carte/,2026-12-04,confirmed,
+rest_1036,L'Archeste,pairing,Accord Mets et 3 Vins,75.00,EUR,,,,,https://www.archeste.fr/menus-carte/,2026-12-04,confirmed,
+rest_1036,L'Archeste,pairing,Accord Mets et 3 sans alcool,45.00,EUR,,,,,https://www.archeste.fr/menus-carte/,2026-12-04,confirmed,
+rest_1531,L'Atelier de Joël Robuchon - Étoile,lunch_menu,Menu 52,52,€,,,,,https://atelier-robuchon-etoile.com/en/menu/,2026-12-04,confirmed,"Amuse-bouche, 1 starter, 1 dish, cheese or dessert. Menus served only at lunch."
+rest_1531,L'Atelier de Joël Robuchon - Étoile,lunch_menu,Menu 72,72,€,,,,,https://atelier-robuchon-etoile.com/en/menu/,2026-12-04,confirmed,"Amuse-bouche, 2 starters, 1 dish, cheese or dessert, coffee or tea."
+rest_1531,L'Atelier de Joël Robuchon - Étoile,lunch_menu,Menu 92,92,€,,,,,https://atelier-robuchon-etoile.com/en/menu/,2026-12-04,confirmed,"Amuse-bouche, 2 starters, 2 dishes, cheese or dessert, coffee or tea."
+rest_1531,L'Atelier de Joël Robuchon - Étoile,other,Menu Signature,220,€,,yes,,,https://atelier-robuchon-etoile.com/en/menu/,2026-12-04,confirmed,
+rest_1531,L'Atelier de Joël Robuchon - Étoile,other,Vegetarian Menu,99,€,,yes,,,https://atelier-robuchon-etoile.com/en/menu/,2026-12-04,confirmed,
+rest_1427,L'Oiseau Blanc,lunch_menu,L'Envol de saison,125,€,,yes,,,https://qrco.de/bghaxG,2026-12-04,confirmed,Lunch only 12h to 13h; not available weekends and holidays (main page).
+rest_1427,L'Oiseau Blanc,other,Le Grand Voyage,425,€,8,yes,,,https://qrco.de/bghb9i,2026-12-04,confirmed,Served 12h to 13h and 19h to 21h for the whole table.
+rest_1428,L'Orangerie,dinner_menu,L'automne en six temps,310,EUR,6,,,,https://www.fourseasons.com/fr/paris/dining/menus/lorangerie-six-course-menu/,2026-12-04,confirmed,Servi pour l'ensemble de la table.
+rest_1428,L'Orangerie,pairing,Accord mets & vins traditionnel (six temps),205,EUR,,,,,https://www.fourseasons.com/fr/paris/dining/menus/lorangerie-six-course-menu/,2026-12-04,confirmed,
+rest_1428,L'Orangerie,pairing,Accord mets & vins prestige (six temps),340,EUR,,,,,https://www.fourseasons.com/fr/paris/dining/menus/lorangerie-six-course-menu/,2026-12-04,confirmed,
+rest_1428,L'Orangerie,dinner_menu,L'automne en neuf temps,395,EUR,9,,,,https://www.fourseasons.com/fr/paris/dining/menus/lorangerie-nine-course-menu/,2026-12-04,confirmed,Servi pour l'ensemble de la table.
+rest_1428,L'Orangerie,pairing,Accord mets & vins traditionnel (neuf temps),240,EUR,,,,,https://www.fourseasons.com/fr/paris/dining/menus/lorangerie-nine-course-menu/,2026-12-04,confirmed,
+rest_1428,L'Orangerie,pairing,Accord mets & vins prestige (neuf temps),370,EUR,,,,,https://www.fourseasons.com/fr/paris/dining/menus/lorangerie-nine-course-menu/,2026-12-04,confirmed,
+rest_0972,La Grande Table du Plaza Athénée,lunch_menu,"Le Déjeuner, Le Menu",190,€,3,,yes,,https://www.dorchestercollection.com/fr/paris/hotel-plaza-athenee/restaurants-bars/la-grande-table-du-plaza-athenee/la-grande-table-dejeuner,2026-12-04,confirmed,"""Coupe de champagne, eaux minérales & boissons chaudes incluses."""
+rest_0972,La Grande Table du Plaza Athénée,dinner_menu,"Les Quatre Saisons, expérience végétale",275,€,,,,,https://www.dorchestercollection.com/fr/paris/hotel-plaza-athenee/restaurants-bars/la-grande-table-du-plaza-athenee/la-grande-table-diner,2026-12-04,confirmed,Served on request. Price of Les Agapes menu not shown in the page text.
+rest_0974,La Scène,lunch_menu,Un résumé en 4 actes,145,€,4,,,,https://www.la-scene.paris/wp-content/uploads/2026/08/Carte-LS-2026.pdf,2026-12-04,confirmed,
+rest_0974,La Scène,other,La version originale en 7 actes,290,€,7,,,,https://www.la-scene.paris/wp-content/uploads/2026/08/Carte-LS-2026.pdf,2026-12-04,confirmed,
+rest_0974,La Scène,pairing,Accord mets et vins (7 actes),195,€,,,,,https://www.la-scene.paris/wp-content/uploads/2026/08/Carte-LS-2026.pdf,2026-12-04,confirmed,
+rest_0974,La Scène,other,La riche histoire en 10 actes,365,€,10,,,,https://www.la-scene.paris/wp-content/uploads/2026/08/Carte-LS-2026.pdf,2026-12-04,confirmed,
+rest_0974,La Scène,pairing,Accord mets et vins (10 actes),235,€,,,,,https://www.la-scene.paris/wp-content/uploads/2026/08/Carte-LS-2026.pdf,2026-12-04,confirmed,
+rest_0999,Lasserre,dinner_menu,Menu de saison,185,€,4,,,,https://www.restaurant-lasserre.com/fr/notre-carte,2026-12-04,confirmed,Dinner only restaurant.
+rest_0999,Lasserre,pairing,Accord mets et vins (Menu de saison),125,€,,,,,https://www.restaurant-lasserre.com/fr/notre-carte,2026-12-04,confirmed,
+rest_0999,Lasserre,dinner_menu,Menu Dégustation,225,€,6,,,,https://www.restaurant-lasserre.com/fr/notre-carte,2026-12-04,confirmed,
+rest_0999,Lasserre,pairing,Accord mets et vins (Menu Dégustation),165,€,,,,,https://www.restaurant-lasserre.com/fr/notre-carte,2026-12-04,confirmed,
+rest_0999,Lasserre,dinner_menu,Menu Héritage,335,€,4,,,,https://www.restaurant-lasserre.com/fr/notre-carte,2026-12-04,confirmed,
+rest_0970,Le Baudelaire,dinner_menu,Terre,125,€,,,,,https://www.menumodo.com/app.php/viewer/outlet/13527?lang=fr&tags=g&designID=burg,2026-12-04,confirmed,"Dinner only restaurant. Wine pairing +65€, alcohol-free +50€."
+rest_0970,Le Baudelaire,pairing,Accord mets & vins (Terre),65,€,,,,,https://www.menumodo.com/app.php/viewer/outlet/13527?lang=fr&tags=g&designID=burg,2026-12-04,confirmed,
+rest_0970,Le Baudelaire,dinner_menu,Matière & Marée,165,€,,,,,https://www.menumodo.com/app.php/viewer/outlet/13527?lang=fr&tags=g&designID=burg,2026-12-04,confirmed,"Wine pairing +90€, alcohol-free +80€."
+rest_0970,Le Baudelaire,pairing,Accord mets & vins (Matière & Marée),90,€,,,,,https://www.menumodo.com/app.php/viewer/outlet/13527?lang=fr&tags=g&designID=burg,2026-12-04,confirmed,
+rest_0970,Le Baudelaire,dinner_menu,Signature iodée,195,€,,,,,https://www.menumodo.com/app.php/viewer/outlet/13527?lang=fr&tags=g&designID=burg,2026-12-04,confirmed,"Wine pairing +120€, alcohol-free +110€."
+rest_0970,Le Baudelaire,pairing,Accords mets & vins (Signature iodée),120,€,,,,,https://www.menumodo.com/app.php/viewer/outlet/13527?lang=fr&tags=g&designID=burg,2026-12-04,confirmed,
+rest_1003,Le Cinq,dinner_menu,Découverte des saveurs de Christian Le Squer,640,EUR,,,no,,https://www.fourseasons.com/fr/paris/dining/menus/le-cinq-christian-le-squer/,2026-12-04,confirmed,"""(hors boissons)"""
+rest_0979,Le Clarence,lunch_menu,Menu Déjeuner en 3 séquences,150,€,3,yes,,,https://www.le-clarence.paris/la-table/,2026-12-04,confirmed,Mardi au vendredi.
+rest_0979,Le Clarence,lunch_menu,Menu Le Clarence en 4 séquences (déjeuner),250,€,4,yes,,,https://www.le-clarence.paris/la-table/,2026-12-04,confirmed,
+rest_0979,Le Clarence,lunch_menu,Menu Inspiration en 6 séquences (déjeuner),380,€,6,yes,,,https://www.le-clarence.paris/la-table/,2026-12-04,confirmed,
+rest_0979,Le Clarence,dinner_menu,Menu Le Clarence en 4 séquences (dîner),280,€,4,yes,,,https://www.le-clarence.paris/la-table/,2026-12-04,confirmed,
+rest_0979,Le Clarence,dinner_menu,Menu Inspiration en 6 séquences (dîner),430,€,6,yes,,,https://www.le-clarence.paris/la-table/,2026-12-04,confirmed,
+rest_0979,Le Clarence,pairing,"Accords Clarence, menu en 3 séquences (déjeuner)",110,€,,yes,,from,https://www.le-clarence.paris/la-table/,2026-12-04,confirmed,"""A partir de""; en supplément du prix du menu."
+rest_0979,Le Clarence,pairing,"Accords Clarence, menu en 4 séquences",140,€,,yes,,from,https://www.le-clarence.paris/la-table/,2026-12-04,confirmed,"""A partir de""; en supplément du prix du menu."
+rest_0979,Le Clarence,pairing,"Accords Clarence, menu en 6 séquences",210,€,,yes,,from,https://www.le-clarence.paris/la-table/,2026-12-04,confirmed,"""A partir de""; en supplément du prix du menu."
+rest_0979,Le Clarence,pairing,"Accords Inspiration, menu en 3 séquences (déjeuner)",390,€,,yes,,from,https://www.le-clarence.paris/la-table/,2026-12-04,confirmed,"""A partir de""; en supplément du prix du menu."
+rest_0979,Le Clarence,pairing,"Accords Inspiration, menu en 4 séquences",450,€,,yes,,from,https://www.le-clarence.paris/la-table/,2026-12-04,confirmed,"""A partir de""; en supplément du prix du menu."
+rest_0979,Le Clarence,pairing,"Accords Inspiration, menu en 6 séquences",510,€,,yes,,from,https://www.le-clarence.paris/la-table/,2026-12-04,confirmed,"""A partir de""; en supplément du prix du menu."
+rest_0939,Le Faham,lunch_menu,Menu Découverte,54,€,3,,,,https://redirect.tiptoque.com/FAH1MENU/FAH1MENU,2026-12-04,confirmed,"Mercredi au vendredi midi, hors jours fériés."
+rest_0939,Le Faham,other,Menu Insulaire,118,€,4,,,,https://redirect.tiptoque.com/FAH1MENU/FAH1MENU,2026-12-04,confirmed,
+rest_0939,Le Faham,other,Menu Envol,162,€,6,,,,https://redirect.tiptoque.com/FAH1MENU/FAH1MENU,2026-12-04,confirmed,

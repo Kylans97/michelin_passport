@@ -1,0 +1,6 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1160,Ursus,2017-01-01,year,"En 2017, de retour à Tignes, il réalise son rêve en ouvrant son propre restaurant au cœur du projet familial : Ursus est né.",https://maison-bouvier.com/restaurant-ursus/,2026-12-04,confirmed,
+rest_1340,Shanael,2025-01-01,year,"SHANAEL, fondé en 2025",https://www.shanael.com/,2026-12-04,confirmed,
+rest_1314,Michel Sarran,1995-01-01,year,avant de s'installer à Toulouse en 1995,https://www.michel-sarran.com/fr/le-restaurant/,2026-12-04,confirmed,Site also prints © 1995 - 2026; the sentence says the chef settled in Toulouse in 1995
+rest_1315,Stéphane Tournié - Les Jardins de l'Opéra,2006-01-01,year,"Depuis 2006, le chef Stéphane Tournié y signe une grande cuisine du Sud-Ouest",https://lesjardinsdelopera.fr/,2026-12-04,unclear,"States since when the chef cooks here, not explicitly the opening of the restaurant"
+rest_1570,Frédéric Molina à Forêt Ivre,2025-01-01,year,"La création en 2025 de Forêt Ivre, à moins d’un km du Moulin",https://maisonmolina.fr/la-carte-de-foret-ivre/,2026-12-04,confirmed,New site of the chef's restaurant

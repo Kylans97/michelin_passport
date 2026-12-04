@@ -1,0 +1,43 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1207,Auberge de Montfleury,,,,No stated deep feature on the site,,2026-12-04,
+rest_1560,La Table d'Armante,dogs_welcome,no,text,Les animaux ne sont pas admis.,https://almae-collection.com/armancette/restaurants/la-table-darmante/,2026-12-04,
+rest_1560,La Table d'Armante,wheelchair_access,yes,text,Notre restaurant est accessible aux personnes à mobilité réduite.,https://almae-collection.com/armancette/restaurants/la-table-darmante/,2026-12-04,
+rest_1560,La Table d'Armante,has_rooms,yes,text,"La Table d'Armante, restaurant gastronomique de l'hôtel Armancette",https://almae-collection.com/armancette/restaurants/la-table-darmante/,2026-12-04,Hotel restaurant; the view of the Mont Blanc range is stated but mountains are not a listed view value
+rest_1430,Maison Ronan Kervarrec,dress_code,smart,text,"vous êtes toujours le bienvenu à la table de RONAN KERVARREC si votre tenue est correcte. (Chemise et pantalon long, jupe et robe.",https://maisonkervarrec.com/fr/carte-menus.html,2026-12-04,"No shorts, sportswear or beach sandals"
+rest_1430,Maison Ronan Kervarrec,wheelchair_access,yes,text,Accès aux personnes à mobilité réduite,https://maisonkervarrec.com/fr/,2026-12-04,
+rest_1430,Maison Ronan Kervarrec,has_rooms,yes,text,Poursuivez votre expérience gastronomique en séjournant sur place dans une des 5 chambres.,https://maisonkervarrec.com/fr/,2026-12-04,
+rest_1430,Maison Ronan Kervarrec,own_produce,yes,text,"Fruits, Légumes, Herbes : Jardin et Herbier de la Maison Kervarrec (35)",https://maisonkervarrec.com/fr/carte-menus.html,2026-12-04,
+rest_1240,La Belle Vie,has_rooms,yes,text,7 Chambres et Pavillons,https://www.labellevie-hotel.com/menus,2026-12-04,Hôtel La Belle Vie
+rest_1224,Le Saint Hilaire,open_kitchen,yes,text,La cuisine ouverte offre un lien direct avec la brigade en action,https://lesainthilaire.com/fr/terrasse-salle-a-manger-et-esprit-du-service.html,2026-12-04,
+rest_1293,Le Cap,view,water,text,un dîner romantique sur notre terrasse face à la mer,https://www.fourseasons.com/fr/capferrat/dining/restaurants/le_cap/,2026-12-04,
+rest_1293,Le Cap,own_produce,yes,text,au rythme des saisons et des récoltes de notre potager,https://www.fourseasons.com/fr/capferrat/dining/restaurants/le_cap/,2026-12-04,
+rest_1293,Le Cap,has_rooms,yes,text,"Nous vous remercions de l’intérêt que vous portez au Grand-Hôtel du Cap-Ferrat, A Four Seasons Hotel.",https://www.fourseasons.com/fr/capferrat/dining/restaurants/le_cap/,2026-12-04,Hotel restaurant
+rest_1222,L'Auberge Saint Jean,view,water,text,"un cadre à la fois contemporain et chaleureux, offrant une vue imprenable sur la Dordogne",https://www.aubergesaintjean.com/,2026-12-04,River view
+rest_1222,L'Auberge Saint Jean,wheelchair_access,yes,text,Accès aux personnes à mobilité réduite,https://www.aubergesaintjean.com/,2026-12-04,
+rest_1360,Le Kaïku,dogs_welcome,no,text,Nous ne proposons pas de menu enfant. Animaux non acceptés.,https://www.kaiku.fr/,2026-12-04,
+rest_1144,La Mare aux Oiseaux,has_rooms,yes,text,"Des maisonnettes à têtes de chaume, des chambres sur pilotis en bordure de marais",https://mareauxoiseaux.fr/fr/,2026-12-04,
+rest_1204,Le Petit Léon,,,,No stated deep feature on the site,,2026-12-04,
+rest_1561,Intuition,wheelchair_access,no,text,"La salle de restaurant, située à l’étage, ne dispose pas d’un accès pour les personnes à mobilité réduite.",https://www.restaurant-intuition.fr/,2026-12-04,
+rest_1139,Le Saint Placide,,,,No stated deep feature on the site,,2026-12-04,
+rest_1167,René et Maxime Meilleur,has_rooms,yes,text,"Huit chambres et sept suites cocon, l’esprit montagnard chevillé aux poutres",https://www.la-bouitte.com/fr/,2026-12-04,
+rest_1166,Le Clocher des Pères,dogs_welcome,no,text,L'établissement n'accueille pas les animaux.,https://www.chambres-d-hote-maurienne-le-clocher-des-peres.fr/fr/m_1_accueil.php,2026-12-04,
+rest_1166,Le Clocher des Pères,has_rooms,yes,text,Au rez de chaussée un restaurant d’une quinzaine de couverts et à l’étage 3 chambres d’hôtes,https://www.chambres-d-hote-maurienne-le-clocher-des-peres.fr/fr/m_1_accueil.php,2026-12-04,
+rest_1218,Le Gindreau,wine_by_glass,yes,text,"des propositions de vins au verre, renouvelées régulièrement, viennent enrichir cette aventure gustative unique.",https://www.legindreau.com/restaurant,2026-12-04,
+rest_1218,Le Gindreau,has_rooms,yes,text,une maison d’hôtes chaleureuse proposant trois appartements et une chambre d’hôtes,https://www.legindreau.com/,2026-12-04,"Guest house at 230 route de la Bastidette, separate from the restaurant"
+rest_1136,Le Coquillage,view,water,text,"Les fenêtres de la salle à manger sont comme de véritables tableaux qui cadrent un paysage sans cesse changeant, celui des cieux de la baie",https://www.maisons-de-bricourt.com/fr/page/le-coquillage,2026-12-04,Bay view
+rest_1136,Le Coquillage,own_produce,yes,text,"vous perdre entre les pierres levées du Potager Celtique où poussent les herbes aromatiques, découvrir la serre",https://www.maisons-de-bricourt.com/fr/page/le-coquillage,2026-12-04,Kitchen garden and greenhouse on the estate
+rest_0903,Bacôve,,,,No stated deep feature on the site,,2026-12-04,
+rest_1278,La Table de Pierre,own_produce,yes,text,les herbes aromatiques cultivées dans le potager du domaine,https://www.lemasdepierre.com/restaurants-bars/,2026-12-04,Stated for all the estate restaurants
+rest_1278,La Table de Pierre,has_rooms,yes,text,La Table de Pierre est accessible aussi bien aux résidents du domaine qu’aux convives extérieurs,https://www.lemasdepierre.com/restaurants-bars/restaurant-table-de-pierre/,2026-12-04,Hotel restaurant
+rest_1359,La Table de Cédric Béchade - L'Auberge Basque,open_kitchen,yes,text,"d’un côté, les cuisines ouvertes où le ballet des aubergistes, réglé au millimètre, constitue un spectacle privilégié",https://www.aubergebasque.com/randonnees-culinaires-la-table-de-cedric/le-restaurant-etoile/,2026-12-04,
+rest_1359,La Table de Cédric Béchade - L'Auberge Basque,view,countryside,text,"ouverte sur la campagne, les montagnes et la Vallée de la Nivelle",https://www.aubergebasque.com/randonnees-culinaires-la-table-de-cedric/le-restaurant-etoile/,2026-12-04,
+rest_1359,La Table de Cédric Béchade - L'Auberge Basque,has_rooms,yes,text,ses douze chambres fraîchement rénovées par Marion,https://www.aubergebasque.com/,2026-12-04,
+rest_1562,La Pomme d'Api,has_rooms,yes,text,Le Clos Saint Yves Les chambres d'hôtes,https://www.lapommedapi.com/fr/,2026-12-04,Guest rooms of La Pomme d'Api
+rest_1133,Cédric Burtin,open_kitchen,yes,text,la cuisine ouverte invite les convives à partager l'effervescence des préparations,https://cedricburtin.com/fr/,2026-12-04,
+rest_1133,Cédric Burtin,view,water,text,"l'autre, baignée de lumière grâce à une vaste verrière, offre un cadre bucolique avec une vue sur la rivière",https://cedricburtin.com/fr/,2026-12-04,
+rest_1133,Cédric Burtin,own_produce,yes,text,"légumes et herbes aromatiques cultivés dans le potager entretenu par un jardinier à plein temps, qui alimente la cuisine du restaurant",https://cedricburtin.com/fr/,2026-12-04,
+rest_1133,Cédric Burtin,wheelchair_access,yes,text,Le restaurant dispose d’un parking et d’accès handicapés.,https://cedricburtin.com/fr/situation-et-acces.html,2026-12-04,
+rest_1255,L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid,has_rooms,yes,text,"Un véritable projet de vie, une maison de 10 chambres, un joli mas provencal et un restaurant gastronomique",https://www.aubergesaintremy.com/fr/,2026-12-04,
+rest_1563,La Table de Tourrel,,,,Site has no content for this restaurant,https://www.detourrel.com/fr/restaurant/,2026-12-04,Listed page empty
+rest_1188,Maltacina,wheelchair_access,yes,text,Accès aux personnes à mobilité réduite,https://www.maltacina.com/,2026-12-04,Listed under Services
+rest_1331,Arnaud Donckele & Maxime Frédéric at Louis Vuitton,,,,No website in the input,,2026-12-04,

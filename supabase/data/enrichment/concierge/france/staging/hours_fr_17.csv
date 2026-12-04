@@ -1,0 +1,158 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_1004,Hakuba,2,2,,,https://www.chevalblanc.com/fr/maison/paris/restaurants-et-bars/hakuba/,2026-12-04,confirmed,"Days only, no times: ""Ouverture du mardi au samedi soir inclus pour le dîner uniquement."""
+rest_1004,Hakuba,3,2,,,https://www.chevalblanc.com/fr/maison/paris/restaurants-et-bars/hakuba/,2026-12-04,confirmed,"Days only, no times: ""Ouverture du mardi au samedi soir inclus pour le dîner uniquement."""
+rest_1004,Hakuba,4,2,,,https://www.chevalblanc.com/fr/maison/paris/restaurants-et-bars/hakuba/,2026-12-04,confirmed,"Days only, no times: ""Ouverture du mardi au samedi soir inclus pour le dîner uniquement."""
+rest_1004,Hakuba,5,2,,,https://www.chevalblanc.com/fr/maison/paris/restaurants-et-bars/hakuba/,2026-12-04,confirmed,"Days only, no times: ""Ouverture du mardi au samedi soir inclus pour le dîner uniquement."""
+rest_1004,Hakuba,6,2,,,https://www.chevalblanc.com/fr/maison/paris/restaurants-et-bars/hakuba/,2026-12-04,confirmed,"Days only, no times: ""Ouverture du mardi au samedi soir inclus pour le dîner uniquement."""
+rest_1007,Il Carpaccio,2,1,12:00,14:30,https://restaurantsandbars.accor.com/fr/restaurant/A5D5_R001,2026-12-04,confirmed,Closed 24/12/2026 and 30/12/2026
+rest_1007,Il Carpaccio,3,1,12:00,14:30,https://restaurantsandbars.accor.com/fr/restaurant/A5D5_R001,2026-12-04,confirmed,Closed 24/12/2026 and 30/12/2026
+rest_1007,Il Carpaccio,4,1,12:00,14:30,https://restaurantsandbars.accor.com/fr/restaurant/A5D5_R001,2026-12-04,confirmed,Closed 24/12/2026 and 30/12/2026
+rest_1007,Il Carpaccio,5,1,12:00,14:30,https://restaurantsandbars.accor.com/fr/restaurant/A5D5_R001,2026-12-04,confirmed,Closed 24/12/2026 and 30/12/2026
+rest_1007,Il Carpaccio,2,2,19:00,22:30,https://restaurantsandbars.accor.com/fr/restaurant/A5D5_R001,2026-12-04,confirmed,Closed 24/12/2026 and 30/12/2026
+rest_1007,Il Carpaccio,3,2,19:00,22:30,https://restaurantsandbars.accor.com/fr/restaurant/A5D5_R001,2026-12-04,confirmed,Closed 24/12/2026 and 30/12/2026
+rest_1007,Il Carpaccio,4,2,19:00,22:30,https://restaurantsandbars.accor.com/fr/restaurant/A5D5_R001,2026-12-04,confirmed,Closed 24/12/2026 and 30/12/2026
+rest_1007,Il Carpaccio,5,2,19:00,22:30,https://restaurantsandbars.accor.com/fr/restaurant/A5D5_R001,2026-12-04,confirmed,Closed 24/12/2026 and 30/12/2026
+rest_1007,Il Carpaccio,6,2,19:00,22:30,https://restaurantsandbars.accor.com/fr/restaurant/A5D5_R001,2026-12-04,confirmed,Closed 24/12/2026 and 30/12/2026
+rest_0984,Imperial Treasure,2,1,12:00,14:15,https://www.imperialtreasure.com/france/restaurant/imperial_treasure_fine_chinese_cuisine_france,2026-12-04,confirmed,
+rest_0984,Imperial Treasure,3,1,12:00,14:15,https://www.imperialtreasure.com/france/restaurant/imperial_treasure_fine_chinese_cuisine_france,2026-12-04,confirmed,
+rest_0984,Imperial Treasure,4,1,12:00,14:15,https://www.imperialtreasure.com/france/restaurant/imperial_treasure_fine_chinese_cuisine_france,2026-12-04,confirmed,
+rest_0984,Imperial Treasure,5,1,12:00,14:15,https://www.imperialtreasure.com/france/restaurant/imperial_treasure_fine_chinese_cuisine_france,2026-12-04,confirmed,
+rest_0984,Imperial Treasure,2,2,18:30,22:15,https://www.imperialtreasure.com/france/restaurant/imperial_treasure_fine_chinese_cuisine_france,2026-12-04,confirmed,
+rest_0984,Imperial Treasure,3,2,18:30,22:15,https://www.imperialtreasure.com/france/restaurant/imperial_treasure_fine_chinese_cuisine_france,2026-12-04,confirmed,
+rest_0984,Imperial Treasure,4,2,18:30,22:15,https://www.imperialtreasure.com/france/restaurant/imperial_treasure_fine_chinese_cuisine_france,2026-12-04,confirmed,
+rest_0984,Imperial Treasure,5,2,18:30,22:15,https://www.imperialtreasure.com/france/restaurant/imperial_treasure_fine_chinese_cuisine_france,2026-12-04,confirmed,
+rest_0984,Imperial Treasure,6,1,12:00,15:00,https://www.imperialtreasure.com/france/restaurant/imperial_treasure_fine_chinese_cuisine_france,2026-12-04,confirmed,
+rest_0984,Imperial Treasure,7,1,12:00,15:00,https://www.imperialtreasure.com/france/restaurant/imperial_treasure_fine_chinese_cuisine_france,2026-12-04,confirmed,
+rest_0984,Imperial Treasure,6,2,18:30,22:15,https://www.imperialtreasure.com/france/restaurant/imperial_treasure_fine_chinese_cuisine_france,2026-12-04,confirmed,
+rest_0984,Imperial Treasure,7,2,18:30,22:15,https://www.imperialtreasure.com/france/restaurant/imperial_treasure_fine_chinese_cuisine_france,2026-12-04,confirmed,
+rest_1000,Jin,2,1,13:00,14:30,https://jin-paris.com/,2026-12-04,confirmed,"""Lunch 13:00–14:30 / Dinner 19:00–22:00. Closed on Sundays and Mondays."""
+rest_1000,Jin,3,1,13:00,14:30,https://jin-paris.com/,2026-12-04,confirmed,"""Lunch 13:00–14:30 / Dinner 19:00–22:00. Closed on Sundays and Mondays."""
+rest_1000,Jin,4,1,13:00,14:30,https://jin-paris.com/,2026-12-04,confirmed,"""Lunch 13:00–14:30 / Dinner 19:00–22:00. Closed on Sundays and Mondays."""
+rest_1000,Jin,5,1,13:00,14:30,https://jin-paris.com/,2026-12-04,confirmed,"""Lunch 13:00–14:30 / Dinner 19:00–22:00. Closed on Sundays and Mondays."""
+rest_1000,Jin,6,1,13:00,14:30,https://jin-paris.com/,2026-12-04,confirmed,"""Lunch 13:00–14:30 / Dinner 19:00–22:00. Closed on Sundays and Mondays."""
+rest_1000,Jin,2,2,19:00,22:00,https://jin-paris.com/,2026-12-04,confirmed,"""Lunch 13:00–14:30 / Dinner 19:00–22:00. Closed on Sundays and Mondays."""
+rest_1000,Jin,3,2,19:00,22:00,https://jin-paris.com/,2026-12-04,confirmed,"""Lunch 13:00–14:30 / Dinner 19:00–22:00. Closed on Sundays and Mondays."""
+rest_1000,Jin,4,2,19:00,22:00,https://jin-paris.com/,2026-12-04,confirmed,"""Lunch 13:00–14:30 / Dinner 19:00–22:00. Closed on Sundays and Mondays."""
+rest_1000,Jin,5,2,19:00,22:00,https://jin-paris.com/,2026-12-04,confirmed,"""Lunch 13:00–14:30 / Dinner 19:00–22:00. Closed on Sundays and Mondays."""
+rest_1000,Jin,6,2,19:00,22:00,https://jin-paris.com/,2026-12-04,confirmed,"""Lunch 13:00–14:30 / Dinner 19:00–22:00. Closed on Sundays and Mondays."""
+rest_0973,Kei,2,2,,,https://restaurant-kei.fr/pages/nous-contacter,2026-12-04,confirmed,"Conflicting lines on the contact page: ""Mardi et mercredi 19h45-20h45"" and ""Du mardi au samedi 12h30-13h15 / 19h45-20h45"". Times left empty; short windows may be seating times."
+rest_0973,Kei,3,2,,,https://restaurant-kei.fr/pages/nous-contacter,2026-12-04,confirmed,"Conflicting lines on the contact page: ""Mardi et mercredi 19h45-20h45"" and ""Du mardi au samedi 12h30-13h15 / 19h45-20h45"". Times left empty; short windows may be seating times."
+rest_0973,Kei,4,2,,,https://restaurant-kei.fr/pages/nous-contacter,2026-12-04,confirmed,"Conflicting lines on the contact page: ""Mardi et mercredi 19h45-20h45"" and ""Du mardi au samedi 12h30-13h15 / 19h45-20h45"". Times left empty; short windows may be seating times."
+rest_0973,Kei,5,2,,,https://restaurant-kei.fr/pages/nous-contacter,2026-12-04,confirmed,"Conflicting lines on the contact page: ""Mardi et mercredi 19h45-20h45"" and ""Du mardi au samedi 12h30-13h15 / 19h45-20h45"". Times left empty; short windows may be seating times."
+rest_0973,Kei,6,2,,,https://restaurant-kei.fr/pages/nous-contacter,2026-12-04,confirmed,"Conflicting lines on the contact page: ""Mardi et mercredi 19h45-20h45"" and ""Du mardi au samedi 12h30-13h15 / 19h45-20h45"". Times left empty; short windows may be seating times."
+rest_0973,Kei,2,1,,,https://restaurant-kei.fr/pages/nous-contacter,2026-12-04,unclear,"Conflicting lines on the contact page: ""Mardi et mercredi 19h45-20h45"" and ""Du mardi au samedi 12h30-13h15 / 19h45-20h45"". Times left empty; short windows may be seating times. Tuesday and Wednesday lunch are in doubt."
+rest_0973,Kei,3,1,,,https://restaurant-kei.fr/pages/nous-contacter,2026-12-04,unclear,"Conflicting lines on the contact page: ""Mardi et mercredi 19h45-20h45"" and ""Du mardi au samedi 12h30-13h15 / 19h45-20h45"". Times left empty; short windows may be seating times. Tuesday and Wednesday lunch are in doubt."
+rest_0973,Kei,4,1,,,https://restaurant-kei.fr/pages/nous-contacter,2026-12-04,unclear,"Conflicting lines on the contact page: ""Mardi et mercredi 19h45-20h45"" and ""Du mardi au samedi 12h30-13h15 / 19h45-20h45"". Times left empty; short windows may be seating times. Tuesday and Wednesday lunch are in doubt."
+rest_0973,Kei,5,1,,,https://restaurant-kei.fr/pages/nous-contacter,2026-12-04,unclear,"Conflicting lines on the contact page: ""Mardi et mercredi 19h45-20h45"" and ""Du mardi au samedi 12h30-13h15 / 19h45-20h45"". Times left empty; short windows may be seating times. Tuesday and Wednesday lunch are in doubt."
+rest_0973,Kei,6,1,,,https://restaurant-kei.fr/pages/nous-contacter,2026-12-04,unclear,"Conflicting lines on the contact page: ""Mardi et mercredi 19h45-20h45"" and ""Du mardi au samedi 12h30-13h15 / 19h45-20h45"". Times left empty; short windows may be seating times. Tuesday and Wednesday lunch are in doubt."
+rest_1010,L'Abysse Paris,1,1,12:00,14:00,https://www.yannick-alleno.com/les-etablissements-du-groupe/abysse-paris,2026-12-04,confirmed,
+rest_1010,L'Abysse Paris,2,1,12:00,14:00,https://www.yannick-alleno.com/les-etablissements-du-groupe/abysse-paris,2026-12-04,confirmed,
+rest_1010,L'Abysse Paris,3,1,12:00,14:00,https://www.yannick-alleno.com/les-etablissements-du-groupe/abysse-paris,2026-12-04,confirmed,
+rest_1010,L'Abysse Paris,4,1,12:00,14:00,https://www.yannick-alleno.com/les-etablissements-du-groupe/abysse-paris,2026-12-04,confirmed,
+rest_1010,L'Abysse Paris,5,1,12:00,14:00,https://www.yannick-alleno.com/les-etablissements-du-groupe/abysse-paris,2026-12-04,confirmed,
+rest_1010,L'Abysse Paris,1,2,19:00,21:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/abysse-paris,2026-12-04,confirmed,
+rest_1010,L'Abysse Paris,2,2,19:00,21:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/abysse-paris,2026-12-04,confirmed,
+rest_1010,L'Abysse Paris,3,2,19:00,21:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/abysse-paris,2026-12-04,confirmed,
+rest_1010,L'Abysse Paris,4,2,19:00,21:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/abysse-paris,2026-12-04,confirmed,
+rest_1010,L'Abysse Paris,5,2,19:00,21:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/abysse-paris,2026-12-04,confirmed,
+rest_1036,L'Archeste,2,2,19:30,20:30,https://www.archeste.fr/,2026-12-04,confirmed,Printed as opening hours (Horaires); one-hour windows may in practice be arrival windows.
+rest_1036,L'Archeste,3,2,19:30,20:30,https://www.archeste.fr/,2026-12-04,confirmed,Printed as opening hours (Horaires); one-hour windows may in practice be arrival windows.
+rest_1036,L'Archeste,4,1,12:30,13:30,https://www.archeste.fr/,2026-12-04,confirmed,Printed as opening hours (Horaires); one-hour windows may in practice be arrival windows.
+rest_1036,L'Archeste,5,1,12:30,13:30,https://www.archeste.fr/,2026-12-04,confirmed,Printed as opening hours (Horaires); one-hour windows may in practice be arrival windows.
+rest_1036,L'Archeste,6,1,12:30,13:30,https://www.archeste.fr/,2026-12-04,confirmed,Printed as opening hours (Horaires); one-hour windows may in practice be arrival windows.
+rest_1036,L'Archeste,4,2,19:30,20:30,https://www.archeste.fr/,2026-12-04,confirmed,Printed as opening hours (Horaires); one-hour windows may in practice be arrival windows.
+rest_1036,L'Archeste,5,2,19:30,20:30,https://www.archeste.fr/,2026-12-04,confirmed,Printed as opening hours (Horaires); one-hour windows may in practice be arrival windows.
+rest_1036,L'Archeste,6,2,19:30,20:30,https://www.archeste.fr/,2026-12-04,confirmed,Printed as opening hours (Horaires); one-hour windows may in practice be arrival windows.
+rest_0990,L'Arôme,1,1,12:00,14:00,https://larome-paris.com/,2026-12-04,confirmed,"""Fermeture samedi et dimanche"""
+rest_0990,L'Arôme,2,1,12:00,14:00,https://larome-paris.com/,2026-12-04,confirmed,"""Fermeture samedi et dimanche"""
+rest_0990,L'Arôme,3,1,12:00,14:00,https://larome-paris.com/,2026-12-04,confirmed,"""Fermeture samedi et dimanche"""
+rest_0990,L'Arôme,4,1,12:00,14:00,https://larome-paris.com/,2026-12-04,confirmed,"""Fermeture samedi et dimanche"""
+rest_0990,L'Arôme,5,1,12:00,14:00,https://larome-paris.com/,2026-12-04,confirmed,"""Fermeture samedi et dimanche"""
+rest_0990,L'Arôme,1,2,19:30,21:00,https://larome-paris.com/,2026-12-04,confirmed,"""Fermeture samedi et dimanche"""
+rest_0990,L'Arôme,2,2,19:30,21:00,https://larome-paris.com/,2026-12-04,confirmed,"""Fermeture samedi et dimanche"""
+rest_0990,L'Arôme,3,2,19:30,21:00,https://larome-paris.com/,2026-12-04,confirmed,"""Fermeture samedi et dimanche"""
+rest_0990,L'Arôme,4,2,19:30,21:00,https://larome-paris.com/,2026-12-04,confirmed,"""Fermeture samedi et dimanche"""
+rest_0990,L'Arôme,5,2,19:30,21:00,https://larome-paris.com/,2026-12-04,confirmed,"""Fermeture samedi et dimanche"""
+rest_1531,L'Atelier de Joël Robuchon - Étoile,1,1,12:00,15:00,https://atelier-robuchon-etoile.com/,2026-12-04,confirmed,
+rest_1531,L'Atelier de Joël Robuchon - Étoile,2,1,12:00,15:00,https://atelier-robuchon-etoile.com/,2026-12-04,confirmed,
+rest_1531,L'Atelier de Joël Robuchon - Étoile,3,1,12:00,15:00,https://atelier-robuchon-etoile.com/,2026-12-04,confirmed,
+rest_1531,L'Atelier de Joël Robuchon - Étoile,4,1,12:00,15:00,https://atelier-robuchon-etoile.com/,2026-12-04,confirmed,
+rest_1531,L'Atelier de Joël Robuchon - Étoile,5,1,12:00,15:00,https://atelier-robuchon-etoile.com/,2026-12-04,confirmed,
+rest_1531,L'Atelier de Joël Robuchon - Étoile,6,1,12:00,15:00,https://atelier-robuchon-etoile.com/,2026-12-04,confirmed,
+rest_1531,L'Atelier de Joël Robuchon - Étoile,7,1,12:00,15:00,https://atelier-robuchon-etoile.com/,2026-12-04,confirmed,
+rest_1531,L'Atelier de Joël Robuchon - Étoile,1,2,19:00,23:30,https://atelier-robuchon-etoile.com/,2026-12-04,confirmed,
+rest_1531,L'Atelier de Joël Robuchon - Étoile,2,2,19:00,23:30,https://atelier-robuchon-etoile.com/,2026-12-04,confirmed,
+rest_1531,L'Atelier de Joël Robuchon - Étoile,3,2,19:00,23:30,https://atelier-robuchon-etoile.com/,2026-12-04,confirmed,
+rest_1531,L'Atelier de Joël Robuchon - Étoile,4,2,19:00,23:30,https://atelier-robuchon-etoile.com/,2026-12-04,confirmed,
+rest_1531,L'Atelier de Joël Robuchon - Étoile,5,2,19:00,23:30,https://atelier-robuchon-etoile.com/,2026-12-04,confirmed,
+rest_1531,L'Atelier de Joël Robuchon - Étoile,6,2,19:00,23:30,https://atelier-robuchon-etoile.com/,2026-12-04,confirmed,
+rest_1531,L'Atelier de Joël Robuchon - Étoile,7,2,19:00,23:30,https://atelier-robuchon-etoile.com/,2026-12-04,confirmed,
+rest_1427,L'Oiseau Blanc,1,1,12:00,14:00,https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,confirmed,Menus served 12h00 to 13h00 and 19h00 to 21h00 for the whole table.
+rest_1427,L'Oiseau Blanc,2,1,12:00,14:00,https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,confirmed,Menus served 12h00 to 13h00 and 19h00 to 21h00 for the whole table.
+rest_1427,L'Oiseau Blanc,3,1,12:00,14:00,https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,confirmed,Menus served 12h00 to 13h00 and 19h00 to 21h00 for the whole table.
+rest_1427,L'Oiseau Blanc,4,1,12:00,14:00,https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,confirmed,Menus served 12h00 to 13h00 and 19h00 to 21h00 for the whole table.
+rest_1427,L'Oiseau Blanc,5,1,12:00,14:00,https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,confirmed,Menus served 12h00 to 13h00 and 19h00 to 21h00 for the whole table.
+rest_1427,L'Oiseau Blanc,6,1,12:00,14:00,https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,confirmed,Menus served 12h00 to 13h00 and 19h00 to 21h00 for the whole table.
+rest_1427,L'Oiseau Blanc,7,1,12:00,14:00,https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,confirmed,Menus served 12h00 to 13h00 and 19h00 to 21h00 for the whole table.
+rest_1427,L'Oiseau Blanc,1,2,19:00,22:00,https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,confirmed,Menus served 12h00 to 13h00 and 19h00 to 21h00 for the whole table.
+rest_1427,L'Oiseau Blanc,2,2,19:00,22:00,https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,confirmed,Menus served 12h00 to 13h00 and 19h00 to 21h00 for the whole table.
+rest_1427,L'Oiseau Blanc,3,2,19:00,22:00,https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,confirmed,Menus served 12h00 to 13h00 and 19h00 to 21h00 for the whole table.
+rest_1427,L'Oiseau Blanc,4,2,19:00,22:00,https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,confirmed,Menus served 12h00 to 13h00 and 19h00 to 21h00 for the whole table.
+rest_1427,L'Oiseau Blanc,5,2,19:00,22:00,https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,confirmed,Menus served 12h00 to 13h00 and 19h00 to 21h00 for the whole table.
+rest_1427,L'Oiseau Blanc,6,2,19:00,22:00,https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,confirmed,Menus served 12h00 to 13h00 and 19h00 to 21h00 for the whole table.
+rest_1427,L'Oiseau Blanc,7,2,19:00,22:00,https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2026-12-04,confirmed,Menus served 12h00 to 13h00 and 19h00 to 21h00 for the whole table.
+rest_1428,L'Orangerie,1,2,19:00,21:30,https://www.fourseasons.com/fr/paris/dining/restaurants/l-orangerie/,2026-12-04,confirmed,
+rest_1428,L'Orangerie,2,2,19:00,21:30,https://www.fourseasons.com/fr/paris/dining/restaurants/l-orangerie/,2026-12-04,confirmed,
+rest_1428,L'Orangerie,3,2,19:00,21:30,https://www.fourseasons.com/fr/paris/dining/restaurants/l-orangerie/,2026-12-04,confirmed,
+rest_1428,L'Orangerie,4,2,19:00,21:30,https://www.fourseasons.com/fr/paris/dining/restaurants/l-orangerie/,2026-12-04,confirmed,
+rest_1428,L'Orangerie,5,2,19:00,21:30,https://www.fourseasons.com/fr/paris/dining/restaurants/l-orangerie/,2026-12-04,confirmed,
+rest_1428,L'Orangerie,6,2,19:00,21:30,https://www.fourseasons.com/fr/paris/dining/restaurants/l-orangerie/,2026-12-04,confirmed,
+rest_1428,L'Orangerie,7,2,19:00,21:30,https://www.fourseasons.com/fr/paris/dining/restaurants/l-orangerie/,2026-12-04,confirmed,
+rest_0972,La Grande Table du Plaza Athénée,6,1,12:30,13:30,https://www.dorchestercollection.com/fr/paris/hotel-plaza-athenee/restaurants-bars/la-grande-table-du-plaza-athenee,2026-12-04,confirmed,Annual closure 24 to 28 December inclusive.
+rest_0972,La Grande Table du Plaza Athénée,2,2,19:15,21:30,https://www.dorchestercollection.com/fr/paris/hotel-plaza-athenee/restaurants-bars/la-grande-table-du-plaza-athenee,2026-12-04,confirmed,Annual closure 24 to 28 December inclusive.
+rest_0972,La Grande Table du Plaza Athénée,3,2,19:15,21:30,https://www.dorchestercollection.com/fr/paris/hotel-plaza-athenee/restaurants-bars/la-grande-table-du-plaza-athenee,2026-12-04,confirmed,Annual closure 24 to 28 December inclusive.
+rest_0972,La Grande Table du Plaza Athénée,4,2,19:15,21:30,https://www.dorchestercollection.com/fr/paris/hotel-plaza-athenee/restaurants-bars/la-grande-table-du-plaza-athenee,2026-12-04,confirmed,Annual closure 24 to 28 December inclusive.
+rest_0972,La Grande Table du Plaza Athénée,5,2,19:15,21:30,https://www.dorchestercollection.com/fr/paris/hotel-plaza-athenee/restaurants-bars/la-grande-table-du-plaza-athenee,2026-12-04,confirmed,Annual closure 24 to 28 December inclusive.
+rest_0972,La Grande Table du Plaza Athénée,6,2,19:15,22:00,https://www.dorchestercollection.com/fr/paris/hotel-plaza-athenee/restaurants-bars/la-grande-table-du-plaza-athenee,2026-12-04,confirmed,Annual closure 24 to 28 December inclusive.
+rest_0974,La Scène,1,1,12:15,13:15,https://www.la-scene.paris/,2026-12-04,confirmed,Exceptionally also open every weekend of December 2026 (times for those weekends not given).
+rest_0974,La Scène,2,1,12:15,13:15,https://www.la-scene.paris/,2026-12-04,confirmed,Exceptionally also open every weekend of December 2026 (times for those weekends not given).
+rest_0974,La Scène,3,1,12:15,13:15,https://www.la-scene.paris/,2026-12-04,confirmed,Exceptionally also open every weekend of December 2026 (times for those weekends not given).
+rest_0974,La Scène,4,1,12:15,13:15,https://www.la-scene.paris/,2026-12-04,confirmed,Exceptionally also open every weekend of December 2026 (times for those weekends not given).
+rest_0974,La Scène,5,1,12:15,13:15,https://www.la-scene.paris/,2026-12-04,confirmed,Exceptionally also open every weekend of December 2026 (times for those weekends not given).
+rest_0974,La Scène,1,2,19:15,20:45,https://www.la-scene.paris/,2026-12-04,confirmed,Exceptionally also open every weekend of December 2026 (times for those weekends not given).
+rest_0974,La Scène,2,2,19:15,20:45,https://www.la-scene.paris/,2026-12-04,confirmed,Exceptionally also open every weekend of December 2026 (times for those weekends not given).
+rest_0974,La Scène,3,2,19:15,20:45,https://www.la-scene.paris/,2026-12-04,confirmed,Exceptionally also open every weekend of December 2026 (times for those weekends not given).
+rest_0974,La Scène,4,2,19:15,20:45,https://www.la-scene.paris/,2026-12-04,confirmed,Exceptionally also open every weekend of December 2026 (times for those weekends not given).
+rest_0974,La Scène,5,2,19:15,20:45,https://www.la-scene.paris/,2026-12-04,confirmed,Exceptionally also open every weekend of December 2026 (times for those weekends not given).
+rest_0999,Lasserre,2,2,,,https://www.restaurant-lasserre.com/fr,2026-12-04,confirmed,"Start time only: ""Dîner du mardi au samedi à partir de 19h."" Closed 24 to 28 December inclusive."
+rest_0999,Lasserre,3,2,,,https://www.restaurant-lasserre.com/fr,2026-12-04,confirmed,"Start time only: ""Dîner du mardi au samedi à partir de 19h."" Closed 24 to 28 December inclusive."
+rest_0999,Lasserre,4,2,,,https://www.restaurant-lasserre.com/fr,2026-12-04,confirmed,"Start time only: ""Dîner du mardi au samedi à partir de 19h."" Closed 24 to 28 December inclusive."
+rest_0999,Lasserre,5,2,,,https://www.restaurant-lasserre.com/fr,2026-12-04,confirmed,"Start time only: ""Dîner du mardi au samedi à partir de 19h."" Closed 24 to 28 December inclusive."
+rest_0999,Lasserre,6,2,,,https://www.restaurant-lasserre.com/fr,2026-12-04,confirmed,"Start time only: ""Dîner du mardi au samedi à partir de 19h."" Closed 24 to 28 December inclusive."
+rest_0970,Le Baudelaire,2,2,19:00,21:00,https://www.leburgundy.com/fr/restaurant-le-baudelaire.html,2026-12-04,confirmed,"Closed 24, 25 and 26 December."
+rest_0970,Le Baudelaire,3,2,19:00,21:00,https://www.leburgundy.com/fr/restaurant-le-baudelaire.html,2026-12-04,confirmed,"Closed 24, 25 and 26 December."
+rest_0970,Le Baudelaire,4,2,19:00,21:00,https://www.leburgundy.com/fr/restaurant-le-baudelaire.html,2026-12-04,confirmed,"Closed 24, 25 and 26 December."
+rest_0970,Le Baudelaire,5,2,19:00,21:00,https://www.leburgundy.com/fr/restaurant-le-baudelaire.html,2026-12-04,confirmed,"Closed 24, 25 and 26 December."
+rest_0970,Le Baudelaire,6,2,19:00,21:00,https://www.leburgundy.com/fr/restaurant-le-baudelaire.html,2026-12-04,confirmed,"Closed 24, 25 and 26 December."
+rest_1003,Le Cinq,2,2,19:00,21:30,https://www.fourseasons.com/fr/paris/dining/restaurants/le_cinq/,2026-12-04,confirmed,
+rest_1003,Le Cinq,3,2,19:00,21:30,https://www.fourseasons.com/fr/paris/dining/restaurants/le_cinq/,2026-12-04,confirmed,
+rest_1003,Le Cinq,4,2,19:00,21:30,https://www.fourseasons.com/fr/paris/dining/restaurants/le_cinq/,2026-12-04,confirmed,
+rest_1003,Le Cinq,5,2,19:00,21:30,https://www.fourseasons.com/fr/paris/dining/restaurants/le_cinq/,2026-12-04,confirmed,
+rest_1003,Le Cinq,6,2,19:00,21:30,https://www.fourseasons.com/fr/paris/dining/restaurants/le_cinq/,2026-12-04,confirmed,
+rest_0979,Le Clarence,2,1,,,https://www.le-clarence.paris/,2026-12-04,confirmed,"Days only, no times: ""Ouvert du mardi au samedi."" Lunch rows Tuesday to Friday from the lunch carte and 3-sequence menu (""du mardi au vendredi""); Saturday lunch not stated. Closed 24 Dec 2026 to 4 Jan 2027 inclusive."
+rest_0979,Le Clarence,3,1,,,https://www.le-clarence.paris/,2026-12-04,confirmed,"Days only, no times: ""Ouvert du mardi au samedi."" Lunch rows Tuesday to Friday from the lunch carte and 3-sequence menu (""du mardi au vendredi""); Saturday lunch not stated. Closed 24 Dec 2026 to 4 Jan 2027 inclusive."
+rest_0979,Le Clarence,4,1,,,https://www.le-clarence.paris/,2026-12-04,confirmed,"Days only, no times: ""Ouvert du mardi au samedi."" Lunch rows Tuesday to Friday from the lunch carte and 3-sequence menu (""du mardi au vendredi""); Saturday lunch not stated. Closed 24 Dec 2026 to 4 Jan 2027 inclusive."
+rest_0979,Le Clarence,5,1,,,https://www.le-clarence.paris/,2026-12-04,confirmed,"Days only, no times: ""Ouvert du mardi au samedi."" Lunch rows Tuesday to Friday from the lunch carte and 3-sequence menu (""du mardi au vendredi""); Saturday lunch not stated. Closed 24 Dec 2026 to 4 Jan 2027 inclusive."
+rest_0979,Le Clarence,2,2,,,https://www.le-clarence.paris/,2026-12-04,confirmed,"Days only, no times: ""Ouvert du mardi au samedi."" Lunch rows Tuesday to Friday from the lunch carte and 3-sequence menu (""du mardi au vendredi""); Saturday lunch not stated. Closed 24 Dec 2026 to 4 Jan 2027 inclusive."
+rest_0979,Le Clarence,3,2,,,https://www.le-clarence.paris/,2026-12-04,confirmed,"Days only, no times: ""Ouvert du mardi au samedi."" Lunch rows Tuesday to Friday from the lunch carte and 3-sequence menu (""du mardi au vendredi""); Saturday lunch not stated. Closed 24 Dec 2026 to 4 Jan 2027 inclusive."
+rest_0979,Le Clarence,4,2,,,https://www.le-clarence.paris/,2026-12-04,confirmed,"Days only, no times: ""Ouvert du mardi au samedi."" Lunch rows Tuesday to Friday from the lunch carte and 3-sequence menu (""du mardi au vendredi""); Saturday lunch not stated. Closed 24 Dec 2026 to 4 Jan 2027 inclusive."
+rest_0979,Le Clarence,5,2,,,https://www.le-clarence.paris/,2026-12-04,confirmed,"Days only, no times: ""Ouvert du mardi au samedi."" Lunch rows Tuesday to Friday from the lunch carte and 3-sequence menu (""du mardi au vendredi""); Saturday lunch not stated. Closed 24 Dec 2026 to 4 Jan 2027 inclusive."
+rest_0979,Le Clarence,6,2,,,https://www.le-clarence.paris/,2026-12-04,confirmed,"Days only, no times: ""Ouvert du mardi au samedi."" Lunch rows Tuesday to Friday from the lunch carte and 3-sequence menu (""du mardi au vendredi""); Saturday lunch not stated. Closed 24 Dec 2026 to 4 Jan 2027 inclusive."
+rest_0939,Le Faham,3,1,12:00,13:30,https://lefaham.com/,2026-12-04,confirmed,Group lunches from 10 guests also on Monday and Tuesday lunch by arrangement.
+rest_0939,Le Faham,4,1,12:00,13:30,https://lefaham.com/,2026-12-04,confirmed,Group lunches from 10 guests also on Monday and Tuesday lunch by arrangement.
+rest_0939,Le Faham,5,1,12:00,13:30,https://lefaham.com/,2026-12-04,confirmed,Group lunches from 10 guests also on Monday and Tuesday lunch by arrangement.
+rest_0939,Le Faham,1,2,19:30,21:00,https://lefaham.com/,2026-12-04,confirmed,
+rest_0939,Le Faham,2,2,19:30,21:00,https://lefaham.com/,2026-12-04,confirmed,
+rest_0939,Le Faham,3,2,19:30,21:00,https://lefaham.com/,2026-12-04,confirmed,
+rest_0939,Le Faham,4,2,19:30,21:00,https://lefaham.com/,2026-12-04,confirmed,
+rest_0939,Le Faham,5,2,19:30,21:00,https://lefaham.com/,2026-12-04,confirmed,

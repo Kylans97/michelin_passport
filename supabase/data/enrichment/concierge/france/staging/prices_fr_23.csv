@@ -1,0 +1,97 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1207,Auberge de Montfleury,lunch_menu,Menu Affaire,50,€,3,,no,,https://auberge-de-montfleury.fr/fr/,2026-12-04,confirmed,"Wed to Fri lunch only, not holidays, on specific reservation; entrée, plat, dessert"
+rest_1207,Auberge de Montfleury,dinner_menu,Menu Découverte 5 séquences,75,€,5,,no,,https://auberge-de-montfleury.fr/fr/,2026-12-04,confirmed,
+rest_1207,Auberge de Montfleury,dinner_menu,Menu Découverte 6 séquences,90,€,6,,no,,https://auberge-de-montfleury.fr/fr/,2026-12-04,confirmed,
+rest_1207,Auberge de Montfleury,dinner_menu,Menu Découverte 8 séquences,105,€,8,,no,,https://auberge-de-montfleury.fr/fr/,2026-12-04,confirmed,
+rest_1207,Auberge de Montfleury,dinner_menu,Menu Carte Blanche,115,€,,yes,no,,https://auberge-de-montfleury.fr/fr/,2026-12-04,confirmed,"Surprise menu, to book 4 days ahead for the whole table"
+rest_1207,Auberge de Montfleury,dinner_menu,Menu Table du Chef,135,€,,yes,no,,https://auberge-de-montfleury.fr/fr/,2026-12-04,confirmed,"Served at the table in the kitchen, book 4 days ahead"
+rest_1207,Auberge de Montfleury,pairing,Alliance Mets et Vins 3 verres,36,€,,yes,yes,,https://auberge-de-montfleury.fr/media/original/menu-pagina.pdf,2026-12-04,confirmed,For Table du Chef and Carte Blanche menus
+rest_1207,Auberge de Montfleury,pairing,Alliance Mets et Vins 4 verres,48,€,,yes,yes,,https://auberge-de-montfleury.fr/media/original/menu-pagina.pdf,2026-12-04,confirmed,For Table du Chef and Carte Blanche menus
+rest_1207,Auberge de Montfleury,pairing,Alliance Mets et Vins 5 verres,60,€,,yes,yes,,https://auberge-de-montfleury.fr/media/original/menu-pagina.pdf,2026-12-04,confirmed,For Table du Chef and Carte Blanche menus
+rest_1560,La Table d'Armante,dinner_menu,Terroir des Deux Savoie,95,EUR,,,,,https://almae-collection.com/armancette/wp-content/uploads/sites/2/2026/10/menu_FR_oct-2026-V4-1.pdf,2026-12-04,confirmed,Written as 95 EUROS; served for the whole table; cheese supplement 22 euros
+rest_1560,La Table d'Armante,dinner_menu,Trésors Alpins,125,EUR,,,,,https://almae-collection.com/armancette/wp-content/uploads/sites/2/2026/10/menu_FR_oct-2026-V4-1.pdf,2026-12-04,confirmed,Written as 125 EUROS; served for the whole table
+rest_1430,Maison Ronan Kervarrec,lunch_menu,Menu Affaires 2 escales,65,€,,,,,https://maisonkervarrec.com/fr/carte-menus.html,2026-12-04,confirmed,"Water included; Tue to Fri, not holidays, school holidays or 31/12"
+rest_1430,Maison Ronan Kervarrec,lunch_menu,Menu Découverte 3 escales,88,€,,,,,https://maisonkervarrec.com/fr/carte-menus.html,2026-12-04,confirmed,Not holidays or 31/12
+rest_1430,Maison Ronan Kervarrec,dinner_menu,Menu Souvenirs 4 escales,148,€,,,,,https://maisonkervarrec.com/fr/carte-menus.html,2026-12-04,confirmed,Also at lunch
+rest_1430,Maison Ronan Kervarrec,dinner_menu,Menu Souvenirs 5 escales,178,€,,,,,https://maisonkervarrec.com/fr/carte-menus.html,2026-12-04,confirmed,Also at lunch
+rest_1430,Maison Ronan Kervarrec,dinner_menu,Menu Souvenirs 6 escales,245,€,,,,,https://maisonkervarrec.com/fr/carte-menus.html,2026-12-04,confirmed,Dinner
+rest_1430,Maison Ronan Kervarrec,dinner_menu,Menu Prince de l'Océan 5 escales tout homard,280,€,,,,,https://maisonkervarrec.com/fr/carte-menus.html,2026-12-04,confirmed,Lobster to order 48 hours ahead
+rest_1240,La Belle Vie,lunch_menu,Menu déjeuner,49,€,3,,no,,https://www.labellevie-hotel.com/menus,2026-12-04,confirmed,"Weekday lunch only, not weekends or holidays; changes weekly; pairing 30€"
+rest_1240,La Belle Vie,pairing,Accord mets et vins (menu déjeuner),30,€,,,yes,,https://www.labellevie-hotel.com/file/Publication_site_internet_1.pdf,2026-12-04,confirmed,For the lunch menu
+rest_1240,La Belle Vie,dinner_menu,Emotions 4 escales,78,€,4,,no,,https://www.labellevie-hotel.com/file/Publication_site_internet_1.pdf,2026-12-04,confirmed,Menus hors boissons
+rest_1240,La Belle Vie,dinner_menu,Emotions 5 escales,95,€,5,,no,,https://www.labellevie-hotel.com/file/Publication_site_internet_1.pdf,2026-12-04,confirmed,
+rest_1240,La Belle Vie,dinner_menu,Emotions 7 escales,120,€,7,,no,,https://www.labellevie-hotel.com/file/Publication_site_internet_1.pdf,2026-12-04,confirmed,
+rest_1240,La Belle Vie,dinner_menu,Balade Végétale,72,€,5,,no,,https://www.labellevie-hotel.com/file/Publication_site_internet_1.pdf,2026-12-04,confirmed,5 services
+rest_1224,Le Saint Hilaire,lunch_menu,Menu Découverte,72,€,4,,,,https://lesainthilaire.com/fr/carte-et-menus.html,2026-12-04,confirmed,"4 mouvements, Thursday and Friday lunch only, not evenings, weekends or holidays"
+rest_1224,Le Saint Hilaire,dinner_menu,Menu Dégustation,95,€,5,,,,https://lesainthilaire.com/fr/carte-et-menus.html,2026-12-04,confirmed,"5 mouvements, lunch and dinner"
+rest_1224,Le Saint Hilaire,dinner_menu,Menu Confidence,149,€,7,,,,https://lesainthilaire.com/fr/carte-et-menus.html,2026-12-04,confirmed,"7 mouvements, lunch and dinner"
+rest_1293,Le Cap,dinner_menu,"""Grand Bleu"" en quatre vagues",185,EUR,4,,no,,https://www.fourseasons.com/fr/capferrat/dining/menus/le-cap-dinner/,2026-12-04,confirmed,"Prix nets, service compris"
+rest_1293,Le Cap,dinner_menu,Petits Farcis Contemporains,245,EUR,,,no,,https://www.fourseasons.com/fr/capferrat/dining/menus/le-cap-dinner/,2026-12-04,confirmed,"Prix nets, service compris"
+rest_1222,L'Auberge Saint Jean,lunch_menu,Déjeuner entrée-plat,55,EUR,2,,,,https://www.aubergesaintjean.com/menus-carte/,2026-12-04,confirmed,"Weekday lunch only, not holidays, Saturdays or Sundays; with amuse-bouches; choice from the mets du moment"
+rest_1222,L'Auberge Saint Jean,lunch_menu,Déjeuner plat-dessert,49,EUR,2,,,,https://www.aubergesaintjean.com/menus-carte/,2026-12-04,confirmed,"Weekday lunch only, not holidays, Saturdays or Sundays"
+rest_1222,L'Auberge Saint Jean,dinner_menu,Le Menu Galet,69,EUR,3,,,,https://www.aubergesaintjean.com/menus-carte/,2026-12-04,confirmed,"Entrée, plat, dessert chosen from the carte du moment, after amuse-bouches"
+rest_1222,L'Auberge Saint Jean,dinner_menu,Le Menu Eaux et Berges,86,EUR,5,,,,https://www.aubergesaintjean.com/menus-carte/,2026-12-04,confirmed,5 services for the whole table
+rest_1222,L'Auberge Saint Jean,dinner_menu,Le Menu Au fil de l'eau,105,EUR,7,,,,https://www.aubergesaintjean.com/menus-carte/,2026-12-04,confirmed,7 services for the whole table
+rest_1360,Le Kaïku,dinner_menu,Menu Artha,98,€,,,,,https://www.kaiku.fr/la-carte,2026-12-04,confirmed,
+rest_1360,Le Kaïku,dinner_menu,Menu Sainte Barbe,130,€,,,,,https://www.kaiku.fr/la-carte,2026-12-04,confirmed,
+rest_1360,Le Kaïku,lunch_menu,Menu Déjeuner,60,€,,,,,https://www.kaiku.fr/la-carte,2026-12-04,confirmed,"Lunch only; mise en bouche, entrée, plat, dessert; prix nets"
+rest_1144,La Mare aux Oiseaux,dinner_menu,Le Reposoir,95,€,4,,no,,https://mareauxoiseaux.fr/media/original/630618836a58a/menus-mare-aux-oiseaux-restaurant-eric-guerin.pdf,2026-12-04,confirmed,"4 temps, choice of fish or meat"
+rest_1144,La Mare aux Oiseaux,dinner_menu,L'Envol,125,€,5,,no,,https://mareauxoiseaux.fr/media/original/630618836a58a/menus-mare-aux-oiseaux-restaurant-eric-guerin.pdf,2026-12-04,confirmed,5 temps
+rest_1144,La Mare aux Oiseaux,dinner_menu,La Grande Migration,160,€,7,,no,,https://mareauxoiseaux.fr/media/original/630618836a58a/menus-mare-aux-oiseaux-restaurant-eric-guerin.pdf,2026-12-04,confirmed,7 temps
+rest_1144,La Mare aux Oiseaux,pairing,Le Reposoir avec accord Mets et Vins,147,€,4,yes,yes,,https://mareauxoiseaux.fr/media/original/630618836a58a/menus-mare-aux-oiseaux-restaurant-eric-guerin.pdf,2026-12-04,confirmed,Total price menu plus 4 glasses; 137€ with 4 alcohol-free glasses
+rest_1144,La Mare aux Oiseaux,pairing,L'Envol avec accord Mets et Vins,193,€,5,yes,yes,,https://mareauxoiseaux.fr/media/original/630618836a58a/menus-mare-aux-oiseaux-restaurant-eric-guerin.pdf,2026-12-04,confirmed,Total price menu plus 5 glasses; 183€ alcohol-free
+rest_1144,La Mare aux Oiseaux,pairing,La Grande Migration avec accord Mets et Vins,245,€,7,yes,yes,,https://mareauxoiseaux.fr/media/original/630618836a58a/menus-mare-aux-oiseaux-restaurant-eric-guerin.pdf,2026-12-04,confirmed,Total price menu plus 6 glasses; 235€ alcohol-free
+rest_1204,Le Petit Léon,dinner_menu,Menu du chef 5 services,115,none,5,,,,https://www.restaurantlepetitleon.fr/menu,2026-12-04,confirmed,Written as 115 euros
+rest_1204,Le Petit Léon,dinner_menu,Menu du chef 7 services,145,none,7,,,,https://www.restaurantlepetitleon.fr/menu,2026-12-04,confirmed,Written as 145 euros
+rest_1204,Le Petit Léon,pairing,Accord mets et vins 5 verres,75,none,,,yes,,https://www.restaurantlepetitleon.fr/menu,2026-12-04,confirmed,5 glasses of 10cl; written as 75 euros
+rest_1204,Le Petit Léon,pairing,Accord sans alcool,60,none,,,,,https://www.restaurantlepetitleon.fr/menu,2026-12-04,confirmed,Written as 60 euros
+rest_1561,Intuition,lunch_menu,Menu Découverte,52,€,3,,,,https://www.restaurant-intuition.fr/,2026-12-04,confirmed,"Entrée, plat, dessert; Thu to Sat lunch, Thu and Fri dinner"
+rest_1561,Intuition,dinner_menu,Menu Instant 4 plats,71,€,4,,,,https://www.restaurant-intuition.fr/,2026-12-04,confirmed,"Lunch and dinner Thu to Sat, for the whole table"
+rest_1561,Intuition,dinner_menu,Menu Instant 7 plats,105,€,7,,,,https://www.restaurant-intuition.fr/,2026-12-04,confirmed,"Lunch and dinner Thu to Sat, for the whole table"
+rest_1139,Le Saint Placide,lunch_menu,La pause Déjeuner,45,€,,,,,https://www.st-placide.com/la-carte/,2026-12-04,confirmed,"Wednesday, Thursday and Friday lunch only, not holidays"
+rest_1139,Le Saint Placide,dinner_menu,Saveurs d'ici et de là-bas,105,€,,,,,https://www.st-placide.com/la-carte/,2026-12-04,confirmed,"Prix TTC, service compris"
+rest_1139,Le Saint Placide,dinner_menu,Au gré du moment,175,€,,,,,https://www.st-placide.com/la-carte/,2026-12-04,confirmed,
+rest_1139,Le Saint Placide,dinner_menu,Le menu végétarien,80,€,,,,,https://www.st-placide.com/la-carte/,2026-12-04,confirmed,
+rest_1167,René et Maxime Meilleur,lunch_menu,Boucle en 3 surprises,220,€,3,,,,https://www.la-bouitte.com/fr/restaurant/carte-et-menus.html,2026-12-04,confirmed,"Weekday lunches only, not holidays"
+rest_1167,René et Maxime Meilleur,dinner_menu,Balade en 4 surprises,295,€,4,,,,https://www.la-bouitte.com/fr/restaurant/carte-et-menus.html,2026-12-04,confirmed,
+rest_1167,René et Maxime Meilleur,dinner_menu,Promenade en 5 surprises,345,€,5,,,,https://www.la-bouitte.com/fr/restaurant/carte-et-menus.html,2026-12-04,confirmed,
+rest_1167,René et Maxime Meilleur,dinner_menu,Grande randonnée en 8 surprises,450,€,8,,,,https://www.la-bouitte.com/fr/restaurant/carte-et-menus.html,2026-12-04,confirmed,
+rest_1166,Le Clocher des Pères,dinner_menu,Le Dernier Cri,105,€,5,yes,,,https://www.chambres-d-hote-maurienne-le-clocher-des-peres.fr/fr/m_9_nos-mets-restaurant-le-clocher-des-peres-la-chambre.php,2026-12-04,confirmed,"Menu dégustation en 5 services, whole table, TTC"
+rest_1166,Le Clocher des Pères,dinner_menu,La Haute Couture,135,€,6,yes,,,https://www.chambres-d-hote-maurienne-le-clocher-des-peres.fr/fr/m_9_nos-mets-restaurant-le-clocher-des-peres-la-chambre.php,2026-12-04,confirmed,"Menu dégustation en 6 services, TTC"
+rest_1166,Le Clocher des Pères,pairing,Formule accord mets et boissons (Le Dernier Cri),50,€,,,yes,,https://www.chambres-d-hote-maurienne-le-clocher-des-peres.fr/fr/d_19_le-dernier-cri.php,2026-12-04,confirmed,Listed on the Le Dernier Cri menu page
+rest_1218,Le Gindreau,lunch_menu,Menu partage,59,none,3,,,,https://www.legindreau.com/menus-ete,2026-12-04,confirmed,"Wednesday, Thursday, Friday lunch, not holidays or festive period"
+rest_1218,Le Gindreau,dinner_menu,Menu Matières en trois temps,91,none,3,,,,https://www.legindreau.com/menus-ete,2026-12-04,confirmed,
+rest_1218,Le Gindreau,dinner_menu,Menu Éléments en quatre temps,108,none,4,,,,https://www.legindreau.com/menus-ete,2026-12-04,confirmed,
+rest_1218,Le Gindreau,dinner_menu,Menu Équilibre,145,none,,,,,https://www.legindreau.com/menus-ete,2026-12-04,confirmed,
+rest_1136,Le Coquillage,dinner_menu,Au Gré du Vent et de la Lune,290,EUR,,yes,no,,https://www.maisons-de-bricourt.com/fr/page/le-coquillage,2026-12-04,confirmed,Written as 290 euros par personne (hors boissons); Breton cheese supplement 32 euros
+rest_1136,Le Coquillage,lunch_menu,A l'Abri des Flots,230,EUR,,yes,no,,https://www.maisons-de-bricourt.com/fr/page/le-coquillage,2026-12-04,confirmed,Lunch only; written as 230 euros par personne (hors boissons)
+rest_0903,Bacôve,lunch_menu,Baudequin 3 séquences,55,€,3,,,,https://restaurant-bacove.com/media/original/menu-baudequin-04-12-26.pdf,2026-12-04,confirmed,"Wednesday to Friday lunch only, not holidays; prix nets"
+rest_0903,Bacôve,pairing,Baudequin accord 3 verres,40,€,,,yes,,https://restaurant-bacove.com/media/original/menu-baudequin-04-12-26.pdf,2026-12-04,confirmed,3 glasses of 8cl; alcohol-free pairing 25€
+rest_0903,Bacôve,dinner_menu,Escute 4 séquences,105,€,4,,,,https://restaurant-bacove.com/media/original/menu-escute-17-10-2026.pdf,2026-12-04,confirmed,
+rest_0903,Bacôve,dinner_menu,Bacôve 5 séquences,120,€,5,,,,https://restaurant-bacove.com/media/original/menu-bacove-17-10-2026.pdf,2026-12-04,confirmed,
+rest_1278,La Table de Pierre,dinner_menu,La Provence,99,€,3,,,,https://www.lemasdepierre.com/wp-content/uploads/2026/10/Carte-TDP-110-Digital-1_compressed.pdf,2026-12-04,confirmed,
+rest_1278,La Table de Pierre,dinner_menu,Le Jardin,125,€,4,,,,https://www.lemasdepierre.com/wp-content/uploads/2026/10/Carte-TDP-110-Digital-1_compressed.pdf,2026-12-04,confirmed,
+rest_1278,La Table de Pierre,dinner_menu,Le Voyage,175,€,5,,,,https://www.lemasdepierre.com/wp-content/uploads/2026/10/Carte-TDP-110-Digital-1_compressed.pdf,2026-12-04,confirmed,
+rest_1359,La Table de Cédric Béchade - L'Auberge Basque,dinner_menu,Randonnée culinaire en 5 étapes « Flexitarien »,158,€,5,yes,no,,https://www.aubergebasque.com/wp-content/uploads/2026/07/Randonnee-culinaire-CARTE-SITE-INTERNET.pdf,2026-12-04,confirmed,Per hôte; dinner only
+rest_1359,La Table de Cédric Béchade - L'Auberge Basque,dinner_menu,Randonnée en 5 étapes « Végétarien »,158,€,5,yes,no,,https://www.aubergebasque.com/wp-content/uploads/2026/07/Randonnee-culinaire-CARTE-SITE-INTERNET.pdf,2026-12-04,confirmed,Per hôte
+rest_1359,La Table de Cédric Béchade - L'Auberge Basque,pairing,Accord Mets et Vins (3 verres de 10cl),60,€,,yes,yes,,https://www.aubergebasque.com/wp-content/uploads/2026/07/Randonnee-culinaire-CARTE-SITE-INTERNET.pdf,2026-12-04,confirmed,
+rest_1359,La Table de Cédric Béchade - L'Auberge Basque,pairing,Accord Mets et Vins Prestige (3 verres de 10cl),80,€,,yes,yes,,https://www.aubergebasque.com/wp-content/uploads/2026/07/Randonnee-culinaire-CARTE-SITE-INTERNET.pdf,2026-12-04,confirmed,
+rest_1562,La Pomme d'Api,dinner_menu,Saveurs,79,€,,,,,https://www.lapommedapi.com/wp-content/uploads/2026/09/MENU-SEPT-OCT-NOV-2026.pdf,2026-12-04,confirmed,Menu dated September to November 2026
+rest_1562,La Pomme d'Api,pairing,Accords mets et vins Saveurs (3 verres),28,EUR,,yes,yes,,https://www.lapommedapi.com/wp-content/uploads/2026/09/MENU-SEPT-OCT-NOV-2026.pdf,2026-12-04,confirmed,Written as 28 euros par personne
+rest_1562,La Pomme d'Api,dinner_menu,Inspirations,99,€,,,,,https://www.lapommedapi.com/wp-content/uploads/2026/09/MENU-SEPT-OCT-NOV-2026.pdf,2026-12-04,confirmed,
+rest_1562,La Pomme d'Api,pairing,Accords mets et vins Inspirations (4 verres),36,EUR,,yes,yes,,https://www.lapommedapi.com/wp-content/uploads/2026/09/MENU-SEPT-OCT-NOV-2026.pdf,2026-12-04,confirmed,Written as 36 euros par personne
+rest_1562,La Pomme d'Api,dinner_menu,Dégustations,162,€,,,,,https://www.lapommedapi.com/wp-content/uploads/2026/09/MENU-SEPT-OCT-NOV-2026.pdf,2026-12-04,confirmed,Whole table
+rest_1562,La Pomme d'Api,pairing,Accords mets et vins Dégustations (6 verres),56,EUR,,yes,yes,,https://www.lapommedapi.com/wp-content/uploads/2026/09/MENU-SEPT-OCT-NOV-2026.pdf,2026-12-04,confirmed,Written as 56 euros par personne
+rest_1133,Cédric Burtin,lunch_menu,Rouage n°5,95,€,5,,,,https://cedricburtin.com/media/original/menus-restaurant_ce-dric-burtin.pdf,2026-12-04,confirmed,"Lunch only, Wednesday to Friday, not holidays"
+rest_1133,Cédric Burtin,dinner_menu,Rouage n°7,190,€,7,,,,https://cedricburtin.com/media/original/menus-restaurant_ce-dric-burtin.pdf,2026-12-04,confirmed,
+rest_1133,Cédric Burtin,dinner_menu,Rouage n°9,240,€,9,,,,https://cedricburtin.com/media/original/menus-restaurant_ce-dric-burtin.pdf,2026-12-04,confirmed,
+rest_1133,Cédric Burtin,other,Découverte moins de 35 ans,130,€,6,,yes,,https://cedricburtin.com/media/original/menus-restaurant_ce-dric-burtin.pdf,2026-12-04,confirmed,"Under 35 only, Wednesday and Thursday evening, by phone; includes aperitif, two glasses of wine, water, coffee"
+rest_1255,L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid,lunch_menu,Frémissement,160,€,,yes,no,,https://www.aubergesaintremy.com/media/original/menufj-2027.pdf,2026-12-04,confirmed,Lunch only
+rest_1255,L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid,pairing,"Frémissement, l'association du sommelier",90,€,,,yes,,https://www.aubergesaintremy.com/media/original/menufj-2027.pdf,2026-12-04,confirmed,
+rest_1255,L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid,dinner_menu,Intensité,250,€,,yes,no,,https://www.aubergesaintremy.com/media/original/menufj-2027.pdf,2026-12-04,confirmed,
+rest_1255,L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid,pairing,"Intensité, l'association du sommelier",150,€,,,yes,,https://www.aubergesaintremy.com/media/original/menufj-2027.pdf,2026-12-04,confirmed,
+rest_1255,L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid,dinner_menu,Quintessence,330,€,,yes,no,,https://www.aubergesaintremy.com/media/original/menufj-2027.pdf,2026-12-04,confirmed,
+rest_1255,L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid,pairing,"Quintessence, l'association du sommelier",200,€,,,yes,,https://www.aubergesaintremy.com/media/original/menufj-2027.pdf,2026-12-04,confirmed,
+rest_1188,Maltacina,lunch_menu,Menu confiance 4 temps,59,EUR,4,,,,https://www.maltacina.com/menus-carte/,2026-12-04,confirmed,"Weekday lunch only, not holidays; whole table"
+rest_1188,Maltacina,dinner_menu,Menu confiance 6 temps,95,EUR,6,,,,https://www.maltacina.com/menus-carte/,2026-12-04,confirmed,Whole table
+rest_1188,Maltacina,dinner_menu,Menu confiance 8 temps,110,EUR,8,,,,https://www.maltacina.com/menus-carte/,2026-12-04,confirmed,Whole table

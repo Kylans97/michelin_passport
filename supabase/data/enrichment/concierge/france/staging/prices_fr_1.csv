@@ -1,0 +1,103 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1436,Chalet Flachaire,dinner_menu,Menu des cimes,95.00,EUR,,,,,https://www.chaletflachaire.fr/,2026-12-04,confirmed,"Available Wed to Sat dinner and Sat, Sun lunch; sample menu, changes"
+rest_1436,Chalet Flachaire,other,Menu l'alpage,75.00,EUR,,,,,https://www.chaletflachaire.fr/,2026-12-04,confirmed,"Available Thu, Fri lunch and Sun dinner; sample menu, changes"
+rest_1363,Ithurria,dinner_menu,La dégustation,92,€,5,,no,,https://www.ithurria.com/restaurant,2026-12-04,confirmed,"""dégustation en cinq temps"", for the whole table, lunch until 13h and dinner until 21h"
+rest_1363,Ithurria,pairing,La dégustation: Vins sur mesure (3 verres),55,€,,,yes,,https://www.ithurria.com/restaurant,2026-12-04,confirmed,
+rest_1363,Ithurria,pairing,La dégustation: Accord sans alcool (3 verres),25,€,,,yes,,https://www.ithurria.com/restaurant,2026-12-04,confirmed,non-alcoholic
+rest_1363,Ithurria,dinner_menu,Notre histoire,135,€,,,no,,https://www.ithurria.com/restaurant,2026-12-04,confirmed,For the whole table; lunch until 13h and dinner until 21h
+rest_1363,Ithurria,pairing,Notre histoire: Vins sur mesure (5 verres),75,€,,,yes,,https://www.ithurria.com/restaurant,2026-12-04,confirmed,
+rest_1363,Ithurria,pairing,Notre histoire: Accord sans alcool (3 verres),35,€,,,yes,,https://www.ithurria.com/restaurant,2026-12-04,confirmed,non-alcoholic
+rest_1294,Étude,lunch_menu,Extraction,59,€,3,,,,https://etude-aix.fr/fr/menu/nos-menus,2026-12-04,confirmed,"""En 3 séquence"", lunch only"
+rest_1294,Étude,dinner_menu,Concentration,129,€,5,,,,https://etude-aix.fr/fr/menu/nos-menus,2026-12-04,confirmed,lunch and dinner
+rest_1294,Étude,dinner_menu,Etude,170,€,7,,,,https://etude-aix.fr/fr/menu/nos-menus,2026-12-04,confirmed,dinner only
+rest_1292,La Table de Pierre Reboul,lunch_menu,Eveil au Sud (3 actes),89,€,3,yes,no,,https://latabledepierrereboul.com/media/original/menu-pierre-reboul.pdf,2026-12-04,confirmed,Tuesday to Friday lunch; standard or veggie
+rest_1292,La Table de Pierre Reboul,pairing,Eveil au Sud: Accord mets & vins 3 verres,45,€,,yes,yes,,https://latabledepierrereboul.com/media/original/menu-pierre-reboul.pdf,2026-12-04,confirmed,
+rest_1292,La Table de Pierre Reboul,pairing,Eveil au Sud: Accord mets et sans alcool 3 verres,35,€,,yes,yes,,https://latabledepierrereboul.com/media/original/menu-pierre-reboul.pdf,2026-12-04,confirmed,non-alcoholic
+rest_1292,La Table de Pierre Reboul,dinner_menu,Regard en Provence (4 actes),129,€,4,yes,no,,https://latabledepierrereboul.com/media/original/menu-pierre-reboul.pdf,2026-12-04,confirmed,standard or veggie
+rest_1292,La Table de Pierre Reboul,pairing,Regard en Provence: Accord mets & vins 4 verres,60,€,,yes,yes,,https://latabledepierrereboul.com/media/original/menu-pierre-reboul.pdf,2026-12-04,confirmed,
+rest_1292,La Table de Pierre Reboul,pairing,Regard en Provence: Accord mets et sans alcool 4 verres,50,€,,yes,yes,,https://latabledepierrereboul.com/media/original/menu-pierre-reboul.pdf,2026-12-04,confirmed,non-alcoholic
+rest_1292,La Table de Pierre Reboul,dinner_menu,Odyssée en Lumière (6 actes),179,€,6,yes,no,,https://latabledepierrereboul.com/media/original/menu-pierre-reboul.pdf,2026-12-04,confirmed,standard or veggie
+rest_1292,La Table de Pierre Reboul,pairing,Odyssée en Lumière: Accord mets & vins 6 verres,95,€,,yes,yes,,https://latabledepierrereboul.com/media/original/menu-pierre-reboul.pdf,2026-12-04,confirmed,
+rest_1292,La Table de Pierre Reboul,pairing,Odyssée en Lumière: Accord mets et sans alcool 6 verres,80,€,,yes,yes,,https://latabledepierrereboul.com/media/original/menu-pierre-reboul.pdf,2026-12-04,confirmed,non-alcoholic
+rest_1284,Le Art - Château de la Gaude,lunch_menu,Héritage et Influences (4 Séquences),135,€,4,,,,https://chateaudelagaude.com/restaurant,2026-12-04,confirmed,Uniquement les midis
+rest_1284,Le Art - Château de la Gaude,dinner_menu,Héritage et Influences (6 Séquences),190,€,6,,,,https://chateaudelagaude.com/restaurant,2026-12-04,confirmed,Tous les services
+rest_1284,Le Art - Château de la Gaude,dinner_menu,Héritage et Influences (8 Séquences),225,€,8,,,,https://chateaudelagaude.com/restaurant,2026-12-04,confirmed,Uniquement les soirs
+rest_1196,Le Haut-Allier,dinner_menu,Découverte en dégustation des Saveurs de l’Automne 2026,150,€,,,no,,https://www.hotel-lehautallier.com/media/original/64a562e0259cd/26-menus-automne-n6.pdf,2026-12-04,confirmed,"Autumn 2026 menu, whole table; cheese supplement 12 €"
+rest_1196,Le Haut-Allier,pairing,Découverte: Accord mets et vins (6 verres),80,€,,yes,yes,,https://www.hotel-lehautallier.com/media/original/64a562e0259cd/26-menus-automne-n6.pdf,2026-12-04,confirmed,
+rest_1196,Le Haut-Allier,dinner_menu,"Odeurs, Couleurs et Saveurs de l’Automne 2026",115,€,,,no,,https://www.hotel-lehautallier.com/media/original/64a562e0259cd/26-menus-automne-n6.pdf,2026-12-04,confirmed,"Autumn 2026 menu, whole table; cheese supplement 12 €"
+rest_1196,Le Haut-Allier,pairing,"Odeurs, Couleurs et Saveurs: Accord mets et vins (4 verres)",60,€,,yes,yes,,https://www.hotel-lehautallier.com/media/original/64a562e0259cd/26-menus-automne-n6.pdf,2026-12-04,confirmed,
+rest_1196,Le Haut-Allier,dinner_menu,Plaisir Gourmand,80,€,,,no,,https://www.hotel-lehautallier.com/media/original/64a562e0259cd/26-menus-automne-n6.pdf,2026-12-04,confirmed,Autumn 2026 menu; cheese supplement 12 €
+rest_1202,Cueillette,lunch_menu,Cueillette du jour,40,€,,,,,https://restaurant-cueillette.fr/,2026-12-04,confirmed,"Lunch Wednesday to Friday, not in July and August"
+rest_1202,Cueillette,dinner_menu,Menu Cueillette,115,€,,,no,,https://restaurant-cueillette.fr/wp-content/uploads/2026/12/2026_MENU-DECEMBRE.pdf,2026-12-04,confirmed,"Dinner Wed to Sat, lunch Saturday and public holidays"
+rest_1202,Cueillette,pairing,Menu Cueillette: accord mets et vins,60,€,,,yes,,https://restaurant-cueillette.fr/wp-content/uploads/2026/12/2026_MENU-DECEMBRE.pdf,2026-12-04,confirmed,"""+60 €"" supplement"
+rest_1085,Restaurant Julien Binz,dinner_menu,Menu Fragonard,139,€,,,no,,https://restaurantjulienbinz.com/menu/,2026-12-04,confirmed,"Whole table; caviar option 45 €, munster tortellini option 30 €"
+rest_1085,Restaurant Julien Binz,other,Menu Binz'tronome,112,€,4,,yes,,https://restaurantjulienbinz.com/menu/,2026-12-04,confirmed,"""Menu 4 plats toutes boissons incluses"" (aperitif, 2 glasses of wine, water, coffee); whole table; order when booking; not Sat dinner, Sun lunch, holidays or December"
+rest_1437,Lait Thym Sel,lunch_menu,Mise en lumière (3 étincelles),49,€,3,,,,https://laitthymsel.com/les-menus/,2026-12-04,confirmed,Lunch; can be served in one hour; whole table
+rest_1437,Lait Thym Sel,lunch_menu,Le chant des flammes (6 étincelles),95,€,6,,,,https://laitthymsel.com/les-menus/,2026-12-04,confirmed,Lunch; vegetarian version on request; whole table
+rest_1437,Lait Thym Sel,dinner_menu,Incandescence (5 étincelles),89,€,5,,,,https://laitthymsel.com/les-menus/,2026-12-04,confirmed,Dinner Tuesday to Thursday; whole table
+rest_1437,Lait Thym Sel,dinner_menu,Crépitement des étoiles (7 étincelles),125,€,7,,,,https://laitthymsel.com/les-menus/,2026-12-04,confirmed,Dinner Tuesday to Thursday; vegetarian version on request; whole table
+rest_1437,Lait Thym Sel,dinner_menu,La danse du feu (9 étincelles),155,€,9,,,,https://laitthymsel.com/les-menus/,2026-12-04,confirmed,Lunch and dinner; whole table
+rest_1438,L'Esquisse,lunch_menu,"Menu en 3 inspirations (entrée, plat, dessert)",55,€,3,,,,https://esquisse-annecy.fr/fr/carte-menus.html,2026-12-04,confirmed,"Lunch Tuesday to Friday, not holidays"
+rest_1438,L'Esquisse,lunch_menu,"Menu en 3 inspirations (entrée, plat, fromage préparé, dessert)",67,€,4,,,,https://esquisse-annecy.fr/fr/carte-menus.html,2026-12-04,confirmed,"Lunch Tuesday to Friday, not holidays"
+rest_1438,L'Esquisse,dinner_menu,Menu en 5 inspirations,88,€,5,,,,https://esquisse-annecy.fr/fr/carte-menus.html,2026-12-04,confirmed,Not Friday or Saturday evening
+rest_1438,L'Esquisse,dinner_menu,Menu en 6 inspirations,108,€,6,,,,https://esquisse-annecy.fr/fr/carte-menus.html,2026-12-04,confirmed,
+rest_1438,L'Esquisse,dinner_menu,Menu L'Intégrale,140,€,,,,,https://esquisse-annecy.fr/fr/carte-menus.html,2026-12-04,confirmed,Same menu for the whole table
+rest_1438,L'Esquisse,dinner_menu,Menu L'Expression Gourmande (poisson ou viande),105,€,4,,,,https://esquisse-annecy.fr/fr/carte-menus.html,2026-12-04,confirmed,"entrée, poisson OU viande, fromage et dessert"
+rest_1438,L'Esquisse,dinner_menu,Menu L'Expression Gourmande (poisson et viande),135,€,5,,,,https://esquisse-annecy.fr/fr/carte-menus.html,2026-12-04,confirmed,"entrée, poisson, viande, fromage et dessert"
+rest_1439,La Rotonde des Trésoms,lunch_menu,La Terre des Alpes (3 temps),109,€,3,,,,https://www.lestresoms.com/fr/page/restaurant-gastronomique-annecy.24586.html,2026-12-04,confirmed,"Lunch Tue to Sat, dinner Tue to Thu, not holidays"
+rest_1439,La Rotonde des Trésoms,dinner_menu,L'Alchimie (5 temps),139,€,5,,,,https://www.lestresoms.com/fr/page/restaurant-gastronomique-annecy.24586.html,2026-12-04,confirmed,Lunch and dinner
+rest_1439,La Rotonde des Trésoms,dinner_menu,L'Odyssée (9 temps),209,€,9,,,,https://www.lestresoms.com/fr/page/restaurant-gastronomique-annecy.24586.html,2026-12-04,confirmed,Dinner
+rest_1405,Le Clos des Sens,lunch_menu,PRÉMICES (4 saveurs),168,€,4,yes,,,https://clos-des-sens.cdn.prismic.io/clos-des-sens/aBn2lPIqRLdaB5x0_20250506_MenusCDSdocx.pdf,2026-12-04,confirmed,"Weekday lunch, not July-August or holidays; PDF dated May 2025"
+rest_1405,Le Clos des Sens,dinner_menu,PLEIN D’ENVIES (7 saveurs),258,€,7,yes,,,https://clos-des-sens.cdn.prismic.io/clos-des-sens/aBn2lPIqRLdaB5x0_20250506_MenusCDSdocx.pdf,2026-12-04,confirmed,"Lunch and dinner, not Fri or Sat evening; PDF dated May 2025"
+rest_1405,Le Clos des Sens,dinner_menu,GRANDE FÊTE (9 saveurs),288,€,9,yes,,,https://clos-des-sens.cdn.prismic.io/clos-des-sens/aBn2lPIqRLdaB5x0_20250506_MenusCDSdocx.pdf,2026-12-04,confirmed,Every service; PDF dated May 2025
+rest_1412,Maison Benoît Vidal,lunch_menu,Jour de Cuisine,79,€,,,,,https://www.maison-benoit-vidal.com/la-table/,2026-12-04,confirmed,"Lunch Wednesday to Saturday, not holidays"
+rest_1412,Maison Benoît Vidal,dinner_menu,À l’Onde des Cîmes (100 % poisson),140,€,,,,,https://www.maison-benoit-vidal.com/la-table/,2026-12-04,confirmed,Lunch and dinner
+rest_1412,Maison Benoît Vidal,dinner_menu,Des Sources aux Racines (menu dégustation),230,€,,,,,https://www.maison-benoit-vidal.com/la-table/,2026-12-04,confirmed,"Dinner Wed to Sat, lunch Sat and Sun"
+rest_1412,Maison Benoît Vidal,dinner_menu,Graines d’Eau (6 étapes),205,€,6,,,,https://www.maison-benoit-vidal.com/la-table/,2026-12-04,confirmed,Lunch and dinner
+rest_1412,Maison Benoît Vidal,dinner_menu,"Sentier à Fleur d’Eau (6 étapes, version végétale)",195,€,6,,,,https://www.maison-benoit-vidal.com/la-table/,2026-12-04,confirmed,Vegetable version of Graines d’Eau
+rest_1263,Garrigue,lunch_menu,Lavande (menu en 3 temps),55,EUR,3,,,,https://www.garrigue-restaurant.fr/,2026-12-04,confirmed,"""55 euros""; lunch Wednesday to Friday, not holidays"
+rest_1263,Garrigue,dinner_menu,Sarriette (menu en 5 temps),95,EUR,5,,,,https://www.garrigue-restaurant.fr/,2026-12-04,confirmed,"""95 euros""; lunch and dinner; whole table"
+rest_1302,Les Pêcheurs,dinner_menu,Autour du végétal,145,€,,,no,,https://capdantibes-beachhotel.com/pdfs/carte-les-pecheurs-fr.pdf,2026-12-04,confirmed,Whole table; cheese trolley supplement 26 €; possibly summer menu
+rest_1302,Les Pêcheurs,dinner_menu,Entre Terre et Mer,170,€,,,no,,https://capdantibes-beachhotel.com/pdfs/carte-les-pecheurs-fr.pdf,2026-12-04,confirmed,Whole table
+rest_1302,Les Pêcheurs,dinner_menu,Les Pêcheurs,210,€,,,no,,https://capdantibes-beachhotel.com/pdfs/carte-les-pecheurs-fr.pdf,2026-12-04,confirmed,Whole table
+rest_1302,Les Pêcheurs,pairing,Accords mets et vins (Autour du végétal / Entre Terre et Mer),100,€,,,yes,,https://capdantibes-beachhotel.com/pdfs/carte-les-pecheurs-fr.pdf,2026-12-04,confirmed,Printed on the pages of the first two menus; imagined by the sommelier
+rest_1302,Les Pêcheurs,pairing,Accords mets et vins (Les Pêcheurs),130,€,,,yes,,https://capdantibes-beachhotel.com/pdfs/carte-les-pecheurs-fr.pdf,2026-12-04,confirmed,Printed on the page of the Les Pêcheurs menu
+rest_1304,Louroc - Hôtel du Cap-Eden-Roc,dinner_menu,Menu dégustation,250,€,7,,,,https://www.oetkerhotels.com/fr/hotels/hotel-du-cap-eden-roc/louroc-menu-degustation/,2026-12-04,confirmed,Seven dishes listed (cheese included); 2026 season menu
+rest_1265,Le Patio,lunch_menu,Saveur & Découverte,60,€,4,,,,https://www.lepatio-thierryrenou.com/les-menus/,2026-12-04,confirmed,"Tuesday to Friday, not holidays; whole table"
+rest_1265,Le Patio,dinner_menu,Balade Terre & Mer,90,€,4,,,,https://www.lepatio-thierryrenou.com/les-menus/,2026-12-04,confirmed,Whole table
+rest_1265,Le Patio,dinner_menu,Menu Plaisir,145,€,7,,,,https://www.lepatio-thierryrenou.com/les-menus/,2026-12-04,confirmed,"""sept services""; whole table; pairings available"
+rest_1265,Le Patio,other,Menu Veille & Jour de Noël,145,€,,,,,https://www.lepatio-thierryrenou.com/les-menus/,2026-12-04,confirmed,"24 Dec dinner, 25 Dec lunch; 50% deposit"
+rest_1265,Le Patio,other,Menu Saint-Sylvestre,220,€,,,,,https://www.lepatio-thierryrenou.com/les-menus/,2026-12-04,confirmed,31 Dec dinner; 50% deposit
+rest_1354,Moulin d'Alotz,dinner_menu,Signature 4,111,€,4,,no,from,https://www.moulindalotz.com/nos-menus,2026-12-04,confirmed,"""à partir de 111€"""
+rest_1354,Moulin d'Alotz,dinner_menu,Signature 6,131,€,6,,no,from,https://www.moulindalotz.com/nos-menus,2026-12-04,confirmed,"""à partir de 131€"""
+rest_1354,Moulin d'Alotz,other,Signature 6 + (mets & vins),196,€,6,,yes,from,https://www.moulindalotz.com/nos-menus,2026-12-04,confirmed,"""menu en 6 services + cocktail maison, 3 verres de vin, boisson chaude"", ""à partir de 196€"""
+rest_1440,La Table - Christophe Hay,dinner_menu,Les Grandes Bruyères (7 moments),165,€,7,,no,,https://www.latable-orleans.com/wp-content/uploads/menu_chef.pdf,2026-12-04,confirmed,December 2026 menu
+rest_1440,La Table - Christophe Hay,pairing,Les Grandes Bruyères: Accord mets et vins,100,€,,,yes,,https://www.latable-orleans.com/wp-content/uploads/menu_chef.pdf,2026-12-04,confirmed,1 glass per course
+rest_1440,La Table - Christophe Hay,pairing,Les Grandes Bruyères: Accord mets et vins prestige,140,€,,,yes,,https://www.latable-orleans.com/wp-content/uploads/menu_chef.pdf,2026-12-04,confirmed,
+rest_1440,La Table - Christophe Hay,pairing,Les Grandes Bruyères: Accord mets et boissons sans alcool,80,€,,,yes,,https://www.latable-orleans.com/wp-content/uploads/menu_chef.pdf,2026-12-04,confirmed,non-alcoholic
+rest_1440,La Table - Christophe Hay,dinner_menu,Les Blancs Bouleaux (5 moments),125,€,5,,no,,https://www.latable-orleans.com/wp-content/uploads/menu_chef.pdf,2026-12-04,confirmed,
+rest_1440,La Table - Christophe Hay,pairing,Les Blancs Bouleaux: Accord mets et vins,70,€,,,yes,,https://www.latable-orleans.com/wp-content/uploads/menu_chef.pdf,2026-12-04,confirmed,
+rest_1440,La Table - Christophe Hay,pairing,Les Blancs Bouleaux: Accord mets et vins prestige,100,€,,,yes,,https://www.latable-orleans.com/wp-content/uploads/menu_chef.pdf,2026-12-04,confirmed,
+rest_1440,La Table - Christophe Hay,pairing,Les Blancs Bouleaux: Accord mets et boissons sans alcool,60,€,,,yes,,https://www.latable-orleans.com/wp-content/uploads/menu_chef.pdf,2026-12-04,confirmed,non-alcoholic
+rest_1440,La Table - Christophe Hay,lunch_menu,Les Ardilles (4 moments),90,€,4,,no,,https://www.latable-orleans.com/wp-content/uploads/menu_chef.pdf,2026-12-04,confirmed,"Lunch only, Tuesday to Friday"
+rest_1440,La Table - Christophe Hay,pairing,Les Ardilles: Accord mets et vins,50,€,,,yes,,https://www.latable-orleans.com/wp-content/uploads/menu_chef.pdf,2026-12-04,confirmed,
+rest_1440,La Table - Christophe Hay,pairing,Les Ardilles: Accord mets et vins prestige,70,€,,,yes,,https://www.latable-orleans.com/wp-content/uploads/menu_chef.pdf,2026-12-04,confirmed,
+rest_1440,La Table - Christophe Hay,pairing,Les Ardilles: Accord mets et boissons sans alcool,45,€,,,yes,,https://www.latable-orleans.com/wp-content/uploads/menu_chef.pdf,2026-12-04,confirmed,non-alcoholic
+rest_1257,Nacre,dinner_menu,Menu 5 sens,110,€,5,,no,,https://www.restaurant-nacre.com/notre-cuisine/,2026-12-04,confirmed,"""hors boissons""; two starters, fish, meat, dessert"
+rest_1257,Nacre,dinner_menu,Menu 7 sens,130,€,7,,no,,https://www.restaurant-nacre.com/notre-cuisine/,2026-12-04,confirmed,"""hors boissons"""
+rest_1095,La Renaissance,lunch_menu,L'Écume et le Potager,49.00,€,3,,,,https://www.arnaudviel.com/media/original/menu-au-jour-le-jour-26.10.2026.pdf,2026-12-04,confirmed,"Entrée, plat, dessert; Tuesday to Friday lunch, not holidays"
+rest_1095,La Renaissance,dinner_menu,Menu en 3 Escales,89.00,€,3,,,,https://www.arnaudviel.com/media/original/menu-3-sequences-06.10.2026.pdf,2026-12-04,confirmed,Tuesday lunch to Saturday dinner
+rest_1095,La Renaissance,dinner_menu,Menu en 4 Escales,99.00,€,4,,,,https://www.arnaudviel.com/media/original/menu-4-sequences-06.10.2026.pdf,2026-12-04,confirmed,
+rest_1095,La Renaissance,dinner_menu,Menu en 5 Escales,130.00,€,5,,,,https://www.arnaudviel.com/media/original/menu-5-sequences-06102026.pdf,2026-12-04,confirmed,
+rest_1095,La Renaissance,dinner_menu,Menu en 7 Escales,160.00,€,7,,,,https://www.arnaudviel.com/media/original/menu-7-sequences-06.10.2026.pdf,2026-12-04,confirmed,"PDF title ""7 séquences"""
+rest_1282,La Chassagnette,dinner_menu,Menu en 6 notes: Végétal,140,€,6,,no,,https://www.chassagnette.fr/,2026-12-04,confirmed,Lunch and dinner
+rest_1282,La Chassagnette,dinner_menu,Menu en 6 notes: Faune & Flore,140,€,6,,no,,https://www.chassagnette.fr/,2026-12-04,confirmed,Lunch and dinner
+rest_1282,La Chassagnette,pairing,"Boissons, décoctions & infusions (accord sans alcool 4 x 8 cl)",65,€,,,yes,,https://www.chassagnette.fr/,2026-12-04,confirmed,non-alcoholic
+rest_1282,La Chassagnette,pairing,Vins & spiritueux (accord 4 x 8 cl),65,€,,,yes,,https://www.chassagnette.fr/,2026-12-04,confirmed,
+rest_1282,La Chassagnette,pairing,Découverte transversale (4 x 8 cl),65,€,,,yes,,https://www.chassagnette.fr/,2026-12-04,confirmed,sake to wine and garden soft drinks
+rest_1282,La Chassagnette,other,Menu enfant (plat & dessert),35,€,2,,,,https://www.chassagnette.fr/,2026-12-04,confirmed,Up to 12 years
+rest_1282,La Chassagnette,other,"Menu enfant (entrée, plat & dessert)",40,€,3,,,,https://www.chassagnette.fr/,2026-12-04,confirmed,Up to 12 years
+rest_1413,Cyril Attrazic,dinner_menu,Menu « Sentier d’Aubrac »,220,€,9,,,,https://cyrilattrazic.fr/restaurant-gastronomique/,2026-12-04,confirmed,9 services
+rest_1413,Cyril Attrazic,dinner_menu,Menu « Laie d’Aubrac »,190,€,6,,,,https://cyrilattrazic.fr/restaurant-gastronomique/,2026-12-04,confirmed,6 services
+rest_1413,Cyril Attrazic,other,Menu « Chemin d’Aubrac »,120,€,4,,,,https://cyrilattrazic.fr/restaurant-gastronomique/,2026-12-04,confirmed,4 services; phone booking only; not Saturday evening
+rest_1413,Cyril Attrazic,other,Menu Chasse,200,€,8,,,,https://cyrilattrazic.fr/restaurant-gastronomique/,2026-12-04,confirmed,"8 services; 15 October to 15 December, on reservation"

@@ -1,0 +1,42 @@
+restaurant_code,name,weekday,slot,wording,first_time,last_time,quote,source_url,checked_on,certainty,notes
+rest_1128,Grand Hôtel du Lion d'Or,4,2,arrival,19:30,21:00,"Pour le dîner : du jeudi soir au lundi soir, accueil de 19h30 à 21H00.",https://www.liondor1774.com/restauration/le-clos-1774-restaurant-romorantin/,2026-12-04,confirmed,
+rest_1128,Grand Hôtel du Lion d'Or,5,2,arrival,19:30,21:00,"Pour le dîner : du jeudi soir au lundi soir, accueil de 19h30 à 21H00.",https://www.liondor1774.com/restauration/le-clos-1774-restaurant-romorantin/,2026-12-04,confirmed,
+rest_1128,Grand Hôtel du Lion d'Or,6,2,arrival,19:30,21:00,"Pour le dîner : du jeudi soir au lundi soir, accueil de 19h30 à 21H00.",https://www.liondor1774.com/restauration/le-clos-1774-restaurant-romorantin/,2026-12-04,confirmed,
+rest_1128,Grand Hôtel du Lion d'Or,7,2,arrival,19:30,21:00,"Pour le dîner : du jeudi soir au lundi soir, accueil de 19h30 à 21H00.",https://www.liondor1774.com/restauration/le-clos-1774-restaurant-romorantin/,2026-12-04,confirmed,
+rest_1128,Grand Hôtel du Lion d'Or,1,2,arrival,19:30,21:00,"Pour le dîner : du jeudi soir au lundi soir, accueil de 19h30 à 21H00.",https://www.liondor1774.com/restauration/le-clos-1774-restaurant-romorantin/,2026-12-04,confirmed,
+rest_1553,Nori,2,2,arrival,19:15,20:30,"Du mardi au dimanche, accueil de 19h15 à 20h30.",https://www.hotel-brittany.com/restauration/nori-restaurant-etoile/,2026-12-04,confirmed,
+rest_1553,Nori,3,2,arrival,19:15,20:30,"Du mardi au dimanche, accueil de 19h15 à 20h30.",https://www.hotel-brittany.com/restauration/nori-restaurant-etoile/,2026-12-04,confirmed,
+rest_1553,Nori,4,2,arrival,19:15,20:30,"Du mardi au dimanche, accueil de 19h15 à 20h30.",https://www.hotel-brittany.com/restauration/nori-restaurant-etoile/,2026-12-04,confirmed,
+rest_1553,Nori,5,2,arrival,19:15,20:30,"Du mardi au dimanche, accueil de 19h15 à 20h30.",https://www.hotel-brittany.com/restauration/nori-restaurant-etoile/,2026-12-04,confirmed,
+rest_1553,Nori,6,2,arrival,19:15,20:30,"Du mardi au dimanche, accueil de 19h15 à 20h30.",https://www.hotel-brittany.com/restauration/nori-restaurant-etoile/,2026-12-04,confirmed,
+rest_1553,Nori,7,2,arrival,19:15,20:30,"Du mardi au dimanche, accueil de 19h15 à 20h30.",https://www.hotel-brittany.com/restauration/nori-restaurant-etoile/,2026-12-04,confirmed,
+rest_1241,Auberge Quintessence,4,2,start,19:30,,"Aux dîners uniquement, à 19h30. Du Jeudi au Lundi inclus.",https://auberge-quintessence.com/,2026-12-04,confirmed,
+rest_1241,Auberge Quintessence,5,2,start,19:30,,"Aux dîners uniquement, à 19h30. Du Jeudi au Lundi inclus.",https://auberge-quintessence.com/,2026-12-04,confirmed,
+rest_1241,Auberge Quintessence,6,2,start,19:30,,"Aux dîners uniquement, à 19h30. Du Jeudi au Lundi inclus.",https://auberge-quintessence.com/,2026-12-04,confirmed,
+rest_1241,Auberge Quintessence,7,2,start,19:30,,"Aux dîners uniquement, à 19h30. Du Jeudi au Lundi inclus.",https://auberge-quintessence.com/,2026-12-04,confirmed,
+rest_1241,Auberge Quintessence,1,2,start,19:30,,"Aux dîners uniquement, à 19h30. Du Jeudi au Lundi inclus.",https://auberge-quintessence.com/,2026-12-04,confirmed,
+rest_1557,Les Trois Soleils de Montal,2,2,arrival,19:00,20:30,Accueil de : 19h à 20h30,https://www.3soleils.fr/3-soleils/,2026-12-04,confirmed,Closed for winter until 15 January 2027
+rest_1557,Les Trois Soleils de Montal,3,1,arrival,12:00,13:30,Accueil de : 12h à 13h30,https://www.3soleils.fr/3-soleils/,2026-12-04,confirmed,Closed for winter until 15 January 2027
+rest_1557,Les Trois Soleils de Montal,3,2,arrival,19:00,20:30,Accueil de : 19h à 20h30,https://www.3soleils.fr/3-soleils/,2026-12-04,confirmed,Closed for winter until 15 January 2027
+rest_1557,Les Trois Soleils de Montal,4,1,arrival,12:00,13:30,Accueil de : 12h à 13h30,https://www.3soleils.fr/3-soleils/,2026-12-04,confirmed,Closed for winter until 15 January 2027
+rest_1557,Les Trois Soleils de Montal,4,2,arrival,19:00,20:30,Accueil de : 19h à 20h30,https://www.3soleils.fr/3-soleils/,2026-12-04,confirmed,Closed for winter until 15 January 2027
+rest_1557,Les Trois Soleils de Montal,5,1,arrival,12:00,13:30,Accueil de : 12h à 13h30,https://www.3soleils.fr/3-soleils/,2026-12-04,confirmed,Closed for winter until 15 January 2027
+rest_1557,Les Trois Soleils de Montal,5,2,arrival,19:00,20:30,Accueil de : 19h à 20h30,https://www.3soleils.fr/3-soleils/,2026-12-04,confirmed,Closed for winter until 15 January 2027
+rest_1557,Les Trois Soleils de Montal,6,1,arrival,12:00,13:30,Accueil de : 12h à 13h30,https://www.3soleils.fr/3-soleils/,2026-12-04,confirmed,Closed for winter until 15 January 2027
+rest_1557,Les Trois Soleils de Montal,6,2,arrival,19:00,20:30,Accueil de : 19h à 20h30,https://www.3soleils.fr/3-soleils/,2026-12-04,confirmed,Closed for winter until 15 January 2027
+rest_1557,Les Trois Soleils de Montal,7,1,arrival,12:00,13:30,Accueil de : 12h à 13h30,https://www.3soleils.fr/3-soleils/,2026-12-04,confirmed,Closed for winter until 15 January 2027
+rest_1217,La Table de Pavie,2,1,start,12:15,,Service déjeuner à partir de 12h15,https://hoteldepavie.com/fr/la-table-de-pavie.html,2026-12-04,confirmed,"last menu orders 13:15 at lunch, 20:45 at dinner"
+rest_1217,La Table de Pavie,2,2,start,19:30,,Service dîner à partir de 19h30,https://hoteldepavie.com/fr/la-table-de-pavie.html,2026-12-04,confirmed,"last menu orders 13:15 at lunch, 20:45 at dinner"
+rest_1217,La Table de Pavie,3,2,start,19:30,,Service dîner à partir de 19h30,https://hoteldepavie.com/fr/la-table-de-pavie.html,2026-12-04,confirmed,"last menu orders 13:15 at lunch, 20:45 at dinner"
+rest_1217,La Table de Pavie,4,2,start,19:30,,Service dîner à partir de 19h30,https://hoteldepavie.com/fr/la-table-de-pavie.html,2026-12-04,confirmed,"last menu orders 13:15 at lunch, 20:45 at dinner"
+rest_1217,La Table de Pavie,5,1,start,12:15,,Service déjeuner à partir de 12h15,https://hoteldepavie.com/fr/la-table-de-pavie.html,2026-12-04,confirmed,"last menu orders 13:15 at lunch, 20:45 at dinner"
+rest_1217,La Table de Pavie,5,2,start,19:30,,Service dîner à partir de 19h30,https://hoteldepavie.com/fr/la-table-de-pavie.html,2026-12-04,confirmed,"last menu orders 13:15 at lunch, 20:45 at dinner"
+rest_1217,La Table de Pavie,6,1,start,12:15,,Service déjeuner à partir de 12h15,https://hoteldepavie.com/fr/la-table-de-pavie.html,2026-12-04,confirmed,"last menu orders 13:15 at lunch, 20:45 at dinner"
+rest_1217,La Table de Pavie,6,2,start,19:30,,Service dîner à partir de 19h30,https://hoteldepavie.com/fr/la-table-de-pavie.html,2026-12-04,confirmed,"last menu orders 13:15 at lunch, 20:45 at dinner"
+rest_1559,L'Étape Dorée,2,2,arrival,19:30,20:15,Du mardi au samedi soir : 19h30 → 20h15,https://etapedoree.fr/,2026-12-04,unclear,"site heads these ""Horaires""; window read as arrival window, not confirmed by wording"
+rest_1559,L'Étape Dorée,3,2,arrival,19:30,20:15,Du mardi au samedi soir : 19h30 → 20h15,https://etapedoree.fr/,2026-12-04,unclear,"site heads these ""Horaires""; window read as arrival window, not confirmed by wording"
+rest_1559,L'Étape Dorée,4,2,arrival,19:30,20:15,Du mardi au samedi soir : 19h30 → 20h15,https://etapedoree.fr/,2026-12-04,unclear,"site heads these ""Horaires""; window read as arrival window, not confirmed by wording"
+rest_1559,L'Étape Dorée,5,1,arrival,12:00,12:45,Du vendredi au samedi midi : 12h → 12h45,https://etapedoree.fr/,2026-12-04,unclear,"site heads these ""Horaires""; window read as arrival window, not confirmed by wording"
+rest_1559,L'Étape Dorée,5,2,arrival,19:30,20:15,Du mardi au samedi soir : 19h30 → 20h15,https://etapedoree.fr/,2026-12-04,unclear,"site heads these ""Horaires""; window read as arrival window, not confirmed by wording"
+rest_1559,L'Étape Dorée,6,1,arrival,12:00,12:45,Du vendredi au samedi midi : 12h → 12h45,https://etapedoree.fr/,2026-12-04,unclear,"site heads these ""Horaires""; window read as arrival window, not confirmed by wording"
+rest_1559,L'Étape Dorée,6,2,arrival,19:30,20:15,Du mardi au samedi soir : 19h30 → 20h15,https://etapedoree.fr/,2026-12-04,unclear,"site heads these ""Horaires""; window read as arrival window, not confirmed by wording"

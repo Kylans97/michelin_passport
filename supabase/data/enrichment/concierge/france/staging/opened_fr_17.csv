@@ -1,0 +1,4 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1012,L'Ambroisie,1981-01-01,year,Fondée en 1981 par Bernard et Danièle Pacaud,https://www.ambroisie-paris.com/,2026-12-04,confirmed,Moved from quai de la Tournelle to the Place des Vosges at the end of 1986.
+rest_0999,Lasserre,1942-01-01,year,"Dès 1942, René Lasserre crée son restaurant",https://www.restaurant-lasserre.com/fr,2026-12-04,confirmed,
+rest_0939,Le Faham,2019-06-01,month,notre restaurant ouvert en juin 2019,https://lefaham.com/,2026-12-04,confirmed,Words of chef Kelly Rangama on the own site.

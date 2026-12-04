@@ -1,0 +1,166 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0300,Table by Bruno Verjus,2,1,,,https://table.paris/,2026-12-04,confirmed,"Only a first booking time is stated (""Première réservation à 12 h 00 au déjeuner""); no closing time. Closed the first three weeks of August."
+rest_0300,Table by Bruno Verjus,2,2,,,https://table.paris/,2026-12-04,confirmed,"Only a first booking time is stated (""19 h 30 au dîner""); no closing time. Closed the first three weeks of August."
+rest_0300,Table by Bruno Verjus,3,1,,,https://table.paris/,2026-12-04,confirmed,"Only a first booking time is stated (""Première réservation à 12 h 00 au déjeuner""); no closing time. Closed the first three weeks of August."
+rest_0300,Table by Bruno Verjus,3,2,,,https://table.paris/,2026-12-04,confirmed,"Only a first booking time is stated (""19 h 30 au dîner""); no closing time. Closed the first three weeks of August."
+rest_0300,Table by Bruno Verjus,4,1,,,https://table.paris/,2026-12-04,confirmed,"Only a first booking time is stated (""Première réservation à 12 h 00 au déjeuner""); no closing time. Closed the first three weeks of August."
+rest_0300,Table by Bruno Verjus,4,2,,,https://table.paris/,2026-12-04,confirmed,"Only a first booking time is stated (""19 h 30 au dîner""); no closing time. Closed the first three weeks of August."
+rest_0300,Table by Bruno Verjus,5,1,,,https://table.paris/,2026-12-04,confirmed,"Only a first booking time is stated (""Première réservation à 12 h 00 au déjeuner""); no closing time. Closed the first three weeks of August."
+rest_0300,Table by Bruno Verjus,5,2,,,https://table.paris/,2026-12-04,confirmed,"Only a first booking time is stated (""19 h 30 au dîner""); no closing time. Closed the first three weeks of August."
+rest_1020,Tomy & Co,1,1,12:00,13:30,https://tomygousset.com/tomy-and-co/,2026-12-04,confirmed,
+rest_1020,Tomy & Co,1,2,19:15,21:30,https://tomygousset.com/tomy-and-co/,2026-12-04,confirmed,
+rest_1020,Tomy & Co,2,1,12:00,13:30,https://tomygousset.com/tomy-and-co/,2026-12-04,confirmed,
+rest_1020,Tomy & Co,2,2,19:15,21:30,https://tomygousset.com/tomy-and-co/,2026-12-04,confirmed,
+rest_1020,Tomy & Co,3,1,12:00,13:30,https://tomygousset.com/tomy-and-co/,2026-12-04,confirmed,
+rest_1020,Tomy & Co,3,2,19:15,21:30,https://tomygousset.com/tomy-and-co/,2026-12-04,confirmed,
+rest_1020,Tomy & Co,4,1,12:00,13:30,https://tomygousset.com/tomy-and-co/,2026-12-04,confirmed,
+rest_1020,Tomy & Co,4,2,19:15,21:30,https://tomygousset.com/tomy-and-co/,2026-12-04,confirmed,
+rest_1020,Tomy & Co,5,1,12:00,13:30,https://tomygousset.com/tomy-and-co/,2026-12-04,confirmed,
+rest_1020,Tomy & Co,5,2,19:15,21:30,https://tomygousset.com/tomy-and-co/,2026-12-04,confirmed,
+rest_1026,Tour d'Argent,2,1,,,https://tourdargent.com/la-tour/,2026-12-04,confirmed,"""Horaires ... de 12h00 à 13h15"" while the restaurant ""ferme ses portes à 16 heures"" after lunch: read as a seating window, so times left empty; see arrivals."
+rest_1026,Tour d'Argent,2,2,,,https://tourdargent.com/la-tour/,2026-12-04,confirmed,"""de 19h00 à 21h00"" while the restaurant closes ""à minuit 30"" after dinner: read as a seating window, so times left empty; see arrivals."
+rest_1026,Tour d'Argent,3,1,,,https://tourdargent.com/la-tour/,2026-12-04,confirmed,"""Horaires ... de 12h00 à 13h15"" while the restaurant ""ferme ses portes à 16 heures"" after lunch: read as a seating window, so times left empty; see arrivals."
+rest_1026,Tour d'Argent,3,2,,,https://tourdargent.com/la-tour/,2026-12-04,confirmed,"""de 19h00 à 21h00"" while the restaurant closes ""à minuit 30"" after dinner: read as a seating window, so times left empty; see arrivals."
+rest_1026,Tour d'Argent,4,1,,,https://tourdargent.com/la-tour/,2026-12-04,confirmed,"""Horaires ... de 12h00 à 13h15"" while the restaurant ""ferme ses portes à 16 heures"" after lunch: read as a seating window, so times left empty; see arrivals."
+rest_1026,Tour d'Argent,4,2,,,https://tourdargent.com/la-tour/,2026-12-04,confirmed,"""de 19h00 à 21h00"" while the restaurant closes ""à minuit 30"" after dinner: read as a seating window, so times left empty; see arrivals."
+rest_1026,Tour d'Argent,5,1,,,https://tourdargent.com/la-tour/,2026-12-04,confirmed,"""Horaires ... de 12h00 à 13h15"" while the restaurant ""ferme ses portes à 16 heures"" after lunch: read as a seating window, so times left empty; see arrivals."
+rest_1026,Tour d'Argent,5,2,,,https://tourdargent.com/la-tour/,2026-12-04,confirmed,"""de 19h00 à 21h00"" while the restaurant closes ""à minuit 30"" after dinner: read as a seating window, so times left empty; see arrivals."
+rest_1026,Tour d'Argent,6,1,,,https://tourdargent.com/la-tour/,2026-12-04,confirmed,"""Horaires ... de 12h00 à 13h15"" while the restaurant ""ferme ses portes à 16 heures"" after lunch: read as a seating window, so times left empty; see arrivals."
+rest_1026,Tour d'Argent,6,2,,,https://tourdargent.com/la-tour/,2026-12-04,confirmed,"""de 19h00 à 21h00"" while the restaurant closes ""à minuit 30"" after dinner: read as a seating window, so times left empty; see arrivals."
+rest_0969,Trente-Trois,2,1,12:00,14:00,https://www.restaurant-trente-trois.com/,2026-12-04,confirmed,
+rest_0969,Trente-Trois,2,2,19:30,22:30,https://www.restaurant-trente-trois.com/,2026-12-04,confirmed,
+rest_0969,Trente-Trois,3,1,12:00,14:00,https://www.restaurant-trente-trois.com/,2026-12-04,confirmed,
+rest_0969,Trente-Trois,3,2,19:30,22:30,https://www.restaurant-trente-trois.com/,2026-12-04,confirmed,
+rest_0969,Trente-Trois,4,1,12:00,14:00,https://www.restaurant-trente-trois.com/,2026-12-04,confirmed,
+rest_0969,Trente-Trois,4,2,19:30,22:30,https://www.restaurant-trente-trois.com/,2026-12-04,confirmed,
+rest_0969,Trente-Trois,5,1,12:00,14:00,https://www.restaurant-trente-trois.com/,2026-12-04,confirmed,
+rest_0969,Trente-Trois,5,2,19:30,22:30,https://www.restaurant-trente-trois.com/,2026-12-04,confirmed,
+rest_0969,Trente-Trois,6,1,12:00,14:00,https://www.restaurant-trente-trois.com/,2026-12-04,confirmed,
+rest_0969,Trente-Trois,6,2,19:30,22:30,https://www.restaurant-trente-trois.com/,2026-12-04,confirmed,
+rest_0964,Vaisseau,1,2,19:30,21:00,https://www.restaurant-vaisseau.com/,2026-12-04,confirmed,
+rest_0964,Vaisseau,2,2,19:30,21:00,https://www.restaurant-vaisseau.com/,2026-12-04,confirmed,
+rest_0964,Vaisseau,3,1,12:00,13:30,https://www.restaurant-vaisseau.com/,2026-12-04,confirmed,
+rest_0964,Vaisseau,3,2,19:30,21:00,https://www.restaurant-vaisseau.com/,2026-12-04,confirmed,
+rest_0964,Vaisseau,4,1,12:00,13:30,https://www.restaurant-vaisseau.com/,2026-12-04,confirmed,
+rest_0964,Vaisseau,4,2,19:30,21:00,https://www.restaurant-vaisseau.com/,2026-12-04,confirmed,
+rest_0964,Vaisseau,5,1,12:00,13:30,https://www.restaurant-vaisseau.com/,2026-12-04,confirmed,
+rest_0964,Vaisseau,5,2,19:30,21:00,https://www.restaurant-vaisseau.com/,2026-12-04,confirmed,
+rest_1013,Virtus,2,2,19:30,21:00,https://www.virtus-paris.com/,2026-12-04,confirmed,
+rest_1013,Virtus,3,2,19:30,21:00,https://www.virtus-paris.com/,2026-12-04,confirmed,
+rest_1013,Virtus,4,2,19:30,21:00,https://www.virtus-paris.com/,2026-12-04,confirmed,
+rest_1013,Virtus,5,1,12:00,13:00,https://www.virtus-paris.com/,2026-12-04,confirmed,
+rest_1013,Virtus,5,2,19:30,21:00,https://www.virtus-paris.com/,2026-12-04,confirmed,
+rest_1013,Virtus,6,2,19:30,21:00,https://www.virtus-paris.com/,2026-12-04,confirmed,
+rest_0991,Yoshinori,1,1,12:30,14:00,https://www.yoshinori-paris.com/,2026-12-04,confirmed,
+rest_0991,Yoshinori,1,2,20:00,21:30,https://www.yoshinori-paris.com/,2026-12-04,confirmed,
+rest_0991,Yoshinori,2,1,12:30,14:00,https://www.yoshinori-paris.com/,2026-12-04,confirmed,
+rest_0991,Yoshinori,2,2,20:00,21:30,https://www.yoshinori-paris.com/,2026-12-04,confirmed,
+rest_0991,Yoshinori,3,1,12:30,14:00,https://www.yoshinori-paris.com/,2026-12-04,confirmed,
+rest_0991,Yoshinori,3,2,20:00,21:30,https://www.yoshinori-paris.com/,2026-12-04,confirmed,
+rest_0991,Yoshinori,4,1,12:30,14:00,https://www.yoshinori-paris.com/,2026-12-04,confirmed,
+rest_0991,Yoshinori,4,2,20:00,21:30,https://www.yoshinori-paris.com/,2026-12-04,confirmed,
+rest_0991,Yoshinori,5,1,12:30,14:00,https://www.yoshinori-paris.com/,2026-12-04,confirmed,
+rest_0991,Yoshinori,5,2,20:00,21:30,https://www.yoshinori-paris.com/,2026-12-04,confirmed,
+rest_1024,Ze Kitchen Galerie,1,1,12:15,13:45,https://zekitchengalerie.fr/restaurant/ze-kitchen-galerie/,2026-12-04,confirmed,Exceptional opening Saturday 19 December 2026
+rest_1024,Ze Kitchen Galerie,1,2,19:15,21:30,https://zekitchengalerie.fr/restaurant/ze-kitchen-galerie/,2026-12-04,confirmed,Exceptional opening Saturday 19 December 2026
+rest_1024,Ze Kitchen Galerie,2,1,12:15,13:45,https://zekitchengalerie.fr/restaurant/ze-kitchen-galerie/,2026-12-04,confirmed,Exceptional opening Saturday 19 December 2026
+rest_1024,Ze Kitchen Galerie,2,2,19:15,21:30,https://zekitchengalerie.fr/restaurant/ze-kitchen-galerie/,2026-12-04,confirmed,Exceptional opening Saturday 19 December 2026
+rest_1024,Ze Kitchen Galerie,3,1,12:15,13:45,https://zekitchengalerie.fr/restaurant/ze-kitchen-galerie/,2026-12-04,confirmed,Exceptional opening Saturday 19 December 2026
+rest_1024,Ze Kitchen Galerie,3,2,19:15,21:30,https://zekitchengalerie.fr/restaurant/ze-kitchen-galerie/,2026-12-04,confirmed,Exceptional opening Saturday 19 December 2026
+rest_1024,Ze Kitchen Galerie,4,1,12:15,13:45,https://zekitchengalerie.fr/restaurant/ze-kitchen-galerie/,2026-12-04,confirmed,Exceptional opening Saturday 19 December 2026
+rest_1024,Ze Kitchen Galerie,4,2,19:15,21:30,https://zekitchengalerie.fr/restaurant/ze-kitchen-galerie/,2026-12-04,confirmed,Exceptional opening Saturday 19 December 2026
+rest_1024,Ze Kitchen Galerie,5,1,12:15,13:45,https://zekitchengalerie.fr/restaurant/ze-kitchen-galerie/,2026-12-04,confirmed,Exceptional opening Saturday 19 December 2026
+rest_1024,Ze Kitchen Galerie,5,2,19:15,21:30,https://zekitchengalerie.fr/restaurant/ze-kitchen-galerie/,2026-12-04,confirmed,Exceptional opening Saturday 19 December 2026
+rest_0987,Zostera,1,1,12:00,14:00,https://www.zostera.fr/,2026-12-04,confirmed,
+rest_0987,Zostera,1,2,19:00,22:30,https://www.zostera.fr/,2026-12-04,confirmed,
+rest_0987,Zostera,2,1,12:00,14:00,https://www.zostera.fr/,2026-12-04,confirmed,
+rest_0987,Zostera,2,2,19:00,22:30,https://www.zostera.fr/,2026-12-04,confirmed,
+rest_0987,Zostera,3,1,12:00,14:00,https://www.zostera.fr/,2026-12-04,confirmed,
+rest_0987,Zostera,3,2,19:00,22:30,https://www.zostera.fr/,2026-12-04,confirmed,
+rest_0987,Zostera,4,1,12:00,14:00,https://www.zostera.fr/,2026-12-04,confirmed,
+rest_0987,Zostera,4,2,19:00,22:30,https://www.zostera.fr/,2026-12-04,confirmed,
+rest_0987,Zostera,5,1,12:00,14:00,https://www.zostera.fr/,2026-12-04,confirmed,
+rest_0987,Zostera,5,2,19:00,22:30,https://www.zostera.fr/,2026-12-04,confirmed,
+rest_1537,Les Jardins,1,1,,,https://restaurant-lesjardins.fr/,2026-12-04,confirmed,"Days only: ""Vendredi midi et soir, Samedi midi et soir, Dimanche midi, Lundi midi""; no times stated"
+rest_1537,Les Jardins,5,1,,,https://restaurant-lesjardins.fr/,2026-12-04,confirmed,"Days only: ""Vendredi midi et soir, Samedi midi et soir, Dimanche midi, Lundi midi""; no times stated"
+rest_1537,Les Jardins,5,2,,,https://restaurant-lesjardins.fr/,2026-12-04,confirmed,"Days only, no times stated"
+rest_1537,Les Jardins,6,1,,,https://restaurant-lesjardins.fr/,2026-12-04,confirmed,"Days only: ""Vendredi midi et soir, Samedi midi et soir, Dimanche midi, Lundi midi""; no times stated"
+rest_1537,Les Jardins,6,2,,,https://restaurant-lesjardins.fr/,2026-12-04,confirmed,"Days only, no times stated"
+rest_1537,Les Jardins,7,1,,,https://restaurant-lesjardins.fr/,2026-12-04,confirmed,"Days only: ""Vendredi midi et soir, Samedi midi et soir, Dimanche midi, Lundi midi""; no times stated"
+rest_1307,Villa Pinewood,4,2,,,https://villapinewood.com/menu/,2026-12-04,confirmed,"Days only: ""Soir : jeudi, vendredi, samedi""; no times. Exceptional holiday openings 26 to 31 December 2026; New Year's Eve welcome at 20h."
+rest_1307,Villa Pinewood,5,2,,,https://villapinewood.com/menu/,2026-12-04,confirmed,"Days only: ""Soir : jeudi, vendredi, samedi""; no times. Exceptional holiday openings 26 to 31 December 2026; New Year's Eve welcome at 20h."
+rest_1307,Villa Pinewood,6,2,,,https://villapinewood.com/menu/,2026-12-04,confirmed,"Days only: ""Soir : jeudi, vendredi, samedi""; no times. Exceptional holiday openings 26 to 31 December 2026; New Year's Eve welcome at 20h."
+rest_1307,Villa Pinewood,7,1,,,https://villapinewood.com/menu/,2026-12-04,confirmed,"Days only: ""Midi : dimanche""; no times"
+rest_1203,L'Essentiel,2,,,,https://www.restaurant-perigueux.com/,2026-12-04,confirmed,"Only ""Ouvert du mardi au samedi""; services and times not stated. Exceptional openings Sunday 20 and 27, Monday 28 December."
+rest_1203,L'Essentiel,3,,,,https://www.restaurant-perigueux.com/,2026-12-04,confirmed,"Only ""Ouvert du mardi au samedi""; services and times not stated. Exceptional openings Sunday 20 and 27, Monday 28 December."
+rest_1203,L'Essentiel,4,,,,https://www.restaurant-perigueux.com/,2026-12-04,confirmed,"Only ""Ouvert du mardi au samedi""; services and times not stated. Exceptional openings Sunday 20 and 27, Monday 28 December."
+rest_1203,L'Essentiel,5,,,,https://www.restaurant-perigueux.com/,2026-12-04,confirmed,"Only ""Ouvert du mardi au samedi""; services and times not stated. Exceptional openings Sunday 20 and 27, Monday 28 December."
+rest_1203,L'Essentiel,6,,,,https://www.restaurant-perigueux.com/,2026-12-04,confirmed,"Only ""Ouvert du mardi au samedi""; services and times not stated. Exceptional openings Sunday 20 and 27, Monday 28 December."
+rest_1349,La Galinette,3,1,12:00,14:00,https://www.restaurant-galinette.com/le-menu,2026-12-04,confirmed,
+rest_1349,La Galinette,3,2,19:30,21:30,https://www.restaurant-galinette.com/le-menu,2026-12-04,confirmed,
+rest_1349,La Galinette,4,1,12:00,14:00,https://www.restaurant-galinette.com/le-menu,2026-12-04,confirmed,
+rest_1349,La Galinette,4,2,19:30,21:30,https://www.restaurant-galinette.com/le-menu,2026-12-04,confirmed,
+rest_1349,La Galinette,5,1,12:00,14:00,https://www.restaurant-galinette.com/le-menu,2026-12-04,confirmed,
+rest_1349,La Galinette,5,2,19:30,21:30,https://www.restaurant-galinette.com/le-menu,2026-12-04,confirmed,
+rest_1349,La Galinette,6,1,12:00,14:00,https://www.restaurant-galinette.com/le-menu,2026-12-04,confirmed,
+rest_1349,La Galinette,6,2,19:30,21:30,https://www.restaurant-galinette.com/le-menu,2026-12-04,confirmed,
+rest_1303,Restaurant De Lauzun,2,1,,,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,"Start time only: ""à partir de 12h"""
+rest_1303,Restaurant De Lauzun,2,2,,,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,"Start time only: ""le soir à partir de 20h"""
+rest_1303,Restaurant De Lauzun,3,1,,,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,"Start time only: ""à partir de 12h"""
+rest_1303,Restaurant De Lauzun,3,2,,,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,"Start time only: ""le soir à partir de 20h"""
+rest_1303,Restaurant De Lauzun,4,1,,,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,"Start time only: ""à partir de 12h"""
+rest_1303,Restaurant De Lauzun,4,2,,,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,"Start time only: ""le soir à partir de 20h"""
+rest_1303,Restaurant De Lauzun,5,1,,,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,"Start time only: ""à partir de 12h"""
+rest_1303,Restaurant De Lauzun,5,2,,,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,"Start time only: ""le soir à partir de 20h"""
+rest_1303,Restaurant De Lauzun,6,1,,,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,"Start time only: ""à partir de 12h"""
+rest_1303,Restaurant De Lauzun,6,2,,,https://www.restaurant-delauzun.com/contact,2026-12-04,confirmed,"Start time only: ""le soir à partir de 20h"""
+rest_1541,La Vieille Tour,2,1,,,https://www.la-vieille-tour.com/,2026-12-04,confirmed,"Open days derived from stated closures ""Samedi midi / Dimanche / Lundi""; no times stated. Annual closure 1 to 12 January 2027; closed 24 December evening, 25 December, 31 December evening."
+rest_1541,La Vieille Tour,2,2,,,https://www.la-vieille-tour.com/,2026-12-04,confirmed,"Open days derived from stated closures ""Samedi midi / Dimanche / Lundi""; no times stated. Annual closure 1 to 12 January 2027; closed 24 December evening, 25 December, 31 December evening."
+rest_1541,La Vieille Tour,3,1,,,https://www.la-vieille-tour.com/,2026-12-04,confirmed,"Open days derived from stated closures ""Samedi midi / Dimanche / Lundi""; no times stated. Annual closure 1 to 12 January 2027; closed 24 December evening, 25 December, 31 December evening."
+rest_1541,La Vieille Tour,3,2,,,https://www.la-vieille-tour.com/,2026-12-04,confirmed,"Open days derived from stated closures ""Samedi midi / Dimanche / Lundi""; no times stated. Annual closure 1 to 12 January 2027; closed 24 December evening, 25 December, 31 December evening."
+rest_1541,La Vieille Tour,4,1,,,https://www.la-vieille-tour.com/,2026-12-04,confirmed,"Open days derived from stated closures ""Samedi midi / Dimanche / Lundi""; no times stated. Annual closure 1 to 12 January 2027; closed 24 December evening, 25 December, 31 December evening."
+rest_1541,La Vieille Tour,4,2,,,https://www.la-vieille-tour.com/,2026-12-04,confirmed,"Open days derived from stated closures ""Samedi midi / Dimanche / Lundi""; no times stated. Annual closure 1 to 12 January 2027; closed 24 December evening, 25 December, 31 December evening."
+rest_1541,La Vieille Tour,5,1,,,https://www.la-vieille-tour.com/,2026-12-04,confirmed,"Open days derived from stated closures ""Samedi midi / Dimanche / Lundi""; no times stated. Annual closure 1 to 12 January 2027; closed 24 December evening, 25 December, 31 December evening."
+rest_1541,La Vieille Tour,5,2,,,https://www.la-vieille-tour.com/,2026-12-04,confirmed,"Open days derived from stated closures ""Samedi midi / Dimanche / Lundi""; no times stated. Annual closure 1 to 12 January 2027; closed 24 December evening, 25 December, 31 December evening."
+rest_1541,La Vieille Tour,6,2,,,https://www.la-vieille-tour.com/,2026-12-04,confirmed,"Open days derived from stated closures ""Samedi midi / Dimanche / Lundi""; no times stated. Annual closure 1 to 12 January 2027; closed 24 December evening, 25 December, 31 December evening."
+rest_1540,Nuance,4,1,12:00,13:30,https://www.nuance-restaurant.fr/fr/,2026-12-04,confirmed,
+rest_1540,Nuance,4,2,19:00,20:30,https://www.nuance-restaurant.fr/fr/,2026-12-04,confirmed,
+rest_1540,Nuance,5,1,12:00,13:30,https://www.nuance-restaurant.fr/fr/,2026-12-04,confirmed,
+rest_1540,Nuance,5,2,19:00,20:30,https://www.nuance-restaurant.fr/fr/,2026-12-04,confirmed,
+rest_1540,Nuance,6,1,12:00,13:30,https://www.nuance-restaurant.fr/fr/,2026-12-04,confirmed,
+rest_1540,Nuance,6,2,19:00,20:30,https://www.nuance-restaurant.fr/fr/,2026-12-04,confirmed,
+rest_1540,Nuance,7,1,12:00,13:30,https://www.nuance-restaurant.fr/fr/,2026-12-04,confirmed,
+rest_1540,Nuance,7,2,19:00,20:30,https://www.nuance-restaurant.fr/fr/,2026-12-04,confirmed,
+rest_1183,Hostellerie de la Pointe Saint-Mathieu,3,2,,,https://www.restaurant-pointe-saint-mathieu.com/,2026-12-04,confirmed,"Open days derived from stated closures ""Lundi, Mardi toute l'année; Mercredi matin (hors période estivale)""; no times."
+rest_1183,Hostellerie de la Pointe Saint-Mathieu,4,1,,,https://www.restaurant-pointe-saint-mathieu.com/,2026-12-04,confirmed,"Open days derived from stated closures ""Lundi, Mardi toute l'année; Mercredi matin (hors période estivale)""; no times. Wednesday lunch open in summer only (seasonal, not listed here)."
+rest_1183,Hostellerie de la Pointe Saint-Mathieu,4,2,,,https://www.restaurant-pointe-saint-mathieu.com/,2026-12-04,confirmed,"Open days derived from stated closures ""Lundi, Mardi toute l'année; Mercredi matin (hors période estivale)""; no times."
+rest_1183,Hostellerie de la Pointe Saint-Mathieu,5,1,,,https://www.restaurant-pointe-saint-mathieu.com/,2026-12-04,confirmed,"Open days derived from stated closures ""Lundi, Mardi toute l'année; Mercredi matin (hors période estivale)""; no times. Wednesday lunch open in summer only (seasonal, not listed here)."
+rest_1183,Hostellerie de la Pointe Saint-Mathieu,5,2,,,https://www.restaurant-pointe-saint-mathieu.com/,2026-12-04,confirmed,"Open days derived from stated closures ""Lundi, Mardi toute l'année; Mercredi matin (hors période estivale)""; no times."
+rest_1183,Hostellerie de la Pointe Saint-Mathieu,6,1,,,https://www.restaurant-pointe-saint-mathieu.com/,2026-12-04,confirmed,"Open days derived from stated closures ""Lundi, Mardi toute l'année; Mercredi matin (hors période estivale)""; no times. Wednesday lunch open in summer only (seasonal, not listed here)."
+rest_1183,Hostellerie de la Pointe Saint-Mathieu,6,2,,,https://www.restaurant-pointe-saint-mathieu.com/,2026-12-04,confirmed,"Open days derived from stated closures ""Lundi, Mardi toute l'année; Mercredi matin (hors période estivale)""; no times."
+rest_1183,Hostellerie de la Pointe Saint-Mathieu,7,1,,,https://www.restaurant-pointe-saint-mathieu.com/,2026-12-04,confirmed,"Open days derived from stated closures ""Lundi, Mardi toute l'année; Mercredi matin (hors période estivale)""; no times. Wednesday lunch open in summer only (seasonal, not listed here)."
+rest_1183,Hostellerie de la Pointe Saint-Mathieu,7,2,,,https://www.restaurant-pointe-saint-mathieu.com/,2026-12-04,confirmed,"Open days derived from stated closures ""Lundi, Mardi toute l'année; Mercredi matin (hors période estivale)""; no times."
+rest_1152,La Table de La Butte,3,2,,,https://labutte.fr/restaurant-gastronomique/,2026-12-04,confirmed,"""de 19h à 20h30"" given alongside ""fermeture du restaurant à 23h30"": read as a seating window; see arrivals."
+rest_1152,La Table de La Butte,4,2,,,https://labutte.fr/restaurant-gastronomique/,2026-12-04,confirmed,"""de 19h à 20h30"" given alongside ""fermeture du restaurant à 23h30"": read as a seating window; see arrivals."
+rest_1152,La Table de La Butte,5,2,,,https://labutte.fr/restaurant-gastronomique/,2026-12-04,confirmed,"""de 19h à 20h30"" given alongside ""fermeture du restaurant à 23h30"": read as a seating window; see arrivals."
+rest_1152,La Table de La Butte,6,1,,,https://labutte.fr/restaurant-gastronomique/,2026-12-04,confirmed,"""de 12h00 à 13h30"" given alongside ""fermeture du restaurant à 23h30"": read as a seating window; see arrivals."
+rest_1152,La Table de La Butte,6,2,,,https://labutte.fr/restaurant-gastronomique/,2026-12-04,confirmed,"""de 19h à 20h30"" given alongside ""fermeture du restaurant à 23h30"": read as a seating window; see arrivals."
+rest_1152,La Table de La Butte,7,1,,,https://labutte.fr/restaurant-gastronomique/,2026-12-04,confirmed,"""de 12h00 à 13h30"" given alongside ""fermeture du restaurant à 23h30"": read as a seating window; see arrivals."
+rest_1152,La Table de La Butte,7,2,,,https://labutte.fr/restaurant-gastronomique/,2026-12-04,confirmed,"""de 19h à 20h30"" given alongside ""fermeture du restaurant à 23h30"": read as a seating window; see arrivals."
+rest_1124,Auprès du Clocher,1,1,,,https://aupresduclocher.com/,2026-12-04,confirmed,"Open days derived from stated closures ""mardi, mercredi, jeudi midi et vendredi midi""; no times. Lunch guests asked to leave by 16h00."
+rest_1124,Auprès du Clocher,1,2,,,https://aupresduclocher.com/,2026-12-04,confirmed,"Open days derived from stated closures ""mardi, mercredi, jeudi midi et vendredi midi""; no times. Exceptional dinners Tuesday 29 and Wednesday 30 December."
+rest_1124,Auprès du Clocher,4,2,,,https://aupresduclocher.com/,2026-12-04,confirmed,"Open days derived from stated closures ""mardi, mercredi, jeudi midi et vendredi midi""; no times. Exceptional dinners Tuesday 29 and Wednesday 30 December."
+rest_1124,Auprès du Clocher,5,2,,,https://aupresduclocher.com/,2026-12-04,confirmed,"Open days derived from stated closures ""mardi, mercredi, jeudi midi et vendredi midi""; no times. Exceptional dinners Tuesday 29 and Wednesday 30 December."
+rest_1124,Auprès du Clocher,6,1,,,https://aupresduclocher.com/,2026-12-04,confirmed,"Open days derived from stated closures ""mardi, mercredi, jeudi midi et vendredi midi""; no times. Lunch guests asked to leave by 16h00."
+rest_1124,Auprès du Clocher,6,2,,,https://aupresduclocher.com/,2026-12-04,confirmed,"Open days derived from stated closures ""mardi, mercredi, jeudi midi et vendredi midi""; no times. Exceptional dinners Tuesday 29 and Wednesday 30 December."
+rest_1124,Auprès du Clocher,7,1,,,https://aupresduclocher.com/,2026-12-04,confirmed,"Open days derived from stated closures ""mardi, mercredi, jeudi midi et vendredi midi""; no times. Lunch guests asked to leave by 16h00."
+rest_1124,Auprès du Clocher,7,2,,,https://aupresduclocher.com/,2026-12-04,confirmed,"Open days derived from stated closures ""mardi, mercredi, jeudi midi et vendredi midi""; no times. Exceptional dinners Tuesday 29 and Wednesday 30 December."
+rest_1542,AinTimiste,2,1,12:30,13:30,https://aintimiste.fr/fr/carte-menus.html,2026-12-04,confirmed,
+rest_1542,AinTimiste,2,2,19:30,21:00,https://aintimiste.fr/fr/carte-menus.html,2026-12-04,confirmed,"""Sauf le jeudi soir"""
+rest_1542,AinTimiste,3,1,12:30,13:30,https://aintimiste.fr/fr/carte-menus.html,2026-12-04,confirmed,
+rest_1542,AinTimiste,3,2,19:30,21:00,https://aintimiste.fr/fr/carte-menus.html,2026-12-04,confirmed,"""Sauf le jeudi soir"""
+rest_1542,AinTimiste,4,1,12:30,13:30,https://aintimiste.fr/fr/carte-menus.html,2026-12-04,confirmed,
+rest_1542,AinTimiste,5,1,12:30,13:30,https://aintimiste.fr/fr/carte-menus.html,2026-12-04,confirmed,
+rest_1542,AinTimiste,5,2,19:30,21:00,https://aintimiste.fr/fr/carte-menus.html,2026-12-04,confirmed,"""Sauf le jeudi soir"""
+rest_1542,AinTimiste,6,1,12:30,13:30,https://aintimiste.fr/fr/carte-menus.html,2026-12-04,confirmed,
+rest_1542,AinTimiste,6,2,19:30,21:00,https://aintimiste.fr/fr/carte-menus.html,2026-12-04,confirmed,"""Sauf le jeudi soir"""

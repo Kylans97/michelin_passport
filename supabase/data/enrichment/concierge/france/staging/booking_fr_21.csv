@@ -1,0 +1,26 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_1544,Auberge du Pont,https://app.noshow.io/reservation/aubergedupont,other,https://auberge-du-pont.com/,2026-12-04,confirmed,Noshow (app.noshow.io)
+rest_1545,L'Or Q'idée,https://www.lorqidee.fr/?open=booking,own_site,https://www.lorqidee.fr/,2026-12-04,confirmed,Booking opens in a pop-up on the site (site built on ClicResto); card imprint for dinner bookings
+rest_1546,Avel Vor,https://widget.thefork.com/d4627e96-be6c-4c5c-896a-66367b06bf31,thefork,https://www.avelvor.com/,2026-12-04,confirmed,
+rest_1364,Le Charlie,https://widget.thefork.com/fr/8f9c3469-70e4-4476-a966-fcad2badb0d7/homepage/8ab1ce51-fc9d-4443-8a8d-d08904970450,thefork,https://menus.fr/porticcio/le-charlie,2026-12-04,confirmed,Tracking parameters removed from the link
+rest_1365,Casadelmar,https://bookings.zenchef.com/results?rid=360159,zenchef,https://www.casadelmar.fr/fr/restaurants/le-casadelmar,2026-12-04,confirmed,
+rest_1547,Restaurant de la Loire,https://dousto.fr/widget/restaurantdelaloire,other,https://www.restaurantdelaloire.fr/,2026-12-04,confirmed,Dousto widget; the contact page also links once to Zenchef (bookings.zenchef.com rid=356346)
+rest_1103,Auberge de la Charme,https://bookings.zenchef.com/results?rid=rpid_ARWK140V,zenchef,https://aubergedelacharme.com/fr/,2026-12-04,confirmed,The site navigation also links a Guestonline page (ib.guestonline.fr/instabook/bookings/Zwu6RqE)
+rest_1327,Le Puits Saint Jacques,https://bookings.zenchef.com/results?rid=383965&pid=1001,zenchef,https://lepuitssaintjacques.fr/fr/,2026-12-04,confirmed,Site map also links a Guestonline page (ib.guestonline.fr/instabook/bookings/U8Qo5hx)
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,https://bookings.zenchef.com/results?rid=358042,zenchef,https://maison-chenet.com/fr/,2026-12-04,confirmed,
+rest_1131,La Table du Grapiot,https://bookings.zenchef.com/results?rid=364680&pid=1001,zenchef,https://legrapiot.com/fr/,2026-12-04,confirmed,
+rest_1341,La Maison Despouès,https://lamaisondespoues.fr/reservations/,thefork,https://lamaisondespoues.fr/reservations/,2026-12-04,confirmed,TheFork booking widget embedded on the venue's reservations page
+rest_1548,Aumì,https://www.aumirestaurant.com/reserver,own_site,https://www.aumirestaurant.com/,2026-12-04,confirmed,Online booking widget on the venue's own page; provider not identified in the page text
+rest_1429,Le Skiff Club,https://haaitza.com/les-restaurants-cafe-bar-brasserie-restaurant-etoile-arcachon/,own_site,https://haaitza.com/les-restaurants-cafe-bar-brasserie-restaurant-etoile-arcachon/,2026-12-04,confirmed,'Réserver une table au skiff club' opens a booking module on the hotel site; provider not identified in page text
+rest_1175,Allium,https://app.overfull.fr/booking-v2/?key_id=EknhXbFDsip&source=Web&lang=fr,other,https://www.restaurant-allium.fr/fr/,2026-12-04,confirmed,Overfull
+rest_1316,En Pleine Nature,https://www.en-pleine-nature.com/reservation/,own_site,https://www.en-pleine-nature.com/,2026-12-04,confirmed,"Online booking widget on the venue's reservation page, provider not identified; 6 or more by phone"
+rest_1336,La Voile - La Réserve Ramatuelle,https://bookings.zenchef.com/results?rid=375176&pid=1001,zenchef,https://www.lareserve-ramatuelle.com/restaurant/restaurant-gastronomique-saint-tropez/,2026-12-04,confirmed,Closed until May 2027
+rest_0919,Arbane,https://www.arbane-philippe-mille.com/en,own_site,https://www.arbane-philippe-mille.com/en,2026-12-04,confirmed,'Book a table' opens an online booking widget on the site; provider not identified in page text
+rest_0918,Le Millénaire,https://www.restaurant-lemillenaire.com/reservation/,thefork,https://www.restaurant-lemillenaire.com/reservation/,2026-12-04,confirmed,TheFork booking widget embedded on the venue's reservation page
+rest_0921,Le Parc Les Crayères,https://widget.thefork.com/en/6714c448-8f4f-4955-a12e-06e474b15f53,thefork,https://lescrayeres.com/restaurant-le-parc.html,2026-12-04,confirmed,Up to 7 people; groups via evenements@lescrayeres.com
+rest_0920,Racine,https://www.racine.re/index.php/reservation/,zenchef,https://www.racine.re/,2026-12-04,confirmed,"Zenchef widget ('Racine - Réservation en ligne', ugc.zenchef.com logo) on the venue's page"
+rest_1549,Ima,https://bookings.zenchef.com/results?rid=353877&fullscreen&lang=fr,zenchef,https://ima.restaurant/,2026-12-04,confirmed,
+rest_1550,Racines,https://bookings.zenchef.com/results?rid=374428&pid=1001,zenchef,https://www.racines-restaurant.fr/,2026-12-04,confirmed,
+rest_1551,La Huchette,https://widget.thefork.com/fr/70fd7690-f90c-4727-9370-b75a56875878?step=date,thefork,https://la-huchette.com/fr/,2026-12-04,confirmed,
+rest_1077,Au Vieux Couvent,https://bookings.zenchef.com/results?rid=357832&pid=1001,zenchef,https://www.auvieuxcouvent.fr/fr/,2026-12-04,confirmed,
+rest_1080,La Table du Gourmet,https://bookings.zenchef.com/results?rid=352885&fullscreen=1&lang=fr,zenchef,https://jlbrendel.com/fr/restaurants/la-table-du-gourmet.html,2026-12-04,confirmed,

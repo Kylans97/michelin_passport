@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_0902,Villa9Trois,Montreuil,FR,https://villa9trois.com/,1,yes,yes,yes
+rest_1149,La Chabotterie,Montréverd,FR,https://lachabotterie.com,1,yes,yes,yes
+rest_1256,La Bastide de Moustiers,Moustiers-Sainte-Marie,FR,https://www.bastide-moustiers.com/,1,yes,yes,yes
+rest_1096,Il Cortile,Mulhouse,FR,https://www.ilcortile-mulhouse.fr/,1,yes,yes,yes
+rest_1515,Auberge Grand'Maison,Mûr-de-Bretagne,FR,https://www.auberge-grand-maison.com,1,yes,yes,yes
+rest_0931,La Maison dans le Parc,Nancy,FR,https://lamaisondansleparc.com/,1,yes,yes,yes
+rest_1516,Freia,Nantes,FR,https://www.freia-restaurant.com,1,yes,yes,yes
+rest_1517,L'Atlantide 1874 - Maison Guého,Nantes,FR,https://www.atlantide1874.fr/,1,yes,yes,yes
+rest_1518,Le Manoir de la Régate,Nantes,FR,https://www.manoirdelaregate.com/,1,yes,yes,yes
+rest_1519,Les Cadets,Nantes,FR,https://www.restaurantlescadets.fr,1,yes,yes,yes
+rest_1520,LuluRouget,Nantes,FR,https://www.lulurouget.fr/,1,yes,yes,yes
+rest_1521,Omija,Nantes,FR,https://www.omija.fr/,1,yes,yes,yes
+rest_1425,La Table Lionel Giraud,Narbonne,FR,https://maison.saintcrescent.com/,2,yes,yes,yes
+rest_1173,Ar Men Du,Névez,FR,https://www.men-du.com,1,yes,yes,yes
+rest_1288,Épicentre,Nice,FR,https://restaurant-epicentre.com/,1,yes,yes,yes
+rest_1280,Flaveur,Nice,FR,https://www.restaurant-flaveur.com/,2,yes,yes,yes
+rest_1522,JAN,Nice,FR,https://janonline.com/fr/restaurantjan/,1,yes,yes,yes
+rest_1290,L'Aromate,Nice,FR,https://laromate.fr/,1,yes,yes,yes
+rest_1286,Le Chantecler,Nice,FR,https://www.lenegresco.com/restaurants/le-chantecler,1,yes,yes,yes
+rest_1289,Les Agitateurs,Nice,FR,https://lesagitateurs.com/,1,yes,yes,yes
+rest_1291,ONICE,Nice,FR,https://www.restaurantonice.com/,1,yes,yes,yes
+rest_1285,Racines - Bruno Cirino,Nice,FR,https://www.restaurant-racines-nice.com,1,yes,yes,yes
+rest_1151,La Chapelle Saint-Martin,Nieul,FR,https://www.chapellesaintmartin.com,1,yes,yes,yes
+rest_1249,Duende,Nîmes,FR,https://www.maison-albar-hotels-l-imperator.com,2,yes,yes,yes
+rest_1524,Jérôme Nutile,Nîmes,FR,https://www.jerome-nutile.com,1,yes,yes,yes

@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_1488,Le 1201 - Abbaye de Villeneuve,Les Sorinières,FR,https://www.abbayedevilleneuve.com/restaurant/,1,yes,yes,yes
+rest_1489,Likoké,Les Vans,FR,https://likoke.fr/,1,yes,yes,yes
+rest_1490,Le Grand Cap,Leucate,FR,https://www.restaurant-grand-cap.fr/,1,yes,yes,yes
+rest_1127,Table de Levernois,Levernois,FR,https://www.levernois.com/fr/la-table-de-levernois.html,1,yes,yes,yes
+rest_0908,Ginko,Lille,FR,https://www.ginkorestaurant.fr,1,yes,yes,yes
+rest_0906,Le Restaurant du Cerisier,Lille,FR,https://www.lecerisier.com,1,yes,yes,yes
+rest_0909,Pureté,Lille,FR,https://www.restaurant-purete.com,1,yes,yes,yes
+rest_1142,Arbore & Sens,Loches,FR,https://restaurant-arbore-et-sens.fr,1,yes,yes,yes
+rest_1305,Bruno,Lorgues,FR,https://www.restaurantbruno.com/,1,yes,yes,yes
+rest_1155,Louise,Lorient,FR,https://www.restaurantlouise.fr,1,yes,yes,yes
+rest_1223,Le Prince Noir - Vivien Durand,Lormont,FR,https://www.leprincenoir-restaurant.com,1,yes,yes,yes
+rest_1491,L'Auberge de Lucinges,Lucinges,FR,https://www.laubergedelucinges.fr,1,yes,yes,yes
+rest_1492,A Casa di Mà,Lumio,FR,https://www.acasadima.com/,1,yes,yes,yes
+rest_1049,Château d'Adoménil,Lunéville,FR,https://www.adomenil.com,1,yes,yes,yes
+rest_1493,Au 14 Février,Lyon,FR,https://www.ly-au14fevrier.com/,1,yes,yes,yes
+rest_1494,Burgundy by Matthieu,Lyon,FR,https://burgundybym.fr/,1,yes,yes,yes
+rest_1495,Circle,Lyon,FR,https://circlelyon.fr,1,yes,yes,yes
+rest_1496,L'Atelier des Augustins,Lyon,FR,https://latelierdesaugustins.com,1,yes,yes,yes
+rest_1420,Le Neuvième Art,Lyon,FR,https://leneuviemeart.com/,2,yes,yes,yes
+rest_1497,Les Loges,Lyon,FR,https://courdesloges.com,1,yes,yes,yes
+rest_1421,Mère Brazier,Lyon,FR,https://lamerebrazier.fr/,2,yes,yes,yes
+rest_1498,Miraflores,Lyon,FR,https://www.restaurant-miraflores.com,1,yes,yes,yes
+rest_1499,Ombellule,Lyon,FR,https://www.ombellule.fr/,1,yes,yes,yes
+rest_1500,Prairial,Lyon,FR,https://www.prairial-restaurant.fr,1,yes,yes,yes
+rest_1501,Rustique,Lyon,FR,https://www.rustiquelyon.fr,1,yes,yes,yes

@@ -1,0 +1,6 @@
+restaurant_code,name,weekday,slot,wording,first_time,last_time,quote,source_url,checked_on,certainty,notes
+rest_0999,Lasserre,2,2,start,19:00,,Dîner du mardi au samedi à partir de 19h.,https://www.restaurant-lasserre.com/fr,2026-12-04,confirmed,
+rest_0999,Lasserre,3,2,start,19:00,,Dîner du mardi au samedi à partir de 19h.,https://www.restaurant-lasserre.com/fr,2026-12-04,confirmed,
+rest_0999,Lasserre,4,2,start,19:00,,Dîner du mardi au samedi à partir de 19h.,https://www.restaurant-lasserre.com/fr,2026-12-04,confirmed,
+rest_0999,Lasserre,5,2,start,19:00,,Dîner du mardi au samedi à partir de 19h.,https://www.restaurant-lasserre.com/fr,2026-12-04,confirmed,
+rest_0999,Lasserre,6,2,start,19:00,,Dîner du mardi au samedi à partir de 19h.,https://www.restaurant-lasserre.com/fr,2026-12-04,confirmed,

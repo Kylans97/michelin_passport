@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_1422,Takao Takano,Lyon,FR,https://www.takaotakano.com/,2,yes,yes,yes
+rest_1502,Têtedoie,Lyon,FR,https://tetedoie.com/,1,yes,yes,yes
+rest_0929,La Licorne Royale,Lyons-la-Forêt,FR,,1,yes,yes,yes
+rest_1503,Le Refuge des Gourmets,Machilly,FR,https://refugedesgourmets.com/,1,yes,yes,yes
+rest_1346,Relais de la Poste,Magescq,FR,https://www.relaisposte.com,1,yes,yes,yes
+rest_1209,Le Colombier,Malataverne,FR,https://domaine-colombier.com/,1,yes,yes,yes
+rest_1134,Le Bon Accueil,Malbuisson,FR,https://www.le-bon-accueil.fr,1,yes,yes,yes
+rest_0915,Alexis Baudin,Malling,FR,https://alexisbaudin.fr,1,yes,yes,yes
+rest_1299,Bessem,Mandelieu-la-Napoule,FR,https://www.bessem-restaurant.com/,1,yes,yes,yes
+rest_1245,Le Feuillée - Le Couvent des Minimes,Mane,FR,https://www.couventdesminimes-hotelspa.com/,1,yes,yes,yes
+rest_1254,Restaurant Pierre Grein,Manosque,FR,https://restaurantpierregrein.fr/,1,yes,yes,yes
+rest_1423,Rozó,Marcq-en-Barœul,FR,https://restaurant-rozo.fr,2,yes,yes,yes
+rest_1159,Maison Desamy,Mareuil-sur-Lay-Dissais,FR,https://www.restaurant-maisondesamy.fr,1,yes,yes,yes
+rest_1504,Séchex Nous,Margencel,FR,https://www.sechex-nous.com/,1,yes,yes,yes
+rest_1505,Le Cerf,Marlenheim,FR,https://www.lecerf.com/,1,yes,yes,yes
+rest_1326,AM par Alexandre Mazzia,Marseille,FR,https://www.alexandre-mazzia.com/,3,yes,yes,yes
+rest_1322,Auffo,Marseille,FR,https://www.auffo-restaurant.com/,1,yes,yes,yes
+rest_1323,Belle de Mars,Marseille,FR,https://belledemars.fr,1,yes,yes,yes
+rest_1321,Le Petit Nice,Marseille,FR,https://www.passedat.fr,3,yes,yes,yes
+rest_1319,Une Table au Sud,Marseille,FR,https://www.unetableausud.com/,1,yes,yes,yes
+rest_1424,La Grand'Vigne - Les Sources de Caudalie,Martillac,FR,https://www.sources-hotels.com/bordeaux/restaurants/restaurant-grand-vigne/,2,yes,yes,yes
+rest_1169,Dyades au Domaine des Étangs,Massignac,FR,,1,yes,yes,yes
+rest_1125,L'Éveil des Sens,Mayenne,FR,https://www.restaurant-leveildessens.fr,1,yes,yes,yes
+rest_1408,Flocons de Sel,Megève,FR,https://www.floconsdesel.com,3,yes,yes,yes
+rest_1506,Vous,Megève,FR,https://www.juliengatillon.fr/vous,1,yes,yes,yes

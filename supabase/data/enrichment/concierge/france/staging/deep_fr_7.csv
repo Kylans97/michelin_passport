@@ -1,0 +1,49 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1070,L'Essentiel,,,text,,https://lessentieldeauville.com/,2026-12-04,Site states no deep features in words.
+rest_1069,Maximin Hellio,,,text,,https://www.maximinhellio.fr/,2026-12-04,Site states no deep features in words.
+rest_0900,Les Voiles d'Or,,,text,,,2026-12-04,No website in the batch input.
+rest_1106,CIBO,,,text,,https://www.cibo.restaurant/,2026-12-04,Site states no deep features in words.
+rest_1107,L'Aspérule,,,text,,https://restaurant-asperule.fr/,2026-12-04,Site states no deep features in words.
+rest_1109,La Maison des Cariatides,wheelchair_access,yes,text,Un accès PMR est possible par la cour intérieure du 13 rue Lamonnoye.,https://www.maisondescariatides.com/fr/situation-acces/,2026-12-04,
+rest_1104,Loiseau des Ducs,wine_by_glass,yes,text,Une œnothèque ingénieuse propose ses plus belles références de vins au verre,https://www.bernard-loiseau.com/fr/loiseaudesducs.html,2026-12-04,
+rest_1108,Origine,dress_code,smart,text,Réservation en ligne · tenue correcte exigée,https://restaurantorigine.fr/,2026-12-04,tenue correcte exigée read as smart
+rest_1105,William Frachot,dress_code,smart,text,Tenue soignée exigée.,https://www.chapeau-rouge.fr/experiences-culinaires-restaurant-gastronomique-dijon/,2026-12-04,
+rest_1105,William Frachot,dogs_welcome,no,text,"Les animaux ne sont pas admis dans notre établissement, à l’exception des animaux d’assistance.",https://www.chapeau-rouge.fr/,2026-12-04,
+rest_1105,William Frachot,has_rooms,yes,text,cette bâtisse datant de 1863 vous propose 28 chambres et suites,https://www.chapeau-rouge.fr/,2026-12-04,Restaurant inside Hostellerie du Chapeau Rouge
+rest_1105,William Frachot,wheelchair_access,yes,text,Accessibilité PMR,https://www.chapeau-rouge.fr/,2026-12-04,Listed among hotel services
+rest_1468,Pourquoi Pas,view,water,text,ouvre sur la terrasse du Belvédère et sa vue sublime sur la baie de Saint-Malo et le Prieuré,https://www.castelbrac.com/fr/pourquoi-pas-restaurant.html,2026-12-04,
+rest_1468,Pourquoi Pas,has_rooms,yes,text,"Castelbrac hotel rooms and suites (Villa Lord Hamilton, L'Observatoire, La Capitainerie)",https://www.castelbrac.com/,2026-12-04,Restaurant is inside the Castelbrac hotel
+rest_1121,La Chaumière,view,garden,text,"Aux beaux jours, la terrasse prend le relais, ouverte sur le jardin",https://www.lachaumiere-dole.fr/fr/la-chaumiere-restaurant-gastronomique.html,2026-12-04,
+rest_1121,La Chaumière,has_rooms,yes,text,dix-neuf chambres aux ambiances douces et feutrées,https://www.lachaumiere-dole.fr/fr/,2026-12-04,Hotel 3 étoiles in the same house
+rest_1469,Ô Flaveurs,,,text,,https://oflaveurs.com/,2026-12-04,Site states no deep features in words.
+rest_1053,Au Gourmet,own_produce,yes,text,plantes aromatiques du jardin,https://www.au-gourmet.fr/fr/carte-menus.html,2026-12-04,Herbs from the garden; also Sichuan pepper récolté dans le jardin on the Christmas menu
+rest_1053,Au Gourmet,has_rooms,yes,text,Notre hôtel-restaurant étoilé Michelin à Drusenheim,https://www.au-gourmet.fr/fr/,2026-12-04,Hotel rooms in the same house
+rest_1576,Saisons,,,text,,https://www.saisons-restaurant.fr/,2026-12-04,Site states no deep features in words.
+rest_1094,L'Orchidée,has_rooms,yes,text,L'Hôtel L'Orchidée propose des chambres et suites élégantes,https://hotelrestaurant-lorchidee.fr/fr/,2026-12-04,Hotel 4 étoiles in the same house
+rest_1074,Les Ducs de Lorraine,children_welcome,yes,text,"Menu Enfant (jusqu’à 12 ans) Une entrée, un plat, un dessert",https://www.restaurant-ducsdelorraine.com/restaurant-les-ducs-de-lorraine/?mod=actu&cat=carte,2026-12-04,Child menu offered
+rest_1358,Choko Ona,view,countryside,text,"Profitez d'une table paisible, admirez le Mondarrain, arpentez le potager.",https://choko-ona.fr/restaurant-gastronomique-espelette/,2026-12-04,Mondarrain is a mountain
+rest_1358,Choko Ona,own_produce,yes,text,arpentez le potager,https://choko-ona.fr/restaurant-gastronomique-espelette/,2026-12-04,Guests may walk the restaurant vegetable garden
+rest_1358,Choko Ona,has_rooms,yes,text,"Gau Ona, les chambres",https://choko-ona.fr/,2026-12-04,"Rooms at Gau Ona, 240 m from the restaurant, same owners"
+rest_0924,L'Orée de la Forêt,own_produce,yes,text,Le fait d’avoir un potager de 20 ares permet d’avoir sous la main un produit d'une fraîcheur,https://www.loreedelaforet.fr/maison.html,2026-12-04,
+rest_0924,L'Orée de la Forêt,dogs_welcome,no,text,Veuillez noter que les animaux ne sont pas admis dans notre établissement.,https://www.loreedelaforet.fr/reservation.html,2026-12-04,
+rest_1344,L'Orangerie,children_welcome,yes,text,Les enfants de tout âge sont les bienvenus à L’Orangerie.,https://lespresdeugenie.com/les-tables/lorangerie/,2026-12-04,
+rest_1344,L'Orangerie,view,garden,text,une verte terrasse qui ouvre grand sur les jardins d’Eugénie et l’élégante fontaine baroque,https://lespresdeugenie.com/les-tables/lorangerie/,2026-12-04,
+rest_1344,L'Orangerie,wine_by_glass,yes,text,Plusieurs vins dont certains prestigieux sont proposés au verre grâce au système de conservation Coravin.,https://lespresdeugenie.com/les-tables/lorangerie/,2026-12-04,
+rest_1344,L'Orangerie,has_rooms,yes,text,"Pour combiner dîner et hébergement, la Maison propose des forfaits gourmands",https://lespresdeugenie.com/les-tables/lorangerie/,2026-12-04,Les Prés d'Eugénie rooms and suites
+rest_1343,Les Prés d'Eugénie - Michel Guérard,dress_code,smart,text,Une tenue “casual chic” est un minimum.,https://lespresdeugenie.com/les-tables/restaurant-etoile-michel-guerard/,2026-12-04,casual chic read as smart
+rest_1343,Les Prés d'Eugénie - Michel Guérard,children_welcome,yes,text,Les enfants de tout âge sont les bienvenus au Restaurant Michel Guérard.,https://lespresdeugenie.com/les-tables/restaurant-etoile-michel-guerard/,2026-12-04,
+rest_1343,Les Prés d'Eugénie - Michel Guérard,dinner_minutes,180,text,"comptez 2h30, et 3 heures pour le menu Palais Enchanté",https://lespresdeugenie.com/les-tables/restaurant-etoile-michel-guerard/,2026-12-04,Palais Enchanté 3 hours; Jour de Fête 2h30; Retour des Champs under 2 hours
+rest_1343,Les Prés d'Eugénie - Michel Guérard,has_rooms,yes,text,"Pour combiner dîner et nuitée, consultez nos forfaits gourmands",https://lespresdeugenie.com/les-tables/restaurant-etoile-michel-guerard/,2026-12-04,Les Prés d'Eugénie rooms and suites
+rest_1343,Les Prés d'Eugénie - Michel Guérard,own_produce,yes,text,"nous plantions nos vignes, et réalisions nos propres vinaigres",https://lespresdeugenie.com/en/menu-carte/le-restaurant-etoile-fr/,2026-12-04,Own vines and greenhouse citrus
+rest_1577,Les Fresques - Hôtel Royal,view,water,text,"breathtaking views over Lake Geneva, ceilings painted by Gustave Jaulmes, and a panoramic terrace",https://hotel-royal.evianresort.com/en/bars-restaurants/les-fresques,2026-12-04,
+rest_1577,Les Fresques - Hôtel Royal,has_rooms,yes,text,The fine dining restaurant at the 5-star Hôtel Royal Palace in Evian,https://hotel-royal.evianresort.com/en/bars-restaurants/les-fresques,2026-12-04,Restaurant inside the Hôtel Royal
+rest_1279,Château Eza,view,water,text,breathtaking views over the French Riviera,https://www.chateaueza.com/gastronomy.html,2026-12-04,Sea views stated on homepage and gastronomy page
+rest_1279,Château Eza,dress_code,smart,text,Smart attire is required.,https://www.chateaueza.com/gastronomy.html,2026-12-04,
+rest_1279,Château Eza,has_rooms,yes,text,The 14 intimate rooms and suites of this 400-year-old castle,https://www.chateaueza.com/,2026-12-04,
+rest_1283,La Chèvre d'Or,view,water,text,Les larges baies vitrées offrent un panorama grandiose sur le littoral qui embrasse d’un seul coup d’œil la grande bleue,https://www.chevredor.fr/restaurant-gastronomique-chevre-dor/,2026-12-04,
+rest_1283,La Chèvre d'Or,dress_code,smart,text,Merci de noter qu’une tenue chic et élégante est exigée.,https://www.chevredor.fr/reservation-restaurant/,2026-12-04,Shorts allowed only at lunch; dressier at dinner. Read as smart.
+rest_1283,La Chèvre d'Or,has_rooms,yes,text,À La Chèvre d’Or restaurant et hôtel de luxe sur la Côte d’Azur,https://www.chevredor.fr/restaurant-gastronomique-chevre-dor/,2026-12-04,
+rest_1277,La Table du Cap Estel,view,water,text,vastes baies vitrées ouvertes sur la mer,https://www.capestel.com/fr/restaurant-gastronomique-cote-dazur.html,2026-12-04,
+rest_1277,La Table du Cap Estel,own_produce,yes,text,"En collaboration avec le jardinier de Cap Estel, il a développé un potager",https://www.capestel.com/fr/restaurant-gastronomique-cote-dazur.html,2026-12-04,
+rest_1277,La Table du Cap Estel,has_rooms,yes,text,Cap Estel · Hôtel Luxe 5 étoiles Côte d'Azur,https://www.capestel.com/fr/,2026-12-04,Hotel site title
+rest_1470,Toya,own_produce,yes,text,"La météo varie, le potager a ses caprices et nos producteurs leurs aléas.",http://toya-restaurant.fr/portfolio/nos-menus,2026-12-04,

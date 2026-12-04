@@ -1,0 +1,47 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_0902,Villa9Trois,garden,yes,text,"Entouré d'un jardin arboré, le restaurant vous propose une belle terrasse en été",https://villa9trois.com/,2026-12-04,
+rest_1149,La Chabotterie,view,water,text,Prenez place dans l'un des canapés de la terrasse avec vue directe sur l'étang et l'ancien lavoir.,https://lachabotterie.com/fr/restaurant.html,2026-12-04,
+rest_1256,La Bastide de Moustiers,view,countryside,text,sur la terrasse ombragée avec vue sur la vallée,https://www.bastide-moustiers.com/fr/,2026-12-04,
+rest_1256,La Bastide de Moustiers,has_rooms,yes,text,11 chambres et 2 suites élégantes et chaleureuses,https://www.bastide-moustiers.com/fr/,2026-12-04,
+rest_1256,La Bastide de Moustiers,own_produce,yes,text,"Sur près de 2 000 m2, ce jardin gourmand fournit le restaurant",https://www.bastide-moustiers.com/fr/notre-restaurant.html,2026-12-04,
+rest_1096,Il Cortile,,,,,https://www.ilcortile-mulhouse.fr/,2026-12-04,"No stated deep-read facts found on homepage, menus or reservation page"
+rest_1515,Auberge Grand'Maison,has_rooms,yes,text,En plus de ses chambres d'hôtes et du restaurant gastronomique,https://www.auberge-grand-maison.com/,2026-12-04,
+rest_0931,La Maison dans le Parc,view,garden,text,un cadre naturel avec un panorama sur un parc privé aux arbres centenaires,https://lamaisondansleparc.com/fr/,2026-12-04,
+rest_1516,Freia,view,city,text,"le restaurant qui offre une vue imprenable sur la ville de Nantes, sur le ciel et bien sûr sur la végétation de notre jardin",https://www.freia-restaurant.com/,2026-12-04,
+rest_1516,Freia,own_produce,yes,text,"Le jardin est au cœur du restaurant... Il est rempli d'herbes aromatiques et médicinales, de petits fruits, quelques légumes et graminés.",https://www.freia-restaurant.com/,2026-12-04,
+rest_1516,Freia,dinner_minutes,150,text,"Le soir, le dîner est composé de 8 temps et dure 2h30.",https://www.freia-restaurant.com/,2026-12-04,From FAQ on homepage
+rest_1517,L'Atlantide 1874 - Maison Guého,dress_code,smart,text,"Une tenue vestimentaire élégante est attendue, ainsi le port du short ou pantacourt n'est pas toléré.",https://www.atlantide1874.fr/reservation-restaurant-nantes/,2026-12-04,
+rest_1517,L'Atlantide 1874 - Maison Guého,has_rooms,yes,text,Il vous est également possible de réserver l'une de nos 4 chambres d'hôtes à la Maison Guého.,https://www.atlantide1874.fr/reservation-restaurant-nantes/,2026-12-04,
+rest_1518,Le Manoir de la Régate,view,water,text,"Pour votre repas, nous vous convions à prendre place dans l'une de nos 3 salles ou sur notre terrasse. Chacune offre une vue imprenable sur l'Erdre.",https://www.manoirdelaregate.com/le-restaurant/,2026-12-04,
+rest_1519,Les Cadets,,,,,https://www.restaurantlescadets.fr/,2026-12-04,No stated deep-read facts found
+rest_1520,LuluRouget,wine_by_glass,yes,text,"En accord avec ces menus, découvrez une sélection harmonieuse de vins au verre.",https://www.lulurouget.fr/fr/les-menus/,2026-12-04,
+rest_1521,Omija,,,,,https://www.omija.fr/menus,2026-12-04,No stated deep-read facts found
+rest_1425,La Table Lionel Giraud,children_welcome,yes,text,"Menu enfant · 40 € — prémices, entrée, plat et desserts, pour les moins de 12 ans.",https://maison.saintcrescent.com/la-table/,2026-12-04,
+rest_1425,La Table Lionel Giraud,own_produce,yes,text,"Ce qu'il ne trouve pas, il le cultive ou le fait mûrir lui-même.",https://maison.saintcrescent.com/,2026-12-04,Chef grows or ages what he cannot source
+rest_1173,Ar Men Du,view,water,text,Le restaurant gastronomique d'Ar Men Du offre une vue imprenable sur l'océan,https://www.men-du.com/,2026-12-04,
+rest_1173,Ar Men Du,has_rooms,yes,text,"Cet hôtel de charme 3 étoiles, doté d'un restaurant gastronomique engagé",https://www.men-du.com/,2026-12-04,
+rest_1173,Ar Men Du,own_produce,yes,text,Le jardin en permaculture cultivé par Claire rythme les saisons et inspire des assiettes vivantes et colorées,https://www.men-du.com/le-restaurant/,2026-12-04,
+rest_1173,Ar Men Du,children_welcome,yes,text,Menu enfant Entrée + Plat ou Plat + Dessert 15€,https://www.men-du.com/le-restaurant/menus-et-cartes/,2026-12-04,Children menu offered
+rest_1288,Épicentre,dogs_welcome,no,text,Animaux non autorisés,https://restaurant-epicentre.com/epicentre.html,2026-12-04,
+rest_1288,Épicentre,wheelchair_access,yes,text,Accès P.M.R.,https://restaurant-epicentre.com/epicentre.html,2026-12-04,
+rest_1280,Flaveur,,,,,https://www.restaurant-flaveur.com/,2026-12-04,No stated deep-read facts found
+rest_1522,JAN,dress_code,smart,text,CODE VESTIMENTAIRE : Chic / Élégant,https://janonline.com/fr/restaurantjan/,2026-12-04,
+rest_1522,JAN,dogs_welcome,no,text,Nous regrettons de ne pas autoriser les petits ou les grands chiens,https://janonline.com/fr/restaurantjan/,2026-12-04,
+rest_1290,L'Aromate,,,,,https://laromate.fr/en/restaurant-aromate-nice-mickael-gracieux-english/,2026-12-04,No stated deep-read facts found
+rest_1286,Le Chantecler,dress_code,smart,text,Tenue élégante et soignée,https://www.lenegresco.com/restaurants/le-chantecler,2026-12-04,
+rest_1286,Le Chantecler,live_music,yes,text,"Chaque soirée est une ode à la création culinaire, portée par un accompagnement feutré du piano par Luc Escolano.",https://www.lenegresco.com/restaurants/le-chantecler,2026-12-04,
+rest_1286,Le Chantecler,has_rooms,yes,text,"Hôtel Le Negresco, Membre de The Leading Hotels of the World",https://www.lenegresco.com/restaurants/le-chantecler,2026-12-04,Restaurant inside the hotel
+rest_1286,Le Chantecler,children_welcome,yes,text,"La Madeleine de Proust, jusqu'à 12 ans, 65 € par personne",https://www.lenegresco.com/file/menu-le-chantecler,2026-12-04,Children menu
+rest_1289,Les Agitateurs,dress_code,smart,text,Tenue correcte exigée.,https://lesagitateurs.com/,2026-12-04,Stated as tenue correcte
+rest_1291,ONICE,,,,,https://www.restaurantonice.com/onice,2026-12-04,No stated deep-read facts found
+rest_1285,Racines - Bruno Cirino,own_produce,yes,text,Issus de nos potagers situés à Eze Village et également sur le pourtour du Trophée des Alpes à La Turbie,https://www.restaurant-racines-nice.com/menu,2026-12-04,
+rest_1151,La Chapelle Saint-Martin,view,countryside,text,a large terrasse with unique views of the Limousin countryside,https://www.chapellesaintmartin.com/en/gastronomic-restaurant.html,2026-12-04,English page of own site
+rest_1151,La Chapelle Saint-Martin,has_rooms,yes,text,Discover our Rooms & Suites,https://www.chapellesaintmartin.com/,2026-12-04,Hotel with rooms and suites
+rest_1151,La Chapelle Saint-Martin,wine_by_glass,yes,text,Wines: from 55€ per bottle and 18€ per glass,https://www.chapellesaintmartin.com/en/gastronomic-restaurant.html,2026-12-04,
+rest_1151,La Chapelle Saint-Martin,own_produce,yes,text,"Honey, Herbs & Produce from our own Garden",https://www.chapellesaintmartin.com/download/144264,2026-12-04,
+rest_1249,Duende,has_rooms,yes,text,54 chambres ainsi que 7 maisons privatives,https://www.maison-albar-hotels-l-imperator.com/,2026-12-04,Hotel rooms
+rest_1524,Jérôme Nutile,dress_code,smart,text,nous vous remercions de vous assurer d'avoir une tenue correcte... le port de la cravate et de la veste n'est pas obligatoire,https://www.jerome-nutile.com/fr/restaurant.html,2026-12-04,
+rest_1524,Jérôme Nutile,dogs_welcome,no,text,les animaux ne sont pas acceptés dans l'établissement,https://www.jerome-nutile.com/fr/restaurant.html,2026-12-04,
+rest_1524,Jérôme Nutile,wheelchair_access,yes,text,Notre établissement est pleinement équipé pour recevoir les Personnes à Mobilité Réduite.,https://www.jerome-nutile.com/fr/restaurant.html,2026-12-04,
+rest_1524,Jérôme Nutile,children_welcome,yes,text,Le Menu Petit Gourmet Jusqu'à 14 ans,https://www.jerome-nutile.com/media/original/carte-gastro-automne-2026.pdf,2026-12-04,Children menus
+rest_1524,Jérôme Nutile,has_rooms,yes,text,Hôtel Mas de Boudan,https://www.jerome-nutile.com/fr/,2026-12-04,Hotel on the same site

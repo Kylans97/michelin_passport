@@ -1,0 +1,3 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1019,Oxte,2018-01-01,year,Opened in Paris in 2018,https://www.restaurant-oxte.com/en/historia-y-filosofia,2026-12-04,confirmed,
+rest_1039,Solstice,2019-01-01,year,Solstice a ouvert en 2019.,https://solsticeparis.com/,2026-12-04,confirmed,

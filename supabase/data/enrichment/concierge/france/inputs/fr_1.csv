@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_1436,Chalet Flachaire,Abondance,FR,https://www.chaletflachaire.fr,1,yes,yes,yes
+rest_1363,Ithurria,Ainhoa,FR,https://www.ithurria.com/restaurant,1,yes,yes,yes
+rest_1294,Étude,Aix-en-Provence,FR,https://www.etude-aix.fr/,1,yes,yes,yes
+rest_1292,La Table de Pierre Reboul,Aix-en-Provence,FR,https://latabledepierrereboul.com,1,yes,yes,yes
+rest_1284,Le Art - Château de la Gaude,Aix-en-Provence,FR,https://chateaudelagaude.com/restaurant,1,yes,yes,yes
+rest_1189,Mandibule,Alixan,FR,https://www.mandibulerestaurant.com,1,yes,yes,yes
+rest_1196,Le Haut-Allier,Alleyras,FR,https://www.hotel-lehautallier.com,1,yes,yes,yes
+rest_1202,Cueillette,Altillac,FR,https://restaurant-cueillette.fr/,1,yes,yes,yes
+rest_1132,Château de Pray,Amboise,FR,https://www.chateaudepray.fr,1,yes,yes,yes
+rest_1085,Restaurant Julien Binz,Ammerschwihr,FR,https://www.restaurantjulienbinz.com,1,yes,yes,yes
+rest_1437,Lait Thym Sel,Angers,FR,https://laitthymsel.com/,1,yes,yes,yes
+rest_1438,L'Esquisse,Annecy,FR,https://esquisse-annecy.fr/,1,yes,yes,yes
+rest_1439,La Rotonde des Trésoms,Annecy,FR,https://www.lestresoms.com/,1,yes,yes,yes
+rest_1405,Le Clos des Sens,Annecy,FR,https://closdessens.com/,3,yes,yes,yes
+rest_1412,Maison Benoît Vidal,Annecy,FR,https://www.maison-benoit-vidal.com,2,yes,yes,yes
+rest_1263,Garrigue,Ansouis,FR,https://www.garrigue-restaurant.fr,1,yes,yes,yes
+rest_1302,Les Pêcheurs,Antibes,FR,https://capdantibes-beachhotel.com/,1,yes,yes,yes
+rest_1304,Louroc - Hôtel du Cap-Eden-Roc,Antibes,FR,https://www.oetkerhotels.com/fr/hotels/hotel-du-cap-eden-roc,1,yes,yes,yes
+rest_1265,Le Patio,Arcachon,FR,https://www.lepatio-thierryrenou.com/,1,yes,yes,yes
+rest_1354,Moulin d'Alotz,Arcangues,FR,https://www.moulindalotz.com,1,yes,yes,yes
+rest_1440,La Table - Christophe Hay,Ardon,FR,https://www.latabledacote.fr/,1,yes,yes,yes
+rest_1257,Nacre,Arès,FR,https://www.restaurant-nacre.com/,1,yes,yes,yes
+rest_1095,La Renaissance,Argentan,FR,https://www.arnaudviel.com,1,yes,yes,yes
+rest_1282,La Chassagnette,Arles,FR,https://www.chassagnette.fr/,1,yes,yes,yes
+rest_1413,Cyril Attrazic,Aumont-Aubrac,FR,https://cyrilattrazic.fr/,2,yes,yes,yes

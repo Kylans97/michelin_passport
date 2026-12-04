@@ -1,0 +1,123 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1514,L'Ekrin by Laurent Azoulay,dinner_menu,"Menu Ekrin, 6 séquences",195,€,6,,,fixed,https://www.lekaila.com/fr/documentpdf/lekrin-carte-restaurant/,2026-12-04,confirmed,Carte dated December 2025 (12e saison) on the PDF file name; linked as current carte.
+rest_1514,L'Ekrin by Laurent Azoulay,dinner_menu,"Menu Ekrin, 9 séquences",295,€,9,,,fixed,https://www.lekaila.com/fr/documentpdf/lekrin-carte-restaurant/,2026-12-04,confirmed,
+rest_1514,L'Ekrin by Laurent Azoulay,dinner_menu,"Menu Korti, 6 séquences",155,€,6,,,fixed,https://www.lekaila.com/fr/documentpdf/lekrin-carte-restaurant/,2026-12-04,confirmed,Vegetable menu.
+rest_1514,L'Ekrin by Laurent Azoulay,dinner_menu,"Menu Korti, 9 séquences",235,€,9,,,fixed,https://www.lekaila.com/fr/documentpdf/lekrin-carte-restaurant/,2026-12-04,confirmed,Vegetable menu.
+rest_1507,Timilìa,dinner_menu,Scoperta Della Pasta,110,€,6,,,fixed,https://ristorante-timilia.com/,2026-12-04,confirmed,
+rest_1507,Timilìa,pairing,"Accords mets et vins, 3 verres",33,€,,,yes,fixed,https://ristorante-timilia.com/,2026-12-04,confirmed,
+rest_1507,Timilìa,pairing,"Accords mets et vins, 4 verres",44,€,,,yes,fixed,https://ristorante-timilia.com/,2026-12-04,confirmed,
+rest_1507,Timilìa,pairing,"Accords mets et vins, 5 verres",55,€,,,yes,fixed,https://ristorante-timilia.com/,2026-12-04,confirmed,
+rest_0899,Yozora,dinner_menu,Menu Ikebana,95,€,,,,fixed,https://restaurant-yozora.com/fr/restaurant-chic-metz.html,2026-12-04,confirmed,
+rest_0899,Yozora,dinner_menu,Menu Yozora,135,€,,,,fixed,https://restaurant-yozora.com/fr/restaurant-chic-metz.html,2026-12-04,confirmed,
+rest_0899,Yozora,dinner_menu,Menu Tsuki,175,€,,,,fixed,https://restaurant-yozora.com/fr/restaurant-chic-metz.html,2026-12-04,confirmed,
+rest_1044,L'Escarbille,dinner_menu,"Le Menu Carte, 3 services",95,€,3,,no,fixed,https://www.lescarbille.fr/wp-content/uploads/2017/01/MENU-SITE-21-OCT-26.pdf,2026-12-04,confirmed,Hors boissons; some dishes carry supplements. Menu dated 21 Oct 26 in file name. Also lunch.
+rest_1044,L'Escarbille,dinner_menu,"La Carte Blanche, 6 services",122,€,6,,no,fixed,https://www.lescarbille.fr/wp-content/uploads/2017/01/MENU-SITE-21-OCT-26.pdf,2026-12-04,confirmed,Served for the whole table.
+rest_1044,L'Escarbille,pairing,"Accord mets et vins, 5 verres",58,€,,,yes,fixed,https://www.lescarbille.fr/wp-content/uploads/2017/01/MENU-SITE-21-OCT-26.pdf,2026-12-04,confirmed,5 glasses of 8 cl.
+rest_1044,L'Escarbille,lunch_menu,"Le Menu Club, 3 services",57,€,3,,no,fixed,https://www.lescarbille.fr/wp-content/uploads/2017/01/MENU-SITE-21-OCT-26.pdf,2026-12-04,confirmed,"Tuesday to Friday lunch, not public holidays."
+rest_1266,Auberge Le Prieuré,lunch_menu,Menu du Marché,45,€,3,,no,fixed,https://aubergeleprieure.fr/carte/,2026-12-04,confirmed,"Wednesday to Saturday lunch; entrée, plat, dessert; served for the whole table."
+rest_1266,Auberge Le Prieuré,lunch_menu,Menu du Marché avec un verre de vin et un café,51,none,3,,yes,fixed,https://aubergeleprieure.fr/carte/,2026-12-04,confirmed,"Written ""51 euros""; lunch except Sundays and holidays."
+rest_1266,Auberge Le Prieuré,dinner_menu,Menu Découverte,89,€,5,,no,fixed,https://aubergeleprieure.fr/carte/,2026-12-04,confirmed,"Lunch and dinner. Five services per the gift shop listing ""Menu découverte en 5 services""."
+rest_1266,Auberge Le Prieuré,dinner_menu,Menu Découverte avec 2 verres de vin,109,none,5,,yes,fixed,https://aubergeleprieure.fr/carte/,2026-12-04,confirmed,"Page shows ""Avec 2 verres de vin 109€""."
+rest_1266,Auberge Le Prieuré,dinner_menu,Menu Dégustation,115,€,6,,no,fixed,https://aubergeleprieure.fr/carte/,2026-12-04,confirmed,"Dinner and Sunday lunch. Six services per gift shop listing ""Menu dégustation en 6 services""."
+rest_1266,Auberge Le Prieuré,dinner_menu,Menu Dégustation avec 4 verres de vin,150,none,6,,yes,fixed,https://aubergeleprieure.fr/carte/,2026-12-04,confirmed,"Written ""150 euros""."
+rest_1213,La Tour des Vents,dinner_menu,Menu Gourmand,55,€,,,,fixed,https://www.domainedelatourdesvents.com/le-restaurant/,2026-12-04,confirmed,
+rest_1213,La Tour des Vents,dinner_menu,Menu Gourmet,75,€,,,,fixed,https://www.domainedelatourdesvents.com/le-restaurant/,2026-12-04,confirmed,
+rest_1213,La Tour des Vents,dinner_menu,Menu Découverte,95,€,,,,fixed,https://www.domainedelatourdesvents.com/le-restaurant/,2026-12-04,confirmed,
+rest_1213,La Tour des Vents,other,Menu enfant,23,€,,,,fixed,https://www.domainedelatourdesvents.com/le-restaurant/,2026-12-04,confirmed,Children menu.
+rest_1214,Les Fresques - Château des Vigiers,dinner_menu,Menu 3 services,92,€,3,,,fixed,https://vigiers.com/fr/restaurant-etoile-michelin-dordogne.php,2026-12-04,confirmed,"Served for the whole table; 2026 prices, service included. Restaurant closed until 9 April 2027."
+rest_1214,Les Fresques - Château des Vigiers,dinner_menu,Menu 5 services,112,€,5,,,fixed,https://vigiers.com/fr/restaurant-etoile-michelin-dordogne.php,2026-12-04,confirmed,Served for the whole table; 2026 prices.
+rest_1214,Les Fresques - Château des Vigiers,dinner_menu,Menu 7 services,132,€,7,,,fixed,https://vigiers.com/fr/restaurant-etoile-michelin-dordogne.php,2026-12-04,confirmed,Served for the whole table; 2026 prices.
+rest_1508,Kasbür,dinner_menu,Menu Kasbür,82,€,,,no,fixed,https://restaurant-kasbur.fr/media/original/carte-et-menus-29-novembre-2026.pdf,2026-12-04,confirmed,
+rest_1508,Kasbür,pairing,"Vins en harmonie, Menu Kasbür",35,€,,,yes,fixed,https://restaurant-kasbur.fr/media/original/carte-et-menus-29-novembre-2026.pdf,2026-12-04,confirmed,Non-alcoholic formula 29 EUR.
+rest_1508,Kasbür,dinner_menu,Menu de Saison,118,€,,,no,fixed,https://restaurant-kasbur.fr/media/original/carte-et-menus-29-novembre-2026.pdf,2026-12-04,confirmed,
+rest_1508,Kasbür,pairing,"Vins en harmonie, Menu de Saison",45,€,,,yes,fixed,https://restaurant-kasbur.fr/media/original/carte-et-menus-29-novembre-2026.pdf,2026-12-04,confirmed,Non-alcoholic formula 37 EUR.
+rest_1508,Kasbür,dinner_menu,Menu Dégustation,145,€,,,no,fixed,https://restaurant-kasbur.fr/media/original/carte-et-menus-29-novembre-2026.pdf,2026-12-04,confirmed,"Served for the whole table, until 13h at lunch and 20h30 at dinner."
+rest_1508,Kasbür,pairing,"Vins en harmonie, Menu Dégustation",60,€,,,yes,fixed,https://restaurant-kasbur.fr/media/original/carte-et-menus-29-novembre-2026.pdf,2026-12-04,confirmed,Non-alcoholic formula 50 EUR.
+rest_1508,Kasbür,lunch_menu,Menu affaire,47,€,,,no,fixed,https://restaurant-kasbur.fr/media/original/carte-et-menus-29-novembre-2026.pdf,2026-12-04,confirmed,"Wednesday to Friday lunch, not holidays; amusette, entrée, plat, dessert, mignardises."
+rest_1508,Kasbür,other,Formule séniors éclat,95,€,,,,fixed,https://restaurant-kasbur.fr/carte-menus.html,2026-12-04,confirmed,"Over 60s, Wednesday to Friday lunch, booking only."
+rest_1508,Kasbür,other,Formule jeune éclat,115,€,,,,fixed,https://restaurant-kasbur.fr/carte-menus.html,2026-12-04,confirmed,"Under 35s, Wednesday to Friday lunch and dinner and Saturday lunch, booking only."
+rest_1335,La Table Mirasol,dinner_menu,Menu Découverte,95,€,,,,fixed,https://www.villamirasol.fr/fr/carte-table-gastronomique-mirasol,2026-12-04,confirmed,"Four dishes listed after ""En attendant""."
+rest_1335,La Table Mirasol,dinner_menu,Menu Dégustation,110,€,,,,fixed,https://www.villamirasol.fr/fr/carte-table-gastronomique-mirasol,2026-12-04,confirmed,"Five dishes listed after ""En attendant""."
+rest_1509,La Robe,lunch_menu,Essentiel,42,€,3,,no,fixed,https://www.restaurant-la-robe.com/restaurant-etoile-vendee/,2026-12-04,confirmed,"Tuesday to Friday lunch, not holidays."
+rest_1509,La Robe,pairing,"Accord de vins, Essentiel, 2 verres",22,€,,,yes,fixed,https://www.restaurant-la-robe.com/restaurant-etoile-vendee/,2026-12-04,confirmed,2 glasses of 10 cl.
+rest_1509,La Robe,dinner_menu,Tentation,60,€,4,,no,fixed,https://www.restaurant-la-robe.com/restaurant-etoile-vendee/,2026-12-04,confirmed,
+rest_1509,La Robe,pairing,"Accord de vins, Tentation, 3 verres",33,€,,,yes,fixed,https://www.restaurant-la-robe.com/restaurant-etoile-vendee/,2026-12-04,confirmed,
+rest_1509,La Robe,dinner_menu,Végétarien,60,€,4,,no,fixed,https://www.restaurant-la-robe.com/restaurant-etoile-vendee/,2026-12-04,confirmed,Vegetarian menu; pairing 3 glasses 33 EUR.
+rest_1509,La Robe,dinner_menu,Signature,95,€,5,,no,fixed,https://www.restaurant-la-robe.com/restaurant-etoile-vendee/,2026-12-04,confirmed,
+rest_1509,La Robe,pairing,"Accord de vins, Signature, 4 verres",44,€,,,yes,fixed,https://www.restaurant-la-robe.com/restaurant-etoile-vendee/,2026-12-04,confirmed,
+rest_1509,La Robe,dinner_menu,Évasion,130,€,6,,no,fixed,https://www.restaurant-la-robe.com/restaurant-etoile-vendee/,2026-12-04,confirmed,Served for the whole table.
+rest_1509,La Robe,pairing,"Accord de vins, Évasion, 5 verres",55,€,,,yes,fixed,https://www.restaurant-la-robe.com/restaurant-etoile-vendee/,2026-12-04,confirmed,
+rest_1509,La Robe,other,Réveillon de la Saint Sylvestre,185,€,8,,no,fixed,https://www.restaurant-la-robe.com/restaurant-etoile-vendee/,2026-12-04,confirmed,31 December only; pairing 5 glasses 70 EUR.
+rest_1509,La Robe,other,Le petit gourmet,30,€,3,,no,fixed,https://www.restaurant-la-robe.com/restaurant-etoile-vendee/,2026-12-04,confirmed,Children up to 12.
+rest_1138,L'Évidence,lunch_menu,Menu Parenthèse,33,€,3,,,fixed,https://www.restaurant-levidence.com/nos-menus/,2026-12-04,confirmed,"Weekday lunch, not weekends or holidays."
+rest_1138,L'Évidence,dinner_menu,Carte Blanche Éveil,79,€,5,,,fixed,https://www.restaurant-levidence.com/nos-menus/,2026-12-04,confirmed,
+rest_1138,L'Évidence,pairing,"Accord mets et boissons, Éveil",50,€,,,yes,fixed,https://www.restaurant-levidence.com/nos-menus/,2026-12-04,confirmed,Shown as +50 €.
+rest_1138,L'Évidence,dinner_menu,Carte Blanche Résonance,105,€,7,,,fixed,https://www.restaurant-levidence.com/nos-menus/,2026-12-04,confirmed,
+rest_1138,L'Évidence,pairing,"Accord mets et boissons, Résonance",70,€,,,yes,fixed,https://www.restaurant-levidence.com/nos-menus/,2026-12-04,confirmed,Shown as +70 €.
+rest_1138,L'Évidence,dinner_menu,Carte Blanche Empreinte,165,€,10,,,fixed,https://www.restaurant-levidence.com/nos-menus/,2026-12-04,confirmed,Served for the whole table.
+rest_1138,L'Évidence,pairing,"Accord mets et boissons, Empreinte",100,€,,,yes,fixed,https://www.restaurant-levidence.com/nos-menus/,2026-12-04,confirmed,Shown as +100 €.
+rest_1138,L'Évidence,dinner_menu,Carte Blanche Caviar,255,€,8,,,fixed,https://www.restaurant-levidence.com/nos-menus/,2026-12-04,confirmed,Served for the whole table.
+rest_1510,La Marande,dinner_menu,"Menu Marande, complet",110,€,,,no,fixed,https://www.hotel-restaurant-la-marande.com/fr/menus/,2026-12-04,confirmed,PDF marande.pdf; cheese supplement 12 EUR.
+rest_1510,La Marande,dinner_menu,Menu Marande avec Merlu ou Filet de veau,90,€,,,no,fixed,https://www.hotel-restaurant-la-marande.com/fr/menus/,2026-12-04,confirmed,Shorter version with one main.
+rest_1510,La Marande,dinner_menu,Menu Plaisir,68,€,,,no,fixed,https://www.hotel-restaurant-la-marande.com/fr/menus/,2026-12-04,confirmed,"Wednesday to Friday only, not holidays."
+rest_1510,La Marande,lunch_menu,Menu du Marché,49,€,3,,no,fixed,https://www.hotel-restaurant-la-marande.com/fr/menus/,2026-12-04,confirmed,"Entrée, plat, dessert; Wednesday to Friday lunch, not holidays."
+rest_1511,Moulin de la Tardoire,lunch_menu,Menu sur le Pouce,35,€,3,,,fixed,https://www.moulindelatardoire.fr/la-carte/,2026-12-04,confirmed,"Entrée, plat, dessert; Wednesday to Friday lunch, not holidays."
+rest_1511,Moulin de la Tardoire,dinner_menu,Menu Plaisir,70,€,,,,fixed,https://www.moulindelatardoire.fr/wp-content/uploads/2026/11/Menu-Plaisir-2.pdf,2026-12-04,confirmed,Wednesday to Saturday; cheese supplement 17 EUR.
+rest_1511,Moulin de la Tardoire,dinner_menu,Menu Inspiration,105,€,,,,fixed,https://www.moulindelatardoire.fr/wp-content/uploads/2026/10/Menu-Inspiration.pdf,2026-12-04,confirmed,Served for the whole table; Wednesday to Sunday lunch.
+rest_0923,Le Grand Cerf,lunch_menu,Menu à 55€,55,€,,,no,fixed,https://le-grand-cerf.fr/fr/carte-et-menus-restaurant-le-grand-cerf-montchenot/,2026-12-04,confirmed,"Monday, Thursday, Friday lunch (Saturday lunch on request), not holidays. Prices hors boisson."
+rest_0923,Le Grand Cerf,dinner_menu,Menu à 158€,158,€,,,no,fixed,https://le-grand-cerf.fr/fr/carte-et-menus-restaurant-le-grand-cerf-montchenot/,2026-12-04,confirmed,"Every day, lunch and dinner."
+rest_0923,Le Grand Cerf,dinner_menu,Menu Spécial Crustacés,195,€,,,no,fixed,https://le-grand-cerf.fr/fr/carte-et-menus-restaurant-le-grand-cerf-montchenot/,2026-12-04,confirmed,Order 24 h ahead at booking.
+rest_0923,Le Grand Cerf,dinner_menu,Menu Spécial Truffes,245,€,,,no,fixed,https://le-grand-cerf.fr/fr/carte-et-menus-restaurant-le-grand-cerf-montchenot/,2026-12-04,confirmed,"Order 48 h ahead; page says ""saison terminée jusque décembre 2026""."
+rest_0916,Le K,dinner_menu,Menu Collection Maraîchère,115,€,,,,fixed,https://www.domainedelaklauss.com/fr/le-k.html,2026-12-04,confirmed,"Menus shown as seasonal examples, prices indicative."
+rest_0916,Le K,dinner_menu,Menu Expression,130,€,,,,fixed,https://www.domainedelaklauss.com/fr/le-k.html,2026-12-04,confirmed,Cheese supplement 20 EUR.
+rest_0916,Le K,dinner_menu,Menu Signature,160,€,,,,fixed,https://www.domainedelaklauss.com/fr/le-k.html,2026-12-04,confirmed,
+rest_0916,Le K,other,"Dîner en cuisine sur comptoir privatif, Menu Signature",210,€,,yes,no,fixed,https://www.domainedelaklauss.com/fr/restaurants.html,2026-12-04,confirmed,"""210€/personne hors boisson""; 2 to 4 guests, on booking."
+rest_1114,Ezia,lunch_menu,Terre Ligérienne,49,€,3,,,fixed,https://www.ezia-restaurant.fr/,2026-12-04,confirmed,"Lunch, not Saturdays, holidays or special events."
+rest_1114,Ezia,dinner_menu,Terre Saline,105,€,5,,,fixed,https://www.ezia-restaurant.fr/,2026-12-04,confirmed,Menu dégustation en 5 étapes.
+rest_1114,Ezia,pairing,"Accords mets et boissons, Terre Saline",50,€,,,yes,fixed,https://www.ezia-restaurant.fr/,2026-12-04,confirmed,Supplement.
+rest_1114,Ezia,dinner_menu,Terre de Nacre,150,€,8,,,fixed,https://www.ezia-restaurant.fr/,2026-12-04,confirmed,Menu dégustation en 8 étapes.
+rest_1114,Ezia,pairing,"Accords mets et boissons, Terre de Nacre",85,€,,,yes,fixed,https://www.ezia-restaurant.fr/,2026-12-04,confirmed,Supplement.
+rest_1512,La Chapelle - Château Saint-Jean,dinner_menu,Menu Plaisir,130,€,,,no,fixed,https://cdn.groupedelion.com/csj/doc/chateau-saint-jean-restaurant-la-chapelle-menu-gastronomique-fr.pdf,2026-12-04,confirmed,Served for the whole table.
+rest_1512,La Chapelle - Château Saint-Jean,dinner_menu,Menu 4 plats,155,€,4,,no,fixed,https://cdn.groupedelion.com/csj/doc/chateau-saint-jean-restaurant-la-chapelle-menu-gastronomique-fr.pdf,2026-12-04,confirmed,Cheese supplement 19 EUR.
+rest_1512,La Chapelle - Château Saint-Jean,dinner_menu,Menu 5 plats,195,€,5,,no,fixed,https://cdn.groupedelion.com/csj/doc/chateau-saint-jean-restaurant-la-chapelle-menu-gastronomique-fr.pdf,2026-12-04,confirmed,
+rest_1512,La Chapelle - Château Saint-Jean,pairing,"Accords mets et vins, 3 verres de 15 cl",55,€,,,yes,fixed,https://cdn.groupedelion.com/csj/doc/chateau-saint-jean-restaurant-la-chapelle-menu-gastronomique-fr.pdf,2026-12-04,confirmed,Scale from 1 glass 19 EUR to 6 glasses 109 EUR.
+rest_1275,Ébullition,lunch_menu,Menu Effervescence,75,€,3,,no,fixed,https://restaurant-ebullition.eu/,2026-12-04,confirmed,"Lunch only, not holidays; choice of starter, main, dessert."
+rest_1275,Ébullition,pairing,"Accords Mets et Vins, Effervescence",38,€,,,yes,fixed,https://restaurant-ebullition.eu/,2026-12-04,confirmed,
+rest_1275,Ébullition,dinner_menu,Menu Bouillonnement,100,€,5,,no,fixed,https://restaurant-ebullition.eu/,2026-12-04,confirmed,Surprise menu in 5 étapes; recommended for the whole table.
+rest_1275,Ébullition,pairing,"Accord Mets et Vins, Bouillonnement",49,€,,,yes,fixed,https://restaurant-ebullition.eu/,2026-12-04,confirmed,
+rest_1275,Ébullition,dinner_menu,Menu Emotion,120,€,7,,no,fixed,https://restaurant-ebullition.eu/,2026-12-04,confirmed,Surprise menu in 7 étapes.
+rest_1275,Ébullition,pairing,"Accord Mets et Vins, Emotion",58,€,,,yes,fixed,https://restaurant-ebullition.eu/,2026-12-04,confirmed,
+rest_1274,Jardin des Sens,lunch_menu,Menu Découverte,75,none,,,no,fixed,https://www.hotel-richerdebelleval.com/jardin-des-sens/,2026-12-04,confirmed,"Written ""75 euros, hors boissons""; Friday and Saturday lunch."
+rest_1274,Jardin des Sens,lunch_menu,Menu Déjeuner,128,none,,,no,fixed,https://www.hotel-richerdebelleval.com/jardin-des-sens/,2026-12-04,confirmed,"Written ""128 euros, hors boissons""."
+rest_1274,Jardin des Sens,dinner_menu,Menu Escapade,130,none,,,no,fixed,https://www.hotel-richerdebelleval.com/jardin-des-sens/,2026-12-04,confirmed,Dinner Tuesday to Saturday.
+rest_1274,Jardin des Sens,pairing,"Accord mets et vins, 3 verres",39,€,,yes,yes,fixed,https://www.hotel-richerdebelleval.com/jardin-des-sens/,2026-12-04,confirmed,Listed under Menu Escapade.
+rest_1274,Jardin des Sens,dinner_menu,Menu Sens & Saveurs,195,none,,,no,fixed,https://www.hotel-richerdebelleval.com/jardin-des-sens/,2026-12-04,confirmed,Also at lunch.
+rest_1274,Jardin des Sens,dinner_menu,Menu Signature,240,none,,,no,fixed,https://www.hotel-richerdebelleval.com/jardin-des-sens/,2026-12-04,confirmed,Also at lunch.
+rest_1269,La Réserve Rimbaud,lunch_menu,"Menu déjeuner, entrée plat dessert",54,€,3,,,fixed,https://www.reserve-rimbaud.com/la-carte/menu-dejeuner/,2026-12-04,confirmed,"Monday to Friday lunch, not holidays."
+rest_1269,La Réserve Rimbaud,lunch_menu,"Menu déjeuner, entrée plat ou plat dessert",44,€,2,,,fixed,https://www.reserve-rimbaud.com/la-carte/menu-dejeuner/,2026-12-04,confirmed,
+rest_1269,La Réserve Rimbaud,dinner_menu,Menu Au Fil du Temps,95,€,4,,,fixed,https://www.reserve-rimbaud.com/la-carte/au-fil-du-temps/,2026-12-04,confirmed,Served for the whole table.
+rest_1269,La Réserve Rimbaud,pairing,"Au Fil des vins, Au Fil du Temps",50,€,,,yes,fixed,https://www.reserve-rimbaud.com/la-carte/au-fil-du-temps/,2026-12-04,confirmed,
+rest_1269,La Réserve Rimbaud,dinner_menu,Menu Dégustation,130,€,6,,,fixed,https://www.reserve-rimbaud.com/la-carte/menu-degustation/,2026-12-04,confirmed,Served for the whole table.
+rest_1269,La Réserve Rimbaud,pairing,"Au Fil des vins, Dégustation",75,€,,,yes,fixed,https://www.reserve-rimbaud.com/la-carte/menu-degustation/,2026-12-04,confirmed,
+rest_1276,Leclère,lunch_menu,Arrivage 5 temps,62,€,5,,,fixed,https://www.restaurantleclere.com/,2026-12-04,confirmed,Lunch Thursday to Saturday.
+rest_1276,Leclère,pairing,"Accords mets-vins, 3 verres",35,€,,,yes,fixed,https://www.restaurantleclere.com/,2026-12-04,confirmed,
+rest_1276,Leclère,dinner_menu,Arrivage 7 temps,92,€,7,,,fixed,https://www.restaurantleclere.com/,2026-12-04,confirmed,Dinner Tuesday to Saturday.
+rest_1276,Leclère,pairing,"Accords mets-vins, 4 verres",45,€,,,yes,fixed,https://www.restaurantleclere.com/,2026-12-04,confirmed,
+rest_1273,Pastis Restaurant,lunch_menu,"Lunch Menu, two courses",38,€,2,,,fixed,https://pastis-restaurant.com/nos-menus/,2026-12-04,confirmed,"Tuesday to Friday, not weekends or holidays."
+rest_1273,Pastis Restaurant,lunch_menu,"Menu, four services",55,€,4,,,fixed,https://pastis-restaurant.com/nos-menus/,2026-12-04,confirmed,Lunchtime only.
+rest_1273,Pastis Restaurant,pairing,"Food and Wine Pairing, 3 glasses",33,€,,,yes,fixed,https://pastis-restaurant.com/nos-menus/,2026-12-04,confirmed,With the 55 EUR lunch menu.
+rest_1273,Pastis Restaurant,dinner_menu,Evening Menu,83,€,,,,fixed,https://pastis-restaurant.com/nos-menus/,2026-12-04,confirmed,"Evening only, for the whole table."
+rest_1273,Pastis Restaurant,pairing,"Food and Wine Pairing, evening",55,€,,,yes,fixed,https://pastis-restaurant.com/nos-menus/,2026-12-04,confirmed,
+rest_1272,Reflet d'Obione,lunch_menu,"Déjeuner, 3 temps",60,€,3,,,fixed,https://www.reflet-obione.com/carte-menu,2026-12-04,confirmed,
+rest_1272,Reflet d'Obione,lunch_menu,"L'Obione, 4 temps",80,€,4,,,fixed,https://www.reflet-obione.com/carte-menu,2026-12-04,confirmed,
+rest_1272,Reflet d'Obione,dinner_menu,La Traversée,95,€,,,,fixed,https://www.reflet-obione.com/carte-menu,2026-12-04,confirmed,Lunch and dinner; protein of choice at dinner.
+rest_1272,Reflet d'Obione,dinner_menu,"Alcalin, 5 temps",80,€,5,,,fixed,https://www.reflet-obione.com/carte-menu,2026-12-04,confirmed,Lacto-ovo vegetarian or vegan; lunch and dinner.
+rest_1272,Reflet d'Obione,dinner_menu,Horizon d'Obione,135,€,,,,fixed,https://www.reflet-obione.com/carte-menu,2026-12-04,confirmed,"Tasting menu, dinner."
+rest_1272,Reflet d'Obione,dinner_menu,L'Horizon Alcalin,100,€,,,,fixed,https://www.reflet-obione.com/carte-menu,2026-12-04,confirmed,"Vegetarian or vegan tasting menu, dinner."
+rest_1272,Reflet d'Obione,pairing,Accord mets et vins vivants,35,€,,,yes,from,https://www.reflet-obione.com/carte-menu,2026-12-04,confirmed,"Range ""de 35 à 72 €"" depending on menu."
+rest_1272,Reflet d'Obione,pairing,Accord boissons sans alcool,35,€,,,yes,from,https://www.reflet-obione.com/carte-menu,2026-12-04,confirmed,"Range ""de 35 à 45 €""."
+rest_1513,L'Aparté,dinner_menu,Menu Harmonie,92,€,,,,fixed,https://cdn-files.api-and-you.com/f963d35da070a8103add290132ceabe39d139587ef75c9ad735b5cd93297830a/document/menu-harmonie11_NOV.pdf,2026-12-04,confirmed,Cheese supplement 9 EUR. Menus renewed every six to eight weeks.
+rest_1513,L'Aparté,dinner_menu,Menu Dégustation,122,€,,,,fixed,https://cdn-files.api-and-you.com/f963d35da070a8103add290132ceabe39d139587ef75c9ad735b5cd93297830a/document/menu-degustation11_NOV.pdf,2026-12-04,confirmed,
+rest_1513,L'Aparté,pairing,"Accord mets et vins, Dégustation",60,none,,,yes,fixed,https://cdn-files.api-and-you.com/f963d35da070a8103add290132ceabe39d139587ef75c9ad735b5cd93297830a/document/menu-degustation11_NOV.pdf,2026-12-04,confirmed,No currency sign printed. Non-alcoholic pairing 35.
+rest_1513,L'Aparté,lunch_menu,"Pause Déjeuner, formule",44,€,3,,no,fixed,https://cdn-files.api-and-you.com/f963d35da070a8103add290132ceabe39d139587ef75c9ad735b5cd93297830a/document/Formule_dejeuner_1_12.pdf,2026-12-04,confirmed,"Weekly menu 1 to 4 December 2026, Tuesday to Friday."
+rest_1513,L'Aparté,lunch_menu,"Pause Déjeuner, formule avec verre de vin et boisson chaude",53,€,3,,yes,fixed,https://cdn-files.api-and-you.com/f963d35da070a8103add290132ceabe39d139587ef75c9ad735b5cd93297830a/document/Formule_dejeuner_1_12.pdf,2026-12-04,confirmed,

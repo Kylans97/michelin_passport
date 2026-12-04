@@ -1,0 +1,48 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1309,Chez Jeannette,open_kitchen,yes,text,la vue sur la cuisine ouverte invite à la curiosité,https://www.peyrassol.com/restaurants-hebergements/restaurants/chez-jeannette/,2026-12-04,
+rest_1309,Chez Jeannette,view,countryside,text,la terrasse sur pilotis est idyllique : la vue imprenable sur les vieilles vignes du domaine,https://www.peyrassol.com/restaurants-hebergements/restaurants/chez-jeannette/,2026-12-04,View over the estate vineyards.
+rest_1309,Chez Jeannette,own_produce,yes,text,élaborée à partir des meilleurs produits de notre potager biologique et de la Provence,https://www.peyrassol.com/restaurants-hebergements/restaurants/chez-jeannette/,2026-12-04,
+rest_1471,Le Jardin de Berne,dress_code,smart,text,Nous recommandons une tenue élégante et soignée,https://www.chateauberne.com/gastronomie/restaurant-etoile/,2026-12-04,"A recommendation in the FAQ, not a strict code."
+rest_1471,Le Jardin de Berne,children_welcome,yes,text,Menu enfant,https://www.chateauberne.com/gastronomie/restaurant-etoile/,2026-12-04,A children's menu PDF is linked from the restaurant page.
+rest_1471,Le Jardin de Berne,own_produce,yes,text,"on découvre les trois potagers du domaine. Sur plus de 3000 m2, légumes, baies, fruits, plantes aromatiques et fleurs sont cultivés",https://www.chateauberne.com/gastronomie/restaurant-etoile/,2026-12-04,
+rest_1471,Le Jardin de Berne,open_kitchen,yes,text,"attablés au bout du comptoir, les yeux rivés sur les fourneaux",https://www.chateauberne.com/gastronomie/restaurant-etoile/,2026-12-04,Table du Pass counter in the kitchen; not the main dining room.
+rest_1472,Auberge du Cep,,,,,https://aubergeducep.com/fr/,2026-12-04,No stated fact from the deep-read list found on the pages read.
+rest_1226,Holodeck,open_kitchen,yes,text,He designed the restaurant's kitchen open to the dining room,https://chambert.com/en/restaurant-holodeck.html,2026-12-04,
+rest_1226,Holodeck,view,countryside,text,"On the terrace side, a splendid view of an endless ocean of verdant vines",https://chambert.com/en/restaurant-holodeck.html,2026-12-04,
+rest_1226,Holodeck,wine_by_glass,yes,text,"excellent food and wine pairings, either by the glass or by the bottle",https://chambert.com/en/restaurant-holodeck.html,2026-12-04,
+rest_1226,Holodeck,children_welcome,yes,text,25€ for kids up to 12 years old.,https://chambert.com/en/restaurant-holodeck.html,2026-12-04,
+rest_1226,Holodeck,own_produce,yes,text,"sourced primarily from our fields, forests, rivers, and limestone plateaus",https://chambert.com/en/restaurant-holodeck.html,2026-12-04,
+rest_1137,L'Opidom,wine_by_glass,yes,text,Notre sommelier vous propose une sélection de verres de vin (8 cl) en accord avec les mets,https://www.lopidom.fr/media/original/menu-voyage-site.pdf,2026-12-04,
+rest_1064,L'Axel,dress_code,smart,text,"Tenue élégante attendue. Tenue de sport, short et chaussures ouvertes sont à éviter pour les messieurs.",https://www.laxel-restaurant.com/fr/restaurant-rue-de-france-fontainebleau.html,2026-12-04,
+rest_1064,L'Axel,dogs_welcome,no,text,"Nos amis les animaux ne sont pas admis dans notre établissement, quelle que soit leur taille.",https://www.laxel-restaurant.com/fr/restaurant-rue-de-france-fontainebleau.html,2026-12-04,
+rest_1473,Fontevraud L'Ermitage,own_produce,yes,text,"le potager biologique de 5 000 m². Situé sur le site de l’Abbaye royale de Fontevraud, il fournit le Restaurant en produits et dicte la carte",https://www.fontevraud.fr/fontevraud-lermitage/le-restaurant-de-fontevraud-lermitage/,2026-12-04,
+rest_1345,Auberge du Vieux Puits,has_rooms,yes,text,Gilles Goujon a imaginé aussi un hôtel comme un refuge au coeur du village,https://www.aubergeduvieuxpuits.fr/fr/,2026-12-04,
+rest_1474,L'O des Vignes,,,,,https://lodesvignes.fr/fr/,2026-12-04,No stated fact from the deep-read list for the restaurant itself; vineyard surroundings described but no dining room view stated.
+rest_1054,Ruche,own_produce,yes,text,privilégiant les circuits courts et les produits du potager en permaculture. Légumes et fruits récoltés sur place,https://domainelesbruyeres.com/ruche-le-restaurant/,2026-12-04,
+rest_1054,Ruche,has_rooms,yes,text,"ouvrir 5 chambres d’hôtes et RUCHE, le restaurant",https://domainelesbruyeres.com/ruche-le-restaurant/,2026-12-04,
+rest_1260,Michel Kayser - Restaurant Alexandre,,,,,https://www.michelkayser.com/fr/,2026-12-04,No stated fact from the deep-read list; a garden setting is described but seating in it is not stated.
+rest_1320,La Magdeleine - Mathias Dandine,own_produce,yes,text,autour des meilleurs produits de la région et du potager à quelques pas,https://www.relais-magdeleine.com/fr/restaurant-mathias-dandine/,2026-12-04,
+rest_1113,La Table d'Hôtes - La Rôtisserie du Chambertin,has_rooms,yes,text,"2 RESTAURANTS, HÔTEL ET BAR À VIN À GEVREY-CHAMBERTIN",https://www.rotisserie-chambertin.com/,2026-12-04,The Rôtisserie du Chambertin has 9 rooms.
+rest_1098,Côté Jardin,,,,,https://www.cotejardin45.fr/notre-cuisine/,2026-12-04,No stated fact from the deep-read list.
+rest_1221,L'Oustalet,has_rooms,yes,text,RÉSERVER UNE CHAMBRE,https://www.loustalet-gigondas.fr/,2026-12-04,L’Oustalet lists its own rooms (les chambres).
+rest_1045,Le Jardin des Plumes,dress_code,smart,text,Nous vous invitons à adopter une tenue casual chic pour profiter pleinement de l’expérience.,https://jardindesplumes.fr/fr/restaurant.html,2026-12-04,"Stated as ""casual chic""."
+rest_1045,Le Jardin des Plumes,dogs_welcome,no,text,les animaux ne sont pas admis dans le restaurant.,https://jardindesplumes.fr/fr/restaurant.html,2026-12-04,
+rest_1045,Le Jardin des Plumes,open_kitchen,yes,text,De grandes ouvertures invitent les hôtes à contempler la chorégraphie ... des équipes à l’œuvre dans la cuisine ouverte,https://jardindesplumes.fr/fr/restaurant.html,2026-12-04,
+rest_1045,Le Jardin des Plumes,has_rooms,yes,text,"Le Jardin des Plumes, un hôtel de charme à Giverny",https://jardindesplumes.fr/fr/,2026-12-04,
+rest_1201,Le Kléber - La Maison Bonnet,dogs_welcome,no,text,Les animaux ne sont pas admis,https://lamaisonbonnet.fr/fr/restaurant-gastronomique-le-kleber.html,2026-12-04,
+rest_1182,Les Cèdres,wine_by_glass,yes,text,une grande et belle sélection de champagnes et un large choix de vin au verre,https://www.restaurantlescedres.fr/fr/carte-menu-restaurant-etoile-drome.html,2026-12-04,
+rest_1182,Les Cèdres,dogs_welcome,yes,text,Animaux acceptés,https://www.restaurantlescedres.fr/fr/,2026-12-04,
+rest_1182,Les Cèdres,wheelchair_access,yes,text,Accès aux personnes à mobilité réduite,https://www.restaurantlescedres.fr/fr/,2026-12-04,
+rest_1174,Maison Fantin Latour - Stéphane Froidevaux,,,,,https://www.maisonfantinlatour.fr/fr/table-gastronomique.html,2026-12-04,No stated fact from the deep-read list for the gastronomic table.
+rest_1210,Le Clair de la Plume,children_welcome,yes,text,"« PETIT GASTRONOME » (moins de 12 ans), un plat et un dessert, accompagnés d’une boisson : 55€",https://www.clairplume.com/le-clair-de-la-plume-table-gastronomique/,2026-12-04,
+rest_1210,Le Clair de la Plume,own_produce,yes,text,nos potagers exempts de tous traitements chimiques,https://www.clairplume.com/le-clair-de-la-plume-table-gastronomique/,2026-12-04,
+rest_1210,Le Clair de la Plume,has_rooms,yes,text,le restaurant gastronomique (1* Michelin) propose une cuisine délicate co-signée Glenn VIEL*** et 9 chambres meublées XIXème se partagent les étages,https://www.clairplume.com/,2026-12-04,
+rest_1475,Maison Tiegezh,own_produce,yes,text,le restaurant s’est également doté de son propre potager,https://maisontiegezh.fr/fr/restaurant-gastronomique.html,2026-12-04,
+rest_1475,Maison Tiegezh,has_rooms,yes,text,5 chambres et 1 suite familiale,https://maisontiegezh.fr/,2026-12-04,
+rest_1475,Maison Tiegezh,open_kitchen,yes,text,"s’attabler en coulisses, dans un espace conçu pour s’immerger dans les cuisines de la Maison Tiegezh par le biais d’une large baie vitrée",https://maisontiegezh.fr/fr/restaurant-gastronomique.html,2026-12-04,Kitchen seen through a large window from a table for up to 4.
+rest_1356,Briketenia,has_rooms,yes,text,"Maison Briketenia, hôtel 4 étoiles et restaurant gastronomique",https://www.briketenia.com/fr/reservations/,2026-12-04,"Hotel rooms bookable on the reservations page (""Un séjour"")."
+rest_0922,Quai des Saveurs,own_produce,yes,text,"les fleurs et herbes aromatiques de son potager, cultivées par son épouse Alexandra",https://www.quaidessaveurs.com/fr/menus-restaurant-proche-metz.html,2026-12-04,
+rest_0922,Quai des Saveurs,wheelchair_access,yes,text,L’établissement dispose d’un parking privatif et d’un accès PMR.,https://www.quaidessaveurs.com/fr/acces-contact.html,2026-12-04,
+rest_1353,La Maison de Pierre,children_welcome,yes,text,Initiation Pour les petits gastronomes 40 €,https://www.lamaisondepierre.fr/,2026-12-04,
+rest_1353,La Maison de Pierre,has_rooms,yes,text,désormais nichée au cœur de l'hôtel Berria,https://www.lamaisondepierre.fr/,2026-12-04,The restaurant is inside the Berria hotel; rooms bookable from the same site.
+rest_1476,Mont Blanc Restaurant & Goûter,wine_by_glass,yes,text,une sélection de vins disponible au verre,https://www.montblanc-restaurant.com/le-restaurant-une-etoile-michelin/,2026-12-04,

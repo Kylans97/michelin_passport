@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_1207,Auberge de Montfleury,Saint-Germain,FR,https://www.auberge-de-montfleury.fr,1,yes,yes,yes
+rest_1560,La Table d'Armante,Saint-Gervais-les-Bains,FR,https://almae-collection.com/armancette/restaurants/la-table-darmante/,1,yes,yes,yes
+rest_1430,Maison Ronan Kervarrec,Saint-Grégoire,FR,https://maisonkervarrec.com,2,yes,yes,yes
+rest_1240,La Belle Vie,Saint-Hilaire-d'Ozilhan,FR,https://www.labellevie-hotel.com,1,yes,yes,yes
+rest_1224,Le Saint Hilaire,Saint-Hilaire-de-Brethmas,FR,https://lesainthilaire.com/,1,yes,yes,yes
+rest_1293,Le Cap,Saint-Jean-Cap-Ferrat,FR,https://www.fourseasons.com/fr/capferrat/dining/restaurants/le_cap/,1,yes,yes,yes
+rest_1222,L'Auberge Saint Jean,Saint-Jean-de-Blaignac,FR,https://www.aubergesaintjean.com/,1,yes,yes,yes
+rest_1360,Le Kaïku,Saint-Jean-de-Luz,FR,https://www.kaiku.fr/,1,yes,yes,yes
+rest_1144,La Mare aux Oiseaux,Saint-Joachim,FR,https://mareauxoiseaux.fr,1,yes,yes,yes
+rest_1204,Le Petit Léon,Saint-Léon-sur-Vézère,FR,https://www.restaurantlepetitleon.fr/,1,yes,yes,yes
+rest_1561,Intuition,Saint-Lô,FR,https://www.restaurant-intuition.fr,1,yes,yes,yes
+rest_1139,Le Saint Placide,Saint-Malo,FR,https://www.st-placide.com,1,yes,yes,yes
+rest_1167,René et Maxime Meilleur,Saint-Martin-de-Belleville,FR,https://www.la-bouitte.com,2,yes,yes,yes
+rest_1166,Le Clocher des Pères,Saint-Martin-sur-la-Chambre,FR,https://www.chambres-d-hote-maurienne-le-clocher-des-peres.fr,1,yes,yes,yes
+rest_1218,Le Gindreau,Saint-Médard,FR,https://www.legindreau.com,1,yes,yes,yes
+rest_1136,Le Coquillage,Saint-Méloir-des-Ondes,FR,https://www.maisons-de-bricourt.com/fr/page/le-coquillage,3,yes,yes,yes
+rest_0903,Bacôve,Saint-Omer,FR,https://restaurant-bacove.com,1,yes,yes,yes
+rest_1278,La Table de Pierre,Saint-Paul-de-Vence,FR,https://www.lemasdepierre.com,1,yes,yes,yes
+rest_1359,La Table de Cédric Béchade - L'Auberge Basque,Saint-Pée-sur-Nivelle,FR,https://www.aubergebasque.com,1,yes,yes,yes
+rest_1562,La Pomme d'Api,Saint-Pol-de-Léon,FR,https://www.lapommedapi.com,1,yes,yes,yes
+rest_1133,Cédric Burtin,Saint-Rémy,FR,https://cedricburtin.com,2,yes,yes,yes
+rest_1255,L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid,Saint-Rémy-de-Provence,FR,https://www.aubergesaintremy.com,2,yes,yes,yes
+rest_1563,La Table de Tourrel,Saint-Rémy-de-Provence,FR,https://www.detourrel.com/fr/restaurant/,1,yes,yes,yes
+rest_1188,Maltacina,Saint-Théoffrey,FR,https://www.maltacina.com,1,yes,yes,yes
+rest_1331,Arnaud Donckele & Maxime Frédéric at Louis Vuitton,Saint-Tropez,FR,,1,yes,yes,yes

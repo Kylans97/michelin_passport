@@ -1,0 +1,92 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1416,Paul Bocuse,dinner_menu,Menu du Centenaire,375,€,,yes,no,,https://bocuse.fr/media/original/67d28f34b81b8/carte-hiver-2026-web-ok.pdf,2026-12-04,confirmed,"Served to the whole table at lunch (until 13h) and dinner (until 21h). Prices net, taxes and service included."
+rest_1416,Paul Bocuse,dinner_menu,Menu du Centenaire avec les coups de cœur des 6 chefs sommeliers,665,€,,yes,yes,,https://bocuse.fr/media/original/67d28f34b81b8/carte-hiver-2026-web-ok.pdf,2026-12-04,confirmed,Same menu with the sommeliers' wine selections.
+rest_1416,Paul Bocuse,dinner_menu,Menu Tradition,300,€,,,,,https://bocuse.fr/media/original/67d28f34b81b8/carte-hiver-2026-web-ok.pdf,2026-12-04,confirmed,
+rest_1416,Paul Bocuse,dinner_menu,Menu Au fil du temps,230,€,,,,,https://bocuse.fr/media/original/67d28f34b81b8/carte-hiver-2026-web-ok.pdf,2026-12-04,confirmed,
+rest_1089,JY'S,lunch_menu,Business Lunch,96,€,3,,,,https://jean-yves-schillinger.com/jys/menus/,2026-12-04,confirmed,"Wednesday to Friday lunch except holidays; during the Christmas market from 2 December only Wednesday and Thursday, not 23, 30, 31 December 2026."
+rest_1089,JY'S,pairing,"Business Lunch, 3 verres en accord",42,€,,,yes,,https://jean-yves-schillinger.com/jys/menus/,2026-12-04,confirmed,
+rest_1089,JY'S,dinner_menu,Déjeuner & Dîner,208,€,6,,,,https://jean-yves-schillinger.com/jys/menus/,2026-12-04,confirmed,Lunch and dinner.
+rest_1089,JY'S,pairing,"Déjeuner & Dîner, 6 verres en accord",99,€,,,yes,,https://jean-yves-schillinger.com/jys/menus/,2026-12-04,confirmed,
+rest_1089,JY'S,dinner_menu,Menu Végétal,198,€,6,,,,https://jean-yves-schillinger.com/jys/menus/,2026-12-04,confirmed,
+rest_1089,JY'S,pairing,"Menu Végétal, 6 verres en accord",99,€,,,yes,,https://jean-yves-schillinger.com/jys/menus/,2026-12-04,confirmed,
+rest_1089,JY'S,dinner_menu,,288,€,10,,,,https://jean-yves-schillinger.com/jys/menus/,2026-12-04,confirmed,Ten-course menu; no name on the page.
+rest_1089,JY'S,pairing,10 verres en accord,148,€,,,yes,,https://jean-yves-schillinger.com/jys/menus/,2026-12-04,confirmed,
+rest_1088,L'Atelier du Peintre,lunch_menu,Menu déjeuner,55,€,3,,,,https://www.atelier-peintre.fr/menus,2026-12-04,confirmed,"Wednesday, Thursday and Friday lunch except public holidays."
+rest_1088,L'Atelier du Peintre,dinner_menu,Menu Galerie Express,85,€,,,,,https://www.atelier-peintre.fr/menus,2026-12-04,confirmed,Lunch and dinner except Friday and Saturday evening; three dishes listed.
+rest_1088,L'Atelier du Peintre,dinner_menu,Menu Galerie,120,€,,,,,https://www.atelier-peintre.fr/menus,2026-12-04,confirmed,
+rest_1088,L'Atelier du Peintre,dinner_menu,Galerie Collection,145,€,,,,,https://www.atelier-peintre.fr/menus,2026-12-04,confirmed,
+rest_1090,Restaurant Girardin,dinner_menu,"Voyage en Monde, Sensitif",135,€,5,,,,https://www.maisondestetes.com/media/original/menu-sensitif-23.pdf,2026-12-04,confirmed,
+rest_1090,Restaurant Girardin,dinner_menu,"Voyage en Monde, Sensitif",155,€,7,,,,https://www.maisondestetes.com/media/original/menu-sensitif-23.pdf,2026-12-04,confirmed,
+rest_1090,Restaurant Girardin,dinner_menu,"Voyage en Monde, Végétal",135,€,5,,,,https://www.maisondestetes.com/media/original/menu-vegetal-23.pdf,2026-12-04,confirmed,
+rest_1090,Restaurant Girardin,dinner_menu,"Voyage en Monde, Végétal",155,€,7,,,,https://www.maisondestetes.com/media/original/menu-vegetal-23.pdf,2026-12-04,confirmed,
+rest_1058,Hostellerie la Montagne,lunch_menu,Menu La Montagne,49,€,,,,,https://hostellerielamontagne.com/menu-lamontagne/,2026-12-04,confirmed,"Wednesday, Thursday and Friday lunch."
+rest_1058,Hostellerie la Montagne,dinner_menu,Menu La Montagne,59,€,,,,,https://hostellerielamontagne.com/menu-lamontagne/,2026-12-04,confirmed,"Wednesday to Friday dinner, Saturday lunch and Sunday dinner."
+rest_1058,Hostellerie la Montagne,dinner_menu,Menu La Montagne,69,€,,,,,https://hostellerielamontagne.com/menu-lamontagne/,2026-12-04,confirmed,Saturday dinner and Sunday lunch.
+rest_1058,Hostellerie la Montagne,dinner_menu,Je vous ai compris,110,€,,,,,https://hostellerielamontagne.com/menu-lamontagne/,2026-12-04,confirmed,
+rest_1058,Hostellerie la Montagne,dinner_menu,Zen Chef,180,€,,,,,https://hostellerielamontagne.com/menu-lamontagne/,2026-12-04,confirmed,For the whole table; served until 13h30 at lunch and 20h30 at dinner.
+rest_1058,Hostellerie la Montagne,dinner_menu,Menu Végétarien sur demande,70,€,,,,from,https://hostellerielamontagne.com/menu-lamontagne/,2026-12-04,confirmed,'à partir de 70€'.
+rest_1058,Hostellerie la Montagne,pairing,Forfait Boisson,64,€,,,yes,,https://hostellerielamontagne.com/menu-lamontagne/,2026-12-04,confirmed,"Glass of champagne, glass of white, glass of red, half bottle of water, coffee or tea. Wine packages of 2 to 6 glasses also listed (36 to 108 €)."
+rest_1297,Granit - La Mécanique des Frères Bonano,dinner_menu,Menu Minéral,125,€,,,,,https://www.lamecaniquedesfreresbonano.fr/,2026-12-04,confirmed,
+rest_1297,Granit - La Mécanique des Frères Bonano,dinner_menu,Menu Minéral + immersion mets et vins Globe-Trotter,200,€,,,yes,,https://www.lamecaniquedesfreresbonano.fr/,2026-12-04,confirmed,
+rest_1297,Granit - La Mécanique des Frères Bonano,lunch_menu,Saltimbanques 3.0,85,€,,,,,https://www.lamecaniquedesfreresbonano.fr/,2026-12-04,confirmed,"Thursday and Friday lunch except holidays; snacks, starter, main, dessert."
+rest_1297,Granit - La Mécanique des Frères Bonano,lunch_menu,Saltimbanques 3.0 + immersion mets et vins Influences méditerranéennes,110,€,,,yes,,https://www.lamecaniquedesfreresbonano.fr/,2026-12-04,confirmed,
+rest_1312,Maison Pellestor Veyrier,dinner_menu,Champêtre,95,€,5,,,,https://maisonpellestorveyrier.com/carte/,2026-12-04,confirmed,
+rest_1312,Maison Pellestor Veyrier,pairing,"Champêtre, accord mets & vins",55,€,,,yes,,https://maisonpellestorveyrier.com/carte/,2026-12-04,confirmed,'+55€ ttc'; Prestige option +30 €.
+rest_1312,Maison Pellestor Veyrier,pairing,"Champêtre, accord mets & boissons sans alcool",45,€,,,yes,,https://maisonpellestorveyrier.com/carte/,2026-12-04,confirmed,
+rest_1312,Maison Pellestor Veyrier,dinner_menu,Transhumance,135,€,7,,,,https://maisonpellestorveyrier.com/carte/,2026-12-04,confirmed,
+rest_1312,Maison Pellestor Veyrier,pairing,"Transhumance, accord mets & vins",75,€,,,yes,,https://maisonpellestorveyrier.com/carte/,2026-12-04,confirmed,'+75€ ttc'; Prestige option +30 €.
+rest_1312,Maison Pellestor Veyrier,pairing,"Transhumance, accord mets & boissons sans alcool",50,€,,,yes,,https://maisonpellestorveyrier.com/carte/,2026-12-04,confirmed,
+rest_1312,Maison Pellestor Veyrier,lunch_menu,Halte Déjeuner,55,€,,,,,https://maisonpellestorveyrier.com/carte/,2026-12-04,confirmed,Tuesday lunch to Friday lunch except public holidays.
+rest_1312,Maison Pellestor Veyrier,pairing,"Halte Déjeuner, accord mets & vins",22,€,,,yes,,https://maisonpellestorveyrier.com/carte/,2026-12-04,confirmed,
+rest_1066,La Cheneaudière - Le Feuillage,dinner_menu,Tasting menu,175,€,,yes,,,https://wordpress.wihphotels.com/core/media/sites/20/2026/10/Carte_Feuillage_Cheneaudiere_novembre_2026_ENG.pdf,2026-12-04,confirmed,'€/pax'. Prices include VAT and service.
+rest_1066,La Cheneaudière - Le Feuillage,dinner_menu,Vegetable garden,150,€,,yes,,,https://wordpress.wihphotels.com/core/media/sites/20/2026/10/Carte_Feuillage_Cheneaudiere_novembre_2026_ENG.pdf,2026-12-04,confirmed,'€/pax'.
+rest_1180,Les Trois Rochers,dinner_menu,Menu Découverte,85,€,,,,,https://www.trimen.fr/la-carte-du-restaurant/,2026-12-04,confirmed,"Not available Friday, Saturday evening, or in July and August."
+rest_1180,Les Trois Rochers,dinner_menu,Menu Plaisir,105,€,,,,,https://www.trimen.fr/la-carte-du-restaurant/,2026-12-04,confirmed,
+rest_1180,Les Trois Rochers,dinner_menu,Menu Les Trois Rochers,150,€,,,,,https://www.trimen.fr/la-carte-du-restaurant/,2026-12-04,confirmed,
+rest_1180,Les Trois Rochers,dinner_menu,Menu unique (28/12 au 02/01),120,€,,yes,,,https://www.trimen.fr/,2026-12-04,confirmed,"Holiday opening 28 December 2026 to 2 January 2027, dinner only; 31 December is a 210 € menu for hotel guests only."
+rest_1211,Émilie & Thomas - Moulin de Cambelong,dinner_menu,Menu Ribieira,130,€,8,yes,,,https://moulindecambelong.com/reservation-et/,2026-12-04,confirmed,6 savoury and 2 sweet steps; served to the whole table.
+rest_1211,Émilie & Thomas - Moulin de Cambelong,dinner_menu,Menu Molin,105,€,8,yes,,,https://moulindecambelong.com/reservation-et/,2026-12-04,confirmed,6 savoury and 2 sweet steps.
+rest_1211,Émilie & Thomas - Moulin de Cambelong,dinner_menu,Menu Petit Molin,95,€,6,yes,,,https://moulindecambelong.com/reservation-et/,2026-12-04,confirmed,4 savoury and 2 sweet steps; entirely plant-based ('entièrement végétal').
+rest_1185,Asterales,dinner_menu,Menu Asterales,78,€,3,,,,https://www.hotel-du-golf-vercors.fr/wp-content/uploads/2026/07/carte-hiver-2026-2027-SITE.pdf,2026-12-04,confirmed,"Lunch and dinner. Prices net, taxes and service included."
+rest_1185,Asterales,dinner_menu,Menu Asterales,98,€,4,,,,https://www.hotel-du-golf-vercors.fr/wp-content/uploads/2026/07/carte-hiver-2026-2027-SITE.pdf,2026-12-04,confirmed,
+rest_1185,Asterales,dinner_menu,Menu Dégustation,135,€,,,,,https://www.hotel-du-golf-vercors.fr/wp-content/uploads/2026/07/carte-hiver-2026-2027-SITE.pdf,2026-12-04,confirmed,
+rest_1185,Asterales,pairing,Accord mets & vins (6 verres de 8cl),50,€,,,yes,,https://www.hotel-du-golf-vercors.fr/wp-content/uploads/2026/07/carte-hiver-2026-2027-SITE.pdf,2026-12-04,confirmed,
+rest_0930,Auberge de la Brie,dinner_menu,Menu dégustation,130,€,6,,,,https://www.aubergedelabrie.net/la-carte/,2026-12-04,confirmed,Dinner only; whole table.
+rest_0930,Auberge de la Brie,dinner_menu,Menu dégustation,105,€,5,,,,https://www.aubergedelabrie.net/la-carte/,2026-12-04,confirmed,Whole table.
+rest_0930,Auberge de la Brie,dinner_menu,Menu Carte,78,€,3,,,,https://www.aubergedelabrie.net/la-carte/,2026-12-04,confirmed,
+rest_0930,Auberge de la Brie,lunch_menu,"Menu Carte (entrée, plat)",68,€,2,,,,https://www.aubergedelabrie.net/la-carte/,2026-12-04,confirmed,Lunch only.
+rest_1078,Château de Courban,dinner_menu,Emotions,150,€,,,,,https://chateaudecourban.com/media/original/carte-chateau-de-courban-site-web.pdf,2026-12-04,confirmed,
+rest_1078,Château de Courban,dinner_menu,Saveurs,125,€,,,,,https://chateaudecourban.com/media/original/carte-chateau-de-courban-site-web.pdf,2026-12-04,confirmed,
+rest_1078,Château de Courban,dinner_menu,Découverte,85,€,,,,,https://chateaudecourban.com/media/original/carte-chateau-de-courban-site-web.pdf,2026-12-04,confirmed,
+rest_0917,La Table de Courcelles - Château de Courcelles,lunch_menu,Menu du Marché,60,€,3,yes,no,,https://www.chateau-de-courcelles.fr/en/restaurant.html,2026-12-04,confirmed,Monday to Friday lunch.
+rest_0917,La Table de Courcelles - Château de Courcelles,lunch_menu,"Menu du Marché with 2 glasses of wine, water and coffee",80,€,3,yes,yes,,https://www.chateau-de-courcelles.fr/en/restaurant.html,2026-12-04,confirmed,
+rest_0917,La Table de Courcelles - Château de Courcelles,dinner_menu,Tasting Menu,160,€,7,,no,,https://menumodofiles.s3.amazonaws.com/Menu-D--gustation-du-Ch--teau-de-Courcelles---GB1792853709.pdf,2026-12-04,confirmed,Whole table; available until 9:00 pm.
+rest_0917,La Table de Courcelles - Château de Courcelles,dinner_menu,Discovery Menu,110,€,5,,no,,https://menumodofiles.s3.amazonaws.com/Menu-D--couverte-du-Ch--teau-de-Courcelles---GB1791112039.pdf,2026-12-04,confirmed,Whole table.
+rest_0917,La Table de Courcelles - Château de Courcelles,dinner_menu,Discovery Menu with cheese trolley,135,€,6,,no,,https://menumodofiles.s3.amazonaws.com/Menu-D--couverte-du-Ch--teau-de-Courcelles---GB1791112039.pdf,2026-12-04,confirmed,
+rest_1162,Alpage,dinner_menu,En 5 Temps,275,€,5,,,,https://lamaisonpinturault.com/documents/hotel-annapurna/carte-restaurant-alpage.pdf,2026-12-04,confirmed,
+rest_1162,Alpage,dinner_menu,En 7 Temps,350,€,7,,,,https://lamaisonpinturault.com/documents/hotel-annapurna/carte-restaurant-alpage.pdf,2026-12-04,confirmed,
+rest_1466,Le Chabichou by Stéphane Buron,dinner_menu,L'Arborescence,270,€,6,,,,https://www.chabichou-courchevel.com/fr/les-restaurants/restaurant-le-chabichou.html,2026-12-04,confirmed,Vegetarian inspiration.
+rest_1466,Le Chabichou by Stéphane Buron,dinner_menu,La Résonnance,270,€,6,,,,https://www.chabichou-courchevel.com/fr/les-restaurants/restaurant-le-chabichou.html,2026-12-04,confirmed,
+rest_1466,Le Chabichou by Stéphane Buron,dinner_menu,L'Emergence,370,€,8,,,,https://www.chabichou-courchevel.com/fr/les-restaurants/restaurant-le-chabichou.html,2026-12-04,confirmed,
+rest_1467,Le Farçon,lunch_menu,Le petit « Machon »,45,€,,,,,https://www.lefarcon.fr/nos-menus/,2026-12-04,confirmed,"Lunch only: appetisers, amuse-bouche, dish of the day, mignardises."
+rest_1467,Le Farçon,dinner_menu,La route des tommes,88,€,4,,,,https://www.lefarcon.fr/nos-menus/,2026-12-04,confirmed,Surprise menu; lunch and dinner.
+rest_1467,Le Farçon,dinner_menu,La route du sel,120,€,6,,,,https://www.lefarcon.fr/nos-menus/,2026-12-04,confirmed,Surprise menu; lunch and dinner.
+rest_1467,Le Farçon,dinner_menu,Le grand chemin,180,€,9,,,,https://www.lefarcon.fr/nos-menus/,2026-12-04,confirmed,Whole table.
+rest_1417,Slalom 1850,dinner_menu,,290,€,,,,,https://hapi.mmcreation.com/hapidam/e876e02f-d235-4a6c-bcb1-9d84e565785a/1609%20FR%20B1850%2025-26%20-2-4.pdf,2026-12-04,confirmed,"Menu PDF lists three menus at 290, 320 and 245 € without names beside the prices; site names the menus Slalom, Schuss and Sphère but they cannot be matched from the page."
+rest_1417,Slalom 1850,dinner_menu,,320,€,,,,,https://hapi.mmcreation.com/hapidam/e876e02f-d235-4a6c-bcb1-9d84e565785a/1609%20FR%20B1850%2025-26%20-2-4.pdf,2026-12-04,confirmed,"Menu PDF lists three menus at 290, 320 and 245 € without names beside the prices; site names the menus Slalom, Schuss and Sphère but they cannot be matched from the page."
+rest_1417,Slalom 1850,dinner_menu,,245,€,,,,,https://hapi.mmcreation.com/hapidam/e876e02f-d235-4a6c-bcb1-9d84e565785a/1609%20FR%20B1850%2025-26%20-2-4.pdf,2026-12-04,confirmed,"Menu PDF lists three menus at 290, 320 and 245 € without names beside the prices; site names the menus Slalom, Schuss and Sphère but they cannot be matched from the page."
+rest_0905,Arborescence,dinner_menu,Pensée,115,€,,,,,https://www.r-arborescence.com/,2026-12-04,confirmed,
+rest_0905,Arborescence,lunch_menu,Pensée (vendredi midi),85,€,,,,,https://www.r-arborescence.com/,2026-12-04,confirmed,Friday lunch.
+rest_0905,Arborescence,dinner_menu,Songe,145,€,,,,,https://www.r-arborescence.com/,2026-12-04,confirmed,
+rest_0905,Arborescence,dinner_menu,Rêve,185,€,,,,,https://www.r-arborescence.com/,2026-12-04,confirmed,
+rest_0905,Arborescence,pairing,Forfait 3 verres,55,€,,,yes,,https://www.r-arborescence.com/,2026-12-04,confirmed,
+rest_0905,Arborescence,pairing,Forfait 6 verres,105,€,,,yes,,https://www.r-arborescence.com/,2026-12-04,confirmed,
+rest_0905,Arborescence,pairing,"Forfait mixte 9 verres (5 vins, 4 sans alcool)",135,€,,,yes,,https://www.r-arborescence.com/,2026-12-04,confirmed,
+rest_1259,La Petite Maison de Cucuron,dinner_menu,Menu de la Maison,80,EUR,,,no,,http://www.lapetitemaisondecucuron.com/wp-content/uploads/2026/12/Menu-Maison-a-partir-du-4-decembre-2026.pdf,2026-12-04,confirmed,'80 euros hors boissons'; from 4 December 2026.
+rest_1259,La Petite Maison de Cucuron,dinner_menu,"Menu de la Maison, toutes boissons comprises",125,EUR,,,yes,,http://www.lapetitemaisondecucuron.com/wp-content/uploads/2026/12/Menu-Maison-a-partir-du-4-decembre-2026.pdf,2026-12-04,confirmed,
+rest_1259,La Petite Maison de Cucuron,dinner_menu,Autour des truffes Melanosporum,130,EUR,,,no,,http://www.lapetitemaisondecucuron.com/wp-content/uploads/2026/12/Menu-Truffe-a-partir-du-3-decembre-2026.pdf,2026-12-04,confirmed,
+rest_1259,La Petite Maison de Cucuron,dinner_menu,"Autour des truffes Melanosporum, toutes boissons comprises",185,EUR,,,yes,,http://www.lapetitemaisondecucuron.com/wp-content/uploads/2026/12/Menu-Truffe-a-partir-du-3-decembre-2026.pdf,2026-12-04,confirmed,
+rest_1100,Le Pot d'Étain,dinner_menu,Carte blanche,150,€,,,,,http://restaurant-potdetain.fr/images/cartes/menu-automne-2026.pdf,2026-12-04,confirmed,Whole table.
+rest_1100,Le Pot d'Étain,dinner_menu,Balade savoureuse,100,€,,,,,http://restaurant-potdetain.fr/images/cartes/menu-automne-2026.pdf,2026-12-04,confirmed,"Amuse-bouches, starter, fish, meat, dessert."
+rest_1100,Le Pot d'Étain,dinner_menu,Instants gourmets,80,€,,,,,http://restaurant-potdetain.fr/images/cartes/menu-automne-2026.pdf,2026-12-04,confirmed,"Amuse-bouches, starter, main, dessert."
+rest_1100,Le Pot d'Étain,lunch_menu,Retour du marché,50,€,,,yes,,http://restaurant-potdetain.fr/images/cartes/menu-automne-2026.pdf,2026-12-04,confirmed,"Weekday lunch only, not weekends or public holidays; includes a glass of wine, a quarter of mineral water and coffee; starter, main, dessert."

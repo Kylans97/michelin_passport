@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_1161,La Table de l'Ours,Val-d'Isère,FR,https://www.hotellesbarmes.com,1,yes,yes,yes
+rest_1171,Les Explorateurs - Hôtel Pashmina,Val-Thorens,FR,https://www.hotelpashmina.com/,1,yes,yes,yes
+rest_1246,Auberge de la Roche,Valdeblore,FR,https://www.laubergedelaroche.com,1,yes,yes,yes
+rest_1191,Épithèque,Valence,FR,https://baptistepoinot.com/,1,yes,yes,yes
+rest_1190,La Cachette,Valence,FR,https://www.lacachette-valence.fr,1,yes,yes,yes
+rest_1192,Pic,Valence,FR,https://www.anne-sophie-pic.com,3,yes,yes,yes
+rest_0933,Maison Caillet,Valmont,FR,https://maisoncaillet.com/,1,yes,yes,yes
+rest_1145,La Table - Domaine du Liziec,Vannes,FR,https://ledomaineduliziec.com,1,yes,yes,yes
+rest_1147,La Tête en l'air,Vannes,FR,https://www.lateteenlair-vannes.com,1,yes,yes,yes
+rest_1101,Le Valucien - Château de Vault-de-Lugny,Vault-de-Lugny,FR,https://lugny.fr/,1,yes,yes,yes
+rest_1571,Auberge de Clochemerle,Vaux-en-Beaujolais,FR,https://www.aubergedeclochemerle.fr/,1,yes,yes,yes
+rest_1572,Dan B.,Ventabren,FR,https://www.danb.fr,1,yes,yes,yes
+rest_1573,Le M - Domaine de Montagne,Ventron,FR,https://domainedemontagne.com,1,yes,yes,yes
+rest_1050,Ducasse au Château de Versailles - Le Grand Contrôle,Versailles,FR,https://airelles.com/fr/destination/chateau-de-versailles-hotel/restaurants/chef-alain-ducasse,1,yes,yes,yes
+rest_1051,Gordon Ramsay au Trianon,Versailles,FR,https://waldorfastoriaversailles.fr/,1,yes,yes,yes
+rest_1052,La Table du 11,Versailles,FR,https://www.latabledu11.com,1,yes,yes,yes
+rest_1574,La Bòria,Veyras,FR,https://www.la-boria.com,1,yes,yes,yes
+rest_1434,La Table de Yoann Conte,Veyrier-du-Lac,FR,https://yoann-conte.com,2,yes,yes,yes
+rest_1575,Maison Decoret,Vichy,FR,https://www.maisondecoret.com,1,yes,yes,yes
+rest_1150,La Pyramide - Maison Henriroux,Vienne,FR,https://www.lapyramide.com/,2,yes,yes,yes
+rest_1047,Le Corot,Ville-d'Avray,FR,https://www.etangs-corot.com/,2,yes,yes,yes
+rest_0901,Harmonie,Villeneuve-d'Ascq,FR,https://harmonie.restaurant,1,yes,yes,yes
+rest_0932,La Vieille Auberge,Villeneuve-le-Comte,FR,https://www.la-vieille-auberge-77.com,1,yes,yes,yes
+rest_1242,Le Prieuré,Villeneuve-lès-Avignon,FR,https://www.leprieure.com/,1,yes,yes,yes
+rest_0897,Alcôve,Vinay,FR,https://www.briqueteriechampagne.com/gastronomie,1,yes,yes,yes

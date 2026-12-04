@@ -1,0 +1,49 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1416,Paul Bocuse,dress_code,smart,text,"Par respect pour notre clientèle et pour l'élégance générale du restaurant, une tenue correcte est souhaitée lors de votre venue.",https://bocuse.fr/fr/,2026-12-04,
+rest_1416,Paul Bocuse,children_welcome,yes,text,Pour nos jeunes convives (jusqu'à 12 ans) Suggestion d'une entrée et d'un plat - Desserts 140 €,https://bocuse.fr/media/original/67d28f34b81b8/carte-hiver-2026-web-ok.pdf,2026-12-04,
+rest_1089,JY'S,dress_code,smart,text,Tenue correcte exigée.,https://jean-yves-schillinger.com/,2026-12-04,
+rest_1089,JY'S,view,garden,text,"Découvrez une dizaine de tables réparties dans un large espace, toutes profitant d'un parfait panorama sur le parc.",https://jean-yves-schillinger.com/jys/restaurant/,2026-12-04,View over the Parc du Champ de Mars (a public park).
+rest_1088,L'Atelier du Peintre,dogs_welcome,no,text,"Pour le confort de notre clientèle, les animaux ne sont pas admis au restaurant",https://www.atelier-peintre.fr/,2026-12-04,
+rest_1090,Restaurant Girardin,has_rooms,yes,text,Réserver votre séjour,https://www.maisondestetes.com/fr/restaurant-girardin.html,2026-12-04,Restaurant of La Maison des Têtes hotel (room booking engine on the same page).
+rest_1058,Hostellerie la Montagne,dogs_welcome,yes,text,Les chiens tenus en laisse sont acceptés au Restaurant,https://hostellerielamontagne.com/,2026-12-04,
+rest_1058,Hostellerie la Montagne,has_rooms,yes,text,"Quelle est votre chambre ? Il y en a huit, et une suite",https://hostellerielamontagne.com/,2026-12-04,
+rest_1058,Hostellerie la Montagne,children_welcome,yes,text,Menu Enfant pour nos Jeunes de – 10 ans,https://hostellerielamontagne.com/menu-lamontagne/,2026-12-04,
+rest_1058,Hostellerie la Montagne,view,garden,text,"trois salles à manger spacieuses et cosy, délicieusement boisées, laissant filtrer à travers les grandes baies ouvertes sur le parc une lumière douce",https://hostellerielamontagne.com/,2026-12-04,Windows onto the park.
+rest_1297,Granit - La Mécanique des Frères Bonano,has_rooms,yes,text,Prolongez votre séjour! Trois suites et deux chambres vous sont proposées,https://www.lamecaniquedesfreresbonano.fr/,2026-12-04,
+rest_1312,Maison Pellestor Veyrier,children_welcome,yes,text,Pour les jeunes gastronomes de moins de 12 ans Petits Gourmets 25€,https://maisonpellestorveyrier.com/carte/,2026-12-04,
+rest_1066,La Cheneaudière - Le Feuillage,dress_code,smart,text,Casual yet smart attire is required. Men must wear full-length trousers and closed-toe shoes.,https://www.cheneaudiere.com/en/restaurants-faq.html,2026-12-04,Restaurant page says 'Dress code: Casual. Long trousers and closed shoes for men.'
+rest_1066,La Cheneaudière - Le Feuillage,dogs_welcome,yes,text,Animals: Animals on a leash or in cages are accepted in the restaurant.,https://www.cheneaudiere.com/en/the-restaurant.html,2026-12-04,
+rest_1066,La Cheneaudière - Le Feuillage,has_rooms,yes,text,this 45-room family-run hotel has embodied the elegance and authenticity of the Relais & Châteaux spirit for over 50 years,https://www.cheneaudiere.com/,2026-12-04,
+rest_1180,Les Trois Rochers,view,water,text,"La salle de restaurant s'ouvre sur l'extérieur avec une belle terrasse face à la mer, que l'on admire à travers de larges baies.",https://www.trimen.fr/le-restaurant/,2026-12-04,
+rest_1180,Les Trois Rochers,wheelchair_access,yes,text,Le restaurant est accessible aux personnes à mobilité réduite via un ascenseur.,https://www.trimen.fr/le-restaurant/,2026-12-04,
+rest_1180,Les Trois Rochers,dogs_welcome,no,text,Les chiens ne sont pas acceptés au restaurant Les Trois Rochers.,https://www.trimen.fr/le-restaurant/,2026-12-04,
+rest_1180,Les Trois Rochers,dress_code,smart,text,Pour le respect de tous une tenue correcte est exigée.,https://www.trimen.fr/le-restaurant/,2026-12-04,
+rest_1180,Les Trois Rochers,has_rooms,yes,text,« La Villa Tri Men » abrite un restaurant étoilé « Les Trois Rochers » et est composée de 16 chambres et 3 cottages,https://www.trimen.fr/,2026-12-04,
+rest_1211,Émilie & Thomas - Moulin de Cambelong,children_welcome,yes,text,Enfants bienvenus Menu adapté disponible,https://moulindecambelong.com/reservation-et/,2026-12-04,
+rest_1211,Émilie & Thomas - Moulin de Cambelong,wine_by_glass,yes,text,une carte des vins riche de 350 références et une sélection de vins au verre renouvelée chaque semaine,https://moulindecambelong.com/cave-a-vin/,2026-12-04,
+rest_1211,Émilie & Thomas - Moulin de Cambelong,has_rooms,yes,text,Réserver une chambre à l'Hôtel,https://moulindecambelong.com/reservation-et/,2026-12-04,
+rest_1185,Asterales,has_rooms,yes,text,"En plus de nos 22 chambres habillées de bois, spacieuses et confortables",https://www.hotel-du-golf-vercors.fr/,2026-12-04,
+rest_0930,Auberge de la Brie,view,garden,text,Les tables profitent de la lumière des grandes baies panoramiques donnant sur le jardin.,https://www.aubergedelabrie.net/,2026-12-04,
+rest_1078,Château de Courban,view,garden,text,"Depuis votre table joliment nappée, vous admirez les jardins à l'italienne du Château de Courban.",https://chateaudecourban.com/fr/restaurant-gastronomique.html,2026-12-04,
+rest_1078,Château de Courban,own_produce,yes,text,"Tel un trésor, le Chef veille sur son potager au château.",https://chateaudecourban.com/fr/restaurant-gastronomique.html,2026-12-04,Also eggs from the château's hens.
+rest_1078,Château de Courban,has_rooms,yes,text,vous accueille dans l'une de ses 26 chambres de charme,https://chateaudecourban.com/fr/,2026-12-04,
+rest_0917,La Table de Courcelles - Château de Courcelles,dress_code,smart,text,Elegant dress is required for the restaurant. Shorts and flip-flops are not permitted.,https://www.chateau-de-courcelles.fr/en/restaurant.html,2026-12-04,
+rest_0917,La Table de Courcelles - Château de Courcelles,view,countryside,text,"or, in summer, our terrace overlooking the surrounding countryside",https://www.chateau-de-courcelles.fr/en/restaurant.html,2026-12-04,View from the summer terrace.
+rest_0917,La Table de Courcelles - Château de Courcelles,children_welcome,yes,text,Petits Gourmets menu,https://www.chateau-de-courcelles.fr/en/restaurant.html,2026-12-04,
+rest_0917,La Table de Courcelles - Château de Courcelles,has_rooms,yes,text,the Château's 20 rooms and suites each offer a unique atmosphere,https://www.chateau-de-courcelles.fr/,2026-12-04,
+rest_1162,Alpage,has_rooms,yes,text,"Au cœur de l'Hôtel Annapurna, Alpage*, restaurant une étoile au Guide Michelin, se dévoile à la nuit tombée.",https://www.annapurna-courchevel.com/fr/restaurant-alpage.html,2026-12-04,Restaurant inside Hôtel Annapurna; rooms listed on the same site.
+rest_1165,L'Altitude,wheelchair_access,yes,text,Accessible aux personnes à mobilité réduite,https://www.lek2altitude.com/fr/deguster/l-altitude.html,2026-12-04,
+rest_1163,Le 1947 à Cheval Blanc,open_kitchen,yes,text,Le décor voluptueux et enveloppant de Sybille de Margerie ouvre la cuisine sur la salle intimiste du restaurant,https://www.chevalblanc.com/fr/maison/courchevel/restaurants-et-bars/le-1947-cheval-blanc/,2026-12-04,
+rest_1466,Le Chabichou by Stéphane Buron,children_welcome,yes,text,Nous accueillons les enfants à partir de 6 ans ; un menu enfant est proposé sur la base d'Entrée-Plat-Dessert à 150€.,https://www.chabichou-courchevel.com/fr/les-restaurants/restaurant-le-chabichou.html,2026-12-04,Minimum age 6.
+rest_1466,Le Chabichou by Stéphane Buron,has_rooms,yes,text,"Ce sont 41 chambres et suites raffinées pouvant accueillir couples, parents et enfants",https://www.chabichou-courchevel.com/fr/,2026-12-04,
+rest_1467,Le Farçon,open_kitchen,yes,text,"Désormais ouverte, elle vous permet d'observer, pendant votre dégustation, l'ébullition qui règne derrière les fourneaux avant la sortie de vos plats.",https://www.lefarcon.fr/,2026-12-04,
+rest_1467,Le Farçon,view,countryside,text,Le restaurant offre une vue imprenable sur les sommets des Alpes françaises et sur les pistes de ski de Courchevel.,https://www.lefarcon.fr/,2026-12-04,Mountain view.
+rest_1467,Le Farçon,children_welcome,yes,text,Nos menus enfant,https://www.lefarcon.fr/,2026-12-04,Menu heading in the site navigation.
+rest_1157,Le Sarkara,,,,,,2026-12-04,No website in the batch input.
+rest_1417,Slalom 1850,has_rooms,yes,text,CHAMBRES & SUITES.,https://www.hotelstrato.com/,2026-12-04,Restaurant of the Hôtel Le Strato; rooms on the same site.
+rest_1158,Sylvestre Wahid - Les Grandes Alpes,,,,,https://www.mas-amarine.com/restaurant-le-sylvestre/,2026-12-04,"Website redirects to Le Sylvestre at Mas de l'Amarine, Saint-Rémy-de-Provence; does not match Courchevel, nothing taken."
+rest_0905,Arborescence,children_welcome,no,text,"Pour le respect de tous nos convives, nous recommandons de ne pas venir avec vos enfants en bas âge, ou vos animaux de compagnie.",https://www.r-arborescence.com/,2026-12-04,"A recommendation against young children, not a strict age limit."
+rest_0905,Arborescence,dogs_welcome,no,text,"nous recommandons de ne pas venir avec vos enfants en bas âge, ou vos animaux de compagnie.",https://www.r-arborescence.com/,2026-12-04,"A recommendation, not a strict ban."
+rest_1259,La Petite Maison de Cucuron,dress_code,smart,text,D'autre part une tenue élégante sera appréciée.,https://www.lapetitemaisondecucuron.com/,2026-12-04,
+rest_1100,Le Pot d'Étain,garden,yes,text,"Laissez-vous bercer au jardin par le fil de la Savoureuse, ou goûtez à la douceur d´un intérieur feutré.",https://www.restaurant-potdetain.fr/,2026-12-04,
+rest_1100,Le Pot d'Étain,children_welcome,yes,text,"Menu ""Graine d'Epicurien""... 25 € Menu pour les enfants comprenant un plat et un dessert",http://restaurant-potdetain.fr/images/cartes/menu-automne-2026.pdf,2026-12-04,

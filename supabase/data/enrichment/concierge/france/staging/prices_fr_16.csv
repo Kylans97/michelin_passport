@@ -1,0 +1,140 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_0997,Auguste,lunch_menu,Menu déjeuner,47,€,,,,,https://www.restaurantauguste.fr/carte-et-menus/,2026-12-04,confirmed,"uniquement au déjeuner; entrée, plat, dessert listed"
+rest_0997,Auguste,dinner_menu,Menu Instant Michelin,96,€,,,,,https://www.restaurantauguste.fr/carte-et-menus/,2026-12-04,confirmed,déjeuner et dîner; menu pour l'ensemble de la table
+rest_0997,Auguste,pairing,Accord mets et vins (Menu Instant Michelin),64,€,,,yes,,https://www.restaurantauguste.fr/carte-et-menus/,2026-12-04,confirmed,3 verres de vin
+rest_0997,Auguste,dinner_menu,Menu Signature,120,€,,,,,https://www.restaurantauguste.fr/carte-et-menus/,2026-12-04,confirmed,déjeuner et dîner; menu pour l'ensemble de la table
+rest_0997,Auguste,pairing,Accord mets et vins (Menu Signature),90,€,,,yes,,https://www.restaurantauguste.fr/carte-et-menus/,2026-12-04,confirmed,5 verres de vin
+rest_0940,Automne,dinner_menu,Dégustation d’Automne,155,€,,,,,https://www.automne-akishige.com/menu/,2026-12-04,confirmed,"Amuse-bouche, 2 entrées, poisson, viande, dessert, mignardise"
+rest_0940,Automne,dinner_menu,L’Essentiel,125,€,4,,,,https://www.automne-akishige.com/menu/,2026-12-04,confirmed,"en quatre temps, carte blanche"
+rest_0940,Automne,lunch_menu,Menu du déjeuner,75,€,,,,,https://www.automne-akishige.com/menu/,2026-12-04,confirmed,"Entrée, plat, dessert, mignardises; jeudis et vendredis uniquement"
+rest_0940,Automne,lunch_menu,Déjeuner du week-end,95,€,,,,,https://www.automne-akishige.com/menu/,2026-12-04,confirmed,"Entrée, plat, dessert, mignardise; samedis et dimanches uniquement"
+rest_0986,Baieta,lunch_menu,Menu Déjeuner,65,€,3,,no,,https://restaurant-baieta-paris.fr/fr/menu/menu-signature,2026-12-04,confirmed,"Uniquement le midi, hors week end et jours fériés"
+rest_0986,Baieta,dinner_menu,Menu Maïoun,110,€,4,,no,,https://restaurant-baieta-paris.fr/fr/menu/menu-maioun,2026-12-04,confirmed,
+rest_0986,Baieta,pairing,Accord mets & vins (Maïoun),85,€,,,yes,,https://restaurant-baieta-paris.fr/fr/menu/menu-maioun,2026-12-04,confirmed,
+rest_0986,Baieta,pairing,Accord mets & champagnes (Maïoun),115,€,,,yes,,https://restaurant-baieta-paris.fr/fr/menu/menu-maioun,2026-12-04,confirmed,
+rest_0986,Baieta,pairing,Accord mets & boissons sans alcool (Maïoun),80,€,,,yes,,https://restaurant-baieta-paris.fr/fr/menu/menu-maioun,2026-12-04,confirmed,
+rest_0986,Baieta,dinner_menu,Menu Signature,130,€,5,,no,,https://restaurant-baieta-paris.fr/fr/menu/menu-signature,2026-12-04,confirmed,
+rest_0986,Baieta,pairing,Accord mets & vins (Signature),85,€,,,yes,,https://restaurant-baieta-paris.fr/fr/menu/menu-signature,2026-12-04,confirmed,
+rest_0986,Baieta,pairing,Accord mets & champagnes (Signature),115,€,,,yes,,https://restaurant-baieta-paris.fr/fr/menu/menu-signature,2026-12-04,confirmed,
+rest_0986,Baieta,pairing,Accord mets & boissons sans alcool (Signature),80,€,,,yes,,https://restaurant-baieta-paris.fr/fr/menu/menu-signature,2026-12-04,confirmed,
+rest_0986,Baieta,dinner_menu,Menu Bella Nissa,155,€,7,,no,,https://restaurant-baieta-paris.fr/fr/menu/menu-bella-nissa,2026-12-04,confirmed,7 actes
+rest_0986,Baieta,pairing,Accord mets & vins (Bella Nissa),115,€,,,yes,,https://restaurant-baieta-paris.fr/fr/menu/menu-bella-nissa,2026-12-04,confirmed,
+rest_0986,Baieta,pairing,Accord mets & champagnes (Bella Nissa),135,€,,,yes,,https://restaurant-baieta-paris.fr/fr/menu/menu-bella-nissa,2026-12-04,confirmed,
+rest_0986,Baieta,pairing,Accord mets & boissons sans alcool (Bella Nissa),80,€,,,yes,,https://restaurant-baieta-paris.fr/fr/menu/menu-bella-nissa,2026-12-04,confirmed,
+rest_0971,Bellefeuille - Saint James Paris,dinner_menu,"Autumn Menu 2026, 4 course menu",200,EUR,4,,,,https://menumodofiles.s3.amazonaws.com/2026.10.26-3-4-6-temps-ENG-PRIX1796321673.pdf,2026-12-04,confirmed,"PDF states ""Net prices in euros"""
+rest_0971,Bellefeuille - Saint James Paris,pairing,Wine pairing (4 course menu),100,EUR,,,yes,,https://menumodofiles.s3.amazonaws.com/2026.10.26-3-4-6-temps-ENG-PRIX1796321673.pdf,2026-12-04,confirmed,
+rest_0971,Bellefeuille - Saint James Paris,dinner_menu,"Autumn Menu 2026, 6 course menu",250,EUR,6,,,,https://menumodofiles.s3.amazonaws.com/2026.10.26-3-4-6-temps-ENG-PRIX1796321673.pdf,2026-12-04,confirmed,
+rest_0971,Bellefeuille - Saint James Paris,pairing,Wine pairing (6 course menu),125,EUR,,,yes,,https://menumodofiles.s3.amazonaws.com/2026.10.26-3-4-6-temps-ENG-PRIX1796321673.pdf,2026-12-04,confirmed,
+rest_0971,Bellefeuille - Saint James Paris,dinner_menu,"Game Menu, 5 course menu",320,EUR,5,,,,https://menumodofiles.s3.amazonaws.com/2026.10.26-3-4-6-temps-ENG-PRIX1796321673.pdf,2026-12-04,confirmed,
+rest_0971,Bellefeuille - Saint James Paris,pairing,Wine pairing (Game Menu),125,EUR,,,yes,,https://menumodofiles.s3.amazonaws.com/2026.10.26-3-4-6-temps-ENG-PRIX1796321673.pdf,2026-12-04,confirmed,
+rest_1426,Blanc,lunch_menu,Lunch,180,€,,,,,https://www.blanc-paris.com/en/menu,2026-12-04,confirmed,Saturday Lunch Only; course count not stated for lunch
+rest_1426,Blanc,dinner_menu,Pearl,290,€,,,,,https://www.blanc-paris.com/en/menu,2026-12-04,confirmed,5 to 6 courses and 4 desserts
+rest_1426,Blanc,dinner_menu,Blanc,360,€,,,,,https://www.blanc-paris.com/en/menu,2026-12-04,confirmed,7 to 8 courses and 4 desserts
+rest_1426,Blanc,dinner_menu,Menu Chef,450,€,,,,,https://www.blanc-paris.com/en/menu,2026-12-04,confirmed,9 to 10 courses and 4 desserts
+rest_1426,Blanc,other,Chef's Table,450,€,,,,,https://www.blanc-paris.com/en/menu,2026-12-04,confirmed,"Menu Chef only, at the Chef's Table"
+rest_1042,Chakaiseki Akiyoshi,lunch_menu,Menu Omakasé (chef counter),220,EUR,,,,,https://chakaiseki-akiyoshi.fr/menu-fr/,2026-12-04,confirmed,Price depends on seating chosen at booking; dishes change monthly; written out as euros
+rest_1042,Chakaiseki Akiyoshi,lunch_menu,Menu Omakasé (tea ceremony counter),210,EUR,,,,,https://chakaiseki-akiyoshi.fr/menu-fr/,2026-12-04,confirmed,Price depends on seating chosen at booking; dishes change monthly; written out as euros
+rest_1042,Chakaiseki Akiyoshi,lunch_menu,Menu Omakasé (table),200,EUR,,,,,https://chakaiseki-akiyoshi.fr/menu-fr/,2026-12-04,confirmed,Price depends on seating chosen at booking; dishes change monthly; written out as euros
+rest_1042,Chakaiseki Akiyoshi,dinner_menu,Menu Omakasé (chef counter),320,EUR,,,,,https://chakaiseki-akiyoshi.fr/menu-fr/,2026-12-04,confirmed,Price depends on seating chosen at booking; dishes change monthly; written out as euros
+rest_1042,Chakaiseki Akiyoshi,dinner_menu,Menu Omakasé (tea ceremony counter),310,EUR,,,,,https://chakaiseki-akiyoshi.fr/menu-fr/,2026-12-04,confirmed,Price depends on seating chosen at booking; dishes change monthly; written out as euros
+rest_1042,Chakaiseki Akiyoshi,dinner_menu,Menu Omakasé (table),300,EUR,,,,,https://chakaiseki-akiyoshi.fr/menu-fr/,2026-12-04,confirmed,Price depends on seating chosen at booking; dishes change monthly; written out as euros
+rest_0941,Contraste,lunch_menu,Instant Déjeuner en deux services,49,€,2,,,,https://www.contraste.paris/,2026-12-04,confirmed,"Entrée et plat, ou plat et dessert"
+rest_0941,Contraste,lunch_menu,Instant Déjeuner,59,€,3,,,,https://www.contraste.paris/,2026-12-04,confirmed,
+rest_0941,Contraste,other,"Instant Déjeuner avec accords mets et vins, 2 verres",90,€,,,yes,,https://www.contraste.paris/,2026-12-04,unclear,"Page reads Accords mets et vins, 2 verres : 90 € under Instant Déjeuner; unclear whether menu plus wine total or pairing alone. Soft version 85 €"
+rest_0941,Contraste,lunch_menu,Instant Business,89,€,4,,no,,https://www.contraste.paris/,2026-12-04,confirmed,"Lunch only. With 2 glasses of wine or softs, water and coffee: 115 €"
+rest_0941,Contraste,lunch_menu,"Instant Business avec 2 verres, eau et café",115,€,4,,yes,,https://www.contraste.paris/,2026-12-04,confirmed,Lunch only
+rest_0941,Contraste,other,Menu Jeune Prestige,98,€,5,,yes,,https://www.contraste.paris/,2026-12-04,confirmed,"Under 30s only; water, aperitif, 2 glasses of wine and coffee included; service time not stated"
+rest_0941,Contraste,other,Instant Végétal,98,€,4,,,,https://www.contraste.paris/,2026-12-04,confirmed,Entirely plant-based; service time not stated
+rest_0941,Contraste,other,Instant Michelin,118,€,3,,,,https://www.contraste.paris/,2026-12-04,confirmed,"Choice of starter, main and dessert; service time not stated"
+rest_0941,Contraste,other,Instant Mer,138,€,5,,,,https://www.contraste.paris/,2026-12-04,confirmed,Service time not stated
+rest_0941,Contraste,other,Instant Contraste,158,€,7,,,,https://www.contraste.paris/,2026-12-04,confirmed,Service time not stated
+rest_0941,Contraste,dinner_menu,Menu de la Saint-Sylvestre,250,€,,,,,https://www.contraste.paris/,2026-12-04,confirmed,"One-off, 31 December evening only; six temps plus pre-dessert; paid at booking"
+rest_0941,Contraste,pairing,"Accords mets et vins, 3 verres",65,€,,,yes,,https://www.contraste.paris/,2026-12-04,confirmed,
+rest_0941,Contraste,pairing,"Accords mets et vins, 5 verres",95,€,,,yes,,https://www.contraste.paris/,2026-12-04,confirmed,
+rest_0941,Contraste,pairing,"Accords vins et softs, 4 verres",60,€,,,yes,,https://www.contraste.paris/,2026-12-04,confirmed,
+rest_0963,Datil,lunch_menu,Menu dégustation en 5 temps,95,EUR,5,,,,https://www.datil-restaurant.fr/,2026-12-04,confirmed,Written out as euros; different festive offer 14 to 31 December
+rest_0963,Datil,pairing,Accord mets et vins en 4 verres (déjeuner),65,EUR,,,yes,,https://www.datil-restaurant.fr/,2026-12-04,confirmed,
+rest_0963,Datil,dinner_menu,Menu dégustation en 7 temps,160,EUR,7,,,,https://www.datil-restaurant.fr/,2026-12-04,confirmed,Written out as euros; different festive offer 14 to 31 December
+rest_0963,Datil,pairing,Accords mets et vins en 6 verres (dîner),85,EUR,,,yes,,https://www.datil-restaurant.fr/,2026-12-04,confirmed,
+rest_0980,David Toutain,lunch_menu,Menu Reine des Prés,258,€,7,,,,https://www.davidtoutain.com/menus/,2026-12-04,confirmed,Prix nets et service compris
+rest_0980,David Toutain,lunch_menu,Menu Mélisse,198,€,5,,,,https://www.davidtoutain.com/menus/,2026-12-04,confirmed,
+rest_0980,David Toutain,lunch_menu,Menu Berce,158,€,3,,,,https://www.davidtoutain.com/menus/,2026-12-04,confirmed,
+rest_0980,David Toutain,lunch_menu,Menu Alliaire,108,€,,,,,https://www.davidtoutain.com/menus/,2026-12-04,confirmed,Described as (1 heure); courses not stated
+rest_0980,David Toutain,dinner_menu,Menu Canopée,398,€,,,,,https://www.davidtoutain.com/menus/,2026-12-04,confirmed,Courses not stated
+rest_0980,David Toutain,dinner_menu,Menu Reine des Prés,258,€,7,,,,https://www.davidtoutain.com/menus/,2026-12-04,confirmed,
+rest_0980,David Toutain,pairing,Accord Canopé,298,EUR,,,yes,,https://www.davidtoutain.com/menus/,2026-12-04,confirmed,Written out as euros
+rest_0980,David Toutain,pairing,Accord Prestige,238,EUR,,,yes,,https://www.davidtoutain.com/menus/,2026-12-04,confirmed,Written out as euros
+rest_0980,David Toutain,pairing,Mets & Vins,158,EUR,,,yes,,https://www.davidtoutain.com/menus/,2026-12-04,confirmed,Listed as 158 / 118 / 88 euros; which menu each applies to is not stated
+rest_0980,David Toutain,pairing,Mets & Vins,118,EUR,,,yes,,https://www.davidtoutain.com/menus/,2026-12-04,confirmed,Listed as 158 / 118 / 88 euros; which menu each applies to is not stated
+rest_0980,David Toutain,pairing,Mets & Vins,88,EUR,,,yes,,https://www.davidtoutain.com/menus/,2026-12-04,confirmed,Listed as 158 / 118 / 88 euros; which menu each applies to is not stated
+rest_0980,David Toutain,pairing,Soft-Pairing (sans alcool),158,EUR,,,,,https://www.davidtoutain.com/menus/,2026-12-04,confirmed,Listed as 158 / 118 / 88 euros; which menu each applies to is not stated; non-alcoholic
+rest_0980,David Toutain,pairing,Soft-Pairing (sans alcool),118,EUR,,,,,https://www.davidtoutain.com/menus/,2026-12-04,confirmed,Listed as 158 / 118 / 88 euros; which menu each applies to is not stated; non-alcoholic
+rest_0980,David Toutain,pairing,Soft-Pairing (sans alcool),88,EUR,,,,,https://www.davidtoutain.com/menus/,2026-12-04,confirmed,Listed as 158 / 118 / 88 euros; which menu each applies to is not stated; non-alcoholic
+rest_1027,Don Juan II,dinner_menu,Croisière-Dîner,250,€,,,no,,https://donjuan2.yachtsdeparis.fr/la-carte,2026-12-04,confirmed,"'250 €* *Hors boissons'; booking page: 'Croisière-Dîner hors boissons 250 € TTC'. Five dishes listed, course count not stated as such."
+rest_0967,Épicure,dinner_menu,Menu Dégustation,490,€,8,,,,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/epicure-menus-degustations/,2026-12-04,confirmed,Lunch and dinner. Carte page states taxes and service included.
+rest_0967,Épicure,pairing,"Menu Dégustation 8 services, Accord Mets et Vins",380,€,,,,,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/epicure-menus-degustations/,2026-12-04,confirmed,Pairing for the 8-course tasting menu. Carte page states taxes and service included.
+rest_0967,Épicure,pairing,"Menu Dégustation 8 services, Accord Mets et Vins d'Exception",990,€,,,,,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/epicure-menus-degustations/,2026-12-04,confirmed,Carte page states taxes and service included.
+rest_0967,Épicure,lunch_menu,Menu Dégustation,360,€,6,,,,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/epicure-menus-degustations/,2026-12-04,confirmed,'sans la Truffe et la vanille; seulement au déjeuner'. Carte page states taxes and service included.
+rest_0967,Épicure,pairing,"Menu Dégustation 6 services, Accord Mets et Vins",315,€,,,,,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/epicure-menus-degustations/,2026-12-04,confirmed,Pairing for the 6-course lunch menu. Carte page states taxes and service included.
+rest_0967,Épicure,pairing,"Menu Dégustation 6 services, Accord Mets et Vins d'Exception",825,€,,,,,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/epicure-menus-degustations/,2026-12-04,confirmed,Carte page states taxes and service included.
+rest_0967,Épicure,dinner_menu,Menu Dégustation Végétal,360,€,8,,,,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/epicure-menus-degustations/,2026-12-04,confirmed,Carte page states taxes and service included.
+rest_0967,Épicure,pairing,"Menu Dégustation Végétal 8 services, Accord Mets et Vins",380,€,,,,,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/epicure-menus-degustations/,2026-12-04,confirmed,Carte page states taxes and service included.
+rest_0967,Épicure,pairing,"Menu Dégustation Végétal 8 services, Accord Mets et Vins d'Exception",990,€,,,,,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/epicure-menus-degustations/,2026-12-04,confirmed,Carte page states taxes and service included.
+rest_0967,Épicure,lunch_menu,Menu Dégustation Végétal,280,€,6,,,,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/epicure-menus-degustations/,2026-12-04,confirmed,'sans les ravioles et la vanille; seulement au déjeuner'. Carte page states taxes and service included.
+rest_0967,Épicure,pairing,"Menu Dégustation Végétal 6 services, Accord Mets et Vins",315,€,,,,,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/epicure-menus-degustations/,2026-12-04,confirmed,Carte page states taxes and service included.
+rest_0967,Épicure,pairing,"Menu Dégustation Végétal 6 services, Accord Mets et Vins d'Exception",825,€,,,,,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/epicure-menus-degustations/,2026-12-04,confirmed,Carte page states taxes and service included.
+rest_0966,Épisodes,dinner_menu,Menu Meissonier,145,€,,yes,,,https://www.episodes-paris.fr/menu-episodes,2026-12-04,confirmed,'145€/pers'. Page offers a saga 'en 5 ou 7 temps'; course count for this menu not printed beside it. Taxes and service included.
+rest_0966,Épisodes,pairing,"Menu Meissonier, Accords mets & vins",95,€,,yes,yes,,https://www.episodes-paris.fr/menu-episodes,2026-12-04,confirmed,
+rest_0966,Épisodes,dinner_menu,Menu Épisodes,195,€,7,yes,,,https://www.episodes-paris.fr/menu-episodes,2026-12-04,confirmed,'195€/pers'. Courses from the asterisk linking 'MENU ÉPISODES *' to '7 temps *' on the same page.
+rest_0966,Épisodes,pairing,"Menu Épisodes, Accords mets & vins",115,€,,yes,yes,,https://www.episodes-paris.fr/menu-episodes,2026-12-04,confirmed,
+rest_1530,ES,dinner_menu,Menu Saison,150,EUR,,,,,https://es-restaurant.fr/,2026-12-04,confirmed,'Menu Saison 150 euros' (written out).
+rest_1530,ES,dinner_menu,Menu ES,250,EUR,,,,,https://es-restaurant.fr/,2026-12-04,confirmed,'Menu ES 250 euro' (written out).
+rest_0959,FIEF,dinner_menu,Tasting menu at the guest counter,170,€,10,,no,,https://fiefrestaurant.fr/en/products/menu/menu-and-a-la-carte/large-tasting-menu-at-the-guest-counter,2026-12-04,confirmed,Served at 20:00 only at the comptoir d hotes
+rest_0959,FIEF,dinner_menu,Conscious Omnivore,110,€,5,,no,,https://fiefrestaurant.fr/en/products/menu/menu-and-a-la-carte/conscious-omnivore-menu-in-5-steps,2026-12-04,confirmed,
+rest_0959,FIEF,dinner_menu,Vegetal Love,95,€,5,,no,,https://fiefrestaurant.fr/en/products/menu/menu-and-a-la-carte/amour-vegetal-5-course-menu,2026-12-04,confirmed,
+rest_0959,FIEF,pairing,Non-alcoholic pairing (guest counter),65,€,,,yes,,https://fiefrestaurant.fr/en/products/menu/menu-and-a-la-carte/large-tasting-menu-at-the-guest-counter,2026-12-04,confirmed,5 glasses
+rest_0959,FIEF,pairing,Wine pairing Découverte (guest counter),80,€,,,yes,,https://fiefrestaurant.fr/en/products/menu/menu-and-a-la-carte/large-tasting-menu-at-the-guest-counter,2026-12-04,confirmed,5 glasses
+rest_0959,FIEF,pairing,Wine pairing Célébration (guest counter),145,€,,,yes,,https://fiefrestaurant.fr/en/products/menu/menu-and-a-la-carte/large-tasting-menu-at-the-guest-counter,2026-12-04,confirmed,5 glasses
+rest_0959,FIEF,pairing,Non-alcoholic pairing (5 course),30,€,,,yes,,https://fiefrestaurant.fr/en/products/menu/menu-and-a-la-carte/conscious-omnivore-menu-in-5-steps,2026-12-04,confirmed,3 glasses
+rest_0959,FIEF,pairing,Wine pairing Découverte (5 course),50,€,,,yes,,https://fiefrestaurant.fr/en/products/menu/menu-and-a-la-carte/conscious-omnivore-menu-in-5-steps,2026-12-04,confirmed,3 glasses
+rest_0959,FIEF,pairing,Wine pairing Célébration (5 course),90,€,,,yes,,https://fiefrestaurant.fr/en/products/menu/menu-and-a-la-carte/conscious-omnivore-menu-in-5-steps,2026-12-04,confirmed,3 glasses
+rest_0943,Fleur de Pavé,other,Tasting Menu,135,€,6,,,,https://fleurdepave.com/en/menu/a-la-carte,2026-12-04,confirmed,Service time not stated
+rest_0943,Fleur de Pavé,dinner_menu,Discovery Menu,80,€,4,,,,https://fleurdepave.com/en/menu/a-la-carte,2026-12-04,confirmed,Evenings except weekends
+rest_0943,Fleur de Pavé,lunch_menu,Lunch,65,€,4,,,,https://fleurdepave.com/en/menu/a-la-carte,2026-12-04,confirmed,Lunch excluding weekends and public holidays
+rest_0943,Fleur de Pavé,lunch_menu,Fleur,115,€,5,,,,https://fleurdepave.com/en/menu/a-la-carte,2026-12-04,confirmed,Menu en 5 services le midi
+rest_0943,Fleur de Pavé,other,Menu de la Saint Sylvestre,240,€,,yes,,,https://fleurdepave.com/en,2026-12-04,confirmed,"New Year s Eve only, 240€ par personne"
+rest_0947,Frédéric Simonin,lunch_menu,Menu déjeuner 3 services,85,€,3,,,,https://fredericsimonin.com/,2026-12-04,confirmed,Monday to Friday
+rest_0947,Frédéric Simonin,lunch_menu,Menu déjeuner 2 services,65,€,2,,,,https://fredericsimonin.com/,2026-12-04,confirmed,Monday to Friday
+rest_0947,Frédéric Simonin,pairing,Accord vin déjeuner,32,€,,,yes,,https://fredericsimonin.com/,2026-12-04,confirmed,2 glasses
+rest_0947,Frédéric Simonin,other,Signature,145,€,,,,,https://fredericsimonin.com/,2026-12-04,confirmed,"Menu d inspiration. Site says 4, 5 or 8 courses across the three menus without assigning them, so courses left blank"
+rest_0947,Frédéric Simonin,other,Tentation,185,€,,,,,https://fredericsimonin.com/,2026-12-04,confirmed,Menu d inspiration; courses not assigned on the site
+rest_0947,Frédéric Simonin,other,Dégustation,225,€,,,,,https://fredericsimonin.com/,2026-12-04,confirmed,Menu d inspiration; courses not assigned on the site
+rest_0947,Frédéric Simonin,pairing,Accord vin Signature,50,€,,,yes,,https://fredericsimonin.com/,2026-12-04,confirmed,3 glasses
+rest_0947,Frédéric Simonin,pairing,Accord vin Tentation,65,€,,,yes,,https://fredericsimonin.com/,2026-12-04,confirmed,4 glasses
+rest_0947,Frédéric Simonin,pairing,Accord vin Dégustation 5 verres,80,€,,,yes,,https://fredericsimonin.com/,2026-12-04,confirmed,5 glasses
+rest_0947,Frédéric Simonin,pairing,Accord vin Dégustation 7 verres,98,€,,,yes,,https://fredericsimonin.com/,2026-12-04,confirmed,7 glasses
+rest_0947,Frédéric Simonin,other,Menu automnal,165,€,,yes,,,https://fredericsimonin.com/,2026-12-04,confirmed,"165 € par convive, servi pour l ensemble de la table; seasonal autumn menu"
+rest_0947,Frédéric Simonin,pairing,Accord mets et vins menu automnal,50,€,,,yes,,https://fredericsimonin.com/,2026-12-04,confirmed,3 glasses
+rest_0962,Frenchie,dinner_menu,Dîner carte blanche,152,€,5,,,,https://www.frenchie-ruedunil.com/,2026-12-04,confirmed,en cinq temps
+rest_0962,Frenchie,pairing,Accord Classique,74,€,,,yes,,https://www.frenchie-ruedunil.com/,2026-12-04,confirmed,
+rest_0962,Frenchie,pairing,Accord Premium,98,€,,,yes,,https://www.frenchie-ruedunil.com/,2026-12-04,confirmed,
+rest_0962,Frenchie,pairing,Accord sans alcool,49,€,,,,,https://www.frenchie-ruedunil.com/,2026-12-04,confirmed,Non-alcoholic pairing
+rest_0983,Gaya par Pierre Gagnaire,lunch_menu,Déjeuner du jour Entrée I Plat,69,€,2,,no,,https://redirect.tiptoque.com/PGG_MENU_FR/PGG_MENU_FR,2026-12-04,confirmed,"Lunch menu Tuesday to Saturday, ""prix net, hors boissons"""
+rest_0983,Gaya par Pierre Gagnaire,lunch_menu,Déjeuner du jour Plat I Dessert,66,€,2,,no,,https://redirect.tiptoque.com/PGG_MENU_FR/PGG_MENU_FR,2026-12-04,confirmed,"Lunch menu Tuesday to Saturday, ""prix net, hors boissons"""
+rest_0983,Gaya par Pierre Gagnaire,lunch_menu,Déjeuner du jour Entrée I Plat I Dessert,76,€,3,,no,,https://redirect.tiptoque.com/PGG_MENU_FR/PGG_MENU_FR,2026-12-04,confirmed,"Lunch menu Tuesday to Saturday, ""prix net, hors boissons"""
+rest_1030,Geoélia,dinner_menu,Menu Geoélia,175,€,6,,,,https://geoelia.com/,2026-12-04,confirmed,"Only tasting menu; site does not restrict it to dinner (open lunch and dinner). Booking widget shows 175,00 € par personne."
+rest_1030,Geoélia,pairing,Accord mets et vins du sommelier,95,€,,,yes,,https://redirect.tiptoque.com/GEO1MENU/GEO1MENU,2026-12-04,confirmed,5 glasses of 7 cl
+rest_1030,Geoélia,pairing,Accord mets et vins prestige,280,€,,,yes,,https://redirect.tiptoque.com/GEO1MENU/GEO1MENU,2026-12-04,confirmed,5 glasses of 7 cl
+rest_1030,Geoélia,other,Menu truffe blanche d'Alba,375,€,,yes,,,https://geoelia.com/pages/reserver,2026-12-04,confirmed,"Seasonal white truffle menu, from the booking widget on the venue page"
+rest_1030,Geoélia,other,Dîner du réveillon de la Saint-Sylvestre 2026,320,€,,,no,,https://geoelia.com/,2026-12-04,confirmed,"31 December only, ""hors boissons"""
+rest_1002,Granite,lunch_menu,Menu Déjeuner,68,€,3,,,,https://granite.paris/,2026-12-04,confirmed,"Lunch only, not on public holidays. ""Prix nets en euros, taxes et service compris."""
+rest_1002,Granite,lunch_menu,Déjeuner Signature,88,€,4,,,,https://granite.paris/,2026-12-04,confirmed,"Lunch only, not on public holidays, served in 1 h 15. ""Prix nets en euros, taxes et service compris."""
+rest_1002,Granite,other,Menu Jeune Prestige,98,€,5,,yes,,https://granite.paris/,2026-12-04,confirmed,"For guests under 30; water, aperitif, 2 glasses of wine and coffee included. ""Prix nets en euros, taxes et service compris."""
+rest_1002,Granite,dinner_menu,Menu Silice,128,€,5,,,,https://granite.paris/,2026-12-04,confirmed,"Lunch and dinner. ""Prix nets en euros, taxes et service compris."""
+rest_1002,Granite,dinner_menu,Menu Quartz,158,€,6,,,,https://granite.paris/,2026-12-04,confirmed,"Lunch and dinner. ""Prix nets en euros, taxes et service compris."""
+rest_1002,Granite,dinner_menu,Menu Granite,188,€,8,,,,https://granite.paris/,2026-12-04,confirmed,"Lunch and dinner. ""Prix nets en euros, taxes et service compris."""
+rest_1002,Granite,other,"Menu de la Saint-Sylvestre, 31 décembre au dîner",280,€,,,,,https://granite.paris/,2026-12-04,confirmed,"31 December dinner only, single service, paid at booking. ""Prix nets en euros, taxes et service compris."""
+rest_1002,Granite,other,"Menu de la Saint-Sylvestre, 31 décembre au déjeuner",150,€,,,,,https://granite.paris/,2026-12-04,confirmed,"31 December lunch only, single service, paid at booking. ""Prix nets en euros, taxes et service compris."""
+rest_1011,Guy Savoy,dinner_menu,"Set menu 'Colours, Textures & Flavours'",760,€,,,no,,https://www.guysavoy.com/,2026-12-04,confirmed,"""served for the entire table, excluding drinks""; site does not say lunch or dinner only"
+rest_1011,Guy Savoy,lunch_menu,"Set Menu ""Keep it simple""",295,€,7,,no,,https://www.guysavoy.com/,2026-12-04,confirmed,"Lunch only, served in 90 minutes or more"
+rest_1011,Guy Savoy,lunch_menu,"Set Menu ""Keep it simple"" with 4 glasses of wine",410,€,7,,yes,,https://www.guysavoy.com/,2026-12-04,confirmed,"Lunch only, total price with 4 glasses of wine"

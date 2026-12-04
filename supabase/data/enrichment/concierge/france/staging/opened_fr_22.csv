@@ -1,0 +1,6 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1552,G.a. au Manoir de Rétival,2009-01-01,year,est à la tête de son restaurant depuis 2009,https://www.restaurant-ga.fr/fr/le-restaurant-ga,2026-12-04,confirmed,
+rest_1241,Auberge Quintessence,2017-01-01,year,"C'est au printemps 2017, après quelques mois de travaux acharnés, qu'ils ouvrent l'Auberge Quintessence.",https://auberge-quintessence.com/,2026-12-04,confirmed,spring 2017
+rest_1055,Burnel,1919-10-16,day,"Depuis le 16 octobre 1919, notre maison cultive l'art du bien-recevoir",https://www.burnel.fr/,2026-12-04,confirmed,"Family house since 1919, began as a village grocery; restaurant extended spring 2024"
+rest_1556,Aux Pesked,2002-01-01,year,Sophie et Mathieu vous accueillent depuis 2002,https://www.auxpesked.com/les-menus/,2026-12-04,confirmed,
+rest_1219,Logis de la Cadène,1848-01-01,year,"Fondé en 1848, Le Logis de la Cadène est le plus ancien restaurant de Saint-Émilion.",https://www.logisdelacadene.fr/fr/,2026-12-04,confirmed,Boüard de Laforest family since 2013

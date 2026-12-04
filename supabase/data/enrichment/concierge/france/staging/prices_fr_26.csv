@@ -1,0 +1,102 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1171,Les Explorateurs - Hôtel Pashmina,dinner_menu,Menu Grande Expédition,185,€,7,,,,https://cms.hotelpashmina.com/wp-content/uploads/2026/11/Les-Explorateurs-1-1.pdf,2026-12-04,confirmed,
+rest_1171,Les Explorateurs - Hôtel Pashmina,dinner_menu,Menu Randonnée Alpine,155,€,5,,,,https://cms.hotelpashmina.com/wp-content/uploads/2026/11/Les-Explorateurs-1-1.pdf,2026-12-04,confirmed,
+rest_1171,Les Explorateurs - Hôtel Pashmina,dinner_menu,Menu Végétal Sur-mesure,125,€,5,,,,https://cms.hotelpashmina.com/wp-content/uploads/2026/11/Les-Explorateurs-1-1.pdf,2026-12-04,confirmed,vegetarian dishes
+rest_1171,Les Explorateurs - Hôtel Pashmina,pairing,Accord en 3 temps,60,€,3,,yes,,https://cms.hotelpashmina.com/wp-content/uploads/2026/11/Les-Explorateurs-1-1.pdf,2026-12-04,confirmed,
+rest_1171,Les Explorateurs - Hôtel Pashmina,pairing,Accord en 5 temps,92,€,5,,yes,,https://cms.hotelpashmina.com/wp-content/uploads/2026/11/Les-Explorateurs-1-1.pdf,2026-12-04,confirmed,
+rest_1171,Les Explorateurs - Hôtel Pashmina,pairing,"Exploration en 7 temps, accord mix avec et sans alcool",145,€,7,,yes,,https://cms.hotelpashmina.com/wp-content/uploads/2026/11/Les-Explorateurs-1-1.pdf,2026-12-04,confirmed,mixed with and without alcohol
+rest_1246,Auberge de la Roche,dinner_menu,Menu de saison,95,none,,yes,no,,https://www.laubergedelaroche.com/,2026-12-04,confirmed,"""95 E par personne, hors boissons""; written E, not € sign"
+rest_1246,Auberge de la Roche,lunch_menu,Menu bistrotier (cuisine du dimanche),65,none,,yes,,,https://www.laubergedelaroche.com/,2026-12-04,confirmed,"Sunday lunch; ""65 E par personne"""
+rest_1191,Épithèque,lunch_menu,Menu Carte Blanche (déjeuner),65,€,3,,,,https://baptistepoinot.com/,2026-12-04,confirmed,served to the whole table; service included
+rest_1191,Épithèque,pairing,"Wine pairings (natural wines), lunch",30,€,,,yes,,https://baptistepoinot.com/,2026-12-04,confirmed,
+rest_1191,Épithèque,dinner_menu,Menu Carte Blanche (dîner),115,€,6,,,,https://baptistepoinot.com/,2026-12-04,confirmed,served to the whole table; service included
+rest_1191,Épithèque,pairing,Alcohol-free pairing,35,€,,,,,https://baptistepoinot.com/,2026-12-04,confirmed,"evening, non-alcoholic"
+rest_1191,Épithèque,pairing,Natural wine pairing,50,€,,,yes,,https://baptistepoinot.com/,2026-12-04,confirmed,evening
+rest_1191,Épithèque,pairing,Grand Accord Prestige,75,€,,,yes,,https://baptistepoinot.com/,2026-12-04,confirmed,evening
+rest_1190,La Cachette,lunch_menu,Menu La Cachette,65,€,,,,,https://www.lacachette-valence.fr/fr/carte-et-menus.html,2026-12-04,confirmed,"lunch only; mises en bouche, 2 entrées, 1 plat, 1 dessert"
+rest_1190,La Cachette,dinner_menu,Menu Repaire,85,€,,,,,https://www.lacachette-valence.fr/fr/carte-et-menus.html,2026-12-04,confirmed,"Tuesday to Thursday evening; mises en bouche, 1 entrée, 1 poisson, 1 viande, 1 dessert"
+rest_1190,La Cachette,dinner_menu,Menu Dégustation,98,€,,,,,https://www.lacachette-valence.fr/fr/carte-et-menus.html,2026-12-04,confirmed,"mises en bouche, 2 entrées, 2 plats, 1 dessert; service not stated"
+rest_1190,La Cachette,dinner_menu,Menu Signature,140,€,,,,,https://www.lacachette-valence.fr/fr/carte-et-menus.html,2026-12-04,confirmed,"evening only; mises en bouche, 2 entrées, suggestion du chef, 2 plats, fromage, 2 desserts"
+rest_1192,Pic,lunch_menu,Immersion menu 7 stops,310,none,7,,no,,https://www.anne-sophie-pic.com/en/restaurant-pic,2026-12-04,confirmed,"""310 Euros (excluding drinks)""; Tuesday to Friday lunch only. Tuesday lunch conflicts with ""from Tuesday evening"" and is not in hours"
+rest_1192,Pic,dinner_menu,Immersion menu 10 stops,410,none,10,,no,,https://www.anne-sophie-pic.com/en/restaurant-pic,2026-12-04,confirmed,"""410 Euros (excluding drinks)""; Tuesday to Saturday lunch and dinner"
+rest_1192,Pic,pairing,7 stops: Food and Non-Alcoholic Drink Pairing,120,€,,,,,https://www.anne-sophie-pic.com/en/restaurant-pic,2026-12-04,confirmed,
+rest_1192,Pic,pairing,"7 stops: ""Absolute Impregnation"" food and wine pairing",180,€,,,yes,,https://www.anne-sophie-pic.com/en/restaurant-pic,2026-12-04,confirmed,
+rest_1192,Pic,pairing,"7 stops: ""Rarity"" food-wine pairing",360,€,,,yes,,https://www.anne-sophie-pic.com/en/restaurant-pic,2026-12-04,confirmed,
+rest_1192,Pic,pairing,10 stops: Food and Non-Alcoholic Drink Pairing,170,€,,,,,https://www.anne-sophie-pic.com/en/restaurant-pic,2026-12-04,confirmed,
+rest_1192,Pic,pairing,"10 stops: ""Absolute Impregnation"" food and wine pairing",270,€,,,yes,,https://www.anne-sophie-pic.com/en/restaurant-pic,2026-12-04,confirmed,
+rest_1192,Pic,pairing,"10 stops: ""Rarity"" food-wine pairing",540,€,,,yes,,https://www.anne-sophie-pic.com/en/restaurant-pic,2026-12-04,confirmed,
+rest_0933,Maison Caillet,lunch_menu,Menu du jour et Formule,39,€,,,,,https://maisoncaillet.com/fr/carte-et-menus.html,2026-12-04,confirmed,"Page shows ""39 et 53€"" for menu du jour and formule; weekday lunch, not public holidays; which price is which not stated"
+rest_0933,Maison Caillet,lunch_menu,Menu du jour et Formule,53,€,,,,,https://maisoncaillet.com/fr/carte-et-menus.html,2026-12-04,confirmed,"Page shows ""39 et 53€"" for menu du jour and formule; which price is which not stated"
+rest_0933,Maison Caillet,dinner_menu,La Petite Calville,75,€,,,,,https://maisoncaillet.com/fr/carte-et-menus.html,2026-12-04,confirmed,
+rest_0933,Maison Caillet,dinner_menu,La Calville,108,€,,,,,https://maisoncaillet.com/fr/carte-et-menus.html,2026-12-04,confirmed,
+rest_0933,Maison Caillet,dinner_menu,La Tentation,148,€,,,,,https://maisoncaillet.com/fr/carte-et-menus.html,2026-12-04,confirmed,
+rest_1145,La Table - Domaine du Liziec,dinner_menu,Lagure Ovale,"155,00",€,7,,,,https://ledomaineduliziec.com/media/original/68372438baaad/menu-la-table.pdf,2026-12-04,confirmed,"""en 7 actes""; supplements for lièvre à la royale (25€) and cheese (18€)"
+rest_1145,La Table - Domaine du Liziec,dinner_menu,Armérie Maritime,"125,00",€,5,,,,https://ledomaineduliziec.com/media/original/68372438baaad/menu-la-table.pdf,2026-12-04,confirmed,"""en 5 actes"""
+rest_1145,La Table - Domaine du Liziec,dinner_menu,Giroflée des Dunes,"95,00",€,4,,,,https://ledomaineduliziec.com/media/original/68372438baaad/menu-la-table.pdf,2026-12-04,confirmed,"""en 4 actes""; lunch or dinner not stated"
+rest_1147,La Tête en l'air,dinner_menu,Pissenlit,120,€,8,,,,https://www.lateteenlair-vannes.com/fr/,2026-12-04,confirmed,"""8 étapes"", lunch and dinner"
+rest_1147,La Tête en l'air,pairing,Pissenlit: Accord mets / boissons,70,€,,,yes,,https://www.lateteenlair-vannes.com/fr/,2026-12-04,confirmed,
+rest_1147,La Tête en l'air,dinner_menu,Mizuna,90,€,6,,,,https://www.lateteenlair-vannes.com/fr/,2026-12-04,confirmed,"""6 étapes"", lunch and dinner except Friday and Saturday evening"
+rest_1147,La Tête en l'air,pairing,Mizuna: Accord mets / vins,50,€,,,yes,,https://www.lateteenlair-vannes.com/fr/,2026-12-04,confirmed,
+rest_1147,La Tête en l'air,lunch_menu,Oxalis,60,€,4,,,,https://www.lateteenlair-vannes.com/fr/,2026-12-04,confirmed,"""4 étapes"", Wednesday to Friday lunch, not public holidays"
+rest_1147,La Tête en l'air,pairing,Oxalis: Accord mets / vins,40,€,,,yes,,https://www.lateteenlair-vannes.com/fr/,2026-12-04,confirmed,
+rest_1101,Le Valucien - Château de Vault-de-Lugny,other,Menu Harmonie,69,€,,,,,https://lugny.fr/wp-content/uploads/2026/02/menu-nov-FR-26.pdf,2026-12-04,confirmed,"""69 € / 98 € Apéritif Bourguignon, un verre de vin de 12cl, eau et café"", entrée and plat or plat and dessert; which price includes what is not clear; prices nets"
+rest_1101,Le Valucien - Château de Vault-de-Lugny,other,Menu Harmonie,98,€,,,,,https://lugny.fr/wp-content/uploads/2026/02/menu-nov-FR-26.pdf,2026-12-04,confirmed,"see the 69 € row; not clear whether the 98 € price is the version with apéritif, wine, water and coffee"
+rest_1101,Le Valucien - Château de Vault-de-Lugny,dinner_menu,Menu des Saveurs,98,€,,,,,https://lugny.fr/wp-content/uploads/2026/02/menu-nov-FR-26.pdf,2026-12-04,confirmed,"Entrée, plat et dessert; prix nets"
+rest_1101,Le Valucien - Château de Vault-de-Lugny,dinner_menu,Menu Gourmand,165,€,,,,,https://lugny.fr/wp-content/uploads/2026/02/menu-nov-FR-26.pdf,2026-12-04,confirmed,"Deux entrées, plat au choix et deux desserts"
+rest_1101,Le Valucien - Château de Vault-de-Lugny,dinner_menu,Menu du Roy,192,€,,,,,https://lugny.fr/wp-content/uploads/2026/02/menu-nov-FR-26.pdf,2026-12-04,confirmed,Menu complet
+rest_1101,Le Valucien - Château de Vault-de-Lugny,dinner_menu,Grand Festin,230,€,,,,,https://lugny.fr/wp-content/uploads/2026/02/menu-nov-FR-26.pdf,2026-12-04,confirmed,seated at the latest at 13h and 20h30
+rest_1571,Auberge de Clochemerle,lunch_menu,Menu Gamay,59,€,,,,,https://www.aubergedeclochemerle.fr/media/original/pdf/2026-menu-novembre.pdf,2026-12-04,confirmed,"weekdays only except public holidays; prémices, plat, dessert et douceurs; prix net, service compris"
+rest_1571,Auberge de Clochemerle,dinner_menu,Menu M,89,€,,,,,https://www.aubergedeclochemerle.fr/media/original/pdf/2026-menu-novembre.pdf,2026-12-04,confirmed,"prémices, entrée, plat, fromage, prédessert, dessert et douceurs"
+rest_1571,Auberge de Clochemerle,dinner_menu,Menu E,129,€,8,,,,https://www.aubergedeclochemerle.fr/media/original/pdf/2026-menu-novembre.pdf,2026-12-04,confirmed,"""Menu dégustation en 8 services"""
+rest_1571,Auberge de Clochemerle,pairing,Accord en 4 verres de vins,60,€,,,yes,,https://www.aubergedeclochemerle.fr/media/original/pdf/2026-menu-novembre.pdf,2026-12-04,confirmed,7cl glasses
+rest_1571,Auberge de Clochemerle,pairing,Accord en 6 verres de vins,84,€,,,yes,,https://www.aubergedeclochemerle.fr/media/original/pdf/2026-menu-novembre.pdf,2026-12-04,confirmed,7cl glasses
+rest_1571,Auberge de Clochemerle,pairing,Accord en 5 thés ou infusions,30,€,,,,,https://www.aubergedeclochemerle.fr/media/original/pdf/2026-menu-novembre.pdf,2026-12-04,confirmed,
+rest_1572,Dan B.,lunch_menu,Découverte,95,€,4,,no,,https://www.danb.fr/tarifs/,2026-12-04,confirmed,"""4 moments"", weekday lunch, not weekends or holidays; table of 6 max; TTC service compris, hors fromage et boisson"
+rest_1572,Dan B.,dinner_menu,Origine,135,€,6,,no,,https://www.danb.fr/tarifs/,2026-12-04,confirmed,"""6 moments""; hors fromage et boisson"
+rest_1572,Dan B.,dinner_menu,Expression,165,€,8,,no,,https://www.danb.fr/tarifs/,2026-12-04,confirmed,"""8 moments""; hors fromage et boisson"
+rest_1572,Dan B.,other,Végétarien,97,€,4,,no,,https://www.danb.fr/tarifs/,2026-12-04,confirmed,"""En quatre moments, sur demande uniquement"""
+rest_1573,Le M - Domaine de Montagne,dinner_menu,Menu Expression,120,€,,,,,https://domainedemontagne.com/fr/le-m.html,2026-12-04,confirmed,"example menu for a season; prix nets, service compris; cheese trolley supplement 18€"
+rest_1573,Le M - Domaine de Montagne,dinner_menu,Menu Collection Maraîchère,105,€,,,,,https://domainedemontagne.com/fr/le-m.html,2026-12-04,confirmed,example menu for a season
+rest_1573,Le M - Domaine de Montagne,dinner_menu,Menu Signature,150,€,,,,,https://domainedemontagne.com/fr/le-m.html,2026-12-04,confirmed,example menu for a season
+rest_1050,Ducasse au Château de Versailles - Le Grand Contrôle,lunch_menu,Entrée / Plat / Dessert,100,€,3,,,,https://airelles2023.cdn.prismic.io/airelles2023/NcogKXrXXyQFlsvL_AIRELLES-LEGRANDCONTROLE-DEJEUNER-PRIX.pdf,2026-12-04,confirmed,"prix nets, taxes et service compris; Automne 2026"
+rest_1050,Ducasse au Château de Versailles - Le Grand Contrôle,lunch_menu,Signature 5 plats,140,€,5,,,,https://airelles2023.cdn.prismic.io/airelles2023/NcogKXrXXyQFlsvL_AIRELLES-LEGRANDCONTROLE-DEJEUNER-PRIX.pdf,2026-12-04,confirmed,"1 entrée, 1 poisson, 1 viande, 2 desserts selon le choix du chef"
+rest_1050,Ducasse au Château de Versailles - Le Grand Contrôle,dinner_menu,Menu Festin Royal,300,€,,,,,https://airelles.com/fr/destination/chateau-de-versailles-hotel/restaurants/festin-royal-alain-ducasse-le-grand-controle,2026-12-04,confirmed,"""repas, eau & boissons chaudes"""
+rest_1050,Ducasse au Château de Versailles - Le Grand Contrôle,pairing,Festin Royal avec accord mets & boissons non alcoolisées,380,€,,,yes,,https://airelles.com/fr/destination/chateau-de-versailles-hotel/restaurants/festin-royal-alain-ducasse-le-grand-controle,2026-12-04,confirmed,total price of menu with non-alcoholic pairing
+rest_1050,Ducasse au Château de Versailles - Le Grand Contrôle,pairing,Festin Royal avec accord mets & vins,500,€,,,yes,,https://airelles.com/fr/destination/chateau-de-versailles-hotel/restaurants/festin-royal-alain-ducasse-le-grand-controle,2026-12-04,confirmed,total price of menu with wine pairing
+rest_1050,Ducasse au Château de Versailles - Le Grand Contrôle,pairing,Festin Royal avec accord mets & vins d'exception,800,€,,,yes,,https://airelles.com/fr/destination/chateau-de-versailles-hotel/restaurants/festin-royal-alain-ducasse-le-grand-controle,2026-12-04,confirmed,total price of menu with exceptional wine pairing
+rest_1051,Gordon Ramsay au Trianon,dinner_menu,Menu Découverte,169,€,5,yes,no,,https://waldorfastoriaversailles.fr/la-gastronomie/gordon-ramsay-au-trianon/,2026-12-04,confirmed,"""5 services, 169 € par personne, hors boissons""; not offered Friday and Saturday evening"
+rest_1051,Gordon Ramsay au Trianon,dinner_menu,Menu Dégustation,199,€,7,yes,no,,https://waldorfastoriaversailles.fr/la-gastronomie/gordon-ramsay-au-trianon/,2026-12-04,confirmed,"""7 services, 199 € par personne, hors boissons"""
+rest_1052,La Table du 11,lunch_menu,Menu Dégustation 4 séquences,80,€,4,,,,https://www.latabledu11.com/carte,2026-12-04,confirmed,"""Déjeuner uniquement le vendredi hors jours fériés"""
+rest_1052,La Table du 11,dinner_menu,Menu Dégustation 7 séquences,145,€,7,,,,https://www.latabledu11.com/carte,2026-12-04,confirmed,"""Déjeuner et Dîner du mardi au samedi"""
+rest_1574,La Bòria,lunch_menu,"Visto fa ben fa: entrée, plat et dessert",35,€,3,,,,https://www.la-boria.com/restaurant/,2026-12-04,confirmed,"weekday lunch except July, August, September and October"
+rest_1574,La Bòria,lunch_menu,"Visto fa ben fa: entrée, plat ou plat, dessert",28,€,2,,,,https://www.la-boria.com/restaurant/,2026-12-04,confirmed,weekday lunch except July to October
+rest_1574,La Bòria,dinner_menu,Tchaou prendre son tem: 4 plats,81,€,4,,,,https://www.la-boria.com/restaurant/,2026-12-04,confirmed,"1 entrée, 1 poisson, 1 viande et 1 dessert; lunch and dinner"
+rest_1574,La Bòria,dinner_menu,Tchaou prendre son tem: 6 plats,98,€,6,,,,https://www.la-boria.com/restaurant/,2026-12-04,confirmed,"2 entrées, 1 poisson, 1 viande, 1 fromage, 1 dessert; lunch and dinner"
+rest_1574,La Bòria,dinner_menu,Tchaou prendre son tem: 8 plats,109,€,8,,,,https://www.la-boria.com/restaurant/,2026-12-04,confirmed,"3 entrées, 1 poisson, 1 viande, 1 fromage, 2 desserts; lunch and dinner"
+rest_1434,La Table de Yoann Conte,dinner_menu,Parcours de vie: 6 Embellies,300,€,6,,,,https://yoann-conte.com/la-table-de-yoann-conte/,2026-12-04,confirmed,"""Taxes & Services Inclus"""
+rest_1434,La Table de Yoann Conte,dinner_menu,Parcours de vie: 8 Embellies,390,€,8,,,,https://yoann-conte.com/la-table-de-yoann-conte/,2026-12-04,confirmed,"""Taxes & Services Inclus"""
+rest_1575,Maison Decoret,lunch_menu,Menu Sources,55,€,,,no,,https://www.maisondecoret.com/fr/cartes-et-menus.html,2026-12-04,confirmed,"Thursday and Friday lunch, not public holidays; amuse-bouche, entrée, plat or amuse-bouche, plat, fromage or dessert"
+rest_1575,Maison Decoret,lunch_menu,"Menu Sources, boissons comprises",75,€,,,yes,,https://www.maisondecoret.com/fr/cartes-et-menus.html,2026-12-04,confirmed,with mineral water and 1 glass of wine
+rest_1575,Maison Decoret,lunch_menu,Menu Balade 3 plats,109,€,3,,,,https://www.maisondecoret.com/fr/cartes-et-menus.html,2026-12-04,confirmed,lunch only
+rest_1575,Maison Decoret,pairing,Menu Balade 3 plats avec accords mets / vins / eaux,155,€,3,,yes,,https://www.maisondecoret.com/fr/cartes-et-menus.html,2026-12-04,confirmed,total with 3 glasses of wine and mineral water
+rest_1575,Maison Decoret,dinner_menu,Menu Balade 4 plats,135,€,4,,,,https://www.maisondecoret.com/fr/cartes-et-menus.html,2026-12-04,confirmed,
+rest_1575,Maison Decoret,pairing,Menu Balade 4 plats avec accords mets / vins / eaux,195,€,4,,yes,,https://www.maisondecoret.com/fr/cartes-et-menus.html,2026-12-04,confirmed,total with 4 glasses of wine and mineral water
+rest_1575,Maison Decoret,dinner_menu,Menu Voyage,179,€,,,,,https://www.maisondecoret.com/fr/cartes-et-menus.html,2026-12-04,confirmed,surprise menu
+rest_1575,Maison Decoret,pairing,Menu Voyage avec accords mets / vins / eaux,250,€,,,yes,,https://www.maisondecoret.com/fr/cartes-et-menus.html,2026-12-04,confirmed,total with mineral waters and 5 glasses of wine
+rest_1150,La Pyramide - Maison Henriroux,dinner_menu,"Menu Pyramide (3 plats, fromages & dessert)",215.00,€,,,,,https://www.lapyramide.com/media/original/menu-pyramide-site-11-2026.pdf,2026-12-04,confirmed,"""EN 3 PLATS, FROMAGES & DESSERT / 215.00€"""
+rest_1150,La Pyramide - Maison Henriroux,dinner_menu,"Menu Pyramide (4 plats, fromages & dessert)",250.00,€,,,,,https://www.lapyramide.com/media/original/menu-pyramide-site-11-2026.pdf,2026-12-04,confirmed,"""EN 4 PLATS, FROMAGES & DESSERT / 250.00€"""
+rest_1150,La Pyramide - Maison Henriroux,lunch_menu,Menu du Marché,99,€,,,yes,,https://www.lapyramide.com/media/original/menu-du-marche-site-11-2026.pdf,2026-12-04,confirmed,"two dishes of your choice and a dessert; includes half bottle of wine (or soft drink), half bottle of water and coffee; Monday, Thursday and Friday lunch only"
+rest_1047,Le Corot,dinner_menu,Autour des Étangs,145,EUR,4,,,,https://www.etangs-corot.com/uploads/media/etangs-corot-ville-d-avray-195818.pdf,2026-12-04,confirmed,"""145 euros-En 4 services""; dinner Wednesday and Thursday, not holidays; prix nets, taxes et service inclus"
+rest_1047,Le Corot,dinner_menu,La Promenade,195,EUR,6,,,,https://www.etangs-corot.com/uploads/media/etangs-corot-ville-d-avray-195818.pdf,2026-12-04,confirmed,"""195 euros-En 6 services"""
+rest_1047,Le Corot,dinner_menu,La Grande Balade,235,EUR,7,,,,https://www.etangs-corot.com/uploads/media/etangs-corot-ville-d-avray-195818.pdf,2026-12-04,confirmed,"""235 euros-En 7 services"""
+rest_0901,Harmonie,other,Élégance,100,€,4,,,,https://harmonie.restaurant/menu-harmonie/,2026-12-04,confirmed,"""4 séquences"", available at every service"
+rest_0901,Harmonie,other,Harmonie,130,€,5,,,,https://harmonie.restaurant/menu-harmonie/,2026-12-04,confirmed,"""5 séquences"", available at every service"
+rest_0901,Harmonie,pairing,Mets et vins 3 verres,42,€,,,yes,,https://harmonie.restaurant/menu-harmonie/,2026-12-04,confirmed,
+rest_0901,Harmonie,pairing,Mets et vins 4 verres,56,€,,,yes,,https://harmonie.restaurant/menu-harmonie/,2026-12-04,confirmed,
+rest_0901,Harmonie,pairing,Mets et jus 3 verres,30,€,,,yes,,https://harmonie.restaurant/menu-harmonie/,2026-12-04,confirmed,juice pairing
+rest_0901,Harmonie,pairing,Mets et jus 4 verres,40,€,,,yes,,https://harmonie.restaurant/menu-harmonie/,2026-12-04,confirmed,juice pairing
+rest_0932,La Vieille Auberge,lunch_menu,Menu Affaire,75,€,3,,,,https://la-vieille-auberge-77.com/nos-formules/,2026-12-04,confirmed,"""trois séquences""; weekday lunch only, not weekends or holidays"
+rest_0932,La Vieille Auberge,dinner_menu,Menu Découverte,110,€,5,,,,https://la-vieille-auberge-77.com/nos-formules/,2026-12-04,confirmed,"""cinq séquences"""
+rest_0932,La Vieille Auberge,dinner_menu,Menu Sensation,145,€,6,,,,https://la-vieille-auberge-77.com/nos-formules/,2026-12-04,confirmed,"""Six séquences"""
+rest_1242,Le Prieuré,dinner_menu,Menu en 5 temps,145,€,5,,no,,https://www.leprieure.com/le-restaurant/diner-gastronomique/,2026-12-04,confirmed,"""145 € hors boissons"", given as an example"
+rest_1242,Le Prieuré,dinner_menu,Menu en 7 temps,185,€,7,,no,,https://www.leprieure.com/le-restaurant/diner-gastronomique/,2026-12-04,confirmed,"""185 € hors boissons"", given as an example; served until 21h00"

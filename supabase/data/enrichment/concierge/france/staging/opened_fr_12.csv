@@ -1,0 +1,5 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1134,Le Bon Accueil,1989-01-01,year,Au Bon Accueil depuis 1989,https://www.le-bon-accueil.fr/fr/le-restaurant.html,2026-12-04,confirmed,Says since when Catherine and Marc Faivre have run Le Bon Accueil; not necessarily when the house first opened.
+rest_1504,Séchex Nous,2023-01-01,year,Séchex-Nous ouvre ses portes en 2023,https://www.sechex-nous.com/fr/,2026-12-04,confirmed,
+rest_1326,AM par Alexandre Mazzia,2014-06-17,day,Le 17 juin 2014 : création et ouverture d’AM.,https://www.alexandre-mazzia.com/,2026-12-04,confirmed,
+rest_1125,L'Éveil des Sens,2010-04-01,month,restaurant créé à Mayenne en Avril 2010,https://www.restaurant-leveildessens.fr/,2026-12-04,confirmed,

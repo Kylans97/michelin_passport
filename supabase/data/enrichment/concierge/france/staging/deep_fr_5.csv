@@ -1,0 +1,53 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1456,Albert 1er,dogs_welcome,no,text,Nos amis les animaux ne sont pas admis au sein du restaurant étoilé Albert 1er.,https://www.hameaualbert.fr/fr/restaurant/,2026-12-04,
+rest_1456,Albert 1er,has_rooms,yes,text,"Hôtel 5* le Hameau Albert 1er ... propose des suites chaleureuses, toutes différentes et des chalets indépendants spacieux",https://www.hameaualbert.fr/fr/,2026-12-04,Restaurant is part of the hotel.
+rest_0896,Le Royal,dress_code,smart,text,"Une tenue élégante et correcte est exigée dans l'enceinte du restaurant (pas de short, de sandales, ni vêtements de sport).",https://royalchampagne.com/fr/le-royal.html,2026-12-04,
+rest_0896,Le Royal,children_welcome,yes,text,Nous accueillons nos jeunes épicuriens à partir de 5 ans.,https://royalchampagne.com/fr/le-royal.html,2026-12-04,From age 5.
+rest_0896,Le Royal,dogs_welcome,no,text,Nos amis les animaux ne sont pas autorisés dans le restaurant.,https://royalchampagne.com/fr/le-royal.html,2026-12-04,
+rest_0896,Le Royal,wine_by_glass,yes,text,Tous les vins au verre sont servis en 12 cl et les vins de dessert 8 cl.,https://royalchampagne.com/download/144420,2026-12-04,
+rest_0896,Le Royal,own_produce,yes,text,miel de nos ruches aux notes torréfiées,https://royalchampagne.com/download/144420,2026-12-04,Own beehives honey on the dessert.
+rest_0896,Le Royal,has_rooms,yes,text,Royal Champagne Hôtel & Spa | Hôtel 5* à Champillon,https://royalchampagne.com/fr/le-royal.html,2026-12-04,Page title; restaurant inside the hotel.
+rest_0926,Le Verbois,has_rooms,yes,text,Le domaine dispose de chambres et suites élégantes ouvertes sur le jardin,https://www.leverbois.fr/,2026-12-04,
+rest_1198,Le Carré d'Alethius,wheelchair_access,yes,text,Accès personnes à mobilité réduite au restaurant,https://www.lecarredalethius.com/fr/,2026-12-04,Hotel rooms are not PMR adapted.
+rest_1198,Le Carré d'Alethius,has_rooms,yes,text,9 chambres dont 1 junior suite,https://www.lecarredalethius.com/fr/,2026-12-04,
+rest_1414,Frédéric Doucet,dogs_welcome,no,text,Les animaux ne sont pas admis dans le restaurant.,https://maison-doucet.com/fr/restaurant-michelin-bourgogne.html,2026-12-04,
+rest_1414,Frédéric Doucet,own_produce,yes,text,"inspirée par les produits, qui viennent des producteurs locaux ou de son jardin potager",https://maison-doucet.com/fr/restaurant-michelin-bourgogne.html,2026-12-04,
+rest_1414,Frédéric Doucet,has_rooms,yes,text,"au sein de nos 15 chambres et suites, au cœur du village de Charolles",https://maison-doucet.com/fr/,2026-12-04,
+rest_1205,Lavandin - Château Les Oliviers de Salettes,own_produce,yes,text,Dégustez les cuvées du domaine à la carte des restaurant du Château Les Oliviers de Salettes,https://www.chateaulesoliviersdesalettes.com/restaurant-charols/,2026-12-04,Two hectares of estate vines.
+rest_1205,Lavandin - Château Les Oliviers de Salettes,has_rooms,yes,text,"Pour parfaire le moment, profitez de la magie de l'une de nos chambres et suites.",https://www.chateaulesoliviersdesalettes.com/,2026-12-04,
+rest_1079,Le Georges,children_welcome,yes,text,Jeune gastronome (-12ans) Plat et dessert au choix dans la carte. 39 euros,https://www.grand-monarque.com/media/original/carte-exterieure-automne-2.0-2026-le-georges.pdf,2026-12-04,
+rest_1079,Le Georges,has_rooms,yes,text,Découvrez l'hôtel et les chambres,https://www.grand-monarque.com/fr/,2026-12-04,Restaurant of the Grand Monarque hotel.
+rest_1457,Ed.Em,children_welcome,yes,text,"Pour les petits curieux Nos menus ""jeunes convives""",https://restaurant-edem.com/fr/carte-menus.html,2026-12-04,
+rest_1457,Ed.Em,own_produce,yes,text,Ils proviennent tout droit du potager du restaurant pour cuisiner avec les plus beaux produits de saison.,https://restaurant-edem.com/fr/restaurant-gastronomique.html,2026-12-04,
+rest_1458,Guy Lassausaie,children_welcome,yes,text,Menu enfant Pour nos jeunes convives jusqu'à 12 ans.,https://www.guy-lassausaie.com/menus,2026-12-04,
+rest_1458,Guy Lassausaie,wheelchair_access,yes,text,"Extérieur depuis le parking, accessible aux PMR",https://www.guy-lassausaie.com/bonscadeaux,2026-12-04,Photo caption on the booking page.
+rest_1092,Erre,,,,,https://roncemay.com/fr/restaurant-erre.html,2026-12-04,"No stated fact from the list: view is over a golf course (not a listed category), terrace only for apéritifs."
+rest_1225,La Bonne Étape,own_produce,yes,text,herbs and vegetables supplied by the Bonne Etape organic garden and nearby organic farmers,https://bonneetape.com/en/the-restaurant-la-table-de-jane/,2026-12-04,English page.
+rest_1225,La Bonne Étape,has_rooms,yes,text,"the hotel in Château-Arnoux Saint-Auban, between Manosque and Sisteron, opens its greenery and gourmet horizons to all your stays",https://bonneetape.com/en/,2026-12-04,
+rest_1462,L'Impulsif,,,,,https://limpulsif-restaurant.com/fr/,2026-12-04,No stated fact from the list on the pages read.
+rest_1200,Serge Vieira,view,countryside,text,larges baies vitrées offrant une vue imprenable sur les paysages du Cantal,https://www.sergevieira.com/fr/restaurant-serge-vieira.html,2026-12-04,
+rest_1200,Serge Vieira,has_rooms,yes,text,Le restaurant Serge Vieira qui propose aussi trois chambres,https://www.sergevieira.com/fr/restaurant-serge-vieira.html,2026-12-04,
+rest_1459,Château Blanchard,wine_by_glass,yes,text,Les amateurs apprécieront la belle carte des vins et le vaste choix de vins au verre proposé.,https://www.hotel-chateau-blanchard.com/restaurant-gastronomique-chazelles-sur-lyon,2026-12-04,
+rest_1459,Château Blanchard,children_welcome,yes,text,MENU ENFANT 35.00 € SERVI JUSQU'A 12 ANS,https://www.hotel-chateau-blanchard.com/restaurant-gastronomique-chazelles-sur-lyon,2026-12-04,
+rest_1459,Château Blanchard,has_rooms,yes,text,la majestueuse demeure abrite 10 chambres uniques et spacieuses,https://www.hotel-chateau-blanchard.com/,2026-12-04,
+rest_1099,Le Pily,,,,,https://www.restaurant-le-pily.com/,2026-12-04,No stated fact from the list; photo filenames suggest a sea or harbour view but nothing stated in text.
+rest_1460,Le Favori - Les Sources de Cheverny,dress_code,smart,text,Une tenue soignée est requise pour sublimer l'expérience.,https://www.sources-hotels.com/valdeloire/restaurants/restaurant-le-favori/,2026-12-04,
+rest_1460,Le Favori - Les Sources de Cheverny,dogs_welcome,no,text,les animaux ne sont pas autorisés au sein de notre restaurant,https://www.sources-hotels.com/valdeloire/restaurants/restaurant-le-favori/,2026-12-04,
+rest_1460,Le Favori - Les Sources de Cheverny,view,garden,text,De grandes baies vitrées s'ouvrent sur les jardins fleuris et les bassins naturels,https://www.sources-hotels.com/valdeloire/restaurants/restaurant-le-favori/,2026-12-04,
+rest_1460,Le Favori - Les Sources de Cheverny,has_rooms,yes,text,Vos choix de réservation ... Hôtel,https://www.sources-hotels.com/valdeloire/restaurants/restaurant-le-favori/,2026-12-04,Restaurant of Les Sources de Cheverny hotel.
+rest_1461,La Table de Philippe Girardon,dress_code,smart,text,Une tenue correcte est demandée au restaurant étoilé.,https://domaine-de-clairefontaine.fr/fr/la-maison/la-maison-restaurant-gastronomique.html,2026-12-04,
+rest_1461,La Table de Philippe Girardon,own_produce,yes,text,sélectionne également les herbes et fruits de sa propre production,https://domaine-de-clairefontaine.fr/fr/la-maison/la-maison-restaurant-gastronomique.html,2026-12-04,
+rest_1461,La Table de Philippe Girardon,has_rooms,yes,text,18 chambres de luxe avec balcons ou terrasses ouvrant sur la nature,https://domaine-de-clairefontaine.fr/fr/,2026-12-04,
+rest_1361,Ekaitza,view,water,text,"Face au port de plaisance, le cadre dégage une belle énergie qui s'empare du lieu.",https://www.restaurant-ekaitza.fr/fr,2026-12-04,
+rest_1463,Apicius,dogs_welcome,no,text,Les animaux ne sont pas acceptés au sein du restaurant.,https://apicius-clermont.com/fr/contact.html,2026-12-04,
+rest_1463,Apicius,dress_code,smart,text,Tenue correcte exigée,https://apicius-clermont.com/fr/contact.html,2026-12-04,
+rest_1464,Jean-Claude Leclerc,children_welcome,yes,text,Jeunes Convives 21 € Jusqu'à 10 ans,https://restaurant-jcl.com/menus/,2026-12-04,
+rest_1465,L'Ostal,,,,,https://lostal-restaurant.fr/,2026-12-04,No stated fact from the list on the pages read.
+rest_1415,Le Pré - Xavier Beaudiment,has_rooms,yes,text,vous ouvre les portes de ses cinq chambres très contemporaines,https://www.restaurant-lepre.com/,2026-12-04,
+rest_1195,Les Foudres,dress_code,smart,text,une tenue élégante est requise. Les tenues de sport ou trop décontractées ne sont pas admises.,https://www.chaismonnethotel.com/restaurant,2026-12-04,
+rest_1195,Les Foudres,has_rooms,yes,text,Découvrez l'authenticité de l'Hôtel Chais Monnet & Spa,https://www.chaismonnethotel.com/restaurant,2026-12-04,Restaurant of the hotel.
+rest_1197,Notes,own_produce,yes,text,"ruches pour produire son miel, poulailler pour les œufs, serre à agrumes, arbres fruitiers, vigne, potager et pêcherie",https://almae-collection.com/lanauve/restaurants/,2026-12-04,
+rest_1197,Notes,children_welcome,yes,text,Le menu des petits lecteurs fusgu'à 12 ans 30.00€,https://almae-collection.com/lanauve/wp-content/uploads/sites/4/2026/11/Menu-internet-FR-06.11.2026.pdf,2026-12-04,Typo 'fusgu'à' as printed.
+rest_1197,Notes,has_rooms,yes,text,Vivez une expérience culinaire unique pendant votre séjour.,https://almae-collection.com/lanauve/restaurants/,2026-12-04,Restaurant of La Nauve hotel.
+rest_1355,La Balette,wheelchair_access,no,text,la structure de notre établissement ne nous permet malheureusement pas d'accueillir les personnes à mobilité réduite,https://www.relaisdestroismas.com/,2026-12-04,Statement covers the whole hotel establishment.
+rest_1355,La Balette,has_rooms,yes,text,les 23 Chambres et Suites personnalisées offrent un superbe panorama sur la baie de Collioure,https://www.relaisdestroismas.com/,2026-12-04,

@@ -1,0 +1,33 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_0060,Le Gabriel - La Reserve Paris,dress_code,smart,text,"The restaurant requires smart and elegant attire. Please avoid casual wear (shorts, sportswear, caps, open shoes for men).",https://www.lareserve-paris.com/en/restaurants-bars/restaurant-le-gabriel/,2026-12-04,
+rest_0060,Le Gabriel - La Reserve Paris,dogs_welcome,no,text,The restaurant does not accept pets.,https://www.lareserve-paris.com/en/restaurants-bars/restaurant-le-gabriel/,2026-12-04,
+rest_1006,Le George,sharing_plates,yes,text,"une carte d’inspiration italienne, basée sur la convivialité et le partage",https://www.fourseasons.com/fr/paris/dining/restaurants/le_george/,2026-12-04,
+rest_0975,Le Grand Restaurant - Jean-François Piège,,,,,,2026-12-04,No stated deep-read facts on the pages read
+rest_1038,Le Jules Verne,dress_code,formal,text,"Pour les messieurs, le port de la veste est obligatoire",https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne/faq.html,2026-12-04,Jacket required for men; no shorts or sportswear
+rest_1038,Le Jules Verne,dogs_welcome,no,text,"Les animaux ne sont pas admis, à l’exception de ceux utiles à l’accompagnement des personnes reconnues handicapées",https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne/faq.html,2026-12-04,Assistance animals excepted
+rest_1038,Le Jules Verne,view,city,text,"s’ouvre sur une succession de trois salles offrant une vue imprenable sur le Champ-de-Mars, le Quai Branly et le Trocadéro",https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne.html,2026-12-04,
+rest_1411,Le Pré Catelan,dress_code,formal,text,Les shorts et les tenues de sport ne sont pas autorisés. Les messieurs sont priés de porter une veste.,https://leprecatelan.paris/le-restaurant-du-precatelan,2026-12-04,Jacket requested for men
+rest_1411,Le Pré Catelan,dogs_welcome,yes,text,"Oui, les animaux sont autorisés au restaurant.",https://leprecatelan.paris/le-restaurant-du-precatelan,2026-12-04,
+rest_1001,Le Sergent Recruteur,wheelchair_access,yes,text,Accès aux personnes à mobilité réduite,https://www.lesergentrecruteur.fr/,2026-12-04,Listed under Services
+rest_0976,Le Taillevent,sharing_plates,yes,text,"veau 160 € oignons doux, moutarde (pour deux personnes)",https://menumodofiles.s3.amazonaws.com/MEP-WEB-NOV-CARTE-FR1796393778.pdf,2026-12-04,Veal and sole for two on the carte
+rest_1008,Le Tout-Paris,rooftop,yes,text,un défilé cosmopolite sur les toits de Paris,https://www.chevalblanc.com/fr/maison/paris/restaurants-et-bars/le-tout-paris/,2026-12-04,
+rest_1008,Le Tout-Paris,view,city,text,"la terrasse dévoile des panoramas resplendissants, de Notre-Dame à la Tour Eiffel",https://www.chevalblanc.com/fr/maison/paris/restaurants-et-bars/le-tout-paris/,2026-12-04,
+rest_0993,Le Violon d'Ingres,,,,,,2026-12-04,No stated deep-read facts on the pages read
+rest_1022,Lucas Carton,sharing_plates,yes,text,"Pensée pour être partagée, la carte revendique une certaine idée de la convivialité",https://lucascarton.com/,2026-12-04,"Several dishes for two or ""à partager"" on the carte"
+rest_1022,Lucas Carton,wine_by_glass,yes,text,LES VINS DE DESSERTS au verre de 7 cl,https://cdn.prod.website-files.com/6a990ad2279b8e2b3ad1e7a3/6af204c838dcbf15cd3cb8fe_Lucas%20Carton%20-%20menu%20-%20Novembre%20-%20FR_2026.pdf,2026-12-04,Dessert wines by the glass
+rest_0955,Maison Dubois,,,,,,2026-12-04,No website in the input file
+rest_0935,Maison Rostang,sharing_plates,yes,text,Canette au sang « à la presse » 88 € / pers. Servie pour deux personnes,https://www.maisonrostang.com/,2026-12-04,Dish for two
+rest_0958,Maison Ruggieri Palais Royal,,,,,,2026-12-04,No stated deep-read facts on the pages read
+rest_1028,Mallory Gabsi,open_kitchen,yes,text,La cuisine s’ouvre sur la salle. Les gestes sont visibles,https://mallory-gabsi.com/le-restaurant/,2026-12-04,
+rest_0978,Marsan par Hélène Darroze,open_kitchen,yes,text,"À l’étage, le regard se laisse happer par la cuisine ouverte et le ballet silencieux de la brigade.",https://www.marsanhelenedarroze.com/,2026-12-04,
+rest_1533,Mavrommatis,dogs_welcome,no,text,Les chiens ne sont pas acceptés au restaurant.,https://www.mavrommatis.com/le-mavrommatis/,2026-12-04,
+rest_1015,Monsieur Dior by Yannick Alléno,,,,,,2026-12-04,No stated deep-read facts on the pages read
+rest_1040,MoSuke,,,,,,2026-12-04,No stated deep-read facts on the pages read
+rest_1035,Nakatani,,,,,,2026-12-04,No stated deep-read facts on the pages read
+rest_1034,Neige d'Été,,,,,,2026-12-04,No stated deep-read facts on the pages read
+rest_0938,NESO,,,,,,2026-12-04,Site states no such facts in its own words; only press quotes
+rest_0956,Nhome,dress_code,formal,text,Formal attire,https://nhomeparis.com/en,2026-12-04,Listed among practical information
+rest_0956,Nhome,dogs_welcome,no,text,No pets allowed,https://nhomeparis.com/en,2026-12-04,
+rest_1534,Nomicos,,,,,,2026-12-04,No stated deep-read facts on the pages read
+rest_0953,Omar Dhiab,,,,,,2026-12-04,No stated deep-read facts on the pages read
+rest_0952,Onor,,,,,,2026-12-04,No stated deep-read facts on the pages read

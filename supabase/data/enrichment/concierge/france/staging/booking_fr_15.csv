@@ -1,0 +1,26 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_1251,Rouge,https://widget.thefork.com/fr/4621b76f-0b8f-4d21-b011-bad68a5d8b52?utm_source=website,thefork,https://www.margaret-hotelchouleur.com/restaurants/restaurant-nimes/,2026-12-04,confirmed,
+rest_1252,Skab,https://www.restaurant-skab.fr/reservations/,other,https://www.restaurant-skab.fr/reservations/,2026-12-04,confirmed,Reservations page embeds an online booking widget whose provider was not identified in the scrape; also email contact@restaurant-skab.fr and phone.
+rest_1523,Auberge du Pont d'Acigné,https://bookings.zenchef.com/results?rid=388500&pid=1001,zenchef,https://lepontdacigne.com/faq-restaurant-etoile-ille-et-vilaine/,2026-12-04,confirmed,
+rest_1068,La Fourchette des Ducs,,phone_only,https://lafourchettedesducs.com/,2026-12-04,unclear,No online booking link found on pages read; site gives phone +33 3 88 48 33 38 and email info@lafourchettedesducs.com.
+rest_1067,Thierry Schwartz - Table Naturelle,https://bookings.zenchef.com/results?rid=361795,zenchef,https://www.thierry-schwartz.fr/,2026-12-04,confirmed,
+rest_1525,La Verrière,,,https://www.hotel-marinca.com/la-verriere,2026-12-04,unclear,Site did not render
+rest_1526,Château d'Origny,https://bookings.zenchef.com/results?rid=361489,zenchef,https://www.chateaudorigny.com/fr/,2026-12-04,confirmed,
+rest_1409,Troisgros - Le Bois sans Feuilles,https://www.troisgros.fr/reserver/reserver-le-bois-sans-feuilles/,thefork,https://www.troisgros.fr/reserver/reserver-le-bois-sans-feuilles/,2026-12-04,confirmed,Booking page embeds a TheFork (lafourchette) module
+rest_0998,114 Faubourg,,,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,2026-12-04,unclear,No table booking link found; email 114faubourg@oetkerhotels.com and phone. Restaurant temporarily closed.
+rest_0954,Accents Table Bourse,https://accents-restaurant.com/pages/reserver,thefork,https://accents-restaurant.com/pages/reserver,2026-12-04,confirmed,Reserver page embeds a TheFork (lafourchette) module
+rest_0961,Akrame,,,https://www.akrame.com/,2026-12-04,unclear,Closed for renovation; site offers only a reopening email sign-up
+rest_1021,Alan Geaam,https://bookings.zenchef.com/results?rid=374696,zenchef,https://restaurant.alangeaam.fr/,2026-12-04,confirmed,Contact section links a second Zenchef id (rid=374700); the menu Réserver buttons use rid=374696.
+rest_0948,Agapé,https://agape-paris.fr/menus-restaurant-gastronomique/,thefork,https://agape-paris.fr/menus-restaurant-gastronomique/,2026-12-04,confirmed,Menus page embeds a TheFork (lafourchette) booking wizard; header links to agape-paris.fr/reservation/
+rest_1041,Aida,,,,2026-12-04,unclear,No website given
+rest_1017,Aldehyde,https://aldehyde.paris/,zenchef,https://aldehyde.paris/,2026-12-04,confirmed,"Homepage embeds the Zenchef widget ""Aldehyde - Réservation en ligne"""
+rest_1410,Alléno Paris au Pavillon Ledoyen,https://bookings.zenchef.com/results?rid=356720&fullscreen=1&lang=fr,zenchef,https://www.yannick-alleno.com/les-etablissements-du-groupe/alleno-paris,2026-12-04,confirmed,
+rest_0977,Alliance,https://widget.thefork.com/fr/781aca47-ffa1-483b-9679-aa35e34d2ad3,thefork,https://www.restaurant-alliance.fr/fr/,2026-12-04,confirmed,
+rest_1528,Amâlia,https://amaliarestaurant.com/pages/reserver,other,https://amaliarestaurant.com/,2026-12-04,unclear,Booking page not read; provider not identified
+rest_0008,Anne,https://bookings.zenchef.com/results?rid=358340&fullscreen=1,zenchef,https://en.pavillon-de-la-reine.com/restaurant,2026-12-04,confirmed,
+rest_0942,Anona,https://widget.thefork.com/fr/648f3cad-227f-4035-b1ea-ceb248239f38?step=date&utm_source=anona.fr,thefork,https://www.anona.fr/,2026-12-04,confirmed,
+rest_1529,Apicius,https://restaurant-apicius.com/,zenchef,https://restaurant-apicius.com/,2026-12-04,confirmed,"Homepage embeds the Zenchef widget ""Apicius - Réservation en ligne"""
+rest_0992,Armani Ristorante,,,https://www.armani.com/fr-ch/armani-restaurant/experience/emporio-armani-caffe-ristorante-paris/,2026-12-04,unclear,No booking link rendered
+rest_0327,Arpège,https://bookings.zenchef.com/results?rid=354036&lang=fr,zenchef,https://www.alain-passard.com/,2026-12-04,confirmed,
+rest_0988,Astrance,https://www.astranceparis.fr/reservation/,thefork,https://www.astranceparis.fr/reservation/,2026-12-04,confirmed,Reservation page embeds a TheFork (lafourchette) booking wizard
+rest_1527,AT,https://atsushitanaka.com/,zenchef,https://atsushitanaka.com/,2026-12-04,confirmed,"Site embeds the Zenchef widget ""AT - Réservation en ligne"""

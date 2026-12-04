@@ -1,0 +1,130 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0060,Le Gabriel - La Reserve Paris,1,1,12:30,13:30,https://www.lareserve-paris.com/en/restaurants-bars/restaurant-le-gabriel/,2026-12-04,confirmed,"Printed as ""Lunch: 12:30pm to 1:30pm, Dinner: 7:30pm to 9:30pm""; may be service windows rather than closing times"
+rest_0060,Le Gabriel - La Reserve Paris,1,2,19:30,21:30,https://www.lareserve-paris.com/en/restaurants-bars/restaurant-le-gabriel/,2026-12-04,confirmed,"Printed as ""Lunch: 12:30pm to 1:30pm, Dinner: 7:30pm to 9:30pm""; may be service windows rather than closing times"
+rest_0060,Le Gabriel - La Reserve Paris,2,1,12:30,13:30,https://www.lareserve-paris.com/en/restaurants-bars/restaurant-le-gabriel/,2026-12-04,confirmed,"Printed as ""Lunch: 12:30pm to 1:30pm, Dinner: 7:30pm to 9:30pm""; may be service windows rather than closing times"
+rest_0060,Le Gabriel - La Reserve Paris,2,2,19:30,21:30,https://www.lareserve-paris.com/en/restaurants-bars/restaurant-le-gabriel/,2026-12-04,confirmed,"Printed as ""Lunch: 12:30pm to 1:30pm, Dinner: 7:30pm to 9:30pm""; may be service windows rather than closing times"
+rest_0060,Le Gabriel - La Reserve Paris,3,1,12:30,13:30,https://www.lareserve-paris.com/en/restaurants-bars/restaurant-le-gabriel/,2026-12-04,confirmed,"Printed as ""Lunch: 12:30pm to 1:30pm, Dinner: 7:30pm to 9:30pm""; may be service windows rather than closing times"
+rest_0060,Le Gabriel - La Reserve Paris,3,2,19:30,21:30,https://www.lareserve-paris.com/en/restaurants-bars/restaurant-le-gabriel/,2026-12-04,confirmed,"Printed as ""Lunch: 12:30pm to 1:30pm, Dinner: 7:30pm to 9:30pm""; may be service windows rather than closing times"
+rest_0060,Le Gabriel - La Reserve Paris,4,1,12:30,13:30,https://www.lareserve-paris.com/en/restaurants-bars/restaurant-le-gabriel/,2026-12-04,confirmed,"Printed as ""Lunch: 12:30pm to 1:30pm, Dinner: 7:30pm to 9:30pm""; may be service windows rather than closing times"
+rest_0060,Le Gabriel - La Reserve Paris,4,2,19:30,21:30,https://www.lareserve-paris.com/en/restaurants-bars/restaurant-le-gabriel/,2026-12-04,confirmed,"Printed as ""Lunch: 12:30pm to 1:30pm, Dinner: 7:30pm to 9:30pm""; may be service windows rather than closing times"
+rest_0060,Le Gabriel - La Reserve Paris,5,1,12:30,13:30,https://www.lareserve-paris.com/en/restaurants-bars/restaurant-le-gabriel/,2026-12-04,confirmed,"Printed as ""Lunch: 12:30pm to 1:30pm, Dinner: 7:30pm to 9:30pm""; may be service windows rather than closing times"
+rest_0060,Le Gabriel - La Reserve Paris,5,2,19:30,21:30,https://www.lareserve-paris.com/en/restaurants-bars/restaurant-le-gabriel/,2026-12-04,confirmed,"Printed as ""Lunch: 12:30pm to 1:30pm, Dinner: 7:30pm to 9:30pm""; may be service windows rather than closing times"
+rest_0975,Le Grand Restaurant - Jean-François Piège,1,2,,,https://xn--jeanfranoispiege-jpb.com/le-grand-restaurant,2026-12-04,confirmed,"Site gives reservation times only: ""Réservations de 18h00 à 21h30 du lundi au mercredi et le samedi"", ""de 12h00 à 13h30 et de 19h00 à 21h30 le jeudi et le vendredi"""
+rest_0975,Le Grand Restaurant - Jean-François Piège,2,2,,,https://xn--jeanfranoispiege-jpb.com/le-grand-restaurant,2026-12-04,confirmed,"Site gives reservation times only: ""Réservations de 18h00 à 21h30 du lundi au mercredi et le samedi"", ""de 12h00 à 13h30 et de 19h00 à 21h30 le jeudi et le vendredi"""
+rest_0975,Le Grand Restaurant - Jean-François Piège,3,2,,,https://xn--jeanfranoispiege-jpb.com/le-grand-restaurant,2026-12-04,confirmed,"Site gives reservation times only: ""Réservations de 18h00 à 21h30 du lundi au mercredi et le samedi"", ""de 12h00 à 13h30 et de 19h00 à 21h30 le jeudi et le vendredi"""
+rest_0975,Le Grand Restaurant - Jean-François Piège,4,2,,,https://xn--jeanfranoispiege-jpb.com/le-grand-restaurant,2026-12-04,confirmed,"Site gives reservation times only: ""Réservations de 18h00 à 21h30 du lundi au mercredi et le samedi"", ""de 12h00 à 13h30 et de 19h00 à 21h30 le jeudi et le vendredi"""
+rest_0975,Le Grand Restaurant - Jean-François Piège,5,2,,,https://xn--jeanfranoispiege-jpb.com/le-grand-restaurant,2026-12-04,confirmed,"Site gives reservation times only: ""Réservations de 18h00 à 21h30 du lundi au mercredi et le samedi"", ""de 12h00 à 13h30 et de 19h00 à 21h30 le jeudi et le vendredi"""
+rest_0975,Le Grand Restaurant - Jean-François Piège,6,2,,,https://xn--jeanfranoispiege-jpb.com/le-grand-restaurant,2026-12-04,confirmed,"Site gives reservation times only: ""Réservations de 18h00 à 21h30 du lundi au mercredi et le samedi"", ""de 12h00 à 13h30 et de 19h00 à 21h30 le jeudi et le vendredi"""
+rest_0975,Le Grand Restaurant - Jean-François Piège,4,1,,,https://xn--jeanfranoispiege-jpb.com/le-grand-restaurant,2026-12-04,confirmed,"Site gives reservation times only: ""Réservations de 18h00 à 21h30 du lundi au mercredi et le samedi"", ""de 12h00 à 13h30 et de 19h00 à 21h30 le jeudi et le vendredi"""
+rest_0975,Le Grand Restaurant - Jean-François Piège,5,1,,,https://xn--jeanfranoispiege-jpb.com/le-grand-restaurant,2026-12-04,confirmed,"Site gives reservation times only: ""Réservations de 18h00 à 21h30 du lundi au mercredi et le samedi"", ""de 12h00 à 13h30 et de 19h00 à 21h30 le jeudi et le vendredi"""
+rest_1038,Le Jules Verne,1,1,12:00,13:45,https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne.html,2026-12-04,confirmed,"""Du lundi au dimanche De 12h à 13h45 et de 19h à 21h""; closed 14 July 2027"
+rest_1038,Le Jules Verne,1,2,19:00,21:00,https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne.html,2026-12-04,confirmed,"""Du lundi au dimanche De 12h à 13h45 et de 19h à 21h""; closed 14 July 2027"
+rest_1038,Le Jules Verne,2,1,12:00,13:45,https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne.html,2026-12-04,confirmed,"""Du lundi au dimanche De 12h à 13h45 et de 19h à 21h""; closed 14 July 2027"
+rest_1038,Le Jules Verne,2,2,19:00,21:00,https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne.html,2026-12-04,confirmed,"""Du lundi au dimanche De 12h à 13h45 et de 19h à 21h""; closed 14 July 2027"
+rest_1038,Le Jules Verne,3,1,12:00,13:45,https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne.html,2026-12-04,confirmed,"""Du lundi au dimanche De 12h à 13h45 et de 19h à 21h""; closed 14 July 2027"
+rest_1038,Le Jules Verne,3,2,19:00,21:00,https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne.html,2026-12-04,confirmed,"""Du lundi au dimanche De 12h à 13h45 et de 19h à 21h""; closed 14 July 2027"
+rest_1038,Le Jules Verne,4,1,12:00,13:45,https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne.html,2026-12-04,confirmed,"""Du lundi au dimanche De 12h à 13h45 et de 19h à 21h""; closed 14 July 2027"
+rest_1038,Le Jules Verne,4,2,19:00,21:00,https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne.html,2026-12-04,confirmed,"""Du lundi au dimanche De 12h à 13h45 et de 19h à 21h""; closed 14 July 2027"
+rest_1038,Le Jules Verne,5,1,12:00,13:45,https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne.html,2026-12-04,confirmed,"""Du lundi au dimanche De 12h à 13h45 et de 19h à 21h""; closed 14 July 2027"
+rest_1038,Le Jules Verne,5,2,19:00,21:00,https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne.html,2026-12-04,confirmed,"""Du lundi au dimanche De 12h à 13h45 et de 19h à 21h""; closed 14 July 2027"
+rest_1038,Le Jules Verne,6,1,12:00,13:45,https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne.html,2026-12-04,confirmed,"""Du lundi au dimanche De 12h à 13h45 et de 19h à 21h""; closed 14 July 2027"
+rest_1038,Le Jules Verne,6,2,19:00,21:00,https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne.html,2026-12-04,confirmed,"""Du lundi au dimanche De 12h à 13h45 et de 19h à 21h""; closed 14 July 2027"
+rest_1038,Le Jules Verne,7,1,12:00,13:45,https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne.html,2026-12-04,confirmed,"""Du lundi au dimanche De 12h à 13h45 et de 19h à 21h""; closed 14 July 2027"
+rest_1038,Le Jules Verne,7,2,19:00,21:00,https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne.html,2026-12-04,confirmed,"""Du lundi au dimanche De 12h à 13h45 et de 19h à 21h""; closed 14 July 2027"
+rest_1001,Le Sergent Recruteur,2,2,19:30,22:30,https://www.lesergentrecruteur.fr/,2026-12-04,confirmed,Reservation only
+rest_1001,Le Sergent Recruteur,3,1,12:30,14:30,https://www.lesergentrecruteur.fr/,2026-12-04,confirmed,Reservation only
+rest_1001,Le Sergent Recruteur,3,2,19:30,22:30,https://www.lesergentrecruteur.fr/,2026-12-04,confirmed,Reservation only
+rest_1001,Le Sergent Recruteur,4,1,12:30,14:30,https://www.lesergentrecruteur.fr/,2026-12-04,confirmed,Reservation only
+rest_1001,Le Sergent Recruteur,4,2,19:30,22:30,https://www.lesergentrecruteur.fr/,2026-12-04,confirmed,Reservation only
+rest_1001,Le Sergent Recruteur,5,1,12:30,14:30,https://www.lesergentrecruteur.fr/,2026-12-04,confirmed,Reservation only
+rest_1001,Le Sergent Recruteur,5,2,19:30,22:30,https://www.lesergentrecruteur.fr/,2026-12-04,confirmed,Reservation only
+rest_1001,Le Sergent Recruteur,6,1,12:30,14:30,https://www.lesergentrecruteur.fr/,2026-12-04,confirmed,Reservation only
+rest_1001,Le Sergent Recruteur,6,2,19:30,22:30,https://www.lesergentrecruteur.fr/,2026-12-04,confirmed,Reservation only
+rest_0976,Le Taillevent,2,1,12:00,13:30,https://www.letaillevent.com/,2026-12-04,confirmed,
+rest_0976,Le Taillevent,3,1,12:00,13:30,https://www.letaillevent.com/,2026-12-04,confirmed,
+rest_0976,Le Taillevent,4,1,12:00,13:30,https://www.letaillevent.com/,2026-12-04,confirmed,
+rest_0976,Le Taillevent,5,1,12:00,13:30,https://www.letaillevent.com/,2026-12-04,confirmed,
+rest_0976,Le Taillevent,1,2,19:15,21:00,https://www.letaillevent.com/,2026-12-04,confirmed,
+rest_0976,Le Taillevent,2,2,19:15,21:00,https://www.letaillevent.com/,2026-12-04,confirmed,
+rest_0976,Le Taillevent,3,2,19:15,21:00,https://www.letaillevent.com/,2026-12-04,confirmed,
+rest_0976,Le Taillevent,4,2,19:15,21:00,https://www.letaillevent.com/,2026-12-04,confirmed,
+rest_0976,Le Taillevent,5,2,19:15,21:00,https://www.letaillevent.com/,2026-12-04,confirmed,
+rest_0993,Le Violon d'Ingres,1,1,12:00,14:00,https://leviolondingres.paris/,2026-12-04,confirmed,"""Monday to Sunday 12pm-2pm | 6:30pm-10pm"" (translated page)"
+rest_0993,Le Violon d'Ingres,1,2,18:30,22:00,https://leviolondingres.paris/,2026-12-04,confirmed,"""Monday to Sunday 12pm-2pm | 6:30pm-10pm"" (translated page)"
+rest_0993,Le Violon d'Ingres,2,1,12:00,14:00,https://leviolondingres.paris/,2026-12-04,confirmed,"""Monday to Sunday 12pm-2pm | 6:30pm-10pm"" (translated page)"
+rest_0993,Le Violon d'Ingres,2,2,18:30,22:00,https://leviolondingres.paris/,2026-12-04,confirmed,"""Monday to Sunday 12pm-2pm | 6:30pm-10pm"" (translated page)"
+rest_0993,Le Violon d'Ingres,3,1,12:00,14:00,https://leviolondingres.paris/,2026-12-04,confirmed,"""Monday to Sunday 12pm-2pm | 6:30pm-10pm"" (translated page)"
+rest_0993,Le Violon d'Ingres,3,2,18:30,22:00,https://leviolondingres.paris/,2026-12-04,confirmed,"""Monday to Sunday 12pm-2pm | 6:30pm-10pm"" (translated page)"
+rest_0993,Le Violon d'Ingres,4,1,12:00,14:00,https://leviolondingres.paris/,2026-12-04,confirmed,"""Monday to Sunday 12pm-2pm | 6:30pm-10pm"" (translated page)"
+rest_0993,Le Violon d'Ingres,4,2,18:30,22:00,https://leviolondingres.paris/,2026-12-04,confirmed,"""Monday to Sunday 12pm-2pm | 6:30pm-10pm"" (translated page)"
+rest_0993,Le Violon d'Ingres,5,1,12:00,14:00,https://leviolondingres.paris/,2026-12-04,confirmed,"""Monday to Sunday 12pm-2pm | 6:30pm-10pm"" (translated page)"
+rest_0993,Le Violon d'Ingres,5,2,18:30,22:00,https://leviolondingres.paris/,2026-12-04,confirmed,"""Monday to Sunday 12pm-2pm | 6:30pm-10pm"" (translated page)"
+rest_0993,Le Violon d'Ingres,6,1,12:00,14:00,https://leviolondingres.paris/,2026-12-04,confirmed,"""Monday to Sunday 12pm-2pm | 6:30pm-10pm"" (translated page)"
+rest_0993,Le Violon d'Ingres,6,2,18:30,22:00,https://leviolondingres.paris/,2026-12-04,confirmed,"""Monday to Sunday 12pm-2pm | 6:30pm-10pm"" (translated page)"
+rest_0993,Le Violon d'Ingres,7,1,12:00,14:00,https://leviolondingres.paris/,2026-12-04,confirmed,"""Monday to Sunday 12pm-2pm | 6:30pm-10pm"" (translated page)"
+rest_0993,Le Violon d'Ingres,7,2,18:30,22:00,https://leviolondingres.paris/,2026-12-04,confirmed,"""Monday to Sunday 12pm-2pm | 6:30pm-10pm"" (translated page)"
+rest_1022,Lucas Carton,1,2,,,https://lucascarton.com/,2026-12-04,confirmed,"""Ouvert tous les soirs (7j/7) et à déjeuner du lundi au vendredi""; no clock times given for the restaurant (bar 19h to 2h)"
+rest_1022,Lucas Carton,2,2,,,https://lucascarton.com/,2026-12-04,confirmed,"""Ouvert tous les soirs (7j/7) et à déjeuner du lundi au vendredi""; no clock times given for the restaurant (bar 19h to 2h)"
+rest_1022,Lucas Carton,3,2,,,https://lucascarton.com/,2026-12-04,confirmed,"""Ouvert tous les soirs (7j/7) et à déjeuner du lundi au vendredi""; no clock times given for the restaurant (bar 19h to 2h)"
+rest_1022,Lucas Carton,4,2,,,https://lucascarton.com/,2026-12-04,confirmed,"""Ouvert tous les soirs (7j/7) et à déjeuner du lundi au vendredi""; no clock times given for the restaurant (bar 19h to 2h)"
+rest_1022,Lucas Carton,5,2,,,https://lucascarton.com/,2026-12-04,confirmed,"""Ouvert tous les soirs (7j/7) et à déjeuner du lundi au vendredi""; no clock times given for the restaurant (bar 19h to 2h)"
+rest_1022,Lucas Carton,6,2,,,https://lucascarton.com/,2026-12-04,confirmed,"""Ouvert tous les soirs (7j/7) et à déjeuner du lundi au vendredi""; no clock times given for the restaurant (bar 19h to 2h)"
+rest_1022,Lucas Carton,7,2,,,https://lucascarton.com/,2026-12-04,confirmed,"""Ouvert tous les soirs (7j/7) et à déjeuner du lundi au vendredi""; no clock times given for the restaurant (bar 19h to 2h)"
+rest_1022,Lucas Carton,1,1,,,https://lucascarton.com/,2026-12-04,confirmed,"""Ouvert tous les soirs (7j/7) et à déjeuner du lundi au vendredi""; no clock times given for the restaurant (bar 19h to 2h)"
+rest_1022,Lucas Carton,2,1,,,https://lucascarton.com/,2026-12-04,confirmed,"""Ouvert tous les soirs (7j/7) et à déjeuner du lundi au vendredi""; no clock times given for the restaurant (bar 19h to 2h)"
+rest_1022,Lucas Carton,3,1,,,https://lucascarton.com/,2026-12-04,confirmed,"""Ouvert tous les soirs (7j/7) et à déjeuner du lundi au vendredi""; no clock times given for the restaurant (bar 19h to 2h)"
+rest_1022,Lucas Carton,4,1,,,https://lucascarton.com/,2026-12-04,confirmed,"""Ouvert tous les soirs (7j/7) et à déjeuner du lundi au vendredi""; no clock times given for the restaurant (bar 19h to 2h)"
+rest_1022,Lucas Carton,5,1,,,https://lucascarton.com/,2026-12-04,confirmed,"""Ouvert tous les soirs (7j/7) et à déjeuner du lundi au vendredi""; no clock times given for the restaurant (bar 19h to 2h)"
+rest_0935,Maison Rostang,2,1,12:00,13:30,https://www.maisonrostang.com/,2026-12-04,confirmed,"""Service du mardi au samedi : déjeuner de 12h00 à 13h30 et dîner de 19h00 à 21h30"""
+rest_0935,Maison Rostang,2,2,19:00,21:30,https://www.maisonrostang.com/,2026-12-04,confirmed,"""Service du mardi au samedi : déjeuner de 12h00 à 13h30 et dîner de 19h00 à 21h30"""
+rest_0935,Maison Rostang,3,1,12:00,13:30,https://www.maisonrostang.com/,2026-12-04,confirmed,"""Service du mardi au samedi : déjeuner de 12h00 à 13h30 et dîner de 19h00 à 21h30"""
+rest_0935,Maison Rostang,3,2,19:00,21:30,https://www.maisonrostang.com/,2026-12-04,confirmed,"""Service du mardi au samedi : déjeuner de 12h00 à 13h30 et dîner de 19h00 à 21h30"""
+rest_0935,Maison Rostang,4,1,12:00,13:30,https://www.maisonrostang.com/,2026-12-04,confirmed,"""Service du mardi au samedi : déjeuner de 12h00 à 13h30 et dîner de 19h00 à 21h30"""
+rest_0935,Maison Rostang,4,2,19:00,21:30,https://www.maisonrostang.com/,2026-12-04,confirmed,"""Service du mardi au samedi : déjeuner de 12h00 à 13h30 et dîner de 19h00 à 21h30"""
+rest_0935,Maison Rostang,5,1,12:00,13:30,https://www.maisonrostang.com/,2026-12-04,confirmed,"""Service du mardi au samedi : déjeuner de 12h00 à 13h30 et dîner de 19h00 à 21h30"""
+rest_0935,Maison Rostang,5,2,19:00,21:30,https://www.maisonrostang.com/,2026-12-04,confirmed,"""Service du mardi au samedi : déjeuner de 12h00 à 13h30 et dîner de 19h00 à 21h30"""
+rest_0935,Maison Rostang,6,1,12:00,13:30,https://www.maisonrostang.com/,2026-12-04,confirmed,"""Service du mardi au samedi : déjeuner de 12h00 à 13h30 et dîner de 19h00 à 21h30"""
+rest_0935,Maison Rostang,6,2,19:00,21:30,https://www.maisonrostang.com/,2026-12-04,confirmed,"""Service du mardi au samedi : déjeuner de 12h00 à 13h30 et dîner de 19h00 à 21h30"""
+rest_0958,Maison Ruggieri Palais Royal,2,1,12:00,14:30,https://maisonruggieri.com/restaurant-au-palais-royal/,2026-12-04,confirmed,"""ouvert du mardi au vendredi midi de 12h a 14h30 et du lundi au vendredi soir de 19h a 22h30"""
+rest_0958,Maison Ruggieri Palais Royal,3,1,12:00,14:30,https://maisonruggieri.com/restaurant-au-palais-royal/,2026-12-04,confirmed,"""ouvert du mardi au vendredi midi de 12h a 14h30 et du lundi au vendredi soir de 19h a 22h30"""
+rest_0958,Maison Ruggieri Palais Royal,4,1,12:00,14:30,https://maisonruggieri.com/restaurant-au-palais-royal/,2026-12-04,confirmed,"""ouvert du mardi au vendredi midi de 12h a 14h30 et du lundi au vendredi soir de 19h a 22h30"""
+rest_0958,Maison Ruggieri Palais Royal,5,1,12:00,14:30,https://maisonruggieri.com/restaurant-au-palais-royal/,2026-12-04,confirmed,"""ouvert du mardi au vendredi midi de 12h a 14h30 et du lundi au vendredi soir de 19h a 22h30"""
+rest_0958,Maison Ruggieri Palais Royal,1,2,19:00,22:30,https://maisonruggieri.com/restaurant-au-palais-royal/,2026-12-04,confirmed,"""ouvert du mardi au vendredi midi de 12h a 14h30 et du lundi au vendredi soir de 19h a 22h30"""
+rest_0958,Maison Ruggieri Palais Royal,2,2,19:00,22:30,https://maisonruggieri.com/restaurant-au-palais-royal/,2026-12-04,confirmed,"""ouvert du mardi au vendredi midi de 12h a 14h30 et du lundi au vendredi soir de 19h a 22h30"""
+rest_0958,Maison Ruggieri Palais Royal,3,2,19:00,22:30,https://maisonruggieri.com/restaurant-au-palais-royal/,2026-12-04,confirmed,"""ouvert du mardi au vendredi midi de 12h a 14h30 et du lundi au vendredi soir de 19h a 22h30"""
+rest_0958,Maison Ruggieri Palais Royal,4,2,19:00,22:30,https://maisonruggieri.com/restaurant-au-palais-royal/,2026-12-04,confirmed,"""ouvert du mardi au vendredi midi de 12h a 14h30 et du lundi au vendredi soir de 19h a 22h30"""
+rest_0958,Maison Ruggieri Palais Royal,5,2,19:00,22:30,https://maisonruggieri.com/restaurant-au-palais-royal/,2026-12-04,confirmed,"""ouvert du mardi au vendredi midi de 12h a 14h30 et du lundi au vendredi soir de 19h a 22h30"""
+rest_1533,Mavrommatis,2,2,19:00,22:00,https://www.mavrommatis.com/le-mavrommatis/,2026-12-04,confirmed,Closed 1 to 11 January 2027
+rest_1533,Mavrommatis,3,2,19:00,22:00,https://www.mavrommatis.com/le-mavrommatis/,2026-12-04,confirmed,Closed 1 to 11 January 2027
+rest_1533,Mavrommatis,4,2,19:00,22:00,https://www.mavrommatis.com/le-mavrommatis/,2026-12-04,confirmed,Closed 1 to 11 January 2027
+rest_1533,Mavrommatis,5,2,19:00,22:00,https://www.mavrommatis.com/le-mavrommatis/,2026-12-04,confirmed,Closed 1 to 11 January 2027
+rest_1533,Mavrommatis,6,2,19:00,22:00,https://www.mavrommatis.com/le-mavrommatis/,2026-12-04,confirmed,Closed 1 to 11 January 2027
+rest_1533,Mavrommatis,5,1,12:00,13:30,https://www.mavrommatis.com/le-mavrommatis/,2026-12-04,confirmed,Closed 1 to 11 January 2027
+rest_1533,Mavrommatis,6,1,12:00,13:30,https://www.mavrommatis.com/le-mavrommatis/,2026-12-04,confirmed,Closed 1 to 11 January 2027
+rest_1015,Monsieur Dior by Yannick Alléno,1,1,11:45,15:30,https://www.dior.com/fr_fr/fashion/30-montaigne/le-restaurant-monsieur-dior,2026-12-04,confirmed,"""pour le déjeuner tous les jours de 11h45 à 15h30""; afternoon tea 16h-19h30 (Sunday until 19h) not recorded as a meal slot"
+rest_1015,Monsieur Dior by Yannick Alléno,2,1,11:45,15:30,https://www.dior.com/fr_fr/fashion/30-montaigne/le-restaurant-monsieur-dior,2026-12-04,confirmed,"""pour le déjeuner tous les jours de 11h45 à 15h30""; afternoon tea 16h-19h30 (Sunday until 19h) not recorded as a meal slot"
+rest_1015,Monsieur Dior by Yannick Alléno,3,1,11:45,15:30,https://www.dior.com/fr_fr/fashion/30-montaigne/le-restaurant-monsieur-dior,2026-12-04,confirmed,"""pour le déjeuner tous les jours de 11h45 à 15h30""; afternoon tea 16h-19h30 (Sunday until 19h) not recorded as a meal slot"
+rest_1015,Monsieur Dior by Yannick Alléno,4,1,11:45,15:30,https://www.dior.com/fr_fr/fashion/30-montaigne/le-restaurant-monsieur-dior,2026-12-04,confirmed,"""pour le déjeuner tous les jours de 11h45 à 15h30""; afternoon tea 16h-19h30 (Sunday until 19h) not recorded as a meal slot"
+rest_1015,Monsieur Dior by Yannick Alléno,5,1,11:45,15:30,https://www.dior.com/fr_fr/fashion/30-montaigne/le-restaurant-monsieur-dior,2026-12-04,confirmed,"""pour le déjeuner tous les jours de 11h45 à 15h30""; afternoon tea 16h-19h30 (Sunday until 19h) not recorded as a meal slot"
+rest_1015,Monsieur Dior by Yannick Alléno,6,1,11:45,15:30,https://www.dior.com/fr_fr/fashion/30-montaigne/le-restaurant-monsieur-dior,2026-12-04,confirmed,"""pour le déjeuner tous les jours de 11h45 à 15h30""; afternoon tea 16h-19h30 (Sunday until 19h) not recorded as a meal slot"
+rest_1015,Monsieur Dior by Yannick Alléno,7,1,11:45,15:30,https://www.dior.com/fr_fr/fashion/30-montaigne/le-restaurant-monsieur-dior,2026-12-04,confirmed,"""pour le déjeuner tous les jours de 11h45 à 15h30""; afternoon tea 16h-19h30 (Sunday until 19h) not recorded as a meal slot"
+rest_1534,Nomicos,2,1,12:00,14:30,https://www.nomicos.fr/infos,2026-12-04,confirmed,"""Ouvert du mardi au samedi, de 12h à 14h30 et de 19h à 22h30"""
+rest_1534,Nomicos,2,2,19:00,22:30,https://www.nomicos.fr/infos,2026-12-04,confirmed,"""Ouvert du mardi au samedi, de 12h à 14h30 et de 19h à 22h30"""
+rest_1534,Nomicos,3,1,12:00,14:30,https://www.nomicos.fr/infos,2026-12-04,confirmed,"""Ouvert du mardi au samedi, de 12h à 14h30 et de 19h à 22h30"""
+rest_1534,Nomicos,3,2,19:00,22:30,https://www.nomicos.fr/infos,2026-12-04,confirmed,"""Ouvert du mardi au samedi, de 12h à 14h30 et de 19h à 22h30"""
+rest_1534,Nomicos,4,1,12:00,14:30,https://www.nomicos.fr/infos,2026-12-04,confirmed,"""Ouvert du mardi au samedi, de 12h à 14h30 et de 19h à 22h30"""
+rest_1534,Nomicos,4,2,19:00,22:30,https://www.nomicos.fr/infos,2026-12-04,confirmed,"""Ouvert du mardi au samedi, de 12h à 14h30 et de 19h à 22h30"""
+rest_1534,Nomicos,5,1,12:00,14:30,https://www.nomicos.fr/infos,2026-12-04,confirmed,"""Ouvert du mardi au samedi, de 12h à 14h30 et de 19h à 22h30"""
+rest_1534,Nomicos,5,2,19:00,22:30,https://www.nomicos.fr/infos,2026-12-04,confirmed,"""Ouvert du mardi au samedi, de 12h à 14h30 et de 19h à 22h30"""
+rest_1534,Nomicos,6,1,12:00,14:30,https://www.nomicos.fr/infos,2026-12-04,confirmed,"""Ouvert du mardi au samedi, de 12h à 14h30 et de 19h à 22h30"""
+rest_1534,Nomicos,6,2,19:00,22:30,https://www.nomicos.fr/infos,2026-12-04,confirmed,"""Ouvert du mardi au samedi, de 12h à 14h30 et de 19h à 22h30"""
+rest_0953,Omar Dhiab,1,1,12:15,13:30,https://omardhiab.com/,2026-12-04,confirmed,"""Du lundi au vendredi 12h15-13h30 puis 19h30-21h00"""
+rest_0953,Omar Dhiab,1,2,19:30,21:00,https://omardhiab.com/,2026-12-04,confirmed,"""Du lundi au vendredi 12h15-13h30 puis 19h30-21h00"""
+rest_0953,Omar Dhiab,2,1,12:15,13:30,https://omardhiab.com/,2026-12-04,confirmed,"""Du lundi au vendredi 12h15-13h30 puis 19h30-21h00"""
+rest_0953,Omar Dhiab,2,2,19:30,21:00,https://omardhiab.com/,2026-12-04,confirmed,"""Du lundi au vendredi 12h15-13h30 puis 19h30-21h00"""
+rest_0953,Omar Dhiab,3,1,12:15,13:30,https://omardhiab.com/,2026-12-04,confirmed,"""Du lundi au vendredi 12h15-13h30 puis 19h30-21h00"""
+rest_0953,Omar Dhiab,3,2,19:30,21:00,https://omardhiab.com/,2026-12-04,confirmed,"""Du lundi au vendredi 12h15-13h30 puis 19h30-21h00"""
+rest_0953,Omar Dhiab,4,1,12:15,13:30,https://omardhiab.com/,2026-12-04,confirmed,"""Du lundi au vendredi 12h15-13h30 puis 19h30-21h00"""
+rest_0953,Omar Dhiab,4,2,19:30,21:00,https://omardhiab.com/,2026-12-04,confirmed,"""Du lundi au vendredi 12h15-13h30 puis 19h30-21h00"""
+rest_0953,Omar Dhiab,5,1,12:15,13:30,https://omardhiab.com/,2026-12-04,confirmed,"""Du lundi au vendredi 12h15-13h30 puis 19h30-21h00"""
+rest_0953,Omar Dhiab,5,2,19:30,21:00,https://omardhiab.com/,2026-12-04,confirmed,"""Du lundi au vendredi 12h15-13h30 puis 19h30-21h00"""

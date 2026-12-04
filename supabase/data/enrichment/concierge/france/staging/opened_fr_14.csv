@@ -1,0 +1,5 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1517,L'Atlantide 1874 - Maison Guého,2015-01-01,year,"En 2015, après plus de 10 ans d'attente et un 1 an de rénovation, L'Atlantide à déménagé au Manoir de l'Hermitage",https://www.atlantide1874.fr/jean-yves-gueho/,2026-12-04,confirmed,Date of the move to the current house and name; the original L Atlantide opened earlier (star in 1999 per same page)
+rest_1518,Le Manoir de la Régate,1995-01-01,year,"Depuis 1995, Le Manoir de la Régate habite une ancienne guinguette des bords de l'Erdre",https://www.manoirdelaregate.com/le-restaurant/,2026-12-04,confirmed,
+rest_1290,L'Aromate,2018-01-01,year,"Since 2018, the address of 2 Rue Gustave Deloye has become the new home of starred chef Mickaël Gracieux",https://laromate.fr/en/restaurant-aromate-nice-mickael-gracieux-english/,2026-12-04,confirmed,English page of own site
+rest_1524,Jérôme Nutile,2015-03-01,month,Le Chef a ouvert son propre Restaurant Gastronomique en Mars 2015,https://www.jerome-nutile.com/fr/restaurant.html,2026-12-04,confirmed,

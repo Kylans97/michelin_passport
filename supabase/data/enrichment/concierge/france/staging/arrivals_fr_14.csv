@@ -1,0 +1,35 @@
+restaurant_code,name,weekday,slot,wording,first_time,last_time,quote,source_url,checked_on,certainty,notes
+rest_1096,Il Cortile,2,1,start,12:00,,À partir de 12:00 pour le déjeuner,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,
+rest_1096,Il Cortile,3,1,start,12:00,,À partir de 12:00 pour le déjeuner,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,
+rest_1096,Il Cortile,4,1,start,12:00,,À partir de 12:00 pour le déjeuner,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,
+rest_1096,Il Cortile,5,1,start,12:00,,À partir de 12:00 pour le déjeuner,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,
+rest_1096,Il Cortile,6,1,start,12:00,,À partir de 12:00 pour le déjeuner,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,
+rest_1096,Il Cortile,2,2,start,19:30,,à partir de 19:30 pour le dîner,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,
+rest_1096,Il Cortile,3,2,start,19:30,,à partir de 19:30 pour le dîner,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,
+rest_1096,Il Cortile,4,2,start,19:30,,à partir de 19:30 pour le dîner,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,
+rest_1096,Il Cortile,5,2,start,19:30,,à partir de 19:30 pour le dîner,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,
+rest_1096,Il Cortile,6,2,start,19:30,,à partir de 19:30 pour le dîner,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,
+rest_1519,Les Cadets,2,2,start,19:15,,le soir à partir de 19h15,https://www.restaurantlescadets.fr/,2026-12-04,confirmed,
+rest_1519,Les Cadets,3,2,start,19:15,,le soir à partir de 19h15,https://www.restaurantlescadets.fr/,2026-12-04,confirmed,
+rest_1519,Les Cadets,4,2,start,19:15,,le soir à partir de 19h15,https://www.restaurantlescadets.fr/,2026-12-04,confirmed,
+rest_1519,Les Cadets,5,2,start,19:15,,le soir à partir de 19h15,https://www.restaurantlescadets.fr/,2026-12-04,confirmed,
+rest_1425,La Table Lionel Giraud,2,1,arrival,12:00,12:45,Déjeuner | Arrivées de 12h à 12h45,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,
+rest_1425,La Table Lionel Giraud,3,1,arrival,12:00,12:45,Déjeuner | Arrivées de 12h à 12h45,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,
+rest_1425,La Table Lionel Giraud,4,1,arrival,12:00,12:45,Déjeuner | Arrivées de 12h à 12h45,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,
+rest_1425,La Table Lionel Giraud,5,1,arrival,12:00,12:45,Déjeuner | Arrivées de 12h à 12h45,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,
+rest_1425,La Table Lionel Giraud,6,1,arrival,12:00,12:45,Déjeuner | Arrivées de 12h à 12h45,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,
+rest_1425,La Table Lionel Giraud,2,2,arrival,19:30,20:30,Dîner | Arrivées de 19h30 à 20h30,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,
+rest_1425,La Table Lionel Giraud,3,2,arrival,19:30,20:30,Dîner | Arrivées de 19h30 à 20h30,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,
+rest_1425,La Table Lionel Giraud,4,2,arrival,19:30,20:30,Dîner | Arrivées de 19h30 à 20h30,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,
+rest_1425,La Table Lionel Giraud,5,2,arrival,19:30,20:30,Dîner | Arrivées de 19h30 à 20h30,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,
+rest_1425,La Table Lionel Giraud,6,2,arrival,19:30,20:30,Dîner | Arrivées de 19h30 à 20h30,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,
+rest_1288,Épicentre,4,2,start,19:30,,Le voyage commence à 19h30,https://restaurant-epicentre.com/epicentre.html,2026-12-04,confirmed,
+rest_1288,Épicentre,5,2,start,19:30,,Le voyage commence à 19h30,https://restaurant-epicentre.com/epicentre.html,2026-12-04,confirmed,
+rest_1288,Épicentre,6,2,start,19:30,,Le voyage commence à 19h30,https://restaurant-epicentre.com/epicentre.html,2026-12-04,confirmed,
+rest_1288,Épicentre,7,2,start,19:30,,Le voyage commence à 19h30,https://restaurant-epicentre.com/epicentre.html,2026-12-04,confirmed,
+rest_1288,Épicentre,1,2,start,19:30,,Le voyage commence à 19h30,https://restaurant-epicentre.com/epicentre.html,2026-12-04,confirmed,
+rest_1286,Le Chantecler,3,2,arrival,19:00,21:30,Réservations de 19h00 à 21h30,https://www.lenegresco.com/restaurants/le-chantecler,2026-12-04,confirmed,Reservation window
+rest_1286,Le Chantecler,4,2,arrival,19:00,21:30,Réservations de 19h00 à 21h30,https://www.lenegresco.com/restaurants/le-chantecler,2026-12-04,confirmed,Reservation window
+rest_1286,Le Chantecler,5,2,arrival,19:00,21:30,Réservations de 19h00 à 21h30,https://www.lenegresco.com/restaurants/le-chantecler,2026-12-04,confirmed,Reservation window
+rest_1286,Le Chantecler,6,2,arrival,19:00,21:30,Réservations de 19h00 à 21h30,https://www.lenegresco.com/restaurants/le-chantecler,2026-12-04,confirmed,Reservation window
+rest_1286,Le Chantecler,7,2,arrival,19:00,21:30,Réservations de 19h00 à 21h30,https://www.lenegresco.com/restaurants/le-chantecler,2026-12-04,confirmed,Reservation window

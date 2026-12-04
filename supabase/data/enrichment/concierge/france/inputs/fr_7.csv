@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_1070,L'Essentiel,Deauville,FR,https://lessentieldeauville.com/,1,yes,yes,yes
+rest_1069,Maximin Hellio,Deauville,FR,https://www.maximinhellio.fr,1,yes,yes,yes
+rest_0900,Les Voiles d'Or,Dieppe,FR,,1,yes,yes,yes
+rest_1106,CIBO,Dijon,FR,https://www.cibo.restaurant,1,yes,yes,yes
+rest_1107,L'Aspérule,Dijon,FR,https://restaurant-asperule.fr/,1,yes,yes,yes
+rest_1109,La Maison des Cariatides,Dijon,FR,https://www.maisondescariatides.com,1,yes,yes,yes
+rest_1104,Loiseau des Ducs,Dijon,FR,https://www.bernard-loiseau.com/,1,yes,yes,yes
+rest_1108,Origine,Dijon,FR,https://restaurantorigine.fr,1,yes,yes,yes
+rest_1105,William Frachot,Dijon,FR,https://www.chapeau-rouge.fr/fr/restaurant-gastronomique-dijon,2,yes,yes,yes
+rest_1468,Pourquoi Pas,Dinard,FR,https://www.castelbrac.com/,1,yes,yes,yes
+rest_1121,La Chaumière,Dole,FR,https://www.lachaumiere-dole.fr,1,yes,yes,yes
+rest_1469,Ô Flaveurs,Douvaine,FR,https://oflaveurs.com/,1,yes,yes,yes
+rest_1053,Au Gourmet,Drusenheim,FR,https://www.au-gourmet.fr/,1,yes,yes,yes
+rest_1576,Saisons,Écully,FR,https://www.saisons-restaurant.fr,1,yes,yes,yes
+rest_1094,L'Orchidée,Ensisheim,FR,https://www.hotelrestaurant-lorchidee.fr,1,yes,yes,yes
+rest_1074,Les Ducs de Lorraine,Épinal,FR,https://www.restaurant-ducsdelorraine.com/,1,yes,yes,yes
+rest_1358,Choko Ona,Espelette,FR,https://choko-ona.fr/,1,yes,yes,yes
+rest_0924,L'Orée de la Forêt,Étouy,FR,https://www.loreedelaforet.fr,1,yes,yes,yes
+rest_1344,L'Orangerie,Eugénie-les-Bains,FR,https://lespresdeugenie.com/les-tables/lorangerie/,1,yes,yes,yes
+rest_1343,Les Prés d'Eugénie - Michel Guérard,Eugénie-les-Bains,FR,https://lespresdeugenie.com/les-tables/restaurant-etoile-michel-guerard/,3,yes,yes,yes
+rest_1577,Les Fresques - Hôtel Royal,Évian-les-Bains,FR,https://hotel-royal.evianresort.com/,1,yes,yes,yes
+rest_1279,Château Eza,Èze,FR,https://www.chateaueza.com/,1,yes,yes,yes
+rest_1283,La Chèvre d'Or,Èze,FR,https://www.chevredor.fr/restaurant-gastronomique-chevre-dor/,2,yes,yes,yes
+rest_1277,La Table du Cap Estel,Èze-Bord-de-Mer,FR,https://www.capestel.com,1,yes,yes,yes
+rest_1470,Toya,Faulquemont,FR,https://toya-restaurant.fr/,1,yes,yes,yes

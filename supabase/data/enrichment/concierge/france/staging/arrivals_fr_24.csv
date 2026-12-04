@@ -1,0 +1,30 @@
+restaurant_code,name,weekday,slot,wording,first_time,last_time,quote,source_url,checked_on,certainty,notes
+rest_1115,La Pomme d'Or,3,1,arrival,12:15,13:00,Déjeuner Mercredi - Dimanche 12h15 - 13h00,https://lapommedorsancerre.fr/,2026-12-04,confirmed,"read as arrival window; Menu Argoat ""n'est plus servi après 12h45 et 20h15"""
+rest_1115,La Pomme d'Or,4,1,arrival,12:15,13:00,Déjeuner Mercredi - Dimanche 12h15 - 13h00,https://lapommedorsancerre.fr/,2026-12-04,confirmed,"read as arrival window; Menu Argoat ""n'est plus servi après 12h45 et 20h15"""
+rest_1115,La Pomme d'Or,5,1,arrival,12:15,13:00,Déjeuner Mercredi - Dimanche 12h15 - 13h00,https://lapommedorsancerre.fr/,2026-12-04,confirmed,"read as arrival window; Menu Argoat ""n'est plus servi après 12h45 et 20h15"""
+rest_1115,La Pomme d'Or,6,1,arrival,12:15,13:00,Déjeuner Mercredi - Dimanche 12h15 - 13h00,https://lapommedorsancerre.fr/,2026-12-04,confirmed,"read as arrival window; Menu Argoat ""n'est plus servi après 12h45 et 20h15"""
+rest_1115,La Pomme d'Or,7,1,arrival,12:15,13:00,Déjeuner Mercredi - Dimanche 12h15 - 13h00,https://lapommedorsancerre.fr/,2026-12-04,confirmed,"read as arrival window; Menu Argoat ""n'est plus servi après 12h45 et 20h15"""
+rest_1115,La Pomme d'Or,3,2,arrival,19:30,20:30,Dîner Mercredi - Samedi 19h30 - 20h30,https://lapommedorsancerre.fr/,2026-12-04,confirmed,read as arrival window
+rest_1115,La Pomme d'Or,4,2,arrival,19:30,20:30,Dîner Mercredi - Samedi 19h30 - 20h30,https://lapommedorsancerre.fr/,2026-12-04,confirmed,read as arrival window
+rest_1115,La Pomme d'Or,5,2,arrival,19:30,20:30,Dîner Mercredi - Samedi 19h30 - 20h30,https://lapommedorsancerre.fr/,2026-12-04,confirmed,read as arrival window
+rest_1115,La Pomme d'Or,6,2,arrival,19:30,20:30,Dîner Mercredi - Samedi 19h30 - 20h30,https://lapommedorsancerre.fr/,2026-12-04,confirmed,read as arrival window
+rest_1347,Villa de l'Étang Blanc,4,1,arrival,12:00,13:00,Prise de réservations: de 12h à 13h le midi,https://www.villaetangblanc.fr/fr/la-carte,2026-12-04,confirmed,winter schedule Nov 2026 to Jan 2027
+rest_1347,Villa de l'Étang Blanc,5,1,arrival,12:00,13:00,Prise de réservations: de 12h à 13h le midi,https://www.villaetangblanc.fr/fr/la-carte,2026-12-04,confirmed,winter schedule Nov 2026 to Jan 2027
+rest_1347,Villa de l'Étang Blanc,6,1,arrival,12:00,13:00,Prise de réservations: de 12h à 13h le midi,https://www.villaetangblanc.fr/fr/la-carte,2026-12-04,confirmed,winter schedule Nov 2026 to Jan 2027
+rest_1347,Villa de l'Étang Blanc,7,1,arrival,12:00,13:00,Prise de réservations: de 12h à 13h le midi,https://www.villaetangblanc.fr/fr/la-carte,2026-12-04,confirmed,winter schedule Nov 2026 to Jan 2027
+rest_1347,Villa de l'Étang Blanc,4,2,arrival,19:15,20:15,et de 19h15 à 20h15 le soir,https://www.villaetangblanc.fr/fr/la-carte,2026-12-04,confirmed,winter schedule Nov 2026 to Jan 2027
+rest_1347,Villa de l'Étang Blanc,5,2,arrival,19:15,20:15,et de 19h15 à 20h15 le soir,https://www.villaetangblanc.fr/fr/la-carte,2026-12-04,confirmed,winter schedule Nov 2026 to Jan 2027
+rest_1347,Villa de l'Étang Blanc,6,2,arrival,19:15,20:15,et de 19h15 à 20h15 le soir,https://www.villaetangblanc.fr/fr/la-carte,2026-12-04,confirmed,winter schedule Nov 2026 to Jan 2027
+rest_1059,Guillaume Scheer - Les Plaisirs Gourmands,3,1,arrival,12:00,12:45,Du mercredi au samedi au déjeuner et au dîner 12h – 12H45 et 19h – 20h,https://les-plaisirs-gourmands.com/contact/,2026-12-04,confirmed,read as arrival window
+rest_1059,Guillaume Scheer - Les Plaisirs Gourmands,3,2,arrival,19:00,20:00,Du mercredi au samedi au déjeuner et au dîner 12h – 12H45 et 19h – 20h,https://les-plaisirs-gourmands.com/contact/,2026-12-04,confirmed,read as arrival window
+rest_1059,Guillaume Scheer - Les Plaisirs Gourmands,4,1,arrival,12:00,12:45,Du mercredi au samedi au déjeuner et au dîner 12h – 12H45 et 19h – 20h,https://les-plaisirs-gourmands.com/contact/,2026-12-04,confirmed,read as arrival window
+rest_1059,Guillaume Scheer - Les Plaisirs Gourmands,4,2,arrival,19:00,20:00,Du mercredi au samedi au déjeuner et au dîner 12h – 12H45 et 19h – 20h,https://les-plaisirs-gourmands.com/contact/,2026-12-04,confirmed,read as arrival window
+rest_1059,Guillaume Scheer - Les Plaisirs Gourmands,5,1,arrival,12:00,12:45,Du mercredi au samedi au déjeuner et au dîner 12h – 12H45 et 19h – 20h,https://les-plaisirs-gourmands.com/contact/,2026-12-04,confirmed,read as arrival window
+rest_1059,Guillaume Scheer - Les Plaisirs Gourmands,5,2,arrival,19:00,20:00,Du mercredi au samedi au déjeuner et au dîner 12h – 12H45 et 19h – 20h,https://les-plaisirs-gourmands.com/contact/,2026-12-04,confirmed,read as arrival window
+rest_1059,Guillaume Scheer - Les Plaisirs Gourmands,6,1,arrival,12:00,12:45,Du mercredi au samedi au déjeuner et au dîner 12h – 12H45 et 19h – 20h,https://les-plaisirs-gourmands.com/contact/,2026-12-04,confirmed,read as arrival window
+rest_1059,Guillaume Scheer - Les Plaisirs Gourmands,6,2,arrival,19:00,20:00,Du mercredi au samedi au déjeuner et au dîner 12h – 12H45 et 19h – 20h,https://les-plaisirs-gourmands.com/contact/,2026-12-04,confirmed,read as arrival window
+rest_1062,Umami,4,2,arrival,19:30,20:30,Ouvert le soir du jeudi au lundi de 19h30 à 20h30,https://www.restaurant-umami.com/,2026-12-04,confirmed,read as arrival window
+rest_1062,Umami,5,2,arrival,19:30,20:30,Ouvert le soir du jeudi au lundi de 19h30 à 20h30,https://www.restaurant-umami.com/,2026-12-04,confirmed,read as arrival window
+rest_1062,Umami,6,2,arrival,19:30,20:30,Ouvert le soir du jeudi au lundi de 19h30 à 20h30,https://www.restaurant-umami.com/,2026-12-04,confirmed,read as arrival window
+rest_1062,Umami,7,2,arrival,19:30,20:30,Ouvert le soir du jeudi au lundi de 19h30 à 20h30,https://www.restaurant-umami.com/,2026-12-04,confirmed,read as arrival window
+rest_1062,Umami,1,2,arrival,19:30,20:30,Ouvert le soir du jeudi au lundi de 19h30 à 20h30,https://www.restaurant-umami.com/,2026-12-04,confirmed,read as arrival window

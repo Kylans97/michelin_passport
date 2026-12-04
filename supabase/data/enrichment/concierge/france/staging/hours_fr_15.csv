@@ -1,0 +1,187 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_1251,Rouge,3,2,19:00,21:30,https://www.margaret-hotelchouleur.com/restaurants/restaurant-nimes/,2026-12-04,confirmed,"Site: ""Du mercredi au samedi au dîner. Service de 19h à 21h30."""
+rest_1251,Rouge,4,2,19:00,21:30,https://www.margaret-hotelchouleur.com/restaurants/restaurant-nimes/,2026-12-04,confirmed,"Site: ""Du mercredi au samedi au dîner. Service de 19h à 21h30."""
+rest_1251,Rouge,5,2,19:00,21:30,https://www.margaret-hotelchouleur.com/restaurants/restaurant-nimes/,2026-12-04,confirmed,"Site: ""Du mercredi au samedi au dîner. Service de 19h à 21h30."""
+rest_1251,Rouge,6,2,19:00,21:30,https://www.margaret-hotelchouleur.com/restaurants/restaurant-nimes/,2026-12-04,confirmed,"Site: ""Du mercredi au samedi au dîner. Service de 19h à 21h30."""
+rest_1252,Skab,2,1,,,https://www.restaurant-skab.fr/reservations/,2026-12-04,confirmed,Site lists lunch Tuesday to Saturday without clock times; Menu Inspiration orders until 12h45 at lunch.
+rest_1252,Skab,3,1,,,https://www.restaurant-skab.fr/reservations/,2026-12-04,confirmed,Site lists lunch Tuesday to Saturday without clock times; Menu Inspiration orders until 12h45 at lunch.
+rest_1252,Skab,4,1,,,https://www.restaurant-skab.fr/reservations/,2026-12-04,confirmed,Site lists lunch Tuesday to Saturday without clock times; Menu Inspiration orders until 12h45 at lunch.
+rest_1252,Skab,5,1,,,https://www.restaurant-skab.fr/reservations/,2026-12-04,confirmed,Site lists lunch Tuesday to Saturday without clock times; Menu Inspiration orders until 12h45 at lunch.
+rest_1252,Skab,6,1,,,https://www.restaurant-skab.fr/reservations/,2026-12-04,confirmed,Site lists lunch Tuesday to Saturday without clock times; Menu Inspiration orders until 12h45 at lunch.
+rest_1252,Skab,3,2,,,https://www.restaurant-skab.fr/reservations/,2026-12-04,confirmed,"Site lists dinner Wednesday, Friday and Saturday without clock times; Menu Inspiration orders until 20h45 at dinner."
+rest_1252,Skab,5,2,,,https://www.restaurant-skab.fr/reservations/,2026-12-04,confirmed,"Site lists dinner Wednesday, Friday and Saturday without clock times; Menu Inspiration orders until 20h45 at dinner."
+rest_1252,Skab,6,2,,,https://www.restaurant-skab.fr/reservations/,2026-12-04,confirmed,"Site lists dinner Wednesday, Friday and Saturday without clock times; Menu Inspiration orders until 20h45 at dinner."
+rest_1523,Auberge du Pont d'Acigné,3,1,12:00,15:00,https://lepontdacigne.com/,2026-12-04,confirmed,"Site: lunch 'ouvert de 12h à 13h30', closes 15h; dinner 'de 19h à 21h30', closes at midnight. Closed first Wednesday of each month."
+rest_1523,Auberge du Pont d'Acigné,4,1,12:00,15:00,https://lepontdacigne.com/,2026-12-04,confirmed,"Site: lunch 'ouvert de 12h à 13h30', closes 15h; dinner 'de 19h à 21h30', closes at midnight. Closed first Wednesday of each month."
+rest_1523,Auberge du Pont d'Acigné,5,1,12:00,15:00,https://lepontdacigne.com/,2026-12-04,confirmed,"Site: lunch 'ouvert de 12h à 13h30', closes 15h; dinner 'de 19h à 21h30', closes at midnight. Closed first Wednesday of each month."
+rest_1523,Auberge du Pont d'Acigné,6,1,12:00,15:00,https://lepontdacigne.com/,2026-12-04,confirmed,"Site: lunch 'ouvert de 12h à 13h30', closes 15h; dinner 'de 19h à 21h30', closes at midnight. Closed first Wednesday of each month."
+rest_1523,Auberge du Pont d'Acigné,7,1,12:00,15:00,https://lepontdacigne.com/,2026-12-04,confirmed,"Site: lunch 'ouvert de 12h à 13h30', closes 15h; dinner 'de 19h à 21h30', closes at midnight. Closed first Wednesday of each month."
+rest_1523,Auberge du Pont d'Acigné,3,2,19:00,00:00,https://lepontdacigne.com/,2026-12-04,confirmed,"Site: lunch 'ouvert de 12h à 13h30', closes 15h; dinner 'de 19h à 21h30', closes at midnight. Closed first Wednesday of each month."
+rest_1523,Auberge du Pont d'Acigné,4,2,19:00,00:00,https://lepontdacigne.com/,2026-12-04,confirmed,"Site: lunch 'ouvert de 12h à 13h30', closes 15h; dinner 'de 19h à 21h30', closes at midnight. Closed first Wednesday of each month."
+rest_1523,Auberge du Pont d'Acigné,5,2,19:00,00:00,https://lepontdacigne.com/,2026-12-04,confirmed,"Site: lunch 'ouvert de 12h à 13h30', closes 15h; dinner 'de 19h à 21h30', closes at midnight. Closed first Wednesday of each month."
+rest_1523,Auberge du Pont d'Acigné,6,2,19:00,00:00,https://lepontdacigne.com/,2026-12-04,confirmed,"Site: lunch 'ouvert de 12h à 13h30', closes 15h; dinner 'de 19h à 21h30', closes at midnight. Closed first Wednesday of each month."
+rest_1068,La Fourchette des Ducs,3,2,,,https://lafourchettedesducs.com/,2026-12-04,confirmed,"Site: ""Ouvert Le soir du mercredi au samedi et le dimanche midi."" No clock times."
+rest_1068,La Fourchette des Ducs,4,2,,,https://lafourchettedesducs.com/,2026-12-04,confirmed,"Site: ""Ouvert Le soir du mercredi au samedi et le dimanche midi."" No clock times."
+rest_1068,La Fourchette des Ducs,5,2,,,https://lafourchettedesducs.com/,2026-12-04,confirmed,"Site: ""Ouvert Le soir du mercredi au samedi et le dimanche midi."" No clock times."
+rest_1068,La Fourchette des Ducs,6,2,,,https://lafourchettedesducs.com/,2026-12-04,confirmed,"Site: ""Ouvert Le soir du mercredi au samedi et le dimanche midi."" No clock times."
+rest_1068,La Fourchette des Ducs,7,1,,,https://lafourchettedesducs.com/,2026-12-04,confirmed,"Site: ""Ouvert Le soir du mercredi au samedi et le dimanche midi."" No clock times."
+rest_1067,Thierry Schwartz - Table Naturelle,3,1,,,https://www.thierry-schwartz.fr/menus-reservation/,2026-12-04,unclear,"Only stated: Menu Abor'table ""Disponible au déjeuner du mercredi au vendredi""; no opening hours or full opening days found on pages read."
+rest_1067,Thierry Schwartz - Table Naturelle,4,1,,,https://www.thierry-schwartz.fr/menus-reservation/,2026-12-04,unclear,"Only stated: Menu Abor'table ""Disponible au déjeuner du mercredi au vendredi""; no opening hours or full opening days found on pages read."
+rest_1067,Thierry Schwartz - Table Naturelle,5,1,,,https://www.thierry-schwartz.fr/menus-reservation/,2026-12-04,unclear,"Only stated: Menu Abor'table ""Disponible au déjeuner du mercredi au vendredi""; no opening hours or full opening days found on pages read."
+rest_1526,Château d'Origny,3,1,,,https://www.chateaudorigny.com/fr/,2026-12-04,confirmed,"Site: ""Ouvert du mercredi au samedi midi et soir, ainsi que le dimanche midi, sur réservation uniquement."" No clock times."
+rest_1526,Château d'Origny,4,1,,,https://www.chateaudorigny.com/fr/,2026-12-04,confirmed,"Site: ""Ouvert du mercredi au samedi midi et soir, ainsi que le dimanche midi, sur réservation uniquement."" No clock times."
+rest_1526,Château d'Origny,5,1,,,https://www.chateaudorigny.com/fr/,2026-12-04,confirmed,"Site: ""Ouvert du mercredi au samedi midi et soir, ainsi que le dimanche midi, sur réservation uniquement."" No clock times."
+rest_1526,Château d'Origny,6,1,,,https://www.chateaudorigny.com/fr/,2026-12-04,confirmed,"Site: ""Ouvert du mercredi au samedi midi et soir, ainsi que le dimanche midi, sur réservation uniquement."" No clock times."
+rest_1526,Château d'Origny,7,1,,,https://www.chateaudorigny.com/fr/,2026-12-04,confirmed,"Site: ""Ouvert du mercredi au samedi midi et soir, ainsi que le dimanche midi, sur réservation uniquement."" No clock times."
+rest_1526,Château d'Origny,3,2,,,https://www.chateaudorigny.com/fr/,2026-12-04,confirmed,"Site: ""Ouvert du mercredi au samedi midi et soir, ainsi que le dimanche midi, sur réservation uniquement."" No clock times."
+rest_1526,Château d'Origny,4,2,,,https://www.chateaudorigny.com/fr/,2026-12-04,confirmed,"Site: ""Ouvert du mercredi au samedi midi et soir, ainsi que le dimanche midi, sur réservation uniquement."" No clock times."
+rest_1526,Château d'Origny,5,2,,,https://www.chateaudorigny.com/fr/,2026-12-04,confirmed,"Site: ""Ouvert du mercredi au samedi midi et soir, ainsi que le dimanche midi, sur réservation uniquement."" No clock times."
+rest_1526,Château d'Origny,6,2,,,https://www.chateaudorigny.com/fr/,2026-12-04,confirmed,"Site: ""Ouvert du mercredi au samedi midi et soir, ainsi que le dimanche midi, sur réservation uniquement."" No clock times."
+rest_1409,Troisgros - Le Bois sans Feuilles,4,1,,,https://www.troisgros.fr/le-bois-sans-feuilles/,2026-12-04,confirmed,"Site: closed Monday, Tuesday and Wednesday lunch; no opening clock times; last seating 13h00 lunch and 21h00 dinner. Annual closure 21 Dec 2026 to 13 Jan 2027."
+rest_1409,Troisgros - Le Bois sans Feuilles,5,1,,,https://www.troisgros.fr/le-bois-sans-feuilles/,2026-12-04,confirmed,"Site: closed Monday, Tuesday and Wednesday lunch; no opening clock times; last seating 13h00 lunch and 21h00 dinner. Annual closure 21 Dec 2026 to 13 Jan 2027."
+rest_1409,Troisgros - Le Bois sans Feuilles,6,1,,,https://www.troisgros.fr/le-bois-sans-feuilles/,2026-12-04,confirmed,"Site: closed Monday, Tuesday and Wednesday lunch; no opening clock times; last seating 13h00 lunch and 21h00 dinner. Annual closure 21 Dec 2026 to 13 Jan 2027."
+rest_1409,Troisgros - Le Bois sans Feuilles,7,1,,,https://www.troisgros.fr/le-bois-sans-feuilles/,2026-12-04,confirmed,"Site: closed Monday, Tuesday and Wednesday lunch; no opening clock times; last seating 13h00 lunch and 21h00 dinner. Annual closure 21 Dec 2026 to 13 Jan 2027."
+rest_1409,Troisgros - Le Bois sans Feuilles,3,2,,,https://www.troisgros.fr/le-bois-sans-feuilles/,2026-12-04,confirmed,"Site: closed Monday, Tuesday and Wednesday lunch; no opening clock times; last seating 13h00 lunch and 21h00 dinner. Annual closure 21 Dec 2026 to 13 Jan 2027."
+rest_1409,Troisgros - Le Bois sans Feuilles,4,2,,,https://www.troisgros.fr/le-bois-sans-feuilles/,2026-12-04,confirmed,"Site: closed Monday, Tuesday and Wednesday lunch; no opening clock times; last seating 13h00 lunch and 21h00 dinner. Annual closure 21 Dec 2026 to 13 Jan 2027."
+rest_1409,Troisgros - Le Bois sans Feuilles,5,2,,,https://www.troisgros.fr/le-bois-sans-feuilles/,2026-12-04,confirmed,"Site: closed Monday, Tuesday and Wednesday lunch; no opening clock times; last seating 13h00 lunch and 21h00 dinner. Annual closure 21 Dec 2026 to 13 Jan 2027."
+rest_1409,Troisgros - Le Bois sans Feuilles,6,2,,,https://www.troisgros.fr/le-bois-sans-feuilles/,2026-12-04,confirmed,"Site: closed Monday, Tuesday and Wednesday lunch; no opening clock times; last seating 13h00 lunch and 21h00 dinner. Annual closure 21 Dec 2026 to 13 Jan 2027."
+rest_1409,Troisgros - Le Bois sans Feuilles,7,2,,,https://www.troisgros.fr/le-bois-sans-feuilles/,2026-12-04,confirmed,"Site: closed Monday, Tuesday and Wednesday lunch; no opening clock times; last seating 13h00 lunch and 21h00 dinner. Annual closure 21 Dec 2026 to 13 Jan 2027."
+rest_0998,114 Faubourg,1,1,12:00,14:00,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,2026-12-04,unclear,"Page lists lunch daily 12h00 to 14h00 and dinner daily 19h00 to 22h00, but also states the restaurant is temporarily closed until further notice."
+rest_0998,114 Faubourg,2,1,12:00,14:00,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,2026-12-04,unclear,"Page lists lunch daily 12h00 to 14h00 and dinner daily 19h00 to 22h00, but also states the restaurant is temporarily closed until further notice."
+rest_0998,114 Faubourg,3,1,12:00,14:00,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,2026-12-04,unclear,"Page lists lunch daily 12h00 to 14h00 and dinner daily 19h00 to 22h00, but also states the restaurant is temporarily closed until further notice."
+rest_0998,114 Faubourg,4,1,12:00,14:00,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,2026-12-04,unclear,"Page lists lunch daily 12h00 to 14h00 and dinner daily 19h00 to 22h00, but also states the restaurant is temporarily closed until further notice."
+rest_0998,114 Faubourg,5,1,12:00,14:00,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,2026-12-04,unclear,"Page lists lunch daily 12h00 to 14h00 and dinner daily 19h00 to 22h00, but also states the restaurant is temporarily closed until further notice."
+rest_0998,114 Faubourg,6,1,12:00,14:00,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,2026-12-04,unclear,"Page lists lunch daily 12h00 to 14h00 and dinner daily 19h00 to 22h00, but also states the restaurant is temporarily closed until further notice."
+rest_0998,114 Faubourg,7,1,12:00,14:00,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,2026-12-04,unclear,"Page lists lunch daily 12h00 to 14h00 and dinner daily 19h00 to 22h00, but also states the restaurant is temporarily closed until further notice."
+rest_0998,114 Faubourg,1,2,19:00,22:00,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,2026-12-04,unclear,"Page lists lunch daily 12h00 to 14h00 and dinner daily 19h00 to 22h00, but also states the restaurant is temporarily closed until further notice."
+rest_0998,114 Faubourg,2,2,19:00,22:00,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,2026-12-04,unclear,"Page lists lunch daily 12h00 to 14h00 and dinner daily 19h00 to 22h00, but also states the restaurant is temporarily closed until further notice."
+rest_0998,114 Faubourg,3,2,19:00,22:00,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,2026-12-04,unclear,"Page lists lunch daily 12h00 to 14h00 and dinner daily 19h00 to 22h00, but also states the restaurant is temporarily closed until further notice."
+rest_0998,114 Faubourg,4,2,19:00,22:00,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,2026-12-04,unclear,"Page lists lunch daily 12h00 to 14h00 and dinner daily 19h00 to 22h00, but also states the restaurant is temporarily closed until further notice."
+rest_0998,114 Faubourg,5,2,19:00,22:00,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,2026-12-04,unclear,"Page lists lunch daily 12h00 to 14h00 and dinner daily 19h00 to 22h00, but also states the restaurant is temporarily closed until further notice."
+rest_0998,114 Faubourg,6,2,19:00,22:00,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,2026-12-04,unclear,"Page lists lunch daily 12h00 to 14h00 and dinner daily 19h00 to 22h00, but also states the restaurant is temporarily closed until further notice."
+rest_0998,114 Faubourg,7,2,19:00,22:00,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,2026-12-04,unclear,"Page lists lunch daily 12h00 to 14h00 and dinner daily 19h00 to 22h00, but also states the restaurant is temporarily closed until further notice."
+rest_0954,Accents Table Bourse,3,1,12:00,14:00,https://accents-restaurant.com/,2026-12-04,confirmed,
+rest_0954,Accents Table Bourse,4,1,12:00,14:00,https://accents-restaurant.com/,2026-12-04,confirmed,
+rest_0954,Accents Table Bourse,5,1,12:00,14:00,https://accents-restaurant.com/,2026-12-04,confirmed,
+rest_0954,Accents Table Bourse,6,1,12:00,14:00,https://accents-restaurant.com/,2026-12-04,confirmed,
+rest_0954,Accents Table Bourse,2,2,19:00,22:00,https://accents-restaurant.com/,2026-12-04,confirmed,
+rest_0954,Accents Table Bourse,3,2,19:00,22:00,https://accents-restaurant.com/,2026-12-04,confirmed,
+rest_0954,Accents Table Bourse,4,2,19:00,22:00,https://accents-restaurant.com/,2026-12-04,confirmed,
+rest_0954,Accents Table Bourse,5,2,19:00,22:00,https://accents-restaurant.com/,2026-12-04,confirmed,
+rest_0954,Accents Table Bourse,6,2,19:00,22:00,https://accents-restaurant.com/,2026-12-04,confirmed,
+rest_0961,Akrame,,,,,https://www.akrame.com/,2026-12-04,unclear,Temporarily closed for renovation per own site; no hours published.
+rest_1021,Alan Geaam,1,1,12:00,14:00,https://restaurant.alangeaam.fr/,2026-12-04,confirmed,
+rest_1021,Alan Geaam,2,1,12:00,14:00,https://restaurant.alangeaam.fr/,2026-12-04,confirmed,
+rest_1021,Alan Geaam,3,1,12:00,14:00,https://restaurant.alangeaam.fr/,2026-12-04,confirmed,
+rest_1021,Alan Geaam,4,1,12:00,14:00,https://restaurant.alangeaam.fr/,2026-12-04,confirmed,
+rest_1021,Alan Geaam,5,1,12:00,14:00,https://restaurant.alangeaam.fr/,2026-12-04,confirmed,
+rest_1021,Alan Geaam,1,2,19:30,21:30,https://restaurant.alangeaam.fr/,2026-12-04,confirmed,
+rest_1021,Alan Geaam,2,2,19:30,21:30,https://restaurant.alangeaam.fr/,2026-12-04,confirmed,
+rest_1021,Alan Geaam,3,2,19:30,21:30,https://restaurant.alangeaam.fr/,2026-12-04,confirmed,
+rest_1021,Alan Geaam,4,2,19:30,21:30,https://restaurant.alangeaam.fr/,2026-12-04,confirmed,
+rest_1021,Alan Geaam,5,2,19:30,21:30,https://restaurant.alangeaam.fr/,2026-12-04,confirmed,
+rest_0948,Agapé,1,1,12:00,14:30,https://agape-paris.fr/,2026-12-04,confirmed,
+rest_0948,Agapé,2,1,12:00,14:30,https://agape-paris.fr/,2026-12-04,confirmed,
+rest_0948,Agapé,3,1,12:00,14:30,https://agape-paris.fr/,2026-12-04,confirmed,
+rest_0948,Agapé,4,1,12:00,14:30,https://agape-paris.fr/,2026-12-04,confirmed,
+rest_0948,Agapé,5,1,12:00,14:30,https://agape-paris.fr/,2026-12-04,confirmed,
+rest_0948,Agapé,1,2,20:00,22:30,https://agape-paris.fr/,2026-12-04,confirmed,
+rest_0948,Agapé,2,2,20:00,22:30,https://agape-paris.fr/,2026-12-04,confirmed,
+rest_0948,Agapé,3,2,20:00,22:30,https://agape-paris.fr/,2026-12-04,confirmed,
+rest_0948,Agapé,4,2,20:00,22:30,https://agape-paris.fr/,2026-12-04,confirmed,
+rest_0948,Agapé,5,2,20:00,22:30,https://agape-paris.fr/,2026-12-04,confirmed,
+rest_1017,Aldehyde,2,1,12:00,13:00,https://aldehyde.paris/,2026-12-04,confirmed,"Site lists ""Au Dîner: Du Mardi au Vendredi 19:30 - 20h30"" and ""Au Déjeuner: Du Mardi au Vendredi 12:00 - 13:00""; one hour ranges may be seating windows rather than opening hours."
+rest_1017,Aldehyde,3,1,12:00,13:00,https://aldehyde.paris/,2026-12-04,confirmed,"Site lists ""Au Dîner: Du Mardi au Vendredi 19:30 - 20h30"" and ""Au Déjeuner: Du Mardi au Vendredi 12:00 - 13:00""; one hour ranges may be seating windows rather than opening hours."
+rest_1017,Aldehyde,4,1,12:00,13:00,https://aldehyde.paris/,2026-12-04,confirmed,"Site lists ""Au Dîner: Du Mardi au Vendredi 19:30 - 20h30"" and ""Au Déjeuner: Du Mardi au Vendredi 12:00 - 13:00""; one hour ranges may be seating windows rather than opening hours."
+rest_1017,Aldehyde,5,1,12:00,13:00,https://aldehyde.paris/,2026-12-04,confirmed,"Site lists ""Au Dîner: Du Mardi au Vendredi 19:30 - 20h30"" and ""Au Déjeuner: Du Mardi au Vendredi 12:00 - 13:00""; one hour ranges may be seating windows rather than opening hours."
+rest_1017,Aldehyde,2,2,19:30,20:30,https://aldehyde.paris/,2026-12-04,confirmed,"Site lists ""Au Dîner: Du Mardi au Vendredi 19:30 - 20h30"" and ""Au Déjeuner: Du Mardi au Vendredi 12:00 - 13:00""; one hour ranges may be seating windows rather than opening hours."
+rest_1017,Aldehyde,3,2,19:30,20:30,https://aldehyde.paris/,2026-12-04,confirmed,"Site lists ""Au Dîner: Du Mardi au Vendredi 19:30 - 20h30"" and ""Au Déjeuner: Du Mardi au Vendredi 12:00 - 13:00""; one hour ranges may be seating windows rather than opening hours."
+rest_1017,Aldehyde,4,2,19:30,20:30,https://aldehyde.paris/,2026-12-04,confirmed,"Site lists ""Au Dîner: Du Mardi au Vendredi 19:30 - 20h30"" and ""Au Déjeuner: Du Mardi au Vendredi 12:00 - 13:00""; one hour ranges may be seating windows rather than opening hours."
+rest_1017,Aldehyde,5,2,19:30,20:30,https://aldehyde.paris/,2026-12-04,confirmed,"Site lists ""Au Dîner: Du Mardi au Vendredi 19:30 - 20h30"" and ""Au Déjeuner: Du Mardi au Vendredi 12:00 - 13:00""; one hour ranges may be seating windows rather than opening hours."
+rest_1410,Alléno Paris au Pavillon Ledoyen,1,2,19:00,21:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/alleno-paris,2026-12-04,confirmed,"Site: ""Ouvert le soir, du lundi au vendredi. Dîner : 19h00 à 21h30"""
+rest_1410,Alléno Paris au Pavillon Ledoyen,2,2,19:00,21:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/alleno-paris,2026-12-04,confirmed,"Site: ""Ouvert le soir, du lundi au vendredi. Dîner : 19h00 à 21h30"""
+rest_1410,Alléno Paris au Pavillon Ledoyen,3,2,19:00,21:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/alleno-paris,2026-12-04,confirmed,"Site: ""Ouvert le soir, du lundi au vendredi. Dîner : 19h00 à 21h30"""
+rest_1410,Alléno Paris au Pavillon Ledoyen,4,2,19:00,21:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/alleno-paris,2026-12-04,confirmed,"Site: ""Ouvert le soir, du lundi au vendredi. Dîner : 19h00 à 21h30"""
+rest_1410,Alléno Paris au Pavillon Ledoyen,5,2,19:00,21:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/alleno-paris,2026-12-04,confirmed,"Site: ""Ouvert le soir, du lundi au vendredi. Dîner : 19h00 à 21h30"""
+rest_0977,Alliance,1,1,,,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,"Site: ""Ouvert du Lundi au Vendredi à partir de 12h00 et à partir de 19h30""; start times only."
+rest_0977,Alliance,2,1,,,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,"Site: ""Ouvert du Lundi au Vendredi à partir de 12h00 et à partir de 19h30""; start times only."
+rest_0977,Alliance,3,1,,,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,"Site: ""Ouvert du Lundi au Vendredi à partir de 12h00 et à partir de 19h30""; start times only."
+rest_0977,Alliance,4,1,,,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,"Site: ""Ouvert du Lundi au Vendredi à partir de 12h00 et à partir de 19h30""; start times only."
+rest_0977,Alliance,5,1,,,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,"Site: ""Ouvert du Lundi au Vendredi à partir de 12h00 et à partir de 19h30""; start times only."
+rest_0977,Alliance,1,2,,,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,"Site: ""Ouvert du Lundi au Vendredi à partir de 12h00 et à partir de 19h30""; start times only."
+rest_0977,Alliance,2,2,,,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,"Site: ""Ouvert du Lundi au Vendredi à partir de 12h00 et à partir de 19h30""; start times only."
+rest_0977,Alliance,3,2,,,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,"Site: ""Ouvert du Lundi au Vendredi à partir de 12h00 et à partir de 19h30""; start times only."
+rest_0977,Alliance,4,2,,,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,"Site: ""Ouvert du Lundi au Vendredi à partir de 12h00 et à partir de 19h30""; start times only."
+rest_0977,Alliance,5,2,,,https://www.restaurant-alliance.fr/fr/situations-acces.html,2026-12-04,confirmed,"Site: ""Ouvert du Lundi au Vendredi à partir de 12h00 et à partir de 19h30""; start times only."
+rest_1528,Amâlia,3,2,19:30,21:30,https://amaliarestaurant.com/,2026-12-04,confirmed,
+rest_1528,Amâlia,4,2,19:30,21:30,https://amaliarestaurant.com/,2026-12-04,confirmed,
+rest_1528,Amâlia,5,2,19:30,21:30,https://amaliarestaurant.com/,2026-12-04,confirmed,
+rest_1528,Amâlia,6,2,19:30,21:30,https://amaliarestaurant.com/,2026-12-04,confirmed,
+rest_1528,Amâlia,7,2,19:30,21:30,https://amaliarestaurant.com/,2026-12-04,confirmed,
+rest_1528,Amâlia,7,1,12:30,13:30,https://amaliarestaurant.com/,2026-12-04,confirmed,
+rest_0008,Anne,2,1,12:30,14:00,https://en.pavillon-de-la-reine.com/restaurant,2026-12-04,confirmed,"Sunday brunch also served, no times given"
+rest_0008,Anne,3,1,12:30,14:00,https://en.pavillon-de-la-reine.com/restaurant,2026-12-04,confirmed,"Sunday brunch also served, no times given"
+rest_0008,Anne,4,1,12:30,14:00,https://en.pavillon-de-la-reine.com/restaurant,2026-12-04,confirmed,"Sunday brunch also served, no times given"
+rest_0008,Anne,5,1,12:30,14:00,https://en.pavillon-de-la-reine.com/restaurant,2026-12-04,confirmed,"Sunday brunch also served, no times given"
+rest_0008,Anne,6,1,12:30,14:00,https://en.pavillon-de-la-reine.com/restaurant,2026-12-04,confirmed,"Sunday brunch also served, no times given"
+rest_0008,Anne,2,2,19:00,21:30,https://en.pavillon-de-la-reine.com/restaurant,2026-12-04,confirmed,
+rest_0008,Anne,3,2,19:00,21:30,https://en.pavillon-de-la-reine.com/restaurant,2026-12-04,confirmed,
+rest_0008,Anne,4,2,19:00,21:30,https://en.pavillon-de-la-reine.com/restaurant,2026-12-04,confirmed,
+rest_0008,Anne,5,2,19:00,21:30,https://en.pavillon-de-la-reine.com/restaurant,2026-12-04,confirmed,
+rest_0008,Anne,6,2,19:00,21:30,https://en.pavillon-de-la-reine.com/restaurant,2026-12-04,confirmed,
+rest_0942,Anona,2,1,12:00,13:45,https://www.anona.fr/les-cartes,2026-12-04,confirmed,
+rest_0942,Anona,3,1,12:00,13:45,https://www.anona.fr/les-cartes,2026-12-04,confirmed,
+rest_0942,Anona,4,1,12:00,13:45,https://www.anona.fr/les-cartes,2026-12-04,confirmed,
+rest_0942,Anona,5,1,12:00,13:45,https://www.anona.fr/les-cartes,2026-12-04,confirmed,
+rest_0942,Anona,6,1,12:00,13:45,https://www.anona.fr/les-cartes,2026-12-04,confirmed,
+rest_0942,Anona,1,2,19:00,21:00,https://www.anona.fr/les-cartes,2026-12-04,confirmed,
+rest_0942,Anona,2,2,19:00,21:00,https://www.anona.fr/les-cartes,2026-12-04,confirmed,
+rest_0942,Anona,3,2,19:00,21:00,https://www.anona.fr/les-cartes,2026-12-04,confirmed,
+rest_0942,Anona,4,2,19:00,21:00,https://www.anona.fr/les-cartes,2026-12-04,confirmed,
+rest_0942,Anona,5,2,19:00,21:00,https://www.anona.fr/les-cartes,2026-12-04,confirmed,
+rest_0942,Anona,6,2,19:00,21:00,https://www.anona.fr/les-cartes,2026-12-04,confirmed,
+rest_1529,Apicius,1,1,,,https://restaurant-apicius.com/,2026-12-04,confirmed,"Only reservation slots shown in the booking widget (lunch 12:15 to 13:15, dinner 19:15 to 21:15); widget text says Monday to Saturday lunch and dinner. No opening hours."
+rest_1529,Apicius,2,1,,,https://restaurant-apicius.com/,2026-12-04,confirmed,"Only reservation slots shown in the booking widget (lunch 12:15 to 13:15, dinner 19:15 to 21:15); widget text says Monday to Saturday lunch and dinner. No opening hours."
+rest_1529,Apicius,3,1,,,https://restaurant-apicius.com/,2026-12-04,confirmed,"Only reservation slots shown in the booking widget (lunch 12:15 to 13:15, dinner 19:15 to 21:15); widget text says Monday to Saturday lunch and dinner. No opening hours."
+rest_1529,Apicius,4,1,,,https://restaurant-apicius.com/,2026-12-04,confirmed,"Only reservation slots shown in the booking widget (lunch 12:15 to 13:15, dinner 19:15 to 21:15); widget text says Monday to Saturday lunch and dinner. No opening hours."
+rest_1529,Apicius,5,1,,,https://restaurant-apicius.com/,2026-12-04,confirmed,"Only reservation slots shown in the booking widget (lunch 12:15 to 13:15, dinner 19:15 to 21:15); widget text says Monday to Saturday lunch and dinner. No opening hours."
+rest_1529,Apicius,6,1,,,https://restaurant-apicius.com/,2026-12-04,confirmed,"Only reservation slots shown in the booking widget (lunch 12:15 to 13:15, dinner 19:15 to 21:15); widget text says Monday to Saturday lunch and dinner. No opening hours."
+rest_1529,Apicius,1,2,,,https://restaurant-apicius.com/,2026-12-04,confirmed,"Only reservation slots shown in the booking widget (lunch 12:15 to 13:15, dinner 19:15 to 21:15); widget text says Monday to Saturday lunch and dinner. No opening hours."
+rest_1529,Apicius,2,2,,,https://restaurant-apicius.com/,2026-12-04,confirmed,"Only reservation slots shown in the booking widget (lunch 12:15 to 13:15, dinner 19:15 to 21:15); widget text says Monday to Saturday lunch and dinner. No opening hours."
+rest_1529,Apicius,3,2,,,https://restaurant-apicius.com/,2026-12-04,confirmed,"Only reservation slots shown in the booking widget (lunch 12:15 to 13:15, dinner 19:15 to 21:15); widget text says Monday to Saturday lunch and dinner. No opening hours."
+rest_1529,Apicius,4,2,,,https://restaurant-apicius.com/,2026-12-04,confirmed,"Only reservation slots shown in the booking widget (lunch 12:15 to 13:15, dinner 19:15 to 21:15); widget text says Monday to Saturday lunch and dinner. No opening hours."
+rest_1529,Apicius,5,2,,,https://restaurant-apicius.com/,2026-12-04,confirmed,"Only reservation slots shown in the booking widget (lunch 12:15 to 13:15, dinner 19:15 to 21:15); widget text says Monday to Saturday lunch and dinner. No opening hours."
+rest_1529,Apicius,6,2,,,https://restaurant-apicius.com/,2026-12-04,confirmed,"Only reservation slots shown in the booking widget (lunch 12:15 to 13:15, dinner 19:15 to 21:15); widget text says Monday to Saturday lunch and dinner. No opening hours."
+rest_0992,Armani Ristorante,,,,,https://www.armani.com/fr-ch/armani-restaurant/experience/emporio-armani-caffe-ristorante-paris/,2026-12-04,unclear,No opening hours on the page read; menu and reservation section did not render.
+rest_0327,Arpège,1,1,,,https://www.alain-passard.com/,2026-12-04,confirmed,"Site: ""Le restaurant est ouvert du lundi au vendredi, midi et soir."" No clock times."
+rest_0327,Arpège,2,1,,,https://www.alain-passard.com/,2026-12-04,confirmed,"Site: ""Le restaurant est ouvert du lundi au vendredi, midi et soir."" No clock times."
+rest_0327,Arpège,3,1,,,https://www.alain-passard.com/,2026-12-04,confirmed,"Site: ""Le restaurant est ouvert du lundi au vendredi, midi et soir."" No clock times."
+rest_0327,Arpège,4,1,,,https://www.alain-passard.com/,2026-12-04,confirmed,"Site: ""Le restaurant est ouvert du lundi au vendredi, midi et soir."" No clock times."
+rest_0327,Arpège,5,1,,,https://www.alain-passard.com/,2026-12-04,confirmed,"Site: ""Le restaurant est ouvert du lundi au vendredi, midi et soir."" No clock times."
+rest_0327,Arpège,1,2,,,https://www.alain-passard.com/,2026-12-04,confirmed,"Site: ""Le restaurant est ouvert du lundi au vendredi, midi et soir."" No clock times."
+rest_0327,Arpège,2,2,,,https://www.alain-passard.com/,2026-12-04,confirmed,"Site: ""Le restaurant est ouvert du lundi au vendredi, midi et soir."" No clock times."
+rest_0327,Arpège,3,2,,,https://www.alain-passard.com/,2026-12-04,confirmed,"Site: ""Le restaurant est ouvert du lundi au vendredi, midi et soir."" No clock times."
+rest_0327,Arpège,4,2,,,https://www.alain-passard.com/,2026-12-04,confirmed,"Site: ""Le restaurant est ouvert du lundi au vendredi, midi et soir."" No clock times."
+rest_0327,Arpège,5,2,,,https://www.alain-passard.com/,2026-12-04,confirmed,"Site: ""Le restaurant est ouvert du lundi au vendredi, midi et soir."" No clock times."
+rest_0988,Astrance,1,1,,,https://www.astranceparis.fr/reservation/,2026-12-04,confirmed,"Site: Monday to Friday, ""De 12h à 14h (dernière commande)"" and ""De 19h30 à 21H30 (dernière commande)""; last order times, not opening hours. Homepage mentions a weekend offer that conflicts with ""fermé Samedi & Dimanche""."
+rest_0988,Astrance,2,1,,,https://www.astranceparis.fr/reservation/,2026-12-04,confirmed,"Site: Monday to Friday, ""De 12h à 14h (dernière commande)"" and ""De 19h30 à 21H30 (dernière commande)""; last order times, not opening hours. Homepage mentions a weekend offer that conflicts with ""fermé Samedi & Dimanche""."
+rest_0988,Astrance,3,1,,,https://www.astranceparis.fr/reservation/,2026-12-04,confirmed,"Site: Monday to Friday, ""De 12h à 14h (dernière commande)"" and ""De 19h30 à 21H30 (dernière commande)""; last order times, not opening hours. Homepage mentions a weekend offer that conflicts with ""fermé Samedi & Dimanche""."
+rest_0988,Astrance,4,1,,,https://www.astranceparis.fr/reservation/,2026-12-04,confirmed,"Site: Monday to Friday, ""De 12h à 14h (dernière commande)"" and ""De 19h30 à 21H30 (dernière commande)""; last order times, not opening hours. Homepage mentions a weekend offer that conflicts with ""fermé Samedi & Dimanche""."
+rest_0988,Astrance,5,1,,,https://www.astranceparis.fr/reservation/,2026-12-04,confirmed,"Site: Monday to Friday, ""De 12h à 14h (dernière commande)"" and ""De 19h30 à 21H30 (dernière commande)""; last order times, not opening hours. Homepage mentions a weekend offer that conflicts with ""fermé Samedi & Dimanche""."
+rest_0988,Astrance,1,2,,,https://www.astranceparis.fr/reservation/,2026-12-04,confirmed,"Site: Monday to Friday, ""De 12h à 14h (dernière commande)"" and ""De 19h30 à 21H30 (dernière commande)""; last order times, not opening hours. Homepage mentions a weekend offer that conflicts with ""fermé Samedi & Dimanche""."
+rest_0988,Astrance,2,2,,,https://www.astranceparis.fr/reservation/,2026-12-04,confirmed,"Site: Monday to Friday, ""De 12h à 14h (dernière commande)"" and ""De 19h30 à 21H30 (dernière commande)""; last order times, not opening hours. Homepage mentions a weekend offer that conflicts with ""fermé Samedi & Dimanche""."
+rest_0988,Astrance,3,2,,,https://www.astranceparis.fr/reservation/,2026-12-04,confirmed,"Site: Monday to Friday, ""De 12h à 14h (dernière commande)"" and ""De 19h30 à 21H30 (dernière commande)""; last order times, not opening hours. Homepage mentions a weekend offer that conflicts with ""fermé Samedi & Dimanche""."
+rest_0988,Astrance,4,2,,,https://www.astranceparis.fr/reservation/,2026-12-04,confirmed,"Site: Monday to Friday, ""De 12h à 14h (dernière commande)"" and ""De 19h30 à 21H30 (dernière commande)""; last order times, not opening hours. Homepage mentions a weekend offer that conflicts with ""fermé Samedi & Dimanche""."
+rest_0988,Astrance,5,2,,,https://www.astranceparis.fr/reservation/,2026-12-04,confirmed,"Site: Monday to Friday, ""De 12h à 14h (dernière commande)"" and ""De 19h30 à 21H30 (dernière commande)""; last order times, not opening hours. Homepage mentions a weekend offer that conflicts with ""fermé Samedi & Dimanche""."
+rest_1527,AT,2,1,12:30,13:30,https://atsushitanaka.com/,2026-12-04,confirmed,Lunch days as listed in the contact block
+rest_1527,AT,4,1,12:30,13:30,https://atsushitanaka.com/,2026-12-04,confirmed,Lunch days as listed in the contact block
+rest_1527,AT,5,1,12:30,13:30,https://atsushitanaka.com/,2026-12-04,confirmed,Lunch days as listed in the contact block
+rest_1527,AT,6,1,12:30,13:30,https://atsushitanaka.com/,2026-12-04,confirmed,Lunch days as listed in the contact block
+rest_1527,AT,7,1,12:30,13:30,https://atsushitanaka.com/,2026-12-04,confirmed,Lunch days as listed in the contact block
+rest_1527,AT,1,2,19:30,21:30,https://atsushitanaka.com/,2026-12-04,confirmed,
+rest_1527,AT,2,2,19:30,21:30,https://atsushitanaka.com/,2026-12-04,confirmed,
+rest_1527,AT,3,2,19:30,21:30,https://atsushitanaka.com/,2026-12-04,confirmed,
+rest_1527,AT,4,2,19:30,21:30,https://atsushitanaka.com/,2026-12-04,confirmed,
+rest_1527,AT,5,2,19:30,21:30,https://atsushitanaka.com/,2026-12-04,confirmed,
+rest_1527,AT,6,2,19:30,21:30,https://atsushitanaka.com/,2026-12-04,confirmed,
+rest_1527,AT,7,2,19:30,21:30,https://atsushitanaka.com/,2026-12-04,confirmed,

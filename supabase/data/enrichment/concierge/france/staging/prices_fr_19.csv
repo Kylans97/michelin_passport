@@ -1,0 +1,152 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_0982,Origines Restaurant,lunch_menu,Menu Déjeuner en 3 services,64,€,3,,,,https://www.origines-restaurant.com/menus-carte/,2026-12-04,confirmed,"""Menu disponible uniquement le midi"""
+rest_0982,Origines Restaurant,lunch_menu,Menu Déjeuner en 4 services,78,€,4,,,,https://www.origines-restaurant.com/menus-carte/,2026-12-04,confirmed,Lunch only
+rest_0982,Origines Restaurant,dinner_menu,Menu Dégustation en quatre services,"130,00",EUR,4,,,,https://www.origines-restaurant.com/menus-carte/,2026-12-04,confirmed,"""Servi au déjeuner et au dîner""; cheese supplement 14€"
+rest_0982,Origines Restaurant,dinner_menu,Menu Dégustation en six services,"160,00",EUR,6,,,,https://www.origines-restaurant.com/menus-carte/,2026-12-04,confirmed,Served at lunch and dinner; cheese supplement 14€
+rest_0982,Origines Restaurant,pairing,Accord mets & vins Découverte (4 services),65,€,,,yes,supplement,https://www.origines-restaurant.com/menus-carte/,2026-12-04,confirmed,"""en supplément"" to the 4-course tasting menu"
+rest_0982,Origines Restaurant,pairing,Accord mets & vins Héritage (4 services),110,€,,,yes,supplement,https://www.origines-restaurant.com/menus-carte/,2026-12-04,confirmed,"""en supplément"" to the 4-course tasting menu"
+rest_0982,Origines Restaurant,pairing,Accord mets & sans alcool (4 services),40,€,,,yes,supplement,https://www.origines-restaurant.com/menus-carte/,2026-12-04,confirmed,"""en supplément"" to the 4-course tasting menu"
+rest_0982,Origines Restaurant,pairing,Accord mets & vins Découvertes (6 services),85,€,,,yes,supplement,https://www.origines-restaurant.com/menus-carte/,2026-12-04,confirmed,"""en supplément"" to the 6-course tasting menu"
+rest_0982,Origines Restaurant,pairing,Accord mets & vins Héritage (6 services),145,€,,,yes,supplement,https://www.origines-restaurant.com/menus-carte/,2026-12-04,confirmed,"""en supplément"" to the 6-course tasting menu"
+rest_0982,Origines Restaurant,pairing,Accord sans alcool (6 services),50,€,,,yes,supplement,https://www.origines-restaurant.com/menus-carte/,2026-12-04,confirmed,"""en supplément"" to the 6-course tasting menu"
+rest_1536,Ōrtensia,lunch_menu,Menu « Découverte »,95,€,3,,,,https://www.restaurantortensia.com/paris,2026-12-04,confirmed,Lunch; for the whole table; about 1h30
+rest_1536,Ōrtensia,dinner_menu,Menu « Saison » en 5 services,145,€,5,,,,https://www.restaurantortensia.com/paris,2026-12-04,confirmed,"""disponible au dîner du mardi au vendredi""; listed under Déjeuner & Dîner"
+rest_1536,Ōrtensia,dinner_menu,Menu « Saison » en 7 services,185,€,7,,,,https://www.restaurantortensia.com/paris,2026-12-04,confirmed,Lunch and dinner; whole table
+rest_1536,Ōrtensia,dinner_menu,Menu signature « Ōrtensia »,265,€,7,,,,https://www.restaurantortensia.com/paris,2026-12-04,confirmed,"Dinner only, on reservation 24h ahead minimum"
+rest_1019,Oxte,dinner_menu,Discovery Menu (5 courses),135,€,5,yes,,,https://www.restaurant-oxte.com/en/menus,2026-12-04,confirmed,Lunch or dinner not specified
+rest_1019,Oxte,pairing,Food and Beverage Pairing (Discovery),75,€,,,yes,,https://www.restaurant-oxte.com/en/menus,2026-12-04,confirmed,
+rest_1019,Oxte,dinner_menu,Tasting Menu (7 courses),165,€,7,yes,,,https://www.restaurant-oxte.com/en/menus,2026-12-04,confirmed,Lunch or dinner not specified
+rest_1019,Oxte,pairing,Food and Beverage Pairings (Tasting),110,€,,,yes,,https://www.restaurant-oxte.com/en/menus,2026-12-04,confirmed,
+rest_1019,Oxte,dinner_menu,"""Recuerdos"" Menu",195,€,,yes,,,https://www.restaurant-oxte.com/en/menus,2026-12-04,confirmed,Lunch or dinner not specified
+rest_1019,Oxte,pairing,Food and Beverage Pairing (Recuerdos),135,€,,,yes,,https://www.restaurant-oxte.com/en/menus,2026-12-04,confirmed,
+rest_0981,Pantagruel,lunch_menu,Menu déjeuner,65,€,,,,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,Not offered on public holidays; whole table
+rest_0981,Pantagruel,lunch_menu,Menu Gargamelle en cinq chapitres (déjeuner),135,€,5,,,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,"""Servi jusqu'à 13H00"""
+rest_0981,Pantagruel,dinner_menu,Dîner Menu Gargamelle en cinq chapitres,135,€,5,,,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,Each chapter served as three complementary plates
+rest_0981,Pantagruel,dinner_menu,Dîner Menu Pantagruel en six chapitres,189,€,6,,,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,
+rest_0981,Pantagruel,other,Dîner de la Saint-Sylvestre (31 décembre 2026),280,€,,yes,,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,One-off New Year's Eve menu; includes a coupe de champagne with mises en bouche
+rest_0981,Pantagruel,pairing,Accord mets et vins 3 verres (déjeuner),48,€,,,yes,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,Option added to a menu
+rest_0981,Pantagruel,pairing,Accord mets et vins 4 verres (déjeuner),65,€,,,yes,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,Option added to a menu
+rest_0981,Pantagruel,pairing,Accord mets et vins 5 verres (déjeuner),85,€,,,yes,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,Option added to a menu
+rest_0981,Pantagruel,pairing,Accord mets et softs 3 verres (déjeuner),35,€,,,yes,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,Option added to a menu
+rest_0981,Pantagruel,pairing,Accord mets et softs 5 verres (déjeuner),55,€,,,yes,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,Option added to a menu
+rest_0981,Pantagruel,pairing,Accord mets et vins en 5 verres (dîner),85,€,,,yes,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,Option added to a menu
+rest_0981,Pantagruel,pairing,Accord mets et vins en 6 verres (dîner),95,€,,,yes,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,Option added to a menu
+rest_0981,Pantagruel,pairing,Accord mets et softs en 5 verres (dîner),55,€,,,yes,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,Option added to a menu
+rest_1018,Pavyllon Paris,lunch_menu,Brèves (menu déjeuner),88,€,,,,,https://cdn.prod.website-files.com/66daade3585c0d5f40bc4f5c/6b11a4035dde678a1279a3aa_Br%C3%A8ves%20-%20Truite%20%20Cabillaud%20%20Marron%20(1).pdf,2026-12-04,confirmed,Three dishes listed; course count not stated
+rest_1018,Pavyllon Paris,dinner_menu,Menu Champs-Élysées 4 services,145,none,4,,,,https://cdn.prod.website-files.com/66daade3585c0d5f40bc4f5c/6b118acce0dd0ddeca923b7e_Carte%20Pavyllon%20F%C3%AAtes%202026%20FR%20V19.pdf,2026-12-04,confirmed,"Festive carte 2026; ""Prix nets, service compris""; lunch or dinner not stated"
+rest_1018,Pavyllon Paris,dinner_menu,Menu Champs-Élysées 5 services,175,none,5,,,,https://cdn.prod.website-files.com/66daade3585c0d5f40bc4f5c/6b118acce0dd0ddeca923b7e_Carte%20Pavyllon%20F%C3%AAtes%202026%20FR%20V19.pdf,2026-12-04,confirmed,Festive carte 2026
+rest_1018,Pavyllon Paris,pairing,Accord mets & vins 4 services,89,none,,,yes,,https://cdn.prod.website-files.com/66daade3585c0d5f40bc4f5c/6b118acce0dd0ddeca923b7e_Carte%20Pavyllon%20F%C3%AAtes%202026%20FR%20V19.pdf,2026-12-04,confirmed,With Menu Champs-Élysées
+rest_1018,Pavyllon Paris,pairing,Accord mets & vins 5 services,105,none,,,yes,,https://cdn.prod.website-files.com/66daade3585c0d5f40bc4f5c/6b118acce0dd0ddeca923b7e_Carte%20Pavyllon%20F%C3%AAtes%202026%20FR%20V19.pdf,2026-12-04,confirmed,With Menu Champs-Élysées
+rest_1018,Pavyllon Paris,dinner_menu,Menu Pavyllon 7 services,248,none,7,,,,https://cdn.prod.website-files.com/66daade3585c0d5f40bc4f5c/6b118acce0dd0ddeca923b7e_Carte%20Pavyllon%20F%C3%AAtes%202026%20FR%20V19.pdf,2026-12-04,confirmed,Festive carte 2026
+rest_1018,Pavyllon Paris,pairing,Accord mets & vins (Menu Pavyllon),170,none,,,yes,,https://cdn.prod.website-files.com/66daade3585c0d5f40bc4f5c/6b118acce0dd0ddeca923b7e_Carte%20Pavyllon%20F%C3%AAtes%202026%20FR%20V19.pdf,2026-12-04,confirmed,
+rest_1018,Pavyllon Paris,other,Brunch des Fêtes 4 services,185,€,4,,no,,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,confirmed,"Sundays 22 November to 10 January, ""hors boissons"""
+rest_1018,Pavyllon Paris,other,Noël (24 et 25 décembre),360,€,,,,,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,confirmed,Christmas menu 2026
+rest_1018,Pavyllon Paris,other,Saint-Sylvestre (31 décembre),540,€,,,,,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,confirmed,New Year's Eve 2026
+rest_1018,Pavyllon Paris,other,Brunch du Nouvel An (1er janvier),250,€,,,no,,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,confirmed,"""hors boissons"""
+rest_0996,Pertinence,lunch_menu,Menu déjeuner en 3 services,85,€,3,,no,,https://www.restaurantpertinence.com/,2026-12-04,confirmed,"Wednesday to Friday lunch, not on public holidays; whole table"
+rest_0996,Pertinence,lunch_menu,Menu en 4 services,115,€,4,,no,,https://www.restaurantpertinence.com/,2026-12-04,confirmed,Listed under Menu déjeuner
+rest_0996,Pertinence,dinner_menu,Dégustation Pertinence en 6 services,170,€,6,,no,,https://www.restaurantpertinence.com/,2026-12-04,confirmed,Lunch and dinner; whole table
+rest_0996,Pertinence,dinner_menu,Prestige Pertinence en 7 services,235,€,7,,no,,https://www.restaurantpertinence.com/,2026-12-04,confirmed,Lunch and dinner; whole table
+rest_0996,Pertinence,pairing,Accords mets et vins 3 verres,70,€,,,yes,,https://www.restaurantpertinence.com/,2026-12-04,confirmed,"Paired with the 3, 4, 6 and 7 course menus in order listed on the page, each directly under its menu"
+rest_0996,Pertinence,pairing,Accords mets et vins 4 verres,85,€,,,yes,,https://www.restaurantpertinence.com/,2026-12-04,confirmed,"Paired with the 3, 4, 6 and 7 course menus in order listed on the page, each directly under its menu"
+rest_0996,Pertinence,pairing,Accords mets et vins 5 verres,100,€,,,yes,,https://www.restaurantpertinence.com/,2026-12-04,confirmed,"Paired with the 3, 4, 6 and 7 course menus in order listed on the page, each directly under its menu"
+rest_0996,Pertinence,pairing,Accords mets et vins 6 verres,120,€,,,yes,,https://www.restaurantpertinence.com/,2026-12-04,confirmed,"Paired with the 3, 4, 6 and 7 course menus in order listed on the page, each directly under its menu"
+rest_1009,Pierre Gagnaire,dinner_menu,Menu Pierre Gagnaire,435,€,,,no,,https://redirect.tiptoque.com/PGA1MENU/PGA1MENU,2026-12-04,confirmed,"""menu servi aux déjeuners et aux dîners"", ""(hors boissons)"""
+rest_1009,Pierre Gagnaire,pairing,Accord mets et vins (Menu Pierre Gagnaire),180,€,,,yes,,https://redirect.tiptoque.com/PGA1MENU/PGA1MENU,2026-12-04,confirmed,Proposed by Patrick Borras
+rest_1009,Pierre Gagnaire,lunch_menu,Menu de Noël (menu du déjeuner),265,€,,,no,,https://redirect.tiptoque.com/PGA1MENU/PGA1MENU,2026-12-04,confirmed,"""prix net (hors boissons)""; replaces the lunch menu throughout December 2026 from 1 December. Regular lunch menu price not shown."
+rest_1009,Pierre Gagnaire,pairing,Accord mets et vins (Menu de Noël),125,€,,,yes,,https://redirect.tiptoque.com/PGA1MENU/PGA1MENU,2026-12-04,confirmed,
+rest_1009,Pierre Gagnaire,other,Truffe blanche d'Alba saison 2026 (menu),795,€,,yes,,,https://redirect.tiptoque.com/PGA1MENU/PGA1MENU,2026-12-04,confirmed,"""Le menu pour l'ensemble des convives"", ""795 € / personne prix net""; seasonal"
+rest_1031,Pilgrim,lunch_menu,Menu Bourgeon,55,€,3,yes,,,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,
+rest_1031,Pilgrim,lunch_menu,Menu Premières Fleurs,75,€,4,yes,,,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,
+rest_1031,Pilgrim,dinner_menu,Menu Éclosion,89,€,4,yes,,,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,
+rest_1031,Pilgrim,dinner_menu,Menu Floraison,120,€,5,yes,,,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,
+rest_1031,Pilgrim,dinner_menu,Menu Apogée,155,€,7,yes,,,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,
+rest_1031,Pilgrim,pairing,Accord Essentiel 2 verres,32,€,,,yes,,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,Listed with the lunch menus
+rest_1031,Pilgrim,pairing,Accord Signature 3 verres,49,€,,,yes,,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,Listed with the lunch menus
+rest_1031,Pilgrim,pairing,Accord Prestige 4 verres,64,€,,,yes,,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,Listed with the lunch menus
+rest_1031,Pilgrim,pairing,Accord Essence 3 verres,59,€,,,yes,,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,Listed with the dinner menus
+rest_1031,Pilgrim,pairing,Accord Harmonie 4 verres,76,€,,,yes,,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,Listed with the dinner menus
+rest_1031,Pilgrim,pairing,Accord Résonance 5 verres,95,€,,,yes,,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,Listed with the dinner menus
+rest_1031,Pilgrim,other,"Menu de fêtes (24, 25 et 31 décembre 2026)",180,€,,yes,,,https://www.pilgrimparis.com/,2026-12-04,confirmed,Single festive menu at dinner on those dates; composition to be announced
+rest_1016,Prévelle,lunch_menu,Menu déjeuner en deux temps,"65,00",€,2,yes,no,,https://prevelle.fr/wp-content/uploads/2026/12/Menus-Prevelle-decembre-2026-FR.pdf,2026-12-04,confirmed,"Weekday lunch; ""Prix ttc par personne hors boissons"""
+rest_1016,Prévelle,lunch_menu,Menu déjeuner en trois temps,"85,00",€,3,yes,no,,https://prevelle.fr/wp-content/uploads/2026/12/Menus-Prevelle-decembre-2026-FR.pdf,2026-12-04,confirmed,Weekday lunch
+rest_1016,Prévelle,dinner_menu,Menu dégustation en cinq temps,"155,00",€,5,yes,no,,https://prevelle.fr/wp-content/uploads/2026/12/Menus-Prevelle-decembre-2026-FR.pdf,2026-12-04,confirmed,Lunch and dinner
+rest_1016,Prévelle,dinner_menu,Menu dégustation en sept temps,"175,00",€,7,yes,no,,https://prevelle.fr/wp-content/uploads/2026/12/Menus-Prevelle-decembre-2026-FR.pdf,2026-12-04,confirmed,Lunch and dinner
+rest_1535,Pur' - Jean-François Rouquette,dinner_menu,Évasion,240,EUR,5,,,,https://www.paris-restaurant-pur.fr/s/Menu-PUR-novembre.pdf,2026-12-04,confirmed,"""PRIX NETS EN EUROS - TAXES & SERVICE COMPRIS""; November menu"
+rest_1535,Pur' - Jean-François Rouquette,dinner_menu,Carnet de voyages,320,EUR,8,,,,https://www.paris-restaurant-pur.fr/s/Menu-PUR-novembre.pdf,2026-12-04,confirmed,"""PRIX NETS EN EUROS - TAXES & SERVICE COMPRIS""; November menu"
+rest_1535,Pur' - Jean-François Rouquette,dinner_menu,Le Menu Vendôme,180,€,3,,no,,https://www.paris-restaurant-pur.fr,2026-12-04,confirmed,"""Entrée - Plat - Dessert - 180 € hors boisson"""
+rest_1535,Pur' - Jean-François Rouquette,pairing,Accord mets et vins 5 verres (10cl),140,EUR,,,yes,,https://www.paris-restaurant-pur.fr/s/Menu-PUR-novembre.pdf,2026-12-04,confirmed,"""PRIX NETS EN EUROS - TAXES & SERVICE COMPRIS""; November menu"
+rest_1535,Pur' - Jean-François Rouquette,pairing,Accord mets et vins 7 verres (10cl),160,EUR,,,yes,,https://www.paris-restaurant-pur.fr/s/Menu-PUR-novembre.pdf,2026-12-04,confirmed,"""PRIX NETS EN EUROS - TAXES & SERVICE COMPRIS""; November menu"
+rest_1535,Pur' - Jean-François Rouquette,pairing,Accord Prestige 5 verres (10cl),235,EUR,,,yes,,https://www.paris-restaurant-pur.fr/s/Menu-PUR-novembre.pdf,2026-12-04,confirmed,"""PRIX NETS EN EUROS - TAXES & SERVICE COMPRIS""; November menu"
+rest_1535,Pur' - Jean-François Rouquette,pairing,Accord Prestige 6 verres (10cl),285,EUR,,,yes,,https://www.paris-restaurant-pur.fr/s/Menu-PUR-novembre.pdf,2026-12-04,confirmed,"""PRIX NETS EN EUROS - TAXES & SERVICE COMPRIS""; November menu"
+rest_1535,Pur' - Jean-François Rouquette,pairing,Accord sans alcools 5 verres (10cl),90,EUR,,,yes,,https://www.paris-restaurant-pur.fr/s/Menu-PUR-novembre.pdf,2026-12-04,confirmed,Non-alcoholic
+rest_1535,Pur' - Jean-François Rouquette,pairing,Accord sans alcools 7 verres (10cl),110,EUR,,,yes,,https://www.paris-restaurant-pur.fr/s/Menu-PUR-novembre.pdf,2026-12-04,confirmed,Non-alcoholic
+rest_0946,Qui Plume la Lune,lunch_menu,Menu Théodore,45,€,,,no,,https://quiplumelalune.fr/,2026-12-04,confirmed,"Amuse-bouches, starter and main or main and dessert, mignardises; lunch Tuesday to Saturday; ""Prix nets, hors boissons"""
+rest_0946,Qui Plume la Lune,lunch_menu,Menu Iphigénie,70,€,3,,no,,https://quiplumelalune.fr/,2026-12-04,confirmed,"""Trois temps""; lunch Tuesday to Saturday and dinner Tuesday to Thursday; ""Prix nets, hors boissons"""
+rest_0946,Qui Plume la Lune,dinner_menu,Menu Angèle,120,€,5,,no,,https://quiplumelalune.fr/,2026-12-04,confirmed,"""Cinq temps""; ""Prix nets, hors boissons"""
+rest_0946,Qui Plume la Lune,dinner_menu,Menu Lucie,160,€,6,,no,,https://quiplumelalune.fr/,2026-12-04,confirmed,"""Six temps""; ""Prix nets, hors boissons"""
+rest_0946,Qui Plume la Lune,dinner_menu,Menu Claude M.,260,€,,,no,,https://quiplumelalune.fr/,2026-12-04,confirmed,"""Autour de produits d'exception""; ""Prix nets, hors boissons"""
+rest_0946,Qui Plume la Lune,other,Menu enfant moins de 10 ans,35,€,,,no,,https://quiplumelalune.fr/,2026-12-04,confirmed,"Children under 10; ""Prix nets, hors boissons"""
+rest_0946,Qui Plume la Lune,pairing,Accord mets et vins trois verres,50,€,,,yes,,https://quiplumelalune.fr/,2026-12-04,confirmed,
+rest_0946,Qui Plume la Lune,pairing,Accord mets et vins cinq verres,80,€,,,yes,,https://quiplumelalune.fr/,2026-12-04,confirmed,
+rest_0946,Qui Plume la Lune,pairing,Accord mets et vins six verres,100,€,,,yes,,https://quiplumelalune.fr/,2026-12-04,confirmed,
+rest_0946,Qui Plume la Lune,pairing,Accord mets et vins sept verres,120,€,,,yes,,https://quiplumelalune.fr/,2026-12-04,confirmed,
+rest_1037,Quinsou,lunch_menu,3-course Lunch Menu,58,€,3,,,,https://quinsourestaurant.fr/en/menu,2026-12-04,confirmed,"Listed ""Thursday to Friday"""
+rest_1037,Quinsou,pairing,Wine and Food Pairing Menu (3-course lunch),45,€,,,yes,,https://quinsourestaurant.fr/en/menu,2026-12-04,confirmed,
+rest_1037,Quinsou,lunch_menu,Lunch Menu 2-course discovery,39,€,2,,,,https://quinsourestaurant.fr/en/menu,2026-12-04,confirmed,"Listed ""Thursday to Friday"""
+rest_1037,Quinsou,pairing,Wine and Food Pairing Menu (2-course lunch),45,€,,,yes,,https://quinsourestaurant.fr/en/menu,2026-12-04,confirmed,
+rest_1037,Quinsou,lunch_menu,Signature 4-course Lunch Menu,95,€,4,,,,https://quinsourestaurant.fr/en/menu,2026-12-04,confirmed,"Listed ""Tuesday to Saturday"" though lunch hours are Thursday to Saturday; page URL says 6-course"
+rest_1037,Quinsou,pairing,Wine and Food Pairing Menu (Signature lunch),65,€,,,yes,,https://quinsourestaurant.fr/en/menu,2026-12-04,confirmed,
+rest_1037,Quinsou,dinner_menu,3-course Dinner Discovery Menu,95,€,3,,,,https://quinsourestaurant.fr/en/menu,2026-12-04,confirmed,Tuesday to Friday
+rest_1037,Quinsou,pairing,Food and Wine Pairing (3-course dinner),55,€,,,yes,,https://quinsourestaurant.fr/en/menu,2026-12-04,confirmed,
+rest_1037,Quinsou,dinner_menu,5-course Signature Dinner Menu,125,€,5,,,,https://quinsourestaurant.fr/en/menu,2026-12-04,confirmed,Tuesday to Saturday; page URL says 7-course; supplements +18€ for lobster or veal with truffle
+rest_1037,Quinsou,pairing,Food and Wine Pairing (5-course dinner),75,€,,,yes,,https://quinsourestaurant.fr/en/menu,2026-12-04,confirmed,
+rest_1025,Relais Louis XIII,lunch_menu,Menu Carte Blanche 5 services,85,€,5,,,,https://relaislouis13.fr/,2026-12-04,confirmed,"""Les midis du mardi au vendredi"""
+rest_1025,Relais Louis XIII,dinner_menu,Menu Carte Blanche 6 services,145,€,6,,,,https://relaislouis13.fr/,2026-12-04,confirmed,"""Les soirs du mardi au vendredi"""
+rest_1025,Relais Louis XIII,dinner_menu,Menu Carte Blanche 8 services,195,€,8,,,,https://relaislouis13.fr/,2026-12-04,confirmed,"""Midi et soir"""
+rest_1025,Relais Louis XIII,lunch_menu,"Menu Signature (entrée, plat, fromage ou dessert)",80,€,3,yes,,,https://relaislouis13.fr/,2026-12-04,confirmed,"""Les midis du mardi au samedi"""
+rest_1025,Relais Louis XIII,dinner_menu,"Menu Signature (entrée, plat, fromage ou dessert)",135,€,3,yes,,,https://relaislouis13.fr/,2026-12-04,confirmed,"""Les soirs du mardi au vendredi"""
+rest_0989,Restaurant H,dinner_menu,Menu Itinéraire,105,€,5,yes,,,https://restauranth.com/,2026-12-04,confirmed,"""Servi en 5 temps"""
+rest_0989,Restaurant H,dinner_menu,Menu Évasion,130,€,7,yes,,,https://restauranth.com/,2026-12-04,confirmed,"""Servi en 7 temps"""
+rest_0989,Restaurant H,pairing,Accord Menu Itinéraire,75,€,,,yes,,https://restauranth.com/,2026-12-04,confirmed,A glass of wine with each step
+rest_0989,Restaurant H,pairing,Accord Menu Évasion,90,€,,,yes,,https://restauranth.com/,2026-12-04,confirmed,
+rest_0968,Restaurant Le Meurice Alain Ducasse,dinner_menu,"Menu Découverte (trois mets, fromages et dessert)",375,€,,,,,https://www.dorchestercollection.com/fr/paris/le-meurice/restaurants-bars/restaurant-le-meurice-alain-ducasse/carte-du-diner,2026-12-04,confirmed,"""LE PRIX S'ENTEND NET EN EUROS"""
+rest_0968,Restaurant Le Meurice Alain Ducasse,dinner_menu,"Menu Collection (cinq mets, fromages et dessert)",425,€,,,,,https://www.dorchestercollection.com/fr/paris/le-meurice/restaurants-bars/restaurant-le-meurice-alain-ducasse/carte-du-diner,2026-12-04,confirmed,
+rest_0322,Septime,lunch_menu,Menu carte blanche en 5 étapes,85,none,5,,,,https://www.septime-charonne.fr/,2026-12-04,confirmed,"Autumn menu, lunch"
+rest_0322,Septime,pairing,Accord mets vins (déjeuner),60,none,,,yes,,https://www.septime-charonne.fr/,2026-12-04,confirmed,
+rest_0322,Septime,dinner_menu,Menu carte blanche en 7 étapes,135,none,7,,,,https://www.septime-charonne.fr/,2026-12-04,confirmed,"Autumn menu, dinner"
+rest_0322,Septime,pairing,Accord mets vins (dîner),75,none,,,yes,,https://www.septime-charonne.fr/,2026-12-04,confirmed,
+rest_0960,Shabour,lunch_menu,Menu dégustation unique (déjeuner),87,EUR,,,,,https://www.restaurantshabour.com/levoyaged%C3%A9jeuner,2026-12-04,confirmed,"""au prix de 87 euros"""
+rest_0960,Shabour,dinner_menu,Menu unique (dîner),161,EUR,,,,,https://www.restaurantshabour.com/levoyagediner,2026-12-04,confirmed,"""un menu unique au prix de 161 euros"""
+rest_1029,Sola,dinner_menu,10 courses tasting menu (Omakase),150,EUR,10,,,,https://www.restaurant-sola.com/en/reservation,2026-12-04,confirmed,"""150 euros""; dinner Tuesday to Saturday"
+rest_1029,Sola,pairing,Food and drink pairing 4 glasses (dinner),66,€,,,yes,,https://www.restaurant-sola.com/en/reservation,2026-12-04,confirmed,
+rest_1029,Sola,pairing,Food and drink pairing 7 glasses (dinner),98,€,,,yes,,https://www.restaurant-sola.com/en/reservation,2026-12-04,confirmed,
+rest_1029,Sola,pairing,Soft pairing (dinner),60,€,,,yes,,https://www.restaurant-sola.com/en/reservation,2026-12-04,confirmed,Non-alcoholic; by reservation only
+rest_1029,Sola,lunch_menu,8 courses tasting menu,95,EUR,8,,,,https://www.restaurant-sola.com/en/reservation,2026-12-04,confirmed,"""95 euros""; Friday and Saturday lunch"
+rest_1029,Sola,pairing,Food and drink pairing 3 glasses (lunch),50,€,,,yes,,https://www.restaurant-sola.com/en/reservation,2026-12-04,confirmed,
+rest_1029,Sola,pairing,Food and drink pairing 6 glasses (lunch),84,€,,,yes,,https://www.restaurant-sola.com/en/reservation,2026-12-04,confirmed,
+rest_1039,Solstice,lunch_menu,"Le déjeuner, trois services",95,€,3,,,,https://solsticeparis.com/menus.html,2026-12-04,confirmed,Changes weekly
+rest_1039,Solstice,lunch_menu,"Le déjeuner, cinq services",145,€,5,,,,https://solsticeparis.com/menus.html,2026-12-04,confirmed,
+rest_1039,Solstice,dinner_menu,Solstice d'Été,195,€,,,,,https://solsticeparis.com/menus.html,2026-12-04,confirmed,"""Au dîner uniquement"""
+rest_1039,Solstice,dinner_menu,Omakase,270,€,,,,,https://solsticeparis.com/menus.html,2026-12-04,confirmed,"""Au dîner, sur mesure"""
+rest_1039,Solstice,other,Le réveillon (31 décembre),350,€,6,,,,https://solsticeparis.com/menus.html,2026-12-04,confirmed,"New Year's Eve, six services"
+rest_1039,Solstice,pairing,Accord déjeuner à la française,65,€,,,yes,,https://solsticeparis.com/menus.html,2026-12-04,confirmed,Three glasses
+rest_1039,Solstice,pairing,Accord déjeuner vins rares,90,€,,,yes,,https://solsticeparis.com/menus.html,2026-12-04,confirmed,Three glasses
+rest_1039,Solstice,pairing,Accord dîner,115,€,,,yes,,https://solsticeparis.com/menus.html,2026-12-04,confirmed,
+rest_1039,Solstice,pairing,Accord Omakase,165,€,,,yes,,https://solsticeparis.com/menus.html,2026-12-04,confirmed,
+rest_0985,Substance,lunch_menu,Menu du Marché,68,€,3,,,,https://www.substance.paris/,2026-12-04,confirmed,Lunch only
+rest_0985,Substance,lunch_menu,Menu Essentiel,98,€,3,,,,https://www.substance.paris/,2026-12-04,confirmed,"Lunch only; starter, main and dessert of choice"
+rest_0985,Substance,other,Menu Jeune Prestige (moins de 30 ans),98,€,5,,yes,,https://www.substance.paris/,2026-12-04,confirmed,"Under 30s only; ""eau, apéritif, 2 verres de vin et café compris"""
+rest_0985,Substance,dinner_menu,Menu Immersion Végétale,138,€,6,,,,https://www.substance.paris/,2026-12-04,confirmed,Lunch and dinner; fully vegetarian
+rest_0985,Substance,dinner_menu,Menu Vibration,158,€,7,,,,https://www.substance.paris/,2026-12-04,confirmed,Lunch and dinner; whole table
+rest_0985,Substance,dinner_menu,Menu Substantiel,188,€,9,,,,https://www.substance.paris/,2026-12-04,confirmed,Dinner only; whole table
+rest_0985,Substance,other,Menu de la Saint-Sylvestre (31 décembre),250,€,,,,,https://www.substance.paris/,2026-12-04,confirmed,"New Year's Eve dinner, single service, paid at booking"
+rest_0985,Substance,other,"Menu du 1er janvier, déjeuner",158,€,,,,,https://www.substance.paris/,2026-12-04,confirmed,"1 January lunch, only menu that day"
+rest_0949,Sushi B,dinner_menu,Menu WA,320,€,,,,,https://sushi-b-fr.com/menus/,2026-12-04,confirmed,Dinner; includes Wagyu
+rest_0949,Sushi B,dinner_menu,Menu OMAKASE,280,€,,,,,https://sushi-b-fr.com/menus/,2026-12-04,confirmed,Dinner
+rest_0949,Sushi B,lunch_menu,Menu DÉJEUNER,150,€,,,,,https://sushi-b-fr.com/menus/,2026-12-04,confirmed,Lunch
+rest_0949,Sushi B,lunch_menu,Menu SUSHI,90,€,,,,,https://sushi-b-fr.com/menus/,2026-12-04,confirmed,"""proposé exclusivement les jeudis et vendredis"""
+rest_0965,Sushi Shunei,dinner_menu,Omakase du Chef Shunei,250,€,,,,,https://cdn.prod.website-files.com/5f66415376b89450919b99a3/6853bce728a5c205283ebb19_250327_SHUNEI_Menu_Principal.pdf,2026-12-04,confirmed,Includes 14 nigiri; +75€ for caviar on 2 nigiri
+rest_0965,Sushi Shunei,dinner_menu,Menu Sashimi & Nigiri des Chefs,200,€,,,,,https://cdn.prod.website-files.com/5f66415376b89450919b99a3/6853bce728a5c205283ebb19_250327_SHUNEI_Menu_Principal.pdf,2026-12-04,confirmed,Includes 12 nigiri
+rest_0965,Sushi Shunei,lunch_menu,Menu Déjeuner des Chefs,150,€,,,,,https://cdn.prod.website-files.com/5f66415376b89450919b99a3/6853bce728a5c205283ebb19_250327_SHUNEI_Menu_Principal.pdf,2026-12-04,confirmed,"""Disponible le samedi, à l'heure du déjeuner uniquement"""
+rest_0957,Sushi Yoshinaga,dinner_menu,Omakase du chef Yoshinaga,330,EUR,,,,,https://www.27quatre.com/sushi-yoshinaga,2026-12-04,confirmed,"""330 euros""; ""A compter de Janvier 2027 - 360 euros"""

@@ -1,0 +1,48 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1448,Assa,,,,,https://www.assarestaurant.com/en/home/,2026-12-04,Home and menu pages state none of the deep features
+rest_1119,Christophe Hay - Fleur de Loire,open_kitchen,yes,text,"Depuis la cuisine installée au centre de la salle, le chef compose une partition",https://fleurdeloire.com/fr/restaurant-christophe-hay.html,2026-12-04,
+rest_1119,Christophe Hay - Fleur de Loire,dress_code,smart,text,nous vous invitons à privilégier une tenue élégante et soignée. Nous remercions les messieurs de porter un pantalon long accompagné de chaussures fermées.,https://fleurdeloire.com/fr/restaurant-christophe-hay.html,2026-12-04,
+rest_1119,Christophe Hay - Fleur de Loire,own_produce,yes,text,les aromates et légumes du potager en permaculture de la Maison,https://fleurdeloire.com/fr/restaurant-christophe-hay.html,2026-12-04,"Menu also lists ""Bœuf Wagyu de notre élevage"""
+rest_1119,Christophe Hay - Fleur de Loire,has_rooms,yes,text,Chambres et Suites,https://fleurdeloire.com/fr/restaurant-christophe-hay.html,2026-12-04,Fleur de Loire hotel
+rest_0907,Auberge du Vert Mont,children_welcome,yes,text,Menu P’tit Loup (Enfant) : 15 €,https://www.vertmont.fr/index.php/restaurant-vertmont-reservation/,2026-12-04,
+rest_0907,Auberge du Vert Mont,has_rooms,yes,text,CHAMBRES D’HÔTES ... Réserver une chambre vous donne automatiquement une table pour le dîner.,https://www.vertmont.fr/,2026-12-04,
+rest_1093,Auberge des Templiers,wine_by_glass,yes,text,"Au verre ou à la bouteille, notre sommelier vous guide dans le choix de vos vins",https://www.lestempliers.com/fr/restaurant.html,2026-12-04,
+rest_1093,Auberge des Templiers,has_rooms,yes,text,"l’une de nos 22 chambres et suites de luxe, ancrées dans le parc",https://www.lestempliers.com/fr/,2026-12-04,
+rest_1250,Lalique,children_welcome,yes,text,Un menu adapté aux enfants est disponible.,https://www.lafauriepeyragueylalique.com/le-restaurant/,2026-12-04,
+rest_1250,Lalique,dress_code,smart,text,Tenue correcte exigée.,https://www.lafauriepeyragueylalique.com/le-restaurant/,2026-12-04,
+rest_1250,Lalique,view,countryside,text,"une seconde, extension moderne suggérée par Mario Botta, s’intégrant parfaitement dans le serein paysage de vignes",https://www.lafauriepeyragueylalique.com/le-restaurant/,2026-12-04,Vineyard landscape around the glass extension; reviewer may judge whether this states a view
+rest_1250,Lalique,has_rooms,yes,text,Séjourner***** ... hôtel-restaurant,https://www.lafauriepeyragueylalique.com/le-restaurant/,2026-12-04,
+rest_1367,Finestra by Italo Bassi,view,water,text,"La baie vitrée. Une vue panoramique et sans obstacle sur le port de Bonifacio, cadre naturel de chaque service.",https://finestra-d-amore.fr/,2026-12-04,
+rest_1120,L'Étang du Moulin,has_rooms,yes,text,L'hôtel**** by Céline ... Nos chambres,https://www.etang-du-moulin.com/,2026-12-04,
+rest_1253,JU - Maison de Cuisine,open_kitchen,yes,text,"Grâce à la cuisine ouverte sur salle, notre chef et son équipe élaborent en toute transparence des recettes",https://ju-maisondecuisine.com/media/original/6722115d22d94/menus-ju-maison-de-cuisine.pdf,2026-12-04,
+rest_1449,La Bastide,has_rooms,yes,text,Chambres & Suites (Hôtel Capelongue),https://www.beaumier.com/fr/proprietes/hotel-capelongue/gastronomie/,2026-12-04,
+rest_1248,La Table des Amis,has_rooms,yes,text,Table and guest house in the heart of the Luberon,https://www.leseydins.com/en,2026-12-04,
+rest_1233,Amicis,,,,,https://www.restaurant-amicis.fr/fr/,2026-12-04,No deep feature stated for the starred table; terrace mentioned only for the bistro
+rest_1228,Cent33,children_welcome,yes,text,"Oui, nous accueillons volontiers les enfants.",https://cent33.com/faq/,2026-12-04,
+rest_1228,Cent33,dogs_welcome,yes,text,"Oui, les chiens sont acceptés sur réservation, dans notre espace extérieur ou dans une zone spécifique.",https://cent33.com/faq/,2026-12-04,
+rest_1228,Cent33,wheelchair_access,yes,text,"Oui, accès PMR possible et assistance sur demande.",https://cent33.com/faq/,2026-12-04,
+rest_1229,L'Oiseau Bleu,wine_by_glass,yes,text,Vous pouvez aussi vous laisser guider par un choix de vins servi au verre à partir de 12€,https://www.loiseaubleu.fr/menus-carte/,2026-12-04,
+rest_1229,L'Oiseau Bleu,garden,yes,text,Services: ... Terrasse et jardin,https://www.loiseaubleu.fr/,2026-12-04,Only a services tag; reviewer may want a photo check
+rest_1235,La Table d'Hôtes - Le Quatrième Mur,open_kitchen,yes,text,LA Table d’hôtes propose un voyage culinaire en immersion totale face aux cuisines de l’établissement.,https://quatrieme-mur.com/table-d-hotes/,2026-12-04,
+rest_1234,Le Pavillon des Boulevards,dress_code,smart,text,"une TENUE CORRECTE est exigée dans notre établissement. Short de sport, chaussures de running, claquettes/tongs sont interdits.",https://lepavillondesboulevards.fr/reservation-horaires,2026-12-04,
+rest_1234,Le Pavillon des Boulevards,garden,yes,text,notre jardin est un espace non-fumeur et non-vapoteur,https://lepavillondesboulevards.fr/reservation-horaires,2026-12-04,Site does not say explicitly that guests dine in the garden
+rest_1234,Le Pavillon des Boulevards,own_produce,yes,text,Gâteau au Chèvre – miel de nos ruches et cannelle,https://lepavillondesboulevards.fr/la-carte,2026-12-04,Only honey from the house beehives; reviewer may judge too thin
+rest_1230,Le Pressoir d'Argent - Gordon Ramsay,has_rooms,yes,text,Situé au 1er étage de l’hôtel,https://bordeaux.intercontinental.com/le-pressoir-dargent-gordon-ramsay/,2026-12-04,InterContinental Bordeaux Le Grand Hôtel
+rest_1227,Maison Nouvelle,children_welcome,yes,text,"Pour les jeunes gourmets (jusqu’à 11 ans inclus), nous proposons un menu gastronomique en 4 services à 120€.",https://maison-nouvelle.fr/faq/,2026-12-04,
+rest_1227,Maison Nouvelle,dogs_welcome,yes,text,"Les chiens sont acceptés à Maison Nouvelle, nous vous invitons à le spécifier lors de votre réservation.",https://maison-nouvelle.fr/faq/,2026-12-04,
+rest_1227,Maison Nouvelle,wheelchair_access,yes,text,Maison Nouvelle est accessible aux personnes à mobilité réduite,https://maison-nouvelle.fr/faq/,2026-12-04,
+rest_1237,Ressources,,,,,https://restaurantressources.com/,2026-12-04,One-page site states none of the deep features
+rest_1231,Soléna,,,,,https://solena-restaurant.com/menus/carte-menu-solena.pdf,2026-12-04,"No deep feature stated; ""Nous ne proposons pas de menu enfant"" is not a statement that children are unwelcome"
+rest_1236,Tentazioni,children_welcome,no,text,"Les enfants de moins de 8 ans ne sont pas admis au restaurant, ainsi que vos compagnons à 4 pattes.",https://tentazioni-bordeaux.com/menus/,2026-12-04,Minimum age 8
+rest_1236,Tentazioni,dogs_welcome,no,text,"Les enfants de moins de 8 ans ne sont pas admis au restaurant, ainsi que vos compagnons à 4 pattes.",https://tentazioni-bordeaux.com/menus/,2026-12-04,
+rest_1450,Lueurs,own_produce,yes,text,"Au potager, grandissent cosmos et verveine, tagète et shiso, les racines enfoncées dans le sable ligérien.",https://lepetitserrant.com/lueurs/,2026-12-04,Plus wild foraging along the Loire
+rest_1232,Le Saint-James,open_kitchen,yes,text,"Avec sa cuisine ouverte, en immersion dans ce cadre propice à l'intimité",https://www.saintjames-bouliac.com/fr/restaurant-le-saint-james.html,2026-12-04,
+rest_1232,Le Saint-James,view,city,text,"laissez-vous bercer par la lumière ambrée du coucher de soleil, qui se reflète sur la vallée de la Garonne et Bordeaux",https://www.saintjames-bouliac.com/fr/restaurant-le-saint-james.html,2026-12-04,"Home page: ""a breathtaking view of Bordeaux""; could also be read as countryside (Garonne valley)"
+rest_1232,Le Saint-James,has_rooms,yes,text,rooms and suites with panoramic views over the Garonne valley and the city of Bordeaux,https://www.saintjames-bouliac.com/en/,2026-12-04,
+rest_1112,Maison Medard,open_kitchen,yes,text,Une table du Chef ... permet aux convives d’être aux premières loges face à la cuisine où le dialogue peut s’installer sans fioritures avec le Chef.,https://maisonmedard.com/nos-menus/,2026-12-04,Chef's table faces the kitchen; not stated for the whole room
+rest_1193,La Ribaudière,garden,yes,text,Notre jardin s’étend gracieusement jusqu’aux rives de la Charente,https://laribaudiere.com/,2026-12-04,Garden described; terrace stated for dining
+rest_1193,La Ribaudière,view,water,text,offrant une vue imprenable sur le fleuve et le majestueux château de Bourg-Charente,https://laribaudiere.com/,2026-12-04,
+rest_1193,La Ribaudière,own_produce,yes,text,La royale de bouillon de bœuf à la truffe noire de notre truffière,https://laribaudiere.com/,2026-12-04,"Site also lists ""Vignoble, Truffière, Verger"" under its environment"
+rest_1193,La Ribaudière,children_welcome,yes,text,Le menu des petits gourmets ... Jusqu’à 12 ans 29 €,https://laribaudiere.com/,2026-12-04,
+rest_1451,Le Moulin de l'Abbaye,view,water,text,"le Moulin de l'Abbaye au bord de la rivière, vous offre une vue panoramique imprenable sur Brantôme ainsi que sur le Jardin des Moines, la rivière",https://www.moulinabbaye.com/,2026-12-04,"Said of the property as a whole, not only the dining room"
+rest_1451,Le Moulin de l'Abbaye,has_rooms,yes,text,Les chambres vous offrent confort et relaxation dans les trois Maisons qui composent l'hôtel.,https://www.moulinabbaye.com/,2026-12-04,

@@ -1,0 +1,166 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_1544,Auberge du Pont,2,1,12:00,13:30,https://auberge-du-pont.com/,2026-12-04,confirmed,
+rest_1544,Auberge du Pont,4,1,12:00,13:30,https://auberge-du-pont.com/,2026-12-04,confirmed,
+rest_1544,Auberge du Pont,5,1,12:00,13:30,https://auberge-du-pont.com/,2026-12-04,confirmed,
+rest_1544,Auberge du Pont,6,1,12:00,13:30,https://auberge-du-pont.com/,2026-12-04,confirmed,
+rest_1544,Auberge du Pont,2,2,19:30,21:00,https://auberge-du-pont.com/,2026-12-04,confirmed,
+rest_1544,Auberge du Pont,4,2,19:30,21:00,https://auberge-du-pont.com/,2026-12-04,confirmed,
+rest_1544,Auberge du Pont,5,2,19:30,21:00,https://auberge-du-pont.com/,2026-12-04,confirmed,
+rest_1544,Auberge du Pont,6,2,19:30,21:00,https://auberge-du-pont.com/,2026-12-04,confirmed,
+rest_1544,Auberge du Pont,7,1,12:00,13:30,https://auberge-du-pont.com/,2026-12-04,confirmed,
+rest_1545,L'Or Q'idée,2,1,12:00,13:00,https://www.lorqidee.fr/plan,2026-12-04,confirmed,
+rest_1545,L'Or Q'idée,3,1,12:00,13:00,https://www.lorqidee.fr/plan,2026-12-04,confirmed,
+rest_1545,L'Or Q'idée,4,1,12:00,13:00,https://www.lorqidee.fr/plan,2026-12-04,confirmed,
+rest_1545,L'Or Q'idée,5,1,12:00,13:00,https://www.lorqidee.fr/plan,2026-12-04,confirmed,
+rest_1545,L'Or Q'idée,2,2,19:30,21:00,https://www.lorqidee.fr/plan,2026-12-04,confirmed,
+rest_1545,L'Or Q'idée,4,2,19:30,21:00,https://www.lorqidee.fr/plan,2026-12-04,confirmed,
+rest_1545,L'Or Q'idée,5,2,19:30,21:00,https://www.lorqidee.fr/plan,2026-12-04,confirmed,
+rest_1546,Avel Vor,3,1,12:00,13:00,https://www.avelvor.com/,2026-12-04,confirmed,
+rest_1546,Avel Vor,4,1,12:00,13:00,https://www.avelvor.com/,2026-12-04,confirmed,
+rest_1546,Avel Vor,5,1,12:00,13:00,https://www.avelvor.com/,2026-12-04,confirmed,
+rest_1546,Avel Vor,6,1,12:00,13:00,https://www.avelvor.com/,2026-12-04,confirmed,
+rest_1546,Avel Vor,3,2,19:30,21:00,https://www.avelvor.com/,2026-12-04,confirmed,
+rest_1546,Avel Vor,4,2,19:30,21:00,https://www.avelvor.com/,2026-12-04,confirmed,
+rest_1546,Avel Vor,5,2,19:30,21:00,https://www.avelvor.com/,2026-12-04,confirmed,
+rest_1546,Avel Vor,6,2,19:30,21:00,https://www.avelvor.com/,2026-12-04,confirmed,
+rest_1546,Avel Vor,7,1,12:00,13:00,https://www.avelvor.com/,2026-12-04,confirmed,
+rest_1364,Le Charlie,3,2,19:30,21:30,https://menus.fr/porticcio/le-charlie,2026-12-04,confirmed,Hours from the restaurant's official menus.fr page
+rest_1364,Le Charlie,4,2,19:30,21:30,https://menus.fr/porticcio/le-charlie,2026-12-04,confirmed,Hours from the restaurant's official menus.fr page
+rest_1364,Le Charlie,5,2,19:30,21:30,https://menus.fr/porticcio/le-charlie,2026-12-04,confirmed,Hours from the restaurant's official menus.fr page
+rest_1364,Le Charlie,6,1,12:30,13:30,https://menus.fr/porticcio/le-charlie,2026-12-04,confirmed,Hours from the restaurant's official menus.fr page
+rest_1364,Le Charlie,6,2,19:00,22:30,https://menus.fr/porticcio/le-charlie,2026-12-04,confirmed,Hours from the restaurant's official menus.fr page
+rest_1364,Le Charlie,7,1,12:30,13:30,https://menus.fr/porticcio/le-charlie,2026-12-04,confirmed,Hours from the restaurant's official menus.fr page
+rest_1547,Restaurant de la Loire,4,1,,,https://www.restaurantdelaloire.fr/contact,2026-12-04,confirmed,"Site says 'Ouvert du Jeudi midi au lundi soir inclus (fermé les dimanches soirs)', no clock times"
+rest_1547,Restaurant de la Loire,5,1,,,https://www.restaurantdelaloire.fr/contact,2026-12-04,confirmed,"Site says 'Ouvert du Jeudi midi au lundi soir inclus (fermé les dimanches soirs)', no clock times"
+rest_1547,Restaurant de la Loire,6,1,,,https://www.restaurantdelaloire.fr/contact,2026-12-04,confirmed,"Site says 'Ouvert du Jeudi midi au lundi soir inclus (fermé les dimanches soirs)', no clock times"
+rest_1547,Restaurant de la Loire,7,1,,,https://www.restaurantdelaloire.fr/contact,2026-12-04,confirmed,"Site says 'Ouvert du Jeudi midi au lundi soir inclus (fermé les dimanches soirs)', no clock times"
+rest_1547,Restaurant de la Loire,1,1,,,https://www.restaurantdelaloire.fr/contact,2026-12-04,confirmed,"Site says 'Ouvert du Jeudi midi au lundi soir inclus (fermé les dimanches soirs)', no clock times"
+rest_1547,Restaurant de la Loire,4,2,,,https://www.restaurantdelaloire.fr/contact,2026-12-04,confirmed,"Site says 'Ouvert du Jeudi midi au lundi soir inclus (fermé les dimanches soirs)', no clock times"
+rest_1547,Restaurant de la Loire,5,2,,,https://www.restaurantdelaloire.fr/contact,2026-12-04,confirmed,"Site says 'Ouvert du Jeudi midi au lundi soir inclus (fermé les dimanches soirs)', no clock times"
+rest_1547,Restaurant de la Loire,6,2,,,https://www.restaurantdelaloire.fr/contact,2026-12-04,confirmed,"Site says 'Ouvert du Jeudi midi au lundi soir inclus (fermé les dimanches soirs)', no clock times"
+rest_1547,Restaurant de la Loire,1,2,,,https://www.restaurantdelaloire.fr/contact,2026-12-04,confirmed,"Site says 'Ouvert du Jeudi midi au lundi soir inclus (fermé les dimanches soirs)', no clock times"
+rest_1103,Auberge de la Charme,4,1,,,https://aubergedelacharme.com/fr/,2026-12-04,confirmed,"Site says 'Ouvert du jeudi midi au dimanche midi', no clock times"
+rest_1103,Auberge de la Charme,5,1,,,https://aubergedelacharme.com/fr/,2026-12-04,confirmed,"Site says 'Ouvert du jeudi midi au dimanche midi', no clock times"
+rest_1103,Auberge de la Charme,6,1,,,https://aubergedelacharme.com/fr/,2026-12-04,confirmed,"Site says 'Ouvert du jeudi midi au dimanche midi', no clock times"
+rest_1103,Auberge de la Charme,7,1,,,https://aubergedelacharme.com/fr/,2026-12-04,confirmed,"Site says 'Ouvert du jeudi midi au dimanche midi', no clock times"
+rest_1103,Auberge de la Charme,4,2,,,https://aubergedelacharme.com/fr/,2026-12-04,confirmed,"Site says 'Ouvert du jeudi midi au dimanche midi', no clock times"
+rest_1103,Auberge de la Charme,5,2,,,https://aubergedelacharme.com/fr/,2026-12-04,confirmed,"Site says 'Ouvert du jeudi midi au dimanche midi', no clock times"
+rest_1103,Auberge de la Charme,6,2,,,https://aubergedelacharme.com/fr/,2026-12-04,confirmed,"Site says 'Ouvert du jeudi midi au dimanche midi', no clock times"
+rest_1327,Le Puits Saint Jacques,3,1,12:00,13:30,https://lepuitssaintjacques.fr/fr/,2026-12-04,confirmed,Seasonal: site labels these 'HORAIRES DE DECEMBRE'. Annual leave 02/01/27 to 14/01/27
+rest_1327,Le Puits Saint Jacques,4,1,12:00,13:30,https://lepuitssaintjacques.fr/fr/,2026-12-04,confirmed,Seasonal: site labels these 'HORAIRES DE DECEMBRE'. Annual leave 02/01/27 to 14/01/27
+rest_1327,Le Puits Saint Jacques,5,1,12:00,13:30,https://lepuitssaintjacques.fr/fr/,2026-12-04,confirmed,Seasonal: site labels these 'HORAIRES DE DECEMBRE'. Annual leave 02/01/27 to 14/01/27
+rest_1327,Le Puits Saint Jacques,6,1,12:00,13:30,https://lepuitssaintjacques.fr/fr/,2026-12-04,confirmed,Seasonal: site labels these 'HORAIRES DE DECEMBRE'. Annual leave 02/01/27 to 14/01/27
+rest_1327,Le Puits Saint Jacques,7,1,12:00,13:30,https://lepuitssaintjacques.fr/fr/,2026-12-04,confirmed,Seasonal: site labels these 'HORAIRES DE DECEMBRE'. Annual leave 02/01/27 to 14/01/27
+rest_1327,Le Puits Saint Jacques,4,2,19:45,20:45,https://lepuitssaintjacques.fr/fr/,2026-12-04,confirmed,Seasonal: site labels these 'HORAIRES DE DECEMBRE'. Annual leave 02/01/27 to 14/01/27
+rest_1327,Le Puits Saint Jacques,5,2,19:45,20:45,https://lepuitssaintjacques.fr/fr/,2026-12-04,confirmed,Seasonal: site labels these 'HORAIRES DE DECEMBRE'. Annual leave 02/01/27 to 14/01/27
+rest_1327,Le Puits Saint Jacques,6,2,19:45,20:45,https://lepuitssaintjacques.fr/fr/,2026-12-04,confirmed,Seasonal: site labels these 'HORAIRES DE DECEMBRE'. Annual leave 02/01/27 to 14/01/27
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,3,1,12:15,13:30,https://maison-chenet.com/fr/situation-et-acces.html,2026-12-04,confirmed,"'Nos horaires' with weekly closing Monday and Tuesday; Menu Confiance last order 13h30 at lunch, 20h30 at dinner"
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,4,1,12:15,13:30,https://maison-chenet.com/fr/situation-et-acces.html,2026-12-04,confirmed,"'Nos horaires' with weekly closing Monday and Tuesday; Menu Confiance last order 13h30 at lunch, 20h30 at dinner"
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,5,1,12:15,13:30,https://maison-chenet.com/fr/situation-et-acces.html,2026-12-04,confirmed,"'Nos horaires' with weekly closing Monday and Tuesday; Menu Confiance last order 13h30 at lunch, 20h30 at dinner"
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,6,1,12:15,13:30,https://maison-chenet.com/fr/situation-et-acces.html,2026-12-04,confirmed,"'Nos horaires' with weekly closing Monday and Tuesday; Menu Confiance last order 13h30 at lunch, 20h30 at dinner"
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,7,1,12:15,13:30,https://maison-chenet.com/fr/situation-et-acces.html,2026-12-04,confirmed,"'Nos horaires' with weekly closing Monday and Tuesday; Menu Confiance last order 13h30 at lunch, 20h30 at dinner"
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,3,2,19:30,21:00,https://maison-chenet.com/fr/situation-et-acces.html,2026-12-04,confirmed,"'Nos horaires' with weekly closing Monday and Tuesday; Menu Confiance last order 13h30 at lunch, 20h30 at dinner"
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,4,2,19:30,21:00,https://maison-chenet.com/fr/situation-et-acces.html,2026-12-04,confirmed,"'Nos horaires' with weekly closing Monday and Tuesday; Menu Confiance last order 13h30 at lunch, 20h30 at dinner"
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,5,2,19:30,21:00,https://maison-chenet.com/fr/situation-et-acces.html,2026-12-04,confirmed,"'Nos horaires' with weekly closing Monday and Tuesday; Menu Confiance last order 13h30 at lunch, 20h30 at dinner"
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,6,2,19:30,21:00,https://maison-chenet.com/fr/situation-et-acces.html,2026-12-04,confirmed,"'Nos horaires' with weekly closing Monday and Tuesday; Menu Confiance last order 13h30 at lunch, 20h30 at dinner"
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,7,2,19:30,21:00,https://maison-chenet.com/fr/situation-et-acces.html,2026-12-04,confirmed,"'Nos horaires' with weekly closing Monday and Tuesday; Menu Confiance last order 13h30 at lunch, 20h30 at dinner"
+rest_1131,La Table du Grapiot,5,1,12:00,13:30,https://legrapiot.com/fr/carte-et-menus.html,2026-12-04,confirmed,"Practical info: 'ouvert du jeudi au samedi midi et soir, et le dimanche midi'; hours 12h00 to 13h30 and 19h30 to 21h30 on the menus page"
+rest_1131,La Table du Grapiot,6,1,12:00,13:30,https://legrapiot.com/fr/carte-et-menus.html,2026-12-04,confirmed,"Practical info: 'ouvert du jeudi au samedi midi et soir, et le dimanche midi'; hours 12h00 to 13h30 and 19h30 to 21h30 on the menus page"
+rest_1131,La Table du Grapiot,5,2,19:30,21:30,https://legrapiot.com/fr/carte-et-menus.html,2026-12-04,confirmed,"Practical info: 'ouvert du jeudi au samedi midi et soir, et le dimanche midi'; hours 12h00 to 13h30 and 19h30 to 21h30 on the menus page"
+rest_1131,La Table du Grapiot,6,2,19:30,21:30,https://legrapiot.com/fr/carte-et-menus.html,2026-12-04,confirmed,"Practical info: 'ouvert du jeudi au samedi midi et soir, et le dimanche midi'; hours 12h00 to 13h30 and 19h30 to 21h30 on the menus page"
+rest_1131,La Table du Grapiot,7,1,12:00,13:30,https://legrapiot.com/fr/carte-et-menus.html,2026-12-04,confirmed,"Practical info: 'ouvert du jeudi au samedi midi et soir, et le dimanche midi'; hours 12h00 to 13h30 and 19h30 to 21h30 on the menus page"
+rest_1131,La Table du Grapiot,4,1,,,https://legrapiot.com/fr/carte-et-menus.html,2026-12-04,confirmed,"Thursday conflicts: practical info lists Thursday, but the booking pop-up 'Hiver' schedule says 'Ouvert le vendredi, le samedi midi et soir, et le dimanche midi'. Seasonal"
+rest_1131,La Table du Grapiot,4,2,,,https://legrapiot.com/fr/carte-et-menus.html,2026-12-04,confirmed,"Thursday conflicts: practical info lists Thursday, but the booking pop-up 'Hiver' schedule says 'Ouvert le vendredi, le samedi midi et soir, et le dimanche midi'. Seasonal"
+rest_1548,Aumì,3,2,19:30,21:00,https://www.aumirestaurant.com/,2026-12-04,confirmed,
+rest_1548,Aumì,4,1,12:00,13:00,https://www.aumirestaurant.com/,2026-12-04,confirmed,
+rest_1548,Aumì,5,1,12:00,13:00,https://www.aumirestaurant.com/,2026-12-04,confirmed,
+rest_1548,Aumì,6,1,12:00,13:00,https://www.aumirestaurant.com/,2026-12-04,confirmed,
+rest_1548,Aumì,4,2,19:30,21:00,https://www.aumirestaurant.com/,2026-12-04,confirmed,
+rest_1548,Aumì,5,2,19:30,21:00,https://www.aumirestaurant.com/,2026-12-04,confirmed,
+rest_1548,Aumì,6,2,19:30,21:00,https://www.aumirestaurant.com/,2026-12-04,confirmed,
+rest_1548,Aumì,7,1,12:15,13:00,https://www.aumirestaurant.com/,2026-12-04,confirmed,
+rest_1429,Le Skiff Club,3,2,,,https://haaitza.com/les-restaurants-cafe-bar-brasserie-restaurant-etoile-arcachon/,2026-12-04,confirmed,Start time only: 'DU MERCREDI AU SAMEDI À PARTIR DE 19H ET LE SAMEDI À PARTIR DE 12H'
+rest_1429,Le Skiff Club,4,2,,,https://haaitza.com/les-restaurants-cafe-bar-brasserie-restaurant-etoile-arcachon/,2026-12-04,confirmed,Start time only: 'DU MERCREDI AU SAMEDI À PARTIR DE 19H ET LE SAMEDI À PARTIR DE 12H'
+rest_1429,Le Skiff Club,5,2,,,https://haaitza.com/les-restaurants-cafe-bar-brasserie-restaurant-etoile-arcachon/,2026-12-04,confirmed,Start time only: 'DU MERCREDI AU SAMEDI À PARTIR DE 19H ET LE SAMEDI À PARTIR DE 12H'
+rest_1429,Le Skiff Club,6,2,,,https://haaitza.com/les-restaurants-cafe-bar-brasserie-restaurant-etoile-arcachon/,2026-12-04,confirmed,Start time only: 'DU MERCREDI AU SAMEDI À PARTIR DE 19H ET LE SAMEDI À PARTIR DE 12H'
+rest_1429,Le Skiff Club,6,1,,,https://haaitza.com/les-restaurants-cafe-bar-brasserie-restaurant-etoile-arcachon/,2026-12-04,confirmed,Start time only: 'DU MERCREDI AU SAMEDI À PARTIR DE 19H ET LE SAMEDI À PARTIR DE 12H'
+rest_1175,Allium,2,1,,,https://www.restaurant-allium.fr/fr/,2026-12-04,confirmed,"Site says 'Ouvert du mardi midi au samedi soir', no clock times"
+rest_1175,Allium,3,1,,,https://www.restaurant-allium.fr/fr/,2026-12-04,confirmed,"Site says 'Ouvert du mardi midi au samedi soir', no clock times"
+rest_1175,Allium,4,1,,,https://www.restaurant-allium.fr/fr/,2026-12-04,confirmed,"Site says 'Ouvert du mardi midi au samedi soir', no clock times"
+rest_1175,Allium,5,1,,,https://www.restaurant-allium.fr/fr/,2026-12-04,confirmed,"Site says 'Ouvert du mardi midi au samedi soir', no clock times"
+rest_1175,Allium,6,1,,,https://www.restaurant-allium.fr/fr/,2026-12-04,confirmed,"Site says 'Ouvert du mardi midi au samedi soir', no clock times"
+rest_1175,Allium,2,2,,,https://www.restaurant-allium.fr/fr/,2026-12-04,confirmed,"Site says 'Ouvert du mardi midi au samedi soir', no clock times"
+rest_1175,Allium,4,2,,,https://www.restaurant-allium.fr/fr/,2026-12-04,confirmed,"Site says 'Ouvert du mardi midi au samedi soir', no clock times"
+rest_1175,Allium,5,2,,,https://www.restaurant-allium.fr/fr/,2026-12-04,confirmed,"Site says 'Ouvert du mardi midi au samedi soir', no clock times"
+rest_1175,Allium,6,2,,,https://www.restaurant-allium.fr/fr/,2026-12-04,confirmed,"Site says 'Ouvert du mardi midi au samedi soir', no clock times"
+rest_1175,Allium,3,2,,,https://www.restaurant-allium.fr/fr/,2026-12-04,confirmed,Seasonal: 'Hiver fermeture le mercredi soir'; site does not say which season applies now
+rest_1316,En Pleine Nature,2,1,,,https://www.en-pleine-nature.com/,2026-12-04,confirmed,"Site says 'ouvert du mardi au vendredi, midi et soir', no clock times"
+rest_1316,En Pleine Nature,3,1,,,https://www.en-pleine-nature.com/,2026-12-04,confirmed,"Site says 'ouvert du mardi au vendredi, midi et soir', no clock times"
+rest_1316,En Pleine Nature,4,1,,,https://www.en-pleine-nature.com/,2026-12-04,confirmed,"Site says 'ouvert du mardi au vendredi, midi et soir', no clock times"
+rest_1316,En Pleine Nature,5,1,,,https://www.en-pleine-nature.com/,2026-12-04,confirmed,"Site says 'ouvert du mardi au vendredi, midi et soir', no clock times"
+rest_1316,En Pleine Nature,2,2,,,https://www.en-pleine-nature.com/,2026-12-04,confirmed,"Site says 'ouvert du mardi au vendredi, midi et soir', no clock times"
+rest_1316,En Pleine Nature,3,2,,,https://www.en-pleine-nature.com/,2026-12-04,confirmed,"Site says 'ouvert du mardi au vendredi, midi et soir', no clock times"
+rest_1316,En Pleine Nature,4,2,,,https://www.en-pleine-nature.com/,2026-12-04,confirmed,"Site says 'ouvert du mardi au vendredi, midi et soir', no clock times"
+rest_1316,En Pleine Nature,5,2,,,https://www.en-pleine-nature.com/,2026-12-04,confirmed,"Site says 'ouvert du mardi au vendredi, midi et soir', no clock times"
+rest_0918,Le Millénaire,2,1,12:00,13:30,https://www.restaurant-lemillenaire.com/,2026-12-04,confirmed,
+rest_0918,Le Millénaire,3,1,12:00,13:30,https://www.restaurant-lemillenaire.com/,2026-12-04,confirmed,
+rest_0918,Le Millénaire,4,1,12:00,13:30,https://www.restaurant-lemillenaire.com/,2026-12-04,confirmed,
+rest_0918,Le Millénaire,5,1,12:00,13:30,https://www.restaurant-lemillenaire.com/,2026-12-04,confirmed,
+rest_0918,Le Millénaire,6,1,12:00,13:30,https://www.restaurant-lemillenaire.com/,2026-12-04,confirmed,
+rest_0918,Le Millénaire,2,2,19:00,21:00,https://www.restaurant-lemillenaire.com/,2026-12-04,confirmed,
+rest_0918,Le Millénaire,3,2,19:00,21:00,https://www.restaurant-lemillenaire.com/,2026-12-04,confirmed,
+rest_0918,Le Millénaire,4,2,19:00,21:00,https://www.restaurant-lemillenaire.com/,2026-12-04,confirmed,
+rest_0918,Le Millénaire,5,2,19:00,21:00,https://www.restaurant-lemillenaire.com/,2026-12-04,confirmed,
+rest_0918,Le Millénaire,6,2,19:00,21:00,https://www.restaurant-lemillenaire.com/,2026-12-04,confirmed,
+rest_0921,Le Parc Les Crayères,3,1,12:00,13:30,https://lescrayeres.com/restaurant-le-parc.html,2026-12-04,confirmed,"Site prints lunch '12.00 am to 1:30 p.m.' (typo for noon) and dinner 7:30 p.m. to 9 p.m., Wednesday to Sunday"
+rest_0921,Le Parc Les Crayères,4,1,12:00,13:30,https://lescrayeres.com/restaurant-le-parc.html,2026-12-04,confirmed,"Site prints lunch '12.00 am to 1:30 p.m.' (typo for noon) and dinner 7:30 p.m. to 9 p.m., Wednesday to Sunday"
+rest_0921,Le Parc Les Crayères,5,1,12:00,13:30,https://lescrayeres.com/restaurant-le-parc.html,2026-12-04,confirmed,"Site prints lunch '12.00 am to 1:30 p.m.' (typo for noon) and dinner 7:30 p.m. to 9 p.m., Wednesday to Sunday"
+rest_0921,Le Parc Les Crayères,6,1,12:00,13:30,https://lescrayeres.com/restaurant-le-parc.html,2026-12-04,confirmed,"Site prints lunch '12.00 am to 1:30 p.m.' (typo for noon) and dinner 7:30 p.m. to 9 p.m., Wednesday to Sunday"
+rest_0921,Le Parc Les Crayères,7,1,12:00,13:30,https://lescrayeres.com/restaurant-le-parc.html,2026-12-04,confirmed,"Site prints lunch '12.00 am to 1:30 p.m.' (typo for noon) and dinner 7:30 p.m. to 9 p.m., Wednesday to Sunday"
+rest_0921,Le Parc Les Crayères,3,2,19:30,21:00,https://lescrayeres.com/restaurant-le-parc.html,2026-12-04,confirmed,"Site prints lunch '12.00 am to 1:30 p.m.' (typo for noon) and dinner 7:30 p.m. to 9 p.m., Wednesday to Sunday"
+rest_0921,Le Parc Les Crayères,4,2,19:30,21:00,https://lescrayeres.com/restaurant-le-parc.html,2026-12-04,confirmed,"Site prints lunch '12.00 am to 1:30 p.m.' (typo for noon) and dinner 7:30 p.m. to 9 p.m., Wednesday to Sunday"
+rest_0921,Le Parc Les Crayères,5,2,19:30,21:00,https://lescrayeres.com/restaurant-le-parc.html,2026-12-04,confirmed,"Site prints lunch '12.00 am to 1:30 p.m.' (typo for noon) and dinner 7:30 p.m. to 9 p.m., Wednesday to Sunday"
+rest_0921,Le Parc Les Crayères,6,2,19:30,21:00,https://lescrayeres.com/restaurant-le-parc.html,2026-12-04,confirmed,"Site prints lunch '12.00 am to 1:30 p.m.' (typo for noon) and dinner 7:30 p.m. to 9 p.m., Wednesday to Sunday"
+rest_0921,Le Parc Les Crayères,7,2,19:30,21:00,https://lescrayeres.com/restaurant-le-parc.html,2026-12-04,confirmed,"Site prints lunch '12.00 am to 1:30 p.m.' (typo for noon) and dinner 7:30 p.m. to 9 p.m., Wednesday to Sunday"
+rest_0920,Racine,5,1,,,https://www.racine.re/,2026-12-04,confirmed,"Days only, no clock times: 'Fermeture le mardi et mercredi ainsi que lundi midi et jeudi midi'"
+rest_0920,Racine,6,1,,,https://www.racine.re/,2026-12-04,confirmed,"Days only, no clock times: 'Fermeture le mardi et mercredi ainsi que lundi midi et jeudi midi'"
+rest_0920,Racine,7,1,,,https://www.racine.re/,2026-12-04,confirmed,"Days only, no clock times: 'Fermeture le mardi et mercredi ainsi que lundi midi et jeudi midi'"
+rest_0920,Racine,1,2,,,https://www.racine.re/,2026-12-04,confirmed,"Days only, no clock times: 'Fermeture le mardi et mercredi ainsi que lundi midi et jeudi midi'"
+rest_0920,Racine,4,2,,,https://www.racine.re/,2026-12-04,confirmed,"Days only, no clock times: 'Fermeture le mardi et mercredi ainsi que lundi midi et jeudi midi'"
+rest_0920,Racine,5,2,,,https://www.racine.re/,2026-12-04,confirmed,"Days only, no clock times: 'Fermeture le mardi et mercredi ainsi que lundi midi et jeudi midi'"
+rest_0920,Racine,6,2,,,https://www.racine.re/,2026-12-04,confirmed,"Days only, no clock times: 'Fermeture le mardi et mercredi ainsi que lundi midi et jeudi midi'"
+rest_0920,Racine,7,2,,,https://www.racine.re/,2026-12-04,confirmed,"Days only, no clock times: 'Fermeture le mardi et mercredi ainsi que lundi midi et jeudi midi'"
+rest_1549,Ima,3,1,12:15,13:45,https://ima.restaurant/,2026-12-04,confirmed,"'Du mardi soir au samedi soir, de 12h15 à 13h45 et de 19h30 à 21h00'"
+rest_1549,Ima,4,1,12:15,13:45,https://ima.restaurant/,2026-12-04,confirmed,"'Du mardi soir au samedi soir, de 12h15 à 13h45 et de 19h30 à 21h00'"
+rest_1549,Ima,5,1,12:15,13:45,https://ima.restaurant/,2026-12-04,confirmed,"'Du mardi soir au samedi soir, de 12h15 à 13h45 et de 19h30 à 21h00'"
+rest_1549,Ima,6,1,12:15,13:45,https://ima.restaurant/,2026-12-04,confirmed,"'Du mardi soir au samedi soir, de 12h15 à 13h45 et de 19h30 à 21h00'"
+rest_1549,Ima,2,2,19:30,21:00,https://ima.restaurant/,2026-12-04,confirmed,"'Du mardi soir au samedi soir, de 12h15 à 13h45 et de 19h30 à 21h00'"
+rest_1549,Ima,3,2,19:30,21:00,https://ima.restaurant/,2026-12-04,confirmed,"'Du mardi soir au samedi soir, de 12h15 à 13h45 et de 19h30 à 21h00'"
+rest_1549,Ima,4,2,19:30,21:00,https://ima.restaurant/,2026-12-04,confirmed,"'Du mardi soir au samedi soir, de 12h15 à 13h45 et de 19h30 à 21h00'"
+rest_1549,Ima,5,2,19:30,21:00,https://ima.restaurant/,2026-12-04,confirmed,"'Du mardi soir au samedi soir, de 12h15 à 13h45 et de 19h30 à 21h00'"
+rest_1549,Ima,6,2,19:30,21:00,https://ima.restaurant/,2026-12-04,confirmed,"'Du mardi soir au samedi soir, de 12h15 à 13h45 et de 19h30 à 21h00'"
+rest_1550,Racines,2,1,,,https://www.racines-restaurant.fr/,2026-12-04,confirmed,"Days only, no clock times: 'midi et soir, tous les jours, sauf le samedi midi, dimanche et lundi'"
+rest_1550,Racines,3,1,,,https://www.racines-restaurant.fr/,2026-12-04,confirmed,"Days only, no clock times: 'midi et soir, tous les jours, sauf le samedi midi, dimanche et lundi'"
+rest_1550,Racines,4,1,,,https://www.racines-restaurant.fr/,2026-12-04,confirmed,"Days only, no clock times: 'midi et soir, tous les jours, sauf le samedi midi, dimanche et lundi'"
+rest_1550,Racines,5,1,,,https://www.racines-restaurant.fr/,2026-12-04,confirmed,"Days only, no clock times: 'midi et soir, tous les jours, sauf le samedi midi, dimanche et lundi'"
+rest_1550,Racines,2,2,,,https://www.racines-restaurant.fr/,2026-12-04,confirmed,"Days only, no clock times: 'midi et soir, tous les jours, sauf le samedi midi, dimanche et lundi'"
+rest_1550,Racines,3,2,,,https://www.racines-restaurant.fr/,2026-12-04,confirmed,"Days only, no clock times: 'midi et soir, tous les jours, sauf le samedi midi, dimanche et lundi'"
+rest_1550,Racines,4,2,,,https://www.racines-restaurant.fr/,2026-12-04,confirmed,"Days only, no clock times: 'midi et soir, tous les jours, sauf le samedi midi, dimanche et lundi'"
+rest_1550,Racines,5,2,,,https://www.racines-restaurant.fr/,2026-12-04,confirmed,"Days only, no clock times: 'midi et soir, tous les jours, sauf le samedi midi, dimanche et lundi'"
+rest_1550,Racines,6,2,,,https://www.racines-restaurant.fr/,2026-12-04,confirmed,"Days only, no clock times: 'midi et soir, tous les jours, sauf le samedi midi, dimanche et lundi'"
+rest_1551,La Huchette,2,2,19:15,20:30,https://la-huchette.com/fr/,2026-12-04,confirmed,'ouvert à dîner du mardi au samedi de 19h15 à 20h30 et à déjeuner le vendredi et le samedi de 12h15 à 13h30'
+rest_1551,La Huchette,3,2,19:15,20:30,https://la-huchette.com/fr/,2026-12-04,confirmed,'ouvert à dîner du mardi au samedi de 19h15 à 20h30 et à déjeuner le vendredi et le samedi de 12h15 à 13h30'
+rest_1551,La Huchette,4,2,19:15,20:30,https://la-huchette.com/fr/,2026-12-04,confirmed,'ouvert à dîner du mardi au samedi de 19h15 à 20h30 et à déjeuner le vendredi et le samedi de 12h15 à 13h30'
+rest_1551,La Huchette,5,2,19:15,20:30,https://la-huchette.com/fr/,2026-12-04,confirmed,'ouvert à dîner du mardi au samedi de 19h15 à 20h30 et à déjeuner le vendredi et le samedi de 12h15 à 13h30'
+rest_1551,La Huchette,6,2,19:15,20:30,https://la-huchette.com/fr/,2026-12-04,confirmed,'ouvert à dîner du mardi au samedi de 19h15 à 20h30 et à déjeuner le vendredi et le samedi de 12h15 à 13h30'
+rest_1551,La Huchette,5,1,12:15,13:30,https://la-huchette.com/fr/,2026-12-04,confirmed,'ouvert à dîner du mardi au samedi de 19h15 à 20h30 et à déjeuner le vendredi et le samedi de 12h15 à 13h30'
+rest_1551,La Huchette,6,1,12:15,13:30,https://la-huchette.com/fr/,2026-12-04,confirmed,'ouvert à dîner du mardi au samedi de 19h15 à 20h30 et à déjeuner le vendredi et le samedi de 12h15 à 13h30'
+rest_1077,Au Vieux Couvent,1,1,,,https://www.auvieuxcouvent.fr/fr/,2026-12-04,confirmed,"Days only: 'Fermé lundi soir, mardi et mercredi'. The site gives only service end times ('le service se termine à 16h30 pour le déjeuner et à 23h45 pour le dîner'), not opening hours"
+rest_1077,Au Vieux Couvent,4,1,,,https://www.auvieuxcouvent.fr/fr/,2026-12-04,confirmed,"Days only: 'Fermé lundi soir, mardi et mercredi'. The site gives only service end times ('le service se termine à 16h30 pour le déjeuner et à 23h45 pour le dîner'), not opening hours"
+rest_1077,Au Vieux Couvent,5,1,,,https://www.auvieuxcouvent.fr/fr/,2026-12-04,confirmed,"Days only: 'Fermé lundi soir, mardi et mercredi'. The site gives only service end times ('le service se termine à 16h30 pour le déjeuner et à 23h45 pour le dîner'), not opening hours"
+rest_1077,Au Vieux Couvent,6,1,,,https://www.auvieuxcouvent.fr/fr/,2026-12-04,confirmed,"Days only: 'Fermé lundi soir, mardi et mercredi'. The site gives only service end times ('le service se termine à 16h30 pour le déjeuner et à 23h45 pour le dîner'), not opening hours"
+rest_1077,Au Vieux Couvent,7,1,,,https://www.auvieuxcouvent.fr/fr/,2026-12-04,confirmed,"Days only: 'Fermé lundi soir, mardi et mercredi'. The site gives only service end times ('le service se termine à 16h30 pour le déjeuner et à 23h45 pour le dîner'), not opening hours"
+rest_1077,Au Vieux Couvent,4,2,,,https://www.auvieuxcouvent.fr/fr/,2026-12-04,confirmed,"Days only: 'Fermé lundi soir, mardi et mercredi'. The site gives only service end times ('le service se termine à 16h30 pour le déjeuner et à 23h45 pour le dîner'), not opening hours"
+rest_1077,Au Vieux Couvent,5,2,,,https://www.auvieuxcouvent.fr/fr/,2026-12-04,confirmed,"Days only: 'Fermé lundi soir, mardi et mercredi'. The site gives only service end times ('le service se termine à 16h30 pour le déjeuner et à 23h45 pour le dîner'), not opening hours"
+rest_1077,Au Vieux Couvent,6,2,,,https://www.auvieuxcouvent.fr/fr/,2026-12-04,confirmed,"Days only: 'Fermé lundi soir, mardi et mercredi'. The site gives only service end times ('le service se termine à 16h30 pour le déjeuner et à 23h45 pour le dîner'), not opening hours"
+rest_1077,Au Vieux Couvent,7,2,,,https://www.auvieuxcouvent.fr/fr/,2026-12-04,confirmed,"Days only: 'Fermé lundi soir, mardi et mercredi'. The site gives only service end times ('le service se termine à 16h30 pour le déjeuner et à 23h45 pour le dîner'), not opening hours"

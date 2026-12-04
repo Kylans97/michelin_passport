@@ -1,0 +1,655 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_1436,Chalet Flachaire,Abondance,FR,https://www.chaletflachaire.fr,1,yes,yes,yes
+rest_1363,Ithurria,Ainhoa,FR,https://www.ithurria.com/restaurant,1,yes,yes,yes
+rest_1294,Étude,Aix-en-Provence,FR,https://www.etude-aix.fr/,1,yes,yes,yes
+rest_1292,La Table de Pierre Reboul,Aix-en-Provence,FR,https://latabledepierrereboul.com,1,yes,yes,yes
+rest_1284,Le Art - Château de la Gaude,Aix-en-Provence,FR,https://chateaudelagaude.com/restaurant,1,yes,yes,yes
+rest_1189,Mandibule,Alixan,FR,https://www.mandibulerestaurant.com,1,yes,yes,yes
+rest_1196,Le Haut-Allier,Alleyras,FR,https://www.hotel-lehautallier.com,1,yes,yes,yes
+rest_1202,Cueillette,Altillac,FR,https://restaurant-cueillette.fr/,1,yes,yes,yes
+rest_1132,Château de Pray,Amboise,FR,https://www.chateaudepray.fr,1,yes,yes,yes
+rest_1085,Restaurant Julien Binz,Ammerschwihr,FR,https://www.restaurantjulienbinz.com,1,yes,yes,yes
+rest_1437,Lait Thym Sel,Angers,FR,https://laitthymsel.com/,1,yes,yes,yes
+rest_1438,L'Esquisse,Annecy,FR,https://esquisse-annecy.fr/,1,yes,yes,yes
+rest_1439,La Rotonde des Trésoms,Annecy,FR,https://www.lestresoms.com/,1,yes,yes,yes
+rest_1405,Le Clos des Sens,Annecy,FR,https://closdessens.com/,3,yes,yes,yes
+rest_1412,Maison Benoît Vidal,Annecy,FR,https://www.maison-benoit-vidal.com,2,yes,yes,yes
+rest_1263,Garrigue,Ansouis,FR,https://www.garrigue-restaurant.fr,1,yes,yes,yes
+rest_1302,Les Pêcheurs,Antibes,FR,https://capdantibes-beachhotel.com/,1,yes,yes,yes
+rest_1304,Louroc - Hôtel du Cap-Eden-Roc,Antibes,FR,https://www.oetkerhotels.com/fr/hotels/hotel-du-cap-eden-roc,1,yes,yes,yes
+rest_1265,Le Patio,Arcachon,FR,https://www.lepatio-thierryrenou.com/,1,yes,yes,yes
+rest_1354,Moulin d'Alotz,Arcangues,FR,https://www.moulindalotz.com,1,yes,yes,yes
+rest_1440,La Table - Christophe Hay,Ardon,FR,https://www.latabledacote.fr/,1,yes,yes,yes
+rest_1257,Nacre,Arès,FR,https://www.restaurant-nacre.com/,1,yes,yes,yes
+rest_1095,La Renaissance,Argentan,FR,https://www.arnaudviel.com,1,yes,yes,yes
+rest_1282,La Chassagnette,Arles,FR,https://www.chassagnette.fr/,1,yes,yes,yes
+rest_1413,Cyril Attrazic,Aumont-Aubrac,FR,https://cyrilattrazic.fr/,2,yes,yes,yes
+rest_1329,En Marge,Aureville,FR,https://www.restaurantenmarge.com,1,yes,yes,yes
+rest_1179,Palégrié Chez l'Henri,Autrans-Méaudre en Vercors,FR,https://palegrie.fr/,1,yes,yes,yes
+rest_1441,Pollen,Avignon,FR,https://www.pollen-restaurant.fr,1,yes,yes,yes
+rest_1442,Auberge Pom'Poire,Azay-le-Rideau,FR,https://aubergepompoire.fr,1,yes,yes,yes
+rest_1443,Le Gavrinis,Baden,FR,https://www.gavrinis.fr,1,yes,yes,yes
+rest_0934,L'Arnsbourg,Baerenthal,FR,https://www.arnsbourg.com,1,yes,yes,yes
+rest_1444,Le Manoir du Lys,Bagnoles-de-l'Orne,FR,https://www.manoir-du-lys.fr,1,yes,yes,yes
+rest_1337,Les Oliviers,Bandol,FR,https://www.restaurant-les-oliviers-bandol.fr,1,yes,yes,yes
+rest_1247,Ineffable,Barbentane,FR,https://www.restaurant-ineffable.fr/,1,yes,yes,yes
+rest_1073,Enfin,Barr,FR,https://www.enfin-barr.com,1,yes,yes,yes
+rest_1287,Le Restaurant des Rois - La Réserve de Beaulieu,Beaulieu-sur-Mer,FR,https://www.reservebeaulieu.com,1,yes,yes,yes
+rest_1122,Clos du Cèdre,Beaune,FR,https://www.cedrebeaune.com,1,yes,yes,yes
+rest_1126,Le Carmin,Beaune,FR,https://restaurant-lecarmin.com/,1,yes,yes,yes
+rest_1216,Vieux Pont,Belcastel,FR,https://www.hotelbelcastel.com,1,yes,yes,yes
+rest_0928,La Grange de Belle-Église,Belle-Église,FR,https://www.lagrangedebelleeglise.com/,1,yes,yes,yes
+rest_1445,La Table de la Bergerie,Bellevigne-en-Layon,FR,https://www.latable-bergerie.fr,1,yes,yes,yes
+rest_1324,Calice,Béziers,FR,https://restaurantcalice.fr/,1,yes,yes,yes
+rest_1325,L'Alter-Native,Béziers,FR,https://www.lalternativegoujon.fr,1,yes,yes,yes
+rest_1352,L'Impertinent,Biarritz,FR,https://www.l-impertinent.fr/,1,yes,yes,yes
+rest_1351,La Table d'Aurélien Largeau,Biarritz,FR,https://www.latabledaurelienlargeau.fr/,1,yes,yes,yes
+rest_1446,Lore Ttipia - Auberge Ostape,Bidarray,FR,https://www.ostape.com,1,yes,yes,yes
+rest_1357,Les Frères Ibarboure,Bidart,FR,https://freresibarboure.com,1,yes,yes,yes
+rest_1447,La Table d'Asten,Binic,FR,https://www.asten-restaurant.fr,1,yes,yes,yes
+rest_1296,Les Terraillers,Biot,FR,https://www.lesterraillers.fr/,1,yes,yes,yes
+rest_1116,Le Mascaret,Blainville-sur-Mer,FR,https://lemascaret.fr/,1,yes,yes,yes
+rest_1448,Assa,Blois,FR,https://www.assarestaurant.com/,1,yes,yes,yes
+rest_1119,Christophe Hay - Fleur de Loire,Blois,FR,https://fleurdeloire.com/fr/restaurant-christophe-hay.html,2,yes,yes,yes
+rest_0907,Auberge du Vert Mont,Boeschepe,FR,https://www.vertmont.fr/,1,yes,yes,yes
+rest_1093,Auberge des Templiers,Boismorand,FR,https://www.lestempliers.com,1,yes,yes,yes
+rest_1250,Lalique,Bommes,FR,https://www.lafauriepeyragueylalique.com/le-restaurant/,2,yes,yes,yes
+rest_1367,Finestra by Italo Bassi,Bonifacio,FR,https://finestra-d-amore.fr/,1,yes,yes,yes
+rest_1120,L'Étang du Moulin,Bonnétage,FR,https://www.etang-du-moulin.com,1,yes,yes,yes
+rest_1253,JU - Maison de Cuisine,Bonnieux,FR,https://ju-maisondecuisine.com/,1,yes,yes,yes
+rest_1449,La Bastide,Bonnieux,FR,https://www.beaumier.com/fr/proprietes/hotel-capelongue/gastronomie/,1,yes,yes,yes
+rest_1248,La Table des Amis,Bonnieux,FR,https://www.leseydins.com/,2,yes,yes,yes
+rest_1233,Amicis,Bordeaux,FR,https://www.restaurant-amicis.fr/,1,yes,yes,yes
+rest_1228,Cent33,Bordeaux,FR,https://cent33.com/,1,yes,yes,yes
+rest_1229,L'Oiseau Bleu,Bordeaux,FR,https://www.loiseaubleu.fr/,1,yes,yes,yes
+rest_1235,La Table d'Hôtes - Le Quatrième Mur,Bordeaux,FR,https://quatrieme-mur.com/,1,yes,yes,yes
+rest_1234,Le Pavillon des Boulevards,Bordeaux,FR,https://www.lepavillondesboulevards.fr,1,yes,yes,yes
+rest_1230,Le Pressoir d'Argent - Gordon Ramsay,Bordeaux,FR,https://bordeaux.intercontinental.com/le-pressoir-dargent-gordon-ramsay/,2,yes,yes,yes
+rest_1227,Maison Nouvelle,Bordeaux,FR,https://maison-nouvelle.fr/,2,yes,yes,yes
+rest_1237,Ressources,Bordeaux,FR,https://restaurantressources.com/,1,yes,yes,yes
+rest_1231,Soléna,Bordeaux,FR,https://solena-restaurant.com/,1,yes,yes,yes
+rest_1236,Tentazioni,Bordeaux,FR,https://tentazioni-bordeaux.com/,1,yes,yes,yes
+rest_1450,Lueurs,Bouchemaine,FR,https://lepetitserrant.com/lueurs/,1,yes,yes,yes
+rest_1232,Le Saint-James,Bouliac,FR,https://www.saintjames-bouliac.com,1,yes,yes,yes
+rest_1112,Maison Medard,Boulleret,FR,https://maisonmedard.com,1,yes,yes,yes
+rest_1193,La Ribaudière,Bourg-Charente,FR,https://laribaudiere.com/,1,yes,yes,yes
+rest_1451,Le Moulin de l'Abbaye,Brantôme,FR,https://www.moulinabbaye.com/,1,yes,yes,yes
+rest_1176,Les Genêts,Brem-sur-Mer,FR,https://www.restaurant-les-genets.fr/,1,yes,yes,yes
+rest_1172,L'Embrun,Brest,FR,https://www.lembrunrestaurant.fr,1,yes,yes,yes
+rest_1452,Jean-Marc Pérochon,Brétignolles-sur-Mer,FR,https://www.lesbrisants.com,1,yes,yes,yes
+rest_1199,La Table d'Olivier,Brive-la-Gaillarde,FR,,1,yes,yes,yes
+rest_0911,Le Camélia,Bry,FR,https://www.lecameliadebry.com/,1,yes,yes,yes
+rest_0912,La Table de Christophe Dufossé,Busnes,FR,https://www.ledomainedebeaulieu.fr,2,yes,yes,yes
+rest_1076,Symbiose,Cabourg,FR,https://www.symbiose-cabourg.com/,1,yes,yes,yes
+rest_1262,Le Goût du Bonheur - La Fenière,Cadenet,FR,https://aubergelafeniere.com/,1,yes,yes,yes
+rest_1091,Ivan Vautier,Caen,FR,http://www.ivanvautier.com/,1,yes,yes,yes
+rest_1298,La Bastide Bourrelly - Mathias Dandine,Calas-Cabriès,FR,https://labastidebourrelly.com,1,yes,yes,yes
+rest_1258,Monique,Calvisson,FR,https://www.monique-restaurant.com,1,yes,yes,yes
+rest_1135,La Table Breizh Café,Cancale,FR,https://www.breizhcafe.com/la-table-breizh-cafe,1,yes,yes,yes
+rest_1301,La Palme d'Or,Cannes,FR,https://www.lapalmedor-restaurant.fr/,1,yes,yes,yes
+rest_1453,Nicolas Carro - Hôtel de Carantec,Carantec,FR,https://www.hotel-carantec.fr/,1,yes,yes,yes
+rest_1342,La Table de Franck Putelat,Carcassonne,FR,https://franckputelat.com/,2,yes,yes,yes
+rest_1154,Côté Cuisine,Carnac,FR,https://www.lannroz.fr/fr/restaurant-gastronomique-etoile-carnac-morbihan,1,yes,yes,yes
+rest_1310,L'Oursin,Carry-le-Rouet,FR,https://www.hotelbleucarry.com,1,yes,yes,yes
+rest_0910,Haut Bonheur de la Table,Cassel,FR,https://www.hautbonheurdelatable.com/,1,yes,yes,yes
+rest_1328,La Villa Madie,Cassis,FR,https://lavillamadie.com/,3,yes,yes,yes
+rest_1123,Granica,Cellettes,FR,https://www.granica.fr,1,yes,yes,yes
+rest_1362,Fario,Céret,FR,https://www.farioceret.fr,1,yes,yes,yes
+rest_1129,Maison Lameloise,Chagny,FR,https://www.lameloise.fr/,3,yes,yes,yes
+rest_1454,La Table de Chaintré,Chaintré,FR,https://www.latabledechaintre.com,1,yes,yes,yes
+rest_0925,Jérôme Feck,Châlons-en-Champagne,FR,https://www.hotel-dangleterre.fr/fr/restaurant/,1,yes,yes,yes
+rest_1455,Radio,Chamalières,FR,https://www.hotel-radio.fr/,1,yes,yes,yes
+rest_1456,Albert 1er,Chamonix Mont-Blanc,FR,https://www.hameaualbert.fr,1,yes,yes,yes
+rest_0896,Le Royal,Champillon,FR,https://royalchampagne.com/fr/le-royal.html,1,yes,yes,yes
+rest_0926,Le Verbois,Chantilly,FR,https://www.leverbois.fr,1,yes,yes,yes
+rest_1198,Le Carré d'Alethius,Charmes-sur-Rhône,FR,https://www.lecarredalethius.com,1,yes,yes,yes
+rest_1414,Frédéric Doucet,Charolles,FR,https://maison-doucet.com/,2,yes,yes,yes
+rest_1205,Lavandin - Château Les Oliviers de Salettes,Charols,FR,https://www.chateaulesoliviersdesalettes.com,1,yes,yes,yes
+rest_1079,Le Georges,Chartres,FR,https://www.grand-monarque.com,1,yes,yes,yes
+rest_1457,Ed.Em,Chassagne-Montrachet,FR,https://restaurant-edem.com/,1,yes,yes,yes
+rest_1458,Guy Lassausaie,Chasselay,FR,https://www.guy-lassausaie.com/,1,yes,yes,yes
+rest_1092,Erre,Chassy,FR,https://roncemay.com/fr/restaurant-erre.html,1,yes,yes,yes
+rest_1225,La Bonne Étape,Château-Arnoux-Saint-Auban,FR,https://bonneetape.com/,1,yes,yes,yes
+rest_1462,L'Impulsif,Châtel-Guyon,FR,https://www.limpulsif-restaurant.com,1,yes,yes,yes
+rest_1200,Serge Vieira,Chaudes-Aigues,FR,https://www.sergevieira.com/,2,yes,yes,yes
+rest_1459,Château Blanchard,Chazelles-sur-Lyon,FR,https://www.hotel-chateau-blanchard.com/,1,yes,yes,yes
+rest_1099,Le Pily,Cherbourg-en-Cotentin,FR,https://www.restaurant-le-pily.com,1,yes,yes,yes
+rest_1460,Le Favori - Les Sources de Cheverny,Cheverny,FR,https://www.sources-hotels.com/valdeloire/restaurants/restaurant-le-favori/,1,yes,yes,yes
+rest_1461,La Table de Philippe Girardon,Chonas-l'Amballan,FR,https://domaine-de-clairefontaine.fr/,1,yes,yes,yes
+rest_1361,Ekaitza,Ciboure,FR,https://www.restaurant-ekaitza.fr/,2,yes,yes,yes
+rest_1463,Apicius,Clermont-Ferrand,FR,https://www.apicius-clermont.com/,1,yes,yes,yes
+rest_1464,Jean-Claude Leclerc,Clermont-Ferrand,FR,https://restaurant-jcl.com/,1,yes,yes,yes
+rest_1465,L'Ostal,Clermont-Ferrand,FR,https://www.lostal-restaurant.fr,1,yes,yes,yes
+rest_1415,Le Pré - Xavier Beaudiment,Clermont-Ferrand,FR,https://www.restaurant-lepre.com/,2,yes,yes,yes
+rest_1195,Les Foudres,Cognac,FR,https://www.chaismonnethotel.com/restaurant,1,yes,yes,yes
+rest_1197,Notes,Cognac,FR,https://almae-collection.com/lanauve/restaurants/,1,yes,yes,yes
+rest_1355,La Balette,Collioure,FR,https://www.relaisdestroismas.com,1,yes,yes,yes
+rest_1416,Paul Bocuse,Collonges-au-Mont-d'Or,FR,https://bocuse.fr/,2,yes,yes,yes
+rest_1089,JY'S,Colmar,FR,https://www.jean-yves-schillinger.com/,2,yes,yes,yes
+rest_1088,L'Atelier du Peintre,Colmar,FR,https://www.atelier-peintre.fr/,1,yes,yes,yes
+rest_1090,Restaurant Girardin,Colmar,FR,https://www.maisondestetes.com/fr/restaurant-girardin.html,1,yes,yes,yes
+rest_1058,Hostellerie la Montagne,Colombey-les-Deux-Églises,FR,https://hostellerielamontagne.com/,1,yes,yes,yes
+rest_1297,Granit - La Mécanique des Frères Bonano,Colombières-sur-Orb,FR,https://www.lamecaniquedesfreresbonano.fr/,1,yes,yes,yes
+rest_1312,Maison Pellestor Veyrier,Colomiers,FR,https://maisonpellestorveyrier.com,1,yes,yes,yes
+rest_1066,La Cheneaudière - Le Feuillage,Colroy-la-Roche,FR,https://www.cheneaudiere.com/,1,yes,yes,yes
+rest_1180,Les Trois Rochers,Combrit,FR,https://www.trimen.fr,1,yes,yes,yes
+rest_1211,Émilie & Thomas - Moulin de Cambelong,Conques-en-Rouergue,FR,https://moulindecambelong.com/restaurant-etoile-et/,1,yes,yes,yes
+rest_1185,Asterales,Corrençon-en-Vercors,FR,https://www.hotel-du-golf-vercors.fr/,1,yes,yes,yes
+rest_0930,Auberge de la Brie,Couilly-Pont-aux-Dames,FR,https://www.aubergedelabrie.net,1,yes,yes,yes
+rest_1078,Château de Courban,Courban,FR,https://chateaudecourban.com,1,yes,yes,yes
+rest_0917,La Table de Courcelles - Château de Courcelles,Courcelles-sur-Vesle,FR,https://www.chateau-de-courcelles.fr,1,yes,yes,yes
+rest_1162,Alpage,Courchevel,FR,https://www.annapurna-courchevel.com/fr/restaurant-alpage.html,1,yes,yes,yes
+rest_1165,L'Altitude,Courchevel,FR,https://www.lek2altitude.com/fr/deguster/l-altitude.html,1,yes,yes,yes
+rest_1163,Le 1947 à Cheval Blanc,Courchevel,FR,https://www.chevalblanc.com/fr/maison/courchevel/restaurants-et-bars/le-1947-cheval-blanc/,3,yes,yes,yes
+rest_1466,Le Chabichou by Stéphane Buron,Courchevel,FR,https://www.chabichou-courchevel.com,1,yes,yes,yes
+rest_1467,Le Farçon,Courchevel,FR,https://www.lefarcon.fr/,1,yes,yes,yes
+rest_1157,Le Sarkara,Courchevel,FR,,2,yes,yes,yes
+rest_1417,Slalom 1850,Courchevel,FR,https://www.hotelstrato.com/,2,yes,yes,yes
+rest_1158,Sylvestre Wahid - Les Grandes Alpes,Courchevel,FR,https://restaurantsylvestre.com,2,yes,yes,yes
+rest_0905,Arborescence,Croix,FR,https://www.r-arborescence.com,1,yes,yes,yes
+rest_1259,La Petite Maison de Cucuron,Cucuron,FR,https://www.lapetitemaisondecucuron.com/,1,yes,yes,yes
+rest_1100,Le Pot d'Étain,Danjoutin,FR,https://www.restaurant-potdetain.fr/,1,yes,yes,yes
+rest_1070,L'Essentiel,Deauville,FR,https://lessentieldeauville.com/,1,yes,yes,yes
+rest_1069,Maximin Hellio,Deauville,FR,https://www.maximinhellio.fr,1,yes,yes,yes
+rest_0900,Les Voiles d'Or,Dieppe,FR,,1,yes,yes,yes
+rest_1106,CIBO,Dijon,FR,https://www.cibo.restaurant,1,yes,yes,yes
+rest_1107,L'Aspérule,Dijon,FR,https://restaurant-asperule.fr/,1,yes,yes,yes
+rest_1109,La Maison des Cariatides,Dijon,FR,https://www.maisondescariatides.com,1,yes,yes,yes
+rest_1104,Loiseau des Ducs,Dijon,FR,https://www.bernard-loiseau.com/,1,yes,yes,yes
+rest_1108,Origine,Dijon,FR,https://restaurantorigine.fr,1,yes,yes,yes
+rest_1105,William Frachot,Dijon,FR,https://www.chapeau-rouge.fr/fr/restaurant-gastronomique-dijon,2,yes,yes,yes
+rest_1468,Pourquoi Pas,Dinard,FR,https://www.castelbrac.com/,1,yes,yes,yes
+rest_1121,La Chaumière,Dole,FR,https://www.lachaumiere-dole.fr,1,yes,yes,yes
+rest_1469,Ô Flaveurs,Douvaine,FR,https://oflaveurs.com/,1,yes,yes,yes
+rest_1053,Au Gourmet,Drusenheim,FR,https://www.au-gourmet.fr/,1,yes,yes,yes
+rest_1576,Saisons,Écully,FR,https://www.saisons-restaurant.fr,1,yes,yes,yes
+rest_1094,L'Orchidée,Ensisheim,FR,https://www.hotelrestaurant-lorchidee.fr,1,yes,yes,yes
+rest_1074,Les Ducs de Lorraine,Épinal,FR,https://www.restaurant-ducsdelorraine.com/,1,yes,yes,yes
+rest_1358,Choko Ona,Espelette,FR,https://choko-ona.fr/,1,yes,yes,yes
+rest_0924,L'Orée de la Forêt,Étouy,FR,https://www.loreedelaforet.fr,1,yes,yes,yes
+rest_1344,L'Orangerie,Eugénie-les-Bains,FR,https://lespresdeugenie.com/les-tables/lorangerie/,1,yes,yes,yes
+rest_1343,Les Prés d'Eugénie - Michel Guérard,Eugénie-les-Bains,FR,https://lespresdeugenie.com/les-tables/restaurant-etoile-michel-guerard/,3,yes,yes,yes
+rest_1577,Les Fresques - Hôtel Royal,Évian-les-Bains,FR,https://hotel-royal.evianresort.com/,1,yes,yes,yes
+rest_1279,Château Eza,Èze,FR,https://www.chateaueza.com/,1,yes,yes,yes
+rest_1283,La Chèvre d'Or,Èze,FR,https://www.chevredor.fr/restaurant-gastronomique-chevre-dor/,2,yes,yes,yes
+rest_1277,La Table du Cap Estel,Èze-Bord-de-Mer,FR,https://www.capestel.com,1,yes,yes,yes
+rest_1470,Toya,Faulquemont,FR,https://toya-restaurant.fr/,1,yes,yes,yes
+rest_1309,Chez Jeannette,Flassans-sur-Issole,FR,https://www.peyrassol.com/restaurants-hebergements/restaurants/chez-jeannette/,1,yes,yes,yes
+rest_1471,Le Jardin de Berne,Flayosc,FR,https://www.chateauberne.com/,1,yes,yes,yes
+rest_1472,Auberge du Cep,Fleurie,FR,https://aubergeducep.com,1,yes,yes,yes
+rest_1226,Holodeck,Floressas,FR,https://chambert.com/,1,yes,yes,yes
+rest_1137,L'Opidom,Fondettes,FR,https://www.lopidom.fr,1,yes,yes,yes
+rest_1064,L'Axel,Fontainebleau,FR,https://www.laxel-restaurant.com/,1,yes,yes,yes
+rest_1473,Fontevraud L'Ermitage,Fontevraud-l'Abbaye,FR,https://www.fontevraud.fr/fontevraud-lermitage/le-restaurant-de-fontevraud-lermitage/,1,yes,yes,yes
+rest_1345,Auberge du Vieux Puits,Fontjoncouse,FR,https://www.aubergeduvieuxpuits.fr,3,yes,yes,yes
+rest_1474,L'O des Vignes,Fuissé,FR,https://lodesvignes.fr,1,yes,yes,yes
+rest_1054,Ruche,Gambais,FR,https://domainelesbruyeres.com/,1,yes,yes,yes
+rest_1260,Michel Kayser - Restaurant Alexandre,Garons,FR,https://www.michelkayser.com,2,yes,yes,yes
+rest_1320,La Magdeleine - Mathias Dandine,Gémenos,FR,https://relais-magdeleine.com/,1,yes,yes,yes
+rest_1113,La Table d'Hôtes - La Rôtisserie du Chambertin,Gevrey-Chambertin,FR,https://www.rotisserie-chambertin.com/,1,yes,yes,yes
+rest_1098,Côté Jardin,Gien,FR,https://www.cotejardin45.fr,1,yes,yes,yes
+rest_1221,L'Oustalet,Gigondas,FR,https://loustalet-gigondas.fr,1,yes,yes,yes
+rest_1045,Le Jardin des Plumes,Giverny,FR,https://www.jardindesplumes.fr,1,yes,yes,yes
+rest_1201,Le Kléber - La Maison Bonnet,Grane,FR,https://lamaisonbonnet.fr/,1,yes,yes,yes
+rest_1182,Les Cèdres,Granges-les-Beaumont,FR,https://www.restaurantlescedres.fr,1,yes,yes,yes
+rest_1174,Maison Fantin Latour - Stéphane Froidevaux,Grenoble,FR,https://www.maisonfantinlatour.fr/,1,yes,yes,yes
+rest_1210,Le Clair de la Plume,Grignan,FR,https://www.clairplume.com,1,yes,yes,yes
+rest_1475,Maison Tiegezh,Guer,FR,https://maisontiegezh.fr/,1,yes,yes,yes
+rest_1356,Briketenia,Guéthary,FR,https://www.briketenia.com/,1,yes,yes,yes
+rest_0922,Quai des Saveurs,Hagondange,FR,https://www.quaidessaveurs.com/,1,yes,yes,yes
+rest_1353,La Maison de Pierre,Hasparren,FR,https://www.lamaisondepierre.fr,1,yes,yes,yes
+rest_1476,Mont Blanc Restaurant & Goûter,Hauteluce,FR,https://www.montblanc-restaurant.com,1,yes,yes,yes
+rest_1083,Auberge de l'Ill,Illhaeusern,FR,https://www.auberge-de-l-ill.com,2,yes,yes,yes
+rest_1043,Maison Avoise,Issy-les-Moulineaux,FR,https://www.maisonavoise.com/,1,yes,yes,yes
+rest_1081,La Côte Saint-Jacques,Joigny,FR,https://www.cotesaintjacques.com/,2,yes,yes,yes
+rest_1406,Les Morainières,Jongieux,FR,https://www.les-morainieres.com,3,yes,yes,yes
+rest_1243,La Table de Xavier Mathieu,Joucas,FR,https://www.lephebus.com/,1,yes,yes,yes
+rest_1300,La Passagère - Hôtel Belles Rives,Juan-les-Pins,FR,https://la-passagere.com/,1,yes,yes,yes
+rest_1084,Alchémille,Kaysersberg,FR,https://www.alchemille.alsace/,1,yes,yes,yes
+rest_1082,La Table d'Olivier Nasti,Kaysersberg,FR,https://www.lechambard.fr,2,yes,yes,yes
+rest_1153,L'Inattendu - Domaine de Locguénolé,Kervignac,FR,https://www.domaine-locguenole.com/restaurants-bars-restaurant-gastronomique-bretagne/linattendu-restaurant-gastronomique-morbihan/,1,yes,yes,yes
+rest_1164,La Marine,L'Herbaudière,FR,https://www.alexandrecouillon.com,3,yes,yes,yes
+rest_1244,Le Vivier,L'Isle-sur-la-Sorgue,FR,https://www.levivier-restaurant.com,1,yes,yes,yes
+rest_1334,Couleurs de Shimatani,La Ciotat,FR,https://www.shimatani.fr/,1,yes,yes,yes
+rest_1333,La Table de Nans,La Ciotat,FR,https://www.latabledenans.com/,1,yes,yes,yes
+rest_1477,Le Cin5 - Au Cœur du Village,La Clusaz,FR,https://www.hotel-aucoeurduvillage.fr/restauration/le-cinq,1,yes,yes,yes
+rest_1281,Alain Llorca,La Colle-sur-Loup,FR,https://www.alainllorca.com,1,yes,yes,yes
+rest_1338,La Palmeraie - Château de Valmer,La Croix-Valmer,FR,https://www.chateauvalmer.com,1,yes,yes,yes
+rest_1110,Auberge de la Mine,La Ferrière-aux-Étangs,FR,https://www.aubergedelamine.com,1,yes,yes,yes
+rest_1187,L'Écailler,La Flotte,FR,https://www.lecaillerlaflotte.fr/,1,yes,yes,yes
+rest_0913,La Grenouillère,La Madelaine-sous-Montreuil,FR,https://www.lagrenouillere.fr,2,yes,yes,yes
+rest_1418,Anne de Bretagne,La Plaine-sur-Mer,FR,https://www.annedebretagne.com,2,yes,yes,yes
+rest_1156,Les Reflets,La Roche-sur-Yon,FR,https://www.restaurantlesreflets.fr/,1,yes,yes,yes
+rest_1184,Christopher Coutanceau,La Rochelle,FR,https://christophercoutanceau.com,3,yes,yes,yes
+rest_1075,Auberge Frankenbourg,La Vancelle,FR,https://www.frankenbourg.com,1,yes,yes,yes
+rest_1056,Le Jardin Secret,La Wantzenau,FR,https://www.restaurant-jardinsecret.fr,1,yes,yes,yes
+rest_1057,Le Relais de la Poste,La Wantzenau,FR,https://relais-poste.com/,1,yes,yes,yes
+rest_1478,Château de la Treyne,Lacave,FR,https://www.chateaudelatreyne.com/,1,yes,yes,yes
+rest_1206,Le Suquet - Sébastien Bras,Laguiole,FR,https://www.bras.fr,1,yes,yes,yes
+rest_1086,Bulle d'Osier,Langres,FR,https://closvauban.com,2,yes,yes,yes
+rest_0950,Chez Michèle,Languimberg,FR,https://www.chezmichele.fr,1,yes,yes,yes
+rest_1479,L'Anthocyane,Lannion,FR,https://www.lanthocyane.com,1,yes,yes,yes
+rest_1480,Le Puits du Trésor,Lastours,FR,https://lepuitsdutresor.com,1,yes,yes,yes
+rest_1048,La Merise,Laubach,FR,https://www.lamerise.alsace/,2,yes,yes,yes
+rest_1308,Auberge de la Forge,Lavalette,FR,https://laubergedelaforge.com,1,yes,yes,yes
+rest_1481,Atmosphères,Le Bourget-du-Lac,FR,https://www.atmospheres-hotel.com,1,yes,yes,yes
+rest_1482,Lamartine,Le Bourget-du-Lac,FR,https://www.lamartine-marin.com,1,yes,yes,yes
+rest_1483,Origines,Le Broc,FR,https://www.restaurant-origines.fr/fr/,1,yes,yes,yes
+rest_1419,La Villa Archange,Le Cannet,FR,https://www.bruno-oger.com,2,yes,yes,yes
+rest_1407,La Table du Castellet,Le Castellet,FR,https://www.hotelducastellet.net/fr/la-table-du-castellet.html,3,yes,yes,yes
+rest_1339,L'Oursin - Hôtel Les Roches,Le Lavandou,FR,https://www.hotellesroches.com/restaurant-gastronomique/,1,yes,yes,yes
+rest_1118,L'Auberge de Bagatelle,Le Mans,FR,https://www.aubergedebagatelle.fr/,1,yes,yes,yes
+rest_1484,La Promenade - Maison Dallais,Le Petit-Pressigny,FR,https://www.restaurantdallaislapromenade.com,1,yes,yes,yes
+rest_1186,Le Chamarlenc,Le Puy-en-Velay,FR,https://www.restaurantlechamarlenc.com/,1,yes,yes,yes
+rest_1267,La Table de l'Orangerie - Château de Fonscolombe,Le Puy-Sainte-Réparade,FR,https://2lcollection.com/fr/fonscolombe-la-table-de-lorangerie.html,1,yes,yes,yes
+rest_1485,Le Pavillon - Hôtel Westminster,Le Touquet-Paris-Plage,FR,https://www.hotelsbarriere.com/le-touquet-paris-plage/le-westminster/restaurants-et-bars/le-pavillon,1,yes,yes,yes
+rest_1486,Cheval Blanc,Lembach,FR,https://www.cheval-blanc-lembach.fr/,1,yes,yes,yes
+rest_1487,Le Relais des Moines,Les Arcs,FR,https://www.lerelaisdesmoines.com,1,yes,yes,yes
+rest_1264,L'Aupiho - Domaine de Manville,Les Baux-de-Provence,FR,https://www.domainedemanville.fr/,1,yes,yes,yes
+rest_1261,L'Oustau de Baumanière,Les Baux-de-Provence,FR,https://www.baumaniere.com,3,yes,yes,yes
+rest_1208,Le 1862 - Les Glycines,Les Eyzies-de-Tayac-Sireuil,FR,https://www.les-glycines-dordogne.com/,1,yes,yes,yes
+rest_1181,L'Abissiou,Les Sables-d'Olonne,FR,https://www.labissiou.fr,1,yes,yes,yes
+rest_1488,Le 1201 - Abbaye de Villeneuve,Les Sorinières,FR,https://www.abbayedevilleneuve.com/restaurant/,1,yes,yes,yes
+rest_1489,Likoké,Les Vans,FR,https://likoke.fr/,1,yes,yes,yes
+rest_1490,Le Grand Cap,Leucate,FR,https://www.restaurant-grand-cap.fr/,1,yes,yes,yes
+rest_1127,Table de Levernois,Levernois,FR,https://www.levernois.com/fr/la-table-de-levernois.html,1,yes,yes,yes
+rest_0908,Ginko,Lille,FR,https://www.ginkorestaurant.fr,1,yes,yes,yes
+rest_0906,Le Restaurant du Cerisier,Lille,FR,https://www.lecerisier.com,1,yes,yes,yes
+rest_0909,Pureté,Lille,FR,https://www.restaurant-purete.com,1,yes,yes,yes
+rest_1142,Arbore & Sens,Loches,FR,https://restaurant-arbore-et-sens.fr,1,yes,yes,yes
+rest_1305,Bruno,Lorgues,FR,https://www.restaurantbruno.com/,1,yes,yes,yes
+rest_1155,Louise,Lorient,FR,https://www.restaurantlouise.fr,1,yes,yes,yes
+rest_1223,Le Prince Noir - Vivien Durand,Lormont,FR,https://www.leprincenoir-restaurant.com,1,yes,yes,yes
+rest_1491,L'Auberge de Lucinges,Lucinges,FR,https://www.laubergedelucinges.fr,1,yes,yes,yes
+rest_1492,A Casa di Mà,Lumio,FR,https://www.acasadima.com/,1,yes,yes,yes
+rest_1049,Château d'Adoménil,Lunéville,FR,https://www.adomenil.com,1,yes,yes,yes
+rest_1493,Au 14 Février,Lyon,FR,https://www.ly-au14fevrier.com/,1,yes,yes,yes
+rest_1494,Burgundy by Matthieu,Lyon,FR,https://burgundybym.fr/,1,yes,yes,yes
+rest_1495,Circle,Lyon,FR,https://circlelyon.fr,1,yes,yes,yes
+rest_1496,L'Atelier des Augustins,Lyon,FR,https://latelierdesaugustins.com,1,yes,yes,yes
+rest_1420,Le Neuvième Art,Lyon,FR,https://leneuviemeart.com/,2,yes,yes,yes
+rest_1497,Les Loges,Lyon,FR,https://courdesloges.com,1,yes,yes,yes
+rest_1421,Mère Brazier,Lyon,FR,https://lamerebrazier.fr/,2,yes,yes,yes
+rest_1498,Miraflores,Lyon,FR,https://www.restaurant-miraflores.com,1,yes,yes,yes
+rest_1499,Ombellule,Lyon,FR,https://www.ombellule.fr/,1,yes,yes,yes
+rest_1500,Prairial,Lyon,FR,https://www.prairial-restaurant.fr,1,yes,yes,yes
+rest_1501,Rustique,Lyon,FR,https://www.rustiquelyon.fr,1,yes,yes,yes
+rest_1422,Takao Takano,Lyon,FR,https://www.takaotakano.com/,2,yes,yes,yes
+rest_1502,Têtedoie,Lyon,FR,https://tetedoie.com/,1,yes,yes,yes
+rest_0929,La Licorne Royale,Lyons-la-Forêt,FR,,1,yes,yes,yes
+rest_1503,Le Refuge des Gourmets,Machilly,FR,https://refugedesgourmets.com/,1,yes,yes,yes
+rest_1346,Relais de la Poste,Magescq,FR,https://www.relaisposte.com,1,yes,yes,yes
+rest_1209,Le Colombier,Malataverne,FR,https://domaine-colombier.com/,1,yes,yes,yes
+rest_1134,Le Bon Accueil,Malbuisson,FR,https://www.le-bon-accueil.fr,1,yes,yes,yes
+rest_0915,Alexis Baudin,Malling,FR,https://alexisbaudin.fr,1,yes,yes,yes
+rest_1299,Bessem,Mandelieu-la-Napoule,FR,https://www.bessem-restaurant.com/,1,yes,yes,yes
+rest_1245,Le Feuillée - Le Couvent des Minimes,Mane,FR,https://www.couventdesminimes-hotelspa.com/,1,yes,yes,yes
+rest_1254,Restaurant Pierre Grein,Manosque,FR,https://restaurantpierregrein.fr/,1,yes,yes,yes
+rest_1423,Rozó,Marcq-en-Barœul,FR,https://restaurant-rozo.fr,2,yes,yes,yes
+rest_1159,Maison Desamy,Mareuil-sur-Lay-Dissais,FR,https://www.restaurant-maisondesamy.fr,1,yes,yes,yes
+rest_1504,Séchex Nous,Margencel,FR,https://www.sechex-nous.com/,1,yes,yes,yes
+rest_1505,Le Cerf,Marlenheim,FR,https://www.lecerf.com/,1,yes,yes,yes
+rest_1326,AM par Alexandre Mazzia,Marseille,FR,https://www.alexandre-mazzia.com/,3,yes,yes,yes
+rest_1322,Auffo,Marseille,FR,https://www.auffo-restaurant.com/,1,yes,yes,yes
+rest_1323,Belle de Mars,Marseille,FR,https://belledemars.fr,1,yes,yes,yes
+rest_1321,Le Petit Nice,Marseille,FR,https://www.passedat.fr,3,yes,yes,yes
+rest_1319,Une Table au Sud,Marseille,FR,https://www.unetableausud.com/,1,yes,yes,yes
+rest_1424,La Grand'Vigne - Les Sources de Caudalie,Martillac,FR,https://www.sources-hotels.com/bordeaux/restaurants/restaurant-grand-vigne/,2,yes,yes,yes
+rest_1169,Dyades au Domaine des Étangs,Massignac,FR,,1,yes,yes,yes
+rest_1125,L'Éveil des Sens,Mayenne,FR,https://www.restaurant-leveildessens.fr,1,yes,yes,yes
+rest_1408,Flocons de Sel,Megève,FR,https://www.floconsdesel.com,3,yes,yes,yes
+rest_1506,Vous,Megève,FR,https://www.juliengatillon.fr/vous,1,yes,yes,yes
+rest_1270,Mirazur,Menton,FR,https://www.mirazur.fr/,3,yes,yes,yes
+rest_1514,L'Ekrin by Laurent Azoulay,Méribel,FR,https://www.lekaila.com,1,yes,yes,yes
+rest_1507,Timilìa,Metz,FR,https://www.ristorante-timilia.com,1,yes,yes,yes
+rest_0899,Yozora,Metz,FR,https://restaurant-yozora.com,1,yes,yes,yes
+rest_1044,L'Escarbille,Meudon,FR,https://www.lescarbille.fr,1,yes,yes,yes
+rest_1266,Auberge Le Prieuré,Moirax,FR,https://aubergeleprieure.fr/,1,yes,yes,yes
+rest_1213,La Tour des Vents,Monbazillac,FR,https://domainedelatourdesvents.com/,1,yes,yes,yes
+rest_1214,Les Fresques - Château des Vigiers,Monestier,FR,https://vigiers.com/,1,yes,yes,yes
+rest_1508,Kasbür,Monswiller,FR,https://restaurant-kasbur.fr,1,yes,yes,yes
+rest_1335,La Table Mirasol,Mont-de-Marsan,FR,https://www.villamirasol.fr/fr/restaurant-gastronomique-mirasol,1,yes,yes,yes
+rest_1509,La Robe,Montaigu,FR,https://www.restaurant-la-robe.com,1,yes,yes,yes
+rest_1138,L'Évidence,Montbazon,FR,https://www.restaurant-levidence.com,1,yes,yes,yes
+rest_1510,La Marande,Montbellet,FR,https://www.hotel-restaurant-la-marande.com/,1,yes,yes,yes
+rest_1511,Moulin de la Tardoire,Montbron,FR,https://www.moulindelatardoire.fr,1,yes,yes,yes
+rest_0923,Le Grand Cerf,Montchenot,FR,https://le-grand-cerf.fr/,1,yes,yes,yes
+rest_0916,Le K,Montenach,FR,https://www.domainedelaklauss.com/,1,yes,yes,yes
+rest_1114,Ezia,Montlivault,FR,https://www.ezia-restaurant.fr,1,yes,yes,yes
+rest_1512,La Chapelle - Château Saint-Jean,Montluçon,FR,https://www.chateau-saint-jean.com/restaurants-bar/restaurant-la-chapelle/,1,yes,yes,yes
+rest_1275,Ébullition,Montpellier,FR,https://restaurant-ebullition.eu/,1,yes,yes,yes
+rest_1274,Jardin des Sens,Montpellier,FR,https://www.hotel-richerdebelleval.com/jardin-des-sens/,1,yes,yes,yes
+rest_1269,La Réserve Rimbaud,Montpellier,FR,https://www.reserve-rimbaud.com,1,yes,yes,yes
+rest_1276,Leclère,Montpellier,FR,https://www.restaurantleclere.com,1,yes,yes,yes
+rest_1273,Pastis Restaurant,Montpellier,FR,https://www.pastis-restaurant.com,1,yes,yes,yes
+rest_1272,Reflet d'Obione,Montpellier,FR,https://www.reflet-obione.com,1,yes,yes,yes
+rest_1513,L'Aparté,Montrabé,FR,https://restaurant-laparte.fr/,1,yes,yes,yes
+rest_0902,Villa9Trois,Montreuil,FR,https://villa9trois.com/,1,yes,yes,yes
+rest_1149,La Chabotterie,Montréverd,FR,https://lachabotterie.com,1,yes,yes,yes
+rest_1256,La Bastide de Moustiers,Moustiers-Sainte-Marie,FR,https://www.bastide-moustiers.com/,1,yes,yes,yes
+rest_1096,Il Cortile,Mulhouse,FR,https://www.ilcortile-mulhouse.fr/,1,yes,yes,yes
+rest_1515,Auberge Grand'Maison,Mûr-de-Bretagne,FR,https://www.auberge-grand-maison.com,1,yes,yes,yes
+rest_0931,La Maison dans le Parc,Nancy,FR,https://lamaisondansleparc.com/,1,yes,yes,yes
+rest_1516,Freia,Nantes,FR,https://www.freia-restaurant.com,1,yes,yes,yes
+rest_1517,L'Atlantide 1874 - Maison Guého,Nantes,FR,https://www.atlantide1874.fr/,1,yes,yes,yes
+rest_1518,Le Manoir de la Régate,Nantes,FR,https://www.manoirdelaregate.com/,1,yes,yes,yes
+rest_1519,Les Cadets,Nantes,FR,https://www.restaurantlescadets.fr,1,yes,yes,yes
+rest_1520,LuluRouget,Nantes,FR,https://www.lulurouget.fr/,1,yes,yes,yes
+rest_1521,Omija,Nantes,FR,https://www.omija.fr/,1,yes,yes,yes
+rest_1425,La Table Lionel Giraud,Narbonne,FR,https://maison.saintcrescent.com/,2,yes,yes,yes
+rest_1173,Ar Men Du,Névez,FR,https://www.men-du.com,1,yes,yes,yes
+rest_1288,Épicentre,Nice,FR,https://restaurant-epicentre.com/,1,yes,yes,yes
+rest_1280,Flaveur,Nice,FR,https://www.restaurant-flaveur.com/,2,yes,yes,yes
+rest_1522,JAN,Nice,FR,https://janonline.com/fr/restaurantjan/,1,yes,yes,yes
+rest_1290,L'Aromate,Nice,FR,https://laromate.fr/,1,yes,yes,yes
+rest_1286,Le Chantecler,Nice,FR,https://www.lenegresco.com/restaurants/le-chantecler,1,yes,yes,yes
+rest_1289,Les Agitateurs,Nice,FR,https://lesagitateurs.com/,1,yes,yes,yes
+rest_1291,ONICE,Nice,FR,https://www.restaurantonice.com/,1,yes,yes,yes
+rest_1285,Racines - Bruno Cirino,Nice,FR,https://www.restaurant-racines-nice.com,1,yes,yes,yes
+rest_1151,La Chapelle Saint-Martin,Nieul,FR,https://www.chapellesaintmartin.com,1,yes,yes,yes
+rest_1249,Duende,Nîmes,FR,https://www.maison-albar-hotels-l-imperator.com,2,yes,yes,yes
+rest_1524,Jérôme Nutile,Nîmes,FR,https://www.jerome-nutile.com,1,yes,yes,yes
+rest_1251,Rouge,Nîmes,FR,https://www.margaret-hotelchouleur.com,1,yes,yes,yes
+rest_1252,Skab,Nîmes,FR,https://www.restaurant-skab.fr/,1,yes,yes,yes
+rest_1523,Auberge du Pont d'Acigné,Noyal-sur-Vilaine,FR,https://lepontdacigne.com/,1,yes,yes,yes
+rest_1068,La Fourchette des Ducs,Obernai,FR,https://lafourchettedesducs.com/,2,yes,yes,yes
+rest_1067,Thierry Schwartz - Table Naturelle,Obernai,FR,https://www.thierry-schwartz.fr/,1,yes,yes,yes
+rest_1525,La Verrière,Olmeto,FR,https://www.hotel-marinca.com/la-verriere,1,yes,yes,yes
+rest_1526,Château d'Origny,Ouches,FR,https://www.chateaudorigny.com,1,yes,yes,yes
+rest_1409,Troisgros - Le Bois sans Feuilles,Ouches,FR,https://www.troisgros.fr/,3,yes,yes,yes
+rest_0998,114 Faubourg,Paris,FR,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/114-faubourg/,1,yes,yes,yes
+rest_0954,Accents Table Bourse,Paris,FR,https://accents-restaurant.com,1,yes,yes,yes
+rest_0948,Agapé,Paris,FR,https://agape-paris.fr/,1,yes,yes,yes
+rest_1041,Aida,Paris,FR,,1,yes,yes,yes
+rest_0961,Akrame,Paris,FR,https://www.akrame.com/,1,yes,yes,yes
+rest_1021,Alan Geaam,Paris,FR,https://restaurant.alangeaam.fr/,1,yes,yes,yes
+rest_1017,Aldehyde,Paris,FR,https://aldehyde.paris/,1,yes,yes,yes
+rest_1410,Alléno Paris au Pavillon Ledoyen,Paris,FR,https://www.yannick-alleno.com/les-etablissements-du-groupe/alleno-paris,3,yes,yes,yes
+rest_0977,Alliance,Paris,FR,https://www.restaurant-alliance.fr/,2,yes,yes,yes
+rest_1528,Amâlia,Paris,FR,https://amaliarestaurant.com,1,yes,yes,yes
+rest_0008,Anne,Paris,FR,https://www.pavillon-de-la-reine.com/restaurant,1,yes,yes,yes
+rest_0942,Anona,Paris,FR,https://www.anona.fr/,1,yes,yes,yes
+rest_1529,Apicius,Paris,FR,https://restaurant-apicius.com/,1,yes,yes,yes
+rest_0992,Armani Ristorante,Paris,FR,https://www.armani.com/fr-ch/armani-restaurant/experience/emporio-armani-caffe-ristorante-paris/,1,yes,yes,yes
+rest_0327,Arpège,Paris,FR,https://www.alain-passard.com/,3,yes,yes,yes
+rest_0988,Astrance,Paris,FR,https://www.astranceparis.fr,1,yes,yes,yes
+rest_1527,AT,Paris,FR,https://www.atsushitanaka.com/,1,yes,yes,yes
+rest_0997,Auguste,Paris,FR,https://www.restaurantauguste.fr/,1,yes,yes,yes
+rest_0940,Automne,Paris,FR,https://www.automne-akishige.com,1,yes,yes,yes
+rest_0986,Baieta,Paris,FR,https://restaurant-baieta-paris.fr/,1,yes,yes,yes
+rest_0971,Bellefeuille - Saint James Paris,Paris,FR,https://www.saint-james-paris.com/,1,yes,yes,yes
+rest_1426,Blanc,Paris,FR,https://www.blanc-paris.com,2,yes,yes,yes
+rest_1042,Chakaiseki Akiyoshi,Paris,FR,https://chakaiseki-akiyoshi.fr,1,yes,yes,yes
+rest_1033,Comice,Paris,FR,https://comice.paris/,1,yes,yes,yes
+rest_0941,Contraste,Paris,FR,https://www.contraste.paris/,1,yes,yes,yes
+rest_0963,Datil,Paris,FR,https://www.datil-restaurant.fr,1,yes,yes,yes
+rest_0980,David Toutain,Paris,FR,https://www.davidtoutain.com/,2,yes,yes,yes
+rest_1023,Divellec,Paris,FR,https://www.divellec-paris.fr/,1,yes,yes,yes
+rest_1027,Don Juan II,Paris,FR,https://donjuan2.yachtsdeparis.fr,1,yes,yes,yes
+rest_0967,Épicure,Paris,FR,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/epicure/,3,yes,yes,yes
+rest_0966,Épisodes,Paris,FR,https://www.episodes-paris.fr,1,yes,yes,yes
+rest_1530,ES,Paris,FR,https://es-restaurant.fr/,1,yes,yes,yes
+rest_1005,Espadon,Paris,FR,https://www.ritzparis.com/fr/hotel/paris/bars-restaurants/restaurant-espadon,1,yes,yes,yes
+rest_0959,FIEF,Paris,FR,https://fiefrestaurant.fr,1,yes,yes,yes
+rest_0943,Fleur de Pavé,Paris,FR,https://fleurdepave.com,1,yes,yes,yes
+rest_0947,Frédéric Simonin,Paris,FR,https://fredericsimonin.com/,1,yes,yes,yes
+rest_0962,Frenchie,Paris,FR,https://www.frenchie-restaurant.com,1,yes,yes,yes
+rest_0983,Gaya par Pierre Gagnaire,Paris,FR,https://restaurantgaya.com/,1,yes,yes,yes
+rest_1030,Geoélia,Paris,FR,https://geoelia.com/,1,yes,yes,yes
+rest_0951,Géosmine,Paris,FR,https://www.geosmine.com,1,yes,yes,yes
+rest_1002,Granite,Paris,FR,https://www.granite.paris,1,yes,yes,yes
+rest_1011,Guy Savoy,Paris,FR,https://www.guysavoy.com,2,yes,yes,yes
+rest_1004,Hakuba,Paris,FR,https://www.chevalblanc.com/fr/maison/paris/restaurants-et-bars/hakuba/,2,yes,yes,yes
+rest_1014,HANADA,Paris,FR,https://sushihanada.com,1,yes,yes,yes
+rest_0936,Héritages,Paris,FR,https://heritagesparis.fr/,1,yes,yes,yes
+rest_1007,Il Carpaccio,Paris,FR,https://restaurantsandbars.accor.com/fr/restaurant/A5D5_R001?utm_source=google+Maps&utm_medium=seo+maps&utm_campaign=seo+maps,1,yes,yes,yes
+rest_0984,Imperial Treasure,Paris,FR,https://www.imperialtreasure.com/france/,1,yes,yes,yes
+rest_0937,Irwin,Paris,FR,https://irwin.paris,1,yes,yes,yes
+rest_0945,Jacques Faussat,Paris,FR,https://www.jacquesfaussat.com,1,yes,yes,yes
+rest_1000,Jin,Paris,FR,https://jin-paris.com/,1,yes,yes,yes
+rest_0973,Kei,Paris,FR,https://restaurant-kei.fr/,3,yes,yes,yes
+rest_1010,L'Abysse Paris,Paris,FR,https://www.yannick-alleno.com/les-etablissements-du-groupe/abysse-paris,2,yes,yes,yes
+rest_1012,L'Ambroisie,Paris,FR,https://www.ambroisie-paris.com/,2,yes,yes,yes
+rest_1036,L'Archeste,Paris,FR,https://www.archeste.fr/,1,yes,yes,yes
+rest_0990,L'Arôme,Paris,FR,https://larome-paris.com/,1,yes,yes,yes
+rest_1531,L'Atelier de Joël Robuchon - Étoile,Paris,FR,https://atelier-robuchon-etoile.com/,1,yes,yes,yes
+rest_1427,L'Oiseau Blanc,Paris,FR,https://www.peninsula.com/fr/paris/hotel-fine-dining/french-rooftop-loiseau-blanc,2,yes,yes,yes
+rest_1428,L'Orangerie,Paris,FR,https://www.fourseasons.com/fr/paris/dining/restaurants/l-orangerie/,2,yes,yes,yes
+rest_1532,La Grande Cascade,Paris,FR,https://www.restaurantsparisiens.com/la-grande-cascade/,1,yes,yes,yes
+rest_0972,La Grande Table du Plaza Athénée,Paris,FR,https://www.dorchestercollection.com/fr/paris/hotel-plaza-athenee/restaurants-bars/la-grande-table-du-plaza-athenee,1,yes,yes,yes
+rest_0974,La Scène,Paris,FR,https://www.la-scene.paris/,2,yes,yes,yes
+rest_0995,La Scène Thélème,Paris,FR,,1,yes,yes,yes
+rest_0999,Lasserre,Paris,FR,https://www.restaurant-lasserre.com,1,yes,yes,yes
+rest_0970,Le Baudelaire,Paris,FR,https://www.leburgundy.com/fr/restaurant-le-baudelaire.html,1,yes,yes,yes
+rest_1003,Le Cinq,Paris,FR,https://www.fourseasons.com/fr/paris/dining/restaurants/le_cinq/,3,yes,yes,yes
+rest_0979,Le Clarence,Paris,FR,https://www.le-clarence.paris/la-table/,2,yes,yes,yes
+rest_0939,Le Faham,Paris,FR,https://lefaham.com/,1,yes,yes,yes
+rest_0060,Le Gabriel - La Reserve Paris,Paris,FR,https://www.lareserve-paris.com/en/restaurants-bars/restaurant-le-gabriel/,3,yes,yes,yes
+rest_1006,Le George,Paris,FR,https://www.fourseasons.com/fr/paris/dining/restaurants/le_george/,1,yes,yes,yes
+rest_0975,Le Grand Restaurant - Jean-François Piège,Paris,FR,https://jeanfrançoispiege.com/le-grand-restaurant,2,yes,yes,yes
+rest_1038,Le Jules Verne,Paris,FR,https://www.restaurants-toureiffel.com/fr/restaurant-jules-verne.html,2,yes,yes,yes
+rest_1411,Le Pré Catelan,Paris,FR,https://leprecatelan.paris/,3,yes,yes,yes
+rest_1001,Le Sergent Recruteur,Paris,FR,https://www.lesergentrecruteur.fr,1,yes,yes,yes
+rest_0976,Le Taillevent,Paris,FR,https://www.letaillevent.com/,2,yes,yes,yes
+rest_1008,Le Tout-Paris,Paris,FR,https://www.chevalblanc.com/fr/maison/paris/restaurants-et-bars/le-tout-paris/,1,yes,yes,yes
+rest_0993,Le Violon d'Ingres,Paris,FR,https://leviolondingres.paris/,1,yes,yes,yes
+rest_1022,Lucas Carton,Paris,FR,https://lucascarton.com/,1,yes,yes,yes
+rest_0955,Maison Dubois,Paris,FR,,1,yes,yes,yes
+rest_0935,Maison Rostang,Paris,FR,https://www.maisonrostang.com,2,yes,yes,yes
+rest_0958,Maison Ruggieri Palais Royal,Paris,FR,https://maisonruggieri.com/,1,yes,yes,yes
+rest_1028,Mallory Gabsi,Paris,FR,https://mallory-gabsi.com/,1,yes,yes,yes
+rest_0978,Marsan par Hélène Darroze,Paris,FR,https://www.marsanhelenedarroze.com,2,yes,yes,yes
+rest_1533,Mavrommatis,Paris,FR,https://www.mavrommatis.com,1,yes,yes,yes
+rest_1015,Monsieur Dior by Yannick Alléno,Paris,FR,https://www.dior.com/fr_fr/fashion/30-montaigne/le-restaurant-monsieur-dior,1,yes,yes,yes
+rest_1040,MoSuke,Paris,FR,https://www.mosuke-restaurant.com,1,yes,yes,yes
+rest_1035,Nakatani,Paris,FR,https://restaurant-nakatani.com/,1,yes,yes,yes
+rest_1034,Neige d'Été,Paris,FR,https://www.neigedete.fr/,1,yes,yes,yes
+rest_0938,NESO,Paris,FR,https://www.neso.paris,1,yes,yes,yes
+rest_0956,Nhome,Paris,FR,https://nhomeparis.com/,1,yes,yes,yes
+rest_1534,Nomicos,Paris,FR,https://www.nomicos.fr,1,yes,yes,yes
+rest_0953,Omar Dhiab,Paris,FR,https://omardhiab.com/,1,yes,yes,yes
+rest_0952,Onor,Paris,FR,https://www.onor-thierrymarx.com/,1,yes,yes,yes
+rest_0982,Origines Restaurant,Paris,FR,https://www.origines-restaurant.com/,1,yes,yes,yes
+rest_1536,Ōrtensia,Paris,FR,https://www.restaurantortensia.com,1,yes,yes,yes
+rest_1019,Oxte,Paris,FR,https://www.restaurant-oxte.com,1,yes,yes,yes
+rest_0994,Pages,Paris,FR,,1,yes,yes,yes
+rest_0981,Pantagruel,Paris,FR,https://www.restaurant-pantagruel.com,1,yes,yes,yes
+rest_1018,Pavyllon Paris,Paris,FR,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,1,yes,yes,yes
+rest_0996,Pertinence,Paris,FR,https://www.restaurantpertinence.com,1,yes,yes,yes
+rest_1009,Pierre Gagnaire,Paris,FR,https://pierregagnaire-lerestaurant.com/,3,yes,yes,yes
+rest_1031,Pilgrim,Paris,FR,https://www.pilgrimparis.com/,1,yes,yes,yes
+rest_0304,Plénitude,Paris,FR,https://www.chevalblanc.com/en/maison/paris/restaurants-and-bars/plenitude/,3,yes,yes,yes
+rest_1016,Prévelle,Paris,FR,https://prevelle.fr,1,yes,yes,yes
+rest_1535,Pur' - Jean-François Rouquette,Paris,FR,https://www.paris-restaurant-pur.fr,1,yes,yes,yes
+rest_0946,Qui Plume la Lune,Paris,FR,https://quiplumelalune.fr,1,yes,yes,yes
+rest_1037,Quinsou,Paris,FR,https://www.quinsourestaurant.fr,1,yes,yes,yes
+rest_1025,Relais Louis XIII,Paris,FR,https://relaislouis13.fr/,1,yes,yes,yes
+rest_0989,Restaurant H,Paris,FR,https://restauranth.com/,1,yes,yes,yes
+rest_0968,Restaurant Le Meurice Alain Ducasse,Paris,FR,https://www.dorchestercollection.com/fr/paris/le-meurice/restaurants-bars/restaurant-le-meurice-alain-ducasse,2,yes,yes,yes
+rest_0322,Septime,Paris,FR,https://www.septime-charonne.fr,1,yes,yes,yes
+rest_0960,Shabour,Paris,FR,https://www.restaurantshabour.com/,1,yes,yes,yes
+rest_1029,Sola,Paris,FR,https://www.restaurant-sola.com/,1,yes,yes,yes
+rest_1039,Solstice,Paris,FR,https://solsticeparis.com,1,yes,yes,yes
+rest_0985,Substance,Paris,FR,https://www.substance.paris,1,yes,yes,yes
+rest_0949,Sushi B,Paris,FR,https://sushi-b-fr.com/,1,yes,yes,yes
+rest_0965,Sushi Shunei,Paris,FR,https://www.sushishunei.com/,1,yes,yes,yes
+rest_0957,Sushi Yoshinaga,Paris,FR,https://www.27quatre.com/sushi-yoshinaga,2,yes,yes,yes
+rest_0300,Table by Bruno Verjus,Paris,FR,https://table.paris/,2,yes,yes,yes
+rest_1020,Tomy & Co,Paris,FR,https://tomygousset.com/tomy-and-co/,1,yes,yes,yes
+rest_1026,Tour d'Argent,Paris,FR,https://tourdargent.com/,1,yes,yes,yes
+rest_0969,Trente-Trois,Paris,FR,https://www.restaurant-trente-trois.com/,1,yes,yes,yes
+rest_0964,Vaisseau,Paris,FR,https://www.restaurant-vaisseau.com,1,yes,yes,yes
+rest_1013,Virtus,Paris,FR,https://www.virtus-paris.com,2,yes,yes,yes
+rest_0991,Yoshinori,Paris,FR,https://www.yoshinori-paris.com/,1,yes,yes,yes
+rest_1024,Ze Kitchen Galerie,Paris,FR,https://zekitchengalerie.fr/,1,yes,yes,yes
+rest_0987,Zostera,Paris,FR,https://www.zostera.fr,1,yes,yes,yes
+rest_1537,Les Jardins,Parnac,FR,https://restaurant-lesjardins.fr/,1,yes,yes,yes
+rest_1307,Villa Pinewood,Payrin-Augmontel,FR,https://villapinewood.com,1,yes,yes,yes
+rest_1203,L'Essentiel,Périgueux,FR,https://www.restaurant-perigueux.com/,1,yes,yes,yes
+rest_1538,Le Charlemagne,Pernand-Vergelesses,FR,https://www.lecharlemagne.fr/,1,yes,yes,yes
+rest_1349,La Galinette,Perpignan,FR,https://www.restaurant-galinette.com,1,yes,yes,yes
+rest_1303,Restaurant De Lauzun,Pézenas,FR,https://www.restaurant-delauzun.com,1,yes,yes,yes
+rest_1539,La Table des Pères - Domaine du Château des Pères,Piré-Chancé,FR,https://www.chateaudesperes.fr,1,yes,yes,yes
+rest_1541,La Vieille Tour,Plérin,FR,https://www.la-vieille-tour.com,1,yes,yes,yes
+rest_1540,Nuance,Plomeur,FR,https://nuance-restaurant.fr/,1,yes,yes,yes
+rest_1170,L'Auberge des Glazicks,Plomodiern,FR,https://www.aubergedesglazick.com,2,yes,yes,yes
+rest_1183,Hostellerie de la Pointe Saint-Mathieu,Plougonvelin,FR,https://www.pointe-saint-mathieu.com,1,yes,yes,yes
+rest_1152,La Table de La Butte,Plouider,FR,https://labutte.fr/,1,yes,yes,yes
+rest_1124,Auprès du Clocher,Pommard,FR,https://aupresduclocher.com/,1,yes,yes,yes
+rest_1542,AinTimiste,Poncin,FR,https://aintimiste.fr/,1,yes,yes,yes
+rest_1168,Rosmadec Le Moulin,Pont-Aven,FR,https://rosmadec.com/,1,yes,yes,yes
+rest_1543,Le Raisin,Pont-de-Vaux,FR,https://www.leraisin.com/,1,yes,yes,yes
+rest_1544,Auberge du Pont,Pont-du-Château,FR,https://auberge-du-pont.com/,1,yes,yes,yes
+rest_1545,L'Or Q'idée,Pontoise,FR,https://www.lorqidee.fr,1,yes,yes,yes
+rest_1546,Avel Vor,Port-Louis,FR,https://www.avelvor.com,1,yes,yes,yes
+rest_1364,Le Charlie,Porticcio,FR,https://menus.fr/porticcio/le-charlie,1,yes,yes,yes
+rest_1365,Casadelmar,Porto-Vecchio,FR,https://www.casadelmar.fr,2,yes,yes,yes
+rest_1547,Restaurant de la Loire,Pouilly-sous-Charlieu,FR,https://www.restaurantdelaloire.fr,1,yes,yes,yes
+rest_1103,Auberge de la Charme,Prenois,FR,https://aubergedelacharme.com,1,yes,yes,yes
+rest_1327,Le Puits Saint Jacques,Pujaudran,FR,https://lepuitssaintjacques.fr/,1,yes,yes,yes
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,Pujaut,FR,https://www.maison-chenet.com,1,yes,yes,yes
+rest_1131,La Table du Grapiot,Pupillin,FR,https://legrapiot.com,1,yes,yes,yes
+rest_1341,La Maison Despouès,Puylausic,FR,https://lamaisondespoues.fr/,1,yes,yes,yes
+rest_1548,Aumì,Puymoyen,FR,https://www.aumirestaurant.com,1,yes,yes,yes
+rest_1429,Le Skiff Club,Pyla-sur-Mer,FR,https://haaitza.com/,2,yes,yes,yes
+rest_1175,Allium,Quimper,FR,https://www.restaurant-allium.fr,1,yes,yes,yes
+rest_1316,En Pleine Nature,Quint-Fonsegrives,FR,https://www.en-pleine-nature.com,1,yes,yes,yes
+rest_1336,La Voile - La Réserve Ramatuelle,Ramatuelle,FR,https://www.lareserve-ramatuelle.com/restaurant/restaurant-gastronomique-saint-tropez/,2,yes,yes,yes
+rest_0919,Arbane,Reims,FR,https://www.arbane-philippe-mille.com,2,yes,yes,yes
+rest_0918,Le Millénaire,Reims,FR,https://www.restaurant-lemillenaire.com/,1,yes,yes,yes
+rest_0921,Le Parc Les Crayères,Reims,FR,https://lescrayeres.com/restaurant-le-parc.html,2,yes,yes,yes
+rest_0920,Racine,Reims,FR,https://www.racine.re/,2,yes,yes,yes
+rest_1549,Ima,Rennes,FR,https://ima.restaurant/,1,yes,yes,yes
+rest_1550,Racines,Rennes,FR,https://www.racines-restaurant.fr/,1,yes,yes,yes
+rest_1551,La Huchette,Replonges,FR,https://la-huchette.com,1,yes,yes,yes
+rest_1077,Au Vieux Couvent,Rhinau,FR,https://www.auvieuxcouvent.fr,1,yes,yes,yes
+rest_1080,La Table du Gourmet,Riquewihr,FR,https://jlbrendel.com/,1,yes,yes,yes
+rest_1552,G.a. au Manoir de Rétival,Rives-en-Seine,FR,https://www.restaurant-ga.fr,1,yes,yes,yes
+rest_1097,Le 7ème Continent,Rixheim,FR,https://www.le7emecontinent.com/,1,yes,yes,yes
+rest_1215,Restaurant Hervé Busset,Rodez,FR,https://restaurant-herve-busset.fr,1,yes,yes,yes
+rest_1046,Le Panoramique - Domaine de la Corniche,Rolleboise,FR,https://www.domainedelacorniche.com/,1,yes,yes,yes
+rest_1128,Grand Hôtel du Lion d'Or,Romorantin-Lanthenay,FR,https://www.liondor1774.com,1,yes,yes,yes
+rest_1553,Nori,Roscoff,FR,https://www.hotel-brittany.com,1,yes,yes,yes
+rest_1241,Auberge Quintessence,Roubion,FR,https://auberge-quintessence.com/,1,yes,yes,yes
+rest_0904,L'Odas,Rouen,FR,https://lodas.fr/,1,yes,yes,yes
+rest_1055,Burnel,Rouvres-en-Xaintois,FR,https://www.burnel.fr,1,yes,yes,yes
+rest_1032,Ochre,Rueil-Malmaison,FR,https://ochre.fr/,1,yes,yes,yes
+rest_1220,Le Cèdre de Montcaud,Sabran,FR,https://www.chateaudemontcaud.com/fr/restaurants/le-cedre-de-montcaud,1,yes,yes,yes
+rest_1143,Auberge du XIIème Siècle,Saché,FR,https://www.auberge12emesiecle.fr,1,yes,yes,yes
+rest_1554,L'Émulsion,Saint-Alban-de-Roche,FR,https://www.lemulsion-restaurant.com,1,yes,yes,yes
+rest_1555,Le Pressoir,Saint-Avé,FR,https://www.le-pressoir.fr,1,yes,yes,yes
+rest_1177,Restaurant Marcon,Saint-Bonnet-le-Froid,FR,https://www.lesmaisonsmarcon.fr,3,yes,yes,yes
+rest_1556,Aux Pesked,Saint-Brieuc,FR,https://www.auxpesked.com,1,yes,yes,yes
+rest_1271,Le Mas Bottero,Saint-Cannat,FR,https://lemasbottero.com/,1,yes,yes,yes
+rest_1557,Les Trois Soleils de Montal,Saint-Céré,FR,https://www.3soleils.fr,1,yes,yes,yes
+rest_1350,L'Almandin,Saint-Cyprien,FR,https://www.hotel-ile-lagune.com/,1,yes,yes,yes
+rest_1148,Ambroisie,Saint-Didier-de-la-Tour,FR,https://www.restaurant-ambroisie.fr/,1,yes,yes,yes
+rest_1217,La Table de Pavie,Saint-Émilion,FR,https://hoteldepavie.com,2,yes,yes,yes
+rest_1558,Les Belles Perdrix de Troplong Mondot,Saint-Émilion,FR,https://www.troplong-mondot.com/restaurant,1,yes,yes,yes
+rest_1219,Logis de la Cadène,Saint-Émilion,FR,https://www.logisdelacadene.fr,1,yes,yes,yes
+rest_1146,La Source,Saint-Galmier,FR,https://lacharpiniere.com/,1,yes,yes,yes
+rest_1559,L'Étape Dorée,Saint-Genis-Laval,FR,https://etapedoree.fr,1,yes,yes,yes
+rest_1207,Auberge de Montfleury,Saint-Germain,FR,https://www.auberge-de-montfleury.fr,1,yes,yes,yes
+rest_1560,La Table d'Armante,Saint-Gervais-les-Bains,FR,https://almae-collection.com/armancette/restaurants/la-table-darmante/,1,yes,yes,yes
+rest_1430,Maison Ronan Kervarrec,Saint-Grégoire,FR,https://maisonkervarrec.com,2,yes,yes,yes
+rest_1240,La Belle Vie,Saint-Hilaire-d'Ozilhan,FR,https://www.labellevie-hotel.com,1,yes,yes,yes
+rest_1224,Le Saint Hilaire,Saint-Hilaire-de-Brethmas,FR,https://lesainthilaire.com/,1,yes,yes,yes
+rest_1293,Le Cap,Saint-Jean-Cap-Ferrat,FR,https://www.fourseasons.com/fr/capferrat/dining/restaurants/le_cap/,1,yes,yes,yes
+rest_1222,L'Auberge Saint Jean,Saint-Jean-de-Blaignac,FR,https://www.aubergesaintjean.com/,1,yes,yes,yes
+rest_1360,Le Kaïku,Saint-Jean-de-Luz,FR,https://www.kaiku.fr/,1,yes,yes,yes
+rest_1144,La Mare aux Oiseaux,Saint-Joachim,FR,https://mareauxoiseaux.fr,1,yes,yes,yes
+rest_1204,Le Petit Léon,Saint-Léon-sur-Vézère,FR,https://www.restaurantlepetitleon.fr/,1,yes,yes,yes
+rest_1561,Intuition,Saint-Lô,FR,https://www.restaurant-intuition.fr,1,yes,yes,yes
+rest_1139,Le Saint Placide,Saint-Malo,FR,https://www.st-placide.com,1,yes,yes,yes
+rest_1167,René et Maxime Meilleur,Saint-Martin-de-Belleville,FR,https://www.la-bouitte.com,2,yes,yes,yes
+rest_1166,Le Clocher des Pères,Saint-Martin-sur-la-Chambre,FR,https://www.chambres-d-hote-maurienne-le-clocher-des-peres.fr,1,yes,yes,yes
+rest_1218,Le Gindreau,Saint-Médard,FR,https://www.legindreau.com,1,yes,yes,yes
+rest_1136,Le Coquillage,Saint-Méloir-des-Ondes,FR,https://www.maisons-de-bricourt.com/fr/page/le-coquillage,3,yes,yes,yes
+rest_0903,Bacôve,Saint-Omer,FR,https://restaurant-bacove.com,1,yes,yes,yes
+rest_1278,La Table de Pierre,Saint-Paul-de-Vence,FR,https://www.lemasdepierre.com,1,yes,yes,yes
+rest_1359,La Table de Cédric Béchade - L'Auberge Basque,Saint-Pée-sur-Nivelle,FR,https://www.aubergebasque.com,1,yes,yes,yes
+rest_1562,La Pomme d'Api,Saint-Pol-de-Léon,FR,https://www.lapommedapi.com,1,yes,yes,yes
+rest_1133,Cédric Burtin,Saint-Rémy,FR,https://cedricburtin.com,2,yes,yes,yes
+rest_1255,L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid,Saint-Rémy-de-Provence,FR,https://www.aubergesaintremy.com,2,yes,yes,yes
+rest_1563,La Table de Tourrel,Saint-Rémy-de-Provence,FR,https://www.detourrel.com/fr/restaurant/,1,yes,yes,yes
+rest_1188,Maltacina,Saint-Théoffrey,FR,https://www.maltacina.com,1,yes,yes,yes
+rest_1331,Arnaud Donckele & Maxime Frédéric at Louis Vuitton,Saint-Tropez,FR,,1,yes,yes,yes
+rest_1564,Colette,Saint-Tropez,FR,https://www.colettesainttropez.com,1,yes,yes,yes
+rest_1332,La Terrasse - Cheval Blanc St-Tropez,Saint-Tropez,FR,https://www.chevalblanc.com/fr/maison/st-tropez,1,yes,yes,yes
+rest_1330,La Vague d'Or - Cheval Blanc St-Tropez,Saint-Tropez,FR,https://www.chevalblanc.com/fr/maison/st-tropez,3,yes,yes,yes
+rest_1348,Le Hittau,Saint-Vincent-de-Tyrosse,FR,https://www.restaurant-lehittau.fr/,1,yes,yes,yes
+rest_1383,Le Doyenné,Saint-Vrain,FR,https://ledoyennerestaurant.com/,,yes,yes,yes
+rest_1268,Villa Salone,Salon-de-Provence,FR,https://villa-salone.com,1,yes,yes,yes
+rest_1117,Château du Mont Joly,Sampans,FR,https://www.chateaumontjoly.com,1,yes,yes,yes
+rest_1115,La Pomme d'Or,Sancerre,FR,https://lapommedorsancerre.fr,1,yes,yes,yes
+rest_0927,Auberge Saint-Walfrid,Sarreguemines,FR,https://www.stwalfrid.fr/,1,yes,yes,yes
+rest_1366,La Table de la Ferme,Sartène,FR,https://www.murtoli.com/,1,yes,yes,yes
+rest_1111,La Côte d'Or,Saulieu,FR,https://www.bernard-loiseau.com/,2,yes,yes,yes
+rest_1565,Le Cercle Guiraud,Sauternes,FR,https://www.lecercleguiraud.com/,1,yes,yes,yes
+rest_1347,Villa de l'Étang Blanc,Seignosse,FR,https://www.villaetangblanc.fr,1,yes,yes,yes
+rest_4226,Chez Hugo,Seillans,FR,https://www.chezhugo.fr/,,,yes,
+rest_1072,La Madeleine,Sens,FR,https://www.restaurant-lamadeleine.fr/,1,yes,yes,yes
+rest_1130,Auberge Sauvage,Servon,FR,https://aubergesauvage.fr,1,yes,yes,yes
+rest_1566,Kern,Seytroux,FR,https://restaurant-kern.fr,1,yes,yes,yes
+rest_1102,Auberge Saint-Laurent,Sierentz,FR,https://www.auberge-saintlaurent.fr/,1,yes,yes,yes
+rest_1071,Auberge Chez Guth,Steige,FR,https://auberge-chez-guth.fr/,1,yes,yes,yes
+rest_1061,1741,Strasbourg,FR,https://www.1741.fr,1,yes,yes,yes
+rest_1060,Au Crocodile,Strasbourg,FR,https://www.au-crocodile.com/Restaurant/,1,yes,yes,yes
+rest_1065,de:ja,Strasbourg,FR,https://www.deja-restaurant.com,1,yes,yes,yes
+rest_1059,Guillaume Scheer - Les Plaisirs Gourmands,Strasbourg,FR,https://les-plaisirs-gourmands.com/,1,yes,yes,yes
+rest_1063,Les Funambules,Strasbourg,FR,https://www.restaurantlesfunambules.com/,1,yes,yes,yes
+rest_1062,Umami,Strasbourg,FR,https://www.restaurant-umami.com,1,yes,yes,yes
+rest_1431,Jean Sulpice,Talloires-Montmin,FR,https://www.perebise.com,2,yes,yes,yes
+rest_1432,L'Auberge de Montmin,Talloires-Montmin,FR,https://aubergedemontmin.com/,2,yes,yes,yes
+rest_1567,L'Or Bleu,Théoule-sur-Mer,FR,https://tiara-miramar-beach-resort.com,1,yes,yes,yes
+rest_1306,Mareluna,Théoule-sur-Mer,FR,https://chateau-de-theoule.com/page/mareluna.29631.html,1,yes,yes,yes
+rest_1160,Ursus,Tignes,FR,https://maison-bouvier.com/restaurant-ursus/,1,yes,yes,yes
+rest_0895,Assiette Champenoise,Tinqueux,FR,https://www.assiettechampenoise.com,3,yes,yes,yes
+rest_1340,Shanael,Toulon,FR,https://www.shanael.com,1,yes,yes,yes
+rest_1313,Acte 2 Yannick Delpech,Toulouse,FR,https://yannickdelpech-acte2.fr,1,yes,yes,yes
+rest_1317,Agapes,Toulouse,FR,https://www.agapes-toulouse.fr,1,yes,yes,yes
+rest_1311,L'Écorce,Toulouse,FR,https://www.lecorce.com,1,yes,yes,yes
+rest_1314,Michel Sarran,Toulouse,FR,https://www.michel-sarran.com,1,yes,yes,yes
+rest_1433,Py-r,Toulouse,FR,https://www.py-r.com/,2,yes,yes,yes
+rest_1318,SEPT,Toulouse,FR,https://www.restaurant-sept.fr/,1,yes,yes,yes
+rest_1315,Stéphane Tournié - Les Jardins de l'Opéra,Toulouse,FR,https://www.lesjardinsdelopera.fr,1,yes,yes,yes
+rest_1194,Le Puy Tilleul,Tournemire,FR,https://laboriedhelipse.com/restaurant-hotel-cantal,1,yes,yes,yes
+rest_1141,Aux Terrasses,Tournus,FR,https://www.aux-terrasses.com,1,yes,yes,yes
+rest_1140,L'Écrin de Yohann Chapuis,Tournus,FR,https://www.restaurant-greuze.fr,1,yes,yes,yes
+rest_1295,Faventia,Tourrettes,FR,https://www.terre-blanche.com/,1,yes,yes,yes
+rest_1569,Manoir de Lan-Kerellec,Trébeurden,FR,https://lankerellec.com/,1,yes,yes,yes
+rest_1212,Le Vieux Logis,Trémolat,FR,https://www.vieux-logis.com/,1,yes,yes,yes
+rest_1568,La Table de L'Incomparable,Tresserve,FR,https://hotel-lincomparable.com/,1,yes,yes,yes
+rest_0914,Auberge de la Grive,Trosly-Loire,FR,https://aubergedelagrive.com,1,yes,yes,yes
+rest_1178,Maison Aribert,Uriage-les-Bains,FR,https://www.maisonaribert.com,2,yes,yes,yes
+rest_1238,La Table d'Uzès,Uzès,FR,https://www.latableduzes.fr/,1,yes,yes,yes
+rest_1570,Frédéric Molina à Forêt Ivre,Vailly,FR,https://foretivre.com,1,yes,yes,yes
+rest_1161,La Table de l'Ours,Val-d'Isère,FR,https://www.hotellesbarmes.com,1,yes,yes,yes
+rest_1171,Les Explorateurs - Hôtel Pashmina,Val-Thorens,FR,https://www.hotelpashmina.com/,1,yes,yes,yes
+rest_1246,Auberge de la Roche,Valdeblore,FR,https://www.laubergedelaroche.com,1,yes,yes,yes
+rest_1191,Épithèque,Valence,FR,https://baptistepoinot.com/,1,yes,yes,yes
+rest_1190,La Cachette,Valence,FR,https://www.lacachette-valence.fr,1,yes,yes,yes
+rest_1192,Pic,Valence,FR,https://www.anne-sophie-pic.com,3,yes,yes,yes
+rest_0933,Maison Caillet,Valmont,FR,https://maisoncaillet.com/,1,yes,yes,yes
+rest_1145,La Table - Domaine du Liziec,Vannes,FR,https://ledomaineduliziec.com,1,yes,yes,yes
+rest_1147,La Tête en l'air,Vannes,FR,https://www.lateteenlair-vannes.com,1,yes,yes,yes
+rest_1101,Le Valucien - Château de Vault-de-Lugny,Vault-de-Lugny,FR,https://lugny.fr/,1,yes,yes,yes
+rest_1571,Auberge de Clochemerle,Vaux-en-Beaujolais,FR,https://www.aubergedeclochemerle.fr/,1,yes,yes,yes
+rest_1572,Dan B.,Ventabren,FR,https://www.danb.fr,1,yes,yes,yes
+rest_1573,Le M - Domaine de Montagne,Ventron,FR,https://domainedemontagne.com,1,yes,yes,yes
+rest_1050,Ducasse au Château de Versailles - Le Grand Contrôle,Versailles,FR,https://airelles.com/fr/destination/chateau-de-versailles-hotel/restaurants/chef-alain-ducasse,1,yes,yes,yes
+rest_1051,Gordon Ramsay au Trianon,Versailles,FR,https://waldorfastoriaversailles.fr/,1,yes,yes,yes
+rest_1052,La Table du 11,Versailles,FR,https://www.latabledu11.com,1,yes,yes,yes
+rest_1574,La Bòria,Veyras,FR,https://www.la-boria.com,1,yes,yes,yes
+rest_1434,La Table de Yoann Conte,Veyrier-du-Lac,FR,https://yoann-conte.com,2,yes,yes,yes
+rest_1575,Maison Decoret,Vichy,FR,https://www.maisondecoret.com,1,yes,yes,yes
+rest_1150,La Pyramide - Maison Henriroux,Vienne,FR,https://www.lapyramide.com/,2,yes,yes,yes
+rest_1047,Le Corot,Ville-d'Avray,FR,https://www.etangs-corot.com/,2,yes,yes,yes
+rest_0901,Harmonie,Villeneuve-d'Ascq,FR,https://harmonie.restaurant,1,yes,yes,yes
+rest_0932,La Vieille Auberge,Villeneuve-le-Comte,FR,https://www.la-vieille-auberge-77.com,1,yes,yes,yes
+rest_1242,Le Prieuré,Villeneuve-lès-Avignon,FR,https://www.leprieure.com/,1,yes,yes,yes
+rest_0897,Alcôve,Vinay,FR,https://www.briqueteriechampagne.com/gastronomie,1,yes,yes,yes
+rest_0944,L'Ours,Vincennes,FR,https://loursrestaurant.com/,1,yes,yes,yes
+rest_1435,Georges Blanc,Vonnas,FR,https://www.georgesblanc.com,2,yes,yes,yes
+rest_1087,La Nouvelle Auberge,Wihr-au-Val,FR,https://www.nauberge.com/,1,yes,yes,yes
+rest_0898,Villa René Lalique,Wingen-sur-Moder,FR,https://villarenelalique.com,2,yes,yes,yes

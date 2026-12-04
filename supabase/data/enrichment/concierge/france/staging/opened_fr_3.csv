@@ -1,0 +1,5 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1093,Auberge des Templiers,1945-01-01,year,Maison familiale et indépendante depuis 1945,https://www.lestempliers.com/fr/,2026-12-04,confirmed,Date the family house (Auberge des Templiers) has existed; the restaurant states its star since 1952
+rest_1367,Finestra by Italo Bassi,2023-01-01,year,"En 2023, il choisit Bonifacio pour donner naissance à Finestra et à D’Amore.",https://finestra-d-amore.fr/,2026-12-04,confirmed,
+rest_1232,Le Saint-James,1989-01-01,year,"In 1989, Jean-Marie Amat ... created the Saint-James, the first contemporary hotel restaurant.",https://www.saintjames-bouliac.com/en/,2026-12-04,confirmed,Founding of the hotel restaurant; the house was renovated and relaunched in 2024
+rest_1112,Maison Medard,2014-01-01,year,la Maison Medard a choisi de s’installer en 2014 sur la place du village de Boulleret,https://maisonmedard.com/,2026-12-04,confirmed,

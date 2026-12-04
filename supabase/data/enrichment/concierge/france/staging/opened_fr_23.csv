@@ -1,0 +1,4 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1430,Maison Ronan Kervarrec,2020-01-01,year,"Ouverte en 2020, elle a rapidement conquis sa première étoile en 2022",https://maisonkervarrec.com/fr/,2026-12-04,confirmed,
+rest_1133,Cédric Burtin,2008-01-01,year,Le chef Cédric Burtin choisit tout naturellement en 2008 d'installer son restaurant au cœur d’un lieu emblématique de sa terre natale ; le Moulin de Martorey,https://cedricburtin.com/fr/,2026-12-04,confirmed,Year he set up the restaurant in the Moulin de Martorey
+rest_1255,L'Auberge de Saint-Rémy - Fanny Rey & Jonathan Wahid,2012-07-01,month,Et c’est en juillet 2012 que leur rêve devient réalité.,https://www.aubergesaintremy.com/fr/,2026-12-04,confirmed,"Homepage also says ""depuis 2012"""

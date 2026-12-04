@@ -1,0 +1,5 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1104,Loiseau des Ducs,2013-07-01,month,Ouvert en juillet 2013,https://www.bernard-loiseau.com/fr/loiseaudesducs.html,2026-12-04,confirmed,
+rest_1108,Origine,2019-01-01,year,"En 2019, il s'installe à Dijon avec son épouse Seiko et ouvre Origine",https://restaurantorigine.fr/,2026-12-04,confirmed,
+rest_1343,Les Prés d'Eugénie - Michel Guérard,1974-01-01,year,créé en 1974 par Christine et Michel Guérard aux Prés d’Eugénie,https://lespresdeugenie.com/les-tables/restaurant-etoile-michel-guerard/,2026-12-04,confirmed,
+rest_1470,Toya,2010-06-01,month,C’est en Juin 2010 que le Toya ouvre ses portes,https://toya-restaurant.fr/,2026-12-04,confirmed,

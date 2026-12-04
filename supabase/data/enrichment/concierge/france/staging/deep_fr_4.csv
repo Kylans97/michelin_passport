@@ -1,0 +1,47 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1176,Les Genêts,own_produce,yes,text,notre petit jardin est mis à contribution pour vous fournir des plats d'exception,https://www.restaurant-les-genets.fr/,2026-12-04,
+rest_1176,Les Genêts,children_welcome,yes,text,"Menu enfant (jusqu'à 10 ans) 24€: Entrée, plat, dessert",https://www.restaurant-les-genets.fr/gastronomie/menu-gastronomique/,2026-12-04,
+rest_1172,L'Embrun,children_welcome,yes,text,Menu enfant 28 € Disponible uniquement pour les moins de 12 ans,https://www.lembrunrestaurant.fr/index.php/carte-1/notre-carte.html,2026-12-04,
+rest_1452,Jean-Marc Pérochon,view,water,text,Notre restaurant se situe sur la corniche face à la mer,https://www.lesbrisants.com/faq,2026-12-04,
+rest_1452,Jean-Marc Pérochon,dogs_welcome,yes,text,Nous acceptons nos amis à 4 pattes dans notre établissement.,https://www.lesbrisants.com/faq,2026-12-04,
+rest_1452,Jean-Marc Pérochon,wheelchair_access,yes,text,Notre hôtel et restaurant sont accessibles aux personnes à mobilité réduite.,https://www.lesbrisants.com/faq,2026-12-04,
+rest_1452,Jean-Marc Pérochon,wine_by_glass,yes,text,"Que vous choisissiez une bouteille, un verre ou que vous vous laissiez porter par l'accord mets et vins",https://www.lesbrisants.com/la-cave,2026-12-04,
+rest_1452,Jean-Marc Pérochon,has_rooms,yes,text,Avec ses 14 chambres dont 2 suites.,https://www.lesbrisants.com/,2026-12-04,
+rest_1199,La Table d'Olivier,,,,,,2026-12-04,No website in input; not researched.
+rest_0911,Le Camélia,children_welcome,yes,text,Menu enfant (jusqu'à 12 ans) 22€,https://www.lecameliadebry.com/,2026-12-04,
+rest_0912,La Table de Christophe Dufossé,own_produce,yes,text,"Nous exploitons 4 hectares de potager, verger, permaculture, agroécologie, conservatoire d'agrumes, fleurs, Herbes",https://www.ledomainedebeaulieu.fr/media/original/carte-cd-novembre-2026.pdf,2026-12-04,
+rest_0912,La Table de Christophe Dufossé,view,garden,text,"La salle, lumineuse et ouverte sur les jardins verdoyants du domaine",https://www.ledomainedebeaulieu.fr/fr/la-table.html,2026-12-04,
+rest_0912,La Table de Christophe Dufossé,has_rooms,yes,text,"L'hôtel, les suites & les chambres",https://www.ledomainedebeaulieu.fr/fr/,2026-12-04,Navigation item of the Domaine de Beaulieu site.
+rest_1076,Symbiose,dogs_welcome,yes,text,Nos amis à quatre pattes sont les bienvenus dans la maison.,https://www.symbiose-cabourg.com/reserver/,2026-12-04,
+rest_1262,Le Goût du Bonheur - La Fenière,own_produce,yes,text,"Un potager en permaculture tenu par Nadia et l'équipe. Ce qui pousse ici compose, au jour le jour, la carte de la table",https://aubergelafeniere.com/,2026-12-04,
+rest_1262,Le Goût du Bonheur - La Fenière,has_rooms,yes,text,"Une table, une nuit, ou les deux. Réserver une table Réserver une chambre",https://aubergelafeniere.com/,2026-12-04,
+rest_1091,Ivan Vautier,,,,,https://www.ivanvautier.com/,2026-12-04,"Site now shows the hotel and Restaurant le Bistrozza only; restaurant identity unclear, facts held back."
+rest_1298,La Bastide Bourrelly - Mathias Dandine,open_kitchen,yes,text,La cuisine ouverte nous laisse découvrir et partager le spectacle unique qui se joue derrière les fourneaux,https://labastidebourrelly.com/fr/restaurant-gastronomique.html,2026-12-04,
+rest_1298,La Bastide Bourrelly - Mathias Dandine,children_welcome,yes,text,Les enfants ne sont pas en reste dans cette maison chaleureuse et accueillante : un menu Minot a été prévu,https://labastidebourrelly.com/fr/restaurant-gastronomique.html,2026-12-04,
+rest_1298,La Bastide Bourrelly - Mathias Dandine,has_rooms,yes,text,Les chambres et suites chaleureuses aux délicates inspirations contemporaines sont les refuges parfaits de votre séjour.,https://labastidebourrelly.com/fr/,2026-12-04,
+rest_1258,Monique,open_kitchen,yes,text,"Un patio ombragé, un comptoir, une cuisine ouverte sur la salle",https://www.monique-restaurant.com/,2026-12-04,
+rest_1135,La Table Breizh Café,view,water,text,Face au port de la Houle et à la baie du Mont-Saint-Michel,https://www.breizhcafe.com/la-table-breizh-cafe,2026-12-04,
+rest_1301,La Palme d'Or,dress_code,smart,text,"Une tenue élégante est requise. Les vêtements de sport, shorts et claquettes ne sont pas autorisés",https://www.lapalmedor-restaurant.fr/,2026-12-04,Stated as elegant attire; mapped to smart.
+rest_1301,La Palme d'Or,dogs_welcome,no,text,Les animaux ne sont pas admis.,https://www.lapalmedor-restaurant.fr/,2026-12-04,
+rest_1453,Nicolas Carro - Hôtel de Carantec,has_rooms,yes,text,"Nos 14 chambres, dont une chambre aménagée pour les personnes à mobilité réduite (PMR)",https://www.hotel-carantec.fr/,2026-12-04,
+rest_1453,Nicolas Carro - Hôtel de Carantec,children_welcome,yes,text,Le Petit Gourmet Menu en 2 Temps (0-10 ans),https://www.hotel-carantec.fr/les-menus/,2026-12-04,
+rest_1342,La Table de Franck Putelat,dress_code,smart,text,Tenue soignée recommandée,https://latable.franckputelat.com/,2026-12-04,"Recommended, not required."
+rest_1342,La Table de Franck Putelat,wheelchair_access,yes,text,"Salle et sanitaires de plain-pied, accessibles en fauteuil.",https://latable.franckputelat.com/,2026-12-04,
+rest_1342,La Table de Franck Putelat,children_welcome,yes,text,"Y a-t-il un menu pour les enfants ? Oui, « Nouvelle génération », pour les moins de 12 ans.",https://latable.franckputelat.com/,2026-12-04,
+rest_1342,La Table de Franck Putelat,has_rooms,yes,text,L'Hôtel Le Parc et ses sept chambres jouxtent La Table.,https://latable.franckputelat.com/,2026-12-04,
+rest_1154,Côté Cuisine,open_kitchen,yes,text,"d'un regard dans les cuisines ouvertes, vous verrez toute l'équipe en action",https://www.lannroz.fr/fr/restaurant-gastronomique-etoile-carnac-morbihan,2026-12-04,
+rest_1154,Côté Cuisine,dogs_welcome,no,text,Les animaux ne sont pas admis au restaurant,https://www.lannroz.fr/fr/hotel-restaurant-carnac-morbihan,2026-12-04,
+rest_1154,Côté Cuisine,has_rooms,yes,text,"14 chambres, dont 4 chambres familiales et 1 PMR",https://www.lannroz.fr/fr/hotel-restaurant-carnac-morbihan,2026-12-04,
+rest_1310,L'Oursin,view,water,text,Overlooking the port of Carry-le-Rouet,https://www.hotelbleucarry.com/en/restaurant-and-bar.html,2026-12-04,English page.
+rest_1310,L'Oursin,has_rooms,yes,text,"Immerse yourself in the intimacy of your room, bathed in the soft light of the Mediterranean.",https://www.hotelbleucarry.com/,2026-12-04,English page of the hotel.
+rest_0910,Haut Bonheur de la Table,children_welcome,yes,text,Menu « Filou » au tarif de 29€ (enfant de – 12 ans),https://www.hautbonheurdelatable.com/les-menus.php,2026-12-04,
+rest_0910,Haut Bonheur de la Table,has_rooms,yes,text,Nous proposons nos chambres d'hôtes juste à deux pas du restaurant!,https://www.hautbonheurdelatable.com/les-menus.php,2026-12-04,Chambres d'hôtes on a separate site.
+rest_1328,La Villa Madie,view,water,text,terrasse face à l'immensité de la mer,https://www.lavillamadie.com/fr/,2026-12-04,
+rest_1123,Granica,view,garden,text,L'expérience se poursuit dans la salle de restaurant ouverte sur un jardin aromatique.,https://www.granica.fr/,2026-12-04,
+rest_1362,Fario,wheelchair_access,yes,text,"Services: Accès aux personnes à mobilité réduite, Terrasse, Privatisation",https://www.farioceret.fr/,2026-12-04,
+rest_1362,Fario,children_welcome,no,text,nous n'accueillons pas les enfants de moins de 10 ans,https://www.farioceret.fr/o/menu/,2026-12-04,Children 10 and over accepted.
+rest_1129,Maison Lameloise,dress_code,smart,text,La Maison applique un code vestimentaire intelligent et souple. Les hommes sont invités à porter des vestes,https://www.lameloise.fr/reserver-lameloise/,2026-12-04,
+rest_1129,Maison Lameloise,has_rooms,yes,text,Réservez votre chambre seule ou avec une table au restaurant Gastronomique.,https://www.lameloise.fr/reserver-lameloise/,2026-12-04,
+rest_1454,La Table de Chaintré,,,,,https://www.latabledechaintre.com/fr/,2026-12-04,No deep feature stated in words on the pages read.
+rest_0925,Jérôme Feck,has_rooms,yes,text,l'hôtel est fermé les dimanches et lundis pour congés hebdomadaires,https://www.hotel-dangleterre.fr/fr/restaurant/,2026-12-04,Restaurant of the Hôtel d'Angleterre.
+rest_1455,Radio,has_rooms,yes,text,This absolutely unique and charming hotel also ranks with the most renowed restaurants in Auvergne.,https://www.hotel-radio.fr/en/,2026-12-04,English page.

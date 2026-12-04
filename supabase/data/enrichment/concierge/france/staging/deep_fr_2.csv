@@ -1,0 +1,51 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1329,En Marge,has_rooms,yes,text,HÔTEL 4★ ... 5 chambres & suite,https://www.restaurantenmarge.com/,2026-12-04,
+rest_1329,En Marge,own_produce,yes,text,"En dehors de son potager dont les fruits et les fleurs (œillets, bourrache, capucines, géraniums…) s’associent avec finesse à ses recettes",https://www.restaurantenmarge.com/,2026-12-04,
+rest_1179,Palégrié Chez l'Henri,,,,,https://palegrie.fr/,2026-12-04,No stated deep feature on the site.
+rest_1441,Pollen,wheelchair_access,yes,text,Salle et toilettes entièrement accessibles aux personnes à mobilité réduite (PMR),https://www.pollen-restaurant.fr/,2026-12-04,
+rest_1442,Auberge Pom'Poire,children_welcome,yes,text,Pour les gastronomes en herbe… Menu P'tite Faim (jusqu'à 12 ans) 28 € ... Menu P'tit Gourmet (jusqu'à 14 ans) 38 €,https://aubergepompoire.fr/la-table/nos-menus/,2026-12-04,
+rest_1442,Auberge Pom'Poire,has_rooms,yes,text,"Émilie Gillet, son épouse, vous accueillera pour un séjour convivial et agréable avec un choix de chambres",https://aubergepompoire.fr/accueil/,2026-12-04,Wording from the site page description; rooms section at /les-chambres/.
+rest_1443,Le Gavrinis,has_rooms,yes,text,Hôtel*** Le Gavrinis ... réserver votre chambre au meilleur tarif,https://www.gavrinis.fr/,2026-12-04,
+rest_0934,L'Arnsbourg,has_rooms,yes,text,12 chambres & suites,https://www.arnsbourg.com/fr/,2026-12-04,
+rest_0934,L'Arnsbourg,view,countryside,text,La salle majestueuse et ses larges baies vitrées s’ouvrent sur la forêt,https://www.arnsbourg.com/fr/restaurant-etoile-moselle.html,2026-12-04,View over forest.
+rest_1444,Le Manoir du Lys,has_rooms,yes,text,Notre établissement dispose de 29 chambres et suites,https://www.manoir-du-lys.fr/fr/,2026-12-04,
+rest_1444,Le Manoir du Lys,wine_by_glass,yes,text,LES ACCORDS METS & VINS 5 verres (10cl) 3 verres (12cl),https://www.manoir-du-lys.fr/media/original/6970e9c3695e8/6970e9dd0b650/69723e7fe77fa/fr-carte-restaurant-novembre-2026-manoir-du-lys.pdf,2026-12-04,Wine by the glass only as pairing; no general by the glass list read.
+rest_1337,Les Oliviers,view,water,text,offre un panorama d’exception sur la baie de Rènecros et la mer Méditerranée,https://www.restaurant-les-oliviers-bandol.fr/,2026-12-04,
+rest_1337,Les Oliviers,dress_code,smart,text,Dress code : casual chic.,https://www.restaurant-les-oliviers-bandol.fr/,2026-12-04,Stated as casual chic.
+rest_1337,Les Oliviers,dogs_welcome,no,text,Les animaux ne sont pas acceptés au restaurant.,https://www.restaurant-les-oliviers-bandol.fr/,2026-12-04,
+rest_1337,Les Oliviers,wheelchair_access,yes,text,Accès possible aux personnes à mobilité réduite.,https://www.restaurant-les-oliviers-bandol.fr/,2026-12-04,
+rest_1247,Ineffable,,,,,https://restaurant-ineffable.fr/fr/,2026-12-04,No stated deep feature on the site.
+rest_1073,Enfin,open_kitchen,yes,text,"Le repas se passe en intérieur uniquement, sans cela vous manqueriez le spectacle de notre cuisine ouverte.",https://www.enfin-barr.com/reservation/,2026-12-04,
+rest_1073,Enfin,dogs_welcome,no,text,Nos amis les chiens ne sont pas admis dans l’enceinte du restaurant.,https://www.enfin-barr.com/reservation/,2026-12-04,
+rest_1287,Le Restaurant des Rois - La Réserve de Beaulieu,view,water,text,"The large bay windows, which flood the place with light, allow our guests to enjoy a magnificent view of the Mediterranean.",https://www.reservebeaulieu.com/luxury-hotel/french-gastronomic-restaurant/the-restaurant-des-rois/,2026-12-04,
+rest_1122,Clos du Cèdre,dress_code,smart,text,Une tenue élégante et adaptée au cadre de l’établissement est exigée dans l’ensemble de nos restaurants,https://www.beauvallon.com/cedre-beaune/restaurants-bar,2026-12-04,Elegant attire required; mapped to smart.
+rest_1122,Clos du Cèdre,view,garden,text,"Aux beaux jours, la terrasse s’ouvre sur un parc ombragé",https://www.beauvallon.com/cedre-beaune/restaurants-bar,2026-12-04,
+rest_1122,Clos du Cèdre,has_rooms,yes,text,Les 40 chambres et suites offrent autant de refuges chaleureux.,https://www.beauvallon.com/cedre-beaune,2026-12-04,
+rest_1126,Le Carmin,,,,,https://restaurant-lecarmin.com/,2026-12-04,No stated deep feature on the pages read.
+rest_1216,Vieux Pont,wheelchair_access,no,text,"Au vu des contraintes techniques et environnementales, le restaurant n’est pas accessible aux personnes en fauteuil roulant.",https://www.restaurant-belcastel.com/,2026-12-04,
+rest_1216,Vieux Pont,view,water,text,Depuis la salle du restaurant ... admirez le vieux pont de pierres et les rives de l’Aveyron,https://www.restaurant-belcastel.com/,2026-12-04,
+rest_1216,Vieux Pont,has_rooms,yes,text,un hôtel 3 étoiles de charme de 7 chambres,https://www.hotelbelcastel.com/,2026-12-04,
+rest_1216,Vieux Pont,own_produce,yes,text,"Les herbes du jardin, les goûts venus d’ailleurs soulignent les plats.",https://www.restaurant-belcastel.com/,2026-12-04,
+rest_0928,La Grange de Belle-Église,view,garden,text,Une véranda donnant sur un jardin luxuriant,https://www.lagrangedebelleeglise.com/,2026-12-04,
+rest_0928,La Grange de Belle-Église,wine_by_glass,yes,text,"L’ Accord de Vins au Verre. 8cl ... 2025 Narcisse des Poètes AOP Ventoux 5,00€ (12 cl)",https://www.lagrangedebelleeglise.com/carte-menu.php,2026-12-04,
+rest_0928,La Grange de Belle-Église,children_welcome,yes,text,"Menu Enfant ( jusqu'à 12ans). Une Entrée, un Plat, un Dessert. 25,00€",https://www.lagrangedebelleeglise.com/carte-menu.php,2026-12-04,
+rest_1445,La Table de la Bergerie,open_kitchen,yes,text,"la seconde de 20 places, est ouverte sur la cuisine pour des tables allant jusqu’à six personnes",https://www.latable-bergerie.fr/,2026-12-04,
+rest_1324,Calice,garden,yes,text,"Aux beaux jours, la terrasse s’ouvre sur le jardin, entre orangers et murs végétaux",https://restaurantcalice.fr/,2026-12-04,
+rest_1324,Calice,wheelchair_access,yes,text,Accès aux personnes à mobilité réduite,https://restaurantcalice.fr/,2026-12-04,
+rest_1324,Calice,dogs_welcome,yes,text,Animaux admis en terrasse,https://restaurantcalice.fr/,2026-12-04,Animals on the terrace only.
+rest_1324,Calice,children_welcome,yes,text,Menu petits épicuriens 40 € Une première initiation à la gastronomie (de 4 à 10 ans),https://restaurantcalice.fr/,2026-12-04,
+rest_1325,L'Alter-Native,,,,,https://lalternativegoujon.fr/,2026-12-04,No stated deep feature on the pages read.
+rest_1352,L'Impertinent,wheelchair_access,yes,text,L'entrée du restaurant L'Impertinent est accessible en fauteuil roulant.,https://www.l-impertinent.fr/,2026-12-04,
+rest_1352,L'Impertinent,children_welcome,yes,text,"Le restaurant L'Impertinent reçoit les enfants, du moment qu'ils sont sages, et adapte le menu pour eux.",https://www.l-impertinent.fr/,2026-12-04,
+rest_1351,La Table d'Aurélien Largeau,children_welcome,yes,text,Enfants moins de 10 ans - Entrée / Plat / Dessert - 60€ ou demi-portions dégustation - 80€,https://www.latabledaurelienlargeau.fr/,2026-12-04,
+rest_1446,Lore Ttipia - Auberge Ostape,view,countryside,text,notre terrasse panoramique offre une vue imprenable sur le Mont Baïgura,https://www.ostape.com/fr/restaurant-lore-ttipia/,2026-12-04,
+rest_1446,Lore Ttipia - Auberge Ostape,has_rooms,yes,text,26 chambres et suites cocons dans 5 maisons de pays,https://www.ostape.com/fr/,2026-12-04,
+rest_1446,Lore Ttipia - Auberge Ostape,own_produce,yes,text,Les maraîchers: Notre potager en fonction de la saison,https://www.ostape.com/assets/uploads/2024/09/CARTE-GASTRO-12.11-INTERNET-1.pdf,2026-12-04,
+rest_1357,Les Frères Ibarboure,dress_code,smart,text,nous invitons nos hôtes à choisir une tenue élégante pour profiter de leur moment gastronomique,https://freresibarboure.com/fr/menus,2026-12-04,Elegant attire requested; mapped to smart.
+rest_1357,Les Frères Ibarboure,wine_by_glass,yes,text,ainsi qu’une astucieuse sélection de vin au verre,https://freresibarboure.com/fr/restaurant-gastronomique,2026-12-04,
+rest_1357,Les Frères Ibarboure,view,countryside,text,"De là, la vue semble infinie sur le paysage de verdure qu’offre l’environnement de la maison.",https://freresibarboure.com/fr/restaurant-gastronomique,2026-12-04,
+rest_1357,Les Frères Ibarboure,own_produce,yes,text,Le jardin d’herbes attenant au restaurant gastronomique est un véritable prolongement de la cuisine.,https://freresibarboure.com/fr/restaurant-gastronomique,2026-12-04,
+rest_1357,Les Frères Ibarboure,has_rooms,yes,text,Cet hôtel au Pays Basque de 13 chambres entouré d’un parc arboré de 2 hectares,https://freresibarboure.com/fr,2026-12-04,
+rest_1447,La Table d'Asten,view,water,text,vivez une expérience culinaire exceptionnelle avec vue imprenable sur la mer,https://www.asten-restaurant.fr/table-asten-etoile/,2026-12-04,
+rest_1296,Les Terraillers,,,,,https://www.lesterraillers.fr/en/,2026-12-04,No stated deep feature on the pages read.
+rest_1116,Le Mascaret,has_rooms,yes,text,"Les chambres: La Vie en Roses, Tzarina, Arabesque, Tendresse, Émotion ... Accueil en chambre : à partir de 17h30",https://lemascaret.fr/,2026-12-04,

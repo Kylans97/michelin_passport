@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_1083,Auberge de l'Ill,Illhaeusern,FR,https://www.auberge-de-l-ill.com,2,yes,yes,yes
+rest_1043,Maison Avoise,Issy-les-Moulineaux,FR,https://www.maisonavoise.com/,1,yes,yes,yes
+rest_1081,La Côte Saint-Jacques,Joigny,FR,https://www.cotesaintjacques.com/,2,yes,yes,yes
+rest_1406,Les Morainières,Jongieux,FR,https://www.les-morainieres.com,3,yes,yes,yes
+rest_1243,La Table de Xavier Mathieu,Joucas,FR,https://www.lephebus.com/,1,yes,yes,yes
+rest_1300,La Passagère - Hôtel Belles Rives,Juan-les-Pins,FR,https://la-passagere.com/,1,yes,yes,yes
+rest_1084,Alchémille,Kaysersberg,FR,https://www.alchemille.alsace/,1,yes,yes,yes
+rest_1082,La Table d'Olivier Nasti,Kaysersberg,FR,https://www.lechambard.fr,2,yes,yes,yes
+rest_1153,L'Inattendu - Domaine de Locguénolé,Kervignac,FR,https://www.domaine-locguenole.com/restaurants-bars-restaurant-gastronomique-bretagne/linattendu-restaurant-gastronomique-morbihan/,1,yes,yes,yes
+rest_1164,La Marine,L'Herbaudière,FR,https://www.alexandrecouillon.com,3,yes,yes,yes
+rest_1244,Le Vivier,L'Isle-sur-la-Sorgue,FR,https://www.levivier-restaurant.com,1,yes,yes,yes
+rest_1334,Couleurs de Shimatani,La Ciotat,FR,https://www.shimatani.fr/,1,yes,yes,yes
+rest_1333,La Table de Nans,La Ciotat,FR,https://www.latabledenans.com/,1,yes,yes,yes
+rest_1477,Le Cin5 - Au Cœur du Village,La Clusaz,FR,https://www.hotel-aucoeurduvillage.fr/restauration/le-cinq,1,yes,yes,yes
+rest_1281,Alain Llorca,La Colle-sur-Loup,FR,https://www.alainllorca.com,1,yes,yes,yes
+rest_1338,La Palmeraie - Château de Valmer,La Croix-Valmer,FR,https://www.chateauvalmer.com,1,yes,yes,yes
+rest_1110,Auberge de la Mine,La Ferrière-aux-Étangs,FR,https://www.aubergedelamine.com,1,yes,yes,yes
+rest_1187,L'Écailler,La Flotte,FR,https://www.lecaillerlaflotte.fr/,1,yes,yes,yes
+rest_0913,La Grenouillère,La Madelaine-sous-Montreuil,FR,https://www.lagrenouillere.fr,2,yes,yes,yes
+rest_1418,Anne de Bretagne,La Plaine-sur-Mer,FR,https://www.annedebretagne.com,2,yes,yes,yes
+rest_1156,Les Reflets,La Roche-sur-Yon,FR,https://www.restaurantlesreflets.fr/,1,yes,yes,yes
+rest_1184,Christopher Coutanceau,La Rochelle,FR,https://christophercoutanceau.com,3,yes,yes,yes
+rest_1075,Auberge Frankenbourg,La Vancelle,FR,https://www.frankenbourg.com,1,yes,yes,yes
+rest_1056,Le Jardin Secret,La Wantzenau,FR,https://www.restaurant-jardinsecret.fr,1,yes,yes,yes
+rest_1057,Le Relais de la Poste,La Wantzenau,FR,https://relais-poste.com/,1,yes,yes,yes

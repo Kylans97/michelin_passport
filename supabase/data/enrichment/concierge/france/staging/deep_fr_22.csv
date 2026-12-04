@@ -1,0 +1,52 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1552,G.a. au Manoir de Rétival,has_rooms,yes,text,"passez ensuite la nuit dans l'un de nos trois appartements, chacun avec une décoration différente, ou dans notre suite majestueuse",https://www.restaurant-ga.fr/fr/manoir-de-r-tival,2026-12-04,
+rest_1552,G.a. au Manoir de Rétival,view,water,text,"Surplombant la Seine, notre petite table d´hôtes accueille les gourmets",https://www.restaurant-ga.fr/fr/le-restaurant-ga,2026-12-04,overlooks the Seine
+rest_1097,Le 7ème Continent,dress_code,smart,text,Le port de la veste et de la cravate ne sont pas requis mais nous demandons à nos clients de porter une tenue correcte.,https://www.le7emecontinent.com/acces-contact,2026-12-04,"tenue correcte, jacket and tie not required"
+rest_1215,Restaurant Hervé Busset,own_produce,yes,text,"Ce qu'il ne trouve pas dans la nature, Hervé Busset le fait pousser dans son jardin du Château de Canac, aux portes de Rodez",https://restaurant-herve-busset.fr/fr/la-carte.html,2026-12-04,
+rest_1046,Le Panoramique - Domaine de la Corniche,view,water,text,aux beaux jours sa terrasse surplombant les méandres de la Seine,https://www.domainedelacorniche.com/fr/page/restaurant-gastronomique-panoramique-la-corniche-etoile-guide-michelin-vue.1055.html,2026-12-04,
+rest_1046,Le Panoramique - Domaine de la Corniche,has_rooms,yes,text,"HÔTEL DE CHARME, SPA, BISTROT ET RESTAURANT ÉTOILÉ AVEC VUE SUR LA SEINE",https://www.domainedelacorniche.com/fr/page/restaurant-gastronomique-panoramique-la-corniche-etoile-guide-michelin-vue.1055.html,2026-12-04,restaurant of the Domaine de la Corniche hotel
+rest_1046,Le Panoramique - Domaine de la Corniche,children_welcome,yes,text,"Après leur déjeuner, les enfants profitent d'une séance de cinéma gratuite à 13h30 dans la salle de cinéma privée du restaurant Panoramique.",https://www.domainedelacorniche.com/fr/page/restaurant-gastronomique-panoramique-la-corniche-etoile-guide-michelin-vue.1055.html,2026-12-04,"Cine lunch, weekend lunch and school holidays"
+rest_1128,Grand Hôtel du Lion d'Or,dress_code,smart,text,"Tenue vestimentaire : nous n'avons pas de règle stricte, mais une tenue correcte est requise. Pantalon obligatoire pour les hommes (ni short ni tongs).",https://www.liondor1774.com/restauration/le-clos-1774-restaurant-romorantin/,2026-12-04,
+rest_1128,Grand Hôtel du Lion d'Or,has_rooms,yes,text,Avec 16 chambres et suites alliant charme historique et confort moderne,https://www.liondor1774.com/,2026-12-04,
+rest_1128,Grand Hôtel du Lion d'Or,children_welcome,yes,text,Menu enfant (jusqu'à 12 ans). Plat et dessert : 25€.,https://www.liondor1774.com/contact-et-acces/,2026-12-04,hotel FAQ
+rest_1553,Nori,dress_code,smart,text,"Tenue vestimentaire : nous n'avons pas de règle stricte, mais une tenue correcte est requise. Pantalon obligatoire pour les hommes (pas de short, ni tong).",https://www.hotel-brittany.com/restauration/nori-restaurant-etoile/,2026-12-04,
+rest_1553,Nori,dogs_welcome,no,text,Les animaux ne sont pas admis au restaurant,https://www.hotel-brittany.com/restauration/nori-restaurant-etoile/,2026-12-04,
+rest_1553,Nori,children_welcome,yes,text,Menu Enfants (jusqu'à - de 10 ans) : 3 plats / 22€ - Plat et Desserts / 16€,https://www.hotel-brittany.com/restauration/nori-restaurant-etoile/,2026-12-04,
+rest_1553,Nori,view,water,text,une cuisine aussi spectaculaire que la baie qu'il domine,https://www.hotel-brittany.com/restauration/nori-restaurant-etoile/,2026-12-04,
+rest_1553,Nori,has_rooms,yes,text,Une Chambre ou une Suite Authentiquement breton,https://www.hotel-brittany.com/restauration/nori-restaurant-etoile/,2026-12-04,"Restaurant of Hôtel Brittany & Spa, rooms bookable on the same site"
+rest_1241,Auberge Quintessence,has_rooms,yes,text,"Au nombre de sept, ces chambres spacieuses et confortables sont équipées de lit King size",https://auberge-quintessence.com/,2026-12-04,
+rest_1241,Auberge Quintessence,own_produce,yes,text,retrouve vite ses marques en se constituant son nouveau jardin sauvage aux abords de l'auberge,https://auberge-quintessence.com/,2026-12-04,wild garden by the inn
+rest_0904,L'Odas,open_kitchen,yes,text,sa belle salle avec vue sur la cuisine,https://lodas.fr/,2026-12-04,
+rest_0904,L'Odas,view,city,text,son salon avec vue sur la Cathédrale,https://lodas.fr/,2026-12-04,private salon only
+rest_1055,Burnel,has_rooms,yes,text,"notre maison de famille, qui abrite un hôtel*** de 20 chambres et un restaurant gastronomique",https://www.burnel.fr/,2026-12-04,
+rest_1055,Burnel,garden,yes,text,"A l'ombre d'un noyer centenaire, venez savourer un apéritif ou un café, avant ou après votre repas dans nos confortables salons de jardin.",https://www.burnel.fr/,2026-12-04,"aperitif and coffee, not the meal itself"
+rest_1032,Ochre,,,,,https://ochre.fr/,2026-12-04,No stated deep-read facts found on the pages read
+rest_1220,Le Cèdre de Montcaud,,,,,https://www.chateaudemontcaud.com/fr/restaurants/le-cedre-de-montcaud,2026-12-04,No stated deep-read facts on the restaurant page
+rest_1143,Auberge du XIIème Siècle,dogs_welcome,no,text,notre terrasse est intégralement non fumeurs et les animaux ne sont pas acceptés,https://www.auberge12emesiecle.fr/,2026-12-04,
+rest_1143,Auberge du XIIème Siècle,children_welcome,yes,text,Ce menu est servi en proportions réduites pour les enfants (jusqu'à 12 ans) 28 €,https://www.auberge12emesiecle.fr/cartes,2026-12-04,
+rest_1143,Auberge du XIIème Siècle,view,garden,text,"la grande salle de restaurant et sa baie vitrée s'ouvrent sur le jardin, juste en face du parc du château",https://www.auberge12emesiecle.fr/ambiance,2026-12-04,
+rest_1554,L'Émulsion,has_rooms,yes,text,Offre du moment: le dîner + une nuit: 320€,https://www.lemulsion-restaurant.com/fr/carte-et-menus/,2026-12-04,Maison d hôte on the same site
+rest_1555,Le Pressoir,children_welcome,yes,text,Découvrez notre menu enfant,https://www.le-pressoir.fr/fr/sur-place-ou-a-emporter.html,2026-12-04,children s menu PDF linked
+rest_1177,Restaurant Marcon,sharing_plates,yes,text,"Selle d'agneau cuite dans une croûte de foin, les courges du jardin et condiment citron (Pour 2 personnes, 30 minutes d'attente)",https://www.lesmaisonsmarcon.fr/restaurant-regis-et-jacques-marcon/,2026-12-04,one dish for two
+rest_1177,Restaurant Marcon,has_rooms,yes,text,L'hôtel**** Marcon est fermé,https://www.lesmaisonsmarcon.fr/jours-douverture/,2026-12-04,Hotel Marcon in the same house; opening page lists hotel separately
+rest_1556,Aux Pesked,view,countryside,text,Terrasse panoramique qui surplombe la vallée du Gouët.,https://www.auxpesked.com/,2026-12-04,valley view from terrace
+rest_1556,Aux Pesked,children_welcome,yes,text,Menus enfants jusqu'à 10 ans.,https://www.auxpesked.com/les-menus/,2026-12-04,
+rest_1271,Le Mas Bottero,wheelchair_access,yes,text,Accessible PMR.,https://lemasbottero.com/,2026-12-04,
+rest_1271,Le Mas Bottero,garden,yes,text,Terrasses sur jardin.,https://lemasbottero.com/,2026-12-04,
+rest_1271,Le Mas Bottero,own_produce,yes,text,où la terrasse prolonge le jardin aromatique du chef,https://lemasbottero.com/,2026-12-04,"menu also lists ""Poivre de Sichuan du jardin"""
+rest_1557,Les Trois Soleils de Montal,has_rooms,yes,text,"Offrez-vous un séjour dans l'une de nos chambres calmes et confortables, ouvertes sur notre parc verdoyant",https://www.3soleils.fr/,2026-12-04,
+rest_1350,L'Almandin,view,water,text,Avec son élégante salle ouverte sur la terrasse et son jardin face à la lagune,https://www.hotel-ile-lagune.com/fr/restaurant-gastronomique-almandin.html,2026-12-04,
+rest_1350,L'Almandin,has_rooms,yes,text,Réservez une chambre,https://www.hotel-ile-lagune.com/fr/restaurant-gastronomique-almandin.html,2026-12-04,restaurant of the Hôtel L Île de la Lagune
+rest_1148,Ambroisie,,,,,https://www.restaurant-ambroisie.fr/fr/cartes-et-menus.html,2026-12-04,No stated deep-read facts beyond terrace (in features); lakeside location stated but not a view
+rest_1217,La Table de Pavie,dress_code,smart,text,"Tenue de ville exigée, pas de short, ni tongs.",https://hoteldepavie.com/fr/la-table-de-pavie.html,2026-12-04,
+rest_1217,La Table de Pavie,dogs_welcome,no,text,Les animaux ne sont pas acceptés au restaurant.,https://hoteldepavie.com/fr/la-table-de-pavie.html,2026-12-04,
+rest_1217,La Table de Pavie,has_rooms,yes,text,Maison du Clocher - chambres 5 étoiles,https://hoteldepavie.com/fr/la-table-de-pavie.html,2026-12-04,restaurant of the Hôtel de Pavie
+rest_1558,Les Belles Perdrix de Troplong Mondot,own_produce,yes,text,La cuisine met à l'honneur la cueillette du potager en permaculture de 6800 m2,https://www.troplong-mondot.com/restaurant,2026-12-04,
+rest_1558,Les Belles Perdrix de Troplong Mondot,view,countryside,text,La vigne crée un décor somptueux et apaisant dans une vision panoramique unique.,https://www.troplong-mondot.com/restaurant,2026-12-04,vineyard view
+rest_1558,Les Belles Perdrix de Troplong Mondot,has_rooms,yes,text,Si vous séjournez aux Clefs de Troplong Mondot,https://www.troplong-mondot.com/restaurant,2026-12-04,
+rest_1219,Logis de la Cadène,own_produce,yes,text,"au gré des légumes de notre propre ferme, La Ferme 1544 à Saint-Loubès, des champignons de nos carrières",https://www.logisdelacadene.fr/media/original/ldlc-menu-diner-francais-novembre.pdf,2026-12-04,
+rest_1219,Logis de la Cadène,has_rooms,yes,text,Toutes décorées avec grand soin dans un style rustique chic ... les chambres et suites offrent une atmosphère élégante et feutrée,https://www.logisdelacadene.fr/fr/,2026-12-04,
+rest_1219,Logis de la Cadène,view,city,text,cette place charmante offre une vue imprenable sur le clocher de l'église monolithe de Saint-Emilion,https://www.logisdelacadene.fr/fr/,2026-12-04,view from the square where the house stands
+rest_1146,La Source,view,garden,text,"a rhythmic tasting in 6, 8 or 10 steps, in the heart of a sensory walk overlooking the park",https://lacharpiniere.com/en/gastronomic-restaurant-la-source/,2026-12-04,English version of site
+rest_1146,La Source,has_rooms,yes,text,their most beautiful contemporary rooms ... a stay at the 4-star hotel,https://lacharpiniere.com/en/,2026-12-04,
+rest_1559,L'Étape Dorée,own_produce,yes,text,"produits frais de saison, parfois issus du potager de l'Étape Dorée",https://etapedoree.fr/,2026-12-04,

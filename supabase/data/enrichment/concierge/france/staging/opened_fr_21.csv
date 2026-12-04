@@ -1,0 +1,7 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1544,Auberge du Pont,2005-11-01,month,"l’installation de Christelle et Rodolphe Regnauld, en novembre 2005",https://auberge-du-pont.com/,2026-12-04,confirmed,Current owners since November 2005; the inn itself dates from at least 1835
+rest_1545,L'Or Q'idée,2017-01-01,year,"C’est ici que depuis 2017, se joue une belle partition gastronomique.",https://www.lorqidee.fr/,2026-12-04,confirmed,
+rest_1365,Casadelmar,2004-01-01,year,qui a rejoint l’aventure Casadelmar dès son ouverture en 2004,https://www.casadelmar.fr/fr/restaurants/le-casadelmar,2026-12-04,confirmed,Opening of the hotel Casadelmar; chef Fabio Bragagnolo head chef since 2014
+rest_1103,Auberge de la Charme,2008-06-01,month,Les chefs Nicolas Isnard et David Le Comte ont repris l'Auberge de la Charme en juin 2008.,https://aubergedelacharme.com/fr/,2026-12-04,confirmed,"Takeover by the current chefs, in a former forge"
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,2008-01-01,year,"le beau mas ancien est devenu, depuis 2008, le lieu privilégié où s’expriment le talent de son fils, le chef Maxime",https://maison-chenet.com/fr/,2026-12-04,confirmed,
+rest_1551,La Huchette,2019-05-01,month,"Après plusieurs mois de travaux, l’établissement ouvre ses portes en mai 2019.",https://la-huchette.com/fr/,2026-12-04,confirmed,Reopening under Didier and Sandra Goiffon; La Huchette itself dates from the late 1950s

@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_1456,Albert 1er,Chamonix Mont-Blanc,FR,https://www.hameaualbert.fr,1,yes,yes,yes
+rest_0896,Le Royal,Champillon,FR,https://royalchampagne.com/fr/le-royal.html,1,yes,yes,yes
+rest_0926,Le Verbois,Chantilly,FR,https://www.leverbois.fr,1,yes,yes,yes
+rest_1198,Le Carré d'Alethius,Charmes-sur-Rhône,FR,https://www.lecarredalethius.com,1,yes,yes,yes
+rest_1414,Frédéric Doucet,Charolles,FR,https://maison-doucet.com/,2,yes,yes,yes
+rest_1205,Lavandin - Château Les Oliviers de Salettes,Charols,FR,https://www.chateaulesoliviersdesalettes.com,1,yes,yes,yes
+rest_1079,Le Georges,Chartres,FR,https://www.grand-monarque.com,1,yes,yes,yes
+rest_1457,Ed.Em,Chassagne-Montrachet,FR,https://restaurant-edem.com/,1,yes,yes,yes
+rest_1458,Guy Lassausaie,Chasselay,FR,https://www.guy-lassausaie.com/,1,yes,yes,yes
+rest_1092,Erre,Chassy,FR,https://roncemay.com/fr/restaurant-erre.html,1,yes,yes,yes
+rest_1225,La Bonne Étape,Château-Arnoux-Saint-Auban,FR,https://bonneetape.com/,1,yes,yes,yes
+rest_1462,L'Impulsif,Châtel-Guyon,FR,https://www.limpulsif-restaurant.com,1,yes,yes,yes
+rest_1200,Serge Vieira,Chaudes-Aigues,FR,https://www.sergevieira.com/,2,yes,yes,yes
+rest_1459,Château Blanchard,Chazelles-sur-Lyon,FR,https://www.hotel-chateau-blanchard.com/,1,yes,yes,yes
+rest_1099,Le Pily,Cherbourg-en-Cotentin,FR,https://www.restaurant-le-pily.com,1,yes,yes,yes
+rest_1460,Le Favori - Les Sources de Cheverny,Cheverny,FR,https://www.sources-hotels.com/valdeloire/restaurants/restaurant-le-favori/,1,yes,yes,yes
+rest_1461,La Table de Philippe Girardon,Chonas-l'Amballan,FR,https://domaine-de-clairefontaine.fr/,1,yes,yes,yes
+rest_1361,Ekaitza,Ciboure,FR,https://www.restaurant-ekaitza.fr/,2,yes,yes,yes
+rest_1463,Apicius,Clermont-Ferrand,FR,https://www.apicius-clermont.com/,1,yes,yes,yes
+rest_1464,Jean-Claude Leclerc,Clermont-Ferrand,FR,https://restaurant-jcl.com/,1,yes,yes,yes
+rest_1465,L'Ostal,Clermont-Ferrand,FR,https://www.lostal-restaurant.fr,1,yes,yes,yes
+rest_1415,Le Pré - Xavier Beaudiment,Clermont-Ferrand,FR,https://www.restaurant-lepre.com/,2,yes,yes,yes
+rest_1195,Les Foudres,Cognac,FR,https://www.chaismonnethotel.com/restaurant,1,yes,yes,yes
+rest_1197,Notes,Cognac,FR,https://almae-collection.com/lanauve/restaurants/,1,yes,yes,yes
+rest_1355,La Balette,Collioure,FR,https://www.relaisdestroismas.com,1,yes,yes,yes

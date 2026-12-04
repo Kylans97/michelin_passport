@@ -1,0 +1,6 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1270,Mirazur,2006-01-01,year,Since Mirazur opened in 2006,https://www.mirazur.fr/en/the-restaurant.html,2026-12-04,confirmed,
+rest_1514,L'Ekrin by Laurent Azoulay,2013-12-01,day,"Le 1er décembre 2013, il prend les rênes des cuisines de L'Ekrin",https://www.lekaila.com/fr/bar-restaurant-gastronomique-meribel/,2026-12-04,unclear,"Date the chef took over the kitchen, not the opening of the restaurant itself; held as unclear."
+rest_1508,Kasbür,1999-01-01,year,ils décident en 1999 de redonner vie au lieu et d'en faire une table gastronomique,https://restaurant-kasbur.fr/,2026-12-04,confirmed,Family bistrot since 1932; gastronomic table from 1999.
+rest_1138,L'Évidence,2012-01-01,year,restaurant gastronomique. depuis 2012,https://www.restaurant-levidence.com/,2026-12-04,confirmed,
+rest_1510,La Marande,2001-01-01,year,C'est en 2001 qu'Élisabeth et Philippe MICHEL décident de reprendre cette belle bâtisse.,https://www.hotel-restaurant-la-marande.com/fr/,2026-12-04,confirmed,Year the current owners took over; the house was a hotel restaurant since the 1970s.

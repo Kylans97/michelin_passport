@@ -1,0 +1,198 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0982,Origines Restaurant,1,1,12:15,13:45,https://www.origines-restaurant.com/,2026-12-04,confirmed,
+rest_0982,Origines Restaurant,1,2,19:30,21:45,https://www.origines-restaurant.com/,2026-12-04,confirmed,
+rest_0982,Origines Restaurant,2,1,12:15,13:45,https://www.origines-restaurant.com/,2026-12-04,confirmed,
+rest_0982,Origines Restaurant,2,2,19:30,21:45,https://www.origines-restaurant.com/,2026-12-04,confirmed,
+rest_0982,Origines Restaurant,3,1,12:15,13:45,https://www.origines-restaurant.com/,2026-12-04,confirmed,
+rest_0982,Origines Restaurant,3,2,19:30,21:45,https://www.origines-restaurant.com/,2026-12-04,confirmed,
+rest_0982,Origines Restaurant,4,1,12:15,13:45,https://www.origines-restaurant.com/,2026-12-04,confirmed,
+rest_0982,Origines Restaurant,4,2,19:30,21:45,https://www.origines-restaurant.com/,2026-12-04,confirmed,
+rest_0982,Origines Restaurant,5,1,12:15,13:45,https://www.origines-restaurant.com/,2026-12-04,confirmed,
+rest_0982,Origines Restaurant,5,2,19:30,21:45,https://www.origines-restaurant.com/,2026-12-04,confirmed,
+rest_1536,Ōrtensia,5,1,,,https://www.restaurantortensia.com/paris,2026-12-04,confirmed,"Site lists ""Vendredi et Samedi : 12h30 – 13h00 (dernière commande 13h30)"" and ""Du Mardi au Samedi : 19h30 – 20h30 (dernière commande 21h00)"", and separately ""ferme ses portes à 15h45 au service du déjeuner et à minuit au service du dîner"". The listed times read as seating windows, not opening hours; left empty."
+rest_1536,Ōrtensia,6,1,,,https://www.restaurantortensia.com/paris,2026-12-04,confirmed,"Site lists ""Vendredi et Samedi : 12h30 – 13h00 (dernière commande 13h30)"" and ""Du Mardi au Samedi : 19h30 – 20h30 (dernière commande 21h00)"", and separately ""ferme ses portes à 15h45 au service du déjeuner et à minuit au service du dîner"". The listed times read as seating windows, not opening hours; left empty."
+rest_1536,Ōrtensia,2,2,,,https://www.restaurantortensia.com/paris,2026-12-04,confirmed,"Site lists ""Vendredi et Samedi : 12h30 – 13h00 (dernière commande 13h30)"" and ""Du Mardi au Samedi : 19h30 – 20h30 (dernière commande 21h00)"", and separately ""ferme ses portes à 15h45 au service du déjeuner et à minuit au service du dîner"". The listed times read as seating windows, not opening hours; left empty."
+rest_1536,Ōrtensia,3,2,,,https://www.restaurantortensia.com/paris,2026-12-04,confirmed,"Site lists ""Vendredi et Samedi : 12h30 – 13h00 (dernière commande 13h30)"" and ""Du Mardi au Samedi : 19h30 – 20h30 (dernière commande 21h00)"", and separately ""ferme ses portes à 15h45 au service du déjeuner et à minuit au service du dîner"". The listed times read as seating windows, not opening hours; left empty."
+rest_1536,Ōrtensia,4,2,,,https://www.restaurantortensia.com/paris,2026-12-04,confirmed,"Site lists ""Vendredi et Samedi : 12h30 – 13h00 (dernière commande 13h30)"" and ""Du Mardi au Samedi : 19h30 – 20h30 (dernière commande 21h00)"", and separately ""ferme ses portes à 15h45 au service du déjeuner et à minuit au service du dîner"". The listed times read as seating windows, not opening hours; left empty."
+rest_1536,Ōrtensia,5,2,,,https://www.restaurantortensia.com/paris,2026-12-04,confirmed,"Site lists ""Vendredi et Samedi : 12h30 – 13h00 (dernière commande 13h30)"" and ""Du Mardi au Samedi : 19h30 – 20h30 (dernière commande 21h00)"", and separately ""ferme ses portes à 15h45 au service du déjeuner et à minuit au service du dîner"". The listed times read as seating windows, not opening hours; left empty."
+rest_1536,Ōrtensia,6,2,,,https://www.restaurantortensia.com/paris,2026-12-04,confirmed,"Site lists ""Vendredi et Samedi : 12h30 – 13h00 (dernière commande 13h30)"" and ""Du Mardi au Samedi : 19h30 – 20h30 (dernière commande 21h00)"", and separately ""ferme ses portes à 15h45 au service du déjeuner et à minuit au service du dîner"". The listed times read as seating windows, not opening hours; left empty."
+rest_1019,Oxte,1,1,12:15,13:30,https://www.restaurant-oxte.com/en/historia-y-filosofia,2026-12-04,confirmed,"Footer ""Schedule: Mon–Fri 12:15 p.m. – 1:30 p.m. | 7:15 p.m. – 9:00 p.m."""
+rest_1019,Oxte,1,2,19:15,21:00,https://www.restaurant-oxte.com/en/historia-y-filosofia,2026-12-04,confirmed,
+rest_1019,Oxte,2,1,12:15,13:30,https://www.restaurant-oxte.com/en/historia-y-filosofia,2026-12-04,confirmed,"Footer ""Schedule: Mon–Fri 12:15 p.m. – 1:30 p.m. | 7:15 p.m. – 9:00 p.m."""
+rest_1019,Oxte,2,2,19:15,21:00,https://www.restaurant-oxte.com/en/historia-y-filosofia,2026-12-04,confirmed,
+rest_1019,Oxte,3,1,12:15,13:30,https://www.restaurant-oxte.com/en/historia-y-filosofia,2026-12-04,confirmed,"Footer ""Schedule: Mon–Fri 12:15 p.m. – 1:30 p.m. | 7:15 p.m. – 9:00 p.m."""
+rest_1019,Oxte,3,2,19:15,21:00,https://www.restaurant-oxte.com/en/historia-y-filosofia,2026-12-04,confirmed,
+rest_1019,Oxte,4,1,12:15,13:30,https://www.restaurant-oxte.com/en/historia-y-filosofia,2026-12-04,confirmed,"Footer ""Schedule: Mon–Fri 12:15 p.m. – 1:30 p.m. | 7:15 p.m. – 9:00 p.m."""
+rest_1019,Oxte,4,2,19:15,21:00,https://www.restaurant-oxte.com/en/historia-y-filosofia,2026-12-04,confirmed,
+rest_1019,Oxte,5,1,12:15,13:30,https://www.restaurant-oxte.com/en/historia-y-filosofia,2026-12-04,confirmed,"Footer ""Schedule: Mon–Fri 12:15 p.m. – 1:30 p.m. | 7:15 p.m. – 9:00 p.m."""
+rest_1019,Oxte,5,2,19:15,21:00,https://www.restaurant-oxte.com/en/historia-y-filosofia,2026-12-04,confirmed,
+rest_0981,Pantagruel,1,1,,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,"""Le restaurant est ouvert du lundi au vendredi""; lunch and dinner menus, no clock times on the site. Closed 19 to 27 December 2026."
+rest_0981,Pantagruel,1,2,,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,"""Le restaurant est ouvert du lundi au vendredi""; lunch and dinner menus, no clock times on the site. Closed 19 to 27 December 2026."
+rest_0981,Pantagruel,2,1,,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,"""Le restaurant est ouvert du lundi au vendredi""; lunch and dinner menus, no clock times on the site. Closed 19 to 27 December 2026."
+rest_0981,Pantagruel,2,2,,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,"""Le restaurant est ouvert du lundi au vendredi""; lunch and dinner menus, no clock times on the site. Closed 19 to 27 December 2026."
+rest_0981,Pantagruel,3,1,,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,"""Le restaurant est ouvert du lundi au vendredi""; lunch and dinner menus, no clock times on the site. Closed 19 to 27 December 2026."
+rest_0981,Pantagruel,3,2,,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,"""Le restaurant est ouvert du lundi au vendredi""; lunch and dinner menus, no clock times on the site. Closed 19 to 27 December 2026."
+rest_0981,Pantagruel,4,1,,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,"""Le restaurant est ouvert du lundi au vendredi""; lunch and dinner menus, no clock times on the site. Closed 19 to 27 December 2026."
+rest_0981,Pantagruel,4,2,,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,"""Le restaurant est ouvert du lundi au vendredi""; lunch and dinner menus, no clock times on the site. Closed 19 to 27 December 2026."
+rest_0981,Pantagruel,5,1,,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,"""Le restaurant est ouvert du lundi au vendredi""; lunch and dinner menus, no clock times on the site. Closed 19 to 27 December 2026."
+rest_0981,Pantagruel,5,2,,,https://www.restaurant-pantagruel.com/menus,2026-12-04,confirmed,"""Le restaurant est ouvert du lundi au vendredi""; lunch and dinner menus, no clock times on the site. Closed 19 to 27 December 2026."
+rest_1018,Pavyllon Paris,1,1,12:00,14:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,confirmed,"""Ouvert tous les jours"""
+rest_1018,Pavyllon Paris,2,1,12:00,14:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,confirmed,"""Ouvert tous les jours"""
+rest_1018,Pavyllon Paris,3,1,12:00,14:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,confirmed,"""Ouvert tous les jours"""
+rest_1018,Pavyllon Paris,4,1,12:00,14:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,confirmed,"""Ouvert tous les jours"""
+rest_1018,Pavyllon Paris,5,1,12:00,14:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,confirmed,"""Ouvert tous les jours"""
+rest_1018,Pavyllon Paris,6,1,12:00,14:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,confirmed,"""Ouvert tous les jours"""
+rest_1018,Pavyllon Paris,7,1,12:00,14:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,confirmed,"""Le dimanche service brunch de 12h00 à 14h30"""
+rest_1018,Pavyllon Paris,1,2,19:00,22:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,confirmed,
+rest_1018,Pavyllon Paris,2,2,19:00,22:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,confirmed,
+rest_1018,Pavyllon Paris,3,2,19:00,22:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,confirmed,
+rest_1018,Pavyllon Paris,4,2,19:00,22:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,confirmed,
+rest_1018,Pavyllon Paris,5,2,19:00,22:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,confirmed,
+rest_1018,Pavyllon Paris,6,2,19:00,22:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,confirmed,
+rest_1018,Pavyllon Paris,7,2,19:00,22:30,https://www.yannick-alleno.com/les-etablissements-du-groupe/pavyllon-paris,2026-12-04,confirmed,"""Ouvert tous les jours"" and ""Ouvert tous les jours, au déjeuner et au dîner"""
+rest_0996,Pertinence,3,1,,,https://www.restaurantpertinence.com/,2026-12-04,confirmed,"""12h15-13h00/ 19h30-20h00 (Dernières arrivées)"": arrival windows, not opening hours. Open Tuesday to Saturday, closed Tuesday lunch."
+rest_0996,Pertinence,4,1,,,https://www.restaurantpertinence.com/,2026-12-04,confirmed,"""12h15-13h00/ 19h30-20h00 (Dernières arrivées)"": arrival windows, not opening hours. Open Tuesday to Saturday, closed Tuesday lunch."
+rest_0996,Pertinence,5,1,,,https://www.restaurantpertinence.com/,2026-12-04,confirmed,"""12h15-13h00/ 19h30-20h00 (Dernières arrivées)"": arrival windows, not opening hours. Open Tuesday to Saturday, closed Tuesday lunch."
+rest_0996,Pertinence,6,1,,,https://www.restaurantpertinence.com/,2026-12-04,confirmed,"""12h15-13h00/ 19h30-20h00 (Dernières arrivées)"": arrival windows, not opening hours. Open Tuesday to Saturday, closed Tuesday lunch."
+rest_0996,Pertinence,2,2,,,https://www.restaurantpertinence.com/,2026-12-04,confirmed,"""12h15-13h00/ 19h30-20h00 (Dernières arrivées)"": arrival windows, not opening hours. Open Tuesday to Saturday, closed Tuesday lunch."
+rest_0996,Pertinence,3,2,,,https://www.restaurantpertinence.com/,2026-12-04,confirmed,"""12h15-13h00/ 19h30-20h00 (Dernières arrivées)"": arrival windows, not opening hours. Open Tuesday to Saturday, closed Tuesday lunch."
+rest_0996,Pertinence,4,2,,,https://www.restaurantpertinence.com/,2026-12-04,confirmed,"""12h15-13h00/ 19h30-20h00 (Dernières arrivées)"": arrival windows, not opening hours. Open Tuesday to Saturday, closed Tuesday lunch."
+rest_0996,Pertinence,5,2,,,https://www.restaurantpertinence.com/,2026-12-04,confirmed,"""12h15-13h00/ 19h30-20h00 (Dernières arrivées)"": arrival windows, not opening hours. Open Tuesday to Saturday, closed Tuesday lunch."
+rest_0996,Pertinence,6,2,,,https://www.restaurantpertinence.com/,2026-12-04,confirmed,"""12h15-13h00/ 19h30-20h00 (Dernières arrivées)"": arrival windows, not opening hours. Open Tuesday to Saturday, closed Tuesday lunch."
+rest_1009,Pierre Gagnaire,2,1,,,https://pierregagnaire-lerestaurant.com/,2026-12-04,confirmed,"""l'accueil des clients s'effectue au service du déjeuner de 12h00 à 13h30, au service du dîner de 19h30 à 21h30"": guest arrival windows, not opening hours. Closed Saturday, Sunday, Monday."
+rest_1009,Pierre Gagnaire,2,2,,,https://pierregagnaire-lerestaurant.com/,2026-12-04,confirmed,"""l'accueil des clients s'effectue au service du déjeuner de 12h00 à 13h30, au service du dîner de 19h30 à 21h30"": guest arrival windows, not opening hours. Closed Saturday, Sunday, Monday."
+rest_1009,Pierre Gagnaire,3,1,,,https://pierregagnaire-lerestaurant.com/,2026-12-04,confirmed,"""l'accueil des clients s'effectue au service du déjeuner de 12h00 à 13h30, au service du dîner de 19h30 à 21h30"": guest arrival windows, not opening hours. Closed Saturday, Sunday, Monday."
+rest_1009,Pierre Gagnaire,3,2,,,https://pierregagnaire-lerestaurant.com/,2026-12-04,confirmed,"""l'accueil des clients s'effectue au service du déjeuner de 12h00 à 13h30, au service du dîner de 19h30 à 21h30"": guest arrival windows, not opening hours. Closed Saturday, Sunday, Monday."
+rest_1009,Pierre Gagnaire,4,1,,,https://pierregagnaire-lerestaurant.com/,2026-12-04,confirmed,"""l'accueil des clients s'effectue au service du déjeuner de 12h00 à 13h30, au service du dîner de 19h30 à 21h30"": guest arrival windows, not opening hours. Closed Saturday, Sunday, Monday."
+rest_1009,Pierre Gagnaire,4,2,,,https://pierregagnaire-lerestaurant.com/,2026-12-04,confirmed,"""l'accueil des clients s'effectue au service du déjeuner de 12h00 à 13h30, au service du dîner de 19h30 à 21h30"": guest arrival windows, not opening hours. Closed Saturday, Sunday, Monday."
+rest_1009,Pierre Gagnaire,5,1,,,https://pierregagnaire-lerestaurant.com/,2026-12-04,confirmed,"""l'accueil des clients s'effectue au service du déjeuner de 12h00 à 13h30, au service du dîner de 19h30 à 21h30"": guest arrival windows, not opening hours. Closed Saturday, Sunday, Monday."
+rest_1009,Pierre Gagnaire,5,2,,,https://pierregagnaire-lerestaurant.com/,2026-12-04,confirmed,"""l'accueil des clients s'effectue au service du déjeuner de 12h00 à 13h30, au service du dîner de 19h30 à 21h30"": guest arrival windows, not opening hours. Closed Saturday, Sunday, Monday."
+rest_1031,Pilgrim,2,1,12:00,13:30,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,"""Service du déjeuner du mardi au samedi, de 12 h 00 à 13 h 30."""
+rest_1031,Pilgrim,2,2,19:30,21:00,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,"""Service du dîner du mardi au samedi, de 19 h 30 à 21 h 00."""
+rest_1031,Pilgrim,3,1,12:00,13:30,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,"""Service du déjeuner du mardi au samedi, de 12 h 00 à 13 h 30."""
+rest_1031,Pilgrim,3,2,19:30,21:00,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,"""Service du dîner du mardi au samedi, de 19 h 30 à 21 h 00."""
+rest_1031,Pilgrim,4,1,12:00,13:30,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,"""Service du déjeuner du mardi au samedi, de 12 h 00 à 13 h 30."""
+rest_1031,Pilgrim,4,2,19:30,21:00,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,"""Service du dîner du mardi au samedi, de 19 h 30 à 21 h 00."""
+rest_1031,Pilgrim,5,1,12:00,13:30,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,"""Service du déjeuner du mardi au samedi, de 12 h 00 à 13 h 30."""
+rest_1031,Pilgrim,5,2,19:30,21:00,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,"""Service du dîner du mardi au samedi, de 19 h 30 à 21 h 00."""
+rest_1031,Pilgrim,6,1,12:00,13:30,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,"""Service du déjeuner du mardi au samedi, de 12 h 00 à 13 h 30."""
+rest_1031,Pilgrim,6,2,19:30,21:00,https://www.pilgrimparis.com/menu,2026-12-04,confirmed,"""Service du dîner du mardi au samedi, de 19 h 30 à 21 h 00."""
+rest_0304,Plénitude,2,2,,,https://www.chevalblanc.com/en/maison/paris/restaurants-and-bars/plenitude/,2026-12-04,confirmed,"""Open from Tuesday to Saturday, from 7:30 pm."" Start time only, no closing time."
+rest_0304,Plénitude,3,2,,,https://www.chevalblanc.com/en/maison/paris/restaurants-and-bars/plenitude/,2026-12-04,confirmed,"""Open from Tuesday to Saturday, from 7:30 pm."" Start time only, no closing time."
+rest_0304,Plénitude,4,2,,,https://www.chevalblanc.com/en/maison/paris/restaurants-and-bars/plenitude/,2026-12-04,confirmed,"""Open from Tuesday to Saturday, from 7:30 pm."" Start time only, no closing time."
+rest_0304,Plénitude,5,2,,,https://www.chevalblanc.com/en/maison/paris/restaurants-and-bars/plenitude/,2026-12-04,confirmed,"""Open from Tuesday to Saturday, from 7:30 pm."" Start time only, no closing time."
+rest_0304,Plénitude,6,2,,,https://www.chevalblanc.com/en/maison/paris/restaurants-and-bars/plenitude/,2026-12-04,confirmed,"""Open from Tuesday to Saturday, from 7:30 pm."" Start time only, no closing time."
+rest_1016,Prévelle,2,1,,,https://prevelle.fr/,2026-12-04,confirmed,"""Déjeuner du mardi au vendredi, Dîner du lundi au samedi""; no clock times on the site. Closed 24 to 27 December 2026."
+rest_1016,Prévelle,3,1,,,https://prevelle.fr/,2026-12-04,confirmed,"""Déjeuner du mardi au vendredi, Dîner du lundi au samedi""; no clock times on the site. Closed 24 to 27 December 2026."
+rest_1016,Prévelle,4,1,,,https://prevelle.fr/,2026-12-04,confirmed,"""Déjeuner du mardi au vendredi, Dîner du lundi au samedi""; no clock times on the site. Closed 24 to 27 December 2026."
+rest_1016,Prévelle,5,1,,,https://prevelle.fr/,2026-12-04,confirmed,"""Déjeuner du mardi au vendredi, Dîner du lundi au samedi""; no clock times on the site. Closed 24 to 27 December 2026."
+rest_1016,Prévelle,1,2,,,https://prevelle.fr/,2026-12-04,confirmed,"""Déjeuner du mardi au vendredi, Dîner du lundi au samedi""; no clock times on the site. Closed 24 to 27 December 2026."
+rest_1016,Prévelle,2,2,,,https://prevelle.fr/,2026-12-04,confirmed,"""Déjeuner du mardi au vendredi, Dîner du lundi au samedi""; no clock times on the site. Closed 24 to 27 December 2026."
+rest_1016,Prévelle,3,2,,,https://prevelle.fr/,2026-12-04,confirmed,"""Déjeuner du mardi au vendredi, Dîner du lundi au samedi""; no clock times on the site. Closed 24 to 27 December 2026."
+rest_1016,Prévelle,4,2,,,https://prevelle.fr/,2026-12-04,confirmed,"""Déjeuner du mardi au vendredi, Dîner du lundi au samedi""; no clock times on the site. Closed 24 to 27 December 2026."
+rest_1016,Prévelle,5,2,,,https://prevelle.fr/,2026-12-04,confirmed,"""Déjeuner du mardi au vendredi, Dîner du lundi au samedi""; no clock times on the site. Closed 24 to 27 December 2026."
+rest_1016,Prévelle,6,2,,,https://prevelle.fr/,2026-12-04,confirmed,"""Déjeuner du mardi au vendredi, Dîner du lundi au samedi""; no clock times on the site. Closed 24 to 27 December 2026."
+rest_0946,Qui Plume la Lune,2,1,,,https://quiplumelalune.fr/,2026-12-04,confirmed,"""du mardi midi au samedi soir""; no clock times on the site. Lunch menus Tuesday to Saturday, Iphigénie at dinner Tuesday to Thursday."
+rest_0946,Qui Plume la Lune,2,2,,,https://quiplumelalune.fr/,2026-12-04,confirmed,"""du mardi midi au samedi soir""; no clock times on the site. Lunch menus Tuesday to Saturday, Iphigénie at dinner Tuesday to Thursday."
+rest_0946,Qui Plume la Lune,3,1,,,https://quiplumelalune.fr/,2026-12-04,confirmed,"""du mardi midi au samedi soir""; no clock times on the site. Lunch menus Tuesday to Saturday, Iphigénie at dinner Tuesday to Thursday."
+rest_0946,Qui Plume la Lune,3,2,,,https://quiplumelalune.fr/,2026-12-04,confirmed,"""du mardi midi au samedi soir""; no clock times on the site. Lunch menus Tuesday to Saturday, Iphigénie at dinner Tuesday to Thursday."
+rest_0946,Qui Plume la Lune,4,1,,,https://quiplumelalune.fr/,2026-12-04,confirmed,"""du mardi midi au samedi soir""; no clock times on the site. Lunch menus Tuesday to Saturday, Iphigénie at dinner Tuesday to Thursday."
+rest_0946,Qui Plume la Lune,4,2,,,https://quiplumelalune.fr/,2026-12-04,confirmed,"""du mardi midi au samedi soir""; no clock times on the site. Lunch menus Tuesday to Saturday, Iphigénie at dinner Tuesday to Thursday."
+rest_0946,Qui Plume la Lune,5,1,,,https://quiplumelalune.fr/,2026-12-04,confirmed,"""du mardi midi au samedi soir""; no clock times on the site. Lunch menus Tuesday to Saturday, Iphigénie at dinner Tuesday to Thursday."
+rest_0946,Qui Plume la Lune,5,2,,,https://quiplumelalune.fr/,2026-12-04,confirmed,"""du mardi midi au samedi soir""; no clock times on the site. Lunch menus Tuesday to Saturday, Iphigénie at dinner Tuesday to Thursday."
+rest_0946,Qui Plume la Lune,6,1,,,https://quiplumelalune.fr/,2026-12-04,confirmed,"""du mardi midi au samedi soir""; no clock times on the site. Lunch menus Tuesday to Saturday, Iphigénie at dinner Tuesday to Thursday."
+rest_0946,Qui Plume la Lune,6,2,,,https://quiplumelalune.fr/,2026-12-04,confirmed,"""du mardi midi au samedi soir""; no clock times on the site. Lunch menus Tuesday to Saturday, Iphigénie at dinner Tuesday to Thursday."
+rest_1037,Quinsou,2,2,19:30,21:30,https://quinsourestaurant.fr/en,2026-12-04,confirmed,
+rest_1037,Quinsou,3,2,19:30,21:30,https://quinsourestaurant.fr/en,2026-12-04,confirmed,
+rest_1037,Quinsou,4,1,12:30,14:00,https://quinsourestaurant.fr/en,2026-12-04,confirmed,
+rest_1037,Quinsou,4,2,19:30,21:30,https://quinsourestaurant.fr/en,2026-12-04,confirmed,
+rest_1037,Quinsou,5,1,12:30,14:00,https://quinsourestaurant.fr/en,2026-12-04,confirmed,
+rest_1037,Quinsou,5,2,19:30,21:30,https://quinsourestaurant.fr/en,2026-12-04,confirmed,
+rest_1037,Quinsou,6,1,12:30,14:00,https://quinsourestaurant.fr/en,2026-12-04,confirmed,
+rest_1037,Quinsou,6,2,19:30,21:30,https://quinsourestaurant.fr/en,2026-12-04,confirmed,
+rest_1025,Relais Louis XIII,3,1,12:15,14:30,https://relaislouis13.fr/,2026-12-04,unclear,"Footer ""MIDI : Mer – Sam / 12:15 – 14:30"", but the menus on the same page say lunch ""du mardi au vendredi"" (Carte Blanche) and ""du mardi au samedi"" (Signature). Days conflict."
+rest_1025,Relais Louis XIII,4,1,12:15,14:30,https://relaislouis13.fr/,2026-12-04,unclear,"Footer ""MIDI : Mer – Sam / 12:15 – 14:30"", but the menus on the same page say lunch ""du mardi au vendredi"" (Carte Blanche) and ""du mardi au samedi"" (Signature). Days conflict."
+rest_1025,Relais Louis XIII,5,1,12:15,14:30,https://relaislouis13.fr/,2026-12-04,unclear,"Footer ""MIDI : Mer – Sam / 12:15 – 14:30"", but the menus on the same page say lunch ""du mardi au vendredi"" (Carte Blanche) and ""du mardi au samedi"" (Signature). Days conflict."
+rest_1025,Relais Louis XIII,6,1,12:15,14:30,https://relaislouis13.fr/,2026-12-04,unclear,"Footer ""MIDI : Mer – Sam / 12:15 – 14:30"", but the menus on the same page say lunch ""du mardi au vendredi"" (Carte Blanche) and ""du mardi au samedi"" (Signature). Days conflict."
+rest_1025,Relais Louis XIII,2,2,19:15,22:30,https://relaislouis13.fr/,2026-12-04,confirmed,"Footer ""SOIR : Mar – Sam / 19:15 – 22:30""; menus say dinner Tuesday to Friday for some menus"
+rest_1025,Relais Louis XIII,3,2,19:15,22:30,https://relaislouis13.fr/,2026-12-04,confirmed,"Footer ""SOIR : Mar – Sam / 19:15 – 22:30""; menus say dinner Tuesday to Friday for some menus"
+rest_1025,Relais Louis XIII,4,2,19:15,22:30,https://relaislouis13.fr/,2026-12-04,confirmed,"Footer ""SOIR : Mar – Sam / 19:15 – 22:30""; menus say dinner Tuesday to Friday for some menus"
+rest_1025,Relais Louis XIII,5,2,19:15,22:30,https://relaislouis13.fr/,2026-12-04,confirmed,"Footer ""SOIR : Mar – Sam / 19:15 – 22:30""; menus say dinner Tuesday to Friday for some menus"
+rest_1025,Relais Louis XIII,6,2,19:15,22:30,https://relaislouis13.fr/,2026-12-04,confirmed,"Footer ""SOIR : Mar – Sam / 19:15 – 22:30""; menus say dinner Tuesday to Friday for some menus"
+rest_0989,Restaurant H,2,2,19:00,22:00,https://restauranth.com/,2026-12-04,confirmed,"""Du mardi au samedi de 19h à 22h."""
+rest_0989,Restaurant H,3,2,19:00,22:00,https://restauranth.com/,2026-12-04,confirmed,"""Du mardi au samedi de 19h à 22h."""
+rest_0989,Restaurant H,4,2,19:00,22:00,https://restauranth.com/,2026-12-04,confirmed,"""Du mardi au samedi de 19h à 22h."""
+rest_0989,Restaurant H,5,2,19:00,22:00,https://restauranth.com/,2026-12-04,confirmed,"""Du mardi au samedi de 19h à 22h."""
+rest_0989,Restaurant H,6,2,19:00,22:00,https://restauranth.com/,2026-12-04,confirmed,"""Du mardi au samedi de 19h à 22h."""
+rest_0968,Restaurant Le Meurice Alain Ducasse,1,1,12:00,13:30,https://www.dorchestercollection.com/fr/paris/le-meurice/restaurants-bars/restaurant-le-meurice-alain-ducasse,2026-12-04,confirmed,"""Déjeuner - Table du Chef: Du lundi au vendredi de 12h00 à 13h30"""
+rest_0968,Restaurant Le Meurice Alain Ducasse,1,2,19:00,21:30,https://www.dorchestercollection.com/fr/paris/le-meurice/restaurants-bars/restaurant-le-meurice-alain-ducasse,2026-12-04,confirmed,"""Du lundi au vendredi de 19h00 à 21h30""; annual closure 1 to 31 August 2026"
+rest_0968,Restaurant Le Meurice Alain Ducasse,2,1,12:00,13:30,https://www.dorchestercollection.com/fr/paris/le-meurice/restaurants-bars/restaurant-le-meurice-alain-ducasse,2026-12-04,confirmed,"""Déjeuner - Table du Chef: Du lundi au vendredi de 12h00 à 13h30"""
+rest_0968,Restaurant Le Meurice Alain Ducasse,2,2,19:00,21:30,https://www.dorchestercollection.com/fr/paris/le-meurice/restaurants-bars/restaurant-le-meurice-alain-ducasse,2026-12-04,confirmed,"""Du lundi au vendredi de 19h00 à 21h30""; annual closure 1 to 31 August 2026"
+rest_0968,Restaurant Le Meurice Alain Ducasse,3,1,12:00,13:30,https://www.dorchestercollection.com/fr/paris/le-meurice/restaurants-bars/restaurant-le-meurice-alain-ducasse,2026-12-04,confirmed,"""Déjeuner - Table du Chef: Du lundi au vendredi de 12h00 à 13h30"""
+rest_0968,Restaurant Le Meurice Alain Ducasse,3,2,19:00,21:30,https://www.dorchestercollection.com/fr/paris/le-meurice/restaurants-bars/restaurant-le-meurice-alain-ducasse,2026-12-04,confirmed,"""Du lundi au vendredi de 19h00 à 21h30""; annual closure 1 to 31 August 2026"
+rest_0968,Restaurant Le Meurice Alain Ducasse,4,1,12:00,13:30,https://www.dorchestercollection.com/fr/paris/le-meurice/restaurants-bars/restaurant-le-meurice-alain-ducasse,2026-12-04,confirmed,"""Déjeuner - Table du Chef: Du lundi au vendredi de 12h00 à 13h30"""
+rest_0968,Restaurant Le Meurice Alain Ducasse,4,2,19:00,21:30,https://www.dorchestercollection.com/fr/paris/le-meurice/restaurants-bars/restaurant-le-meurice-alain-ducasse,2026-12-04,confirmed,"""Du lundi au vendredi de 19h00 à 21h30""; annual closure 1 to 31 August 2026"
+rest_0968,Restaurant Le Meurice Alain Ducasse,5,1,12:00,13:30,https://www.dorchestercollection.com/fr/paris/le-meurice/restaurants-bars/restaurant-le-meurice-alain-ducasse,2026-12-04,confirmed,"""Déjeuner - Table du Chef: Du lundi au vendredi de 12h00 à 13h30"""
+rest_0968,Restaurant Le Meurice Alain Ducasse,5,2,19:00,21:30,https://www.dorchestercollection.com/fr/paris/le-meurice/restaurants-bars/restaurant-le-meurice-alain-ducasse,2026-12-04,confirmed,"""Du lundi au vendredi de 19h00 à 21h30""; annual closure 1 to 31 August 2026"
+rest_0322,Septime,1,1,12:15,14:00,https://www.septime-charonne.fr/,2026-12-04,confirmed,"""lundi — vendredi 12h15-14h et 19h30-23h""; closed 24, 25, 31 December and 1 January"
+rest_0322,Septime,1,2,19:30,23:00,https://www.septime-charonne.fr/,2026-12-04,confirmed,
+rest_0322,Septime,2,1,12:15,14:00,https://www.septime-charonne.fr/,2026-12-04,confirmed,"""lundi — vendredi 12h15-14h et 19h30-23h""; closed 24, 25, 31 December and 1 January"
+rest_0322,Septime,2,2,19:30,23:00,https://www.septime-charonne.fr/,2026-12-04,confirmed,
+rest_0322,Septime,3,1,12:15,14:00,https://www.septime-charonne.fr/,2026-12-04,confirmed,"""lundi — vendredi 12h15-14h et 19h30-23h""; closed 24, 25, 31 December and 1 January"
+rest_0322,Septime,3,2,19:30,23:00,https://www.septime-charonne.fr/,2026-12-04,confirmed,
+rest_0322,Septime,4,1,12:15,14:00,https://www.septime-charonne.fr/,2026-12-04,confirmed,"""lundi — vendredi 12h15-14h et 19h30-23h""; closed 24, 25, 31 December and 1 January"
+rest_0322,Septime,4,2,19:30,23:00,https://www.septime-charonne.fr/,2026-12-04,confirmed,
+rest_0322,Septime,5,1,12:15,14:00,https://www.septime-charonne.fr/,2026-12-04,confirmed,"""lundi — vendredi 12h15-14h et 19h30-23h""; closed 24, 25, 31 December and 1 January"
+rest_0322,Septime,5,2,19:30,23:00,https://www.septime-charonne.fr/,2026-12-04,confirmed,
+rest_0960,Shabour,5,1,12:00,13:00,https://www.restaurantshabour.com/,2026-12-04,confirmed,"""Déjeuner : du vendredi au samedi de 12h à 13h""; lunch page: single service from 12h lasting at least 1h30"
+rest_0960,Shabour,6,1,12:00,13:00,https://www.restaurantshabour.com/,2026-12-04,confirmed,"""Déjeuner : du vendredi au samedi de 12h à 13h""; lunch page: single service from 12h lasting at least 1h30"
+rest_0960,Shabour,1,2,19:00,22:30,https://www.restaurantshabour.com/,2026-12-04,confirmed,"""Dîner : du lundi au samedi de 19h à 22h30""; second dinner service from 21h45"
+rest_0960,Shabour,2,2,19:00,22:30,https://www.restaurantshabour.com/,2026-12-04,confirmed,"""Dîner : du lundi au samedi de 19h à 22h30""; second dinner service from 21h45"
+rest_0960,Shabour,3,2,19:00,22:30,https://www.restaurantshabour.com/,2026-12-04,confirmed,"""Dîner : du lundi au samedi de 19h à 22h30""; second dinner service from 21h45"
+rest_0960,Shabour,4,2,19:00,22:30,https://www.restaurantshabour.com/,2026-12-04,confirmed,"""Dîner : du lundi au samedi de 19h à 22h30""; second dinner service from 21h45"
+rest_0960,Shabour,5,2,19:00,22:30,https://www.restaurantshabour.com/,2026-12-04,confirmed,"""Dîner : du lundi au samedi de 19h à 22h30""; second dinner service from 21h45"
+rest_0960,Shabour,6,2,19:00,22:30,https://www.restaurantshabour.com/,2026-12-04,confirmed,"""Dîner : du lundi au samedi de 19h à 22h30""; second dinner service from 21h45"
+rest_1029,Sola,5,1,,,https://www.restaurant-sola.com/en/reservation,2026-12-04,confirmed,"""DINNER Every evening, from Tuesday to Saturday"" and ""LUNCH exclusively on Friday and Saturday""; no clock times on the site."
+rest_1029,Sola,6,1,,,https://www.restaurant-sola.com/en/reservation,2026-12-04,confirmed,"""DINNER Every evening, from Tuesday to Saturday"" and ""LUNCH exclusively on Friday and Saturday""; no clock times on the site."
+rest_1029,Sola,2,2,,,https://www.restaurant-sola.com/en/reservation,2026-12-04,confirmed,"""DINNER Every evening, from Tuesday to Saturday"" and ""LUNCH exclusively on Friday and Saturday""; no clock times on the site."
+rest_1029,Sola,3,2,,,https://www.restaurant-sola.com/en/reservation,2026-12-04,confirmed,"""DINNER Every evening, from Tuesday to Saturday"" and ""LUNCH exclusively on Friday and Saturday""; no clock times on the site."
+rest_1029,Sola,4,2,,,https://www.restaurant-sola.com/en/reservation,2026-12-04,confirmed,"""DINNER Every evening, from Tuesday to Saturday"" and ""LUNCH exclusively on Friday and Saturday""; no clock times on the site."
+rest_1029,Sola,5,2,,,https://www.restaurant-sola.com/en/reservation,2026-12-04,confirmed,"""DINNER Every evening, from Tuesday to Saturday"" and ""LUNCH exclusively on Friday and Saturday""; no clock times on the site."
+rest_1029,Sola,6,2,,,https://www.restaurant-sola.com/en/reservation,2026-12-04,confirmed,"""DINNER Every evening, from Tuesday to Saturday"" and ""LUNCH exclusively on Friday and Saturday""; no clock times on the site."
+rest_1039,Solstice,4,1,12:30,13:30,https://solsticeparis.com/,2026-12-04,confirmed,"""Déjeuner jeudi — samedi · 12h30 à 13h30"""
+rest_1039,Solstice,5,1,12:30,13:30,https://solsticeparis.com/,2026-12-04,confirmed,"""Déjeuner jeudi — samedi · 12h30 à 13h30"""
+rest_1039,Solstice,6,1,12:30,13:30,https://solsticeparis.com/,2026-12-04,confirmed,"""Déjeuner jeudi — samedi · 12h30 à 13h30"""
+rest_1039,Solstice,3,2,19:00,21:30,https://solsticeparis.com/,2026-12-04,confirmed,"""Dîner mercredi — samedi · 19h à 21h30"""
+rest_1039,Solstice,4,2,19:00,21:30,https://solsticeparis.com/,2026-12-04,confirmed,"""Dîner mercredi — samedi · 19h à 21h30"""
+rest_1039,Solstice,5,2,19:00,21:30,https://solsticeparis.com/,2026-12-04,confirmed,"""Dîner mercredi — samedi · 19h à 21h30"""
+rest_1039,Solstice,6,2,19:00,21:30,https://solsticeparis.com/,2026-12-04,confirmed,"""Dîner mercredi — samedi · 19h à 21h30"""
+rest_0985,Substance,1,1,12:00,13:30,https://www.substance.paris/,2026-12-04,confirmed,"""Service du lundi au vendredi : déjeuner de 12h00 à 13h30 et dîner de 19h30 à 21h00"""
+rest_0985,Substance,1,2,19:30,21:00,https://www.substance.paris/,2026-12-04,confirmed,
+rest_0985,Substance,2,1,12:00,13:30,https://www.substance.paris/,2026-12-04,confirmed,"""Service du lundi au vendredi : déjeuner de 12h00 à 13h30 et dîner de 19h30 à 21h00"""
+rest_0985,Substance,2,2,19:30,21:00,https://www.substance.paris/,2026-12-04,confirmed,
+rest_0985,Substance,3,1,12:00,13:30,https://www.substance.paris/,2026-12-04,confirmed,"""Service du lundi au vendredi : déjeuner de 12h00 à 13h30 et dîner de 19h30 à 21h00"""
+rest_0985,Substance,3,2,19:30,21:00,https://www.substance.paris/,2026-12-04,confirmed,
+rest_0985,Substance,4,1,12:00,13:30,https://www.substance.paris/,2026-12-04,confirmed,"""Service du lundi au vendredi : déjeuner de 12h00 à 13h30 et dîner de 19h30 à 21h00"""
+rest_0985,Substance,4,2,19:30,21:00,https://www.substance.paris/,2026-12-04,confirmed,
+rest_0985,Substance,5,1,12:00,13:30,https://www.substance.paris/,2026-12-04,confirmed,"""Service du lundi au vendredi : déjeuner de 12h00 à 13h30 et dîner de 19h30 à 21h00"""
+rest_0985,Substance,5,2,19:30,21:00,https://www.substance.paris/,2026-12-04,confirmed,
+rest_0949,Sushi B,4,1,,,https://sushi-b-fr.com/reservation/,2026-12-04,confirmed,"Lunch ""12h30 – 14h45 ~ 15h"": start fixed, end given as a range, so times left empty. Closed Monday, Tuesday, Wednesday lunch and public holidays."
+rest_0949,Sushi B,5,1,,,https://sushi-b-fr.com/reservation/,2026-12-04,confirmed,"Lunch ""12h30 – 14h45 ~ 15h"": start fixed, end given as a range, so times left empty. Closed Monday, Tuesday, Wednesday lunch and public holidays."
+rest_0949,Sushi B,6,1,,,https://sushi-b-fr.com/reservation/,2026-12-04,confirmed,"Lunch ""12h30 – 14h45 ~ 15h"": start fixed, end given as a range, so times left empty. Closed Monday, Tuesday, Wednesday lunch and public holidays."
+rest_0949,Sushi B,7,1,,,https://sushi-b-fr.com/reservation/,2026-12-04,confirmed,"Lunch ""12h30 – 14h45 ~ 15h"": start fixed, end given as a range, so times left empty. Closed Monday, Tuesday, Wednesday lunch and public holidays."
+rest_0949,Sushi B,3,2,19:00,23:30,https://sushi-b-fr.com/reservation/,2026-12-04,confirmed,"Two seatings: ""Premier service : 19h – 21h10"", ""Deuxième service : 21h30 – 23h30"". Sunday opening read from the closure list (Monday, Tuesday, Wednesday lunch and holidays)."
+rest_0949,Sushi B,4,2,19:00,23:30,https://sushi-b-fr.com/reservation/,2026-12-04,confirmed,"Two seatings: ""Premier service : 19h – 21h10"", ""Deuxième service : 21h30 – 23h30"". Sunday opening read from the closure list (Monday, Tuesday, Wednesday lunch and holidays)."
+rest_0949,Sushi B,5,2,19:00,23:30,https://sushi-b-fr.com/reservation/,2026-12-04,confirmed,"Two seatings: ""Premier service : 19h – 21h10"", ""Deuxième service : 21h30 – 23h30"". Sunday opening read from the closure list (Monday, Tuesday, Wednesday lunch and holidays)."
+rest_0949,Sushi B,6,2,19:00,23:30,https://sushi-b-fr.com/reservation/,2026-12-04,confirmed,"Two seatings: ""Premier service : 19h – 21h10"", ""Deuxième service : 21h30 – 23h30"". Sunday opening read from the closure list (Monday, Tuesday, Wednesday lunch and holidays)."
+rest_0949,Sushi B,7,2,19:00,23:30,https://sushi-b-fr.com/reservation/,2026-12-04,confirmed,"Two seatings: ""Premier service : 19h – 21h10"", ""Deuxième service : 21h30 – 23h30"". Sunday opening read from the closure list (Monday, Tuesday, Wednesday lunch and holidays)."
+rest_0965,Sushi Shunei,2,2,,,https://www.sushishunei.com/,2026-12-04,confirmed,Two fixed seatings at 19h and 21h30; first seating asked to leave before 21h15. No closing time stated.
+rest_0965,Sushi Shunei,3,2,,,https://www.sushishunei.com/,2026-12-04,confirmed,Two fixed seatings at 19h and 21h30; first seating asked to leave before 21h15. No closing time stated.
+rest_0965,Sushi Shunei,4,2,,,https://www.sushishunei.com/,2026-12-04,confirmed,Two fixed seatings at 19h and 21h30; first seating asked to leave before 21h15. No closing time stated.
+rest_0965,Sushi Shunei,5,2,,,https://www.sushishunei.com/,2026-12-04,confirmed,Two fixed seatings at 19h and 21h30; first seating asked to leave before 21h15. No closing time stated.
+rest_0965,Sushi Shunei,6,2,,,https://www.sushishunei.com/,2026-12-04,confirmed,Two fixed seatings at 19h and 21h30; first seating asked to leave before 21h15. No closing time stated.
+rest_0965,Sushi Shunei,6,1,,,https://www.sushishunei.com/,2026-12-04,confirmed,"""ainsi que le Samedi à l'heure du déjeuner""; no time given"
+rest_0957,Sushi Yoshinaga,2,2,,,https://www.27quatre.com/sushi-yoshinaga,2026-12-04,confirmed,Two fixed seatings at 19h and 21h30; no closing time stated
+rest_0957,Sushi Yoshinaga,3,2,,,https://www.27quatre.com/sushi-yoshinaga,2026-12-04,confirmed,Two fixed seatings at 19h and 21h30; no closing time stated
+rest_0957,Sushi Yoshinaga,4,2,,,https://www.27quatre.com/sushi-yoshinaga,2026-12-04,confirmed,Two fixed seatings at 19h and 21h30; no closing time stated
+rest_0957,Sushi Yoshinaga,5,2,,,https://www.27quatre.com/sushi-yoshinaga,2026-12-04,confirmed,Two fixed seatings at 19h and 21h30; no closing time stated
+rest_0957,Sushi Yoshinaga,6,2,,,https://www.27quatre.com/sushi-yoshinaga,2026-12-04,confirmed,Two fixed seatings at 19h and 21h30; no closing time stated

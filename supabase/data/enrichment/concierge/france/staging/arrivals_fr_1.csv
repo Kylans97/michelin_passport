@@ -1,0 +1,5 @@
+restaurant_code,name,weekday,slot,wording,first_time,last_time,quote,source_url,checked_on,certainty,notes
+rest_1363,Ithurria,1,1,arrival,,13:30,Le restaurant reçoit jusqu’à 13h30,https://www.ithurria.com/restaurant,2026-12-04,confirmed,Latest lunch arrival only; open days derived from stated closures
+rest_1363,Ithurria,5,1,arrival,,13:30,Le restaurant reçoit jusqu’à 13h30,https://www.ithurria.com/restaurant,2026-12-04,confirmed,Latest lunch arrival only; open days derived from stated closures
+rest_1363,Ithurria,6,1,arrival,,13:30,Le restaurant reçoit jusqu’à 13h30,https://www.ithurria.com/restaurant,2026-12-04,confirmed,Latest lunch arrival only; open days derived from stated closures
+rest_1363,Ithurria,7,1,arrival,,13:30,Le restaurant reçoit jusqu’à 13h30,https://www.ithurria.com/restaurant,2026-12-04,confirmed,Latest lunch arrival only; open days derived from stated closures

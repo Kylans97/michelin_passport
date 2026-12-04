@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_1478,Château de la Treyne,Lacave,FR,https://www.chateaudelatreyne.com/,1,yes,yes,yes
+rest_1206,Le Suquet - Sébastien Bras,Laguiole,FR,https://www.bras.fr,1,yes,yes,yes
+rest_1086,Bulle d'Osier,Langres,FR,https://closvauban.com,2,yes,yes,yes
+rest_0950,Chez Michèle,Languimberg,FR,https://www.chezmichele.fr,1,yes,yes,yes
+rest_1479,L'Anthocyane,Lannion,FR,https://www.lanthocyane.com,1,yes,yes,yes
+rest_1480,Le Puits du Trésor,Lastours,FR,https://lepuitsdutresor.com,1,yes,yes,yes
+rest_1048,La Merise,Laubach,FR,https://www.lamerise.alsace/,2,yes,yes,yes
+rest_1308,Auberge de la Forge,Lavalette,FR,https://laubergedelaforge.com,1,yes,yes,yes
+rest_1481,Atmosphères,Le Bourget-du-Lac,FR,https://www.atmospheres-hotel.com,1,yes,yes,yes
+rest_1482,Lamartine,Le Bourget-du-Lac,FR,https://www.lamartine-marin.com,1,yes,yes,yes
+rest_1483,Origines,Le Broc,FR,https://www.restaurant-origines.fr/fr/,1,yes,yes,yes
+rest_1419,La Villa Archange,Le Cannet,FR,https://www.bruno-oger.com,2,yes,yes,yes
+rest_1407,La Table du Castellet,Le Castellet,FR,https://www.hotelducastellet.net/fr/la-table-du-castellet.html,3,yes,yes,yes
+rest_1339,L'Oursin - Hôtel Les Roches,Le Lavandou,FR,https://www.hotellesroches.com/restaurant-gastronomique/,1,yes,yes,yes
+rest_1118,L'Auberge de Bagatelle,Le Mans,FR,https://www.aubergedebagatelle.fr/,1,yes,yes,yes
+rest_1484,La Promenade - Maison Dallais,Le Petit-Pressigny,FR,https://www.restaurantdallaislapromenade.com,1,yes,yes,yes
+rest_1186,Le Chamarlenc,Le Puy-en-Velay,FR,https://www.restaurantlechamarlenc.com/,1,yes,yes,yes
+rest_1267,La Table de l'Orangerie - Château de Fonscolombe,Le Puy-Sainte-Réparade,FR,https://2lcollection.com/fr/fonscolombe-la-table-de-lorangerie.html,1,yes,yes,yes
+rest_1485,Le Pavillon - Hôtel Westminster,Le Touquet-Paris-Plage,FR,https://www.hotelsbarriere.com/le-touquet-paris-plage/le-westminster/restaurants-et-bars/le-pavillon,1,yes,yes,yes
+rest_1486,Cheval Blanc,Lembach,FR,https://www.cheval-blanc-lembach.fr/,1,yes,yes,yes
+rest_1487,Le Relais des Moines,Les Arcs,FR,https://www.lerelaisdesmoines.com,1,yes,yes,yes
+rest_1264,L'Aupiho - Domaine de Manville,Les Baux-de-Provence,FR,https://www.domainedemanville.fr/,1,yes,yes,yes
+rest_1261,L'Oustau de Baumanière,Les Baux-de-Provence,FR,https://www.baumaniere.com,3,yes,yes,yes
+rest_1208,Le 1862 - Les Glycines,Les Eyzies-de-Tayac-Sireuil,FR,https://www.les-glycines-dordogne.com/,1,yes,yes,yes
+rest_1181,L'Abissiou,Les Sables-d'Olonne,FR,https://www.labissiou.fr,1,yes,yes,yes

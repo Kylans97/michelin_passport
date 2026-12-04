@@ -1,0 +1,10 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_0950,Chez Michèle,1974-01-01,year,l’envie de poursuivre l’aventure commencée en 1974,https://www.chezmichele.fr/fr/,2026-12-04,confirmed,"Founded by Serge and Michèle, parents of Bruno Poiré. Renovated in 2018."
+rest_1479,L'Anthocyane,2013-01-01,year,Marie et Marc vous accueillent à L’Anthocyane depuis 2013 au cœur de Lannion.,https://www.lanthocyane.com/,2026-12-04,confirmed,
+rest_1480,Le Puits du Trésor,2003-01-01,year,"En 2003, il quitte Paris pour Lastours [...] il ouvre Le Puits du Trésor",https://lepuitsdutresor.com/le-chef/,2026-12-04,confirmed,
+rest_1482,Lamartine,1964-01-01,year,C'est Jean et Odette Marin qui posent les premières pierres de l'Auberge Lamartine en 1964.,https://www.lamartine-marin.com/fr/maison-famille-depuis-1964.html,2026-12-04,confirmed,"Opened as Auberge Lamartine; family house ""depuis 1964""."
+rest_1483,Origines,2018-01-01,year,"En 2018, il revient sur ses terres natales du Puy-de-Dôme pour créer Origines, au Broc.",https://www.restaurant-origines.fr/fr/faq/,2026-12-04,confirmed,
+rest_1118,L'Auberge de Bagatelle,1886-01-01,year,"Depuis 1886, l'Auberge de Bagatelle a traversé le temps",https://aubergedebagatelle.fr/,2026-12-04,confirmed,Same page: 'Reprise en 2017' by chef Jean-Sébastien Monné and Élodie Busschaert.
+rest_1484,La Promenade - Maison Dallais,1960-01-01,year,"Depuis 1960, trois générations se succèdent",https://www.restaurantdallaislapromenade.com/,2026-12-04,confirmed,The site dates the family house to 1960; it also says the star has been held since 1989.
+rest_1261,L'Oustau de Baumanière,1945-01-01,year,un établissement mythique – créé en 1945,https://www.baumaniere.com/gastronomie/loustau-de-baumaniere/,2026-12-04,confirmed,
+rest_1208,Le 1862 - Les Glycines,1862-01-01,year,"le 1862*, *année de la création de l'établissement",https://www.les-glycines-dordogne.com/fr/restaurant-gastronomique-dordogne,2026-12-04,unclear,"Refers to the founding of the house (hotel), not necessarily the 1862 restaurant itself."

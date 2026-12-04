@@ -1,0 +1,39 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_0997,Auguste,dress_code,smart,text,Tenue correcte exigée,https://www.restaurantauguste.fr/,2026-12-04,
+rest_0940,Automne,,,,,https://www.automne-akishige.com/menu/,2026-12-04,No stated deep-read facts on the site
+rest_0986,Baieta,wheelchair_access,yes,text,Wheelchair accessible,https://restaurant-baieta-paris.fr/en,2026-12-04,
+rest_0986,Baieta,dogs_welcome,yes,text,Pets friendly,https://restaurant-baieta-paris.fr/en,2026-12-04,
+rest_0971,Bellefeuille - Saint James Paris,dress_code,smart,text,"For dinner, we kindly ask our guests to adopt a smart casual dress code; shorts and sandals are not permitted.",https://www.saint-james-paris.com/en/bellefeuille.html,2026-12-04,
+rest_0971,Bellefeuille - Saint James Paris,dogs_welcome,no,text,pets are not allowed in the dining room in the evening,https://www.saint-james-paris.com/en/bellefeuille.html,2026-12-04,Evening only
+rest_0971,Bellefeuille - Saint James Paris,own_produce,yes,text,The vegetables you will taste have been mainly grown in our garden located in Clos de Nonville in Ile-de-France.,https://menumodofiles.s3.amazonaws.com/2026.10.26-3-4-6-temps-ENG-PRIX1796321673.pdf,2026-12-04,
+rest_1426,Blanc,dress_code,smart,text,We recommend smart casual attire.,https://www.blanc-paris.com/en/reservation,2026-12-04,
+rest_1426,Blanc,dogs_welcome,no,text,pets are not permitted within the restaurant,https://www.blanc-paris.com/en/reservation,2026-12-04,
+rest_1042,Chakaiseki Akiyoshi,open_kitchen,yes,text,"Au comptoir, vous pouvez observer le chef à l’œuvre, la cuisine s’étalant devant vous.",https://chakaiseki-akiyoshi.fr/,2026-12-04,
+rest_1033,Comice,children_welcome,yes,text,Nous pouvons accueillir des enfants avec notre cuisine du moment.,https://comice.paris/,2026-12-04,No children menu
+rest_0941,Contraste,,,,,https://www.contraste.paris/,2026-12-04,No listed deep feature stated in words
+rest_0963,Datil,,,,,https://www.datil-restaurant.fr/,2026-12-04,No listed deep feature stated in words
+rest_0980,David Toutain,,,,,https://www.davidtoutain.com/|https://www.davidtoutain.com/privatisation/,2026-12-04,No listed deep feature stated in words; Alliaire menu (1 heure) is not the full menu so no dinner_minutes
+rest_1023,Divellec,,,,,https://www.divellec-paris.fr/,2026-12-04,"No facts: site shows only a closure notice for works, reopening planned September 2026."
+rest_1027,Don Juan II,dinner_minutes,150,text,Ce dîner croisière sur la Seine de 2h30 marie gastronomie de haute voltige et atmosphère hors du commun.,https://donjuan2.yachtsdeparis.fr,2026-12-04,
+rest_1027,Don Juan II,view,city,text,Accompagné d'un service soigné et d'une vue panoramique sur les merveilles de Paris,https://donjuan2.yachtsdeparis.fr,2026-12-04,Boat on the Seine passing Paris monuments; water could also apply.
+rest_0967,Épicure,dress_code,smart,text,Nous vous prions de noter qu'une tenue élégante est requise. Le port de la veste n'est pas obligatoire mais reste fortement recommandé.,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/epicure/,2026-12-04,
+rest_0967,Épicure,dogs_welcome,no,text,Les animaux ne sont pas acceptés au sein du restaurant.,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/epicure/,2026-12-04,
+rest_0966,Épisodes,,,,,https://www.episodes-paris.fr,2026-12-04,No stated fact from the feature list on the site.
+rest_1530,ES,,,,,https://es-restaurant.fr/,2026-12-04,No stated fact from the feature list on the site.
+rest_1005,Espadon,open_kitchen,yes,text,les grandes baies vitrées de la cuisine ouverte dévoilent le ballet silencieux des cuisiniers,https://www.ritzparis.com/fr/hotel/paris/bars-restaurants/restaurant-espadon,2026-12-04,
+rest_1005,Espadon,view,garden,text,la terrasse arborée donnant sur le Grand Jardin,https://www.ritzparis.com/fr/hotel/paris/bars-restaurants/restaurant-espadon,2026-12-04,Hotel garden view from the terrace
+rest_1005,Espadon,own_produce,yes,text,"notre Jardin aromatique alimente les cuisines en herbes fraîches et fleurs comestibles. A l'orée de Paris, notre Jardin potager produit légumes",https://www.ritzparis.com/fr/hotel/paris/bars-restaurants/restaurant-espadon,2026-12-04,Ritz Paris kitchen garden in Versailles
+rest_1005,Espadon,dogs_welcome,no,text,Animaux de compagnie : Les animaux de compagnie ne sont pas acceptés.,https://www.ritzparis.com/fr/hotel/paris/bars-restaurants/restaurant-espadon,2026-12-04,
+rest_1005,Espadon,dress_code,smart,text,une tenue correcte est demandée au sein du Ritz Paris,https://www.ritzparis.com/fr/hotel/paris/bars-restaurants/restaurant-espadon,2026-12-04,tenue correcte read as smart; reviewer may prefer blank
+rest_0959,FIEF,dinner_minutes,,text,,https://fiefrestaurant.fr/en,2026-12-04,No stated fact among the deep features. Wine pairings by 3 or 5 glasses exist but no by the glass statement.
+rest_0943,Fleur de Pavé,dogs_welcome,yes,text,Pets friendly,https://fleurdepave.com/en,2026-12-04,Listed as a venue attribute on home and contact pages
+rest_0947,Frédéric Simonin,dogs_welcome,no,text,"Non, les animaux ne sont pas acceptés au restaurant.",https://fredericsimonin.com/,2026-12-04,
+rest_0947,Frédéric Simonin,wine_by_glass,yes,text,Accord vin (2 verres) – 32€,https://fredericsimonin.com/,2026-12-04,"Pairings sold by the glass; weak evidence, reviewer check"
+rest_0962,Frenchie,,,text,,https://www.frenchie-ruedunil.com/,2026-12-04,No stated fact among the deep features on the Rue du Nil site
+rest_0983,Gaya par Pierre Gagnaire,,,text,,https://restaurantgaya.com/,2026-12-04,No listed feature stated on the site
+rest_1030,Geoélia,dress_code,smart,text,Tenue chic de rigueur.,https://geoelia.com/,2026-12-04,
+rest_1030,Geoélia,dogs_welcome,no,text,Seules les chiens guides d’aveugles ou d’assistance sont admis dans notre établissement.,https://geoelia.com/,2026-12-04,Assistance dogs only
+rest_0951,Géosmine,,,text,,https://www.geosmine.com,2026-12-04,Site has only address and phone
+rest_1002,Granite,open_kitchen,yes,text,"Au rez-de-chaussée, la salle principale accueille 17 couverts face aux cuisines du chef.",https://granite.paris/,2026-12-04,Main room faces the kitchen; reviewer may judge whether this counts as open kitchen
+rest_1011,Guy Savoy,dress_code,formal,text,"In keeping with the elegant aesthetic of our establishment, a jacket is required for male guests.",https://www.guysavoy.com/reservation/new,2026-12-04,"Jacket required for men; formal chosen for jacket required, reviewer may prefer smart"
+rest_1011,Guy Savoy,view,water,text,"This corner room affords two stunning views, one over the Institut de France and the other over the Seine!",https://www.guysavoy.com/,2026-12-04,One of six dining rooms (Scènes de Paris)

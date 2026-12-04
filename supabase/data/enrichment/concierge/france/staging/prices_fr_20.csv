@@ -1,0 +1,106 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_0300,Table by Bruno Verjus,dinner_menu,Couleur du jour,480,€,,,no,,https://table.paris/,2026-12-04,confirmed,"Single menu, same price at lunch and dinner; about ten to fourteen dishes; ""Boissons non comprises"""
+rest_0300,Table by Bruno Verjus,pairing,Mets & vins,300,€,,,yes,,https://table.paris/,2026-12-04,confirmed,
+rest_0300,Table by Bruno Verjus,pairing,Mets & champagne,400,€,,,yes,,https://table.paris/,2026-12-04,confirmed,
+rest_0300,Table by Bruno Verjus,pairing,Mets & minéralités: Saké et Thés,300,€,,,yes,,https://table.paris/1_MENU/Menu.pdf,2026-12-04,confirmed,
+rest_0300,Table by Bruno Verjus,pairing,Mets & Îles: vins insulaires,280,€,,,yes,,https://table.paris/1_MENU/Menu.pdf,2026-12-04,confirmed,
+rest_0300,Table by Bruno Verjus,pairing,Mets & thés rares,200,€,,,yes,,https://table.paris/,2026-12-04,confirmed,
+rest_1020,Tomy & Co,dinner_menu,Menu Entrée / Plat / Dessert,80,EUR,3,,,,https://tomygousset.com/tomy-and-co/la-carte/,2026-12-04,confirmed,"On the Carte tab; service not stated; written ""80 euro"""
+rest_1020,Tomy & Co,dinner_menu,Menu Dégustation en 6 temps,110,EUR,6,,,,https://tomygousset.com/tomy-and-co/la-carte/,2026-12-04,confirmed,On the Carte tab; service not stated
+rest_1020,Tomy & Co,pairing,Accord Mets & Vins,90,EUR,,,yes,,https://tomygousset.com/tomy-and-co/la-carte/,2026-12-04,confirmed,"""+ 90 euros"" added to the menu"
+rest_1020,Tomy & Co,lunch_menu,Menu déjeuner « Parisien »,49,EUR,3,,,,https://tomygousset.com/tomy-and-co/la-carte/,2026-12-04,confirmed,
+rest_1026,Tour d'Argent,other,Temps & Saisons,390,none,5,yes,,,https://tourdargent.com/wp-content/uploads/2026/11/TDA-Novembre-2026-Menu-FR.pdf,2026-12-04,confirmed,"""Cinq services"", ""par convive"", for the whole table; menu section not labelled lunch or dinner. Lunch menu price digits garbled in PDF, not recorded."
+rest_1026,Tour d'Argent,other,Renommées,480,none,,yes,,,https://tourdargent.com/wp-content/uploads/2026/11/TDA-Novembre-2026-Menu-FR.pdf,2026-12-04,confirmed,"""par convive"", for the whole table; menu section not labelled lunch or dinner"
+rest_0969,Trente-Trois,lunch_menu,Déjeuner 2 actes,65,€,2,,,,https://www.restaurant-trente-trois.com/_files/ugd/8f0a61_697d96795c6d419aa22e972c02ff3ea8.pdf,2026-12-04,confirmed,
+rest_0969,Trente-Trois,lunch_menu,Déjeuner 3 actes,80,€,3,,yes,,https://www.restaurant-trente-trois.com/_files/ugd/8f0a61_697d96795c6d419aa22e972c02ff3ea8.pdf,2026-12-04,confirmed,includes one glass of wine
+rest_0969,Trente-Trois,lunch_menu,Déjeuner boissons comprises,95,€,3,,yes,,https://www.restaurant-trente-trois.com/_files/ugd/8f0a61_697d96795c6d419aa22e972c02ff3ea8.pdf,2026-12-04,confirmed,"two glasses of wine, water, coffee or tea"
+rest_0969,Trente-Trois,dinner_menu,4 actes,135,€,4,,,,https://www.restaurant-trente-trois.com/_files/ugd/8f0a61_26b724056a0e432490ec09109240fc74.pdf,2026-12-04,confirmed,Lunch and dinner; currency sign rendered as an odd glyph in the PDF text
+rest_0969,Trente-Trois,dinner_menu,6 actes,165,€,6,,,,https://www.restaurant-trente-trois.com/_files/ugd/8f0a61_26b724056a0e432490ec09109240fc74.pdf,2026-12-04,confirmed,Lunch and dinner; currency sign rendered as an odd glyph in the PDF text
+rest_0969,Trente-Trois,pairing,4 actes: accord Signature,65,none,,,yes,,https://www.restaurant-trente-trois.com/_files/ugd/8f0a61_26b724056a0e432490ec09109240fc74.pdf,2026-12-04,confirmed,four wines of 7 cl
+rest_0969,Trente-Trois,pairing,4 actes: accord Prestige,115,none,,,yes,,https://www.restaurant-trente-trois.com/_files/ugd/8f0a61_26b724056a0e432490ec09109240fc74.pdf,2026-12-04,confirmed,four wines of 7 cl
+rest_0969,Trente-Trois,pairing,6 actes: accord Signature,85,none,,,yes,,https://www.restaurant-trente-trois.com/_files/ugd/8f0a61_26b724056a0e432490ec09109240fc74.pdf,2026-12-04,confirmed,five wines of 7 cl
+rest_0969,Trente-Trois,pairing,6 actes: accord Prestige,135,€,,,yes,,https://www.restaurant-trente-trois.com/_files/ugd/8f0a61_26b724056a0e432490ec09109240fc74.pdf,2026-12-04,confirmed,five wines of 7 cl
+rest_0964,Vaisseau,lunch_menu,Menu « Quoi »,60.00,€,,,,,https://www.restaurant-vaisseau.com/,2026-12-04,confirmed,
+rest_0964,Vaisseau,pairing,Menu « Quoi »: accord mets et boissons,40.00,€,,,yes,,https://www.restaurant-vaisseau.com/,2026-12-04,confirmed,
+rest_0964,Vaisseau,dinner_menu,Menu « N’importe quoi »,120.00,€,,,,,https://www.restaurant-vaisseau.com/,2026-12-04,confirmed,Offered at lunch and at dinner
+rest_0964,Vaisseau,pairing,Menu « N’importe quoi »: accord mets et boissons,80.00,€,,,yes,,https://www.restaurant-vaisseau.com/,2026-12-04,confirmed,
+rest_0964,Vaisseau,dinner_menu,Menu « Grand n’importe quoi »,180.00,€,,,,,https://www.restaurant-vaisseau.com/,2026-12-04,confirmed,
+rest_0964,Vaisseau,pairing,Menu « Grand n’importe quoi »: accord mets et boissons,100.00,€,,,yes,,https://www.restaurant-vaisseau.com/,2026-12-04,confirmed,
+rest_1013,Virtus,dinner_menu,Échappée Belle,180.00,EUR,6,,,,https://www.virtus-paris.com/menus-carte/,2026-12-04,confirmed,
+rest_1013,Virtus,pairing,Route des Vins en 5 Verres,130.00,EUR,,,yes,,https://www.virtus-paris.com/menus-carte/,2026-12-04,confirmed,
+rest_1013,Virtus,dinner_menu,Escapade Gourmande,210.00,EUR,7,,,,https://www.virtus-paris.com/menus-carte/,2026-12-04,confirmed,
+rest_1013,Virtus,pairing,Route des Vins en 6 Verres,150.00,EUR,,,yes,,https://www.virtus-paris.com/menus-carte/,2026-12-04,confirmed,
+rest_1013,Virtus,lunch_menu,L'Evasion du Vendredi en 4 Actes,100.00,EUR,4,,,,https://www.virtus-paris.com/menus-carte/,2026-12-04,confirmed,Friday lunch
+rest_1013,Virtus,pairing,Route des Vins en 4 Verres,80.00,EUR,,,yes,,https://www.virtus-paris.com/menus-carte/,2026-12-04,confirmed,with the Friday 4-act menu
+rest_1013,Virtus,lunch_menu,L'Evasion du Vendredi en 5 Actes,130.00,EUR,5,,,,https://www.virtus-paris.com/menus-carte/,2026-12-04,confirmed,Friday lunch
+rest_1013,Virtus,pairing,Route des Vins en 5 Verres (déjeuner),95.00,EUR,,,yes,,https://www.virtus-paris.com/menus-carte/,2026-12-04,confirmed,with the Friday 5-act menu
+rest_0991,Yoshinori,lunch_menu,Menu Déjeuner,68.00,EUR,3,,,,https://www.yoshinori-paris.com/menus-carte/,2026-12-04,confirmed,Monday to Friday lunch
+rest_0991,Yoshinori,lunch_menu,Déjeuner Dégustation,120.00,EUR,5,,,,https://www.yoshinori-paris.com/menus-carte/,2026-12-04,confirmed,Monday to Friday lunch
+rest_0991,Yoshinori,dinner_menu,Dîner Dégustation,185.00,EUR,6,,,,https://www.yoshinori-paris.com/menus-carte/,2026-12-04,confirmed,"""Menu unique en 6 séquences"", Monday to Friday"
+rest_1024,Ze Kitchen Galerie,lunch_menu,Entrée | Plat,43,€,2,,,,https://zekitchengalerie.fr/restaurant/ze-kitchen-galerie/,2026-12-04,confirmed,except public holidays
+rest_1024,Ze Kitchen Galerie,lunch_menu,Plat | Dessert,43,€,2,,,,https://zekitchengalerie.fr/restaurant/ze-kitchen-galerie/,2026-12-04,confirmed,except public holidays
+rest_1024,Ze Kitchen Galerie,lunch_menu,Entrée | Plat | Dessert,49,€,3,,,,https://zekitchengalerie.fr/restaurant/ze-kitchen-galerie/,2026-12-04,confirmed,except public holidays
+rest_1024,Ze Kitchen Galerie,lunch_menu,Menu Découverte 5 services,105,€,5,,,,https://zekitchengalerie.fr/restaurant/ze-kitchen-galerie/,2026-12-04,confirmed,
+rest_1024,Ze Kitchen Galerie,dinner_menu,Menu 5 services,105,€,5,,,,https://zekitchengalerie.fr/restaurant/ze-kitchen-galerie/,2026-12-04,confirmed,
+rest_1024,Ze Kitchen Galerie,dinner_menu,Menu 7 services,125,€,7,,,,https://zekitchengalerie.fr/restaurant/ze-kitchen-galerie/,2026-12-04,confirmed,
+rest_0987,Zostera,lunch_menu,Menu en quatre services,65,€,4,,,,https://www.zostera.fr/,2026-12-04,confirmed,"lunch only, except public holidays"
+rest_0987,Zostera,other,En 5 services,99,€,5,,,,https://www.zostera.fr/,2026-12-04,confirmed,service not stated
+rest_0987,Zostera,other,En sept services,135,€,7,,,,https://www.zostera.fr/,2026-12-04,confirmed,service not stated
+rest_0987,Zostera,other,En neuf services,185,€,9,,,,https://www.zostera.fr/,2026-12-04,confirmed,service not stated
+rest_1537,Les Jardins,other,Jardin d'Automne,51,€,,,,,https://restaurant-lesjardins.fr/la-carte/,2026-12-04,confirmed,"""Hors vacances d'été et jours de fête""; service not stated; cheese plate supplement 12€"
+rest_1537,Les Jardins,other,Osmose,71,€,,,,,https://restaurant-lesjardins.fr/la-carte/,2026-12-04,confirmed,A fully vegetarian version is available on prior reservation
+rest_1537,Les Jardins,other,Jardin des Sens,91,€,,,,,https://restaurant-lesjardins.fr/la-carte/,2026-12-04,confirmed,"""Sur réservation préalable uniquement"""
+rest_1307,Villa Pinewood,dinner_menu,Le Menu de Thomas (semaine),130,€,,,,,https://villapinewood.com/menu/,2026-12-04,confirmed,"""Une promenade intérieure en 10 étapes""; Thursday to Saturday dinner and Sunday lunch; weekday price; drinks not included"
+rest_1307,Villa Pinewood,dinner_menu,Le Menu de Thomas (week-end),150,€,,,,,https://villapinewood.com/menu/,2026-12-04,confirmed,"10 étapes; weekend price (""WKD"")"
+rest_1307,Villa Pinewood,pairing,Pimprenelle: champagne grand cru + 3 grands vins,85,€,,,yes,,https://villapinewood.com/menu/,2026-12-04,confirmed,10 cl glasses
+rest_1307,Villa Pinewood,pairing,Reine des Prés: champagne grand cru + 5 grands vins,110,€,,,yes,,https://villapinewood.com/menu/,2026-12-04,confirmed,
+rest_1307,Villa Pinewood,pairing,Mélisse: champagne grand cru + 3 vins d’exception,110,€,,,yes,,https://villapinewood.com/menu/,2026-12-04,confirmed,
+rest_1307,Villa Pinewood,pairing,Hysope: champagne grand cru + 5 vins d’exception,150,€,,,yes,,https://villapinewood.com/menu/,2026-12-04,confirmed,
+rest_1203,L'Essentiel,other,"Menu Gourmand (entrée, poisson ou viande, dessert)",78,EUR,3,,,,https://www.restaurant-perigueux.com/restaurant-perigueux-menus/menu-gourmand.html,2026-12-04,confirmed,"written ""euros""; service not stated; cheese supplement 18€"
+rest_1203,L'Essentiel,other,"Menu Gourmand (entrée, poisson, viande, dessert)",100,EUR,4,,,,https://www.restaurant-perigueux.com/restaurant-perigueux-menus/menu-gourmand.html,2026-12-04,confirmed,"written ""euros""; service not stated"
+rest_1203,L'Essentiel,other,"Menu Plaisir (entrée, poisson ou viande, dessert)",95,EUR,3,,,,https://www.restaurant-perigueux.com/restaurant-perigueux-menus/menu-plaisir.html,2026-12-04,confirmed,"written ""euros""; service not stated"
+rest_1203,L'Essentiel,other,"Menu Plaisir (entrée, poisson, viande, dessert)",120,EUR,4,,,,https://www.restaurant-perigueux.com/restaurant-perigueux-menus/menu-plaisir.html,2026-12-04,confirmed,"written ""euros""; service not stated"
+rest_1538,Le Charlemagne,other,Menu Signature,165,€,7,,no,,https://www.lecharlemagne.fr/fr/carte-et-menu.html,2026-12-04,confirmed,"""Vins et boissons non compris"""
+rest_1538,Le Charlemagne,other,Menu Découverte,125,€,5,,no,,https://www.lecharlemagne.fr/fr/carte-et-menu.html,2026-12-04,confirmed,
+rest_1538,Le Charlemagne,lunch_menu,Menu Sensations,95,€,4,,no,,https://www.lecharlemagne.fr/fr/carte-et-menu.html,2026-12-04,confirmed,"""Servi uniquement au déjeuner le Samedi et le Dimanche"""
+rest_1349,La Galinette,dinner_menu,"Dégustation de notre Jardin, 6 services",79,€,6,,,,https://www.restaurant-galinette.com/le-menu,2026-12-04,confirmed,"""Le menu unique midi & soir"""
+rest_1349,La Galinette,dinner_menu,"Dégustation de notre Jardin, 8 services",89,€,8,,,,https://www.restaurant-galinette.com/le-menu,2026-12-04,confirmed,"""Le menu unique midi & soir"""
+rest_1349,La Galinette,lunch_menu,Le Menu du midi,35.00,€,3,,,,https://www.restaurant-galinette.com/le-menu,2026-12-04,confirmed,"Wednesday to Friday lunch only, except public holidays"
+rest_1303,Restaurant De Lauzun,other,Menu en 4 services,98,€,4,,,,https://www.restaurant-delauzun.com/les-restaurants/restaurant,2026-12-04,confirmed,service not stated
+rest_1303,Restaurant De Lauzun,pairing,Accord mets et vins (4 services),50,€,,yes,yes,,https://www.restaurant-delauzun.com/les-restaurants/restaurant,2026-12-04,confirmed,half pairing 25€
+rest_1303,Restaurant De Lauzun,other,Menu en 6 services,126,€,6,,,,https://www.restaurant-delauzun.com/les-restaurants/restaurant,2026-12-04,confirmed,
+rest_1303,Restaurant De Lauzun,pairing,Accord mets et vins (6 services),75,€,,yes,yes,,https://www.restaurant-delauzun.com/les-restaurants/restaurant,2026-12-04,confirmed,half pairing 37€
+rest_1303,Restaurant De Lauzun,other,Menu en 7 services,140,€,7,,,,https://www.restaurant-delauzun.com/les-restaurants/restaurant,2026-12-04,confirmed,
+rest_1303,Restaurant De Lauzun,pairing,Accord mets et vins (7 services),80,€,,yes,yes,,https://www.restaurant-delauzun.com/les-restaurants/restaurant,2026-12-04,confirmed,half pairing 40€
+rest_1541,La Vieille Tour,other,Entrée / Plat / Fromage / Dessert,68,€,4,,,,https://www.la-vieille-tour.com/les-menus,2026-12-04,confirmed,5€ supplement for the lobster ravioli or the sea bass
+rest_1541,La Vieille Tour,other,2 Entrées / Plat / Fromage / Dessert,82,€,5,,,,https://www.la-vieille-tour.com/les-menus,2026-12-04,confirmed,
+rest_1541,La Vieille Tour,other,Menu Tentation,115,€,6,,,,https://www.la-vieille-tour.com/les-menus,2026-12-04,confirmed,"""en 6 plats pour l'ensemble des convives d'une même table"""
+rest_1541,La Vieille Tour,lunch_menu,Menu du Marché en 3 plats,42,€,3,,,,https://www.la-vieille-tour.com/les-menus,2026-12-04,confirmed,"""Exclusivement le midi, en semaine, sauf jours fériés"""
+rest_1541,La Vieille Tour,lunch_menu,Menu du Marché agrémenté de 3 verres de vin,69,€,3,,yes,,https://www.la-vieille-tour.com/les-menus,2026-12-04,confirmed,
+rest_1540,Nuance,lunch_menu,Menu N.03,43,EUR,,,,,https://www.nuance-restaurant.fr/fr/carte-menus,2026-12-04,confirmed,"lunch only, Thursday to Saturday, except public holidays; written ""euros"""
+rest_1540,Nuance,other,Menu Suroit,69,EUR,,,,,https://www.nuance-restaurant.fr/fr/carte-menus,2026-12-04,confirmed,"discovery menu, lunch and dinner"
+rest_1540,Nuance,dinner_menu,Menu Passero,119,EUR,,,,,https://www.nuance-restaurant.fr/fr/carte-menus,2026-12-04,confirmed,"tasting menu, dinner and Sunday lunch"
+rest_1183,Hostellerie de la Pointe Saint-Mathieu,other,« Une Pointe de Sel »,78,€,,,,,https://www.pointe-saint-mathieu.com/restaurant-pointe-st-mathieu/menu-restaurant-gastronomique/,2026-12-04,confirmed,five dishes listed; cheese plate supplement 24€
+rest_1183,Hostellerie de la Pointe Saint-Mathieu,other,« Une Pointe d'Iode »,127,€,,,,,https://www.pointe-saint-mathieu.com/restaurant-pointe-st-mathieu/menu-restaurant-gastronomique/,2026-12-04,confirmed,eight dishes listed
+rest_1152,La Table de La Butte,other,En sept escales,98,€,,,no,,https://labutte.fr/restaurant-gastronomique/,2026-12-04,confirmed,"""hors boissons""; not offered Saturday evenings, eves and public holidays, nor in August"
+rest_1152,La Table de La Butte,other,En huit escales végétales,128,€,,,no,,https://labutte.fr/restaurant-gastronomique/,2026-12-04,confirmed,vegan menu
+rest_1152,La Table de La Butte,other,En neuf escales,148,€,,,no,,https://labutte.fr/restaurant-gastronomique/,2026-12-04,confirmed,
+rest_1152,La Table de La Butte,other,Table des Chefs,180,€,,,no,,https://labutte.fr/restaurant-gastronomique/,2026-12-04,confirmed,"served at the kitchen table d'hôte, 2 to 4 people"
+rest_1124,Auprès du Clocher,lunch_menu,Éveil,95,€,4,,,,https://aupresduclocher.com/download/menu-francais/?wpdmdl=4560,2026-12-04,confirmed,"PDF titled ""menu janvier 2026"""
+rest_1124,Auprès du Clocher,dinner_menu,Éclosion,125,€,5,,,,https://aupresduclocher.com/download/menu-francais/?wpdmdl=4560,2026-12-04,confirmed,"listed for lunch and dinner; PDF titled ""menu janvier 2026"""
+rest_1124,Auprès du Clocher,dinner_menu,Résonance,165,€,7,,,,https://aupresduclocher.com/download/menu-francais/?wpdmdl=4560,2026-12-04,confirmed,"PDF titled ""menu janvier 2026"""
+rest_1542,AinTimiste,lunch_menu,Ain’stant déjeuner,60,€,4,,,,https://aintimiste.fr/media/original/67a0843ae3713/menu-ain-stant-dejeuner.pdf,2026-12-04,confirmed,"weekday lunch only, except public holidays; 4 services per the menus page"
+rest_1542,AinTimiste,other,Menu Signature,175,€,,,,,https://aintimiste.fr/media/original/67a0843ae3713/menu-signature.pdf,2026-12-04,confirmed,"""Neuf émotions""; 9 services per the menus page. Prices of the 5, 7 and 8 service menus not read."
+rest_1168,Rosmadec Le Moulin,lunch_menu,Effluve,69,€,,,,,https://www.rosmadec.com/_files/ugd/a7fae8_cb996e53177e46c6aea0cfd36356262c.pdf,2026-12-04,confirmed,Monday to Friday lunch; drinks not included
+rest_1168,Rosmadec Le Moulin,other,Esquisse,99,€,,,no,,https://www.rosmadec.com/_files/ugd/a7fae8_cb996e53177e46c6aea0cfd36356262c.pdf,2026-12-04,confirmed,same menu for the whole table
+rest_1168,Rosmadec Le Moulin,other,Contemplation,139,€,,,no,,https://www.rosmadec.com/_files/ugd/a7fae8_cb996e53177e46c6aea0cfd36356262c.pdf,2026-12-04,confirmed,
+rest_1168,Rosmadec Le Moulin,other,Rosmadec,179,€,,,no,,https://www.rosmadec.com/_files/ugd/a7fae8_cb996e53177e46c6aea0cfd36356262c.pdf,2026-12-04,confirmed,
+rest_1168,Rosmadec Le Moulin,other,Quintessence,229,€,,,no,,https://www.rosmadec.com/_files/ugd/a7fae8_cb996e53177e46c6aea0cfd36356262c.pdf,2026-12-04,confirmed,"""Partition confidentielle"""
+rest_1543,Le Raisin,lunch_menu,Formule Déjeuner (entrée + plat ou plat + dessert),27,€,2,,,,https://www.leraisin.com/carte-et-menus-restaurant-le-raisin/,2026-12-04,confirmed,"Wednesday to Friday, except holidays"
+rest_1543,Le Raisin,other,Menu de Saison (entrée + plat + dessert),45,€,3,,,,https://www.leraisin.com/carte-et-menus-restaurant-le-raisin/,2026-12-04,confirmed,
+rest_1543,Le Raisin,other,Menu de Saison (entrée + plat + fromage + dessert),53,€,4,,,,https://www.leraisin.com/carte-et-menus-restaurant-le-raisin/,2026-12-04,confirmed,
+rest_1543,Le Raisin,other,Menu Plaisir (entrée + plat + dessert),69,€,3,,,,https://www.leraisin.com/carte-et-menus-restaurant-le-raisin/,2026-12-04,confirmed,
+rest_1543,Le Raisin,other,Menu Plaisir (entrée + plat + fromage + dessert),77,€,4,,,,https://www.leraisin.com/carte-et-menus-restaurant-le-raisin/,2026-12-04,confirmed,
+rest_1543,Le Raisin,other,Menu Plaisir (entrée + poisson ou grenouilles + viande + dessert),82,€,4,,,,https://www.leraisin.com/carte-et-menus-restaurant-le-raisin/,2026-12-04,confirmed,
+rest_1543,Le Raisin,other,Menu Plaisir (entrée + poisson ou grenouilles + viande + fromage + dessert),90,€,5,,,,https://www.leraisin.com/carte-et-menus-restaurant-le-raisin/,2026-12-04,confirmed,
+rest_1543,Le Raisin,other,Menu Gourmandise,115,€,,,,,https://www.leraisin.com/carte-et-menus-restaurant-le-raisin/,2026-12-04,confirmed,"""Quatre plats, fromage et dessert""; for the whole table"

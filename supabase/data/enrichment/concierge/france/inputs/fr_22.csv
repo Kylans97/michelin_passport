@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_1552,G.a. au Manoir de Rétival,Rives-en-Seine,FR,https://www.restaurant-ga.fr,1,yes,yes,yes
+rest_1097,Le 7ème Continent,Rixheim,FR,https://www.le7emecontinent.com/,1,yes,yes,yes
+rest_1215,Restaurant Hervé Busset,Rodez,FR,https://restaurant-herve-busset.fr,1,yes,yes,yes
+rest_1046,Le Panoramique - Domaine de la Corniche,Rolleboise,FR,https://www.domainedelacorniche.com/,1,yes,yes,yes
+rest_1128,Grand Hôtel du Lion d'Or,Romorantin-Lanthenay,FR,https://www.liondor1774.com,1,yes,yes,yes
+rest_1553,Nori,Roscoff,FR,https://www.hotel-brittany.com,1,yes,yes,yes
+rest_1241,Auberge Quintessence,Roubion,FR,https://auberge-quintessence.com/,1,yes,yes,yes
+rest_0904,L'Odas,Rouen,FR,https://lodas.fr/,1,yes,yes,yes
+rest_1055,Burnel,Rouvres-en-Xaintois,FR,https://www.burnel.fr,1,yes,yes,yes
+rest_1032,Ochre,Rueil-Malmaison,FR,https://ochre.fr/,1,yes,yes,yes
+rest_1220,Le Cèdre de Montcaud,Sabran,FR,https://www.chateaudemontcaud.com/fr/restaurants/le-cedre-de-montcaud,1,yes,yes,yes
+rest_1143,Auberge du XIIème Siècle,Saché,FR,https://www.auberge12emesiecle.fr,1,yes,yes,yes
+rest_1554,L'Émulsion,Saint-Alban-de-Roche,FR,https://www.lemulsion-restaurant.com,1,yes,yes,yes
+rest_1555,Le Pressoir,Saint-Avé,FR,https://www.le-pressoir.fr,1,yes,yes,yes
+rest_1177,Restaurant Marcon,Saint-Bonnet-le-Froid,FR,https://www.lesmaisonsmarcon.fr,3,yes,yes,yes
+rest_1556,Aux Pesked,Saint-Brieuc,FR,https://www.auxpesked.com,1,yes,yes,yes
+rest_1271,Le Mas Bottero,Saint-Cannat,FR,https://lemasbottero.com/,1,yes,yes,yes
+rest_1557,Les Trois Soleils de Montal,Saint-Céré,FR,https://www.3soleils.fr,1,yes,yes,yes
+rest_1350,L'Almandin,Saint-Cyprien,FR,https://www.hotel-ile-lagune.com/,1,yes,yes,yes
+rest_1148,Ambroisie,Saint-Didier-de-la-Tour,FR,https://www.restaurant-ambroisie.fr/,1,yes,yes,yes
+rest_1217,La Table de Pavie,Saint-Émilion,FR,https://hoteldepavie.com,2,yes,yes,yes
+rest_1558,Les Belles Perdrix de Troplong Mondot,Saint-Émilion,FR,https://www.troplong-mondot.com/restaurant,1,yes,yes,yes
+rest_1219,Logis de la Cadène,Saint-Émilion,FR,https://www.logisdelacadene.fr,1,yes,yes,yes
+rest_1146,La Source,Saint-Galmier,FR,https://lacharpiniere.com/,1,yes,yes,yes
+rest_1559,L'Étape Dorée,Saint-Genis-Laval,FR,https://etapedoree.fr,1,yes,yes,yes

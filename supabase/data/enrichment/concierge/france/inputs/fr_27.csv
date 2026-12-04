@@ -1,0 +1,5 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_0944,L'Ours,Vincennes,FR,https://loursrestaurant.com/,1,yes,yes,yes
+rest_1435,Georges Blanc,Vonnas,FR,https://www.georgesblanc.com,2,yes,yes,yes
+rest_1087,La Nouvelle Auberge,Wihr-au-Val,FR,https://www.nauberge.com/,1,yes,yes,yes
+rest_0898,Villa René Lalique,Wingen-sur-Moder,FR,https://villarenelalique.com,2,yes,yes,yes

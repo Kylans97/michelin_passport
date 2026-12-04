@@ -1,0 +1,102 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_1564,Colette,,2,,,https://www.colettesainttropez.com/en/|https://www.colettesainttropez.com/en/faq,2026-12-04,unclear,"Seasonal. Dinner 7:30 PM to 9:30 PM. FAQ: May, Sept, Oct Wed to Sun; June to Aug Tue to Sun. Home page instead says closed Tue and Wed in May, June, Sept, Oct and Mon and Tue in July and August. Pages conflict, and in December the restaurant is out of season."
+rest_1332,La Terrasse - Cheval Blanc St-Tropez,,,,,https://www.chevalblanc.com/fr/maison/st-tropez,2026-12-04,unclear,site content did not render; nothing read
+rest_1330,La Vague d'Or - Cheval Blanc St-Tropez,,,,,https://www.chevalblanc.com/fr/maison/st-tropez,2026-12-04,unclear,site content did not render; nothing read
+rest_1348,Le Hittau,3,1,12:00,15:30,https://www.restaurant-lehittau.fr/carte-et-menus,2026-12-04,confirmed,"""Horaires de service du mercredi au dimanche, le midi 12h00 - 13h00""; restaurant ""ferme ses portes au déjeuner à 15h30"". Lunch menu L'Airial stated ""du mardi au vendredi"", which conflicts on Tuesday"
+rest_1348,Le Hittau,3,2,19:30,23:30,https://www.restaurant-lehittau.fr/carte-et-menus,2026-12-04,confirmed,"""le soir 19h30 - 20h30"" service; closes its doors ""au diner à 23h30"""
+rest_1348,Le Hittau,4,1,12:00,15:30,https://www.restaurant-lehittau.fr/carte-et-menus,2026-12-04,confirmed,"""Horaires de service du mercredi au dimanche, le midi 12h00 - 13h00""; restaurant ""ferme ses portes au déjeuner à 15h30"". Lunch menu L'Airial stated ""du mardi au vendredi"", which conflicts on Tuesday"
+rest_1348,Le Hittau,4,2,19:30,23:30,https://www.restaurant-lehittau.fr/carte-et-menus,2026-12-04,confirmed,"""le soir 19h30 - 20h30"" service; closes its doors ""au diner à 23h30"""
+rest_1348,Le Hittau,5,1,12:00,15:30,https://www.restaurant-lehittau.fr/carte-et-menus,2026-12-04,confirmed,"""Horaires de service du mercredi au dimanche, le midi 12h00 - 13h00""; restaurant ""ferme ses portes au déjeuner à 15h30"". Lunch menu L'Airial stated ""du mardi au vendredi"", which conflicts on Tuesday"
+rest_1348,Le Hittau,5,2,19:30,23:30,https://www.restaurant-lehittau.fr/carte-et-menus,2026-12-04,confirmed,"""le soir 19h30 - 20h30"" service; closes its doors ""au diner à 23h30"""
+rest_1348,Le Hittau,6,1,12:00,15:30,https://www.restaurant-lehittau.fr/carte-et-menus,2026-12-04,confirmed,"""Horaires de service du mercredi au dimanche, le midi 12h00 - 13h00""; restaurant ""ferme ses portes au déjeuner à 15h30"". Lunch menu L'Airial stated ""du mardi au vendredi"", which conflicts on Tuesday"
+rest_1348,Le Hittau,6,2,19:30,23:30,https://www.restaurant-lehittau.fr/carte-et-menus,2026-12-04,confirmed,"""le soir 19h30 - 20h30"" service; closes its doors ""au diner à 23h30"""
+rest_1348,Le Hittau,7,1,12:00,15:30,https://www.restaurant-lehittau.fr/carte-et-menus,2026-12-04,confirmed,"""Horaires de service du mercredi au dimanche, le midi 12h00 - 13h00""; restaurant ""ferme ses portes au déjeuner à 15h30"". Lunch menu L'Airial stated ""du mardi au vendredi"", which conflicts on Tuesday"
+rest_1348,Le Hittau,7,2,19:30,23:30,https://www.restaurant-lehittau.fr/carte-et-menus,2026-12-04,confirmed,"""le soir 19h30 - 20h30"" service; closes its doors ""au diner à 23h30"""
+rest_1383,Le Doyenné,,,,,https://ledoyennerestaurant.com/fr/reserver/,2026-12-04,confirmed,"Days only, no times: December 2026 Thursday dinner, Friday to Sunday lunch and dinner, Monday dinner; January to March 2027 Thursday to Sunday lunch and dinner"
+rest_1268,Villa Salone,3,2,19:30,21:00,https://villa-salone.com/notre-adresse/,2026-12-04,confirmed,"""Villa Salone – Du mercredi au samedi de 19h30 à 21h et le dimanche de 12h à 13h30""; Atelier Salone bistrot lunch Tue to Sat 12h to 13h30 not included"
+rest_1268,Villa Salone,4,2,19:30,21:00,https://villa-salone.com/notre-adresse/,2026-12-04,confirmed,"""Villa Salone – Du mercredi au samedi de 19h30 à 21h et le dimanche de 12h à 13h30""; Atelier Salone bistrot lunch Tue to Sat 12h to 13h30 not included"
+rest_1268,Villa Salone,5,2,19:30,21:00,https://villa-salone.com/notre-adresse/,2026-12-04,confirmed,"""Villa Salone – Du mercredi au samedi de 19h30 à 21h et le dimanche de 12h à 13h30""; Atelier Salone bistrot lunch Tue to Sat 12h to 13h30 not included"
+rest_1268,Villa Salone,6,2,19:30,21:00,https://villa-salone.com/notre-adresse/,2026-12-04,confirmed,"""Villa Salone – Du mercredi au samedi de 19h30 à 21h et le dimanche de 12h à 13h30""; Atelier Salone bistrot lunch Tue to Sat 12h to 13h30 not included"
+rest_1268,Villa Salone,7,1,12:00,13:30,https://villa-salone.com/notre-adresse/,2026-12-04,confirmed,Sunday lunch
+rest_1117,Château du Mont Joly,3,2,19:15,21:15,https://www.chateaumontjoly.com/fr/,2026-12-04,confirmed,"""ouvert le mercredi et le jeudi soir, ainsi que du vendredi au dimanche toute la journée""; ""Horaires de service"" dinner 19h15 – 21h15"
+rest_1117,Château du Mont Joly,4,2,19:15,21:15,https://www.chateaumontjoly.com/fr/,2026-12-04,confirmed,"""ouvert le mercredi et le jeudi soir, ainsi que du vendredi au dimanche toute la journée""; ""Horaires de service"" dinner 19h15 – 21h15"
+rest_1117,Château du Mont Joly,5,1,12:00,13:30,https://www.chateaumontjoly.com/fr/,2026-12-04,confirmed,service hours lunch 12h00 – 13h30
+rest_1117,Château du Mont Joly,5,2,19:15,21:15,https://www.chateaumontjoly.com/fr/,2026-12-04,confirmed,service hours dinner 19h15 – 21h15
+rest_1117,Château du Mont Joly,6,1,12:00,13:30,https://www.chateaumontjoly.com/fr/,2026-12-04,confirmed,service hours lunch 12h00 – 13h30
+rest_1117,Château du Mont Joly,6,2,19:15,21:15,https://www.chateaumontjoly.com/fr/,2026-12-04,confirmed,service hours dinner 19h15 – 21h15
+rest_1117,Château du Mont Joly,7,1,12:00,13:30,https://www.chateaumontjoly.com/fr/,2026-12-04,confirmed,service hours lunch 12h00 – 13h30
+rest_1117,Château du Mont Joly,7,2,19:15,21:15,https://www.chateaumontjoly.com/fr/,2026-12-04,confirmed,service hours dinner 19h15 – 21h15
+rest_1115,La Pomme d'Or,,,,,https://lapommedorsancerre.fr/,2026-12-04,confirmed,"Site gives service windows only: lunch Wednesday to Sunday 12h15 - 13h00, dinner Wednesday to Saturday 19h30 - 20h30 (see arrivals). Winter closure 24 and 25 Dec, 30 Dec to 6 Jan."
+rest_0927,Auberge Saint-Walfrid,2,2,19:00,21:30,https://www.stwalfrid.fr/en/restaurant-sarreguemines,2026-12-04,confirmed,"""Hours of Service: 12pm to 1.30pm and 7pm to 9.30pm""; closed Sunday evening, Monday all day and Tuesday noon"
+rest_0927,Auberge Saint-Walfrid,3,1,12:00,13:30,https://www.stwalfrid.fr/en/restaurant-sarreguemines,2026-12-04,confirmed,hours of service
+rest_0927,Auberge Saint-Walfrid,3,2,19:00,21:30,https://www.stwalfrid.fr/en/restaurant-sarreguemines,2026-12-04,confirmed,hours of service
+rest_0927,Auberge Saint-Walfrid,4,1,12:00,13:30,https://www.stwalfrid.fr/en/restaurant-sarreguemines,2026-12-04,confirmed,hours of service
+rest_0927,Auberge Saint-Walfrid,4,2,19:00,21:30,https://www.stwalfrid.fr/en/restaurant-sarreguemines,2026-12-04,confirmed,hours of service
+rest_0927,Auberge Saint-Walfrid,5,1,12:00,13:30,https://www.stwalfrid.fr/en/restaurant-sarreguemines,2026-12-04,confirmed,hours of service
+rest_0927,Auberge Saint-Walfrid,5,2,19:00,21:30,https://www.stwalfrid.fr/en/restaurant-sarreguemines,2026-12-04,confirmed,hours of service
+rest_0927,Auberge Saint-Walfrid,6,1,12:00,13:30,https://www.stwalfrid.fr/en/restaurant-sarreguemines,2026-12-04,confirmed,hours of service
+rest_0927,Auberge Saint-Walfrid,6,2,19:00,21:30,https://www.stwalfrid.fr/en/restaurant-sarreguemines,2026-12-04,confirmed,hours of service
+rest_0927,Auberge Saint-Walfrid,7,1,12:00,13:30,https://www.stwalfrid.fr/en/restaurant-sarreguemines,2026-12-04,confirmed,hours of service
+rest_1366,La Table de la Ferme,,,,,https://www.murtoli.com/fr/tables/la-table-michelin-de-laurent-renard-1,2026-12-04,unclear,"Seasonal: starred menu ""En saison estivale"" only; no days or times stated"
+rest_1111,La Côte d'Or,,,,,https://www.bernard-loiseau.com/en/bernardloiseau-gastronomy.html|https://www.bernard-loiseau.com/download/143840,2026-12-04,unclear,"Restaurant page: ""open daily for dinner in July and August; Lunch on Friday, Saturday, and Sunday"". Menu PDF: lunch menu ""served on Mondays, Thursdays and Fridays""; ""menus are served daily until 1:30 pm and 8:30 pm"" (last service times). Pages conflict, no opening times stated."
+rest_1565,Le Cercle Guiraud,3,1,12:00,13:30,https://www.lecercleguiraud.com/fr/,2026-12-04,confirmed,"""ouvert du mercredi au dimanche, de 12h à 13h30 et de 19h30 à 21h30"". Closed for winter 16 Nov 2026 to 23 Mar 2027"
+rest_1565,Le Cercle Guiraud,3,2,19:30,21:30,https://www.lecercleguiraud.com/fr/,2026-12-04,confirmed,Closed for winter 16 Nov 2026 to 23 Mar 2027
+rest_1565,Le Cercle Guiraud,4,1,12:00,13:30,https://www.lecercleguiraud.com/fr/,2026-12-04,confirmed,"""ouvert du mercredi au dimanche, de 12h à 13h30 et de 19h30 à 21h30"". Closed for winter 16 Nov 2026 to 23 Mar 2027"
+rest_1565,Le Cercle Guiraud,4,2,19:30,21:30,https://www.lecercleguiraud.com/fr/,2026-12-04,confirmed,Closed for winter 16 Nov 2026 to 23 Mar 2027
+rest_1565,Le Cercle Guiraud,5,1,12:00,13:30,https://www.lecercleguiraud.com/fr/,2026-12-04,confirmed,"""ouvert du mercredi au dimanche, de 12h à 13h30 et de 19h30 à 21h30"". Closed for winter 16 Nov 2026 to 23 Mar 2027"
+rest_1565,Le Cercle Guiraud,5,2,19:30,21:30,https://www.lecercleguiraud.com/fr/,2026-12-04,confirmed,Closed for winter 16 Nov 2026 to 23 Mar 2027
+rest_1565,Le Cercle Guiraud,6,1,12:00,13:30,https://www.lecercleguiraud.com/fr/,2026-12-04,confirmed,"""ouvert du mercredi au dimanche, de 12h à 13h30 et de 19h30 à 21h30"". Closed for winter 16 Nov 2026 to 23 Mar 2027"
+rest_1565,Le Cercle Guiraud,6,2,19:30,21:30,https://www.lecercleguiraud.com/fr/,2026-12-04,confirmed,Closed for winter 16 Nov 2026 to 23 Mar 2027
+rest_1565,Le Cercle Guiraud,7,1,12:00,13:30,https://www.lecercleguiraud.com/fr/,2026-12-04,confirmed,"""ouvert du mercredi au dimanche, de 12h à 13h30 et de 19h30 à 21h30"". Closed for winter 16 Nov 2026 to 23 Mar 2027"
+rest_1565,Le Cercle Guiraud,7,2,19:30,21:30,https://www.lecercleguiraud.com/fr/,2026-12-04,confirmed,Closed for winter 16 Nov 2026 to 23 Mar 2027
+rest_1347,Villa de l'Étang Blanc,,,,,https://www.villaetangblanc.fr/fr/la-carte,2026-12-04,confirmed,"Nov, Dec 2026 and Jan 2027: lunch Thu to Sat (Table du Potager) and Sun (Table Etoilée), dinner Thu to Sat. Only reservation times given (""de 12h à 13h le midi, et de 19h15 à 20h15 le soir""); doors close 23h15 in the evening. Closed 21 to 30 Dec 2026 and from 4 Jan 2027 to early March."
+rest_1072,La Madeleine,3,1,12:30,15:30,https://www.restaurant-lamadeleine.fr/,2026-12-04,confirmed,"""Déjeuner : 12 h 30 – 15 h 30 fermeture"", Wednesday to Saturday"
+rest_1072,La Madeleine,3,2,20:00,23:30,https://www.restaurant-lamadeleine.fr/,2026-12-04,confirmed,"""Dîner : 20 h – 23 h 30 fermeture"""
+rest_1072,La Madeleine,4,1,12:30,15:30,https://www.restaurant-lamadeleine.fr/,2026-12-04,confirmed,"""Déjeuner : 12 h 30 – 15 h 30 fermeture"", Wednesday to Saturday"
+rest_1072,La Madeleine,4,2,20:00,23:30,https://www.restaurant-lamadeleine.fr/,2026-12-04,confirmed,"""Dîner : 20 h – 23 h 30 fermeture"""
+rest_1072,La Madeleine,5,1,12:30,15:30,https://www.restaurant-lamadeleine.fr/,2026-12-04,confirmed,"""Déjeuner : 12 h 30 – 15 h 30 fermeture"", Wednesday to Saturday"
+rest_1072,La Madeleine,5,2,20:00,23:30,https://www.restaurant-lamadeleine.fr/,2026-12-04,confirmed,"""Dîner : 20 h – 23 h 30 fermeture"""
+rest_1072,La Madeleine,6,1,12:30,15:30,https://www.restaurant-lamadeleine.fr/,2026-12-04,confirmed,"""Déjeuner : 12 h 30 – 15 h 30 fermeture"", Wednesday to Saturday"
+rest_1072,La Madeleine,6,2,20:00,23:30,https://www.restaurant-lamadeleine.fr/,2026-12-04,confirmed,"""Dîner : 20 h – 23 h 30 fermeture"""
+rest_1130,Auberge Sauvage,,2,,,https://aubergesauvage.fr/,2026-12-04,confirmed,"Dinner only per site (""Dîner à l'auberge""); ""Nous pouvons vous accueillir à partir de 19h"". No days stated."
+rest_1566,Kern,3,1,12:00,13:00,https://restaurant-kern.fr/horaires-et-acces/,2026-12-04,confirmed,"""Midi/Lunch : 12h - 13h""; ""Lundi - Mardi : fermé"". Times may be service windows"
+rest_1566,Kern,3,2,19:00,21:00,https://restaurant-kern.fr/horaires-et-acces/,2026-12-04,confirmed,"""Soir/Dinner : 19h - 21h"""
+rest_1566,Kern,4,1,12:00,13:00,https://restaurant-kern.fr/horaires-et-acces/,2026-12-04,confirmed,"""Midi/Lunch : 12h - 13h""; ""Lundi - Mardi : fermé"". Times may be service windows"
+rest_1566,Kern,4,2,19:00,21:00,https://restaurant-kern.fr/horaires-et-acces/,2026-12-04,confirmed,"""Soir/Dinner : 19h - 21h"""
+rest_1566,Kern,5,1,12:00,13:00,https://restaurant-kern.fr/horaires-et-acces/,2026-12-04,confirmed,"""Midi/Lunch : 12h - 13h""; ""Lundi - Mardi : fermé"". Times may be service windows"
+rest_1566,Kern,5,2,19:00,21:00,https://restaurant-kern.fr/horaires-et-acces/,2026-12-04,confirmed,"""Soir/Dinner : 19h - 21h"""
+rest_1566,Kern,6,1,12:00,13:00,https://restaurant-kern.fr/horaires-et-acces/,2026-12-04,confirmed,"""Midi/Lunch : 12h - 13h""; ""Lundi - Mardi : fermé"". Times may be service windows"
+rest_1566,Kern,6,2,19:00,21:00,https://restaurant-kern.fr/horaires-et-acces/,2026-12-04,confirmed,"""Soir/Dinner : 19h - 21h"""
+rest_1566,Kern,7,1,12:00,13:00,https://restaurant-kern.fr/horaires-et-acces/,2026-12-04,confirmed,"""Midi/Lunch : 12h - 13h""; ""Lundi - Mardi : fermé"". Times may be service windows"
+rest_1566,Kern,7,2,19:00,21:00,https://restaurant-kern.fr/horaires-et-acces/,2026-12-04,confirmed,"""Soir/Dinner : 19h - 21h"""
+rest_1102,Auberge Saint-Laurent,,,,,https://www.auberge-saintlaurent.fr/fr/|https://www.auberge-saintlaurent.fr/fr/la-table-gastronomique-de-lauberge.html|https://www.auberge-saintlaurent.fr/fr/situation-et-acces.html,2026-12-04,unclear,"No opening days or times found on the home, restaurant or access pages"
+rest_1071,Auberge Chez Guth,3,1,12:00,15:00,https://auberge-chez-guth.fr/,2026-12-04,confirmed,"""Mercredi au Samedi : 12h00 - 15h00 et 19h00 - 21h00, Dimanche : 12h00 - 15h00"""
+rest_1071,Auberge Chez Guth,4,1,12:00,15:00,https://auberge-chez-guth.fr/,2026-12-04,confirmed,"""Mercredi au Samedi : 12h00 - 15h00 et 19h00 - 21h00, Dimanche : 12h00 - 15h00"""
+rest_1071,Auberge Chez Guth,5,1,12:00,15:00,https://auberge-chez-guth.fr/,2026-12-04,confirmed,"""Mercredi au Samedi : 12h00 - 15h00 et 19h00 - 21h00, Dimanche : 12h00 - 15h00"""
+rest_1071,Auberge Chez Guth,6,1,12:00,15:00,https://auberge-chez-guth.fr/,2026-12-04,confirmed,"""Mercredi au Samedi : 12h00 - 15h00 et 19h00 - 21h00, Dimanche : 12h00 - 15h00"""
+rest_1071,Auberge Chez Guth,7,1,12:00,15:00,https://auberge-chez-guth.fr/,2026-12-04,confirmed,"""Mercredi au Samedi : 12h00 - 15h00 et 19h00 - 21h00, Dimanche : 12h00 - 15h00"""
+rest_1071,Auberge Chez Guth,3,2,19:00,21:00,https://auberge-chez-guth.fr/,2026-12-04,confirmed,
+rest_1071,Auberge Chez Guth,5,2,19:00,21:00,https://auberge-chez-guth.fr/,2026-12-04,confirmed,
+rest_1071,Auberge Chez Guth,6,2,19:00,21:00,https://auberge-chez-guth.fr/,2026-12-04,confirmed,
+rest_1071,Auberge Chez Guth,4,2,,,https://auberge-chez-guth.fr/|https://auberge-chez-guth.fr/reservations/,2026-12-04,unclear,"Conflict: home page lists Thursday 19h00 - 21h00, reservations page says ""fermé le lundi, mardi, jeudi soir et le dimanche soir"""
+rest_1061,1741,3,1,12:00,14:00,https://www.1741.fr/fr/Restaurant/,2026-12-04,confirmed,"""Déjeuner du mercredi au samedi de 12h à 14h et dîner du mercredi au samedi de 19h à 21h"""
+rest_1061,1741,3,2,19:00,21:00,https://www.1741.fr/fr/Restaurant/,2026-12-04,confirmed,
+rest_1061,1741,4,1,12:00,14:00,https://www.1741.fr/fr/Restaurant/,2026-12-04,confirmed,"""Déjeuner du mercredi au samedi de 12h à 14h et dîner du mercredi au samedi de 19h à 21h"""
+rest_1061,1741,4,2,19:00,21:00,https://www.1741.fr/fr/Restaurant/,2026-12-04,confirmed,
+rest_1061,1741,5,1,12:00,14:00,https://www.1741.fr/fr/Restaurant/,2026-12-04,confirmed,"""Déjeuner du mercredi au samedi de 12h à 14h et dîner du mercredi au samedi de 19h à 21h"""
+rest_1061,1741,5,2,19:00,21:00,https://www.1741.fr/fr/Restaurant/,2026-12-04,confirmed,
+rest_1061,1741,6,1,12:00,14:00,https://www.1741.fr/fr/Restaurant/,2026-12-04,confirmed,"""Déjeuner du mercredi au samedi de 12h à 14h et dîner du mercredi au samedi de 19h à 21h"""
+rest_1061,1741,6,2,19:00,21:00,https://www.1741.fr/fr/Restaurant/,2026-12-04,confirmed,
+rest_1060,Au Crocodile,,,,,https://www.au-crocodile.com/fr/Restaurant/,2026-12-04,confirmed,"Days only, no times: ""Déjeuner : du Jeudi au Samedi; Dîner : du Mardi au Samedi"". Exceptionally open Sundays lunch and dinner during the Christmas markets. Last order for the 8-course menu 13h15 and 21h00."
+rest_1065,de:ja,,,,,https://www.deja-restaurant.com/fr/Restaurant-Gastronomique-DeJa/,2026-12-04,confirmed,"Days only, no times: ""Au dîner du mardi au samedi. Au déjeuner le samedi."""
+rest_1059,Guillaume Scheer - Les Plaisirs Gourmands,,,,,https://les-plaisirs-gourmands.com/contact/,2026-12-04,confirmed,"""Du mercredi au samedi au déjeuner et au dîner 12h – 12H45 et 19h – 20h"": arrival windows, see arrivals"
+rest_1063,Les Funambules,1,1,12:00,13:45,https://www.restaurantlesfunambules.com/,2026-12-04,confirmed,"""du lundi au vendredi de 12h à 13h45 et de 19h30 à 20h45. Fermé le mercredi soir."""
+rest_1063,Les Funambules,1,2,19:30,20:45,https://www.restaurantlesfunambules.com/,2026-12-04,confirmed,
+rest_1063,Les Funambules,2,1,12:00,13:45,https://www.restaurantlesfunambules.com/,2026-12-04,confirmed,"""du lundi au vendredi de 12h à 13h45 et de 19h30 à 20h45. Fermé le mercredi soir."""
+rest_1063,Les Funambules,2,2,19:30,20:45,https://www.restaurantlesfunambules.com/,2026-12-04,confirmed,
+rest_1063,Les Funambules,3,1,12:00,13:45,https://www.restaurantlesfunambules.com/,2026-12-04,confirmed,"""du lundi au vendredi de 12h à 13h45 et de 19h30 à 20h45. Fermé le mercredi soir."""
+rest_1063,Les Funambules,4,1,12:00,13:45,https://www.restaurantlesfunambules.com/,2026-12-04,confirmed,"""du lundi au vendredi de 12h à 13h45 et de 19h30 à 20h45. Fermé le mercredi soir."""
+rest_1063,Les Funambules,4,2,19:30,20:45,https://www.restaurantlesfunambules.com/,2026-12-04,confirmed,
+rest_1063,Les Funambules,5,1,12:00,13:45,https://www.restaurantlesfunambules.com/,2026-12-04,confirmed,"""du lundi au vendredi de 12h à 13h45 et de 19h30 à 20h45. Fermé le mercredi soir."""
+rest_1063,Les Funambules,5,2,19:30,20:45,https://www.restaurantlesfunambules.com/,2026-12-04,confirmed,
+rest_1062,Umami,,,,,https://www.restaurant-umami.com/,2026-12-04,confirmed,"""Ouvert le soir du jeudi au lundi de 19h30 à 20h30. Fermé le mardi et le mercredi"": one-hour evening window read as arrival times, see arrivals"

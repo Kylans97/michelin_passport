@@ -1,0 +1,47 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1544,Auberge du Pont,wine_by_glass,yes,text,une large sélection de vins au verre,https://auberge-du-pont.com/menus/,2026-12-04,
+rest_1544,Auberge du Pont,children_welcome,yes,text,Menu Enfant. Menu servi jusqu’à 8 ans.,https://auberge-du-pont.com/menus/,2026-12-04,
+rest_1545,L'Or Q'idée,dress_code,smart,text,nous demandons à nos clients de porter une tenue correcte,https://www.lorqidee.fr/plan,2026-12-04,Jacket and tie not required
+rest_1545,L'Or Q'idée,wheelchair_access,yes,text,Accès handicapés,https://www.lorqidee.fr/plan,2026-12-04,
+rest_1546,Avel Vor,view,water,text,Face à la mer de Port-Louis,https://www.avelvor.com/,2026-12-04,
+rest_1546,Avel Vor,has_rooms,yes,text,Dormez chez nous. Chambres « Les Vents de la Mer »,https://www.avelvor.com/,2026-12-04,
+rest_1364,Le Charlie,view,water,text,la cuisine se vit comme un moment suspendu face au golfe d’Ajaccio,https://menus.fr/porticcio/le-charlie,2026-12-04,
+rest_1365,Casadelmar,has_rooms,yes,text,Les 34 chambres et suites de l’hôtel offrent un luxe rare,https://www.casadelmar.fr/,2026-12-04,Hôtel Casadelmar
+rest_1365,Casadelmar,view,water,text,servi le dimanche dans la salle du restaurant ouverte sur le golfe,https://www.casadelmar.fr/fr/restaurants,2026-12-04,Said of the restaurant dining room in the brunch text
+rest_1547,Restaurant de la Loire,own_produce,yes,text,un hectare et demi de potager fournit quotidiennement les produits frais,https://www.restaurantdelaloire.fr/potager,2026-12-04,
+rest_1547,Restaurant de la Loire,has_rooms,yes,text,MAISON D'HÔTES CLOS MARIE / HÉBERGEMENT LE CLOS MARIE,https://www.restaurantdelaloire.fr/,2026-12-04,Guest house run with the restaurant
+rest_1103,Auberge de la Charme,,,,"No deep-read fact stated on the site (rooms, view, garden, access, children not mentioned)",https://aubergedelacharme.com/fr/,2026-12-04,
+rest_1327,Le Puits Saint Jacques,,,,No deep-read fact stated in words on the pages read,https://lepuitssaintjacques.fr/fr/content/7-restaurant,2026-12-04,"A PMR (accessibility) logo in the footer is an image, not text"
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,wine_by_glass,yes,text,à travers une sélection de vins au verre ou des flacons,https://maison-chenet.com/fr/carte-et-menu.html,2026-12-04,
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,children_welcome,yes,text,Menu enfants 35€,https://maison-chenet.com/fr/carte-et-menu.html,2026-12-04,
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,wheelchair_access,yes,text,Restaurant de plein pied accessible PMR,https://maison-chenet.com/fr/situation-et-acces.html,2026-12-04,
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,has_rooms,yes,text,Associant un restaurant gastronomique et des chambres d’hôtes de charme,https://maison-chenet.com/fr/,2026-12-04,
+rest_1239,Maison Chenet - Entre Vigne et Garrigue,view,countryside,text,"la terrasse permet de contempler ... à perte d’horizon, la plaine et la beauté des champs de lavande",https://maison-chenet.com/fr/,2026-12-04,"From the terrace, in season"
+rest_1131,La Table du Grapiot,wheelchair_access,yes,text,Accessibilité aux personnes à mobilité réduite (ascenseur),https://legrapiot.com/fr/carte-et-menus.html,2026-12-04,
+rest_1341,La Maison Despouès,view,countryside,text,le restaurant vous offre une vue à 360° sur les vallons gersois et la chaîne des Pyrénées,https://lamaisondespoues.fr/,2026-12-04,
+rest_1341,La Maison Despouès,children_welcome,yes,text,"pour les petits gourmets: Entrée, plat et dessert au choix sur le même menu que les adultes 25€",https://lamaisondespoues.fr/la-carte-2/menu-du-jour/,2026-12-04,
+rest_1548,Aumì,children_welcome,yes,text,MENU ENFANT 3 temps ... Nous mettons à votre disposition des jeux et des coloriages pour occuper vos enfants,https://www.aumirestaurant.com/menu,2026-12-04,
+rest_1429,Le Skiff Club,has_rooms,yes,text,"Ha(a)ïtza compte 38 chambres, suites et appartement",https://haaitza.com/,2026-12-04,Hôtel Ha(a)ïtza
+rest_1175,Allium,dogs_welcome,no,text,Les animaux ne sont pas admis,https://www.restaurant-allium.fr/fr/,2026-12-04,
+rest_1175,Allium,wheelchair_access,yes,text,Accès aux personnes à mobilité réduite,https://www.restaurant-allium.fr/fr/,2026-12-04,
+rest_1175,Allium,own_produce,yes,text,larges baies vitrées qui donnent accès au jardin et aux carrés potagers du Chef,https://www.restaurant-allium.fr/fr/,2026-12-04,Chef's vegetable beds; also harvests wild garlic in season
+rest_1316,En Pleine Nature,dogs_welcome,no,text,Nos amis les chiens ne sont pas acceptés (sauf chiens guides),https://www.en-pleine-nature.com/,2026-12-04,
+rest_1316,En Pleine Nature,children_welcome,yes,text,MENU ENFANT Plat / Dessert Jusqu'à 12 ans 32€,https://www.en-pleine-nature.com/,2026-12-04,
+rest_1316,En Pleine Nature,own_produce,yes,text,je me suis lancé dans la culture de plantes et légumes rares,https://www.en-pleine-nature.com/,2026-12-04,"Chef also forages wild herbs, flowers and mushrooms"
+rest_1336,La Voile - La Réserve Ramatuelle,wheelchair_access,yes,text,Le restaurant est accessible aux personnes à mobilité réduite.,https://www.lareserve-ramatuelle.com/restaurant/restaurant-gastronomique-saint-tropez/,2026-12-04,
+rest_1336,La Voile - La Réserve Ramatuelle,dogs_welcome,no,text,Le restaurant n’accepte pas les animaux de compagnie.,https://www.lareserve-ramatuelle.com/restaurant/restaurant-gastronomique-saint-tropez/,2026-12-04,
+rest_1336,La Voile - La Réserve Ramatuelle,view,water,text,"sous les voiles d’ombrage immaculés de la terrasse, face à la Méditerranée",https://www.lareserve-ramatuelle.com/restaurant/restaurant-gastronomique-saint-tropez/,2026-12-04,
+rest_1336,La Voile - La Réserve Ramatuelle,own_produce,yes,text,"fruits, légumes et herbes aromatiques du potager de La Réserve",https://www.lareserve-ramatuelle.com/restaurant/restaurant-gastronomique-saint-tropez/,2026-12-04,
+rest_0919,Arbane,,,,No deep-read fact stated on the pages read,https://www.arbane-philippe-mille.com/en,2026-12-04,
+rest_0918,Le Millénaire,,,,No deep-read fact stated on the pages read,https://www.restaurant-lemillenaire.com/,2026-12-04,
+rest_0921,Le Parc Les Crayères,dress_code,smart,text,"A formal dress code is required in our establishment, however we do not impose any tie or jacket.",https://lescrayeres.com/restaurant-le-parc.html,2026-12-04,"No tie or jacket required; shorts, sandals and sportswear not allowed. Classed smart, not formal"
+rest_0921,Le Parc Les Crayères,has_rooms,yes,text,"Domaine Les Crayères ... a classic French hotel; room pages (Superior, Deluxe, Junior Suite)",https://lescrayeres.com/restaurant-le-parc.html,2026-12-04,Hotel rooms of the Domaine
+rest_0920,Racine,open_kitchen,yes,text,"dont la cuisine est visible mais silencieuse comme un film muet, sans bruit",https://www.racine.re/,2026-12-04,
+rest_1549,Ima,,,,No deep-read fact stated on the site,https://ima.restaurant/,2026-12-04,"Lunch menus state serving times (1h15, 1h45) but not the longest dinner menu, so no dinner_minutes"
+rest_1550,Racines,,,,No deep-read fact stated on the pages read,https://www.racines-restaurant.fr/,2026-12-04,
+rest_1551,La Huchette,has_rooms,yes,text,Hôtel de caractère 3* et Restaurant étoilé Michelin,https://la-huchette.com/fr/,2026-12-04,
+rest_1551,La Huchette,children_welcome,yes,text,La “ Graine d’Epicurien “ en 2 services | 25 € Menu enfant jusqu’à 10 ans,https://la-huchette.com/media/original/carte-du-moment-27.11.2026.pdf,2026-12-04,
+rest_1077,Au Vieux Couvent,own_produce,yes,text,"le végétal - à travers le potager familial, les plantes rares et les fleurs comestibles",https://www.auvieuxcouvent.fr/fr/,2026-12-04,
+rest_1077,Au Vieux Couvent,view,water,text,Clarté des salles dont les larges baies vitrées donnent sur la rivière.,https://www.auvieuxcouvent.fr/fr/,2026-12-04,River Brunnwasser
+rest_1080,La Table du Gourmet,own_produce,yes,text,"Jean-Luc Brendel jardine à l’envie, composte, trie, élève ses poules et produit son miel",https://jlbrendel.com/fr/restaurants/la-table-du-gourmet.html,2026-12-04,"Jardins du Kobelsberg, 350 plants cited in the menu"
+rest_1080,La Table du Gourmet,has_rooms,yes,text,"Les hébergements: B. Suites, B. Cottage, B. Vintage",https://jlbrendel.com/fr/,2026-12-04,Rooms of the Maison J.L Brendel

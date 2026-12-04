@@ -1,0 +1,177 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0902,Villa9Trois,3,1,,,https://villa9trois.com/reservation/,2026-12-04,confirmed,Conflicting pages: homepage says lunch 12h to 14h and dinner 19h to 22h; reservation page says lunch 12h00 to 13h30 (doors close 16h00) and dinner 19h00 to 21h30 (doors close 00h00). Open Wednesday to Sunday.
+rest_0902,Villa9Trois,3,2,,,https://villa9trois.com/reservation/,2026-12-04,confirmed,Conflicting pages: homepage says lunch 12h to 14h and dinner 19h to 22h; reservation page says lunch 12h00 to 13h30 (doors close 16h00) and dinner 19h00 to 21h30 (doors close 00h00). Open Wednesday to Sunday.
+rest_0902,Villa9Trois,4,1,,,https://villa9trois.com/reservation/,2026-12-04,confirmed,Conflicting pages: homepage says lunch 12h to 14h and dinner 19h to 22h; reservation page says lunch 12h00 to 13h30 (doors close 16h00) and dinner 19h00 to 21h30 (doors close 00h00). Open Wednesday to Sunday.
+rest_0902,Villa9Trois,4,2,,,https://villa9trois.com/reservation/,2026-12-04,confirmed,Conflicting pages: homepage says lunch 12h to 14h and dinner 19h to 22h; reservation page says lunch 12h00 to 13h30 (doors close 16h00) and dinner 19h00 to 21h30 (doors close 00h00). Open Wednesday to Sunday.
+rest_0902,Villa9Trois,5,1,,,https://villa9trois.com/reservation/,2026-12-04,confirmed,Conflicting pages: homepage says lunch 12h to 14h and dinner 19h to 22h; reservation page says lunch 12h00 to 13h30 (doors close 16h00) and dinner 19h00 to 21h30 (doors close 00h00). Open Wednesday to Sunday.
+rest_0902,Villa9Trois,5,2,,,https://villa9trois.com/reservation/,2026-12-04,confirmed,Conflicting pages: homepage says lunch 12h to 14h and dinner 19h to 22h; reservation page says lunch 12h00 to 13h30 (doors close 16h00) and dinner 19h00 to 21h30 (doors close 00h00). Open Wednesday to Sunday.
+rest_0902,Villa9Trois,6,1,,,https://villa9trois.com/reservation/,2026-12-04,confirmed,Conflicting pages: homepage says lunch 12h to 14h and dinner 19h to 22h; reservation page says lunch 12h00 to 13h30 (doors close 16h00) and dinner 19h00 to 21h30 (doors close 00h00). Open Wednesday to Sunday.
+rest_0902,Villa9Trois,6,2,,,https://villa9trois.com/reservation/,2026-12-04,confirmed,Conflicting pages: homepage says lunch 12h to 14h and dinner 19h to 22h; reservation page says lunch 12h00 to 13h30 (doors close 16h00) and dinner 19h00 to 21h30 (doors close 00h00). Open Wednesday to Sunday.
+rest_0902,Villa9Trois,7,1,,,https://villa9trois.com/reservation/,2026-12-04,confirmed,Conflicting pages: homepage says lunch 12h to 14h and dinner 19h to 22h; reservation page says lunch 12h00 to 13h30 (doors close 16h00) and dinner 19h00 to 21h30 (doors close 00h00). Open Wednesday to Sunday.
+rest_0902,Villa9Trois,7,2,,,https://villa9trois.com/reservation/,2026-12-04,confirmed,Conflicting pages: homepage says lunch 12h to 14h and dinner 19h to 22h; reservation page says lunch 12h00 to 13h30 (doors close 16h00) and dinner 19h00 to 21h30 (doors close 00h00). Open Wednesday to Sunday.
+rest_1149,La Chabotterie,1,1,12:15,13:30,https://lachabotterie.com/fr/,2026-12-04,confirmed,"Footer: ouvert lundi, jeudi, vendredi, samedi et dimanche de 12h15 à 13h30 et de 19h30 à 20h30; fermé mardi, mercredi et dimanche soir"
+rest_1149,La Chabotterie,4,1,12:15,13:30,https://lachabotterie.com/fr/,2026-12-04,confirmed,"Footer: ouvert lundi, jeudi, vendredi, samedi et dimanche de 12h15 à 13h30 et de 19h30 à 20h30; fermé mardi, mercredi et dimanche soir"
+rest_1149,La Chabotterie,5,1,12:15,13:30,https://lachabotterie.com/fr/,2026-12-04,confirmed,"Footer: ouvert lundi, jeudi, vendredi, samedi et dimanche de 12h15 à 13h30 et de 19h30 à 20h30; fermé mardi, mercredi et dimanche soir"
+rest_1149,La Chabotterie,6,1,12:15,13:30,https://lachabotterie.com/fr/,2026-12-04,confirmed,"Footer: ouvert lundi, jeudi, vendredi, samedi et dimanche de 12h15 à 13h30 et de 19h30 à 20h30; fermé mardi, mercredi et dimanche soir"
+rest_1149,La Chabotterie,7,1,12:15,13:30,https://lachabotterie.com/fr/,2026-12-04,confirmed,"Footer: ouvert lundi, jeudi, vendredi, samedi et dimanche de 12h15 à 13h30 et de 19h30 à 20h30; fermé mardi, mercredi et dimanche soir"
+rest_1149,La Chabotterie,1,2,19:30,20:30,https://lachabotterie.com/fr/,2026-12-04,confirmed,Footer opening hours; closed Sunday evening
+rest_1149,La Chabotterie,4,2,19:30,20:30,https://lachabotterie.com/fr/,2026-12-04,confirmed,Footer opening hours; closed Sunday evening
+rest_1149,La Chabotterie,5,2,19:30,20:30,https://lachabotterie.com/fr/,2026-12-04,confirmed,Footer opening hours; closed Sunday evening
+rest_1149,La Chabotterie,6,2,19:30,20:30,https://lachabotterie.com/fr/,2026-12-04,confirmed,Footer opening hours; closed Sunday evening
+rest_1256,La Bastide de Moustiers,1,1,,,https://www.bastide-moustiers.com/fr/notre-restaurant.html,2026-12-04,confirmed,"Service times only: Horaires des services 12 h à 13 h 15 et de 19 h à 20 h 15. Open every day except Tuesday and Wednesday lunch; seasonal: in April, October and November closed Tuesday and Wednesday. Site does not say whether open in December."
+rest_1256,La Bastide de Moustiers,1,2,,,https://www.bastide-moustiers.com/fr/notre-restaurant.html,2026-12-04,confirmed,"Service times only: Horaires des services 12 h à 13 h 15 et de 19 h à 20 h 15. Open every day except Tuesday and Wednesday lunch; seasonal: in April, October and November closed Tuesday and Wednesday. Site does not say whether open in December."
+rest_1256,La Bastide de Moustiers,3,2,,,https://www.bastide-moustiers.com/fr/notre-restaurant.html,2026-12-04,confirmed,"Service times only: Horaires des services 12 h à 13 h 15 et de 19 h à 20 h 15. Open every day except Tuesday and Wednesday lunch; seasonal: in April, October and November closed Tuesday and Wednesday. Site does not say whether open in December."
+rest_1256,La Bastide de Moustiers,4,1,,,https://www.bastide-moustiers.com/fr/notre-restaurant.html,2026-12-04,confirmed,"Service times only: Horaires des services 12 h à 13 h 15 et de 19 h à 20 h 15. Open every day except Tuesday and Wednesday lunch; seasonal: in April, October and November closed Tuesday and Wednesday. Site does not say whether open in December."
+rest_1256,La Bastide de Moustiers,4,2,,,https://www.bastide-moustiers.com/fr/notre-restaurant.html,2026-12-04,confirmed,"Service times only: Horaires des services 12 h à 13 h 15 et de 19 h à 20 h 15. Open every day except Tuesday and Wednesday lunch; seasonal: in April, October and November closed Tuesday and Wednesday. Site does not say whether open in December."
+rest_1256,La Bastide de Moustiers,5,1,,,https://www.bastide-moustiers.com/fr/notre-restaurant.html,2026-12-04,confirmed,"Service times only: Horaires des services 12 h à 13 h 15 et de 19 h à 20 h 15. Open every day except Tuesday and Wednesday lunch; seasonal: in April, October and November closed Tuesday and Wednesday. Site does not say whether open in December."
+rest_1256,La Bastide de Moustiers,5,2,,,https://www.bastide-moustiers.com/fr/notre-restaurant.html,2026-12-04,confirmed,"Service times only: Horaires des services 12 h à 13 h 15 et de 19 h à 20 h 15. Open every day except Tuesday and Wednesday lunch; seasonal: in April, October and November closed Tuesday and Wednesday. Site does not say whether open in December."
+rest_1256,La Bastide de Moustiers,6,1,,,https://www.bastide-moustiers.com/fr/notre-restaurant.html,2026-12-04,confirmed,"Service times only: Horaires des services 12 h à 13 h 15 et de 19 h à 20 h 15. Open every day except Tuesday and Wednesday lunch; seasonal: in April, October and November closed Tuesday and Wednesday. Site does not say whether open in December."
+rest_1256,La Bastide de Moustiers,6,2,,,https://www.bastide-moustiers.com/fr/notre-restaurant.html,2026-12-04,confirmed,"Service times only: Horaires des services 12 h à 13 h 15 et de 19 h à 20 h 15. Open every day except Tuesday and Wednesday lunch; seasonal: in April, October and November closed Tuesday and Wednesday. Site does not say whether open in December."
+rest_1256,La Bastide de Moustiers,7,1,,,https://www.bastide-moustiers.com/fr/notre-restaurant.html,2026-12-04,confirmed,"Service times only: Horaires des services 12 h à 13 h 15 et de 19 h à 20 h 15. Open every day except Tuesday and Wednesday lunch; seasonal: in April, October and November closed Tuesday and Wednesday. Site does not say whether open in December."
+rest_1256,La Bastide de Moustiers,7,2,,,https://www.bastide-moustiers.com/fr/notre-restaurant.html,2026-12-04,confirmed,"Service times only: Horaires des services 12 h à 13 h 15 et de 19 h à 20 h 15. Open every day except Tuesday and Wednesday lunch; seasonal: in April, October and November closed Tuesday and Wednesday. Site does not say whether open in December."
+rest_1096,Il Cortile,2,1,,,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,Start times only: à partir de 12:00 pour le déjeuner et à partir de 19:30 pour le dîner; open mardi au samedi
+rest_1096,Il Cortile,2,2,,,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,Start times only: à partir de 12:00 pour le déjeuner et à partir de 19:30 pour le dîner; open mardi au samedi
+rest_1096,Il Cortile,3,1,,,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,Start times only: à partir de 12:00 pour le déjeuner et à partir de 19:30 pour le dîner; open mardi au samedi
+rest_1096,Il Cortile,3,2,,,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,Start times only: à partir de 12:00 pour le déjeuner et à partir de 19:30 pour le dîner; open mardi au samedi
+rest_1096,Il Cortile,4,1,,,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,Start times only: à partir de 12:00 pour le déjeuner et à partir de 19:30 pour le dîner; open mardi au samedi
+rest_1096,Il Cortile,4,2,,,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,Start times only: à partir de 12:00 pour le déjeuner et à partir de 19:30 pour le dîner; open mardi au samedi
+rest_1096,Il Cortile,5,1,,,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,Start times only: à partir de 12:00 pour le déjeuner et à partir de 19:30 pour le dîner; open mardi au samedi
+rest_1096,Il Cortile,5,2,,,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,Start times only: à partir de 12:00 pour le déjeuner et à partir de 19:30 pour le dîner; open mardi au samedi
+rest_1096,Il Cortile,6,1,,,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,Start times only: à partir de 12:00 pour le déjeuner et à partir de 19:30 pour le dîner; open mardi au samedi
+rest_1096,Il Cortile,6,2,,,https://www.ilcortile-mulhouse.fr/,2026-12-04,confirmed,Start times only: à partir de 12:00 pour le déjeuner et à partir de 19:30 pour le dîner; open mardi au samedi
+rest_1515,Auberge Grand'Maison,,,,,https://www.auberge-grand-maison.com/fr/carte-restaurant,2026-12-04,confirmed,"Days only, no times: Nous sommes ouverts du mercredi au dimanche midi"
+rest_0931,La Maison dans le Parc,3,1,12:00,13:00,https://lamaisondansleparc.com/fr/,2026-12-04,confirmed,Footer: Du mercredi au samedi 12h-13h et 19h30-21h; Dimanche pour événements
+rest_0931,La Maison dans le Parc,4,1,12:00,13:00,https://lamaisondansleparc.com/fr/,2026-12-04,confirmed,Footer: Du mercredi au samedi 12h-13h et 19h30-21h; Dimanche pour événements
+rest_0931,La Maison dans le Parc,5,1,12:00,13:00,https://lamaisondansleparc.com/fr/,2026-12-04,confirmed,Footer: Du mercredi au samedi 12h-13h et 19h30-21h; Dimanche pour événements
+rest_0931,La Maison dans le Parc,6,1,12:00,13:00,https://lamaisondansleparc.com/fr/,2026-12-04,confirmed,Footer: Du mercredi au samedi 12h-13h et 19h30-21h; Dimanche pour événements
+rest_0931,La Maison dans le Parc,3,2,19:30,21:00,https://lamaisondansleparc.com/fr/,2026-12-04,confirmed,Footer opening hours
+rest_0931,La Maison dans le Parc,4,2,19:30,21:00,https://lamaisondansleparc.com/fr/,2026-12-04,confirmed,Footer opening hours
+rest_0931,La Maison dans le Parc,5,2,19:30,21:00,https://lamaisondansleparc.com/fr/,2026-12-04,confirmed,Footer opening hours
+rest_0931,La Maison dans le Parc,6,2,19:30,21:00,https://lamaisondansleparc.com/fr/,2026-12-04,confirmed,Footer opening hours
+rest_1516,Freia,2,2,19:00,21:30,https://www.freia-restaurant.com/horaires-adresse-et-contact,2026-12-04,confirmed,Du mardi au samedi soir de 19h à 21h30
+rest_1516,Freia,3,2,19:00,21:30,https://www.freia-restaurant.com/horaires-adresse-et-contact,2026-12-04,confirmed,Du mardi au samedi soir de 19h à 21h30
+rest_1516,Freia,4,2,19:00,21:30,https://www.freia-restaurant.com/horaires-adresse-et-contact,2026-12-04,confirmed,Du mardi au samedi soir de 19h à 21h30
+rest_1516,Freia,5,2,19:00,21:30,https://www.freia-restaurant.com/horaires-adresse-et-contact,2026-12-04,confirmed,Du mardi au samedi soir de 19h à 21h30
+rest_1516,Freia,6,2,19:00,21:30,https://www.freia-restaurant.com/horaires-adresse-et-contact,2026-12-04,confirmed,Du mardi au samedi soir de 19h à 21h30
+rest_1516,Freia,3,1,12:00,13:30,https://www.freia-restaurant.com/horaires-adresse-et-contact,2026-12-04,confirmed,"Le mercredi, jeudi et vendredi midi de 12h à 13h30"
+rest_1516,Freia,4,1,12:00,13:30,https://www.freia-restaurant.com/horaires-adresse-et-contact,2026-12-04,confirmed,"Le mercredi, jeudi et vendredi midi de 12h à 13h30"
+rest_1516,Freia,5,1,12:00,13:30,https://www.freia-restaurant.com/horaires-adresse-et-contact,2026-12-04,confirmed,"Le mercredi, jeudi et vendredi midi de 12h à 13h30"
+rest_1517,L'Atlantide 1874 - Maison Guého,2,1,12:00,13:15,https://www.atlantide1874.fr/reservation-restaurant-nantes/,2026-12-04,confirmed,au déjeuner de 12 heures à 13h15 (same on reservation and contact pages)
+rest_1517,L'Atlantide 1874 - Maison Guého,3,1,12:00,13:15,https://www.atlantide1874.fr/reservation-restaurant-nantes/,2026-12-04,confirmed,au déjeuner de 12 heures à 13h15 (same on reservation and contact pages)
+rest_1517,L'Atlantide 1874 - Maison Guého,4,1,12:00,13:15,https://www.atlantide1874.fr/reservation-restaurant-nantes/,2026-12-04,confirmed,au déjeuner de 12 heures à 13h15 (same on reservation and contact pages)
+rest_1517,L'Atlantide 1874 - Maison Guého,5,1,12:00,13:15,https://www.atlantide1874.fr/reservation-restaurant-nantes/,2026-12-04,confirmed,au déjeuner de 12 heures à 13h15 (same on reservation and contact pages)
+rest_1517,L'Atlantide 1874 - Maison Guého,6,1,12:00,13:15,https://www.atlantide1874.fr/reservation-restaurant-nantes/,2026-12-04,confirmed,au déjeuner de 12 heures à 13h15 (same on reservation and contact pages)
+rest_1517,L'Atlantide 1874 - Maison Guého,2,2,,,https://www.atlantide1874.fr/reservation-restaurant-nantes/,2026-12-04,confirmed,"Conflicting pages: reservation page says dîner de 19h30 à 21h, contact page says 19h30 à 21h15"
+rest_1517,L'Atlantide 1874 - Maison Guého,3,2,,,https://www.atlantide1874.fr/reservation-restaurant-nantes/,2026-12-04,confirmed,"Conflicting pages: reservation page says dîner de 19h30 à 21h, contact page says 19h30 à 21h15"
+rest_1517,L'Atlantide 1874 - Maison Guého,4,2,,,https://www.atlantide1874.fr/reservation-restaurant-nantes/,2026-12-04,confirmed,"Conflicting pages: reservation page says dîner de 19h30 à 21h, contact page says 19h30 à 21h15"
+rest_1517,L'Atlantide 1874 - Maison Guého,5,2,,,https://www.atlantide1874.fr/reservation-restaurant-nantes/,2026-12-04,confirmed,"Conflicting pages: reservation page says dîner de 19h30 à 21h, contact page says 19h30 à 21h15"
+rest_1517,L'Atlantide 1874 - Maison Guého,6,2,,,https://www.atlantide1874.fr/reservation-restaurant-nantes/,2026-12-04,confirmed,"Conflicting pages: reservation page says dîner de 19h30 à 21h, contact page says 19h30 à 21h15"
+rest_1518,Le Manoir de la Régate,2,1,12:00,14:00,https://www.manoirdelaregate.com/contact/,2026-12-04,confirmed,Du mardi au samedi de 12h-14h et de 19h30-22h; fermé dimanche et lundi
+rest_1518,Le Manoir de la Régate,3,1,12:00,14:00,https://www.manoirdelaregate.com/contact/,2026-12-04,confirmed,Du mardi au samedi de 12h-14h et de 19h30-22h; fermé dimanche et lundi
+rest_1518,Le Manoir de la Régate,4,1,12:00,14:00,https://www.manoirdelaregate.com/contact/,2026-12-04,confirmed,Du mardi au samedi de 12h-14h et de 19h30-22h; fermé dimanche et lundi
+rest_1518,Le Manoir de la Régate,5,1,12:00,14:00,https://www.manoirdelaregate.com/contact/,2026-12-04,confirmed,Du mardi au samedi de 12h-14h et de 19h30-22h; fermé dimanche et lundi
+rest_1518,Le Manoir de la Régate,6,1,12:00,14:00,https://www.manoirdelaregate.com/contact/,2026-12-04,confirmed,Du mardi au samedi de 12h-14h et de 19h30-22h; fermé dimanche et lundi
+rest_1518,Le Manoir de la Régate,2,2,19:30,22:00,https://www.manoirdelaregate.com/contact/,2026-12-04,confirmed,
+rest_1518,Le Manoir de la Régate,3,2,19:30,22:00,https://www.manoirdelaregate.com/contact/,2026-12-04,confirmed,
+rest_1518,Le Manoir de la Régate,4,2,19:30,22:00,https://www.manoirdelaregate.com/contact/,2026-12-04,confirmed,
+rest_1518,Le Manoir de la Régate,5,2,19:30,22:00,https://www.manoirdelaregate.com/contact/,2026-12-04,confirmed,
+rest_1518,Le Manoir de la Régate,6,2,19:30,22:00,https://www.manoirdelaregate.com/contact/,2026-12-04,confirmed,
+rest_1519,Les Cadets,2,1,12:15,14:00,https://www.restaurantlescadets.fr/,2026-12-04,confirmed,Ouvert du mardi au vendredi de 12h15 à 14h00
+rest_1519,Les Cadets,3,1,12:15,14:00,https://www.restaurantlescadets.fr/,2026-12-04,confirmed,Ouvert du mardi au vendredi de 12h15 à 14h00
+rest_1519,Les Cadets,4,1,12:15,14:00,https://www.restaurantlescadets.fr/,2026-12-04,confirmed,Ouvert du mardi au vendredi de 12h15 à 14h00
+rest_1519,Les Cadets,5,1,12:15,14:00,https://www.restaurantlescadets.fr/,2026-12-04,confirmed,Ouvert du mardi au vendredi de 12h15 à 14h00
+rest_1519,Les Cadets,2,2,,,https://www.restaurantlescadets.fr/,2026-12-04,confirmed,Start time only: le soir à partir de 19h15
+rest_1519,Les Cadets,3,2,,,https://www.restaurantlescadets.fr/,2026-12-04,confirmed,Start time only: le soir à partir de 19h15
+rest_1519,Les Cadets,4,2,,,https://www.restaurantlescadets.fr/,2026-12-04,confirmed,Start time only: le soir à partir de 19h15
+rest_1519,Les Cadets,5,2,,,https://www.restaurantlescadets.fr/,2026-12-04,confirmed,Start time only: le soir à partir de 19h15
+rest_1520,LuluRouget,4,1,12:00,13:30,https://www.lulurouget.fr/fr/les-menus/,2026-12-04,confirmed,Au déjeuner du jeudi au samedi de 12h00 à 13h30
+rest_1520,LuluRouget,5,1,12:00,13:30,https://www.lulurouget.fr/fr/les-menus/,2026-12-04,confirmed,Au déjeuner du jeudi au samedi de 12h00 à 13h30
+rest_1520,LuluRouget,6,1,12:00,13:30,https://www.lulurouget.fr/fr/les-menus/,2026-12-04,confirmed,Au déjeuner du jeudi au samedi de 12h00 à 13h30
+rest_1520,LuluRouget,2,2,19:30,21:00,https://www.lulurouget.fr/fr/les-menus/,2026-12-04,confirmed,Au dîner du mardi au samedi de 19h30 à 21h
+rest_1520,LuluRouget,3,2,19:30,21:00,https://www.lulurouget.fr/fr/les-menus/,2026-12-04,confirmed,Au dîner du mardi au samedi de 19h30 à 21h
+rest_1520,LuluRouget,4,2,19:30,21:00,https://www.lulurouget.fr/fr/les-menus/,2026-12-04,confirmed,Au dîner du mardi au samedi de 19h30 à 21h
+rest_1520,LuluRouget,5,2,19:30,21:00,https://www.lulurouget.fr/fr/les-menus/,2026-12-04,confirmed,Au dîner du mardi au samedi de 19h30 à 21h
+rest_1520,LuluRouget,6,2,19:30,21:00,https://www.lulurouget.fr/fr/les-menus/,2026-12-04,confirmed,Au dîner du mardi au samedi de 19h30 à 21h
+rest_1521,Omija,1,1,12:00,13:00,https://www.omija.fr/venir-a-omija,2026-12-04,confirmed,"du lundi au vendredi: 12h-13h, 20h-21h (Fermé Mercredi Soir)"
+rest_1521,Omija,2,1,12:00,13:00,https://www.omija.fr/venir-a-omija,2026-12-04,confirmed,"du lundi au vendredi: 12h-13h, 20h-21h (Fermé Mercredi Soir)"
+rest_1521,Omija,3,1,12:00,13:00,https://www.omija.fr/venir-a-omija,2026-12-04,confirmed,"du lundi au vendredi: 12h-13h, 20h-21h (Fermé Mercredi Soir)"
+rest_1521,Omija,4,1,12:00,13:00,https://www.omija.fr/venir-a-omija,2026-12-04,confirmed,"du lundi au vendredi: 12h-13h, 20h-21h (Fermé Mercredi Soir)"
+rest_1521,Omija,5,1,12:00,13:00,https://www.omija.fr/venir-a-omija,2026-12-04,confirmed,"du lundi au vendredi: 12h-13h, 20h-21h (Fermé Mercredi Soir)"
+rest_1521,Omija,1,2,20:00,21:00,https://www.omija.fr/venir-a-omija,2026-12-04,confirmed,
+rest_1521,Omija,2,2,20:00,21:00,https://www.omija.fr/venir-a-omija,2026-12-04,confirmed,
+rest_1521,Omija,4,2,20:00,21:00,https://www.omija.fr/venir-a-omija,2026-12-04,confirmed,
+rest_1521,Omija,5,2,20:00,21:00,https://www.omija.fr/venir-a-omija,2026-12-04,confirmed,
+rest_1425,La Table Lionel Giraud,2,1,,,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,"Arrival windows only: Déjeuner arrivées de 12h à 12h45, Dîner arrivées de 19h30 à 20h30; mardi au samedi"
+rest_1425,La Table Lionel Giraud,2,2,,,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,"Arrival windows only: Déjeuner arrivées de 12h à 12h45, Dîner arrivées de 19h30 à 20h30; mardi au samedi"
+rest_1425,La Table Lionel Giraud,3,1,,,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,"Arrival windows only: Déjeuner arrivées de 12h à 12h45, Dîner arrivées de 19h30 à 20h30; mardi au samedi"
+rest_1425,La Table Lionel Giraud,3,2,,,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,"Arrival windows only: Déjeuner arrivées de 12h à 12h45, Dîner arrivées de 19h30 à 20h30; mardi au samedi"
+rest_1425,La Table Lionel Giraud,4,1,,,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,"Arrival windows only: Déjeuner arrivées de 12h à 12h45, Dîner arrivées de 19h30 à 20h30; mardi au samedi"
+rest_1425,La Table Lionel Giraud,4,2,,,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,"Arrival windows only: Déjeuner arrivées de 12h à 12h45, Dîner arrivées de 19h30 à 20h30; mardi au samedi"
+rest_1425,La Table Lionel Giraud,5,1,,,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,"Arrival windows only: Déjeuner arrivées de 12h à 12h45, Dîner arrivées de 19h30 à 20h30; mardi au samedi"
+rest_1425,La Table Lionel Giraud,5,2,,,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,"Arrival windows only: Déjeuner arrivées de 12h à 12h45, Dîner arrivées de 19h30 à 20h30; mardi au samedi"
+rest_1425,La Table Lionel Giraud,6,1,,,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,"Arrival windows only: Déjeuner arrivées de 12h à 12h45, Dîner arrivées de 19h30 à 20h30; mardi au samedi"
+rest_1425,La Table Lionel Giraud,6,2,,,https://maison.saintcrescent.com/la-table/,2026-12-04,confirmed,"Arrival windows only: Déjeuner arrivées de 12h à 12h45, Dîner arrivées de 19h30 à 20h30; mardi au samedi"
+rest_1173,Ar Men Du,3,2,,,https://www.men-du.com/le-restaurant/,2026-12-04,confirmed,"Horaires de service: déjeuner de 12h30 à 13h30, dîner de 19h30 à 21h00 (service windows, guests asked to respect them). Wednesday dinner, Thursday to Saturday lunch and dinner since 1 October. Seasonal closure until 18 December 2026."
+rest_1173,Ar Men Du,4,1,,,https://www.men-du.com/le-restaurant/,2026-12-04,confirmed,"Horaires de service: déjeuner de 12h30 à 13h30, dîner de 19h30 à 21h00 (service windows, guests asked to respect them). Wednesday dinner, Thursday to Saturday lunch and dinner since 1 October. Seasonal closure until 18 December 2026."
+rest_1173,Ar Men Du,4,2,,,https://www.men-du.com/le-restaurant/,2026-12-04,confirmed,"Horaires de service: déjeuner de 12h30 à 13h30, dîner de 19h30 à 21h00 (service windows, guests asked to respect them). Wednesday dinner, Thursday to Saturday lunch and dinner since 1 October. Seasonal closure until 18 December 2026."
+rest_1173,Ar Men Du,5,1,,,https://www.men-du.com/le-restaurant/,2026-12-04,confirmed,"Horaires de service: déjeuner de 12h30 à 13h30, dîner de 19h30 à 21h00 (service windows, guests asked to respect them). Wednesday dinner, Thursday to Saturday lunch and dinner since 1 October. Seasonal closure until 18 December 2026."
+rest_1173,Ar Men Du,5,2,,,https://www.men-du.com/le-restaurant/,2026-12-04,confirmed,"Horaires de service: déjeuner de 12h30 à 13h30, dîner de 19h30 à 21h00 (service windows, guests asked to respect them). Wednesday dinner, Thursday to Saturday lunch and dinner since 1 October. Seasonal closure until 18 December 2026."
+rest_1173,Ar Men Du,6,1,,,https://www.men-du.com/le-restaurant/,2026-12-04,confirmed,"Horaires de service: déjeuner de 12h30 à 13h30, dîner de 19h30 à 21h00 (service windows, guests asked to respect them). Wednesday dinner, Thursday to Saturday lunch and dinner since 1 October. Seasonal closure until 18 December 2026."
+rest_1173,Ar Men Du,6,2,,,https://www.men-du.com/le-restaurant/,2026-12-04,confirmed,"Horaires de service: déjeuner de 12h30 à 13h30, dîner de 19h30 à 21h00 (service windows, guests asked to respect them). Wednesday dinner, Thursday to Saturday lunch and dinner since 1 October. Seasonal closure until 18 December 2026."
+rest_1288,Épicentre,4,2,,,https://restaurant-epicentre.com/epicentre.html,2026-12-04,confirmed,Start time only: Le voyage commence à 19h30; Jeudi à Lundi
+rest_1288,Épicentre,5,2,,,https://restaurant-epicentre.com/epicentre.html,2026-12-04,confirmed,Start time only: Le voyage commence à 19h30; Jeudi à Lundi
+rest_1288,Épicentre,6,2,,,https://restaurant-epicentre.com/epicentre.html,2026-12-04,confirmed,Start time only: Le voyage commence à 19h30; Jeudi à Lundi
+rest_1288,Épicentre,7,2,,,https://restaurant-epicentre.com/epicentre.html,2026-12-04,confirmed,Start time only: Le voyage commence à 19h30; Jeudi à Lundi
+rest_1288,Épicentre,1,2,,,https://restaurant-epicentre.com/epicentre.html,2026-12-04,confirmed,Start time only: Le voyage commence à 19h30; Jeudi à Lundi
+rest_1280,Flaveur,,,,,https://www.restaurant-flaveur.com/,2026-12-04,unclear,No opening days or hours found on the homepage
+rest_1522,JAN,,2,,,https://janonline.com/fr/restaurantjan/,2026-12-04,confirmed,Le restaurant est ouvert cinq jours par semaine pour le dîner; days and times not stated
+rest_1290,L'Aromate,2,2,19:00,22:00,https://laromate.fr/en/restaurant-aromate-nice-mickael-gracieux-english/,2026-12-04,confirmed,Hours: Tuesday to Friday 7pm to 10:00pm
+rest_1290,L'Aromate,3,2,19:00,22:00,https://laromate.fr/en/restaurant-aromate-nice-mickael-gracieux-english/,2026-12-04,confirmed,Hours: Tuesday to Friday 7pm to 10:00pm
+rest_1290,L'Aromate,4,2,19:00,22:00,https://laromate.fr/en/restaurant-aromate-nice-mickael-gracieux-english/,2026-12-04,confirmed,Hours: Tuesday to Friday 7pm to 10:00pm
+rest_1290,L'Aromate,5,2,19:00,22:00,https://laromate.fr/en/restaurant-aromate-nice-mickael-gracieux-english/,2026-12-04,confirmed,Hours: Tuesday to Friday 7pm to 10:00pm
+rest_1290,L'Aromate,6,2,19:00,23:00,https://laromate.fr/en/restaurant-aromate-nice-mickael-gracieux-english/,2026-12-04,confirmed,Saturday 7pm to 11:00pm
+rest_1286,Le Chantecler,3,2,,,https://www.lenegresco.com/restaurants/le-chantecler,2026-12-04,confirmed,"Reservation times only: Ouvert du mercredi au dimanche inclus, Réservations de 19h00 à 21h30"
+rest_1286,Le Chantecler,4,2,,,https://www.lenegresco.com/restaurants/le-chantecler,2026-12-04,confirmed,"Reservation times only: Ouvert du mercredi au dimanche inclus, Réservations de 19h00 à 21h30"
+rest_1286,Le Chantecler,5,2,,,https://www.lenegresco.com/restaurants/le-chantecler,2026-12-04,confirmed,"Reservation times only: Ouvert du mercredi au dimanche inclus, Réservations de 19h00 à 21h30"
+rest_1286,Le Chantecler,6,2,,,https://www.lenegresco.com/restaurants/le-chantecler,2026-12-04,confirmed,"Reservation times only: Ouvert du mercredi au dimanche inclus, Réservations de 19h00 à 21h30"
+rest_1286,Le Chantecler,7,2,,,https://www.lenegresco.com/restaurants/le-chantecler,2026-12-04,confirmed,"Reservation times only: Ouvert du mercredi au dimanche inclus, Réservations de 19h00 à 21h30"
+rest_1289,Les Agitateurs,4,2,,,https://lesagitateurs.com/,2026-12-04,confirmed,"Days only, no times: Du jeudi au lundi soir; Samedi et dimanche midi et soir; Fermeture mardi et mercredi"
+rest_1289,Les Agitateurs,5,2,,,https://lesagitateurs.com/,2026-12-04,confirmed,"Days only, no times: Du jeudi au lundi soir; Samedi et dimanche midi et soir; Fermeture mardi et mercredi"
+rest_1289,Les Agitateurs,6,2,,,https://lesagitateurs.com/,2026-12-04,confirmed,"Days only, no times: Du jeudi au lundi soir; Samedi et dimanche midi et soir; Fermeture mardi et mercredi"
+rest_1289,Les Agitateurs,7,2,,,https://lesagitateurs.com/,2026-12-04,confirmed,"Days only, no times: Du jeudi au lundi soir; Samedi et dimanche midi et soir; Fermeture mardi et mercredi"
+rest_1289,Les Agitateurs,1,2,,,https://lesagitateurs.com/,2026-12-04,confirmed,"Days only, no times: Du jeudi au lundi soir; Samedi et dimanche midi et soir; Fermeture mardi et mercredi"
+rest_1289,Les Agitateurs,6,1,,,https://lesagitateurs.com/,2026-12-04,confirmed,Days only: samedi et dimanche midi
+rest_1289,Les Agitateurs,7,1,,,https://lesagitateurs.com/,2026-12-04,confirmed,Days only: samedi et dimanche midi
+rest_1291,ONICE,3,2,19:00,00:00,https://www.restaurantonice.com/onice,2026-12-04,confirmed,Ouvert du mercredi au dimanche pour le dîner; service le soir de 19h00 à 20h30; le restaurant ferme ses portes à minuit
+rest_1291,ONICE,4,2,19:00,00:00,https://www.restaurantonice.com/onice,2026-12-04,confirmed,Ouvert du mercredi au dimanche pour le dîner; service le soir de 19h00 à 20h30; le restaurant ferme ses portes à minuit
+rest_1291,ONICE,5,2,19:00,00:00,https://www.restaurantonice.com/onice,2026-12-04,confirmed,Ouvert du mercredi au dimanche pour le dîner; service le soir de 19h00 à 20h30; le restaurant ferme ses portes à minuit
+rest_1291,ONICE,6,2,19:00,00:00,https://www.restaurantonice.com/onice,2026-12-04,confirmed,Ouvert du mercredi au dimanche pour le dîner; service le soir de 19h00 à 20h30; le restaurant ferme ses portes à minuit
+rest_1291,ONICE,7,2,19:00,00:00,https://www.restaurantonice.com/onice,2026-12-04,confirmed,Ouvert du mercredi au dimanche pour le dîner; service le soir de 19h00 à 20h30; le restaurant ferme ses portes à minuit
+rest_1285,Racines - Bruno Cirino,2,2,19:00,23:00,https://www.restaurant-racines-nice.com/,2026-12-04,unclear,"Ouvert du mardi au samedi de 19h à 23h, BUT the same homepage says the restaurant is closed for the 2026 season; held back"
+rest_1285,Racines - Bruno Cirino,3,2,19:00,23:00,https://www.restaurant-racines-nice.com/,2026-12-04,unclear,"Ouvert du mardi au samedi de 19h à 23h, BUT the same homepage says the restaurant is closed for the 2026 season; held back"
+rest_1285,Racines - Bruno Cirino,4,2,19:00,23:00,https://www.restaurant-racines-nice.com/,2026-12-04,unclear,"Ouvert du mardi au samedi de 19h à 23h, BUT the same homepage says the restaurant is closed for the 2026 season; held back"
+rest_1285,Racines - Bruno Cirino,5,2,19:00,23:00,https://www.restaurant-racines-nice.com/,2026-12-04,unclear,"Ouvert du mardi au samedi de 19h à 23h, BUT the same homepage says the restaurant is closed for the 2026 season; held back"
+rest_1285,Racines - Bruno Cirino,6,2,19:00,23:00,https://www.restaurant-racines-nice.com/,2026-12-04,unclear,"Ouvert du mardi au samedi de 19h à 23h, BUT the same homepage says the restaurant is closed for the 2026 season; held back"
+rest_1151,La Chapelle Saint-Martin,3,2,19:30,22:00,https://www.chapellesaintmartin.com/en/gastronomic-restaurant.html,2026-12-04,confirmed,"Lunch 12.00p.m to 2.00p.m, Dinner 7.30p.m to 10.00p.m; current period 1 November to 31 December (seasonal): closed Sunday evening, Monday, Tuesday and Wednesday lunch"
+rest_1151,La Chapelle Saint-Martin,4,1,12:00,14:00,https://www.chapellesaintmartin.com/en/gastronomic-restaurant.html,2026-12-04,confirmed,Seasonal schedule 1 Nov to 31 Dec
+rest_1151,La Chapelle Saint-Martin,4,2,19:30,22:00,https://www.chapellesaintmartin.com/en/gastronomic-restaurant.html,2026-12-04,confirmed,Seasonal schedule 1 Nov to 31 Dec
+rest_1151,La Chapelle Saint-Martin,5,1,12:00,14:00,https://www.chapellesaintmartin.com/en/gastronomic-restaurant.html,2026-12-04,confirmed,Seasonal schedule 1 Nov to 31 Dec
+rest_1151,La Chapelle Saint-Martin,5,2,19:30,22:00,https://www.chapellesaintmartin.com/en/gastronomic-restaurant.html,2026-12-04,confirmed,Seasonal schedule 1 Nov to 31 Dec
+rest_1151,La Chapelle Saint-Martin,6,1,12:00,14:00,https://www.chapellesaintmartin.com/en/gastronomic-restaurant.html,2026-12-04,confirmed,Seasonal schedule 1 Nov to 31 Dec
+rest_1151,La Chapelle Saint-Martin,6,2,19:30,22:00,https://www.chapellesaintmartin.com/en/gastronomic-restaurant.html,2026-12-04,confirmed,Seasonal schedule 1 Nov to 31 Dec
+rest_1151,La Chapelle Saint-Martin,7,1,12:00,14:00,https://www.chapellesaintmartin.com/en/gastronomic-restaurant.html,2026-12-04,confirmed,Seasonal schedule 1 Nov to 31 Dec; closed Sunday evening
+rest_1249,Duende,4,2,19:30,20:45,https://www.maison-albar-hotels-l-imperator.com/fr/page/restaurant-etoile-nimes.5196.html,2026-12-04,confirmed,"JEUDI, VENDREDI & SAMEDI : DÎNER : 19H30 - 20H45"
+rest_1249,Duende,5,2,19:30,20:45,https://www.maison-albar-hotels-l-imperator.com/fr/page/restaurant-etoile-nimes.5196.html,2026-12-04,confirmed,"JEUDI, VENDREDI & SAMEDI : DÎNER : 19H30 - 20H45"
+rest_1249,Duende,6,2,19:30,20:45,https://www.maison-albar-hotels-l-imperator.com/fr/page/restaurant-etoile-nimes.5196.html,2026-12-04,confirmed,"JEUDI, VENDREDI & SAMEDI : DÎNER : 19H30 - 20H45"
+rest_1249,Duende,5,1,12:00,13:00,https://www.maison-albar-hotels-l-imperator.com/fr/page/restaurant-etoile-nimes.5196.html,2026-12-04,confirmed,VENDREDI & SAMEDI : DÉJEUNER: 12H00 - 13H00
+rest_1249,Duende,6,1,12:00,13:00,https://www.maison-albar-hotels-l-imperator.com/fr/page/restaurant-etoile-nimes.5196.html,2026-12-04,confirmed,VENDREDI & SAMEDI : DÉJEUNER: 12H00 - 13H00
+rest_1524,Jérôme Nutile,2,1,12:00,13:30,https://www.jerome-nutile.com/fr/restaurant.html,2026-12-04,confirmed,Au déjeuner de 12h00 à 13h30; mardi au samedi
+rest_1524,Jérôme Nutile,3,1,12:00,13:30,https://www.jerome-nutile.com/fr/restaurant.html,2026-12-04,confirmed,Au déjeuner de 12h00 à 13h30; mardi au samedi
+rest_1524,Jérôme Nutile,4,1,12:00,13:30,https://www.jerome-nutile.com/fr/restaurant.html,2026-12-04,confirmed,Au déjeuner de 12h00 à 13h30; mardi au samedi
+rest_1524,Jérôme Nutile,5,1,12:00,13:30,https://www.jerome-nutile.com/fr/restaurant.html,2026-12-04,confirmed,Au déjeuner de 12h00 à 13h30; mardi au samedi
+rest_1524,Jérôme Nutile,6,1,12:00,13:30,https://www.jerome-nutile.com/fr/restaurant.html,2026-12-04,confirmed,Au déjeuner de 12h00 à 13h30; mardi au samedi
+rest_1524,Jérôme Nutile,2,2,19:30,21:00,https://www.jerome-nutile.com/fr/restaurant.html,2026-12-04,confirmed,Au diner de 19h30 à 21h00; doors close 00h30
+rest_1524,Jérôme Nutile,3,2,19:30,21:00,https://www.jerome-nutile.com/fr/restaurant.html,2026-12-04,confirmed,Au diner de 19h30 à 21h00; doors close 00h30
+rest_1524,Jérôme Nutile,4,2,19:30,21:00,https://www.jerome-nutile.com/fr/restaurant.html,2026-12-04,confirmed,Au diner de 19h30 à 21h00; doors close 00h30
+rest_1524,Jérôme Nutile,5,2,19:30,21:00,https://www.jerome-nutile.com/fr/restaurant.html,2026-12-04,confirmed,Au diner de 19h30 à 21h00; doors close 00h30
+rest_1524,Jérôme Nutile,6,2,19:30,21:00,https://www.jerome-nutile.com/fr/restaurant.html,2026-12-04,confirmed,Au diner de 19h30 à 21h00; doors close 00h30

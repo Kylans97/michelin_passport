@@ -1,0 +1,26 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_1448,Assa,Blois,FR,https://www.assarestaurant.com/,1,yes,yes,yes
+rest_1119,Christophe Hay - Fleur de Loire,Blois,FR,https://fleurdeloire.com/fr/restaurant-christophe-hay.html,2,yes,yes,yes
+rest_0907,Auberge du Vert Mont,Boeschepe,FR,https://www.vertmont.fr/,1,yes,yes,yes
+rest_1093,Auberge des Templiers,Boismorand,FR,https://www.lestempliers.com,1,yes,yes,yes
+rest_1250,Lalique,Bommes,FR,https://www.lafauriepeyragueylalique.com/le-restaurant/,2,yes,yes,yes
+rest_1367,Finestra by Italo Bassi,Bonifacio,FR,https://finestra-d-amore.fr/,1,yes,yes,yes
+rest_1120,L'Étang du Moulin,Bonnétage,FR,https://www.etang-du-moulin.com,1,yes,yes,yes
+rest_1253,JU - Maison de Cuisine,Bonnieux,FR,https://ju-maisondecuisine.com/,1,yes,yes,yes
+rest_1449,La Bastide,Bonnieux,FR,https://www.beaumier.com/fr/proprietes/hotel-capelongue/gastronomie/,1,yes,yes,yes
+rest_1248,La Table des Amis,Bonnieux,FR,https://www.leseydins.com/,2,yes,yes,yes
+rest_1233,Amicis,Bordeaux,FR,https://www.restaurant-amicis.fr/,1,yes,yes,yes
+rest_1228,Cent33,Bordeaux,FR,https://cent33.com/,1,yes,yes,yes
+rest_1229,L'Oiseau Bleu,Bordeaux,FR,https://www.loiseaubleu.fr/,1,yes,yes,yes
+rest_1235,La Table d'Hôtes - Le Quatrième Mur,Bordeaux,FR,https://quatrieme-mur.com/,1,yes,yes,yes
+rest_1234,Le Pavillon des Boulevards,Bordeaux,FR,https://www.lepavillondesboulevards.fr,1,yes,yes,yes
+rest_1230,Le Pressoir d'Argent - Gordon Ramsay,Bordeaux,FR,https://bordeaux.intercontinental.com/le-pressoir-dargent-gordon-ramsay/,2,yes,yes,yes
+rest_1227,Maison Nouvelle,Bordeaux,FR,https://maison-nouvelle.fr/,2,yes,yes,yes
+rest_1237,Ressources,Bordeaux,FR,https://restaurantressources.com/,1,yes,yes,yes
+rest_1231,Soléna,Bordeaux,FR,https://solena-restaurant.com/,1,yes,yes,yes
+rest_1236,Tentazioni,Bordeaux,FR,https://tentazioni-bordeaux.com/,1,yes,yes,yes
+rest_1450,Lueurs,Bouchemaine,FR,https://lepetitserrant.com/lueurs/,1,yes,yes,yes
+rest_1232,Le Saint-James,Bouliac,FR,https://www.saintjames-bouliac.com,1,yes,yes,yes
+rest_1112,Maison Medard,Boulleret,FR,https://maisonmedard.com,1,yes,yes,yes
+rest_1193,La Ribaudière,Bourg-Charente,FR,https://laribaudiere.com/,1,yes,yes,yes
+rest_1451,Le Moulin de l'Abbaye,Brantôme,FR,https://www.moulinabbaye.com/,1,yes,yes,yes

@@ -1,0 +1,26 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_0997,Auguste,https://www.restaurantauguste.fr/,thefork,https://www.restaurantauguste.fr/,2026-12-04,confirmed,Réserver button opens a TheFork (lafourchette) booking module embedded on the site; phone 01 45 51 61 09 also given
+rest_0940,Automne,https://www.automne-akishige.com/,zenchef,https://www.automne-akishige.com/,2026-12-04,confirmed,Réservation button opens an embedded Zenchef widget (restaurant id 378189)
+rest_0986,Baieta,https://restaurant-baieta-paris.fr/en/reservation,thefork,https://restaurant-baieta-paris.fr/en,2026-12-04,confirmed,Reservation page embeds a TheFork widget; phone +33 1 42 02 59 19 also given
+rest_0971,Bellefeuille - Saint James Paris,https://widget.thefork.com/en/eb911c32-0652-46b5-8d24-0ca212d1ada0,thefork,https://www.saint-james-paris.com/en/bellefeuille.html,2026-12-04,confirmed,Book a table link; phone and bellefeuille@saint-james-paris.com also given
+rest_1426,Blanc,https://www.blanc-paris.com/en/reservation,thefork,https://www.blanc-paris.com/en/reservation,2026-12-04,confirmed,Reservation page embeds a TheFork booking widget; email info@blanc-paris.com for 1 guest or 7+
+rest_1042,Chakaiseki Akiyoshi,https://bookings.zenchef.com/results?rid=362817&pid=1001,zenchef,https://chakaiseki-akiyoshi.fr/reserve/,2026-12-04,confirmed,Email wabijaponparis@gmail.com as fallback per embedded Instagram post about booking problems
+rest_1033,Comice,https://module.lafourchette.com/fr_FR/module/337449-7a8ff,thefork,https://comice.paris/,2026-12-04,confirmed,Groups of 5 or more by email bonjour@comice.paris
+rest_0941,Contraste,https://widget.thefork.com/144c0f77-25c8-409a-968e-6abf6c6ec2ed,thefork,https://www.contraste.paris/,2026-12-04,confirmed,Also phone and email
+rest_0963,Datil,https://bookings.zenchef.com/results?rid=362323&pid=instagram,zenchef,https://www.datil-restaurant.fr/,2026-12-04,confirmed,
+rest_0980,David Toutain,https://widget.thefork.com/621aeb38-024e-4edd-b1e0-95666d17db2a,thefork,https://www.davidtoutain.com/,2026-12-04,confirmed,Also reservations@davidtoutain.com and phone
+rest_1023,Divellec,,,https://www.divellec-paris.fr/,2026-12-04,unclear,"No booking link; site shows closure notice (travaux, reopening planned September 2026). Phone +33 1 45 51 91 96 and email listed."
+rest_1027,Don Juan II,https://booking.donjuan2.fr/,own_site,https://donjuan2.yachtsdeparis.fr/reservation,2026-12-04,confirmed,Reserver link redirects to the operator own booking engine booking.donjuan2.fr (Yachts de Paris). Groups over 8 via +33 1 71 67 01 01 or quote request.
+rest_0967,Épicure,https://www.sevenrooms.com/reservations/epicure,sevenrooms,https://www.oetkerhotels.com/fr/hotels/le-bristol-paris/restaurants-bars/epicure/,2026-12-04,confirmed,
+rest_0966,Épisodes,https://bookings.zenchef.com/results?rid=363153,zenchef,https://www.episodes-paris.fr,2026-12-04,confirmed,
+rest_1530,ES,,phone_only,https://es-restaurant.fr/,2026-12-04,confirmed,Under 'Réservation' the site lists phone 01 45 51 25 74 and email contact@es-restaurant.fr; no online booking link.
+rest_1005,Espadon,https://www.ritzparis.com/fr/hotel/reservation-bars-restaurants/diner/restaurant-espadon,own_site,https://www.ritzparis.com/fr/hotel/paris/bars-restaurants/restaurant-espadon,2026-12-04,confirmed,Ritz Paris own reservation pages; also phone +33 1 43 16 33 74 and restauration@ritzparis.com
+rest_0959,FIEF,https://fiefrestaurant.fr/en/reservation,,https://fiefrestaurant.fr/en,2026-12-04,unclear,Own reservation page with an embedded widget whose provider did not show in the page text; site generator is Stride (centralapp)
+rest_0943,Fleur de Pavé,https://fleurdepave.com/en/reservation,thefork,https://fleurdepave.com/en,2026-12-04,confirmed,Own reservation page embeds the TheFork module (module.lafourchette.com)
+rest_0947,Frédéric Simonin,https://bookings.zenchef.com/results?rid=362507&pid=1001,zenchef,https://fredericsimonin.com/,2026-12-04,confirmed,
+rest_0962,Frenchie,https://bookings.zenchef.com/results?rid=357696,zenchef,https://www.frenchie-ruedunil.com/,2026-12-04,confirmed,Link from frenchie-ruedunil.com and the group portal
+rest_0983,Gaya par Pierre Gagnaire,https://restaurantgaya.com/pages/reservation,thefork,https://restaurantgaya.com/pages/reservation,2026-12-04,confirmed,TheFork (module.lafourchette.com) widget embedded on own page. Also phone and email. Bookings open two months ahead.
+rest_1030,Geoélia,https://geoelia.com/pages/reserver,thefork,https://geoelia.com/pages/reserver,2026-12-04,confirmed,TheFork (module.lafourchette.com) widget embedded on own page. Phone and email also accepted during opening hours.
+rest_0951,Géosmine,,,https://www.geosmine.com,2026-12-04,unclear,Site shows only a phone number (09 78 80 48 59) with no booking wording.
+rest_1002,Granite,https://widget.thefork.com/bee08826-6f28-42af-ab27-eb91dfb4c321,thefork,https://granite.paris/,2026-12-04,confirmed,"""Réservation assurée par TheFork."" Also phone and email."
+rest_1011,Guy Savoy,https://www.guysavoy.com/reservation/new,own_site,https://www.guysavoy.com/reservation/new,2026-12-04,confirmed,"Reservation request form, confirmed by the team; deposit may be requested."
