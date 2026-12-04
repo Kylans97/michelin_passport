@@ -5,7 +5,7 @@ Added to production on 2026-12-04, after the product owner approved the recommen
 ## 1. What was approved
 
 - The 14 rows marked "include" in the candidate file: E2-01 to E2-08 except E2-09, plus E2-10, E2-11, E2-12, E2-14, E2-15 and E2-16.
-- **Not applied:** E2-09 Le Mezo and E2-17 Ischgl (recommended to drop), and E2-13 Lörrach and E2-19 Budapest (left to the product owner, not decided yet). Sol over Gudhjem was held back before this step.
+- **Not applied:** E2-09 Le Mezo and E2-17 Ischgl (recommended to drop), and E2-13 Lörrach and E2-19 Budapest (the product owner decided on 2026-12-04 to leave them out). Sol over Gudhjem was held back before this step.
 
 ## 2. Just before writing
 
@@ -54,5 +54,4 @@ Every new row was read back from production with its links and tags, and all of 
 ## 6. Follow-ups found on the way
 
 - Aubergine (rest_1862) has an empty `property_name` although it is the restaurant of Hotel Vier Jahreszeiten Starnberg (scope rule 3). This is a catalogue fix for a separate pass, logged in the Michelin_Database changelog when it is made.
-- E2-13 Lörrach and E2-19 Budapest still wait for the product owner's decision.
 - The Sogrape dinner is on 10 December, so it is only in the app for six days.
