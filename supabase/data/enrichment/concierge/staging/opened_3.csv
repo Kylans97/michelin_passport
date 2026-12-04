@@ -1,0 +1,14 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_4220,Wils Bakery Café,,,,https://www.wilsbakerycafe.nl/wbchome,2026-12-04,unclear,"not stated. Site footer shows ""© Wils Bakery Café 2020"", which is not an opening statement; no press article found."
+rest_4263,Blossem,2023-03-23,day,"""dat restaurant opent donderdag 23 maart de deuren""",https://www.bredavandaag.nl/algemeen/algemeen/385214/restaurant-blossem-opent-de-deuren-in-het-ketelhuis-van-de-ou,2026-12-04,confirmed,"BredaVandaag, published 22 March 2023; Entree Magazine also says it opened end of March. Not stated on the venue site."
+rest_4410,Bistro LOF,,,,https://parcbroekhuizen.nl/eten-drinken/bistro-lof/,2026-12-04,unclear,"not stated. Site only says chef Zoë Jonker has led the kitchen since summer 2025, which is not the opening date."
+rest_4264,Pikaar,,,,https://www.derestaurantkrant.nl/cas-pikaar-sluit-pikaar-en-begint-opnieuw-een-michelinster-is-niet-meer-het-doel,2026-12-04,unclear,"not stated. De RestaurantKrant (25 June 2025) says Pikaar in Hilvarenbeek closes 24 August and the couple hoped to open in Riethoven in mid September; that is a plan, not a confirmed opening date."
+rest_4258,Bar Berta,,,,https://barberta.nl/bar-berta/,2026-12-04,unclear,not stated
+rest_4259,Louise Petit,,,,https://www.louisepetitrestaurant.com/,2026-12-04,unclear,not stated
+rest_4409,Bar Bet,,,,https://bar-bet.nl/,2026-12-04,unclear,not stated. Only an aggregator (wijn-parade) says early 2024; not used.
+rest_4408,Jus & Pepper,2024-03-01,month,"""in maart opende het nieuwe restaurant Jus & Pepper er de deuren""",https://www.duic.nl/algemeen/algemeen/55286/utrecht-volgens-tjade-en-patty-van-jus-pepper-op-de-lange-nieuwstraat-in-utrecht,2026-12-04,confirmed,"DUIC article published 15 June 2024, so March refers to March 2024. Not stated on the venue site."
+rest_4265,Roze Gastro,,,,https://rozegastro.no/,2026-12-04,unclear,not stated
+rest_4243,Bono Lisboa,,,,https://www.bonolisboa.com/,2026-12-04,unclear,"not stated. Only an Instagram post mentions ""cinco anos""; not a reputable press source."
+rest_4242,Da Noi,,,,https://www.danoilisboa.com/,2026-12-04,unclear,not stated
+rest_4241,Familjen,2025-03-14,day,"""O espaço foi inaugurado a 14 de março.""",https://www.nit.pt/comida/restaurantes/o-novo-restaurante-de-uma-familia-norueguesa-que-serve-peixe-fresco-e-pratos-simples,2026-12-04,confirmed,"NiT article published 8 May 2025, same address (Rua do Machadinho 56), so 14 March is 2025. Not stated on the venue site."
+rest_4240,Skizzo,,,,https://www.skizzolisboa.com/,2026-12-04,unclear,"not stated. Site only says the last 4 years were a learning process, no date."

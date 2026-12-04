@@ -1,0 +1,12 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_4255,Fyr,,,,https://www.restaurantfyr.nl/about,2026-12-04,unclear,"not stated. Venue site gives no opening date; one press search found only blogs and social posts, none naming the date."
+rest_4222,Hatsune,,,,https://hatsune-ams.nl/,2026-12-04,unclear,not stated. Venue site gives no opening date; one press search found only reviews and social posts.
+rest_4218,John Dory,,,,https://johndory.nl/about,2026-12-04,unclear,not stated. About page mentions only the building (warehouse from 1680). Press not searched.
+rest_4229,Kai,,,,https://kaiamsterdam.nl/,2026-12-04,unclear,not stated. Venue site gives no opening date; one press search found nothing.
+rest_4287,KID,,,,https://kidamsterdam.com/,2026-12-04,unclear,not stated. Venue site gives no opening date. Press not searched.
+rest_4208,Mont Blanc,,,,https://www.restaurantmontblanc.nl/home,2026-12-04,unclear,"not stated. Site says the owners opened their first restaurant in Montmin in 2010 and Bistrot des Alpes in 2015, but gives no year for Mont Blanc itself. Press not searched."
+rest_4219,Oocker,,,,https://www.oockeramsterdam.nl/,2026-12-04,unclear,not stated. Site mentions Wine Bar of the Year 2023 and 2024 only. Press not searched.
+rest_4235,Roux,,,,https://www.restaurantroux.nl/,2026-12-04,unclear,not stated. Venue site gives no opening date; one press search found no reputable article naming it.
+rest_4256,Sushi Misaki,,,,https://sushi-misaki.com/locations/amsterdam/,2026-12-04,unclear,not stated. Venue site gives no opening date; one press search found nothing usable.
+rest_4257,Tewatashi Sushi,2024-10-08,day,"set to officially open its doors on October 8th, 2024",https://tewatashi.boo.jp/files/TEWATASHI_PR.pdf,2026-12-04,unclear,"Pre opening press release (venue own PR, hosted on tewatashi.boo.jp) announcing a planned date at Govert Flinckstraat 326HS, De Pijp. It does not confirm the opening happened that day; the venue site itself only says it opened as a sushi counter. Held back."
+rest_4291,Toet,,,,https://www.toetamsterdam.nl/,2026-12-04,unclear,not stated. Venue site gives no opening date; one press search found only social posts.

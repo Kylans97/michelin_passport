@@ -71,7 +71,13 @@ after, never instead): the member's answers **filter**, the signals
 - In the chosen cuisine families, when chosen.
 - In the chosen place: a city, within a radius of a point (40 km by
   default), or a country.
-- A vegetarian or vegan menu, when asked.
+- A vegetarian or vegan menu: when asked, and otherwise from the
+  member's own dietary preference (see below). A vegetarian route is a
+  vegetarian menu, a fully vegetarian or vegan restaurant, MICHELIN's
+  vegetarian or vegan label, or a venue that states it adapts for
+  vegetarians (`vegetarian_on_request`); a vegan route needs a vegan menu,
+  a fully vegan restaurant or the vegan label. The screen can still ask
+  for everything with an explicit "no".
 - Never a place the member blocked or reported (none of these exists yet;
   the function leaves room).
 
@@ -81,7 +87,7 @@ after, never instead): the member's answers **filter**, the signals
 |---|---|---|
 | **Friends** | A friend recommended it (`venue_recommendations`, readable to friends by name); a friend visited it with 8.5 or more and shared the visit with friends; a friend saved it | 0.30 |
 | **Members** | The members' rating of the place: the average of visits shared with friends (never private ones), pulled towards the overall average until there are enough (a shrunk mean, 5 visits to count fully); recommendation count (3 or more, as today); saved by 3 or more members | 0.20 |
-| **Fit** | How strongly it fits the mood (rule met, editorial yes, later member mood votes) and the member's usual level and cuisines (the For you likeness) | 0.20 |
+| **Fit** | Where the member already dined: their usual level (the median of their visits, one step up with the fine dining interest) and the cuisines of places they rated 8.5 or more (the same cuisine counts most, the same family less); their cuisine families from the profile; their interests (wine and pairings, natural wine, cocktails, private dining, a chef's table, farm to table, stars for fine dining) | 0.20 |
 | **Guides and editors** | Stars, Keys, The World's 50 Best, Gault&Millau, the Selection, an editor's note; capped, as in For you | 0.15 |
 | **Ready to go** | Hours known, a price band, a booking link: the concierge prefers places it can fully answer for | 0.10 |
 | **Fresh** | Opened in the last twelve months, an upcoming event | 0.05 |
@@ -95,10 +101,23 @@ The weights are a starting point, kept in one place in the function so
 they can be tuned against what members open and save (usage tracking
 already records Discover).
 
+### The member's dietary preference
+
+Product owner, 2026-12-04: "it should also use where the user already
+dined and what interest they have in cuisines and the dietary restrictions
+they have". No profile field for this existed. A new table,
+`member_dietary_preferences`, holds vegetarian or vegan, the two the
+catalogue can honour today; it is readable and writable only by the member
+themselves (RLS on their own row), not on the profile, which friends can
+read. Allergies, gluten free and pescatarian are left out on purpose until
+venues carry matching facts; allergies are health data and need their own
+decision.
+
 ### Why this place
 
 Each suggestion carries one short reason, from its strongest signal:
 "Recommended by Sophie", "Sophie and Daan loved it", "Members rate it 9.1",
+"Like Tacite, which you loved",
 "Candlelit and intimate", "Two MICHELIN stars", "Opened in May". For you
 dropped its reason lines (2026-12-02, "For you betekent eigenlijk al dat er
 een link is"); here, with three to five answers to a question the member

@@ -1,0 +1,42 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_4234,Élan,1,1,17:30,21:45,https://elanamsterdam.nl/elan/,2026-12-04,confirmed,"Site: Donderdag t/m maandag diner vanaf 17:30, de keuken sluit om 21:45; closes_at is the stated kitchen closing time, not a door closing time."
+rest_4234,Élan,4,1,17:30,21:45,https://elanamsterdam.nl/elan/,2026-12-04,confirmed,"Site: Donderdag t/m maandag diner vanaf 17:30, de keuken sluit om 21:45; closes_at is the stated kitchen closing time, not a door closing time."
+rest_4234,Élan,5,1,17:30,21:45,https://elanamsterdam.nl/elan/,2026-12-04,confirmed,"Site: Donderdag t/m maandag diner vanaf 17:30, de keuken sluit om 21:45; closes_at is the stated kitchen closing time, not a door closing time."
+rest_4234,Élan,6,1,12:00,15:00,https://elanamsterdam.nl/elan/,2026-12-04,confirmed,Site: Op zaterdag en zondag ook lunch van 12:00 tot 15:00.
+rest_4234,Élan,6,2,17:30,21:45,https://elanamsterdam.nl/elan/,2026-12-04,confirmed,"Site: Donderdag t/m maandag diner vanaf 17:30, de keuken sluit om 21:45; closes_at is the stated kitchen closing time, not a door closing time."
+rest_4234,Élan,7,1,12:00,15:00,https://elanamsterdam.nl/elan/,2026-12-04,confirmed,Site: Op zaterdag en zondag ook lunch van 12:00 tot 15:00.
+rest_4234,Élan,7,2,17:30,21:45,https://elanamsterdam.nl/elan/,2026-12-04,confirmed,"Site: Donderdag t/m maandag diner vanaf 17:30, de keuken sluit om 21:45; closes_at is the stated kitchen closing time, not a door closing time."
+rest_4236,Enoteca Capri,,,,,https://enotecacapri.nl/contact/,2026-12-04,unclear,"Site prints only reservation times (Reserveringstijden ma t/m za 16:00 tot 22:00), not opening hours; walk-ins also taken. Also says Sunday closed, open for lunch and early dinner from Sunday 3 January, no times given. Held back."
+rest_4255,Fyr,2,1,18:00,22:00,https://www.restaurantfyr.nl/,2026-12-04,confirmed,Site: TUE - SAT 18:00 - 22:00.
+rest_4255,Fyr,3,1,18:00,22:00,https://www.restaurantfyr.nl/,2026-12-04,confirmed,Site: TUE - SAT 18:00 - 22:00.
+rest_4255,Fyr,4,1,18:00,22:00,https://www.restaurantfyr.nl/,2026-12-04,confirmed,Site: TUE - SAT 18:00 - 22:00.
+rest_4255,Fyr,5,1,12:00,15:00,https://www.restaurantfyr.nl/,2026-12-04,confirmed,Site: FRI - SAT 12:00 - 15:00 lunch.
+rest_4255,Fyr,5,2,18:00,22:00,https://www.restaurantfyr.nl/,2026-12-04,confirmed,Site: TUE - SAT 18:00 - 22:00.
+rest_4255,Fyr,6,1,12:00,15:00,https://www.restaurantfyr.nl/,2026-12-04,confirmed,Site: FRI - SAT 12:00 - 15:00 lunch.
+rest_4255,Fyr,6,2,18:00,22:00,https://www.restaurantfyr.nl/,2026-12-04,confirmed,Site: TUE - SAT 18:00 - 22:00.
+rest_4222,Hatsune,,,,,https://hatsune-ams.nl/,2026-12-04,unclear,"Conflict on the same page: one hours block says lunch TUE - THU 11:30 - 14:00, another says lunch MON - THU 11:30 - 14:00 (last order or last entry 13:45). Dinner TUE - SAT 18:00 - 22:00 is consistent in both. Held back per the conflict rule."
+rest_4218,John Dory,,,,,https://johndory.nl/,2026-12-04,unclear,Site gives only start times: restaurant woensdag tot en met zaterdag vanaf 18.00 uur; no closing time printed. Bar hours separate. Not invented.
+rest_4231,Kaagman & Kortekaas,2,1,18:00,22:00,https://kaagmanenkortekaas.nl/,2026-12-04,confirmed,Site: Keuken geopend dinsdag-zaterdag 18.00-22.00 (kitchen hours). Same page says ordering until half past nine at the latest.
+rest_4231,Kaagman & Kortekaas,3,1,18:00,22:00,https://kaagmanenkortekaas.nl/,2026-12-04,confirmed,Site: Keuken geopend dinsdag-zaterdag 18.00-22.00 (kitchen hours). Same page says ordering until half past nine at the latest.
+rest_4231,Kaagman & Kortekaas,4,1,18:00,22:00,https://kaagmanenkortekaas.nl/,2026-12-04,confirmed,Site: Keuken geopend dinsdag-zaterdag 18.00-22.00 (kitchen hours). Same page says ordering until half past nine at the latest.
+rest_4231,Kaagman & Kortekaas,5,1,18:00,22:00,https://kaagmanenkortekaas.nl/,2026-12-04,confirmed,Site: Keuken geopend dinsdag-zaterdag 18.00-22.00 (kitchen hours). Same page says ordering until half past nine at the latest.
+rest_4231,Kaagman & Kortekaas,6,1,18:00,22:00,https://kaagmanenkortekaas.nl/,2026-12-04,confirmed,Site: Keuken geopend dinsdag-zaterdag 18.00-22.00 (kitchen hours). Same page says ordering until half past nine at the latest.
+rest_4208,Mont Blanc,2,1,18:00,23:30,https://www.restaurantmontblanc.nl/home,2026-12-04,confirmed,Site: Diner vanaf 18:00-23:30 dinsdag tot en met zaterdag.
+rest_4208,Mont Blanc,3,1,18:00,23:30,https://www.restaurantmontblanc.nl/home,2026-12-04,confirmed,Site: Diner vanaf 18:00-23:30 dinsdag tot en met zaterdag.
+rest_4208,Mont Blanc,4,1,18:00,23:30,https://www.restaurantmontblanc.nl/home,2026-12-04,confirmed,Site: Diner vanaf 18:00-23:30 dinsdag tot en met zaterdag.
+rest_4208,Mont Blanc,5,1,18:00,23:30,https://www.restaurantmontblanc.nl/home,2026-12-04,confirmed,Site: Diner vanaf 18:00-23:30 dinsdag tot en met zaterdag.
+rest_4208,Mont Blanc,6,1,18:00,23:30,https://www.restaurantmontblanc.nl/home,2026-12-04,confirmed,Site: Diner vanaf 18:00-23:30 dinsdag tot en met zaterdag.
+rest_4219,Oocker,1,1,15:00,23:00,https://www.oockeramsterdam.nl/,2026-12-04,confirmed,Wine bar opening hours as printed: Maandag 15.00 - 23.00.
+rest_4219,Oocker,2,1,16:30,23:00,https://www.oockeramsterdam.nl/,2026-12-04,confirmed,Wine bar opening hours as printed: Di to Do 16.30 - 23.00.
+rest_4219,Oocker,3,1,16:30,23:00,https://www.oockeramsterdam.nl/,2026-12-04,confirmed,Wine bar opening hours as printed: Di to Do 16.30 - 23.00.
+rest_4219,Oocker,4,1,16:30,23:00,https://www.oockeramsterdam.nl/,2026-12-04,confirmed,Wine bar opening hours as printed: Di to Do 16.30 - 23.00.
+rest_4219,Oocker,5,1,15:00,00:00,https://www.oockeramsterdam.nl/,2026-12-04,confirmed,Wine bar opening hours as printed: Vr to Za 15.00 - 00.00 (closes at midnight).
+rest_4219,Oocker,6,1,15:00,00:00,https://www.oockeramsterdam.nl/,2026-12-04,confirmed,Wine bar opening hours as printed: Vr to Za 15.00 - 00.00 (closes at midnight).
+rest_1841,Petit Péché,,,,,https://www.petitpecheamsterdam.nl/,2026-12-04,unclear,"Amsterdam: donderdag, vrijdag, zaterdag 18:00 - sluit (open until close, no closing time). Seasonal: Amsterdam November to April, Zandvoort beach location (Outpost) May to September. Not invented."
+rest_4221,Remouillage,4,1,18:30,22:00,https://cafe.remouillage.com/,2026-12-04,confirmed,"Site (text in the page info panel): thursday to saturday, 18:30 to 22:00. Christmas break 24 December to 6 January, back 7 January 2027."
+rest_4221,Remouillage,5,1,18:30,22:00,https://cafe.remouillage.com/,2026-12-04,confirmed,"Site (text in the page info panel): thursday to saturday, 18:30 to 22:00. Christmas break 24 December to 6 January, back 7 January 2027."
+rest_4221,Remouillage,6,1,18:30,22:00,https://cafe.remouillage.com/,2026-12-04,confirmed,"Site (text in the page info panel): thursday to saturday, 18:30 to 22:00. Christmas break 24 December to 6 January, back 7 January 2027."
+rest_4256,Sushi Misaki,,,,,https://sushi-misaki.com/locations/amsterdam/,2026-12-04,unclear,"Site lists two dinner seatings daily at 17:30 and 20:00, Monday to Sunday, but no closing time, and says opening days can change from week to week. Not invented."
+rest_4227,Sushi Oodo,,,,,https://sushioodo.com/,2026-12-04,unclear,"Not stated: the site shows only address, email and phone; no hours anywhere on the page or its search index."
+rest_1840,Tacite,,,,,https://tacite.nl/,2026-12-04,unclear,"Site names days without times: lunch donderdag t/m zaterdag, diner woensdag t/m zaterdag. Not invented."
+rest_4257,Tewatashi Sushi,,,,,https://tewatashi.nl/,2026-12-04,unclear,Site gives seating times only: Tuesday to Saturday omakase dinner 18:00 | 20:30; Sunday and Monday events announced on Instagram. No closing time. Not invented.

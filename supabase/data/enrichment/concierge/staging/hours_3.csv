@@ -1,0 +1,49 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_4230,Toscanini,,,,,https://restauranttoscanini.nl/,2026-12-04,unclear,"Site prints reservation times only (Mon to Thu 18:00 to 21:30; Fri and Sat 12:00 to 14:00 and 18:00 to 21:30; Sun closed) and says the kitchen closes half an hour after the last reservation. No opening or closing time printed, so no rows. Closed 25 Dec to 3 Jan."
+rest_4223,Umeno,3,1,19:00,23:00,https://www.restaurant-umeno.com/,2026-12-04,confirmed,Wednesday to Saturday 19:00 to 23:00 on homepage
+rest_4223,Umeno,4,1,19:00,23:00,https://www.restaurant-umeno.com/,2026-12-04,confirmed,Wednesday to Saturday 19:00 to 23:00 on homepage
+rest_4223,Umeno,5,1,19:00,23:00,https://www.restaurant-umeno.com/,2026-12-04,confirmed,Wednesday to Saturday 19:00 to 23:00 on homepage
+rest_4223,Umeno,6,1,19:00,23:00,https://www.restaurant-umeno.com/,2026-12-04,confirmed,Wednesday to Saturday 19:00 to 23:00 on homepage
+rest_4223,Umeno,7,1,18:00,22:00,https://www.restaurant-umeno.com/,2026-12-04,confirmed,Sunday 18:00 to 22:00 on homepage
+rest_4290,Vis aan de Schelde,1,1,12:00,14:30,https://visaandeschelde.nl/contact/,2026-12-04,confirmed,"Kitchen hours (Openingstijden keuken), lunch"
+rest_4290,Vis aan de Schelde,1,2,17:30,22:00,https://visaandeschelde.nl/contact/,2026-12-04,confirmed,"Kitchen hours (Openingstijden keuken), dinner"
+rest_4290,Vis aan de Schelde,2,1,12:00,14:30,https://visaandeschelde.nl/contact/,2026-12-04,confirmed,"Kitchen hours (Openingstijden keuken), lunch"
+rest_4290,Vis aan de Schelde,2,2,17:30,22:00,https://visaandeschelde.nl/contact/,2026-12-04,confirmed,"Kitchen hours (Openingstijden keuken), dinner"
+rest_4290,Vis aan de Schelde,3,1,12:00,14:30,https://visaandeschelde.nl/contact/,2026-12-04,confirmed,"Kitchen hours (Openingstijden keuken), lunch"
+rest_4290,Vis aan de Schelde,3,2,17:30,22:00,https://visaandeschelde.nl/contact/,2026-12-04,confirmed,"Kitchen hours (Openingstijden keuken), dinner"
+rest_4290,Vis aan de Schelde,4,1,12:00,14:30,https://visaandeschelde.nl/contact/,2026-12-04,confirmed,"Kitchen hours (Openingstijden keuken), lunch"
+rest_4290,Vis aan de Schelde,4,2,17:30,22:00,https://visaandeschelde.nl/contact/,2026-12-04,confirmed,"Kitchen hours (Openingstijden keuken), dinner"
+rest_4290,Vis aan de Schelde,5,1,12:00,14:30,https://visaandeschelde.nl/contact/,2026-12-04,confirmed,"Kitchen hours (Openingstijden keuken), lunch"
+rest_4290,Vis aan de Schelde,5,2,17:30,22:00,https://visaandeschelde.nl/contact/,2026-12-04,confirmed,"Kitchen hours (Openingstijden keuken), dinner"
+rest_4290,Vis aan de Schelde,6,1,17:30,22:00,https://visaandeschelde.nl/contact/,2026-12-04,confirmed,"Kitchen hours, Saturday dinner only; Saturday lunch is ""op aanvraag"" (on request) so no lunch row"
+rest_4290,Vis aan de Schelde,7,1,12:00,20:00,https://visaandeschelde.nl/contact/,2026-12-04,confirmed,"Kitchen hours, Sunday all day 12:00 to 20:00"
+rest_4220,Wils Bakery Café,,,,,https://www.wilsbakerycafe.nl/wbchome,2026-12-04,unclear,"Site gives start times only: lunch Monday to Sunday from 12:00, dinner Monday to Saturday from 17:30. No closing time printed, so no rows."
+rest_4239,Wolf Atelier,2,1,18:00,01:00,https://www.wolfatelier.nl/,2026-12-04,confirmed,Dinner Tuesday to Saturday 18:00 to 01:00 (closes after midnight)
+rest_4239,Wolf Atelier,3,1,18:00,01:00,https://www.wolfatelier.nl/,2026-12-04,confirmed,Dinner Tuesday to Saturday 18:00 to 01:00 (closes after midnight)
+rest_4239,Wolf Atelier,4,1,18:00,01:00,https://www.wolfatelier.nl/,2026-12-04,confirmed,Dinner Tuesday to Saturday 18:00 to 01:00 (closes after midnight)
+rest_4239,Wolf Atelier,5,1,18:00,01:00,https://www.wolfatelier.nl/,2026-12-04,confirmed,Dinner Tuesday to Saturday 18:00 to 01:00 (closes after midnight)
+rest_4239,Wolf Atelier,6,1,12:00,16:30,https://www.wolfatelier.nl/,2026-12-04,confirmed,Lunch Saturday 12:00 to 16:30
+rest_4239,Wolf Atelier,6,2,18:00,01:00,https://www.wolfatelier.nl/,2026-12-04,confirmed,Dinner Saturday 18:00 to 01:00 (closes after midnight)
+rest_4410,Bistro LOF,,,,,https://parcbroekhuizen.nl/eten-drinken/bistro-lof/,2026-12-04,unclear,"Bistro LOF page says open Monday to Sunday from 12:00, lunch walk in until 14:00, with no closing time. The estate info page (https://parcbroekhuizen.nl/informatie-pagina/) lists lunch 12.00 to 14.00 and dinner 18.00 to 20.00, which does not match the first page and may be seating times. Held back as unclear."
+rest_4224,Héroine,,,,,https://restaurantheroine.nl/contact/,2026-12-04,unclear,"Lunch Saturday and Sunday 12 to 16 (other days on request); dinner Monday to Sunday ""vanaf 18 uur"" with no closing time. Dinner end not printed, so no rows."
+rest_4259,Louise Petit,,,,,https://www.louisepetitrestaurant.com/,2026-12-04,unclear,"Wednesday to Sunday, lunch 12:00 to 15:00, dinner ""18:00 till late"". Dinner closing time not printed, so no rows rather than lunch only."
+rest_4409,Bar Bet,,,,,https://bar-bet.nl/,2026-12-04,unclear,"Site lists opening times only (Mon to Fri 17:00, Sat and Sun 15:00, dinner from 17:00) and says closing depends on the evening. No closing time, so no rows."
+rest_4265,Roze Gastro,2,1,17:00,22:00,https://rozegastro.no/,2026-12-04,confirmed,"Homepage header ""tue-sat 17-22""; Nov and Dec run two seatings (17:00 to 19:45, 20:00 to closing)"
+rest_4265,Roze Gastro,3,1,17:00,22:00,https://rozegastro.no/,2026-12-04,confirmed,"Homepage header ""tue-sat 17-22""; Nov and Dec run two seatings (17:00 to 19:45, 20:00 to closing)"
+rest_4265,Roze Gastro,4,1,17:00,22:00,https://rozegastro.no/,2026-12-04,confirmed,"Homepage header ""tue-sat 17-22""; Nov and Dec run two seatings (17:00 to 19:45, 20:00 to closing)"
+rest_4265,Roze Gastro,5,1,17:00,22:00,https://rozegastro.no/,2026-12-04,confirmed,"Homepage header ""tue-sat 17-22""; Nov and Dec run two seatings (17:00 to 19:45, 20:00 to closing)"
+rest_4265,Roze Gastro,6,1,17:00,22:00,https://rozegastro.no/,2026-12-04,confirmed,"Homepage header ""tue-sat 17-22""; Nov and Dec run two seatings (17:00 to 19:45, 20:00 to closing)"
+rest_4265,Roze Gastro,7,1,16:00,20:00,https://rozegastro.no/,2026-12-04,confirmed,"Homepage header ""sun 16-20"""
+rest_4243,Bono Lisboa,1,1,18:00,23:30,https://www.bonolisboa.com/,2026-12-04,confirmed,"""Daily, from 18h to 23h30"""
+rest_4243,Bono Lisboa,2,1,18:00,23:30,https://www.bonolisboa.com/,2026-12-04,confirmed,"""Daily, from 18h to 23h30"""
+rest_4243,Bono Lisboa,3,1,18:00,23:30,https://www.bonolisboa.com/,2026-12-04,confirmed,"""Daily, from 18h to 23h30"""
+rest_4243,Bono Lisboa,4,1,18:00,23:30,https://www.bonolisboa.com/,2026-12-04,confirmed,"""Daily, from 18h to 23h30"""
+rest_4243,Bono Lisboa,5,1,18:00,23:30,https://www.bonolisboa.com/,2026-12-04,confirmed,"""Daily, from 18h to 23h30"""
+rest_4243,Bono Lisboa,6,1,18:00,23:30,https://www.bonolisboa.com/,2026-12-04,confirmed,"""Daily, from 18h to 23h30"""
+rest_4243,Bono Lisboa,7,1,18:00,23:30,https://www.bonolisboa.com/,2026-12-04,confirmed,"""Daily, from 18h to 23h30"""
+rest_4225,Ofício,2,1,18:00,00:00,https://www.paradigma.pt/venues/oficio-lisboa,2026-12-04,confirmed,"""Aberto: 3a Feira a Sábado 18h - 00h""; 00:00 means closing at midnight"
+rest_4225,Ofício,3,1,18:00,00:00,https://www.paradigma.pt/venues/oficio-lisboa,2026-12-04,confirmed,"""Aberto: 3a Feira a Sábado 18h - 00h""; 00:00 means closing at midnight"
+rest_4225,Ofício,4,1,18:00,00:00,https://www.paradigma.pt/venues/oficio-lisboa,2026-12-04,confirmed,"""Aberto: 3a Feira a Sábado 18h - 00h""; 00:00 means closing at midnight"
+rest_4225,Ofício,5,1,18:00,00:00,https://www.paradigma.pt/venues/oficio-lisboa,2026-12-04,confirmed,"""Aberto: 3a Feira a Sábado 18h - 00h""; 00:00 means closing at midnight"
+rest_4225,Ofício,6,1,18:00,00:00,https://www.paradigma.pt/venues/oficio-lisboa,2026-12-04,confirmed,"""Aberto: 3a Feira a Sábado 18h - 00h""; 00:00 means closing at midnight"
+rest_4240,Skizzo,,,,,https://www.skizzolisboa.com/reservations,2026-12-04,unclear,No opening hours printed on the site; reservations page only mentions bookings after 23H run until closing time. No rows.

@@ -25,10 +25,18 @@
 -- 4. restaurant_moods: the moods each open restaurant fits, from the rules
 --    in MOOD_SEARCH_PLAN.md plus the overrides. A view, so a rule can
 --    change without touching data. Unknown features never make a match.
--- 5. get_concierge_suggestions(...): filters (mood, cuisine families,
---    place, vegetarian or vegan), then ranks by friends, members, fit,
---    guides, readiness and freshness, and returns a few places with one
---    reason each. SECURITY DEFINER because members' totals span rows the
+-- 5. member_dietary_preferences: a member's own dietary preference
+--    (vegetarian or vegan for now, the two the catalogue can honour).
+--    Readable and writable only by the member: not on the profile, which
+--    friends can read. Product owner, 2026-12-04: "it should also use
+--    where the user already dined and what interest they have in cuisines
+--    and the dietary restrictions they have".
+-- 6. get_concierge_suggestions(...): filters (mood, cuisine families,
+--    place, vegetarian or vegan, by default from the member's own
+--    preference), then ranks by friends, members, fit (where the member
+--    already dined and loved it, their usual level, their cuisine families
+--    and interests), guides, readiness and freshness, and returns a few
+--    places with one reason each. SECURITY DEFINER because members' totals span rows the
 --    caller cannot read; it returns places, scores and a reason, never
 --    another member's rows. Private visits are never read. A non-friend
 --    count is never below 3. Execute revoked from public and anon here,
@@ -95,7 +103,8 @@ insert into public.venue_feature_kinds (feature, value_kind, choices) values
   ('fully_vegetarian',     'yes_no', null),
   ('fully_vegan',          'yes_no', null),
   ('vegetarian_menu',      'yes_no', null),
-  ('vegan_menu',           'yes_no', null);
+  ('vegan_menu',           'yes_no', null),
+  ('vegetarian_on_request', 'yes_no', null);
 
 alter table public.venue_feature_kinds enable row level security;
 create policy venue_feature_kinds_read on public.venue_feature_kinds
@@ -285,7 +294,23 @@ select o.venue_id, o.mood, 'editorial'::text
 revoke all on table public.restaurant_moods from public, anon, authenticated;
 grant select on public.restaurant_moods to anon, authenticated;
 
--- ── 5. get_concierge_suggestions ─────────────────────────────────────
+-- ── 5. member_dietary_preferences ─────────────────────────────────────
+
+create table public.member_dietary_preferences (
+  user_id    uuid primary key references public.profiles (id) on delete cascade,
+  diet       text not null check (diet in ('vegetarian', 'vegan')),
+  updated_at timestamptz not null default now()
+);
+
+alter table public.member_dietary_preferences enable row level security;
+create policy member_dietary_preferences_own on public.member_dietary_preferences
+  for all to authenticated
+  using (user_id = auth.uid())
+  with check (user_id = auth.uid());
+revoke all on table public.member_dietary_preferences from public, anon, authenticated;
+grant select, insert, update, delete on public.member_dietary_preferences to authenticated;
+
+-- ── 6. get_concierge_suggestions ─────────────────────────────────────
 --
 -- Weights (CONCIERGE_PLAN.md, a starting point): friends 0.30, members
 -- 0.20, fit 0.20, guides 0.15, ready 0.10, fresh 0.05, availability 0
@@ -294,7 +319,8 @@ grant select on public.restaurant_moods to anon, authenticated;
 --
 -- reason_kind, strongest first: friend_recommended (reason_ref = the
 -- friend's user id), friends_loved (ref = one friend, value = how many),
--- members_rate (value = the members' rating, from 3 visits), mood (ref =
+-- members_rate (value = the members' rating, from 3 visits), like_loved
+-- (ref = the member's own loved restaurant of the same cuisine), mood (ref =
 -- the mood), stars (value), worlds_50_best, selection, opened (ref = the
 -- opening date). The app turns these into one short line.
 
@@ -306,8 +332,8 @@ create or replace function public.get_concierge_suggestions(
   p_lat             double precision default null,
   p_lng             double precision default null,
   p_radius_km       numeric default 40,
-  p_vegetarian      boolean default false,
-  p_vegan           boolean default false,
+  p_vegetarian      boolean default null,
+  p_vegan           boolean default null,
   p_limit           integer default 5
 )
 returns table (
@@ -326,6 +352,9 @@ as $$
 declare
   v_caller uuid := auth.uid();
   v_prior  numeric;
+  v_diet   text;
+  v_veg    boolean;
+  v_vegan  boolean;
 begin
   if v_caller is null then
     raise exception 'not signed in';
@@ -337,6 +366,12 @@ begin
     raise exception 'a point needs both latitude and longitude';
   end if;
 
+  -- Dietary: an explicit answer wins; otherwise the member's own
+  -- preference. Vegan implies a vegan route, vegetarian a vegetarian one.
+  select d.diet into v_diet from public.member_dietary_preferences d where d.user_id = v_caller;
+  v_vegan := coalesce(p_vegan, v_diet = 'vegan', false);
+  v_veg   := coalesce(p_vegetarian, v_diet = 'vegetarian', false) and not v_vegan;
+
   -- The overall rating of visits shared with friends, the value a place
   -- with few visits is pulled towards. Private visits are never read.
   select coalesce(avg(v.rating), 8.0) into v_prior
@@ -346,7 +381,7 @@ begin
   return query execute $q$
   with cand as (
     select r.id, coalesce(r.michelin_stars, 0) as stars, r.opened_on, r.opened_on_precision,
-           r.booking_url,
+           r.booking_url, r.cuisine_id,
            (select f.slug from public.cuisines c join public.cuisine_families f on f.id = c.family_id
              where c.id = r.cuisine_id) as main_family
       from public.restaurants r
@@ -368,7 +403,8 @@ begin
              ($7 * 1000)::double precision))
        and (not $8 or exists (select 1 from public.venue_features vf
                                where vf.venue_type = 'restaurant' and vf.venue_id = r.id
-                                 and vf.feature in ('vegetarian_menu', 'fully_vegetarian', 'vegan_menu', 'fully_vegan')
+                                 and vf.feature in ('vegetarian_menu', 'fully_vegetarian', 'vegan_menu',
+                                                    'fully_vegan', 'vegetarian_on_request')
                                  and vf.value = 'yes')
                      or exists (select 1 from public.restaurant_cuisines rc join public.cuisines c on c.id = rc.cuisine_id
                                  where rc.restaurant_id = r.id and c.name in ('Vegetarian', 'Vegan')))
@@ -380,6 +416,7 @@ begin
   ),
   me as (
     select coalesce(p.cuisine_families, '{}') as families,
+           coalesce(p.interests, '{}') as interests,
            (select percentile_disc(0.5) within group (order by
                      case when coalesce(r2.michelin_stars, 0) >= 2 then 2
                           when coalesce(r2.michelin_stars, 0) = 1 then 1 else 0 end)
@@ -389,7 +426,11 @@ begin
                    from public.visits v join public.restaurants r2 on r2.id = v.entity_id
                    join public.cuisines c on c.id = r2.cuisine_id
                    join public.cuisine_families f on f.id = c.family_id
-                  where v.user_id = $11 and v.entity_type = 'restaurant' and v.rating >= 8.5) as loved_families
+                  where v.user_id = $11 and v.entity_type = 'restaurant' and v.rating >= 8.5) as loved_families,
+           array(select distinct r2.cuisine_id
+                   from public.visits v join public.restaurants r2 on r2.id = v.entity_id
+                  where v.user_id = $11 and v.entity_type = 'restaurant' and v.rating >= 8.5
+                    and r2.cuisine_id is not null) as loved_cuisines
       from public.profiles p where p.id = $11
   ),
   sig as (
@@ -432,6 +473,24 @@ begin
       -- Ready to go.
       exists (select 1 from public.restaurant_opening_hours h where h.restaurant_id = c.id) as has_hours,
       exists (select 1 from public.restaurant_price_bands pb where pb.restaurant_id = c.id) as has_band,
+      -- For the member's interests.
+      exists (select 1 from public.venue_features vf where vf.venue_type = 'restaurant' and vf.venue_id = c.id
+               and vf.feature in ('sommelier', 'natural_wine_focus') and vf.value = 'yes') as wine_led,
+      exists (select 1 from public.venue_features vf where vf.venue_type = 'restaurant' and vf.venue_id = c.id
+               and vf.feature = 'natural_wine_focus' and vf.value = 'yes') as natural_wine,
+      exists (select 1 from public.venue_features vf where vf.venue_type = 'restaurant' and vf.venue_id = c.id
+               and vf.feature = 'cocktail_bar' and vf.value = 'yes') as cocktails,
+      exists (select 1 from public.venue_features vf where vf.venue_type = 'restaurant' and vf.venue_id = c.id
+               and vf.feature = 'private_room' and vf.value = 'yes') as private_room,
+      exists (select 1 from public.venue_features vf where vf.venue_type = 'restaurant' and vf.venue_id = c.id
+               and vf.feature = 'chefs_table' and vf.value = 'yes') as chefs_table,
+      exists (select 1 from public.restaurant_prices p where p.restaurant_id = c.id and p.kind = 'pairing') as pairing,
+      -- A place the member rated 8.5 or more with the same cuisine, for the
+      -- reason line ("Like X, which you loved").
+      (select v.entity_id from public.visits v join public.restaurants r2 on r2.id = v.entity_id
+        where v.user_id = $11 and v.entity_type = 'restaurant' and v.rating >= 8.5
+          and r2.cuisine_id = c.cuisine_id and r2.id <> c.id
+        order by v.rating desc, v.visited_on desc nulls last limit 1) as like_loved,
       -- The caller's own recent visit.
       exists (select 1 from public.visits v
                where v.user_id = $11 and v.entity_type = 'restaurant' and v.entity_id = c.id
@@ -454,11 +513,24 @@ begin
                  0.7 * greatest(0, least(1, (sc.m_shrunk - 7.0) / 3.0))
                + (case when sc.m_recs >= 3 then 0.15 else 0 end)
                + (case when sc.m_saved >= 3 then 0.15 else 0 end))
-      + 0.20 * (0.5 * (case when me.usual_tier is null then 0.6
-                            when abs(me.usual_tier - sc.tier) = 0 then 1.0
-                            when abs(me.usual_tier - sc.tier) = 1 then 0.6 else 0.25 end)
-              + 0.5 * (case when sc.main_family = any (me.loved_families) then 1.0
-                            when sc.main_family = any (me.families) then 0.8 else 0.3 end))
+      -- Fit: where the member already dined (their usual level, one step
+      -- up with the fine dining interest; the cuisines of places they
+      -- loved), their cuisine families, and their interests.
+      + 0.20 * (0.4 * (case when me.usual_tier is null then 0.6
+                            when abs(least(2, me.usual_tier + (case when 'fine_dining' = any (me.interests) then 1 else 0 end)) - sc.tier) = 0 then 1.0
+                            when abs(least(2, me.usual_tier + (case when 'fine_dining' = any (me.interests) then 1 else 0 end)) - sc.tier) = 1 then 0.6
+                            else 0.25 end)
+              + 0.4 * (case when sc.cuisine_id = any (me.loved_cuisines) then 1.0
+                            when sc.main_family = any (me.loved_families) then 0.8
+                            when sc.main_family = any (me.families) then 0.7 else 0.3 end)
+              + 0.2 * least(1.0, 0.5 * (
+                    (case when me.interests && array['wine', 'wine_fanatic'] and (sc.wine_led or sc.pairing) then 1 else 0 end)
+                  + (case when 'natural_wine' = any (me.interests) and sc.natural_wine then 1 else 0 end)
+                  + (case when 'cocktails' = any (me.interests) and sc.cocktails then 1 else 0 end)
+                  + (case when 'private_dining' = any (me.interests) and sc.private_room then 1 else 0 end)
+                  + (case when 'chefs' = any (me.interests) and sc.chefs_table then 1 else 0 end)
+                  + (case when me.interests && array['farm_to_table', 'organic_food'] and sc.main_family = 'seasonal-farm' then 1 else 0 end)
+                  + (case when 'fine_dining' = any (me.interests) and sc.stars >= 1 then 1 else 0 end))))
       + 0.15 * least(1.0, (sc.stars * 2
                          + (case when sc.on_50_best then 2 else 0 end)
                          + (case when sc.in_selection then 1.5 else 0 end)
@@ -484,6 +556,7 @@ begin
          case when v.rec_friend is not null then 'friend_recommended'
               when v.friends_loved > 0 then 'friends_loved'
               when v.m_n >= 3 and v.m_avg >= 8.5 then 'members_rate'
+              when v.like_loved is not null then 'like_loved'
               when $1 is not null then 'mood'
               when v.stars >= 1 then 'stars'
               when v.on_50_best then 'worlds_50_best'
@@ -494,6 +567,7 @@ begin
          case when v.rec_friend is not null then v.rec_friend::text
               when v.friends_loved > 0 then v.loved_friend::text
               when v.m_n >= 3 and v.m_avg >= 8.5 then null
+              when v.like_loved is not null then v.like_loved::text
               when $1 is not null then $1
               when v.stars >= 1 then null
               when v.on_50_best then null
@@ -504,6 +578,7 @@ begin
          case when v.rec_friend is not null then null
               when v.friends_loved > 0 then v.friends_loved::numeric
               when v.m_n >= 3 and v.m_avg >= 8.5 then round(v.m_avg::numeric, 1)
+              when v.like_loved is not null then null
               when $1 is not null then null
               when v.stars >= 1 then v.stars::numeric
          end
@@ -513,7 +588,7 @@ begin
    limit greatest(1, least($12, 10))
   $q$
   using p_mood, p_cuisine_families, p_city_id, p_country_code, p_lat, p_lng,
-        p_radius_km, coalesce(p_vegetarian, false), coalesce(p_vegan, false),
+        p_radius_km, v_veg, v_vegan,
         v_prior, v_caller, coalesce(p_limit, 5);
 end;
 $$;

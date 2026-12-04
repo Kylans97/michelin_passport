@@ -1,0 +1,38 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_4261,Bar Bordell,,,,,,,,,https://barbordell.be/,2026-12-04,unclear,Wine bar and bottle shop; no set menu or food prices published (only shop bottle prices). Nothing to record.
+rest_4237,InVINcible,,,,,,,,,https://m.qr-menu.app/Q1108RTG,2026-12-04,unclear,"Menu link goes to a QR menu app; the Weekmenu tab did not load in the scrape, only bar snacks and drinks. The homepage meta description mentions lunch 25 incl. drinks and menu 37 but meta descriptions are not a source. Needs a manual look."
+rest_4249,La Perla,,,,,,,,,https://www.restaurantelaperla.es/la-carta,2026-12-04,unclear,La carta is a la carte only; no set or tasting menu published.
+rest_4248,La Bulla Gastrobar,,,,,,,,,https://labullagastrobar.com/en/la-carta/,2026-12-04,unclear,"Menu is a la carte (tapas, raciones) plus a children menu; no set or tasting menu published."
+rest_4245,Fismuler,,,,,,,,,https://www.fismuler.com/madrid/menu-grupos-1,2026-12-04,unclear,Only group menus are published and they show dishes but no price. Main carta not checked for set menus.
+rest_4244,Gioia,dinner_menu,NESSO,85,€,,yes,,dinner,https://www.esgioia.es/degustacion-essentia/,2026-12-04,confirmed,Printed as 85€ / persona. Page does not say lunch or dinner; hours show both services.
+rest_4244,Gioia,dinner_menu,NESSO en Mesa Visual,95,€,,yes,,dinner,https://www.esgioia.es/degustacion-essentia/,2026-12-04,confirmed,Same NESSO menu at the Mesa Visual table: 95€/persona.
+rest_4244,Gioia,pairing,Maridaje de Vinos (NESSO),45,€,,,yes,pairing,https://www.esgioia.es/degustacion-essentia/,2026-12-04,confirmed,Wine pairing for NESSO. Per person not stated.
+rest_4244,Gioia,pairing,Menu Liquido (NESSO),39,€,,,yes,pairing,https://www.esgioia.es/degustacion-essentia/,2026-12-04,confirmed,Printed as Menu Liquido 39€ beside the wine pairing; contents not described. Per person not stated.
+rest_4244,Gioia,dinner_menu,TUBER WHITE (trufa blanca de Alba),250,€,,yes,no,dinner,https://www.esgioia.es/tuber/,2026-12-04,confirmed,"2026 Edition, seasonal white truffle menu, 7 dishes listed but no course count stated. Bebida no incluida."
+rest_4244,Gioia,dinner_menu,TUBER (same menu with black truffle),95,€,,yes,no,dinner,https://www.esgioia.es/tuber/,2026-12-04,confirmed,Printed as Mismo menu con trufa negra: 95€/persona. Bebida no incluida.
+rest_4246,Sala de Despiece,,,,,,,,,https://www.saladedespiece.com/preparados/,2026-12-04,unclear,Carta page renders as images only (Readymag); no set menu price could be read.
+rest_4247,Tramo,,,,,,,,,https://espaciotramo.com/cartaTramo-comida.pdf,2026-12-04,unclear,Food menu PDF is a la carte only. A separate Christmas and New Year menu PDF exists (cartaTramo-navidad.pdf) but is seasonal and was not read.
+rest_4250,Cávala,,,,,,,,,,2026-12-04,unclear,No website on record; nothing to read.
+rest_4251,Dynamit,,,,,,,,,https://usercontent.one/wp/www.rdynamit.com/wp-content/uploads/2026/11/MENU-Dynamit.pdf,2026-12-04,unclear,Menu PDF is a la carte only and prints no currency sign. No set menu.
+rest_4216,Candeal,dinner_menu,Menu degustacion,100,€,11,,,dinner,https://restaurantecandeal.com/gastronomia,2026-12-04,confirmed,"11 pases. Served at lunch (until 14.30) and at night (until 21.30), whole table only."
+rest_4216,Candeal,pairing,Seleccion de vinos (Menu degustacion),80,€,,,yes,pairing,https://restaurantecandeal.com/gastronomia,2026-12-04,confirmed,Wine selection printed under the Menu degustacion price.
+rest_4216,Candeal,dinner_menu,Gran Menu,140,€,14,,,dinner,https://restaurantecandeal.com/gastronomia,2026-12-04,confirmed,"14 pases. Served at lunch (until 14.00) and at night (until 21.00), whole table only."
+rest_4216,Candeal,pairing,Seleccion de vinos (Gran Menu),95,€,,,yes,pairing,https://restaurantecandeal.com/gastronomia,2026-12-04,confirmed,Wine selection printed under the Gran Menu price.
+rest_4252,Haku,dinner_menu,Bohan,75,€,14,yes,no,dinner,https://hakuvalencia.es/omakase/,2026-12-04,confirmed,"Omakase, printed as 75 € Pax, 14 pases. Disponible todos los dias. Bebida no incluida."
+rest_4252,Haku,dinner_menu,Honbo,88,€,18,yes,no,dinner,https://hakuvalencia.es/omakase/,2026-12-04,confirmed,"Omakase, printed as 88 € Pax, 18 pases. Disponible todos los dias. Bebida no incluida."
+rest_4252,Haku,dinner_menu,Haku,125,€,22,yes,no,dinner,https://hakuvalencia.es/omakase/,2026-12-04,confirmed,"Omakase, printed as 125 € Pax, 22 pases. Disponible todos los dias. Bebida no incluida."
+rest_4252,Haku,dinner_menu,Maguro,75,€,9,yes,no,dinner,https://hakuvalencia.es/omakase/,2026-12-04,confirmed,"Omakase, printed as 75 € Pax, 9 pases. Bajo reserva, Tuesday to Thursday lunch and dinner. Bebida no incluida."
+rest_4253,Karak,dinner_menu,SMALL,90,€,7,yes,,dinner,https://www.restaurantekarak.com/,2026-12-04,confirmed,"Menus gastronomicos 2026, 7 pasos, 90 € p.p. Wine pairings optional, no price shown."
+rest_4253,Karak,dinner_menu,MEDIUM,105,€,9,yes,,dinner,https://www.restaurantekarak.com/,2026-12-04,confirmed,"Menus gastronomicos 2026, 9 pasos, 105 € p.p. Wine pairings optional, no price shown."
+rest_4253,Karak,dinner_menu,LARGE,120,€,11,yes,,dinner,https://www.restaurantekarak.com/,2026-12-04,confirmed,"Menus gastronomicos 2026, 11 pasos, 120 € p.p. Wine pairings optional, no price shown."
+rest_4254,Xanglot,dinner_menu,Collita,105,€,,yes,,dinner,https://xanglotrestaurant.com/,2026-12-04,confirmed,"Printed as 105€/Comensal. Snacks, pases and dessert; no course count stated."
+rest_4254,Xanglot,dinner_menu,Brot,70,€,,yes,,dinner,https://xanglotrestaurant.com/,2026-12-04,confirmed,"Printed as 70€/Comensal; separate lunch and evening dish lists, same price."
+rest_4254,Xanglot,dinner_menu,Sembra,50,€,,yes,,dinner,https://xanglotrestaurant.com/,2026-12-04,confirmed,"Printed as 50€/Comensal; separate lunch and evening mains, same price."
+rest_4254,Xanglot,lunch_menu,Tardor (mediodia),48,€,,,no,lunch,https://xanglotrestaurant.com/,2026-12-04,confirmed,"48€ (IVA incluido, bebida aparte)."
+rest_4254,Xanglot,dinner_menu,Tardor (noche),56,€,,,no,dinner,https://xanglotrestaurant.com/,2026-12-04,confirmed,"56€ (IVA incluido, bebida aparte)."
+rest_4226,Chez Hugo,,,,,,,,,https://www.chezhugo.fr/fr/carte-restaurant,2026-12-04,unclear,Carte is published only as images; not read. No set menu price captured.
+rest_4238,Boon & de Koot,,,,,,,,,https://www.boonendekoot.nl/_files/ugd/c997aa_b64b4b5fab804410ae8c364c18d3b56c.pdf,2026-12-04,unclear,Dinner card is a la carte only; no set menu.
+rest_4286,Bottleshop,other,Shared dining menu (groups of 8 to 12),59,€,,yes,,dinner,https://bottleshopams.nl/group-diners,2026-12-04,confirmed,"Group-only menu: for groups from 8 to 12 people, a shared dining menu at €59 per person in several courses. Regular menu (PDF) is a la carte with no currency sign."
+rest_4288,Cafe Binnenvisser,dinner_menu,"menu binnenvisser (5 courses), first price",49,none,5,,,dinner,https://binnenvisser.nl/menu,2026-12-04,unclear,Page prints 49/56 with no explanation of the two prices. Page shows no currency sign.
+rest_4288,Cafe Binnenvisser,dinner_menu,"menu binnenvisser (5 courses), second price",56,none,5,,,dinner,https://binnenvisser.nl/menu,2026-12-04,unclear,Page prints 49/56 with no explanation of the two prices. Page shows no currency sign.
+rest_4211,Camarat,,,,,,,,,https://www.camarat.nl/menu,2026-12-04,unclear,"Menu is a single tall image; no readable set menu price. Homepage mentions an Urban Wine Tasting of five wines for €30, which is a tasting, not a menu or pairing, so not recorded."

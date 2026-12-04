@@ -1,0 +1,8 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_4222,Hatsune,dinner_menu,Selection Kaiseki,85,€,,,,dinner,https://hatsune-ams.nl/menu/dinner,2026-12-04,confirmed,Available Wednesday to Friday only. EUR 25 deposit per guest for menu reservations.
+rest_4222,Hatsune,dinner_menu,Shojin-Inspired Course,90,€,,,,dinner,https://hatsune-ams.nl/menu/dinner,2026-12-04,confirmed,Vegetarian course.
+rest_4222,Hatsune,dinner_menu,Hatsune Kaiseki,120,€,,,,dinner,https://hatsune-ams.nl/menu/dinner,2026-12-04,confirmed,
+rest_4222,Hatsune,dinner_menu,Premium Kaiseki,150,€,,,,dinner,https://hatsune-ams.nl/menu/dinner,2026-12-04,confirmed,
+rest_4222,Hatsune,pairing,Alcoholic Pairing,45,€,,,,pairing,https://hatsune-ams.nl/menu/dinner,2026-12-04,confirmed,Offered with each kaiseki menu.
+rest_4222,Hatsune,pairing,Non-Alcoholic Pairing,35,€,,,,pairing,https://hatsune-ams.nl/menu/dinner,2026-12-04,confirmed,Offered with each kaiseki menu.
+rest_4222,Hatsune,lunch_menu,Business Lunch,50,€,,,,lunch,https://hatsune-ams.nl/menu/lunch,2026-12-04,confirmed,Reserve at least 1 day in advance. Tendon (EUR 25) and Marinated Tunadon (EUR 28) rice bowl sets on the same page were left out as single dish sets.

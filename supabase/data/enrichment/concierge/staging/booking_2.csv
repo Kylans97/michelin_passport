@@ -1,0 +1,23 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_4210,Dame aan de Kade,https://www.tebi.com/reservations-welcome/dame-aan-de-kade-569338,other,https://www.dameaandekade.nl/menu,2026-12-04,confirmed,Tebi. Reserveren button opens the Tebi widget; this direct Tebi link is printed on the page.
+rest_4234,Élan,https://elanamsterdam.nl/elan/#tebi-reservations,other,https://elanamsterdam.nl/elan/,2026-12-04,confirmed,Tebi widget embedded on the venue page (Schuif aan button); no venue specific Tebi URL printed.
+rest_4236,Enoteca Capri,https://enotecacapri.nl/,other,https://enotecacapri.nl/,2026-12-04,confirmed,Tebi widget embedded (Reserve a table); no venue specific Tebi URL printed.
+rest_4255,Fyr,https://www.restaurantfyr.nl/,other,https://www.restaurantfyr.nl/,2026-12-04,confirmed,Fresto booking widget (slug restaurant-fyr) opened by the reserveer button on the venue page.
+rest_4222,Hatsune,https://bookings.zenchef.com/results?rid=368179&pid=1001,zenchef,https://hatsune-ams.nl/reservation-policy,2026-12-04,confirmed,"Book a Table leads to the reservation policy page, whose Proceed to Reservation button links here."
+rest_4218,John Dory,https://app.wereserve.nl/reservate/1277,other,https://johndory.nl/reserveren,2026-12-04,confirmed,"WeReserve, embedded on the venue reserveren page."
+rest_4231,Kaagman & Kortekaas,https://kaagmanenkortekaas.nl/reserveren/,zenchef,https://kaagmanenkortekaas.nl/,2026-12-04,confirmed,Zenchef widget (restaurant id 387651) on the venue reserveren page.
+rest_4229,Kai,https://kaiamsterdam.nl/#gstpln_openWidget,guestplan,https://kaiamsterdam.nl/,2026-12-04,confirmed,Reserveer je tafel button opens the Guestplan widget on the venue page.
+rest_4287,KID,https://www.tebi.com/reservations-welcome/kid-834216,other,https://kidamsterdam.com/,2026-12-04,confirmed,Tebi. Book a Table widget; this direct Tebi link is printed on the page.
+rest_4208,Mont Blanc,https://www.restaurantmontblanc.nl/home,other,https://www.restaurantmontblanc.nl/home,2026-12-04,confirmed,Tebi widget (Réserver une table); site states it uses Tebi for reservations. No venue specific Tebi URL printed.
+rest_4219,Oocker,https://www.oockeramsterdam.nl/,other,https://www.oockeramsterdam.nl/,2026-12-04,confirmed,Tebi widget (button bottom right per the site); walk-ins welcome; tastings and groups by email.
+rest_4228,Parea,https://www.parea.amsterdam/,other,https://www.parea.amsterdam/menu,2026-12-04,confirmed,Tebi widget embedded on the venue site; no venue specific Tebi URL printed.
+rest_1841,Petit Péché,https://www.petitpecheamsterdam.nl/,other,https://www.petitpecheamsterdam.nl/,2026-12-04,confirmed,Tebi widget (Reserveren) embedded; no venue specific Tebi URL printed.
+rest_4289,R21,https://www.r21.amsterdam/,other,https://www.r21.amsterdam/,2026-12-04,confirmed,"Fresto booking widget (slug restaurant-21), Book a table button on the venue site."
+rest_4221,Remouillage,https://cafe.remouillage.com/,other,https://cafe.remouillage.com/,2026-12-04,confirmed,"Tebi widget (RESERVE, book table) embedded; no venue specific Tebi URL printed."
+rest_4233,Restobar Massalia,https://www.restobarmassalia.nl/,other,https://www.restobarmassalia.nl/,2026-12-04,confirmed,Tebi widget (Reserveren) embedded; no venue specific Tebi URL printed.
+rest_4235,Roux,https://www.tebi.com/reservations-welcome/roux-173598,other,https://www.restaurantroux.nl/,2026-12-04,confirmed,Tebi. RESERVEREN button; this direct Tebi link is printed on the page (also opens via restaurantroux.nl/?ft-shop=reservations).
+rest_4256,Sushi Misaki,https://bookings.zenchef.com/results?rid=376252&pid=1001,zenchef,https://sushi-misaki.com/reservations/,2026-12-04,confirmed,Reserve · Amsterdam button. The brand also lists a Rotterdam location (opening soon) with its own page.
+rest_4227,Sushi Oodo,https://sushioodo.com/,zenchef,https://sushioodo.com/,2026-12-04,confirmed,Zenchef widget (restaurant id 387061) embedded on the venue page; reservations email also shown.
+rest_1840,Tacite,https://tacite.nl/,guestplan,https://tacite.nl/,2026-12-04,confirmed,RESERVE A TABLE opens the Guestplan widget on the venue page.
+rest_4257,Tewatashi Sushi,https://bookings.zenchef.com/results?rid=368130&pid=1001,zenchef,https://tewatashi.nl/,2026-12-04,confirmed,BOOK NOW and RESERVATION links.
+rest_4291,Toet,https://widget.workspace.meetfrank.app/a3230707-a99f-42a3-839b-7d9f7185e98b,other,https://www.toetamsterdam.nl/,2026-12-04,confirmed,Frank (meetfrank.app) widget linked from the venue site; shows a EUR 30 deposit per booking type. Group requests go through a separate MICE Operations form.
