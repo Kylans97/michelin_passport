@@ -449,7 +449,7 @@ class _CardPhotoSection extends StatelessWidget {
         ),
         const SizedBox(height: CsSpacing.sm),
         Text(
-          'The small photo on cards in Explore, search and Passport.',
+          'The small photo on cards in Discover, search and Passport.',
           style: CsTypography.body.copyWith(color: AppColors.taupe),
         ),
         const SizedBox(height: CsSpacing.sm),

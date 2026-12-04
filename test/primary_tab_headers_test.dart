@@ -124,7 +124,7 @@ Widget _exploreHeader() => ColoredBox(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
-            'Explore',
+            'Discover',
             style: CsTypography.screenTitle.copyWith(color: AppColors.ivory),
           ),
           const SizedBox(height: CsSpacing.xs),
@@ -218,7 +218,7 @@ Widget _profileHeader() => ColoredBox(
 );
 
 const _headers = {
-  'Explore': _exploreHeader,
+  'Discover': _exploreHeader,
   'Passport': _passportHeader,
   'News': _newsHeader,
   'Community': _communityHeader,
@@ -299,7 +299,7 @@ void main() {
         await tester.pump();
         positions[entry.key] = tester.getTopLeft(find.text(entry.key)).dy;
       }
-      final reference = positions['Explore']!;
+      final reference = positions['Discover']!;
       for (final entry in positions.entries) {
         expect(
           entry.value,

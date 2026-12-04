@@ -1246,7 +1246,7 @@ class _ExploreHeader extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text(
-            'Explore',
+            'Discover',
             style: CsTypography.screenTitle.copyWith(color: AppColors.ivory),
           ),
           const SizedBox(height: CsSpacing.xs),

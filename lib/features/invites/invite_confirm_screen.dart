@@ -199,7 +199,7 @@ class _InviteConfirmScreenState extends State<InviteConfirmScreen> {
         title: 'This link is no longer available',
         body:
             'The venue has made a new one. You can still find them in '
-            'Explore.',
+            'Discover.',
       ),
     };
   }

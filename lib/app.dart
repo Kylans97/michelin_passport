@@ -105,7 +105,7 @@ class _MainNavigationState extends State<_MainNavigation> {
     FloatingNavDestination(
       icon: Icons.explore_outlined,
       selectedIcon: Icons.explore_rounded,
-      label: 'Explore',
+      label: 'Discover',
     ),
     FloatingNavDestination(
       icon: Icons.groups_outlined,

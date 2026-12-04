@@ -154,7 +154,7 @@ class _CardPhotoScreenState extends State<CardPhotoScreen> {
           ),
           children: [
             Text(
-              'The small photo people see on cards in Explore, search and '
+              'The small photo people see on cards in Discover, search and '
               'Passport. Choose any of your photos and how it sits — your '
               'page\'s header is not affected.',
               style: CsTypography.body.copyWith(color: AppColors.taupe),

@@ -24,12 +24,12 @@ import 'package:michelin_passport/core/theme/cs_spacing.dart';
 import 'package:michelin_passport/core/theme/cs_theme.dart';
 import 'package:michelin_passport/core/widgets/floating_nav_bar.dart';
 
-const _labels = ['Explore', 'Passport', 'News', 'Community', 'Profile'];
+const _labels = ['Discover', 'Passport', 'News', 'Community', 'Profile'];
 const _destinations = [
   FloatingNavDestination(
     icon: Icons.explore_outlined,
     selectedIcon: Icons.explore_rounded,
-    label: 'Explore',
+    label: 'Discover',
   ),
   FloatingNavDestination(
     icon: Icons.menu_book_outlined,
@@ -447,7 +447,7 @@ void main() {
       expect(
         tester.getSemantics(find.byIcon(Icons.explore_outlined)),
         matchesSemantics(
-          label: 'Explore',
+          label: 'Discover',
           isSelected: false,
           isButton: true,
           hasEnabledState: true,

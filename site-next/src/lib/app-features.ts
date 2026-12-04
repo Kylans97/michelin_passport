@@ -11,14 +11,14 @@ export const APP_FEATURES: AppFeature[] = [
     text: 'Four hands dinners, guest chefs, winemaker dinners, galas and festivals. Follow the venues you love, hear when they announce something, and see which friends are going.',
   },
   {
-    kicker: 'Discover',
+    kicker: 'Guides',
     title: 'Every guide in one place',
     text: "MICHELIN stars and Keys, The World's 50 Best, Gault&Millau, Guía Repsol and our own Mantelier Selection, side by side. With private chefs, luxury trains, small ships and The World's 50 Best Vineyards.",
   },
   {
-    kicker: 'Explore',
+    kicker: 'Discover',
     title: 'Made for you',
-    text: 'Explore puts the places that suit you first: the city of your next trip, the cuisines you keep choosing, places like the ones you loved. Then where your friends have been, their favourites, and what members save most.',
+    text: 'Discover puts the places that suit you first: the city of your next trip, the cuisines you keep choosing, places like the ones you loved. Then where your friends have been, their favourites, and what members save most.',
   },
   {
     kicker: 'Wine',

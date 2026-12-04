@@ -8,7 +8,7 @@ import '../../../core/widgets/cs_image_placeholder.dart';
 /// same family as [PassportEmptyState] (`passport_empty_state.dart`: same
 /// small, quiet monogram, same restrained intent) but not a reuse of it —
 /// that widget renders a single message line only, while this one needs a
-/// two-tier headline + supporting copy and an optional "Explore events"
+/// two-tier headline + supporting copy and an optional "Discover events"
 /// link, per this feature's own spec. Modifying [PassportEmptyState]
 /// itself to support those extra slots would risk changing the
 /// Restaurant/Hotel Wishlist empty states too, which this task doesn't
@@ -56,7 +56,7 @@ class EventWishlistEmptyState extends StatelessWidget {
                     vertical: CsSpacing.xs,
                   ),
                   child: Text(
-                    'Explore events →',
+                    'Discover events →',
                     style: CsTypography.bodyMedium.copyWith(
                       color: AppColors.textOnDark,
                     ),

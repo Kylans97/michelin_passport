@@ -29,11 +29,11 @@ void main() {
       expect(tester.takeException(), isNull);
     });
 
-    testWidgets('onExplore omitted renders no "Explore events" link', (
+    testWidgets('onExplore omitted renders no "Discover events" link', (
       tester,
     ) async {
       await tester.pumpWidget(_wrap(const EventWishlistEmptyState()));
-      expect(find.textContaining('Explore events'), findsNothing);
+      expect(find.textContaining('Discover events'), findsNothing);
     });
 
     testWidgets('onExplore provided renders the subtle link and fires on '
@@ -42,8 +42,8 @@ void main() {
       await tester.pumpWidget(
         _wrap(EventWishlistEmptyState(onExplore: () => tapped = true)),
       );
-      expect(find.text('Explore events →'), findsOneWidget);
-      await tester.tap(find.text('Explore events →'));
+      expect(find.text('Discover events →'), findsOneWidget);
+      await tester.tap(find.text('Discover events →'));
       expect(tapped, isTrue);
     });
 
