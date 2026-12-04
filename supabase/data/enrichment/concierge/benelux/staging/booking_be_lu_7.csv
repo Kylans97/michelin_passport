@@ -1,0 +1,20 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_0849,Hoeve De Bies,https://www.hoevedebies.be/,zenchef,https://www.hoevedebies.be/nl/menu,2026-12-04,confirmed,"Zenchef widget embedded (zenchef widget logo, 'Hoeve de Bies - online reserveren'). Phone +32 43 812 340."
+rest_0871,Le Coq aux Champs,https://www.lecoqauxchamps.be/reservations,zenchef,https://www.lecoqauxchamps.be/menu,2026-12-04,confirmed,Reservations page with a Zenchef widget (zenchef widget logo). Vouchers via Zenchef shop.
+rest_1827,'t Stoveke,https://www.tstoveke.be/reserveren/,zenchef,https://www.tstoveke.be/onze-kaart/,2026-12-04,confirmed,"Zenchef widget (zenchef widget logo, rid 373076)."
+rest_0881,l'Essentiel,https://www.lessentiel.be/reservation/,own_site,https://www.lessentiel.be/reservation/,2026-12-04,confirmed,"Own calendar form on the site (lunch or dinner, 1 to 10 covers); page also shows the text 'Reservations bientot ouvertes'. Phone +32 81 56 86 16."
+rest_0856,Melchior,https://www.melchi-or.be/nl,other,https://www.melchi-or.be/,2026-12-04,confirmed,TableFever reservation widget embedded on the site.
+rest_0845,Alter,https://www.tablefever.com/nl/restaurant/0pkML/alter,other,https://www.restaurant-alter.be/,2026-12-04,confirmed,TableFever.
+rest_0848,De Mijlpaal,https://www.demijlpaal.org/nl,other,https://www.demijlpaal.org/,2026-12-04,confirmed,TableFever reservation widget embedded on the site.
+rest_0171,Maison Colette,https://colette.superbexperience.com/,other,https://maison-colette.be/reserveren,2026-12-04,confirmed,Superb (superbexperience.com). Online up to 7 persons; from 8 or private dining by email reservaties@maison-colette.be. Bookings open three months ahead.
+rest_0805,Hert,https://hert.be/reserveren/,other,https://hert.be/reserveren/,2026-12-04,confirmed,TableFever reservation widget on the site. From 8 persons by phone 014 73 61 25 or info@hert.be.
+rest_0157,Le Chalet de la Forêt,https://bookings.zenchef.com/results?rid=370972,zenchef,https://lechaletdelaforet.be/,2026-12-04,confirmed,
+rest_0882,Arden,https://bookings.zenchef.com/results?rid=370931&pid=1001,zenchef,https://www.chateaudevignee.be/arden/,2026-12-04,confirmed,
+rest_0810,Sense,https://www.restaurantsense.be/general-1,other,https://www.restaurantsense.be/general-1,2026-12-04,confirmed,Embedded widget titled 'Restaurant Sense - online reserveren'; provider not named in the page text. Online up to 12 hours ahead; 7 or more persons by phone.
+rest_0894,Le Cor de Chasse,https://module.lafourchette.com/fr_BE/module/69430-cb5c4,thefork,https://www.lecordechasse.be/fr/reservation-restaurant-358,2026-12-04,confirmed,TheFork (LaFourchette) module linked from the reservation page.
+rest_0861,Da Mimmo,https://www.da-mimmo.be/reservation/,other,https://www.da-mimmo.be/reservation/,2026-12-04,confirmed,Embedded widget titled 'Da Mimmo * - Reservation en ligne'; provider not named in the page text.
+rest_1834,Menssa,https://ib.guestonline.fr/instabook/bookings/sh6ZNod/selection,other,https://www.menssa.be/,2026-12-04,confirmed,"Guestonline (instabook). Requests confirmed subject to availability, else waitlist. Also WhatsApp and phone."
+rest_0815,Komaf,https://guestplan.io/?i=e87e527fd4b7a9bc78b407facd55c141c0a558ab,guestplan,https://restaurantkomaf.be/,2026-12-04,confirmed,Deposit 50 euro p.p. Online up to 8 persons.
+rest_0824,Bar Bulot Zedelgem,https://www.sevenrooms.com/explore/barbulotzedelgem/reservations/create/search/,sevenrooms,https://barbulot.be/bar-bulot-zedelgem/,2026-12-04,confirmed,
+rest_0818,Fleur de Lin,https://fleurdelin.be/page/reserveer,other,https://fleurdelin.be/page/info,2026-12-04,confirmed,Info page links 'Reserveer online' to this page; site embeds a TableFever widget. Phone 052 44 45 00.
+rest_0851,Innesto,https://www.innesto.be/reservatie/,other,https://www.innesto.be/reservatie/,2026-12-04,confirmed,Popup widget titled 'Innesto - online reserveren'; provider not named in the page text. 9 or more persons by email.

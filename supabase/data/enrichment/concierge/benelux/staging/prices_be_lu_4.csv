@@ -1,0 +1,135 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1836,OAK,lunch_menu,Discovery,129.00,EUR,,yes,no,,https://oakgent.be/en/menu/,2026-12-04,confirmed,"Written as ""129 euros pp"" under Afternoon; course count per formula not stated (4 course business lunch, 5 or 6 course formulas). All prices exclude drinks."
+rest_1836,OAK,lunch_menu,Experience,139.00,EUR,,yes,no,,https://oakgent.be/en/menu/,2026-12-04,confirmed,Written as euros pp under Afternoon; course count not stated.
+rest_1836,OAK,dinner_menu,Chef's Menu,159.00,EUR,6,yes,no,,https://oakgent.be/en/menu/,2026-12-04,confirmed,"Evening 6 course menu, also offered at lunch; written as euros pp."
+rest_0820,Publiek,lunch_menu,Lunchmenu 3 gangen,59.00,€,3,,,,https://www.publiekgent.be/,2026-12-04,confirmed,Extra course 17 euro. Friday lunch only 4 or 5 courses.
+rest_0820,Publiek,dinner_menu,Menu 5 gangen,109.00,none,5,,,,https://www.publiekgent.be/,2026-12-04,confirmed,Written '109 euro'. Extra course 17 euro; Friday and Saturday evening only 6 or 7 courses (prices not printed).
+rest_0162,Vrijmoed,lunch_menu,Menu Vrijmoed 4 gangen,119.00,€,4,,,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,Same prices for Menu Puur Groenten (vegetable menu). Lunch only.
+rest_0162,Vrijmoed,pairing,Wijn bij 4 gangen,59.00,€,4,,yes,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,
+rest_0162,Vrijmoed,pairing,Alcoholvrij bij 4 gangen,45.00,€,4,,yes,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,Non-alcoholic pairing.
+rest_0162,Vrijmoed,dinner_menu,Menu Vrijmoed 5 gangen,149.00,€,5,,,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,Same prices for Menu Puur Groenten (vegetable menu).
+rest_0162,Vrijmoed,pairing,Wijn bij 5 gangen,72.00,€,5,,yes,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,
+rest_0162,Vrijmoed,pairing,Alcoholvrij bij 5 gangen,55.00,€,5,,yes,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,Non-alcoholic pairing.
+rest_0162,Vrijmoed,dinner_menu,Menu Vrijmoed 6 gangen,169.00,€,6,,,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,Same prices for Menu Puur Groenten (vegetable menu).
+rest_0162,Vrijmoed,pairing,Wijn bij 6 gangen,84.00,€,6,,yes,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,
+rest_0162,Vrijmoed,pairing,Alcoholvrij bij 6 gangen,65.00,€,6,,yes,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,Non-alcoholic pairing.
+rest_0162,Vrijmoed,dinner_menu,Menu Vrijmoed 7 gangen,189.00,€,7,,,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,Same prices for Menu Puur Groenten (vegetable menu). Only menu (besides a la carte) on Friday evening.
+rest_0162,Vrijmoed,pairing,Wijn bij 7 gangen,95.00,€,7,,yes,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,
+rest_0162,Vrijmoed,pairing,Alcoholvrij bij 7 gangen,75.00,€,7,,yes,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,Non-alcoholic pairing.
+rest_0162,Vrijmoed,lunch_menu,Lunch 3 gangen,99.00,€,3,,,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,"Daily changing, Tuesday to Friday lunch, not on holidays."
+rest_0162,Vrijmoed,pairing,Lunch wijn,48.00,€,3,,yes,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,
+rest_0162,Vrijmoed,pairing,Lunch niet alcoholische dranken,35.00,€,3,,yes,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,
+rest_0852,JER,dinner_menu,3-gangen menu,78.00,€,3,,,,https://www.jer.be/menu/,2026-12-04,confirmed,Not served on Saturday evening.
+rest_0852,JER,pairing,Aangepaste wijnen 3-gangen,35.00,€,3,,yes,,https://www.jer.be/menu/,2026-12-04,confirmed,Wines served up to the main course.
+rest_0852,JER,other,All-in formule 3-gangen,150.00,€,3,,yes,,https://www.jer.be/menu/,2026-12-04,confirmed,"Aperitif, menu, wines, waters and coffee included."
+rest_0852,JER,dinner_menu,4-gangen menu,98.00,€,4,,,,https://www.jer.be/menu/,2026-12-04,confirmed,
+rest_0852,JER,pairing,Aangepaste wijnen 4-gangen,50.00,€,4,,yes,,https://www.jer.be/menu/,2026-12-04,confirmed,Wines served up to the main course.
+rest_0852,JER,other,All-in formule 4-gangen,185.00,€,4,,yes,,https://www.jer.be/menu/,2026-12-04,confirmed,"Aperitif, menu, wines, waters and coffee included."
+rest_0852,JER,dinner_menu,5-gangen menu,128.00,€,5,,,,https://www.jer.be/menu/,2026-12-04,confirmed,
+rest_0852,JER,pairing,Aangepaste wijnen 5-gangen,60.00,€,5,,yes,,https://www.jer.be/menu/,2026-12-04,confirmed,Wines served up to the main course.
+rest_0852,JER,other,All-in formule 5-gangen,225.00,€,5,,yes,,https://www.jer.be/menu/,2026-12-04,confirmed,"Aperitif, menu, wines, waters and coffee included."
+rest_0852,JER,lunch_menu,Middaglunch,65.00,€,3,,no,,https://www.jer.be/menu/,2026-12-04,confirmed,"Thursday and Friday, 3 dishes, excluding drinks."
+rest_0852,JER,other,Middaglunch all-in,110.00,€,3,,yes,,https://www.jer.be/menu/,2026-12-04,confirmed,"Aperitif, paired wines, waters and coffee included."
+rest_0855,Ogst,lunch_menu,Lunch 3 gangen,62.00,none,3,,,,https://www.ogst.be/,2026-12-04,confirmed,
+rest_0855,Ogst,dinner_menu,Menu 4 gangen,95.00,none,4,,,,https://www.ogst.be/,2026-12-04,confirmed,Not on Friday and Saturday evening. Menu for the whole table.
+rest_0855,Ogst,pairing,Passende wijnen 4 gangen,42.00,none,4,,yes,,https://www.ogst.be/,2026-12-04,confirmed,
+rest_0855,Ogst,dinner_menu,Menu 5 gangen,115.00,none,5,,,,https://www.ogst.be/,2026-12-04,confirmed,Not on Friday and Saturday evening. Menu for the whole table.
+rest_0855,Ogst,pairing,Passende wijnen 5 gangen,56.00,none,5,,yes,,https://www.ogst.be/,2026-12-04,confirmed,
+rest_0855,Ogst,dinner_menu,Menu 6 gangen,135.00,none,6,,,,https://www.ogst.be/,2026-12-04,confirmed,Only menu on Friday and Saturday evening. Menu for the whole table.
+rest_0855,Ogst,pairing,Passende wijnen 6 gangen,68.00,none,6,,yes,,https://www.ogst.be/,2026-12-04,confirmed,
+rest_1828,Couvert Couvert,dinner_menu,Het Seizoen 4 gangen,110.00,€,4,,,,https://couvertcouvert.be/menu,2026-12-04,confirmed,Friday and Saturday evening and holidays only the 5 or 6 course menu.
+rest_1828,Couvert Couvert,pairing,Gepaste wijnen 4 gangen,39.00,€,4,,yes,,https://couvertcouvert.be/menu,2026-12-04,confirmed,
+rest_1828,Couvert Couvert,pairing,Gepaste wijnen halve glazen 4 gangen,21.00,€,4,,yes,,https://couvertcouvert.be/menu,2026-12-04,confirmed,Half glasses.
+rest_1828,Couvert Couvert,pairing,Niet-alcoholisch 4 gangen,36.00,€,4,,yes,,https://couvertcouvert.be/menu,2026-12-04,confirmed,
+rest_1828,Couvert Couvert,dinner_menu,Het Seizoen 5 gangen,135.00,€,5,,,,https://couvertcouvert.be/menu,2026-12-04,confirmed,
+rest_1828,Couvert Couvert,pairing,Gepaste wijnen 5 gangen,52.00,€,5,,yes,,https://couvertcouvert.be/menu,2026-12-04,confirmed,
+rest_1828,Couvert Couvert,pairing,Gepaste wijnen halve glazen 5 gangen,28.00,€,5,,yes,,https://couvertcouvert.be/menu,2026-12-04,confirmed,Half glasses.
+rest_1828,Couvert Couvert,pairing,Niet-alcoholisch 5 gangen,48.00,€,5,,yes,,https://couvertcouvert.be/menu,2026-12-04,confirmed,
+rest_1828,Couvert Couvert,dinner_menu,Het Seizoen 6 gangen,170.00,€,6,,,,https://couvertcouvert.be/menu,2026-12-04,confirmed,
+rest_1828,Couvert Couvert,pairing,Gepaste wijnen 6 gangen,65.00,€,6,,yes,,https://couvertcouvert.be/menu,2026-12-04,confirmed,
+rest_1828,Couvert Couvert,pairing,Gepaste wijnen halve glazen 6 gangen,35.00,€,6,,yes,,https://couvertcouvert.be/menu,2026-12-04,confirmed,Half glasses.
+rest_1828,Couvert Couvert,pairing,Niet-alcoholisch 6 gangen,60.00,€,6,,yes,,https://couvertcouvert.be/menu,2026-12-04,confirmed,
+rest_1828,Couvert Couvert,lunch_menu,Middag lunch 3 gangen,67.00,€,3,,,,https://couvertcouvert.be/menu,2026-12-04,confirmed,Not served on holidays.
+rest_1828,Couvert Couvert,lunch_menu,Middag lunch 4 gangen,95.00,€,4,,,,https://couvertcouvert.be/menu,2026-12-04,confirmed,Not served on holidays.
+rest_1828,Couvert Couvert,lunch_menu,Middag lunch 5 gangen,120.00,€,5,,,,https://couvertcouvert.be/menu,2026-12-04,confirmed,Not served on holidays.
+rest_0858,EST,dinner_menu,Signatuur van smaak 4 gangen,110.00,EUR,4,,,,https://restaurant-est.be/menu/,2026-12-04,confirmed,Written in euro.
+rest_0858,EST,dinner_menu,Signatuur van smaak 5 gangen,135.00,EUR,5,,,,https://restaurant-est.be/menu/,2026-12-04,confirmed,Written in euro.
+rest_0858,EST,dinner_menu,Signatuur van smaak 6 gangen,160.00,EUR,6,,,,https://restaurant-est.be/menu/,2026-12-04,confirmed,Written in euro.
+rest_0858,EST,dinner_menu,Puur (vegetarisch) 4 gangen,105.00,EUR,4,,,,https://restaurant-est.be/menu/,2026-12-04,confirmed,Written in euro.
+rest_0858,EST,dinner_menu,Puur (vegetarisch) 5 gangen,125.00,EUR,5,,,,https://restaurant-est.be/menu/,2026-12-04,confirmed,Written in euro.
+rest_0858,EST,dinner_menu,Puur (vegetarisch) 6 gangen,145.00,EUR,6,,,,https://restaurant-est.be/menu/,2026-12-04,confirmed,Written in euro.
+rest_0858,EST,pairing,Geselecteerde wijnen of sappen 4 gangen,45.00,EUR,4,,yes,,https://restaurant-est.be/menu/,2026-12-04,confirmed,Same for both menus.
+rest_0858,EST,pairing,BOB-arrangement 4 gangen,30.00,EUR,4,,yes,,https://restaurant-est.be/menu/,2026-12-04,confirmed,Designated driver pairing; same for both menus.
+rest_0858,EST,pairing,Geselecteerde wijnen of sappen 5 gangen,55.00,EUR,5,,yes,,https://restaurant-est.be/menu/,2026-12-04,confirmed,Same for both menus.
+rest_0858,EST,pairing,BOB-arrangement 5 gangen,38.00,EUR,5,,yes,,https://restaurant-est.be/menu/,2026-12-04,confirmed,Designated driver pairing; same for both menus.
+rest_0858,EST,pairing,Geselecteerde wijnen of sappen 6 gangen,65.00,EUR,6,,yes,,https://restaurant-est.be/menu/,2026-12-04,confirmed,Same for both menus.
+rest_0858,EST,pairing,BOB-arrangement 6 gangen,45.00,EUR,6,,yes,,https://restaurant-est.be/menu/,2026-12-04,confirmed,Designated driver pairing; same for both menus.
+rest_0806,Hof Ter Hulst,dinner_menu,Degustatiemenu,125.00,€,,,,,https://www.hofterhulst.be/,2026-12-04,confirmed,Valid 27 November to 30 December 2026.
+rest_0806,Hof Ter Hulst,pairing,Degustatiemenu aangepaste wijnen,35.00,€,,,yes,,https://www.hofterhulst.be/,2026-12-04,confirmed,
+rest_0806,Hof Ter Hulst,pairing,Degustatiemenu alcoholvrij arrangement,35.00,€,,,yes,,https://www.hofterhulst.be/,2026-12-04,confirmed,
+rest_0806,Hof Ter Hulst,dinner_menu,Seizoensmenu,80.00,€,,,,,https://www.hofterhulst.be/,2026-12-04,confirmed,"Not on Saturday evening, holidays and special days. Valid 27 November to 30 December 2026."
+rest_0806,Hof Ter Hulst,pairing,Seizoensmenu aangepaste wijnen,25.00,€,,,yes,,https://www.hofterhulst.be/,2026-12-04,confirmed,
+rest_0806,Hof Ter Hulst,pairing,Seizoensmenu alcoholvrij arrangement,25.00,€,,,yes,,https://www.hofterhulst.be/,2026-12-04,confirmed,
+rest_0806,Hof Ter Hulst,lunch_menu,Lunchmenu,65.00,€,,,,,https://www.hofterhulst.be/,2026-12-04,confirmed,Wednesday to Friday lunch.
+rest_0806,Hof Ter Hulst,pairing,Lunchmenu aangepaste wijnen,20.00,€,,,yes,,https://www.hofterhulst.be/,2026-12-04,confirmed,
+rest_0806,Hof Ter Hulst,pairing,Lunchmenu alcoholvrij arrangement,20.00,€,,,yes,,https://www.hofterhulst.be/,2026-12-04,confirmed,
+rest_0863,humus x hortense,dinner_menu,Pre-theater Menu,85.00,none,4,,,,https://humushortense.be/menu-reservations/,2026-12-04,confirmed,"Reservations 17h30 to 18h only, table until 19.30."
+rest_0863,humus x hortense,dinner_menu,Tasting Menu 6 courses,160.00,none,6,,,,https://humushortense.be/menu-reservations/,2026-12-04,confirmed,Printed '160/185 - 6 or 8 courses'. Not on Friday and Saturday evening.
+rest_0863,humus x hortense,dinner_menu,Tasting Menu 8 courses,185.00,none,8,,,,https://humushortense.be/menu-reservations/,2026-12-04,confirmed,Printed '160/185 - 6 or 8 courses'. Not on Friday and Saturday evening.
+rest_0863,humus x hortense,other,Mycelium Menu (dinner),217.00,none,6,,yes,,https://humushortense.be/menu-reservations/,2026-12-04,confirmed,3 pairing drinks and water included.
+rest_0863,humus x hortense,other,Kairos Menu (dinner),248.00,none,8,,yes,,https://humushortense.be/menu-reservations/,2026-12-04,confirmed,5 pairing drinks and water included. Served on Friday and Saturday evening.
+rest_0863,humus x hortense,other,Ceraon Menu (dinner),228.00,none,8,,yes,,https://humushortense.be/menu-reservations/,2026-12-04,confirmed,3 pairing drinks and water; a bottle chosen from the wine list is not included in the price.
+rest_0863,humus x hortense,lunch_menu,Kronos,97.00,none,4,,,,https://humushortense.be/menu-reservations/,2026-12-04,confirmed,Friday and Saturday lunch.
+rest_0863,humus x hortense,lunch_menu,Tasting Menu (lunch),128.00,none,6,,,,https://humushortense.be/menu-reservations/,2026-12-04,confirmed,
+rest_0863,humus x hortense,other,Mycelium Menu (lunch),182.00,none,6,,yes,,https://humushortense.be/menu-reservations/,2026-12-04,confirmed,3 pairing drinks and water included.
+rest_0863,humus x hortense,other,Kairos Menu (lunch),213.00,none,8,,yes,,https://humushortense.be/menu-reservations/,2026-12-04,confirmed,5 pairing drinks and water included.
+rest_0863,humus x hortense,pairing,Small pairing NA/Alc,48.00,none,,,yes,,https://humushortense.be/menu-reservations/,2026-12-04,confirmed,Alcoholic or non-alcoholic; for the starred lunch menus.
+rest_0863,humus x hortense,pairing,Full pairing NA/Alc,75.00,none,,,yes,,https://humushortense.be/menu-reservations/,2026-12-04,confirmed,Alcoholic or non-alcoholic.
+rest_0864,Kamo,dinner_menu,Menu Kamo,130.00,€,5,,,,https://www.restaurant-kamo.be/dinner/,2026-12-04,confirmed,"Assorted starters, sashimi, fish, meat, dessert. Prices as of 1 April 2026."
+rest_0864,Kamo,dinner_menu,Menu Sushi,135.00,€,5,,,,https://www.restaurant-kamo.be/dinner/,2026-12-04,confirmed,"Assorted starters, sashimi, fish or meat, sushi, dessert."
+rest_0864,Kamo,dinner_menu,Grand Menu,150.00,€,6,,,,https://www.restaurant-kamo.be/dinner/,2026-12-04,confirmed,Only menu on Thursday and Friday dinner.
+rest_0864,Kamo,lunch_menu,Menu Kamo (lunch),90.00,€,3,,,,https://www.restaurant-kamo.be/lunch/,2026-12-04,confirmed,"Starter, sashimi, choice of main."
+rest_0864,Kamo,lunch_menu,Menu Sushi (lunch),90.00,€,,,,,https://www.restaurant-kamo.be/,2026-12-04,confirmed,Listed on the homepage only; content not described.
+rest_0887,Aux petits oignons,dinner_menu,Menu Inspiration 3 services,75.00,€,3,,,,https://www.auxpetitsoignons.be/la-carte,2026-12-04,confirmed,Valid 10/10/2026 to 12/12/2026. Menus served per whole table.
+rest_0887,Aux petits oignons,pairing,Menu Inspiration 3 services sélection vin,40.00,€,3,,yes,,https://www.auxpetitsoignons.be/la-carte,2026-12-04,confirmed,
+rest_0887,Aux petits oignons,dinner_menu,Menu Inspiration 5 services,95.00,€,5,,,,https://www.auxpetitsoignons.be/la-carte,2026-12-04,confirmed,Valid 10/10/2026 to 12/12/2026.
+rest_0887,Aux petits oignons,pairing,Menu Inspiration 5 services sélection vin,55.00,€,5,,yes,,https://www.auxpetitsoignons.be/la-carte,2026-12-04,confirmed,
+rest_0887,Aux petits oignons,dinner_menu,Menu Éphémère (Chasse) 4 services,105.00,€,4,,,,https://www.auxpetitsoignons.be/la-carte,2026-12-04,confirmed,Game menu 14/11/2026 to 21/12/2026.
+rest_0887,Aux petits oignons,pairing,Menu Éphémère 4 services sélection vins,50.00,€,4,,yes,,https://www.auxpetitsoignons.be/la-carte,2026-12-04,confirmed,
+rest_0887,Aux petits oignons,dinner_menu,Menu Éphémère (Chasse) 6 services,145.00,€,6,,,,https://www.auxpetitsoignons.be/la-carte,2026-12-04,confirmed,Game menu 14/11/2026 to 21/12/2026.
+rest_0887,Aux petits oignons,pairing,Menu Éphémère 6 services sélection vins,65.00,€,6,,yes,,https://www.auxpetitsoignons.be/la-carte,2026-12-04,confirmed,
+rest_0887,Aux petits oignons,other,Menu Jeune Gastronome,100.00,€,4,,yes,,https://www.auxpetitsoignons.be/la-carte,2026-12-04,confirmed,"For under 30s; aperitif, water, wine selection and coffee included; not Friday or Saturday evening."
+rest_0887,Aux petits oignons,lunch_menu,Le Lunch,65.00,€,3,,,,https://www.auxpetitsoignons.be/le-lunch,2026-12-04,confirmed,Every weekday lunch except holidays; changes several times a week.
+rest_0825,Boo Raan,dinner_menu,Chef's favorite,125.00,€,,yes,,,https://booraan.be/,2026-12-04,confirmed,"Dutch menu: amuses, chef's favourite sharing dishes and a Thai dessert."
+rest_0825,Boo Raan,dinner_menu,Discovery,70.00,€,,yes,,,https://booraan.be/,2026-12-04,unclear,"Only on the English menu of the same page, whose a la carte prices differ from the Dutch menu; may be outdated."
+rest_0825,Boo Raan,dinner_menu,Surprise,70.00,€,,yes,,,https://booraan.be/,2026-12-04,unclear,"Only on the English menu of the same page, whose a la carte prices differ from the Dutch menu; may be outdated."
+rest_0825,Boo Raan,dinner_menu,Isaan,70.00,€,,yes,,,https://booraan.be/,2026-12-04,unclear,"Only on the English menu of the same page, whose a la carte prices differ from the Dutch menu; may be outdated."
+rest_0833,Cuines 33,other,Menu,225.00,€,,,,,https://cuines33.be/onsmenu/,2026-12-04,confirmed,Single menu served at lunch and dinner; course count not stated.
+rest_0833,Cuines 33,pairing,Aangepaste wijnen,115.00,€,,,yes,,https://cuines33.be/onsmenu/,2026-12-04,confirmed,
+rest_0833,Cuines 33,pairing,Aangepaste sappen,85.00,€,,,yes,,https://cuines33.be/onsmenu/,2026-12-04,confirmed,
+rest_0839,Sel Gris,dinner_menu,Essenties en Smaken 4 gangen,125.00,€,4,,,,https://www.frederikdeceuninck.be/menu,2026-12-04,confirmed,Menu site linked from selgris.be. Signature Amuse supplement 30 euro.
+rest_0839,Sel Gris,other,Essenties en Smaken 4 gangen met bijpassende wijnen,203.00,€,4,,yes,,https://www.frederikdeceuninck.be/menu,2026-12-04,confirmed,"Wines, water and coffee included."
+rest_0839,Sel Gris,other,Essenties en Smaken 4 gangen niet-alcoholisch,178.00,€,4,,yes,,https://www.frederikdeceuninck.be/menu,2026-12-04,confirmed,"Non-alcoholic drinks, water and coffee included."
+rest_0839,Sel Gris,dinner_menu,Essenties en Smaken 5 gangen,145.00,€,5,,,,https://www.frederikdeceuninck.be/menu,2026-12-04,confirmed,
+rest_0839,Sel Gris,other,Essenties en Smaken 5 gangen met bijpassende wijnen,233.00,€,5,,yes,,https://www.frederikdeceuninck.be/menu,2026-12-04,confirmed,"Wines, water and coffee included."
+rest_0839,Sel Gris,other,Essenties en Smaken 5 gangen niet-alcoholisch,208.00,€,5,,yes,,https://www.frederikdeceuninck.be/menu,2026-12-04,confirmed,"Non-alcoholic drinks, water and coffee included."
+rest_0839,Sel Gris,lunch_menu,Lunchmenu,75.00,€,3,,,,https://www.frederikdeceuninck.be/lunch,2026-12-04,confirmed,Not on Sundays and holidays.
+rest_0839,Sel Gris,other,Lunchmenu met 2 glazen wijn,124.00,€,3,,yes,,https://www.frederikdeceuninck.be/lunch,2026-12-04,confirmed,"2 glasses of wine, water and coffee included."
+rest_0839,Sel Gris,other,Lunchmenu met 2 glazen niet-alcoholisch,111.00,€,3,,yes,,https://www.frederikdeceuninck.be/lunch,2026-12-04,confirmed,"2 non-alcoholic drinks, water and coffee included."
+rest_0816,Vintage,dinner_menu,Menu Vintage,115.00,none,,,,,https://vintagekontich.be/menu/,2026-12-04,confirmed,Printed 'Menu Vintage (115)'; signature dish supplement 30. Friday and Saturday evening and holidays only this menu including the signature dish. Prices valid until 31/12/2026.
+rest_0816,Vintage,lunch_menu,Lunch,75.00,none,3,,,,https://vintagekontich.be/menu/,2026-12-04,confirmed,"3 courses from the market, every lunch except holidays."
+rest_0165,Hof van Cleve,dinner_menu,Eenvoud van de natuur 5 gangen,205.00,EUR,5,,,,https://hofvancleve.com/menu,2026-12-04,confirmed,Written in euro.
+rest_0165,Hof van Cleve,dinner_menu,Eenvoud van de natuur 6 gangen,240.00,EUR,6,,,,https://hofvancleve.com/menu,2026-12-04,confirmed,Written in euro.
+rest_0165,Hof van Cleve,dinner_menu,"Veld, tuin & bos 5 gangen",180.00,EUR,5,,,,https://hofvancleve.com/menu,2026-12-04,confirmed,Written in euro.
+rest_0165,Hof van Cleve,dinner_menu,"Veld, tuin & bos 6 gangen",210.00,EUR,6,,,,https://hofvancleve.com/menu,2026-12-04,confirmed,Written in euro.
+rest_0165,Hof van Cleve,pairing,Geselecteerde wijnen 5 gangen,100.00,EUR,5,,yes,,https://hofvancleve.com/menu,2026-12-04,confirmed,Same for both menus.
+rest_0165,Hof van Cleve,pairing,Exclusieve wijnen 5 gangen,200.00,EUR,5,,yes,,https://hofvancleve.com/menu,2026-12-04,confirmed,Same for both menus.
+rest_0165,Hof van Cleve,pairing,Geselecteerde infusies & sappen 5 gangen,90.00,EUR,5,,yes,,https://hofvancleve.com/menu,2026-12-04,confirmed,Non-alcoholic; same for both menus.
+rest_0165,Hof van Cleve,pairing,Geselecteerde wijnen 6 gangen,125.00,EUR,6,,yes,,https://hofvancleve.com/menu,2026-12-04,confirmed,Same for both menus.
+rest_0165,Hof van Cleve,pairing,Exclusieve wijnen 6 gangen,240.00,EUR,6,,yes,,https://hofvancleve.com/menu,2026-12-04,confirmed,Same for both menus.
+rest_0165,Hof van Cleve,pairing,Geselecteerde infusies & sappen 6 gangen,110.00,EUR,6,,yes,,https://hofvancleve.com/menu,2026-12-04,confirmed,Non-alcoholic; same for both menus.
+rest_0859,Atelier Noun,lunch_menu,2-course menu,55.00,€,2,,,,https://www.ateliernoun.be/en/onsmenu,2026-12-04,confirmed,Lunch only.
+rest_0859,Atelier Noun,lunch_menu,3-course menu,70.00,€,3,,,,https://www.ateliernoun.be/en/onsmenu,2026-12-04,confirmed,Lunch only.
+rest_0859,Atelier Noun,dinner_menu,4-course menu,100.00,€,4,,,,https://www.ateliernoun.be/en/onsmenu,2026-12-04,confirmed,
+rest_0859,Atelier Noun,dinner_menu,5-course menu,120.00,€,5,,,,https://www.ateliernoun.be/en/onsmenu,2026-12-04,confirmed,
+rest_0859,Atelier Noun,dinner_menu,6-course menu,145.00,€,6,,,,https://www.ateliernoun.be/en/onsmenu,2026-12-04,confirmed,"Only menu on Friday and Saturday evening. Wine pairing priced per glass only (12.50 euro), no full pairing price."

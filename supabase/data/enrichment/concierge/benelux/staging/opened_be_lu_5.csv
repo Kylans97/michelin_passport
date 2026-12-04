@@ -1,0 +1,5 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1831,EssenCiel,2013-01-01,year,Sinds de opening in 2013,https://www.essenciel.be/,2026-12-04,confirmed,
+rest_0166,Cuchara,2009-01-01,year,Hier opende Jan Tournier in 2009 zijn restaurant,https://cuchara.be/restaurant/,2026-12-04,confirmed,Restaurant moved to the rear building of the same house in 2015.
+rest_0822,'t Korennaer,1997-01-01,year,Chef Edwin Van Goethem opende 't Korennaer in 1997,https://www.korennaer.be/nl/,2026-12-04,confirmed,
+rest_1829,De Bakermat,2014-06-14,day,"Ninove, 14 juni 2014. HIER START ONS EIGEN VERHAAL",https://www.debakermatninove.be/,2026-12-04,confirmed,

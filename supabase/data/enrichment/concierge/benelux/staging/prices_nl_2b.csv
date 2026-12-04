@@ -1,0 +1,7 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_0054,Kaatje bij de Sluis,dinner_menu,Spektakel,115.00,€,6,,,,https://kaatje.nl/,2026-12-04,confirmed,Six dishes listed; page prints Prijs: €115.00 without stating per person.
+rest_0054,Kaatje bij de Sluis,dinner_menu,Evergreen,107.50,€,5,,,,https://kaatje.nl/,2026-12-04,confirmed,Five dishes listed; page prints Prijs: €107.50 without stating per person.
+rest_0043,Demain,,,,,,,,,,2026-12-04,unclear,No website in the input; prices not researched.
+rest_0070,Nami,dinner_menu,Aji no Nami 5 courses,98,none,5,,,,https://nami.nl/s/1418_NAM_Menukaart-e6bs.pdf,2026-12-04,confirmed,Menu card PDF; available until 20:30.
+rest_0070,Nami,dinner_menu,Aji no Nami 8 courses,118,none,8,,,,https://nami.nl/s/1418_NAM_Menukaart-e6bs.pdf,2026-12-04,confirmed,Menu card PDF; available until 20:30.
+rest_0070,Nami,lunch_menu,Nami Noon,58,none,3,,,,https://nami.nl/s/1418_NAM_Menukaart-e6bs.pdf,2026-12-04,confirmed,Menu card PDF; available until 14:30.

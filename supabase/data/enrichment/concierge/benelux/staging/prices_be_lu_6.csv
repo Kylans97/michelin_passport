@@ -1,0 +1,114 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_0854,Modest,lunch_menu,3 gangen,70,€,3,yes,,,https://www.restaurantmodest.be/,2026-12-04,confirmed,"Lunch only, not on Saturday. Menu per table."
+rest_0854,Modest,dinner_menu,4 gangen,95,€,4,yes,,,https://www.restaurantmodest.be/,2026-12-04,confirmed,Not stated whether lunch or dinner; listed without restriction.
+rest_0854,Modest,dinner_menu,5 gangen,120,€,5,yes,,,https://www.restaurantmodest.be/,2026-12-04,confirmed,Not stated whether lunch or dinner; listed without restriction.
+rest_0168,Slagmolen,lunch_menu,Zakenlunch,95,€,,,,,https://slagmolen.be/restaurant/,2026-12-04,confirmed,"Business lunch Monday, Tuesday, Thursday and Friday noon; site describes it as three or four courses; this price is without the intermediate course. Per person not stated."
+rest_0168,Slagmolen,lunch_menu,Zakenlunch met tussengerecht,125,€,,,,,https://slagmolen.be/restaurant/,2026-12-04,confirmed,Business lunch with the intermediate course. Signature dish supplement 55 euro.
+rest_0168,Slagmolen,dinner_menu,Becoming-menu,235,€,,yes,,,https://slagmolen.be/restaurant/,2026-12-04,confirmed,Served per table; orderable every day until 13.30 and 20.30.
+rest_0168,Slagmolen,pairing,Wijnarrangement,130,€,,yes,yes,,https://slagmolen.be/restaurant/,2026-12-04,confirmed,With the Becoming menu.
+rest_0168,Slagmolen,pairing,Prestige wijnarrangement,230,€,,yes,yes,,https://slagmolen.be/restaurant/,2026-12-04,confirmed,With the Becoming menu.
+rest_0168,Slagmolen,pairing,Alcoholvrij arrangement,90,€,,yes,yes,,https://slagmolen.be/restaurant/,2026-12-04,confirmed,Non alcoholic pairing with the Becoming menu.
+rest_0842,Willem Hiele,dinner_menu,Chef's Experience belevingsmenu,235,none,,yes,,,https://restaurant.willemhiele.be/menu,2026-12-04,confirmed,Page writes '235 euro/pp'. Same menu at lunch and dinner.
+rest_0842,Willem Hiele,pairing,Bijpassende wijnen,110,none,,,yes,,https://restaurant.willemhiele.be/menu,2026-12-04,confirmed,Page writes '110 eur'.
+rest_0842,Willem Hiele,pairing,Bijpassende sappen,95,none,,,yes,,https://restaurant.willemhiele.be/menu,2026-12-04,confirmed,Non alcoholic juice pairing; page writes '95 eur'.
+rest_0174,La Table de Maxime,lunch_menu,Menu Midi Gourmand,150,€,,,yes,,https://www.maximecollard.be/la-table-de-maxime/,2026-12-04,confirmed,"Lunch all in: 1 house aperitif, 2 wine or alcohol free pairings, half litre water, coffee or tea. 4 amuse bouches, starter, main, dessert, 5 mignardises. Lunch only."
+rest_0174,La Table de Maxime,dinner_menu,Menu Decouverte,110,€,,,,,https://www.maximecollard.be/la-table-de-maxime/,2026-12-04,confirmed,Served lunch and dinner except Friday and Saturday evening.
+rest_0174,La Table de Maxime,pairing,"Forfait vins Decouverte, vin decouverte",51,€,,,yes,,https://www.maximecollard.be/la-table-de-maxime/,2026-12-04,confirmed,
+rest_0174,La Table de Maxime,pairing,"Forfait vins Decouverte, vin elegance",105,€,,,yes,,https://www.maximecollard.be/la-table-de-maxime/,2026-12-04,confirmed,
+rest_0174,La Table de Maxime,pairing,"Forfait Decouverte, selection sans alcool",33,€,,,yes,,https://www.maximecollard.be/la-table-de-maxime/,2026-12-04,confirmed,
+rest_0174,La Table de Maxime,dinner_menu,Menu Plaisir,160,€,,,,,https://www.maximecollard.be/la-table-de-maxime/,2026-12-04,confirmed,Served lunch and dinner except Friday and Saturday evening.
+rest_0174,La Table de Maxime,pairing,"Forfait vins Plaisir, vin decouverte",68,€,,,yes,,https://www.maximecollard.be/la-table-de-maxime/,2026-12-04,confirmed,
+rest_0174,La Table de Maxime,pairing,"Forfait vins Plaisir, vin elegance",140,€,,,yes,,https://www.maximecollard.be/la-table-de-maxime/,2026-12-04,confirmed,
+rest_0174,La Table de Maxime,pairing,"Forfait Plaisir, selection sans alcool",44,€,,,yes,,https://www.maximecollard.be/la-table-de-maxime/,2026-12-04,confirmed,
+rest_0174,La Table de Maxime,dinner_menu,Menu Prestige,210,€,,,,,https://www.maximecollard.be/la-table-de-maxime/,2026-12-04,confirmed,Served lunch and dinner.
+rest_0174,La Table de Maxime,pairing,"Forfait vins Prestige, vin decouverte",85,€,,,yes,,https://www.maximecollard.be/la-table-de-maxime/,2026-12-04,confirmed,
+rest_0174,La Table de Maxime,pairing,"Forfait vins Prestige, vin elegance",175,€,,,yes,,https://www.maximecollard.be/la-table-de-maxime/,2026-12-04,confirmed,
+rest_0174,La Table de Maxime,pairing,"Forfait Prestige, selection sans alcool",55,€,,,yes,,https://www.maximecollard.be/la-table-de-maxime/,2026-12-04,confirmed,
+rest_0893,Le Gastronome,dinner_menu,Menu des Gastronomes 5 services,85,€,5,,,,https://www.le-gastronome.be/carte-et-menus/,2026-12-04,confirmed,
+rest_0893,Le Gastronome,pairing,Accord mets et vins 5 services,50,€,,,yes,,https://www.le-gastronome.be/carte-et-menus/,2026-12-04,confirmed,
+rest_0893,Le Gastronome,pairing,Accord sans alcool 5 services,42,€,,,yes,,https://www.le-gastronome.be/carte-et-menus/,2026-12-04,confirmed,
+rest_0893,Le Gastronome,dinner_menu,Menu des Gastronomes 6 services,105,€,6,,,,https://www.le-gastronome.be/carte-et-menus/,2026-12-04,confirmed,
+rest_0893,Le Gastronome,pairing,Accord mets et vins 6 services,60,€,,,yes,,https://www.le-gastronome.be/carte-et-menus/,2026-12-04,confirmed,
+rest_0893,Le Gastronome,pairing,Accord sans alcool 6 services,48,€,,,yes,,https://www.le-gastronome.be/carte-et-menus/,2026-12-04,confirmed,
+rest_0893,Le Gastronome,dinner_menu,Menu des Gastronomes 7 services,125,€,7,,,,https://www.le-gastronome.be/carte-et-menus/,2026-12-04,confirmed,
+rest_0893,Le Gastronome,pairing,Accord mets et vins 7 services,70,€,,,yes,,https://www.le-gastronome.be/carte-et-menus/,2026-12-04,confirmed,
+rest_0893,Le Gastronome,pairing,Accord sans alcool 7 services,54,€,,,yes,,https://www.le-gastronome.be/carte-et-menus/,2026-12-04,confirmed,
+rest_0893,Le Gastronome,lunch_menu,Menu Gourmand,60,€,4,,,,https://www.le-gastronome.be/carte-et-menus/,2026-12-04,confirmed,"Thursday to Saturday lunch, maximum 5 covers, not on public holidays. Pairing 25 euro (starter, main) or 35 euro (with dessert); non alcoholic 18 or 24 euro."
+rest_0893,Le Gastronome,dinner_menu,Menu Gibiers,135,€,6,yes,,,https://www.le-gastronome.be/carte-et-menus/,2026-12-04,confirmed,"Seasonal, 15 October to 30 December, whole table, on reservation. Pairing 60 euro, non alcoholic 48 euro."
+rest_0868,l'Impératif d'Éole,lunch_menu,Menu Plaisir,59,€,3,,,,https://www.limperatifdeole.be/menu,2026-12-04,confirmed,Thursday and Friday lunch only. Menu from 4 November. Course count taken from the 3 dishes listed.
+rest_0868,l'Impératif d'Éole,dinner_menu,Menu Decouverte,89,€,4,,,,https://www.limperatifdeole.be/menu,2026-12-04,confirmed,Euro sign shown as a link glyph on the page.
+rest_0868,l'Impératif d'Éole,dinner_menu,Menu Eole,109,€,5,,,,https://www.limperatifdeole.be/menu,2026-12-04,confirmed,
+rest_0868,l'Impératif d'Éole,dinner_menu,Menu Evasion,139,€,6,,,,https://www.limperatifdeole.be/menu,2026-12-04,confirmed,Served until 13h30 at lunch and 20h30 at dinner.
+rest_0868,l'Impératif d'Éole,pairing,Selection vins 3 services,39,€,3,,yes,,https://www.limperatifdeole.be/menu,2026-12-04,confirmed,
+rest_0868,l'Impératif d'Éole,pairing,Selection vins 4 services,49,€,4,,yes,,https://www.limperatifdeole.be/menu,2026-12-04,confirmed,
+rest_0868,l'Impératif d'Éole,pairing,Selection vins 5 services,59,€,5,,yes,,https://www.limperatifdeole.be/menu,2026-12-04,confirmed,
+rest_0868,l'Impératif d'Éole,pairing,Selection vins 6 services,69,€,6,,yes,,https://www.limperatifdeole.be/menu,2026-12-04,confirmed,
+rest_0868,l'Impératif d'Éole,pairing,Accords non alcoolises 3 services,33,€,3,,yes,,https://www.limperatifdeole.be/menu,2026-12-04,confirmed,
+rest_0868,l'Impératif d'Éole,pairing,Accords non alcoolises 4 services,43,€,4,,yes,,https://www.limperatifdeole.be/menu,2026-12-04,confirmed,
+rest_0868,l'Impératif d'Éole,pairing,Accords non alcoolises 5 services,53,€,5,,yes,,https://www.limperatifdeole.be/menu,2026-12-04,confirmed,
+rest_0868,l'Impératif d'Éole,pairing,Accords non alcoolises 6 services,63,€,6,,yes,,https://www.limperatifdeole.be/menu,2026-12-04,confirmed,
+rest_0155,Boury,dinner_menu,Menu Boury,340,€,,,,,https://www.restaurantboury.be/menu,2026-12-04,confirmed,Lunch and dinner. Prices valid until 31/12/2026.
+rest_0155,Boury,pairing,Menu Boury passende wijnen,150,€,,,yes,,https://www.restaurantboury.be/menu,2026-12-04,confirmed,
+rest_0155,Boury,pairing,Menu Boury exclusieve wijnen,285,€,,,yes,,https://www.restaurantboury.be/menu,2026-12-04,confirmed,
+rest_0155,Boury,lunch_menu,Menu Boury Prelude,230,€,5,,,,https://www.restaurantboury.be/menu,2026-12-04,confirmed,"Five course chef's choice, lunch only, not on Sundays or public holidays."
+rest_0155,Boury,pairing,Prelude passende wijnen,95,€,,,yes,,https://www.restaurantboury.be/menu,2026-12-04,confirmed,
+rest_0155,Boury,pairing,Prelude exclusieve wijnen,180,€,,,yes,,https://www.restaurantboury.be/menu,2026-12-04,confirmed,
+rest_0869,Vicomté,dinner_menu,Menu 4 services,110,€,4,,,,https://www.levicomte.be/,2026-12-04,confirmed,
+rest_0869,Vicomté,pairing,Vins adaptes 4 services,39,€,4,,yes,,https://www.levicomte.be/,2026-12-04,confirmed,
+rest_0869,Vicomté,pairing,Sans alcool 4 services,28,€,4,,yes,,https://www.levicomte.be/,2026-12-04,confirmed,
+rest_0869,Vicomté,dinner_menu,Menu 6 services,130,€,6,,,,https://www.levicomte.be/,2026-12-04,confirmed,
+rest_0869,Vicomté,pairing,Vins adaptes 6 services,58,€,6,,yes,,https://www.levicomte.be/,2026-12-04,confirmed,
+rest_0869,Vicomté,pairing,Sans alcool 6 services,38,€,6,,yes,,https://www.levicomte.be/,2026-12-04,confirmed,
+rest_0869,Vicomté,lunch_menu,Business lunch,55,€,3,,,,https://www.levicomte.be/,2026-12-04,confirmed,"Weekday lunch only. Wines 24 euro, non alcoholic 18 euro."
+rest_0869,Vicomté,other,Menu jeune gastronome,80,€,3,,yes,,https://www.levicomte.be/,2026-12-04,confirmed,"Under 30s, Wednesday and Thursday evening; includes matched wines or non alcoholic pairing, one soft drink and coffee or tea."
+rest_1837,Philippe Fauchet,lunch_menu,Lunch midi,75,€,3,,,,https://philippefauchet.be/le-menu/,2026-12-04,confirmed,"Starter, main, dessert with market produce."
+rest_1837,Philippe Fauchet,dinner_menu,Menu 4 Services,130,€,4,,,,https://philippefauchet.be/le-menu/,2026-12-04,confirmed,
+rest_1837,Philippe Fauchet,dinner_menu,Menu 5 Services,150,€,5,,,,https://philippefauchet.be/le-menu/,2026-12-04,confirmed,
+rest_0873,Quadras,dinner_menu,Menu NOVA 6-Gang,158,€,6,,,,https://www.restaurant-quadras.be/cms/wp-content/uploads/2026/10/menu_10_2026.pdf,2026-12-04,confirmed,
+rest_0873,Quadras,dinner_menu,Menu NOVA 5-Gang,142,€,5,,,,https://www.restaurant-quadras.be/cms/wp-content/uploads/2026/10/menu_10_2026.pdf,2026-12-04,confirmed,Without the coquille course.
+rest_0873,Quadras,dinner_menu,Menu NOVA 4-Gang,116,€,4,,,,https://www.restaurant-quadras.be/cms/wp-content/uploads/2026/10/menu_10_2026.pdf,2026-12-04,confirmed,Without coquille and cheese.
+rest_0873,Quadras,lunch_menu,Le Midi,69,€,,,yes,,https://www.restaurant-quadras.be/cms/wp-content/uploads/2026/06/lemidi_info2.pdf,2026-12-04,confirmed,"Every Friday noon: glass of Champagne Deutz, four seasonal bites, main of fish or meat, cheese or dessert. Includes one glass of Champagne only."
+rest_0875,Zur Post,dinner_menu,Menu November 4 Gang,115,none,4,,,,https://www.hotelzurpost.be/files/128854.pdf,2026-12-04,confirmed,"PDF writes '115,-' without a currency sign. Monthly menu."
+rest_0875,Zur Post,dinner_menu,Menu November 5 Gaenge,149,none,5,,,,https://www.hotelzurpost.be/files/128854.pdf,2026-12-04,confirmed,
+rest_0875,Zur Post,dinner_menu,Menu November 6 Gaenge,165,none,6,,,,https://www.hotelzurpost.be/files/128854.pdf,2026-12-04,confirmed,
+rest_0875,Zur Post,other,Midweek Dining,169,none,4,,yes,,https://www.hotelzurpost.be/gourmet-restaurant/karte/,2026-12-04,confirmed,"Aperitif, amuse, 4 course surprise menu, 4 glasses of wine, half litre water, coffee or tea. Wednesday and Thursday evening and Friday lunch, max 6 per table, on reservation. Per person not stated."
+rest_0870,Au Gré du Vent,lunch_menu,Menu lunch,60,€,3,,,,https://resto-augreduvent.be/fr/nos-menus,2026-12-04,confirmed,"Wednesday to Friday lunch only, not on public holidays. Wines 35 euro, non alcoholic 25 euro."
+rest_0870,Au Gré du Vent,lunch_menu,Menu Coup de Coeur,90,€,4,,,,https://resto-augreduvent.be/fr/nos-menus,2026-12-04,confirmed,"Labelled 'Uniquement le midi' on the menus page, while an Instagram post embedded on the homepage says lunch or dinner. Wines 50 euro, non alcoholic 35 euro."
+rest_0870,Au Gré du Vent,dinner_menu,Menu Evasion,105,€,5,,,,https://resto-augreduvent.be/fr/nos-menus,2026-12-04,confirmed,"Wines 60 euro, non alcoholic 45 euro."
+rest_0870,Au Gré du Vent,dinner_menu,Menu Plaisir,125,€,6,,,,https://resto-augreduvent.be/fr/nos-menus,2026-12-04,confirmed,"Wines 70 euro, non alcoholic 55 euro."
+rest_0870,Au Gré du Vent,pairing,Selection de vins Evasion,60,€,5,,yes,,https://resto-augreduvent.be/fr/nos-menus,2026-12-04,confirmed,
+rest_0870,Au Gré du Vent,pairing,Selection de vins Plaisir,70,€,6,,yes,,https://resto-augreduvent.be/fr/nos-menus,2026-12-04,confirmed,
+rest_1838,Sensum Gent,lunch_menu,4-gangen lunch,90,€,4,,,,https://sensumgent.be/menu/,2026-12-04,confirmed,"Weekday lunches, except public holidays."
+rest_1838,Sensum Gent,dinner_menu,Sensum Experience 5-gangen,135,€,5,,,,https://sensumgent.be/menu/,2026-12-04,confirmed,
+rest_1838,Sensum Gent,dinner_menu,Sensum Experience 6-gangen,155,€,6,,,,https://sensumgent.be/menu/,2026-12-04,confirmed,Page prints '+€ 155'. Friday evening offers the 6 course menu.
+rest_1838,Sensum Gent,dinner_menu,Sensum Experience 7-gangen incl Champagne,199,€,7,yes,yes,,https://sensumgent.be/menu/,2026-12-04,confirmed,"Saturday formula with a glass of Champagne, water and coffee. Price shown in the embedded TheFork booking wizard on the venue's own menu page ('€199.00 per guest'), not in the page text."
+rest_0826,Carcasse,dinner_menu,Chef's Choice Menu,139,€,5,,,,https://www.carcasse.be/menu,2026-12-04,confirmed,Per table. The menu page does not say which branch; the a la carte page is shared by both branches.
+rest_0803,Centpourcent,lunch_menu,Ontdekken,62,€,3,,,,https://www.centpourcent.be/nl/de-kaart/menus/,2026-12-04,confirmed,"Market menu, lunch only."
+rest_0803,Centpourcent,pairing,Ontdekken met aangepaste wijnen,84,€,3,,yes,menu including wines,https://www.centpourcent.be/nl/de-kaart/menus/,2026-12-04,confirmed,"Total price of the menu with matched wines, not the pairing alone."
+rest_0803,Centpourcent,dinner_menu,Proeven,94,€,4,,,,https://www.centpourcent.be/nl/de-kaart/menus/,2026-12-04,confirmed,Not on Friday and Saturday evening.
+rest_0803,Centpourcent,pairing,Proeven met aangepaste wijnen,136,€,4,,yes,menu including wines,https://www.centpourcent.be/nl/de-kaart/menus/,2026-12-04,confirmed,Total price of menu with wines.
+rest_0803,Centpourcent,dinner_menu,Genieten,115,€,5,,,,https://www.centpourcent.be/nl/de-kaart/menus/,2026-12-04,confirmed,Not on Saturday evening.
+rest_0803,Centpourcent,pairing,Genieten met aangepaste wijnen,167,€,5,,yes,menu including wines,https://www.centpourcent.be/nl/de-kaart/menus/,2026-12-04,confirmed,Total price of menu with wines.
+rest_0803,Centpourcent,dinner_menu,Eindeloos Genieten,134,€,6,,,,https://www.centpourcent.be/nl/de-kaart/menus/,2026-12-04,confirmed,
+rest_0803,Centpourcent,pairing,Eindeloos Genieten met aangepaste wijnen,192,€,6,,yes,menu including wines,https://www.centpourcent.be/nl/de-kaart/menus/,2026-12-04,confirmed,Total price of menu with wines.
+rest_0803,Centpourcent,dinner_menu,Eindeloos Genieten +,168,€,7,,,,https://www.centpourcent.be/nl/de-kaart/menus/,2026-12-04,confirmed,Friday and Saturday evening.
+rest_0803,Centpourcent,pairing,Eindeloos Genieten + met aangepaste wijnen,234,€,7,,yes,menu including wines,https://www.centpourcent.be/nl/de-kaart/menus/,2026-12-04,confirmed,Total price of menu with wines.
+rest_0803,Centpourcent,other,Super Saturday,80,€,3,,yes,,https://www.centpourcent.be/nl/de-kaart/menus/,2026-12-04,confirmed,"For guests up to 30 years, with matched wines and aperitif."
+rest_0811,Goffin,lunch_menu,3 Gangen,90,€,3,,,,https://www.timothygoffin.be/menu,2026-12-04,confirmed,Not available in the evening.
+rest_0811,Goffin,pairing,Bijpassende wijnen 3 gangen,32,€,3,,yes,,https://www.timothygoffin.be/menu,2026-12-04,confirmed,Wines up to and including the main course; half glass version 16 euro.
+rest_0811,Goffin,pairing,Bijpassende huisgemaakte sappen 3 gangen,28,€,3,,yes,,https://www.timothygoffin.be/menu,2026-12-04,confirmed,
+rest_0811,Goffin,lunch_menu,4 Gangen,120,€,4,,,,https://www.timothygoffin.be/menu,2026-12-04,confirmed,Not available in the evening.
+rest_0811,Goffin,pairing,Bijpassende wijnen 4 gangen,48,€,4,,yes,,https://www.timothygoffin.be/menu,2026-12-04,confirmed,Half glass version 24 euro.
+rest_0811,Goffin,pairing,Bijpassende huisgemaakte sappen 4 gangen,42,€,4,,yes,,https://www.timothygoffin.be/menu,2026-12-04,confirmed,
+rest_0811,Goffin,dinner_menu,5 Gangen,150,€,5,,,,https://www.timothygoffin.be/menu,2026-12-04,confirmed,
+rest_0811,Goffin,pairing,Bijpassende wijnen 5 gangen,64,€,5,,yes,,https://www.timothygoffin.be/menu,2026-12-04,confirmed,Half glass version 32 euro.
+rest_0811,Goffin,pairing,Bijpassende huisgemaakte sappen 5 gangen,56,€,5,,yes,,https://www.timothygoffin.be/menu,2026-12-04,confirmed,
+rest_0170,Sir Kwinten,lunch_menu,Lunch,95,€,3,,,,https://www.sirkwinten.be/menu/,2026-12-04,confirmed,"Monday, Thursday and Friday lunch; not on Sundays and public holidays. Signature dish can be added for 42 euro."
+rest_0170,Sir Kwinten,dinner_menu,Menu Essentie van Smaak,175,€,,,,,https://www.sirkwinten.be/menu/,2026-12-04,confirmed,Signature dish supplement 42 euro; on Friday and Saturday evening and Sunday lunch the full menu is served with the signature dish.
+rest_0170,Sir Kwinten,pairing,Wijnselectie menu,89,€,,,yes,,https://www.sirkwinten.be/menu/,2026-12-04,confirmed,
+rest_0170,Sir Kwinten,pairing,Alcoholvrije sappen,65,€,,,yes,,https://www.sirkwinten.be/menu/,2026-12-04,confirmed,
+rest_0170,Sir Kwinten,pairing,Wijnselectie menu met signatuurgerecht,98,€,,,yes,,https://www.sirkwinten.be/menu/,2026-12-04,confirmed,
+rest_0170,Sir Kwinten,pairing,Alcoholvrije sappen met signatuurgerecht,70,€,,,yes,,https://www.sirkwinten.be/menu/,2026-12-04,confirmed,
+rest_0857,Agnes,lunch_menu,Lunchmenu,50,€,,yes,,,https://agnes.restaurant/menu/,2026-12-04,confirmed,"Per table, Tuesday to Friday lunch. The week's menu shows two courses; course count not stated."
+rest_0857,Agnes,dinner_menu,Marktmenu 4-gangen,105,€,4,yes,,,https://agnes.restaurant/menu/,2026-12-04,confirmed,
+rest_0857,Agnes,dinner_menu,Marktmenu 5-gangen,130,€,5,yes,,,https://agnes.restaurant/menu/,2026-12-04,confirmed,

@@ -1,0 +1,145 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_1836,OAK,2,1,,,https://oakgent.be/en/contact/,2026-12-04,confirmed,"Conflicting pages: homepage footer says Di-Vr 12-13.30 / 19-22, the English contact page says 12.00-13.30 and 19.00-20.00. Times left empty."
+rest_1836,OAK,3,1,,,https://oakgent.be/en/contact/,2026-12-04,confirmed,"Conflicting pages: homepage footer says Di-Vr 12-13.30 / 19-22, the English contact page says 12.00-13.30 and 19.00-20.00. Times left empty."
+rest_1836,OAK,4,1,,,https://oakgent.be/en/contact/,2026-12-04,confirmed,"Conflicting pages: homepage footer says Di-Vr 12-13.30 / 19-22, the English contact page says 12.00-13.30 and 19.00-20.00. Times left empty."
+rest_1836,OAK,5,1,,,https://oakgent.be/en/contact/,2026-12-04,confirmed,"Conflicting pages: homepage footer says Di-Vr 12-13.30 / 19-22, the English contact page says 12.00-13.30 and 19.00-20.00. Times left empty."
+rest_1836,OAK,2,2,,,https://oakgent.be/en/contact/,2026-12-04,confirmed,"Conflicting pages: homepage footer says Di-Vr 12-13.30 / 19-22, the English contact page says 12.00-13.30 and 19.00-20.00. Times left empty."
+rest_1836,OAK,3,2,,,https://oakgent.be/en/contact/,2026-12-04,confirmed,"Conflicting pages: homepage footer says Di-Vr 12-13.30 / 19-22, the English contact page says 12.00-13.30 and 19.00-20.00. Times left empty."
+rest_1836,OAK,4,2,,,https://oakgent.be/en/contact/,2026-12-04,confirmed,"Conflicting pages: homepage footer says Di-Vr 12-13.30 / 19-22, the English contact page says 12.00-13.30 and 19.00-20.00. Times left empty."
+rest_1836,OAK,5,2,,,https://oakgent.be/en/contact/,2026-12-04,confirmed,"Conflicting pages: homepage footer says Di-Vr 12-13.30 / 19-22, the English contact page says 12.00-13.30 and 19.00-20.00. Times left empty."
+rest_0820,Publiek,2,1,12:00,13:30,https://www.publiekgent.be/nl/reserveren,2026-12-04,confirmed,"Lunch dinsdag tot en met vrijdag van 12u tot 13u30, as printed."
+rest_0820,Publiek,3,1,12:00,13:30,https://www.publiekgent.be/nl/reserveren,2026-12-04,confirmed,"Lunch dinsdag tot en met vrijdag van 12u tot 13u30, as printed."
+rest_0820,Publiek,4,1,12:00,13:30,https://www.publiekgent.be/nl/reserveren,2026-12-04,confirmed,"Lunch dinsdag tot en met vrijdag van 12u tot 13u30, as printed."
+rest_0820,Publiek,5,1,12:00,13:30,https://www.publiekgent.be/nl/reserveren,2026-12-04,confirmed,"Lunch dinsdag tot en met vrijdag van 12u tot 13u30, as printed."
+rest_0820,Publiek,2,2,19:00,20:30,https://www.publiekgent.be/nl/reserveren,2026-12-04,confirmed,"Diner dinsdag tot en met zaterdag van 19u tot 20u30, as printed (likely the arrival window)."
+rest_0820,Publiek,3,2,19:00,20:30,https://www.publiekgent.be/nl/reserveren,2026-12-04,confirmed,"Diner dinsdag tot en met zaterdag van 19u tot 20u30, as printed (likely the arrival window)."
+rest_0820,Publiek,4,2,19:00,20:30,https://www.publiekgent.be/nl/reserveren,2026-12-04,confirmed,"Diner dinsdag tot en met zaterdag van 19u tot 20u30, as printed (likely the arrival window)."
+rest_0820,Publiek,5,2,19:00,20:30,https://www.publiekgent.be/nl/reserveren,2026-12-04,confirmed,"Diner dinsdag tot en met zaterdag van 19u tot 20u30, as printed (likely the arrival window)."
+rest_0820,Publiek,6,2,19:00,20:30,https://www.publiekgent.be/nl/reserveren,2026-12-04,confirmed,"Diner dinsdag tot en met zaterdag van 19u tot 20u30, as printed (likely the arrival window)."
+rest_0162,Vrijmoed,2,1,,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,"Hours box says lunch 12u00-13u30 and diner 19u00-21u30, but the menu page asks guests to respect closing at 16h30 (lunch) and 0h00 (dinner). Times left empty."
+rest_0162,Vrijmoed,3,1,,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,"Hours box says lunch 12u00-13u30 and diner 19u00-21u30, but the menu page asks guests to respect closing at 16h30 (lunch) and 0h00 (dinner). Times left empty."
+rest_0162,Vrijmoed,4,1,,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,"Hours box says lunch 12u00-13u30 and diner 19u00-21u30, but the menu page asks guests to respect closing at 16h30 (lunch) and 0h00 (dinner). Times left empty."
+rest_0162,Vrijmoed,5,1,,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,"Hours box says lunch 12u00-13u30 and diner 19u00-21u30, but the menu page asks guests to respect closing at 16h30 (lunch) and 0h00 (dinner). Times left empty."
+rest_0162,Vrijmoed,2,2,,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,"Hours box says lunch 12u00-13u30 and diner 19u00-21u30, but the menu page asks guests to respect closing at 16h30 (lunch) and 0h00 (dinner). Times left empty."
+rest_0162,Vrijmoed,3,2,,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,"Hours box says lunch 12u00-13u30 and diner 19u00-21u30, but the menu page asks guests to respect closing at 16h30 (lunch) and 0h00 (dinner). Times left empty."
+rest_0162,Vrijmoed,4,2,,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,"Hours box says lunch 12u00-13u30 and diner 19u00-21u30, but the menu page asks guests to respect closing at 16h30 (lunch) and 0h00 (dinner). Times left empty."
+rest_0162,Vrijmoed,5,2,,,https://www.vrijmoed.be/nl/menu,2026-12-04,confirmed,"Hours box says lunch 12u00-13u30 and diner 19u00-21u30, but the menu page asks guests to respect closing at 16h30 (lunch) and 0h00 (dinner). Times left empty."
+rest_0852,JER,4,1,,,https://www.jer.be/contact/,2026-12-04,confirmed,"Contact page: open Thursday to Sunday, closed Saturday lunch; 'We verwelkomen u graag tussen 12 & 13h30 en 18h30 & 21h' is an arrival window, no closing time. Menu page mentions the market lunch on Thursday and Friday only."
+rest_0852,JER,5,1,,,https://www.jer.be/contact/,2026-12-04,confirmed,"Contact page: open Thursday to Sunday, closed Saturday lunch; 'We verwelkomen u graag tussen 12 & 13h30 en 18h30 & 21h' is an arrival window, no closing time. Menu page mentions the market lunch on Thursday and Friday only."
+rest_0852,JER,7,1,,,https://www.jer.be/contact/,2026-12-04,confirmed,"Contact page: open Thursday to Sunday, closed Saturday lunch; 'We verwelkomen u graag tussen 12 & 13h30 en 18h30 & 21h' is an arrival window, no closing time. Menu page mentions the market lunch on Thursday and Friday only."
+rest_0852,JER,4,2,,,https://www.jer.be/contact/,2026-12-04,confirmed,"Contact page: open Thursday to Sunday, closed Saturday lunch; 'We verwelkomen u graag tussen 12 & 13h30 en 18h30 & 21h' is an arrival window, no closing time."
+rest_0852,JER,5,2,,,https://www.jer.be/contact/,2026-12-04,confirmed,"Contact page: open Thursday to Sunday, closed Saturday lunch; 'We verwelkomen u graag tussen 12 & 13h30 en 18h30 & 21h' is an arrival window, no closing time."
+rest_0852,JER,6,2,,,https://www.jer.be/contact/,2026-12-04,confirmed,"Contact page: open Thursday to Sunday, closed Saturday lunch; 'We verwelkomen u graag tussen 12 & 13h30 en 18h30 & 21h' is an arrival window, no closing time."
+rest_0852,JER,7,2,,,https://www.jer.be/contact/,2026-12-04,confirmed,"Contact page: open Thursday to Sunday, closed Saturday lunch; 'We verwelkomen u graag tussen 12 & 13h30 en 18h30 & 21h' is an arrival window, no closing time."
+rest_0855,Ogst,2,1,12:00,13:30,https://www.ogst.be/,2026-12-04,confirmed,"lunch 12:00 - 13:30; closed Saturday lunch, Sunday and Monday."
+rest_0855,Ogst,3,1,12:00,13:30,https://www.ogst.be/,2026-12-04,confirmed,"lunch 12:00 - 13:30; closed Saturday lunch, Sunday and Monday."
+rest_0855,Ogst,4,1,12:00,13:30,https://www.ogst.be/,2026-12-04,confirmed,"lunch 12:00 - 13:30; closed Saturday lunch, Sunday and Monday."
+rest_0855,Ogst,5,1,12:00,13:30,https://www.ogst.be/,2026-12-04,confirmed,"lunch 12:00 - 13:30; closed Saturday lunch, Sunday and Monday."
+rest_0855,Ogst,2,2,19:00,21:00,https://www.ogst.be/,2026-12-04,confirmed,diner 19:00 - 21:00.
+rest_0855,Ogst,3,2,19:00,21:00,https://www.ogst.be/,2026-12-04,confirmed,diner 19:00 - 21:00.
+rest_0855,Ogst,4,2,19:00,21:00,https://www.ogst.be/,2026-12-04,confirmed,diner 19:00 - 21:00.
+rest_0855,Ogst,5,2,19:00,21:00,https://www.ogst.be/,2026-12-04,confirmed,diner 19:00 - 21:00.
+rest_0855,Ogst,6,2,19:00,21:00,https://www.ogst.be/,2026-12-04,confirmed,diner 19:00 - 21:00.
+rest_1828,Couvert Couvert,3,1,12:00,16:00,https://couvertcouvert.be/info,2026-12-04,confirmed,Woensdag tot zaterdag 12-16.
+rest_1828,Couvert Couvert,4,1,12:00,16:00,https://couvertcouvert.be/info,2026-12-04,confirmed,Woensdag tot zaterdag 12-16.
+rest_1828,Couvert Couvert,5,1,12:00,16:00,https://couvertcouvert.be/info,2026-12-04,confirmed,Woensdag tot zaterdag 12-16.
+rest_1828,Couvert Couvert,6,1,12:00,16:00,https://couvertcouvert.be/info,2026-12-04,confirmed,Woensdag tot zaterdag 12-16.
+rest_1828,Couvert Couvert,2,2,19:00,00:00,https://couvertcouvert.be/info,2026-12-04,confirmed,19-24u.
+rest_1828,Couvert Couvert,3,2,19:00,00:00,https://couvertcouvert.be/info,2026-12-04,confirmed,19-24u.
+rest_1828,Couvert Couvert,4,2,19:00,00:00,https://couvertcouvert.be/info,2026-12-04,confirmed,19-24u.
+rest_1828,Couvert Couvert,5,2,19:00,00:00,https://couvertcouvert.be/info,2026-12-04,confirmed,19-24u.
+rest_1828,Couvert Couvert,6,2,19:00,00:00,https://couvertcouvert.be/info,2026-12-04,confirmed,19-24u.
+rest_0858,EST,2,1,12:00,17:00,https://restaurant-est.be/,2026-12-04,confirmed,Lunch 12u-13u arrival / Einde 17u.
+rest_0858,EST,3,1,12:00,17:00,https://restaurant-est.be/,2026-12-04,confirmed,Lunch 12u-13u arrival / Einde 17u.
+rest_0858,EST,4,1,12:00,17:00,https://restaurant-est.be/,2026-12-04,confirmed,Lunch 12u-13u arrival / Einde 17u.
+rest_0858,EST,5,1,12:00,17:00,https://restaurant-est.be/,2026-12-04,confirmed,Lunch 12u-13u arrival / Einde 17u.
+rest_0858,EST,6,1,12:00,17:00,https://restaurant-est.be/,2026-12-04,confirmed,Lunch 12u-13u arrival / Einde 17u.
+rest_0858,EST,2,2,19:00,00:30,https://restaurant-est.be/,2026-12-04,confirmed,Diner 19u-20u arrival / Einde 00u30.
+rest_0858,EST,3,2,19:00,00:30,https://restaurant-est.be/,2026-12-04,confirmed,Diner 19u-20u arrival / Einde 00u30.
+rest_0858,EST,4,2,19:00,00:30,https://restaurant-est.be/,2026-12-04,confirmed,Diner 19u-20u arrival / Einde 00u30.
+rest_0858,EST,5,2,19:00,00:30,https://restaurant-est.be/,2026-12-04,confirmed,Diner 19u-20u arrival / Einde 00u30.
+rest_0858,EST,6,2,19:00,00:30,https://restaurant-est.be/,2026-12-04,confirmed,Diner 19u-20u arrival / Einde 00u30.
+rest_0806,Hof Ter Hulst,3,1,12:00,14:00,https://www.hofterhulst.be/,2026-12-04,confirmed,WO-DO-VR and ZO 12:00-14:00.
+rest_0806,Hof Ter Hulst,4,1,12:00,14:00,https://www.hofterhulst.be/,2026-12-04,confirmed,WO-DO-VR and ZO 12:00-14:00.
+rest_0806,Hof Ter Hulst,5,1,12:00,14:00,https://www.hofterhulst.be/,2026-12-04,confirmed,WO-DO-VR and ZO 12:00-14:00.
+rest_0806,Hof Ter Hulst,7,1,12:00,14:00,https://www.hofterhulst.be/,2026-12-04,confirmed,WO-DO-VR and ZO 12:00-14:00.
+rest_0806,Hof Ter Hulst,3,2,19:00,21:30,https://www.hofterhulst.be/,2026-12-04,confirmed,19:00-21:30.
+rest_0806,Hof Ter Hulst,4,2,19:00,21:30,https://www.hofterhulst.be/,2026-12-04,confirmed,19:00-21:30.
+rest_0806,Hof Ter Hulst,5,2,19:00,21:30,https://www.hofterhulst.be/,2026-12-04,confirmed,19:00-21:30.
+rest_0806,Hof Ter Hulst,6,2,19:00,21:30,https://www.hofterhulst.be/,2026-12-04,confirmed,19:00-21:30.
+rest_0806,Hof Ter Hulst,7,2,19:00,21:30,https://www.hofterhulst.be/,2026-12-04,confirmed,19:00-21:30.
+rest_0863,humus x hortense,5,1,12:00,14:30,https://humushortense.be/menu-reservations/,2026-12-04,confirmed,Lunch on Friday and Saturday 12.00 - 14.30.
+rest_0863,humus x hortense,6,1,12:00,14:30,https://humushortense.be/menu-reservations/,2026-12-04,confirmed,Lunch on Friday and Saturday 12.00 - 14.30.
+rest_0863,humus x hortense,5,2,,,https://humushortense.be/menu-reservations/,2026-12-04,confirmed,"Menu page confirms Friday and Saturday evening service but prints no dinner times; other dinner days not stated (pre-theatre seating 17h30 to 18h, table until 19.30)."
+rest_0863,humus x hortense,6,2,,,https://humushortense.be/menu-reservations/,2026-12-04,confirmed,"Menu page confirms Friday and Saturday evening service but prints no dinner times; other dinner days not stated (pre-theatre seating 17h30 to 18h, table until 19.30)."
+rest_0864,Kamo,5,1,,,https://www.restaurant-kamo.be/,2026-12-04,confirmed,"Site gives only entry times (dinner 18:30-20:00 Monday to Friday, lunch 12:00-13:00 Friday only), no closing time."
+rest_0864,Kamo,1,2,,,https://www.restaurant-kamo.be/,2026-12-04,confirmed,"Site gives only entry times (dinner 18:30-20:00 Monday to Friday, lunch 12:00-13:00 Friday only), no closing time."
+rest_0864,Kamo,2,2,,,https://www.restaurant-kamo.be/,2026-12-04,confirmed,"Site gives only entry times (dinner 18:30-20:00 Monday to Friday, lunch 12:00-13:00 Friday only), no closing time."
+rest_0864,Kamo,3,2,,,https://www.restaurant-kamo.be/,2026-12-04,confirmed,"Site gives only entry times (dinner 18:30-20:00 Monday to Friday, lunch 12:00-13:00 Friday only), no closing time."
+rest_0864,Kamo,4,2,,,https://www.restaurant-kamo.be/,2026-12-04,confirmed,"Site gives only entry times (dinner 18:30-20:00 Monday to Friday, lunch 12:00-13:00 Friday only), no closing time."
+rest_0864,Kamo,5,2,,,https://www.restaurant-kamo.be/,2026-12-04,confirmed,"Site gives only entry times (dinner 18:30-20:00 Monday to Friday, lunch 12:00-13:00 Friday only), no closing time."
+rest_0887,Aux petits oignons,1,1,12:00,16:30,https://www.auxpetitsoignons.be/fran%C3%A7ais,2026-12-04,confirmed,"Restaurant open 12h00-16h30 and 19h00-24h00, closed Saturday lunch, Tuesday and Wednesday (last order 14h00 and 21h00). Homepage announces new days from 2027: Monday, Friday, Saturday, Sunday lunch and dinner."
+rest_0887,Aux petits oignons,4,1,12:00,16:30,https://www.auxpetitsoignons.be/fran%C3%A7ais,2026-12-04,confirmed,"Restaurant open 12h00-16h30 and 19h00-24h00, closed Saturday lunch, Tuesday and Wednesday (last order 14h00 and 21h00). Homepage announces new days from 2027: Monday, Friday, Saturday, Sunday lunch and dinner."
+rest_0887,Aux petits oignons,5,1,12:00,16:30,https://www.auxpetitsoignons.be/fran%C3%A7ais,2026-12-04,confirmed,"Restaurant open 12h00-16h30 and 19h00-24h00, closed Saturday lunch, Tuesday and Wednesday (last order 14h00 and 21h00). Homepage announces new days from 2027: Monday, Friday, Saturday, Sunday lunch and dinner."
+rest_0887,Aux petits oignons,7,1,12:00,16:30,https://www.auxpetitsoignons.be/fran%C3%A7ais,2026-12-04,confirmed,"Restaurant open 12h00-16h30 and 19h00-24h00, closed Saturday lunch, Tuesday and Wednesday (last order 14h00 and 21h00). Homepage announces new days from 2027: Monday, Friday, Saturday, Sunday lunch and dinner."
+rest_0887,Aux petits oignons,1,2,19:00,00:00,https://www.auxpetitsoignons.be/fran%C3%A7ais,2026-12-04,confirmed,"Restaurant open 12h00-16h30 and 19h00-24h00, closed Saturday lunch, Tuesday and Wednesday (last order 14h00 and 21h00). Homepage announces new days from 2027: Monday, Friday, Saturday, Sunday lunch and dinner."
+rest_0887,Aux petits oignons,4,2,19:00,00:00,https://www.auxpetitsoignons.be/fran%C3%A7ais,2026-12-04,confirmed,"Restaurant open 12h00-16h30 and 19h00-24h00, closed Saturday lunch, Tuesday and Wednesday (last order 14h00 and 21h00). Homepage announces new days from 2027: Monday, Friday, Saturday, Sunday lunch and dinner."
+rest_0887,Aux petits oignons,5,2,19:00,00:00,https://www.auxpetitsoignons.be/fran%C3%A7ais,2026-12-04,confirmed,"Restaurant open 12h00-16h30 and 19h00-24h00, closed Saturday lunch, Tuesday and Wednesday (last order 14h00 and 21h00). Homepage announces new days from 2027: Monday, Friday, Saturday, Sunday lunch and dinner."
+rest_0887,Aux petits oignons,6,2,19:00,00:00,https://www.auxpetitsoignons.be/fran%C3%A7ais,2026-12-04,confirmed,"Restaurant open 12h00-16h30 and 19h00-24h00, closed Saturday lunch, Tuesday and Wednesday (last order 14h00 and 21h00). Homepage announces new days from 2027: Monday, Friday, Saturday, Sunday lunch and dinner."
+rest_0887,Aux petits oignons,7,2,19:00,00:00,https://www.auxpetitsoignons.be/fran%C3%A7ais,2026-12-04,confirmed,"Restaurant open 12h00-16h30 and 19h00-24h00, closed Saturday lunch, Tuesday and Wednesday (last order 14h00 and 21h00). Homepage announces new days from 2027: Monday, Friday, Saturday, Sunday lunch and dinner."
+rest_0164,Bartholomeus,3,1,,,https://www.restaurantbartholomeus.be/contact/,2026-12-04,confirmed,"Only an arrival window (12u-12u15 lunch, 19u-19u15 dinner), Wednesday to Saturday; no closing time."
+rest_0164,Bartholomeus,4,1,,,https://www.restaurantbartholomeus.be/contact/,2026-12-04,confirmed,"Only an arrival window (12u-12u15 lunch, 19u-19u15 dinner), Wednesday to Saturday; no closing time."
+rest_0164,Bartholomeus,5,1,,,https://www.restaurantbartholomeus.be/contact/,2026-12-04,confirmed,"Only an arrival window (12u-12u15 lunch, 19u-19u15 dinner), Wednesday to Saturday; no closing time."
+rest_0164,Bartholomeus,6,1,,,https://www.restaurantbartholomeus.be/contact/,2026-12-04,confirmed,"Only an arrival window (12u-12u15 lunch, 19u-19u15 dinner), Wednesday to Saturday; no closing time."
+rest_0164,Bartholomeus,3,2,,,https://www.restaurantbartholomeus.be/contact/,2026-12-04,confirmed,"Only an arrival window (12u-12u15 lunch, 19u-19u15 dinner), Wednesday to Saturday; no closing time."
+rest_0164,Bartholomeus,4,2,,,https://www.restaurantbartholomeus.be/contact/,2026-12-04,confirmed,"Only an arrival window (12u-12u15 lunch, 19u-19u15 dinner), Wednesday to Saturday; no closing time."
+rest_0164,Bartholomeus,5,2,,,https://www.restaurantbartholomeus.be/contact/,2026-12-04,confirmed,"Only an arrival window (12u-12u15 lunch, 19u-19u15 dinner), Wednesday to Saturday; no closing time."
+rest_0164,Bartholomeus,6,2,,,https://www.restaurantbartholomeus.be/contact/,2026-12-04,confirmed,"Only an arrival window (12u-12u15 lunch, 19u-19u15 dinner), Wednesday to Saturday; no closing time."
+rest_0825,Boo Raan,2,2,18:00,23:00,https://booraan.be/,2026-12-04,confirmed,dinsdag tem. zaterdag van 18:00 tot 23:00.
+rest_0825,Boo Raan,3,2,18:00,23:00,https://booraan.be/,2026-12-04,confirmed,dinsdag tem. zaterdag van 18:00 tot 23:00.
+rest_0825,Boo Raan,4,2,18:00,23:00,https://booraan.be/,2026-12-04,confirmed,dinsdag tem. zaterdag van 18:00 tot 23:00.
+rest_0825,Boo Raan,5,2,18:00,23:00,https://booraan.be/,2026-12-04,confirmed,dinsdag tem. zaterdag van 18:00 tot 23:00.
+rest_0825,Boo Raan,6,2,18:00,23:00,https://booraan.be/,2026-12-04,confirmed,dinsdag tem. zaterdag van 18:00 tot 23:00.
+rest_0833,Cuines 33,1,1,12:00,17:00,https://cuines33.be/ONSVERHAAL/,2026-12-04,confirmed,"Fixed arrival 12u00 and 19u00 (contact page: Monday, Tuesday, Friday, Saturday); story page says visits end at 17u00 and 00u30."
+rest_0833,Cuines 33,2,1,12:00,17:00,https://cuines33.be/ONSVERHAAL/,2026-12-04,confirmed,"Fixed arrival 12u00 and 19u00 (contact page: Monday, Tuesday, Friday, Saturday); story page says visits end at 17u00 and 00u30."
+rest_0833,Cuines 33,5,1,12:00,17:00,https://cuines33.be/ONSVERHAAL/,2026-12-04,confirmed,"Fixed arrival 12u00 and 19u00 (contact page: Monday, Tuesday, Friday, Saturday); story page says visits end at 17u00 and 00u30."
+rest_0833,Cuines 33,6,1,12:00,17:00,https://cuines33.be/ONSVERHAAL/,2026-12-04,confirmed,"Fixed arrival 12u00 and 19u00 (contact page: Monday, Tuesday, Friday, Saturday); story page says visits end at 17u00 and 00u30."
+rest_0833,Cuines 33,1,2,19:00,00:30,https://cuines33.be/ONSVERHAAL/,2026-12-04,confirmed,"Fixed arrival 12u00 and 19u00 (contact page: Monday, Tuesday, Friday, Saturday); story page says visits end at 17u00 and 00u30."
+rest_0833,Cuines 33,2,2,19:00,00:30,https://cuines33.be/ONSVERHAAL/,2026-12-04,confirmed,"Fixed arrival 12u00 and 19u00 (contact page: Monday, Tuesday, Friday, Saturday); story page says visits end at 17u00 and 00u30."
+rest_0833,Cuines 33,5,2,19:00,00:30,https://cuines33.be/ONSVERHAAL/,2026-12-04,confirmed,"Fixed arrival 12u00 and 19u00 (contact page: Monday, Tuesday, Friday, Saturday); story page says visits end at 17u00 and 00u30."
+rest_0833,Cuines 33,6,2,19:00,00:30,https://cuines33.be/ONSVERHAAL/,2026-12-04,confirmed,"Fixed arrival 12u00 and 19u00 (contact page: Monday, Tuesday, Friday, Saturday); story page says visits end at 17u00 and 00u30."
+rest_0839,Sel Gris,1,1,,,https://www.selgris.be/nl/contact,2026-12-04,confirmed,"Contact page says 12:00-14:00 & 19:00-20:30 (Mon, Tue, Fri, Sat, Sun) while the menu site says the restaurant closes at 16u00 and 00u30. Times left empty."
+rest_0839,Sel Gris,2,1,,,https://www.selgris.be/nl/contact,2026-12-04,confirmed,"Contact page says 12:00-14:00 & 19:00-20:30 (Mon, Tue, Fri, Sat, Sun) while the menu site says the restaurant closes at 16u00 and 00u30. Times left empty."
+rest_0839,Sel Gris,5,1,,,https://www.selgris.be/nl/contact,2026-12-04,confirmed,"Contact page says 12:00-14:00 & 19:00-20:30 (Mon, Tue, Fri, Sat, Sun) while the menu site says the restaurant closes at 16u00 and 00u30. Times left empty."
+rest_0839,Sel Gris,6,1,,,https://www.selgris.be/nl/contact,2026-12-04,confirmed,"Contact page says 12:00-14:00 & 19:00-20:30 (Mon, Tue, Fri, Sat, Sun) while the menu site says the restaurant closes at 16u00 and 00u30. Times left empty."
+rest_0839,Sel Gris,7,1,,,https://www.selgris.be/nl/contact,2026-12-04,confirmed,"Contact page says 12:00-14:00 & 19:00-20:30 (Mon, Tue, Fri, Sat, Sun) while the menu site says the restaurant closes at 16u00 and 00u30. Times left empty."
+rest_0839,Sel Gris,1,2,,,https://www.selgris.be/nl/contact,2026-12-04,confirmed,"Contact page says 12:00-14:00 & 19:00-20:30 (Mon, Tue, Fri, Sat, Sun) while the menu site says the restaurant closes at 16u00 and 00u30. Times left empty."
+rest_0839,Sel Gris,2,2,,,https://www.selgris.be/nl/contact,2026-12-04,confirmed,"Contact page says 12:00-14:00 & 19:00-20:30 (Mon, Tue, Fri, Sat, Sun) while the menu site says the restaurant closes at 16u00 and 00u30. Times left empty."
+rest_0839,Sel Gris,5,2,,,https://www.selgris.be/nl/contact,2026-12-04,confirmed,"Contact page says 12:00-14:00 & 19:00-20:30 (Mon, Tue, Fri, Sat, Sun) while the menu site says the restaurant closes at 16u00 and 00u30. Times left empty."
+rest_0839,Sel Gris,6,2,,,https://www.selgris.be/nl/contact,2026-12-04,confirmed,"Contact page says 12:00-14:00 & 19:00-20:30 (Mon, Tue, Fri, Sat, Sun) while the menu site says the restaurant closes at 16u00 and 00u30. Times left empty."
+rest_0839,Sel Gris,7,2,,,https://www.selgris.be/nl/contact,2026-12-04,confirmed,"Contact page says 12:00-14:00 & 19:00-20:30 (Mon, Tue, Fri, Sat, Sun) while the menu site says the restaurant closes at 16u00 and 00u30. Times left empty."
+rest_0816,Vintage,3,1,12:00,16:00,https://vintagekontich.be/reserveren/,2026-12-04,confirmed,"Lunch open 12u00-12u45 (gesloten 16u00); closed Monday, Tuesday lunch, Saturday lunch and Sunday."
+rest_0816,Vintage,4,1,12:00,16:00,https://vintagekontich.be/reserveren/,2026-12-04,confirmed,"Lunch open 12u00-12u45 (gesloten 16u00); closed Monday, Tuesday lunch, Saturday lunch and Sunday."
+rest_0816,Vintage,5,1,12:00,16:00,https://vintagekontich.be/reserveren/,2026-12-04,confirmed,"Lunch open 12u00-12u45 (gesloten 16u00); closed Monday, Tuesday lunch, Saturday lunch and Sunday."
+rest_0816,Vintage,2,2,19:00,00:00,https://vintagekontich.be/reserveren/,2026-12-04,confirmed,Diner open 19u00-19u45 (gesloten 00u00).
+rest_0816,Vintage,3,2,19:00,00:00,https://vintagekontich.be/reserveren/,2026-12-04,confirmed,Diner open 19u00-19u45 (gesloten 00u00).
+rest_0816,Vintage,4,2,19:00,00:00,https://vintagekontich.be/reserveren/,2026-12-04,confirmed,Diner open 19u00-19u45 (gesloten 00u00).
+rest_0816,Vintage,5,2,19:00,00:00,https://vintagekontich.be/reserveren/,2026-12-04,confirmed,Diner open 19u00-19u45 (gesloten 00u00).
+rest_0816,Vintage,6,2,19:00,00:00,https://vintagekontich.be/reserveren/,2026-12-04,confirmed,Diner open 19u00-19u45 (gesloten 00u00).
+rest_0165,Hof van Cleve,3,1,12:00,17:00,https://hofvancleve.com/,2026-12-04,confirmed,"Lunch welkom 12u-13u / Einde 17u; closed Sunday, Monday and Tuesday lunch."
+rest_0165,Hof van Cleve,4,1,12:00,17:00,https://hofvancleve.com/,2026-12-04,confirmed,"Lunch welkom 12u-13u / Einde 17u; closed Sunday, Monday and Tuesday lunch."
+rest_0165,Hof van Cleve,5,1,12:00,17:00,https://hofvancleve.com/,2026-12-04,confirmed,"Lunch welkom 12u-13u / Einde 17u; closed Sunday, Monday and Tuesday lunch."
+rest_0165,Hof van Cleve,6,1,12:00,17:00,https://hofvancleve.com/,2026-12-04,confirmed,"Lunch welkom 12u-13u / Einde 17u; closed Sunday, Monday and Tuesday lunch."
+rest_0165,Hof van Cleve,2,2,19:00,00:30,https://hofvancleve.com/,2026-12-04,confirmed,Diner welkom 19u-20u / Einde 00u30.
+rest_0165,Hof van Cleve,3,2,19:00,00:30,https://hofvancleve.com/,2026-12-04,confirmed,Diner welkom 19u-20u / Einde 00u30.
+rest_0165,Hof van Cleve,4,2,19:00,00:30,https://hofvancleve.com/,2026-12-04,confirmed,Diner welkom 19u-20u / Einde 00u30.
+rest_0165,Hof van Cleve,5,2,19:00,00:30,https://hofvancleve.com/,2026-12-04,confirmed,Diner welkom 19u-20u / Einde 00u30.
+rest_0165,Hof van Cleve,6,2,19:00,00:30,https://hofvancleve.com/,2026-12-04,confirmed,Diner welkom 19u-20u / Einde 00u30.
+rest_0859,Atelier Noun,2,1,12:00,13:30,https://www.ateliernoun.be/en/contact,2026-12-04,confirmed,"Lunch from 12.00 to 1.30 p.m., as printed (likely the arrival window)."
+rest_0859,Atelier Noun,4,1,12:00,13:30,https://www.ateliernoun.be/en/contact,2026-12-04,confirmed,"Lunch from 12.00 to 1.30 p.m., as printed (likely the arrival window)."
+rest_0859,Atelier Noun,5,1,12:00,13:30,https://www.ateliernoun.be/en/contact,2026-12-04,confirmed,"Lunch from 12.00 to 1.30 p.m., as printed (likely the arrival window)."
+rest_0859,Atelier Noun,2,2,19:00,20:00,https://www.ateliernoun.be/en/contact,2026-12-04,confirmed,"Dinner from 7.00 to 8.00 p.m., as printed (clearly an arrival window, no closing time)."
+rest_0859,Atelier Noun,3,2,19:00,20:00,https://www.ateliernoun.be/en/contact,2026-12-04,confirmed,"Dinner from 7.00 to 8.00 p.m., as printed (clearly an arrival window, no closing time)."
+rest_0859,Atelier Noun,4,2,19:00,20:00,https://www.ateliernoun.be/en/contact,2026-12-04,confirmed,"Dinner from 7.00 to 8.00 p.m., as printed (clearly an arrival window, no closing time)."
+rest_0859,Atelier Noun,5,2,19:00,20:00,https://www.ateliernoun.be/en/contact,2026-12-04,confirmed,"Dinner from 7.00 to 8.00 p.m., as printed (clearly an arrival window, no closing time)."
+rest_0859,Atelier Noun,6,2,19:00,20:00,https://www.ateliernoun.be/en/contact,2026-12-04,confirmed,Saturday dinner only on the 2nd and 4th Saturday of the month; 7.00 to 8.00 p.m. as printed.

@@ -1,0 +1,6 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_0007,Amarone,2006-01-01,year,Amarone werd in 2006 geopend door Gert Blom en Harrie Baas,https://restaurantamarone.nl/,2026-12-04,confirmed,"Current chef owner Jan van Dobben since 2012, full owner since 2018."
+rest_0048,Fred,2008-01-01,year,2008 Restaurant Fred opent de deuren in Rotterdam,https://www.restaurantfred.nl/over-fred-mustert/,2026-12-04,confirmed,Moved in 2023 to the plinth of The Terraced Tower (same timeline).
+rest_0121,Zeezout,1998-07-08,day,om Restaurant Zeezout op te zetten (8 juli 1998),https://restaurantzeezout.nl/,2026-12-04,confirmed,Homepage also says Zeezout bestaat sinds 1998.
+rest_0784,Merlet,1984-01-01,year,Sinds de oprichting van Restaurant Hotel Merlet in 1984 door Bert en Nelleke van Bourgonje,https://merlet.nl/over-merlet/historie,2026-12-04,confirmed,"Founding of the hotel and restaurant business; new restaurant built 1995, reopened after renovation 2019."
+rest_0074,O&O,1982-01-01,year,1982 Opening restaurant Nieuw Hong Kong,https://www.restaurantoeno.nl/over-ons,2026-12-04,confirmed,Opened as Nieuw Hong Kong; timeline lists Naamswijziging naar O&O in 2000.

@@ -1,0 +1,5 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_0162,Vrijmoed,2013-03-01,day,na de start van restaurant Vrijmoed op 1 maart 2013 te Gent,https://www.vrijmoed.be/nl/vrijmoed,2026-12-04,confirmed,
+rest_0858,EST,2025-01-01,year,2025 – Overname restaurant Arenberg – Opening restaurant EST,https://restaurant-est.be/over-ons/,2026-12-04,confirmed,EST replaced Restaurant Arenberg after a takeover.
+rest_0887,Aux petits oignons,2008-01-01,year,"Depuis 2008, le restaurant ""Aux Petits Oignons"" se fait un plaisir de vous accueillir",https://www.auxpetitsoignons.be/fran%C3%A7ais,2026-12-04,confirmed,"Since then moved into a new setting (nouveau cadre), date not given."
+rest_0852,JER,2000-01-01,year,was het in het jaar 2000 tijd voor een eigen zaak,https://www.jer.be/over-jer/,2026-12-04,confirmed,"Year host John Weijnjes started his own business, which the page says grew into the current restaurant; the name JER may be later."

@@ -1,0 +1,22 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_0801,Pont neuf,https://pont-neuf.be/,other,https://pont-neuf.be/,2026-12-04,confirmed,TableFever reservation widget embedded on the homepage. Also email and phone.
+rest_0796,The Butcher's son,https://www.thebutchersson.be/het-restaurant,tbls,https://www.thebutchersson.be/het-restaurant,2026-12-04,confirmed,'Reserveer een tafel' button powered by tbls.app on the own site.
+rest_0837,The Jane,https://www.thejaneantwerp.com/reservations/,guestplan,https://www.thejaneantwerp.com/reservations/,2026-12-04,confirmed,Book buttons open the Guestplan widget (gstpln_openWidget). Deposit 150 euro per person; groups above 10 by email.
+rest_0154,Zilte,https://zilte.be/en/reservations,other,https://zilte.be/en/reservations,2026-12-04,confirmed,"Own reservations page with date, guests and time form that opens the booking in a new window; platform not identifiable from page text."
+rest_0172,L'Eau Vive,https://www.eau-vive.be/fr,other,https://www.eau-vive.be/fr,2026-12-04,confirmed,Book-eat widget embedded on the own site; also phone and email.
+rest_0888,La Grappe d'Or,https://lagrappedor.com/en/book/,thefork,https://lagrappedor.com/en/book/,2026-12-04,confirmed,TheFork booking module (module.lafourchette.com) embedded on the own Book page. No reservations by email; phone for last minute.
+rest_0173,d'Eugénie à Emilie,https://bookings.zenchef.com/results?rid=388309&pid=1001,zenchef,https://eugenie-emilie.be/informations-reservation,2026-12-04,confirmed,Also by phone; cancellations by phone only.
+rest_0821,Hofke van Bazel,https://hofkevanbazel.be/,zenchef,https://hofkevanbazel.be/,2026-12-04,confirmed,Zenchef widget (zc-action-open) on the own site.
+rest_0876,Chai Gourmand,https://bookings.zenchef.com/results?rid=382941&pid=1001,zenchef,https://www.chaigourmand.be/,2026-12-04,confirmed,'Reservez en ligne' link and Zenchef widget on the own site.
+rest_0160,Castor,https://cas-tor.be/reserveren,other,https://cas-tor.be/reserveren,2026-12-04,confirmed,"Reserveren page says to book via the TableFever tool on the site. The menu page buttons link to Resengo (resengo.com, CompanyId 1380424) instead; two systems on one site. Groups from 8 by phone or email."
+rest_0866,Les Gourmands,https://www.les-gourmands.be/,phone_only,https://www.les-gourmands.be/,2026-12-04,confirmed,'Reserver une table par telephone au +32 (0)65 56 86 32'; the site's form is newsletter only.
+rest_0814,Bloesem,https://www.restaurantbloesem.com/reservations,other,https://www.restaurantbloesem.com/reservations,2026-12-04,confirmed,'Book your table directly through our reservation form'; widget platform not identifiable from page text (Guestplan is used for the newsletter).
+rest_0877,Pré de chez vous,https://www.predechezvous.be/contact-reservation/,other,https://www.predechezvous.be/contact-reservation/,2026-12-04,confirmed,Brydge (brydge.app) booking widget embedded on the own page.
+rest_0884,Maison Marit,https://www.maisonmarit.be/nl,other,https://www.maisonmarit.be/nl,2026-12-04,confirmed,TableFever reservation widget on every page of the own site.
+rest_0885,Philippe Meyers,https://www.philippe-meyers.be/,zenchef,https://www.philippe-meyers.be/,2026-12-04,confirmed,Zenchef 'Reserver une table' widget on the own site; a Reservations page also exists.
+rest_0886,Bistro Racine,https://www.bistroracine.be/#reserver,zenchef,https://www.bistroracine.be/,2026-12-04,confirmed,Zenchef widget embedded in the Reserver section. Over 8 people or last minute by phone.
+rest_0169,De Jonkman,https://dejonkman.be/nl/reserveren,other,https://dejonkman.be/nl/reserveren,2026-12-04,confirmed,"Online widget on the own page, platform not identifiable from page text. Homepage also mentions the Yeat app for last minute tables. 6 or more by email or phone; credit card guarantee."
+rest_0830,Mémoire,,,,2026-12-04,unclear,No website in the input file; nothing could be checked.
+rest_0832,Sans Cravate,https://bookings.zenchef.com/results?rid=377898,zenchef,https://sanscravate.be/restaurant,2026-12-04,confirmed,
+rest_0843,Zet'Joe by Geert Van Hecke,https://zetjoe.be/,zenchef,https://zetjoe.be/,2026-12-04,confirmed,Zenchef widget ('Zet'Joe - online reserveren') on the own site.
+rest_0860,Barge,https://bookings.zenchef.com/results?rid=383021&pid=1001,zenchef,https://bargerestaurant.be/contact/,2026-12-04,confirmed,Contact page and site widget use Zenchef; the menu page button still links to Tablebooker (restaurantId 19923715). Groups over 6 not accepted.

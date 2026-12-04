@@ -1,0 +1,22 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_0117,Wiesen,https://www.wiesen-restaurant.nl/,,https://www.wiesen-restaurant.nl/,2026-12-04,unclear,"Widget titled ""online reserveren, Reserveer een tafel"" with no platform URL visible in the scrape; the same text appears on sites where the widget is Zenchef, but not confirmed here."
+rest_0120,Zarzo,https://widget.workspace.meetfrank.app/9f85e519-35fe-4ad9-8906-ad537f651cb0/open,other,https://zarzo.nl/menu,2026-12-04,confirmed,Frank (meetfrank.app).
+rest_0153,Joann,https://restaurantjoann.nl/,guestplan,https://restaurantjoann.nl/,2026-12-04,confirmed,Embedded Guestplan widget.
+rest_0049,GEM. by Soenil Bahadoer,https://restaurantgem.com/,zenchef,https://restaurantgem.com/menu,2026-12-04,confirmed,"Embedded Zenchef widget (zc-action-open, ugc.zenchef.com logo)."
+rest_0038,De Lindenhof,https://restaurantdelindenhof.nl/,zenchef,https://restaurantdelindenhof.nl/en/contact/,2026-12-04,confirmed,Embedded Zenchef widget; contact page also lists reservations by email.
+rest_0026,Codium,https://widget.workspace.meetfrank.app/a1580e00-fafa-4f86-b1fc-4cf7149c2f9d,other,https://restaurantcodium.nl/contact/,2026-12-04,confirmed,Frank (meetfrank.app). 7 or more guests by phone or email.
+rest_0062,Lizz,https://bookings.zenchef.com/results?rid=388267&pid=1001&shxpid=130828,zenchef,https://wshs.nl/eat-drink/lizz/,2026-12-04,confirmed,Hotel guests reserve via reservations@wshs.nl.
+rest_0788,De Woage,https://restobardewoage.nl/,other,https://restobardewoage.nl/,2026-12-04,confirmed,GoTable widget.
+rest_0050,Herberg Onder de Linden,https://www.herbergonderdelinden.com/,guestplan,https://www.herbergonderdelinden.com/,2026-12-04,confirmed,Embedded Guestplan widget; site also has /reserveren page (not read).
+rest_1401,Nassau,https://prinsenhof.nl/nl/restaurant-nassau/,,https://prinsenhof.nl/nl/restaurant-nassau/,2026-12-04,unclear,"Widget titled ""online reserveren, Reserveer een tafel"" with no platform URL visible in the scrape; the same text appears on sites where the widget is Zenchef, but not confirmed here. Site says Formitable is its former system."
+rest_0072,Noor,https://noor.nl/,,https://noor.nl/,2026-12-04,unclear,Closing mid December 2026. RESERVE A TABLE button with no platform visible; email and phone also given.
+rest_0087,Restaurant Atelier,https://www.restaurantatelier.nl/,,https://www.restaurantatelier.nl/,2026-12-04,unclear,"RESERVEREN button, platform not visible in scrape."
+rest_0066,ML,https://widget.workspace.meetfrank.app/9f8d67f1-f127-4a98-bba0-5dba66b96c90,other,https://www.mlinhaarlem.nl/,2026-12-04,confirmed,"Frank (meetfrank.app), shared with Bistro ML."
+rest_0083,Ratatouille Food & Wine,https://ratatouillefoodandwine.nl/,,https://ratatouillefoodandwine.nl/,2026-12-04,unclear,"RESERVEREN button, platform not visible. Gift card holders reserve by email. Deposit EUR 25 per person."
+rest_0146,'t Nonnetje,https://www.hetnonnetje.nl/,guestplan,https://www.hetnonnetje.nl/,2026-12-04,confirmed,Guestplan widget (#gstpln_openWidget).
+rest_0780,Basiliek,https://restaurantbasiliek.nl/,,https://restaurantbasiliek.nl,2026-12-04,unclear,"RESERVEREN button, platform not visible; site mentions Guestplan gift cards but that does not confirm the booking platform."
+rest_0034,De Kromme Dissel,https://www.krommedissel.nl/reserveren/,,https://www.krommedissel.nl/,2026-12-04,unclear,"Own reservation page linked; not read, platform unknown."
+rest_0023,Cheval Blanc,https://gotable.app/widget/130446/setup?embed_id=id_1a2408593e40f2c9345bd0f2&locale=nl&position=bottom-right&referer=https%3A%2F%2Fcheval-blanc.nl%2F&source=self&style=legacy_floating&theme=565,other,https://cheval-blanc.nl/,2026-12-04,confirmed,GoTable.
+rest_0110,Tribeca,https://restaurant-tribeca.com/,guestplan,https://restaurant-tribeca.com/,2026-12-04,confirmed,Embedded Guestplan widget.
+rest_0790,'t Lansink,https://hotellansink.nl/,other,https://hotellansink.nl,2026-12-04,confirmed,"Frank (meetfrank.app), #frank-app-open."
+rest_0789,De Swarte Ruijter,https://swarteruijter.nl/restaurant/#reserveren,,https://swarteruijter.nl,2026-12-04,unclear,"Widget titled ""online reserveren, Reserveer een tafel"" with no platform URL visible in the scrape; the same text appears on sites where the widget is Zenchef, but not confirmed here."

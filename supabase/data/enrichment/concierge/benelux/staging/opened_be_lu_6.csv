@@ -1,0 +1,5 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_0854,Modest,2022-02-01,day,Restaurant Modest opende zijn deuren op 1 februari 2022,https://www.restaurantmodest.be/,2026-12-04,confirmed,
+rest_0842,Willem Hiele,2022-01-01,year,2022 Start van het nieuwe restaurant Willem Hiele in een architecturaal pand,https://restaurant.willemhiele.be/over-willem,2026-12-04,confirmed,Opening of the current Oudenburg restaurant. The original Koksijde restaurant dated from 2015 and closed in December 2021.
+rest_0873,Quadras,2016-01-01,year,"Im Frühjahr 2016 folgte, gemeinsam mit ihrem Mann Kevin Ohles, die Eröffnung eines eigenen Hauses in St.Vith",https://www.restaurant-quadras.be/,2026-12-04,confirmed,Spring 2016.
+rest_0870,Au Gré du Vent,2012-01-01,year,"En 2012, Stéphanie a ouvert Au Gré du Vent avec son mari Sébastien",https://resto-augreduvent.be/fr/,2026-12-04,confirmed,

@@ -1,0 +1,7 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_0801,Pont neuf,2020-01-01,year,opende hij in 2020 Pont Neuf,https://pont-neuf.be/,2026-12-04,confirmed,
+rest_0796,The Butcher's son,2016-01-01,year,hebben sinds 2016 in Stadsbrouwerij De Koninck hun eigen restaurant,https://www.thebutchersson.be/het-restaurant,2026-12-04,confirmed,
+rest_0884,Maison Marit,1991-01-01,year,Sinds de opening in 1991 verwelkomen wij onze gasten,https://www.maisonmarit.be/nl,2026-12-04,confirmed,
+rest_0886,Bistro Racine,2015-01-01,year,C'est a Braine-le-Chateau qu'il s'installera en 2015. Bistro Racine est ne.,https://www.bistroracine.be/,2026-12-04,confirmed,Restaurant has since moved to Place de la station 3 in the same town.
+rest_0860,Barge,2019-01-01,year,"Depuis 2019, Gregoire Gillard est a la tete de son propre etablissement, Barge.",https://bargerestaurant.be/a-propos/,2026-12-04,confirmed,
+rest_0160,Castor,2016-01-01,year,zijn al sinds 2016 de verdienste van gastvrouw Stefanie Vandewalle,https://cas-tor.be/over-castor,2026-12-04,unclear,"Quote is about the host's service since 2016, not an explicit opening statement. Held back."

@@ -1,0 +1,132 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_0293,Fields by René Mathieu,dinner_menu,Expérience Végétale,185.00,€,,,,,https://www.airfield.lu/wp-content/uploads/2026/11/MENU-EXPERIENCE-VEGETALE-PROMENADE-DE-NOVEMBRE.2-2026.pdf,2026-12-04,confirmed,November 2026 menu PDF; course count not stated.
+rest_0293,Fields by René Mathieu,pairing,Histoire de Vins (5 vins découvertes),85.00,€,,,yes,,https://www.airfield.lu/wp-content/uploads/2026/11/MENU-EXPERIENCE-VEGETALE-PROMENADE-DE-NOVEMBRE.2-2026.pdf,2026-12-04,confirmed,With the Expérience Végétale.
+rest_0293,Fields by René Mathieu,pairing,Histoire d'Ô (5 boissons sans alcool),50.00,€,,,yes,,https://www.airfield.lu/wp-content/uploads/2026/11/MENU-EXPERIENCE-VEGETALE-PROMENADE-DE-NOVEMBRE.2-2026.pdf,2026-12-04,confirmed,"Alcohol free, with the Expérience Végétale."
+rest_0293,Fields by René Mathieu,lunch_menu,Lunch Végétale,85.00,€,,,,,https://www.airfield.lu/wp-content/uploads/2026/11/MENU-LUNCH-VEGETALE-11.26.4docx.pdf,2026-12-04,confirmed,"November 2026; homepage link says lunch menu Wed, Thu, Fri."
+rest_0293,Fields by René Mathieu,pairing,"Histoire de Vins (3 vins découvertes), lunch",50.00,€,,,yes,,https://www.airfield.lu/wp-content/uploads/2026/11/MENU-LUNCH-VEGETALE-11.26.4docx.pdf,2026-12-04,confirmed,
+rest_0293,Fields by René Mathieu,pairing,"Histoire d'Ô (3 boissons sans alcool), lunch",30.00,€,,,yes,,https://www.airfield.lu/wp-content/uploads/2026/11/MENU-LUNCH-VEGETALE-11.26.4docx.pdf,2026-12-04,confirmed,Alcohol free.
+rest_0286,Louis Linster,dinner_menu,Menu Signature,275.00,€,,,,,https://louis-linster.lu/fr/menu.html,2026-12-04,confirmed,Prices may change without notice.
+rest_0286,Louis Linster,dinner_menu,Menu Signature sans langoustine,240.00,€,,,,,https://louis-linster.lu/fr/menu.html,2026-12-04,confirmed,
+rest_0286,Louis Linster,pairing,Accord mets & vins (lower tier),100.00,€,,,yes,,https://louis-linster.lu/fr/menu.html,2026-12-04,confirmed,"Page shows 100 € / 120 €; pairing in 5 or 6 glasses depending on the menu chosen, mapping not stated."
+rest_0286,Louis Linster,pairing,Accord mets & vins (higher tier),120.00,€,,,yes,,https://louis-linster.lu/fr/menu.html,2026-12-04,confirmed,"Page shows 100 € / 120 €; pairing in 5 or 6 glasses depending on the menu chosen, mapping not stated."
+rest_0286,Louis Linster,pairing,Accord sans alcool (lower tier),70.00,€,,,yes,,https://louis-linster.lu/fr/menu.html,2026-12-04,confirmed,Page shows 70 € / 90 €.
+rest_0286,Louis Linster,pairing,Accord sans alcool (higher tier),90.00,€,,,yes,,https://louis-linster.lu/fr/menu.html,2026-12-04,confirmed,Page shows 70 € / 90 €.
+rest_0294,Archibald De Prince,dinner_menu,Menu unique,195.00,none,,yes,,,https://www.archibalddeprince.lu/la-table/,2026-12-04,confirmed,"Text says 195 euros par personne (word, no sign)."
+rest_0295,Grünewald Chef's Table,dinner_menu,5 Course Menu,140.00,€,5,,,,https://gct.lu/,2026-12-04,confirmed,Site notes menu prices may change.
+rest_0295,Grünewald Chef's Table,dinner_menu,8 Course Menu,180.00,€,8,,,,https://gct.lu/,2026-12-04,confirmed,Site notes menu prices may change.
+rest_0291,La Villa de Camille et Julien,dinner_menu,Menu Signature 5 services,130.00,€,5,,,,https://www.lavilla.lu/media/original/5edf5c761c66f/carte.pdf,2026-12-04,confirmed,"Prix nets, taxes et service compris."
+rest_0291,La Villa de Camille et Julien,dinner_menu,Menu Signature 7 services,170.00,€,7,,,,https://www.lavilla.lu/media/original/5edf5c761c66f/carte.pdf,2026-12-04,confirmed,"Prix nets, taxes et service compris."
+rest_0291,La Villa de Camille et Julien,dinner_menu,Menu Naturalité 5 services,130.00,€,5,,,,https://www.lavilla.lu/media/original/5edf5c761c66f/carte.pdf,2026-12-04,confirmed,"Prix nets, taxes et service compris."
+rest_0291,La Villa de Camille et Julien,dinner_menu,Menu Naturalité 7 services,170.00,€,7,,,,https://www.lavilla.lu/media/original/5edf5c761c66f/carte.pdf,2026-12-04,confirmed,"Prix nets, taxes et service compris."
+rest_0291,La Villa de Camille et Julien,pairing,Accord mets & boissons alcoolisées,80.00,€,,,yes,,https://www.lavilla.lu/media/original/5edf5c761c66f/carte.pdf,2026-12-04,confirmed,
+rest_0291,La Villa de Camille et Julien,pairing,Accord mets & boissons sans alcool,55.00,€,,,yes,,https://www.lavilla.lu/media/original/5edf5c761c66f/carte.pdf,2026-12-04,confirmed,
+rest_0291,La Villa de Camille et Julien,lunch_menu,Au déjeuner en 3 temps,65.00,€,3,,,,https://www.lavilla.lu/media/original/5edf5c761c66f/carte.pdf,2026-12-04,confirmed,
+rest_0291,La Villa de Camille et Julien,lunch_menu,Au déjeuner en 4 temps,90.00,€,4,,,,https://www.lavilla.lu/media/original/5edf5c761c66f/carte.pdf,2026-12-04,confirmed,
+rest_1368,Le Lys,dinner_menu,Menu Bourgeon,120.00,none,4,,,,https://villapetrusse.lu/fr/restaurant-le-lys.html,2026-12-04,confirmed,"Prices written as euros (word, no sign)."
+rest_1368,Le Lys,pairing,Menu Bourgeon accord vin 3 verres,55.00,none,,,yes,,https://villapetrusse.lu/fr/restaurant-le-lys.html,2026-12-04,confirmed,
+rest_1368,Le Lys,pairing,Menu Bourgeon accord thé 3 tasses,35.00,none,,,yes,,https://villapetrusse.lu/fr/restaurant-le-lys.html,2026-12-04,confirmed,Tea pairing.
+rest_1368,Le Lys,dinner_menu,Menu Eveil,170.00,none,6,,,,https://villapetrusse.lu/fr/restaurant-le-lys.html,2026-12-04,confirmed,"Prices written as euros (word, no sign)."
+rest_1368,Le Lys,pairing,Menu Eveil accord vin 5 verres,85.00,none,,,yes,,https://villapetrusse.lu/fr/restaurant-le-lys.html,2026-12-04,confirmed,
+rest_1368,Le Lys,pairing,Menu Eveil accord thé 5 tasses,45.00,none,,,yes,,https://villapetrusse.lu/fr/restaurant-le-lys.html,2026-12-04,confirmed,Tea pairing.
+rest_1368,Le Lys,dinner_menu,Menu Floraison,195.00,none,8,,,,https://villapetrusse.lu/fr/restaurant-le-lys.html,2026-12-04,confirmed,"Prices written as euros (word, no sign)."
+rest_1368,Le Lys,pairing,Menu Floraison accord vin 7 verres,115.00,none,,,yes,,https://villapetrusse.lu/fr/restaurant-le-lys.html,2026-12-04,confirmed,
+rest_1368,Le Lys,pairing,Menu Floraison accord thé 7 tasses,55.00,none,,,yes,,https://villapetrusse.lu/fr/restaurant-le-lys.html,2026-12-04,confirmed,Tea pairing.
+rest_0289,Mosconi,dinner_menu,Degustazione,180.00,€,,,,,https://userdocs.zenchef.com/368654/9isGTdFKnzoQD1T4FtiK5pXWa6ISxbBqI0GQ3bRA.pdf,2026-12-04,confirmed,Autumn card dated 11-2026; menus served for the whole table.
+rest_0289,Mosconi,pairing,Accord mets et vins 4 verres,75.00,€,,,yes,,https://userdocs.zenchef.com/368654/9isGTdFKnzoQD1T4FtiK5pXWa6ISxbBqI0GQ3bRA.pdf,2026-12-04,confirmed,
+rest_0289,Mosconi,pairing,Accord mets sans alcool 4 verres,45.00,€,,,yes,,https://userdocs.zenchef.com/368654/9isGTdFKnzoQD1T4FtiK5pXWa6ISxbBqI0GQ3bRA.pdf,2026-12-04,confirmed,
+rest_0289,Mosconi,dinner_menu,Degustazione di paste,145.00,€,,,,,https://userdocs.zenchef.com/368654/9isGTdFKnzoQD1T4FtiK5pXWa6ISxbBqI0GQ3bRA.pdf,2026-12-04,confirmed,
+rest_0289,Mosconi,other,Menu 4 plats from the carte,145.00,€,4,,,,https://userdocs.zenchef.com/368654/9isGTdFKnzoQD1T4FtiK5pXWa6ISxbBqI0GQ3bRA.pdf,2026-12-04,confirmed,Four dishes chosen from the a la carte; kind other because it is a carte formula.
+rest_0289,Mosconi,lunch_menu,Repas d'affaires 4 services,70.00,€,4,,,,https://userdocs.zenchef.com/368654/9isGTdFKnzoQD1T4FtiK5pXWa6ISxbBqI0GQ3bRA.pdf,2026-12-04,confirmed,Lunch only.
+rest_0290,Ryôdô,dinner_menu,Menu Omakase,195.00,€,,,,,https://ryodoes.com/menu/carte-du-soir/,2026-12-04,confirmed,Also on the lunch page.
+rest_0290,Ryôdô,pairing,Accord mets sakés/vins 4 verres,90.00,€,,,yes,,https://ryodoes.com/menu/carte-du-soir/,2026-12-04,confirmed,
+rest_0290,Ryôdô,pairing,Soft pairing 5 verres with matcha ceremony,65.00,€,,,yes,,https://ryodoes.com/menu/carte-du-soir/,2026-12-04,confirmed,Non alcoholic pairing.
+rest_0290,Ryôdô,dinner_menu,Menu vegan,190.00,€,,,,,https://ryodoes.com/menu/carte-du-soir/,2026-12-04,confirmed,
+rest_0290,Ryôdô,lunch_menu,Menu Bento style,82.00,€,,,,,https://ryodoes.com/menu/menu-du-jour/,2026-12-04,confirmed,Lunch only.
+rest_0285,Ma langue sourit,dinner_menu,Meraki menu 8 courses,248.00,€,8,,,,https://mls.lu/media/original/menu-propo-en-copie.pdf,2026-12-04,confirmed,
+rest_0285,Ma langue sourit,dinner_menu,Meraki menu 6 courses,198.00,€,6,,,,https://mls.lu/media/original/menu-propo-en-copie.pdf,2026-12-04,confirmed,
+rest_0285,Ma langue sourit,pairing,"Wine pairing (lower tier), 6 or 8 courses",95.00,€,,,yes,,https://mls.lu/media/original/menu-propo-en-copie.pdf,2026-12-04,confirmed,PDF prints wine 95€ or 135€ for both the 8 and 6 course menu.
+rest_0285,Ma langue sourit,pairing,"Wine pairing (higher tier), 6 or 8 courses",135.00,€,,,yes,,https://mls.lu/media/original/menu-propo-en-copie.pdf,2026-12-04,confirmed,PDF prints wine 95€ or 135€ for both the 8 and 6 course menu.
+rest_0285,Ma langue sourit,pairing,"Non-alcoholic pairing, 6 or 8 courses",65.00,€,,,yes,,https://mls.lu/media/original/menu-propo-en-copie.pdf,2026-12-04,confirmed,
+rest_0285,Ma langue sourit,lunch_menu,Meraki menu 3 courses,95.00,none,3,,,,https://mls.lu/media/original/menu-propo-en-copie.pdf,2026-12-04,confirmed,"PDF prints 95 without a sign; Tuesday to Friday lunch only, excluding public holidays."
+rest_0285,Ma langue sourit,pairing,"Wine pairing, 3 course lunch",60.00,€,,,yes,,https://mls.lu/media/original/menu-propo-en-copie.pdf,2026-12-04,confirmed,
+rest_0288,Fani,dinner_menu,Menu à la Truffe Blanche 7 services,380.00,€,7,,,,https://fani.lu/menu/,2026-12-04,confirmed,Seasonal white truffle menu.
+rest_0288,Fani,pairing,"Sélection de grands vins, 6 vins au Coravin",290.00,€,,,yes,,https://fani.lu/menu/,2026-12-04,confirmed,With the white truffle menu.
+rest_0288,Fani,dinner_menu,Menu Degustazione Tra terra e mare 6 services,140.00,€,6,,,,https://fani.lu/menu/,2026-12-04,confirmed,
+rest_0288,Fani,dinner_menu,Menu Degustazione Tra terra e mare 8 services,165.00,€,8,,,,https://fani.lu/menu/,2026-12-04,confirmed,
+rest_0288,Fani,dinner_menu,Menu Degustazione Percorso Vegetale 6 services,140.00,€,6,,,,https://fani.lu/menu/,2026-12-04,confirmed,
+rest_0288,Fani,dinner_menu,Menu Degustazione Percorso Vegetale 8 services,165.00,€,8,,,,https://fani.lu/menu/,2026-12-04,confirmed,
+rest_0288,Fani,pairing,Accompagnement de vin 6 services,95.00,€,,,yes,,https://fani.lu/menu/,2026-12-04,confirmed,
+rest_0288,Fani,pairing,Accompagnement de vin 8 services,110.00,€,,,yes,,https://fani.lu/menu/,2026-12-04,confirmed,
+rest_0288,Fani,pairing,Accord Zéro Alcool 6 services,80.00,€,,,yes,,https://fani.lu/menu/,2026-12-04,confirmed,
+rest_0288,Fani,pairing,Accord Zéro Alcool 8 services,95.00,€,,,yes,,https://fani.lu/menu/,2026-12-04,confirmed,
+rest_0288,Fani,lunch_menu,Menu quatre services,110.00,€,4,,,,https://fani.lu/menu/,2026-12-04,confirmed,"Lunch only, Tuesday to Friday."
+rest_0287,Guillou Campagne,lunch_menu,"Menu du marché (amuses-bouche, entrée et plat)",65.00,€,3,,,,https://www.guilloucampagne.lu/les-menus,2026-12-04,confirmed,Wednesday to Friday lunch; dessert 12 € extra.
+rest_0287,Guillou Campagne,lunch_menu,Menu découverte 4 services,150.00,€,4,,,,https://www.guilloucampagne.lu/les-menus,2026-12-04,confirmed,Saturday and Sunday lunch.
+rest_0292,Apdikt,dinner_menu,Menu Apdikt,165.00,€,,,,,https://www.restaurantapdikt.lu/,2026-12-04,confirmed,
+rest_0292,Apdikt,pairing,Wine pairing,65.00,€,,,yes,,https://www.restaurantapdikt.lu/,2026-12-04,confirmed,
+rest_0809,Kelderman,dinner_menu,Degustatie,155.00,€,5,yes,,,https://visrestaurant-kelderman.be/?page_id=925,2026-12-04,confirmed,Menu from Friday 4 December 2026; five dishes listed.
+rest_0809,Kelderman,pairing,Aangepaste wijnen degustatie,65.00,€,,yes,yes,,https://visrestaurant-kelderman.be/?page_id=925,2026-12-04,confirmed,
+rest_0809,Kelderman,lunch_menu,"Lunch (voorgerecht, hoofdgerecht, dessert)",85.00,€,3,yes,,,https://visrestaurant-kelderman.be/?page_id=925,2026-12-04,confirmed,
+rest_0809,Kelderman,pairing,Aangepaste wijnen lunch,45.00,€,,yes,yes,,https://visrestaurant-kelderman.be/?page_id=925,2026-12-04,confirmed,
+rest_0797,Fine Fleur,dinner_menu,Tasting menu 4 courses,100.00,€,4,,,,https://www.restaurantfinefleur.be/en/menu,2026-12-04,confirmed,Served at lunch and dinner with day restrictions on shorter menus.
+rest_0797,Fine Fleur,dinner_menu,Tasting menu 5 courses,120.00,€,5,,,,https://www.restaurantfinefleur.be/en/menu,2026-12-04,confirmed,Served at lunch and dinner with day restrictions on shorter menus.
+rest_0797,Fine Fleur,dinner_menu,Tasting menu 6 courses,140.00,€,6,,,,https://www.restaurantfinefleur.be/en/menu,2026-12-04,confirmed,Served at lunch and dinner with day restrictions on shorter menus.
+rest_0797,Fine Fleur,dinner_menu,Tasting menu 7 courses,165.00,€,7,,,,https://www.restaurantfinefleur.be/en/menu,2026-12-04,confirmed,Served at lunch and dinner with day restrictions on shorter menus.
+rest_0797,Fine Fleur,pairing,Fine Fleur experience wine pairing 3 courses,50.00,€,,,yes,,https://www.restaurantfinefleur.be/en/menu,2026-12-04,confirmed,Excluding dessert.
+rest_0797,Fine Fleur,pairing,Fine Fleur experience wine pairing 4 courses,62.00,€,,,yes,,https://www.restaurantfinefleur.be/en/menu,2026-12-04,confirmed,Excluding dessert.
+rest_0797,Fine Fleur,pairing,Fine Fleur experience wine pairing 5 courses,74.00,€,,,yes,,https://www.restaurantfinefleur.be/en/menu,2026-12-04,confirmed,Excluding dessert.
+rest_0797,Fine Fleur,pairing,Fine Fleur experience wine pairing 6 courses,86.00,€,,,yes,,https://www.restaurantfinefleur.be/en/menu,2026-12-04,confirmed,Excluding dessert.
+rest_0797,Fine Fleur,pairing,Fine Fleur exclusive wine pairing 5 courses,130.00,€,,,yes,,https://www.restaurantfinefleur.be/en/menu,2026-12-04,confirmed,Excluding dessert.
+rest_0797,Fine Fleur,pairing,Fine Fleur exclusive wine pairing 6 courses,155.00,€,,,yes,,https://www.restaurantfinefleur.be/en/menu,2026-12-04,confirmed,Excluding dessert.
+rest_0797,Fine Fleur,pairing,Fine Fleur exclusive wine pairing 7 courses,170.00,€,,,yes,,https://www.restaurantfinefleur.be/en/menu,2026-12-04,confirmed,Excluding dessert.
+rest_0797,Fine Fleur,pairing,Non-alcoholic beverage package 3 courses,42.00,€,,,yes,,https://www.restaurantfinefleur.be/en/menu,2026-12-04,confirmed,Excluding dessert.
+rest_0797,Fine Fleur,pairing,Non-alcoholic beverage package 4 courses,52.00,€,,,yes,,https://www.restaurantfinefleur.be/en/menu,2026-12-04,confirmed,Excluding dessert.
+rest_0797,Fine Fleur,pairing,Non-alcoholic beverage package 5 courses,62.00,€,,,yes,,https://www.restaurantfinefleur.be/en/menu,2026-12-04,confirmed,Excluding dessert.
+rest_0797,Fine Fleur,pairing,Non-alcoholic beverage package 6 courses,72.00,€,,,yes,,https://www.restaurantfinefleur.be/en/menu,2026-12-04,confirmed,Excluding dessert.
+rest_0159,Hertog Jan at Botanic,lunch_menu,Signature Lunch Omakase style,175.00,€,3,,,,https://hertog-jan.com/menu/,2026-12-04,confirmed,3 amuses and 3 courses.
+rest_0159,Hertog Jan at Botanic,pairing,Signature Lunch Omakase style wine pairing,95.00,€,,,yes,,https://hertog-jan.com/menu/,2026-12-04,confirmed,
+rest_0159,Hertog Jan at Botanic,pairing,Signature Lunch Omakase style wine pairing deluxe,170.00,€,,,yes,,https://hertog-jan.com/menu/,2026-12-04,confirmed,
+rest_0159,Hertog Jan at Botanic,pairing,Signature Lunch Omakase style non-alcoholic pairing,65.00,€,,,yes,,https://hertog-jan.com/menu/,2026-12-04,confirmed,
+rest_0159,Hertog Jan at Botanic,dinner_menu,Omakase,285.00,€,4,,,,https://hertog-jan.com/menu/,2026-12-04,confirmed,3 amuses and 4 courses.
+rest_0159,Hertog Jan at Botanic,pairing,Omakase wine pairing,130.00,€,,,yes,,https://hertog-jan.com/menu/,2026-12-04,confirmed,
+rest_0159,Hertog Jan at Botanic,pairing,Omakase wine pairing deluxe,245.00,€,,,yes,,https://hertog-jan.com/menu/,2026-12-04,confirmed,
+rest_0159,Hertog Jan at Botanic,pairing,Omakase non-alcoholic pairing,95.00,€,,,yes,,https://hertog-jan.com/menu/,2026-12-04,confirmed,
+rest_0159,Hertog Jan at Botanic,dinner_menu,Omakase Deluxe,385.00,€,5,,,,https://hertog-jan.com/menu/,2026-12-04,confirmed,3 amuses with caviar and 5 courses including a kitchen experience.
+rest_0159,Hertog Jan at Botanic,pairing,Omakase Deluxe wine pairing,175.00,€,,,yes,,https://hertog-jan.com/menu/,2026-12-04,confirmed,
+rest_0159,Hertog Jan at Botanic,pairing,Omakase Deluxe wine pairing deluxe,355.00,€,,,yes,,https://hertog-jan.com/menu/,2026-12-04,confirmed,
+rest_0159,Hertog Jan at Botanic,pairing,Omakase Deluxe non-alcoholic pairing,135.00,€,,,yes,,https://hertog-jan.com/menu/,2026-12-04,confirmed,
+rest_0159,Hertog Jan at Botanic,other,Extra kitchen experience,65.00,€,,yes,,,https://hertog-jan.com/menu/,2026-12-04,confirmed,Add on to Signature Lunch or Omakase.
+rest_0798,Kommilfoo,lunch_menu,Lunchmenu 2 gangen,60.00,€,2,,,,https://www.restaurantkommilfoo.be/nl/menu,2026-12-04,confirmed,"Daily changing, presented at the table."
+rest_0798,Kommilfoo,lunch_menu,Lunchmenu 3 gangen,70.00,€,3,,,,https://www.restaurantkommilfoo.be/nl/menu,2026-12-04,confirmed,"Daily changing, presented at the table."
+rest_0798,Kommilfoo,pairing,Aangepaste wijnen lunch,35.00,€,,,yes,,https://www.restaurantkommilfoo.be/nl/menu,2026-12-04,confirmed,
+rest_0798,Kommilfoo,dinner_menu,Formule 5 gangen,125.00,€,5,,,,https://www.restaurantkommilfoo.be/nl/menu,2026-12-04,confirmed,Preferably for the whole table.
+rest_0798,Kommilfoo,pairing,Aangepaste wijnen 5 gangen,55.00,€,,,yes,,https://www.restaurantkommilfoo.be/nl/menu,2026-12-04,confirmed,
+rest_0798,Kommilfoo,dinner_menu,Formule 4 gangen,100.00,€,4,,,,https://www.restaurantkommilfoo.be/nl/menu,2026-12-04,confirmed,"Weekdays only, not Friday and Saturday evening."
+rest_0798,Kommilfoo,pairing,Aangepaste wijnen 4 gangen,45.00,€,,,yes,,https://www.restaurantkommilfoo.be/nl/menu,2026-12-04,confirmed,
+rest_0800,Nathan,dinner_menu,6 courses,180.00,€,6,,,,https://www.restaurant-nathan.be/en/menu/,2026-12-04,confirmed,Friday and Saturday evening only the 6 course menu.
+rest_0800,Nathan,dinner_menu,5 courses,145.00,€,5,,,,https://www.restaurant-nathan.be/en/menu/,2026-12-04,confirmed,Not on Friday and Saturday evening.
+rest_0800,Nathan,dinner_menu,4 courses,125.00,€,4,,,,https://www.restaurant-nathan.be/en/menu/,2026-12-04,confirmed,Not on Friday and Saturday evening.
+rest_0800,Nathan,pairing,Premium wine pairing 6 courses,210.00,€,,,yes,,https://www.restaurant-nathan.be/en/menu/,2026-12-04,confirmed,"Page lists three prices; matched to 6, 5 and 4 courses in the order the menus are listed."
+rest_0800,Nathan,pairing,Premium wine pairing 5 courses,175.00,€,,,yes,,https://www.restaurant-nathan.be/en/menu/,2026-12-04,confirmed,"Page lists three prices; matched to 6, 5 and 4 courses in the order the menus are listed."
+rest_0800,Nathan,pairing,Premium wine pairing 4 courses,140.00,€,,,yes,,https://www.restaurant-nathan.be/en/menu/,2026-12-04,confirmed,"Page lists three prices; matched to 6, 5 and 4 courses in the order the menus are listed."
+rest_0800,Nathan,pairing,Wine pairing 6 courses,108.00,€,,,yes,,https://www.restaurant-nathan.be/en/menu/,2026-12-04,confirmed,"Page lists three prices; matched to 6, 5 and 4 courses in the order the menus are listed."
+rest_0800,Nathan,pairing,Wine pairing 5 courses,90.00,€,,,yes,,https://www.restaurant-nathan.be/en/menu/,2026-12-04,confirmed,"Page lists three prices; matched to 6, 5 and 4 courses in the order the menus are listed."
+rest_0800,Nathan,pairing,Wine pairing 4 courses,72.00,€,,,yes,,https://www.restaurant-nathan.be/en/menu/,2026-12-04,confirmed,"Page lists three prices; matched to 6, 5 and 4 courses in the order the menus are listed."
+rest_0800,Nathan,pairing,Mixed wine & juice pairing 6 courses,96.00,€,,,yes,,https://www.restaurant-nathan.be/en/menu/,2026-12-04,confirmed,"Page lists three prices; matched to 6, 5 and 4 courses in the order the menus are listed."
+rest_0800,Nathan,pairing,Mixed wine & juice pairing 5 courses,82.00,€,,,yes,,https://www.restaurant-nathan.be/en/menu/,2026-12-04,confirmed,"Page lists three prices; matched to 6, 5 and 4 courses in the order the menus are listed."
+rest_0800,Nathan,pairing,Mixed wine & juice pairing 4 courses,64.00,€,,,yes,,https://www.restaurant-nathan.be/en/menu/,2026-12-04,confirmed,"Page lists three prices; matched to 6, 5 and 4 courses in the order the menus are listed."
+rest_0800,Nathan,pairing,Juice pairing 6 courses,84.00,€,,,yes,,https://www.restaurant-nathan.be/en/menu/,2026-12-04,confirmed,"Page lists three prices; matched to 6, 5 and 4 courses in the order the menus are listed."
+rest_0800,Nathan,pairing,Juice pairing 5 courses,70.00,€,,,yes,,https://www.restaurant-nathan.be/en/menu/,2026-12-04,confirmed,"Page lists three prices; matched to 6, 5 and 4 courses in the order the menus are listed."
+rest_0800,Nathan,pairing,Juice pairing 4 courses,56.00,€,,,yes,,https://www.restaurant-nathan.be/en/menu/,2026-12-04,confirmed,"Page lists three prices; matched to 6, 5 and 4 courses in the order the menus are listed."
+rest_1835,Nebo,dinner_menu,Full Experience Menu,195.00,€,,,,,https://www.restaurantnebo.be/menu,2026-12-04,confirmed,
+rest_1835,Nebo,pairing,Full Experience wijnselectie,95.00,€,,,yes,,https://www.restaurantnebo.be/menu,2026-12-04,confirmed,
+rest_1835,Nebo,pairing,Full Experience alcoholvrije selectie,85.00,€,,,yes,,https://www.restaurantnebo.be/menu,2026-12-04,confirmed,
+rest_1835,Nebo,pairing,Full Experience mixselectie,90.00,€,,,yes,,https://www.restaurantnebo.be/menu,2026-12-04,confirmed,
+rest_1835,Nebo,lunch_menu,Lunch 4 bereidingen,105.00,€,4,,,,https://www.restaurantnebo.be/menu,2026-12-04,confirmed,
+rest_1835,Nebo,pairing,Lunch 4 wijnselectie,55.00,€,,,yes,,https://www.restaurantnebo.be/menu,2026-12-04,confirmed,Printed as a supplement (+€55).
+rest_1835,Nebo,pairing,Lunch 4 alcoholvrije selectie,50.00,€,,,yes,,https://www.restaurantnebo.be/menu,2026-12-04,confirmed,Printed as a supplement (+€50).
+rest_1835,Nebo,pairing,Lunch 4 mixselectie,55.00,€,,,yes,,https://www.restaurantnebo.be/menu,2026-12-04,confirmed,Printed as a supplement (+€55).
+rest_1835,Nebo,lunch_menu,Lunch 5 bereidingen,135.00,€,5,,,,https://www.restaurantnebo.be/menu,2026-12-04,confirmed,
+rest_1835,Nebo,pairing,Lunch 5 wijnselectie,65.00,€,,,yes,,https://www.restaurantnebo.be/menu,2026-12-04,confirmed,Printed as a supplement (+€65).
+rest_1835,Nebo,pairing,Lunch 5 alcoholvrije selectie,60.00,€,,,yes,,https://www.restaurantnebo.be/menu,2026-12-04,confirmed,Printed as a supplement (+€60).
+rest_1835,Nebo,pairing,Lunch 5 mixselectie,65.00,€,,,yes,,https://www.restaurantnebo.be/menu,2026-12-04,confirmed,Printed as a supplement (+€65).

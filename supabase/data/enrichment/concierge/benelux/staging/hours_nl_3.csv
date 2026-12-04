@@ -1,0 +1,16 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0117,Wiesen,,,,,https://www.wiesen-restaurant.nl/,2026-12-04,confirmed,"Start times only: Wed to Sat, lunch from 12:00, dinner from 18:00 (Sat dinner from 18:30). No closing times printed."
+rest_0120,Zarzo,,,,,https://zarzo.nl/menu,2026-12-04,confirmed,Site prints start windows only (aanvangstijden): Wed dinner 18:00 to 19:30; Thu to Sat lunch 12:00 to 13:30 and dinner 18:00 to 19:30; Sun lunch 12:00 to 13:30; Mon and Tue closed. Restaurant closes at the latest 00:00.
+rest_0153,Joann,,,,,https://restaurantjoann.nl/,2026-12-04,confirmed,Start time only: Tue to Sat from 18:15; closed Sun and Mon. Summer 20 Jul to 30 Aug: Wed to Sat. Closed 24 Dec to 12 Jan.
+rest_0038,De Lindenhof,,,,,https://restaurantdelindenhof.nl/en/contact/,2026-12-04,confirmed,"Start times only: Wed to Sun, lunch start 12:00 to 13:30, dinner start 18:00 to 20:30. Extra open 28 and 29 Dec."
+rest_0026,Codium,,,,,https://restaurantcodium.nl/contact/,2026-12-04,confirmed,Start times only: dinner Wed to Sat from 18:00; lunch Fri and Sat from 12:00.
+rest_0062,Lizz,,,,,https://wshs.nl/eat-drink/lizz/,2026-12-04,confirmed,"Days without times: lunch Thu to Sat, dinner Wed to Sat. Closed 27 Dec to 6 Jan."
+rest_0146,'t Nonnetje,3,1,12:00,14:00,https://www.hetnonnetje.nl/,2026-12-04,confirmed,Lunch Wed to Sat as printed.
+rest_0146,'t Nonnetje,4,1,12:00,14:00,https://www.hetnonnetje.nl/,2026-12-04,confirmed,Lunch Wed to Sat as printed.
+rest_0146,'t Nonnetje,5,1,12:00,14:00,https://www.hetnonnetje.nl/,2026-12-04,confirmed,Lunch Wed to Sat as printed.
+rest_0146,'t Nonnetje,6,1,12:00,14:00,https://www.hetnonnetje.nl/,2026-12-04,confirmed,Lunch Wed to Sat as printed.
+rest_0146,'t Nonnetje,2,2,18:00,21:00,https://www.hetnonnetje.nl/,2026-12-04,confirmed,Dinner Tue to Thu as printed.
+rest_0146,'t Nonnetje,3,2,18:00,21:00,https://www.hetnonnetje.nl/,2026-12-04,confirmed,Dinner Tue to Thu as printed.
+rest_0146,'t Nonnetje,4,2,18:00,21:00,https://www.hetnonnetje.nl/,2026-12-04,confirmed,Dinner Tue to Thu as printed.
+rest_0146,'t Nonnetje,5,2,18:30,21:00,https://www.hetnonnetje.nl/,2026-12-04,confirmed,Dinner Fri and Sat as printed.
+rest_0146,'t Nonnetje,6,2,18:30,21:00,https://www.hetnonnetje.nl/,2026-12-04,confirmed,Dinner Fri and Sat as printed.

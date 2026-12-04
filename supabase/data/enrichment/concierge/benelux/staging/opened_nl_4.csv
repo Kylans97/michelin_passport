@@ -1,0 +1,5 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_0035,De Kromme Watergang,1993-01-01,year,In 1993 openen Edwin en Blanche Vinke hun droom: Restaurant De Kromme Watergang.,https://krommewatergang.nl/,2026-12-04,confirmed,
+rest_1404,Wild Atelier,2025-06-01,month,Het Wild Atelier opende in juni 2025,https://www.echoput.nl/gastronomie/wild-atelier,2026-12-04,confirmed,
+rest_0096,Sabero,2023-03-01,month,Per maart 2023 hebben we restaurant Sabero in Roermond gesloten en zijn een klein huiskamerrestaurant begonnen in Leende.,https://www.sabero.nl/,2026-12-04,confirmed,Date of the Leende location. Sabero itself opened in 2018 in Roermond (site: sold Boreas in 2018 to open Sabero). Moves to Eindhoven 2027.
+rest_0051,Inter Scaldes,2024-01-01,year,Sinds de opening van het vernieuwde Inter Scaldes in 2024,https://www.interscaldes.nl/,2026-12-04,unclear,"This is the reopening of the renovated restaurant under chef Jeroen Achtien, not the original opening of Inter Scaldes. Held back for a decision on which date counts."

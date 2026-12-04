@@ -1,0 +1,20 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0150,Olde Marckt,1,1,,,https://www.oldemarckt.nl/menukaart/,2026-12-04,confirmed,"Site gives only an arrival window (inloop) 12.00-13.30, no closing time."
+rest_0150,Olde Marckt,1,2,,,https://www.oldemarckt.nl/menukaart/,2026-12-04,confirmed,"Site gives only an arrival window (inloop) 18.00-19.30, no closing time."
+rest_0150,Olde Marckt,4,1,,,https://www.oldemarckt.nl/menukaart/,2026-12-04,confirmed,"Site gives only an arrival window (inloop) 12.00-13.30, no closing time. Thursday lunch closes from 1 January 2027."
+rest_0150,Olde Marckt,4,2,,,https://www.oldemarckt.nl/menukaart/,2026-12-04,confirmed,"Site gives only an arrival window (inloop) 18.00-19.30, no closing time."
+rest_0150,Olde Marckt,5,1,,,https://www.oldemarckt.nl/menukaart/,2026-12-04,confirmed,"Site gives only an arrival window (inloop) 12.00-13.30, no closing time."
+rest_0150,Olde Marckt,5,2,,,https://www.oldemarckt.nl/menukaart/,2026-12-04,confirmed,"Site gives only an arrival window (inloop) 18.00-19.30, no closing time."
+rest_0150,Olde Marckt,6,1,,,https://www.oldemarckt.nl/menukaart/,2026-12-04,confirmed,"Site gives only an arrival window (inloop) 12.00-13.30, no closing time."
+rest_0150,Olde Marckt,6,2,,,https://www.oldemarckt.nl/menukaart/,2026-12-04,confirmed,"Site gives only an arrival window (inloop) 18.00-19.30, no closing time."
+rest_0150,Olde Marckt,7,1,,,https://www.oldemarckt.nl/menukaart/,2026-12-04,confirmed,"Site gives only an arrival window (inloop) 13.00-13.30, no closing time. From 1 March 2027 Sunday changes to one arrival window 15.30-18.00."
+rest_0150,Olde Marckt,7,2,,,https://www.oldemarckt.nl/menukaart/,2026-12-04,confirmed,"Site gives only an arrival window (inloop) 17.30-19.00, no closing time. From 1 March 2027 Sunday changes to one arrival window 15.30-18.00."
+rest_0001,Aan de Poel,2,1,12:00,14:00,https://aandepoel.nl/contact/,2026-12-04,confirmed,Lunch Tuesday to Friday from noon till 2:00 PM. Holiday closures listed on the page.
+rest_0001,Aan de Poel,2,2,18:00,22:00,https://aandepoel.nl/contact/,2026-12-04,confirmed,Dinner Tuesday to Saturday from 6 PM till 10 PM. Holiday closures listed on the page.
+rest_0001,Aan de Poel,3,1,12:00,14:00,https://aandepoel.nl/contact/,2026-12-04,confirmed,Lunch Tuesday to Friday from noon till 2:00 PM. Holiday closures listed on the page.
+rest_0001,Aan de Poel,3,2,18:00,22:00,https://aandepoel.nl/contact/,2026-12-04,confirmed,Dinner Tuesday to Saturday from 6 PM till 10 PM. Holiday closures listed on the page.
+rest_0001,Aan de Poel,4,1,12:00,14:00,https://aandepoel.nl/contact/,2026-12-04,confirmed,Lunch Tuesday to Friday from noon till 2:00 PM. Holiday closures listed on the page.
+rest_0001,Aan de Poel,4,2,18:00,22:00,https://aandepoel.nl/contact/,2026-12-04,confirmed,Dinner Tuesday to Saturday from 6 PM till 10 PM. Holiday closures listed on the page.
+rest_0001,Aan de Poel,5,1,12:00,14:00,https://aandepoel.nl/contact/,2026-12-04,confirmed,Lunch Tuesday to Friday from noon till 2:00 PM. Holiday closures listed on the page.
+rest_0001,Aan de Poel,5,2,18:00,22:00,https://aandepoel.nl/contact/,2026-12-04,confirmed,Dinner Tuesday to Saturday from 6 PM till 10 PM. Holiday closures listed on the page.
+rest_0001,Aan de Poel,6,2,18:00,22:00,https://aandepoel.nl/contact/,2026-12-04,confirmed,Dinner Tuesday to Saturday from 6 PM till 10 PM. Holiday closures listed on the page.

@@ -1,0 +1,13 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0088,Restaurant Calva,,,,,https://restaurantcalva.nl/,2026-12-04,confirmed,"Site prints start times only: Wednesday to Saturday from 18:30, Sunday from 18:00. Closed Monday and Tuesday. No closing time given."
+rest_0005,Alma,,,,,https://www.alma.nl/fine-dining/contact,2026-12-04,confirmed,"Site gives arrival windows only, and two pages conflict. Fine dining page: lunch Fri, Sat, Sun arrival 12:00 to 13:30; dinner Wed to Sat arrival 18:00 to 19:30. Contact page: lunch Thu to Sat and Sun arrival 12:00 to 14:00; dinner Wed to Sat arrival 18:00 to 20:00; closed Mon and Tue. Times left empty."
+rest_0123,Zout & Citroen,,,,,https://www.zoutencitroen.nl/lunchkaart/,2026-12-04,confirmed,"Lunch on Monday, Friday and Sunday 12:00 to 14:00 is given as the last reservation window, not opening hours. Dinner days and times are not stated on the site."
+rest_0030,De Bokkedoorns,,,,,https://www.bokkedoorns.nl/reserveren/,2026-12-04,confirmed,"Start times only: Wed and Thu lunch from 12:00, dinner from 18:30; Fri and Sat lunch from 12:00, dinner from 19:00; Sun lunch from 12:00. No closing times given."
+rest_0113,Versaen,4,1,12:00,16:00,https://restaurantversaen.nl/,2026-12-04,confirmed,Last table accepted at 13:30. Current location at Marktstraat 19 until end of 2026; moving mid February 2027.
+rest_0113,Versaen,5,1,12:00,16:00,https://restaurantversaen.nl/,2026-12-04,confirmed,Last table accepted at 13:30. Current location at Marktstraat 19 until end of 2026; moving mid February 2027.
+rest_0113,Versaen,6,1,12:00,16:00,https://restaurantversaen.nl/,2026-12-04,confirmed,Last table accepted at 13:30. Current location at Marktstraat 19 until end of 2026; moving mid February 2027.
+rest_0113,Versaen,2,2,18:00,00:00,https://restaurantversaen.nl/,2026-12-04,confirmed,"Site says 18:00 tot 24:00 (midnight), last coffee 23:55. Current location until end of 2026."
+rest_0113,Versaen,3,2,18:00,00:00,https://restaurantversaen.nl/,2026-12-04,confirmed,"Site says 18:00 tot 24:00 (midnight), last coffee 23:55. Current location until end of 2026."
+rest_0113,Versaen,4,2,18:00,00:00,https://restaurantversaen.nl/,2026-12-04,confirmed,"Site says 18:00 tot 24:00 (midnight), last coffee 23:55. Current location until end of 2026."
+rest_0113,Versaen,5,2,18:00,00:00,https://restaurantversaen.nl/,2026-12-04,confirmed,"Site says 18:00 tot 24:00 (midnight), last coffee 23:55. Current location until end of 2026."
+rest_0113,Versaen,6,2,18:30,00:00,https://restaurantversaen.nl/,2026-12-04,confirmed,"Site says 18:30 tot 24:00 (midnight), last coffee 23:55. Current location until end of 2026."

@@ -1,0 +1,130 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_0837,The Jane,lunch_menu,The Jane at Noon,175.00,€,,yes,,,https://www.thejaneantwerp.com/menu/,2026-12-04,confirmed,Only for lunch. 'Menu prices may change.'
+rest_0837,The Jane,dinner_menu,The Jane's Experience,285.00,€,,yes,,,https://www.thejaneantwerp.com/menu/,2026-12-04,confirmed,'Menu prices may change.'
+rest_0837,The Jane,dinner_menu,The Jane's Signature,325.00,€,,yes,,,https://www.thejaneantwerp.com/menu/,2026-12-04,confirmed,'Menu prices may change.'
+rest_0837,The Jane,pairing,"Raissa Selected, four glasses",150.00,€,,,yes,,https://www.thejaneantwerp.com/menu/,2026-12-04,confirmed,
+rest_0837,The Jane,pairing,"Raissa Selected, six glasses",225.00,€,,,yes,,https://www.thejaneantwerp.com/menu/,2026-12-04,confirmed,
+rest_0837,The Jane,pairing,"The Non-Alcoholic Selection, four drinks",85.00,€,,,yes,,https://www.thejaneantwerp.com/menu/,2026-12-04,confirmed,
+rest_0837,The Jane,pairing,"The Jane&Juice Selection, four drinks",110.00,€,,,yes,,https://www.thejaneantwerp.com/menu/,2026-12-04,confirmed,
+rest_0154,Zilte,lunch_menu,Lunch five courses,210.00,EUR,5,,,incl. service and VAT,https://zilte.be/en/menu,2026-12-04,confirmed,"Price written with the word 'euro'. Prices valid until December 2026, include service and VAT."
+rest_0154,Zilte,lunch_menu,Lunch eight courses,340.00,EUR,8,,,incl. service and VAT,https://zilte.be/en/menu,2026-12-04,confirmed,"Price written with the word 'euro'. Prices valid until December 2026, include service and VAT."
+rest_0154,Zilte,dinner_menu,Dinner five courses,250.00,EUR,5,,,incl. service and VAT,https://zilte.be/en/menu,2026-12-04,confirmed,"Price written with the word 'euro'. Prices valid until December 2026, include service and VAT. Friday evening eight courses only."
+rest_0154,Zilte,dinner_menu,Dinner eight courses,340.00,EUR,8,,,incl. service and VAT,https://zilte.be/en/menu,2026-12-04,confirmed,"Price written with the word 'euro'. Prices valid until December 2026, include service and VAT."
+rest_0154,Zilte,lunch_menu,Vegetal lunch five courses,210.00,EUR,5,,,incl. service and VAT,https://zilte.be/en/menu,2026-12-04,confirmed,"Price written with the word 'euro'. Prices valid until December 2026, include service and VAT. Vegetarian menu."
+rest_0154,Zilte,lunch_menu,Vegetal lunch eight courses,340.00,EUR,8,,,incl. service and VAT,https://zilte.be/en/menu,2026-12-04,confirmed,"Price written with the word 'euro'. Prices valid until December 2026, include service and VAT. Vegetarian menu."
+rest_0154,Zilte,dinner_menu,Vegetal dinner five courses,250.00,EUR,5,,,incl. service and VAT,https://zilte.be/en/menu,2026-12-04,confirmed,"Price written with the word 'euro'. Prices valid until December 2026, include service and VAT. Vegetarian menu."
+rest_0154,Zilte,dinner_menu,Vegetal dinner eight courses,340.00,EUR,8,,,incl. service and VAT,https://zilte.be/en/menu,2026-12-04,confirmed,"Price written with the word 'euro'. Prices valid until December 2026, include service and VAT. Vegetarian menu."
+rest_0172,L'Eau Vive,lunch_menu,Lunch,100.00,€,3,,,,https://www.eau-vive.be/chambres-hotes-restaurant-gastronomique-2-etoiles-michelin-namur,2026-12-04,confirmed,All formulas for the whole table. Weekday lunch only.
+rest_0172,L'Eau Vive,dinner_menu,Menu quatre services,150.00,€,4,,,,https://www.eau-vive.be/chambres-hotes-restaurant-gastronomique-2-etoiles-michelin-namur,2026-12-04,confirmed,All formulas for the whole table. Site does not restrict it to dinner.
+rest_0172,L'Eau Vive,pairing,Selection de vins (menu quatre services),65.00,€,,,yes,,https://www.eau-vive.be/chambres-hotes-restaurant-gastronomique-2-etoiles-michelin-namur,2026-12-04,confirmed,
+rest_0172,L'Eau Vive,dinner_menu,Menu six services,200.00,€,6,,,,https://www.eau-vive.be/chambres-hotes-restaurant-gastronomique-2-etoiles-michelin-namur,2026-12-04,confirmed,All formulas for the whole table. Site does not restrict it to dinner.
+rest_0172,L'Eau Vive,pairing,Selection de vins (menu six services),85.00,€,,,yes,,https://www.eau-vive.be/chambres-hotes-restaurant-gastronomique-2-etoiles-michelin-namur,2026-12-04,confirmed,
+rest_0172,L'Eau Vive,pairing,Selection de vins Prestige (menu six services),120.00,€,,,yes,,https://www.eau-vive.be/chambres-hotes-restaurant-gastronomique-2-etoiles-michelin-namur,2026-12-04,confirmed,
+rest_0888,La Grappe d'Or,lunch_menu,3-Course set menu,63.00,€,3,,,,https://lagrappedor.com/en/single-set-menu/,2026-12-04,confirmed,Lunch only.
+rest_0888,La Grappe d'Or,pairing,Accord vin (3-course),37.00,€,,,yes,,https://lagrappedor.com/en/single-set-menu/,2026-12-04,confirmed,
+rest_0888,La Grappe d'Or,pairing,Accord biere (3-course),34.00,€,,,yes,,https://lagrappedor.com/en/single-set-menu/,2026-12-04,confirmed,
+rest_0888,La Grappe d'Or,pairing,Accord sans alcool (3-course),29.00,€,,,yes,,https://lagrappedor.com/en/single-set-menu/,2026-12-04,confirmed,
+rest_0888,La Grappe d'Or,dinner_menu,4-Course set menu,101.00,€,4,,,,https://lagrappedor.com/en/single-set-menu/,2026-12-04,confirmed,Listed under 'Lunch and dinner'.
+rest_0888,La Grappe d'Or,pairing,Accord vin (4-course),46.00,€,,,yes,,https://lagrappedor.com/en/single-set-menu/,2026-12-04,confirmed,
+rest_0888,La Grappe d'Or,pairing,Accord biere (4-course),42.00,€,,,yes,,https://lagrappedor.com/en/single-set-menu/,2026-12-04,confirmed,
+rest_0888,La Grappe d'Or,pairing,Accord sans alcool (4-course),36.00,€,,,yes,,https://lagrappedor.com/en/single-set-menu/,2026-12-04,confirmed,
+rest_0888,La Grappe d'Or,dinner_menu,5-Course set menu,121.00,€,5,,,,https://lagrappedor.com/en/single-set-menu/,2026-12-04,confirmed,Listed under 'Lunch and dinner'.
+rest_0888,La Grappe d'Or,pairing,Accord vin (5-course),55.00,€,,,yes,,https://lagrappedor.com/en/single-set-menu/,2026-12-04,confirmed,
+rest_0888,La Grappe d'Or,pairing,Accord biere (5-course),50.00,€,,,yes,,https://lagrappedor.com/en/single-set-menu/,2026-12-04,confirmed,
+rest_0888,La Grappe d'Or,pairing,Accord sans alcool (5-course),43.00,€,,,yes,,https://lagrappedor.com/en/single-set-menu/,2026-12-04,confirmed,
+rest_0888,La Grappe d'Or,dinner_menu,6-Course set menu,146.00,€,6,,,,https://lagrappedor.com/en/single-set-menu/,2026-12-04,confirmed,Listed under 'Lunch and dinner'.
+rest_0888,La Grappe d'Or,pairing,Accord vin (6-course),64.00,€,,,yes,,https://lagrappedor.com/en/single-set-menu/,2026-12-04,confirmed,
+rest_0888,La Grappe d'Or,pairing,Accord biere (6-course),58.00,€,,,yes,,https://lagrappedor.com/en/single-set-menu/,2026-12-04,confirmed,
+rest_0888,La Grappe d'Or,pairing,Accord sans alcool (6-course),50.00,€,,,yes,,https://lagrappedor.com/en/single-set-menu/,2026-12-04,confirmed,
+rest_0173,d'Eugénie à Emilie,lunch_menu,Le Menu 3 services,110.00,€,3,,,,https://eugenie-emilie.be/nos-menus,2026-12-04,confirmed,Served Thursday and Friday lunch.
+rest_0173,d'Eugénie à Emilie,dinner_menu,Le Menu 4 services,175.00,€,4,,,,https://eugenie-emilie.be/nos-menus,2026-12-04,confirmed,Not stated as dinner only.
+rest_0173,d'Eugénie à Emilie,dinner_menu,Le Menu 5 services,245.00,€,5,,,,https://eugenie-emilie.be/nos-menus,2026-12-04,confirmed,Not stated as dinner only.
+rest_0173,d'Eugénie à Emilie,dinner_menu,"Menu du jeudi soir, formule unique all in",195.00,€,,,yes,,https://eugenie-emilie.be/media/pages/nos-menus/menu-du-jeudi-soir-26-mars-copier/ec75b4abe3-1783684921/le-jeudi-soir-menu-unique-all-in.pdf,2026-12-04,confirmed,"Thursday evening only. Includes bubbles, wines during the meal, waters and coffee. No changes possible."
+rest_0821,Hofke van Bazel,lunch_menu,Business lunch,69.00,€,2,,,,https://hofkevanbazel.be/menus/,2026-12-04,confirmed,Every lunch except Saturday and Sunday.
+rest_0821,Hofke van Bazel,other,Trilogy of taste menu (Bazel proeft),89.00,€,3,,,,https://hofkevanbazel.be/menus/,2026-12-04,confirmed,Every lunch and dinner except Saturday.
+rest_0821,Hofke van Bazel,dinner_menu,Degustatiemenu,119.00,€,5,,,,https://hofkevanbazel.be/menus/,2026-12-04,confirmed,Not stated as dinner only.
+rest_0821,Hofke van Bazel,dinner_menu,Gina's choice menu,119.00,€,5,,,,https://hofkevanbazel.be/menus/,2026-12-04,confirmed,Reads meatless but not labelled vegetarian.
+rest_0876,Chai Gourmand,lunch_menu,Lunch,60.00,€,3,yes,,,https://www.chaigourmand.be/,2026-12-04,confirmed,Weekdays at lunch only.
+rest_0876,Chai Gourmand,pairing,Selection de vins (Lunch),25.00,€,,,yes,,https://www.chaigourmand.be/,2026-12-04,confirmed,
+rest_0876,Chai Gourmand,dinner_menu,Menu Chai,90.00,€,5,yes,,,https://www.chaigourmand.be/,2026-12-04,confirmed,5 courses per the gift voucher text on the same page. Not stated as dinner only.
+rest_0876,Chai Gourmand,pairing,Selection de vins (Menu Chai),48.00,€,,,yes,,https://www.chaigourmand.be/,2026-12-04,confirmed,
+rest_0876,Chai Gourmand,pairing,Selection Gourmande (Menu Chai),62.00,€,,,yes,,https://www.chaigourmand.be/,2026-12-04,confirmed,
+rest_0876,Chai Gourmand,dinner_menu,Menu Gourmand,130.00,€,,yes,,,https://www.chaigourmand.be/,2026-12-04,confirmed,Not stated as dinner only.
+rest_0876,Chai Gourmand,pairing,Selection de vins (Menu Gourmand),60.00,€,,,yes,,https://www.chaigourmand.be/,2026-12-04,confirmed,
+rest_0876,Chai Gourmand,pairing,Selection Gourmande (Menu Gourmand),74.00,€,,,yes,,https://www.chaigourmand.be/,2026-12-04,confirmed,
+rest_0160,Castor,lunch_menu,Terroir Land & Sea 4 gangen,115.00,€,4,,,,https://cas-tor.be/menu,2026-12-04,confirmed,"Prices valid until end December 2026. Lunch only, not Saturday lunch or holidays."
+rest_0160,Castor,other,Terroir Land & Sea 4 gangen with 3 selected wines,180.00,€,4,,yes,,https://cas-tor.be/menu,2026-12-04,confirmed,Prices valid until end December 2026. Total price for menu plus wines as printed.
+rest_0160,Castor,dinner_menu,Terroir Land & Sea 5 gangen,145.00,€,5,,,,https://cas-tor.be/menu,2026-12-04,confirmed,Prices valid until end December 2026. Not on Friday or Saturday evening or holiday evenings.
+rest_0160,Castor,other,Terroir Land & Sea 5 gangen with 4 selected wines,220.00,€,5,,yes,,https://cas-tor.be/menu,2026-12-04,confirmed,Prices valid until end December 2026. Total price for menu plus wines as printed.
+rest_0160,Castor,dinner_menu,Terroir Land & Sea 6 gangen,170.00,€,6,,,,https://cas-tor.be/menu,2026-12-04,confirmed,Prices valid until end December 2026. Not on Friday or Saturday evening or holiday evenings.
+rest_0160,Castor,other,Terroir Land & Sea 6 gangen with 5 selected wines,260.00,€,6,,yes,,https://cas-tor.be/menu,2026-12-04,confirmed,Prices valid until end December 2026. Total price for menu plus wines as printed.
+rest_0160,Castor,dinner_menu,Terroir Land & Sea 7 gangen,195.00,€,7,,,,https://cas-tor.be/menu,2026-12-04,confirmed,Prices valid until end December 2026.
+rest_0160,Castor,other,Terroir Land & Sea 7 gangen with 6 selected wines,305.00,€,7,,yes,,https://cas-tor.be/menu,2026-12-04,confirmed,Prices valid until end December 2026. Total price for menu plus wines as printed.
+rest_0160,Castor,lunch_menu,"Root, herb and greens (vegetarian) 4 gangen",110.00,€,4,,,,https://cas-tor.be/menu,2026-12-04,confirmed,"Prices valid until end December 2026. Lunch only, not Saturday lunch or holidays."
+rest_0160,Castor,other,"Root, herb and greens (vegetarian) 4 gangen with 3 selected wines",175.00,€,4,,yes,,https://cas-tor.be/menu,2026-12-04,confirmed,Prices valid until end December 2026. Total price for menu plus wines as printed.
+rest_0160,Castor,dinner_menu,"Root, herb and greens (vegetarian) 5 gangen",140.00,€,5,,,,https://cas-tor.be/menu,2026-12-04,confirmed,Prices valid until end December 2026. Not on Friday or Saturday evening or holiday evenings.
+rest_0160,Castor,other,"Root, herb and greens (vegetarian) 5 gangen with 4 selected wines",215.00,€,5,,yes,,https://cas-tor.be/menu,2026-12-04,confirmed,Prices valid until end December 2026. Total price for menu plus wines as printed.
+rest_0160,Castor,dinner_menu,"Root, herb and greens (vegetarian) 6 gangen",160.00,€,6,,,,https://cas-tor.be/menu,2026-12-04,confirmed,Prices valid until end December 2026. Not on Friday or Saturday evening or holiday evenings.
+rest_0160,Castor,other,"Root, herb and greens (vegetarian) 6 gangen with 5 selected wines",250.00,€,6,,yes,,https://cas-tor.be/menu,2026-12-04,confirmed,Prices valid until end December 2026. Total price for menu plus wines as printed.
+rest_0160,Castor,dinner_menu,"Root, herb and greens (vegetarian) 7 gangen",185.00,€,7,,,,https://cas-tor.be/menu,2026-12-04,confirmed,Prices valid until end December 2026.
+rest_0160,Castor,other,"Root, herb and greens (vegetarian) 7 gangen with 6 selected wines",295.00,€,7,,yes,,https://cas-tor.be/menu,2026-12-04,confirmed,Prices valid until end December 2026. Total price for menu plus wines as printed.
+rest_0160,Castor,dinner_menu,Terroir Land & Sea 7 gangen exclusief,245.00,€,7,,,,https://cas-tor.be/menu,2026-12-04,confirmed,Prices valid until end December 2026. Includes 20 g caviar.
+rest_0160,Castor,other,Terroir Land & Sea 7 gangen exclusief with 7 selected wines,370.00,€,7,,yes,,https://cas-tor.be/menu,2026-12-04,confirmed,Prices valid until end December 2026. Total price for menu plus wines as printed.
+rest_0866,Les Gourmands,dinner_menu,Menu Signature,125.00,€,,yes,,,https://www.les-gourmands.be/la-carte/,2026-12-04,confirmed,Mise en appetit plus three dishes. Card valid 20 Nov to 20 Dec 2026. Not stated as dinner only.
+rest_0866,Les Gourmands,pairing,Selection de vins accompagnants (Signature),85.00,€,,,yes,,https://www.les-gourmands.be/la-carte/,2026-12-04,confirmed,
+rest_0866,Les Gourmands,dinner_menu,Menu Gourmet,90.00,€,,yes,,,https://www.les-gourmands.be/la-carte/,2026-12-04,confirmed,Mise en appetit plus four dishes. Not stated as dinner only.
+rest_0866,Les Gourmands,pairing,Selection de vins accompagnants (Gourmet),65.00,€,,,yes,,https://www.les-gourmands.be/la-carte/,2026-12-04,confirmed,
+rest_0814,Bloesem,dinner_menu,Tasting menu,120.00,€,,,,,https://www.restaurantbloesem.com/menu,2026-12-04,confirmed,Single tasting menu.
+rest_0814,Bloesem,pairing,Alcoholic pairing,58.00,€,,,yes,,https://www.restaurantbloesem.com/menu,2026-12-04,confirmed,
+rest_0814,Bloesem,pairing,Half pairing,40.00,€,,,yes,,https://www.restaurantbloesem.com/menu,2026-12-04,confirmed,
+rest_0814,Bloesem,pairing,Non-alcoholic pairing,40.00,€,,,yes,,https://www.restaurantbloesem.com/menu,2026-12-04,confirmed,
+rest_0884,Maison Marit,dinner_menu,Menu Degustation 4 gangen,115.00,€,4,,,,https://www.maisonmarit.be/nl/menu,2026-12-04,confirmed,Available 3 December to 27 January; whole table. Not stated as dinner only.
+rest_0884,Maison Marit,pairing,Wijnselectie (Degustation 4 gangen),45.00,€,,,yes,,https://www.maisonmarit.be/nl/menu,2026-12-04,confirmed,
+rest_0884,Maison Marit,dinner_menu,Menu Degustation 5 gangen,140.00,€,5,,,,https://www.maisonmarit.be/nl/menu,2026-12-04,confirmed,Available 3 December to 27 January.
+rest_0884,Maison Marit,pairing,Wijnselectie (Degustation 5 gangen),60.00,€,,,yes,,https://www.maisonmarit.be/nl/menu,2026-12-04,confirmed,
+rest_0884,Maison Marit,lunch_menu,Menu 'Dejeuner Marit',60.00,€,3,,,,https://www.maisonmarit.be/nl/menu,2026-12-04,confirmed,"Wednesday to Friday lunch, not holidays."
+rest_0884,Maison Marit,pairing,Bijpassende wijnen (Dejeuner Marit),25.00,€,,,yes,,https://www.maisonmarit.be/nl/menu,2026-12-04,confirmed,Page says 3 glasses (1 white and 1 red).
+rest_0884,Maison Marit,other,"Emma, Dim & U",130.00,€,3,,yes,,https://www.maisonmarit.be/nl/menu,2026-12-04,confirmed,"All in: aperitifs, amuses, 3 courses, wines and hot drinks. Wednesday and Thursday lunch and dinner, Saturday lunch."
+rest_0884,Maison Marit,other,Menu jonge gastronoom,100.00,€,,,yes,,https://www.maisonmarit.be/nl/menu,2026-12-04,confirmed,All in for guests aged 18 to 28; phone booking only.
+rest_0885,Philippe Meyers,lunch_menu,"Menu dejeuner gourmand: entree, plat",48.00,€,2,,,,https://www.philippe-meyers.be/menu-dejeuner,2026-12-04,confirmed,Weekly lunch menu valid 24 November to 4 December; includes mises en bouche.
+rest_0885,Philippe Meyers,lunch_menu,"Menu dejeuner gourmand: entree, plat, dessert",60.00,€,3,,,,https://www.philippe-meyers.be/menu-dejeuner,2026-12-04,confirmed,Weekly lunch menu valid 24 November to 4 December; includes mises en bouche.
+rest_0885,Philippe Meyers,lunch_menu,"Menu dejeuner gourmand: entree, plat, fromage",68.00,€,3,,,,https://www.philippe-meyers.be/menu-dejeuner,2026-12-04,confirmed,Weekly lunch menu valid 24 November to 4 December; includes mises en bouche.
+rest_0885,Philippe Meyers,dinner_menu,Menu sensations gourmandes 6 services,105.00,€,6,,,,https://www.philippe-meyers.be/sensationsgourmandes,2026-12-04,confirmed,Not stated as dinner only.
+rest_0885,Philippe Meyers,pairing,Forfait vins (6 services),40.00,€,,,yes,,https://www.philippe-meyers.be/sensationsgourmandes,2026-12-04,confirmed,
+rest_0885,Philippe Meyers,dinner_menu,Menu sensations gourmandes 7 services,135.00,€,7,,,,https://www.philippe-meyers.be/sensationsgourmandes,2026-12-04,confirmed,Not stated as dinner only.
+rest_0885,Philippe Meyers,pairing,Forfait vins (7 services),55.00,€,,,yes,,https://www.philippe-meyers.be/sensationsgourmandes,2026-12-04,confirmed,
+rest_0886,Bistro Racine,dinner_menu,Menu 4 services,80.00,€,4,,,,https://www.bistroracine.be/,2026-12-04,confirmed,Evening only.
+rest_0886,Bistro Racine,pairing,Selection de vin (Menu 4 services),38.00,€,,,yes,,https://www.bistroracine.be/,2026-12-04,confirmed,
+rest_0886,Bistro Racine,pairing,BOB (Menu 4 services),24.00,€,,,yes,,https://www.bistroracine.be/,2026-12-04,confirmed,"Driver selection, presumably non alcoholic; site only says BOB."
+rest_0886,Bistro Racine,dinner_menu,Menu 5 services,90.00,€,5,,,,https://www.bistroracine.be/,2026-12-04,confirmed,Evening only.
+rest_0886,Bistro Racine,pairing,Selection de vin (Menu 5 services),48.00,€,,,yes,,https://www.bistroracine.be/,2026-12-04,confirmed,
+rest_0886,Bistro Racine,pairing,BOB (Menu 5 services),30.00,€,,,yes,,https://www.bistroracine.be/,2026-12-04,confirmed,Driver selection; site only says BOB.
+rest_0886,Bistro Racine,lunch_menu,Lunch 3 services,50.00,€,3,,,,https://www.bistroracine.be/,2026-12-04,confirmed,Lunch only.
+rest_0886,Bistro Racine,pairing,Selection de vin (Lunch 3 services),28.00,€,,,yes,,https://www.bistroracine.be/,2026-12-04,confirmed,
+rest_0886,Bistro Racine,pairing,BOB (Lunch 3 services),18.00,€,,,yes,,https://www.bistroracine.be/,2026-12-04,confirmed,Driver selection; site only says BOB.
+rest_0886,Bistro Racine,lunch_menu,Lunch 4 services,60.00,€,4,,,,https://www.bistroracine.be/,2026-12-04,confirmed,Lunch only.
+rest_0886,Bistro Racine,pairing,Selection de vin (Lunch 4 services),38.00,€,,,yes,,https://www.bistroracine.be/,2026-12-04,confirmed,
+rest_0886,Bistro Racine,pairing,BOB (Lunch 4 services),24.00,€,,,yes,,https://www.bistroracine.be/,2026-12-04,confirmed,Driver selection; site only says BOB.
+rest_0169,De Jonkman,dinner_menu,Het seizoen volgens Filip Claeys,220.00,€,,,,,https://dejonkman.be/nl/menu,2026-12-04,confirmed,Prices valid until 31/12/2026. Only menu on Saturday evening.
+rest_0169,De Jonkman,dinner_menu,Menu guilty pleasure,265.00,€,,,,,https://dejonkman.be/nl/menu,2026-12-04,confirmed,Prices valid until 31/12/2026. Same menu with Imperial Heritage caviar.
+rest_0169,De Jonkman,other,Marktmenu,125.00,€,4,,,,https://dejonkman.be/nl/menu,2026-12-04,confirmed,Prices valid until 31/12/2026. Every lunch and dinner except Saturday evening.
+rest_0169,De Jonkman,other,Marktmenu met dranken,195.00,€,4,,yes,,https://dejonkman.be/nl/menu,2026-12-04,confirmed,Prices valid until 31/12/2026. Total price with drinks as printed.
+rest_0832,Sans Cravate,dinner_menu,4-gangenmenu,111.00,none,4,,,,https://sanscravate.be/assets/uploads/20261105-1.pdf,2026-12-04,confirmed,"2 starters, main and dessert."
+rest_0832,Sans Cravate,pairing,Wijnformule Sans Cravate,49.00,€,,yes,yes,,https://sanscravate.be/assets/uploads/20261105-1.pdf,2026-12-04,confirmed,"One glass per course, beer with cheese."
+rest_0832,Sans Cravate,pairing,Wijnformule Avec Cravate,89.00,€,,yes,yes,,https://sanscravate.be/assets/uploads/20261105-1.pdf,2026-12-04,confirmed,"One glass per course, selection by Henk."
+rest_0832,Sans Cravate,dinner_menu,Zaterdagavond menu,145.00,€,,yes,,,https://sanscravate.be/zaterdagavond,2026-12-04,confirmed,"Conflicting course count: Saturday page says five courses, dinner PDF says 'ZATERDAG AVOND 6 GANGEN MENU 145/PP'. Courses left empty."
+rest_0832,Sans Cravate,pairing,Wijnbegeleiding zaterdagavond,59.00,€,,,yes,,https://sanscravate.be/zaterdagavond,2026-12-04,confirmed,
+rest_0832,Sans Cravate,pairing,Alcoholvrije sappen zaterdagavond,42.00,€,,,yes,,https://sanscravate.be/zaterdagavond,2026-12-04,confirmed,
+rest_0832,Sans Cravate,lunch_menu,Lunch,69.00,€,,,,,https://sanscravate.be/assets/uploads/20261105-%C3%A0-la-carte-2026.pdf,2026-12-04,confirmed,"Charcuterie, starter, main, dessert. Lunch only, not holidays."
+rest_0832,Sans Cravate,other,All-in formule (supplement on lunch),36.00,€,,yes,yes,,https://sanscravate.be/assets/uploads/20261105-%C3%A0-la-carte-2026.pdf,2026-12-04,confirmed,"Supplement: 2 glasses of wine, water and coffee."
+rest_0843,Zet'Joe by Geert Van Hecke,dinner_menu,Brugge Die Scone,193.00,€,,,,,https://zetjoe.be/,2026-12-04,confirmed,"Per table only. Last order 13.00 and 20.00, so served at lunch and dinner."
+rest_0843,Zet'Joe by Geert Van Hecke,dinner_menu,Vlakke land,128.00,€,,,,,https://zetjoe.be/,2026-12-04,confirmed,Per table only. Not served Saturday evening or holidays.
+rest_0860,Barge,lunch_menu,Dejeuner du vendredi midi,80.00,€,4,,,,https://bargerestaurant.be/menu/,2026-12-04,confirmed,Friday lunch only.
+rest_0860,Barge,pairing,Accords vin (vendredi midi),44.00,€,,,yes,,https://bargerestaurant.be/menu/,2026-12-04,confirmed,
+rest_0860,Barge,pairing,Accords sans alcool (vendredi midi),32.00,€,,,yes,,https://bargerestaurant.be/menu/,2026-12-04,confirmed,
+rest_0860,Barge,dinner_menu,Menu du soir 5 services,110.00,€,5,,,,https://bargerestaurant.be/menu/,2026-12-04,confirmed,Not on Friday or Saturday evening.
+rest_0860,Barge,pairing,Accords vin (5 services),55.00,€,,,yes,,https://bargerestaurant.be/menu/,2026-12-04,confirmed,
+rest_0860,Barge,pairing,Accords sans alcool (5 services),40.00,€,,,yes,,https://bargerestaurant.be/menu/,2026-12-04,confirmed,
+rest_0860,Barge,dinner_menu,Menu du soir 6 services,135.00,€,6,,,,https://bargerestaurant.be/menu/,2026-12-04,confirmed,
+rest_0860,Barge,pairing,Accords vin (6 services),66.00,€,,,yes,,https://bargerestaurant.be/menu/,2026-12-04,confirmed,
+rest_0860,Barge,pairing,Accords sans alcool (6 services),48.00,€,,,yes,,https://bargerestaurant.be/menu/,2026-12-04,confirmed,

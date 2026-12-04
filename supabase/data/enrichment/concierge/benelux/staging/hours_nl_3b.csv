@@ -1,0 +1,57 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0117,Wiesen,,,,,https://www.wiesen-restaurant.nl/,2026-12-04,confirmed,"Start times only: Wed to Sat, lunch from 12:00, dinner from 18:00 (Sat dinner from 18:30). No closing times printed."
+rest_0120,Zarzo,,,,,https://zarzo.nl/,2026-12-04,confirmed,Site footer prints start windows (aanvangstijden) only: Wed dinner 18:00 to 19:30; Thu to Sat lunch 12:00 to 13:30 and dinner 18:00 to 19:30; Sun lunch 12:00 to 13:30; Mon and Tue closed. Restaurant closes at the latest 00:00. Menu page lists lunch Thu to Sun and dinner Wed to Sat.
+rest_0153,Joann,,,,,https://restaurantjoann.nl/,2026-12-04,confirmed,Start time only: dinner Tue to Sat from 18:15; closed Sun and Mon. Extra open Sun 20 and Mon 21 Dec 2026; closed 24 Dec 2026 to 12 Jan 2027.
+rest_0049,GEM. by Soenil Bahadoer,,,,,https://restaurantgem.com/contact/,2026-12-04,confirmed,"Contact page prints arrival hours, not opening hours: Wed 19:00 to 22:00; Thu to Sat 12:00 to 16:00 and 19:00 to 22:00; Sun 12:00 to 16:00; Mon and Tue closed."
+rest_0038,De Lindenhof,,,,,https://restaurantdelindenhof.nl/openingstijden-en-contact/,2026-12-04,confirmed,"Start windows only: Wed to Sun lunch start between 12:00 and 13:30, dinner start between 18:00 and 20:30. Extra open Mon 28 and Tue 29 Dec."
+rest_0026,Codium,,,,,https://restaurantcodium.nl/contact/,2026-12-04,confirmed,Start times only: dinner Wed to Sat from 18:00; lunch Fri and Sat from 12:00.
+rest_0062,Lizz,,,,,https://wshs.nl/eat-drink/lizz/,2026-12-04,confirmed,"Days without times: lunch Thu to Sat, dinner Wed to Sat. Closed 27 Dec to 6 Jan."
+rest_0788,De Woage,,,,,https://restobardewoage.nl/contact/,2026-12-04,confirmed,"Conflicting pages: contact page body says Thu 17:00 to 23:00, Fri and Sat 11:00 to 00:00, Sun 11:00 to 23:00; site footer says Thu and Fri 17:00 to 23:00, Sat and Sun 11:00 to 23:00. Menu page: lunch orders 12:00 to 14:00, dinner orders 17:00 to 20:30. Mon to Wed open for larger groups by arrangement."
+rest_0050,Herberg Onder de Linden,,,,,https://www.herbergonderdelinden.com/contact,2026-12-04,confirmed,Arrival windows only: dinner Wed to Sat arrival 18:00 to 20:00; lunch Sat and Sun arrival 12:00 to 13:30 (Saturday lunch ends at 16:00 for dinner preparation). No dinner closing time printed.
+rest_1401,Nassau,2,2,18:00,23:30,https://prinsenhof.nl/nl/informatie/contact/,2026-12-04,confirmed,"Arrival from 18:00 (until 20:00 Tue to Fri, until 19:30 Sat); page states the restaurant closes at 23:30."
+rest_1401,Nassau,3,2,18:00,23:30,https://prinsenhof.nl/nl/informatie/contact/,2026-12-04,confirmed,"Arrival from 18:00 (until 20:00 Tue to Fri, until 19:30 Sat); page states the restaurant closes at 23:30."
+rest_1401,Nassau,4,2,18:00,23:30,https://prinsenhof.nl/nl/informatie/contact/,2026-12-04,confirmed,"Arrival from 18:00 (until 20:00 Tue to Fri, until 19:30 Sat); page states the restaurant closes at 23:30."
+rest_1401,Nassau,5,2,18:00,23:30,https://prinsenhof.nl/nl/informatie/contact/,2026-12-04,confirmed,"Arrival from 18:00 (until 20:00 Tue to Fri, until 19:30 Sat); page states the restaurant closes at 23:30."
+rest_1401,Nassau,6,2,18:00,23:30,https://prinsenhof.nl/nl/informatie/contact/,2026-12-04,confirmed,"Arrival from 18:00 (until 20:00 Tue to Fri, until 19:30 Sat); page states the restaurant closes at 23:30."
+rest_0072,Noor,,,,,https://noor.nl/,2026-12-04,confirmed,No opening hours published; site only shows closing countdown to 12 December 2026 and last available tables.
+rest_0087,Restaurant Atelier,5,1,12:00,16:00,https://www.restaurantatelier.nl/contact-route,2026-12-04,confirmed,"Lunch Fri and Sat, arrival 12:00 to 12:30, end time 16:00 as printed on the contact page."
+rest_0087,Restaurant Atelier,6,1,12:00,16:00,https://www.restaurantatelier.nl/contact-route,2026-12-04,confirmed,"Lunch Fri and Sat, arrival 12:00 to 12:30, end time 16:00 as printed on the contact page."
+rest_0087,Restaurant Atelier,2,2,18:30,00:00,https://www.restaurantatelier.nl/contact-route,2026-12-04,confirmed,"Dinner Tue to Sat, arrival from 18:30, end time 0.00 as printed on the contact page."
+rest_0087,Restaurant Atelier,3,2,18:30,00:00,https://www.restaurantatelier.nl/contact-route,2026-12-04,confirmed,"Dinner Tue to Sat, arrival from 18:30, end time 0.00 as printed on the contact page."
+rest_0087,Restaurant Atelier,4,2,18:30,00:00,https://www.restaurantatelier.nl/contact-route,2026-12-04,confirmed,"Dinner Tue to Sat, arrival from 18:30, end time 0.00 as printed on the contact page."
+rest_0087,Restaurant Atelier,5,2,18:30,00:00,https://www.restaurantatelier.nl/contact-route,2026-12-04,confirmed,"Dinner Tue to Sat, arrival from 18:30, end time 0.00 as printed on the contact page."
+rest_0087,Restaurant Atelier,6,2,18:30,00:00,https://www.restaurantatelier.nl/contact-route,2026-12-04,confirmed,"Dinner Tue to Sat, arrival from 18:30, end time 0.00 as printed on the contact page."
+rest_0066,ML,,,,,https://www.mlinhaarlem.nl/openingstijden,2026-12-04,confirmed,"Start time only: restaurant ML Tue to Sat from 18:00. (Bistro ML hours are separate: lunch daily 10:00 to 16:00, dinner daily 17:00 to 22:00.)"
+rest_0083,Ratatouille Food & Wine,4,1,12:00,16:30,https://ratatouillefoodandwine.nl/contact/,2026-12-04,confirmed,"Lunch Thu to Sun 12:00 to 14:00 (arrival), at the latest until 16:30, as printed."
+rest_0083,Ratatouille Food & Wine,5,1,12:00,16:30,https://ratatouillefoodandwine.nl/contact/,2026-12-04,confirmed,"Lunch Thu to Sun 12:00 to 14:00 (arrival), at the latest until 16:30, as printed."
+rest_0083,Ratatouille Food & Wine,6,1,12:00,16:30,https://ratatouillefoodandwine.nl/contact/,2026-12-04,confirmed,"Lunch Thu to Sun 12:00 to 14:00 (arrival), at the latest until 16:30, as printed."
+rest_0083,Ratatouille Food & Wine,7,1,12:00,16:30,https://ratatouillefoodandwine.nl/contact/,2026-12-04,confirmed,"Lunch Thu to Sun 12:00 to 14:00 (arrival), at the latest until 16:30, as printed."
+rest_0083,Ratatouille Food & Wine,,,,,https://ratatouillefoodandwine.nl/contact/,2026-12-04,confirmed,Dinner Wed to Sun: conflicting start times on the same page (body 18:00 to 20:30 with at the latest until 23:30; footer 18:30 to 20:30 with no closing time). Dinner times left empty.
+rest_0146,'t Nonnetje,3,1,12:00,14:00,https://www.hetnonnetje.nl/contact,2026-12-04,confirmed,Lunch Wed to Sat as printed.
+rest_0146,'t Nonnetje,4,1,12:00,14:00,https://www.hetnonnetje.nl/contact,2026-12-04,confirmed,Lunch Wed to Sat as printed.
+rest_0146,'t Nonnetje,5,1,12:00,14:00,https://www.hetnonnetje.nl/contact,2026-12-04,confirmed,Lunch Wed to Sat as printed.
+rest_0146,'t Nonnetje,6,1,12:00,14:00,https://www.hetnonnetje.nl/contact,2026-12-04,confirmed,Lunch Wed to Sat as printed.
+rest_0146,'t Nonnetje,2,2,18:00,21:00,https://www.hetnonnetje.nl/contact,2026-12-04,confirmed,Dinner Tue to Thu as printed.
+rest_0146,'t Nonnetje,3,2,18:00,21:00,https://www.hetnonnetje.nl/contact,2026-12-04,confirmed,Dinner Tue to Thu as printed.
+rest_0146,'t Nonnetje,4,2,18:00,21:00,https://www.hetnonnetje.nl/contact,2026-12-04,confirmed,Dinner Tue to Thu as printed.
+rest_0146,'t Nonnetje,5,2,18:30,21:00,https://www.hetnonnetje.nl/contact,2026-12-04,confirmed,Dinner Fri and Sat as printed.
+rest_0146,'t Nonnetje,6,2,18:30,21:00,https://www.hetnonnetje.nl/contact,2026-12-04,confirmed,Dinner Fri and Sat as printed.
+rest_0780,Basiliek,,,,,https://restaurantbasiliek.nl/contact/,2026-12-04,confirmed,Start times only: lunch Thu to Sat from 13:00 (bill presented around 16:30 ahead of dinner); dinner Wed to Sat from 18:30. Closed Sun to Tue except listed Sundays.
+rest_0034,De Kromme Dissel,5,1,12:00,16:30,https://www.krommedissel.nl/reserveren/,2026-12-04,confirmed,Lunch Fri and Sat as printed.
+rest_0034,De Kromme Dissel,6,1,12:00,16:30,https://www.krommedissel.nl/reserveren/,2026-12-04,confirmed,Lunch Fri and Sat as printed.
+rest_0034,De Kromme Dissel,2,2,18:00,00:00,https://www.krommedissel.nl/reserveren/,2026-12-04,confirmed,Dinner Tue to Sat 18:00 to 24:00 as printed.
+rest_0034,De Kromme Dissel,3,2,18:00,00:00,https://www.krommedissel.nl/reserveren/,2026-12-04,confirmed,Dinner Tue to Sat 18:00 to 24:00 as printed.
+rest_0034,De Kromme Dissel,4,2,18:00,00:00,https://www.krommedissel.nl/reserveren/,2026-12-04,confirmed,Dinner Tue to Sat 18:00 to 24:00 as printed.
+rest_0034,De Kromme Dissel,5,2,18:00,00:00,https://www.krommedissel.nl/reserveren/,2026-12-04,confirmed,Dinner Tue to Sat 18:00 to 24:00 as printed.
+rest_0034,De Kromme Dissel,6,2,18:00,00:00,https://www.krommedissel.nl/reserveren/,2026-12-04,confirmed,Dinner Tue to Sat 18:00 to 24:00 as printed.
+rest_0110,Tribeca,,,,,https://restaurant-tribeca.com/contact/,2026-12-04,confirmed,"Reception windows only (ontvangsttijden): lunch Wed and Thu 12:00/13:00, Fri and Sat 12:00/12:30; dinner Wed and Thu 18:30/19:00, Fri and Sat 19:00/19:30; closed Sun to Tue. No closing times printed."
+rest_0790,'t Lansink,,,,,https://hotellansink.nl/restaurant/,2026-12-04,confirmed,"Start time only: restaurant open 7 days a week, Mon to Sun from 18:00. Group lunch on request."
+rest_0789,De Swarte Ruijter,4,1,12:00,14:00,https://swarteruijter.nl/contact/,2026-12-04,confirmed,Lunch Thu to Sun as printed.
+rest_0789,De Swarte Ruijter,5,1,12:00,14:00,https://swarteruijter.nl/contact/,2026-12-04,confirmed,Lunch Thu to Sun as printed.
+rest_0789,De Swarte Ruijter,6,1,12:00,14:00,https://swarteruijter.nl/contact/,2026-12-04,confirmed,Lunch Thu to Sun as printed.
+rest_0789,De Swarte Ruijter,7,1,12:00,14:00,https://swarteruijter.nl/contact/,2026-12-04,confirmed,Lunch Thu to Sun as printed.
+rest_0789,De Swarte Ruijter,3,2,18:00,21:00,https://swarteruijter.nl/contact/,2026-12-04,confirmed,Dinner Wed to Sun as printed.
+rest_0789,De Swarte Ruijter,4,2,18:00,21:00,https://swarteruijter.nl/contact/,2026-12-04,confirmed,Dinner Wed to Sun as printed.
+rest_0789,De Swarte Ruijter,5,2,18:00,21:00,https://swarteruijter.nl/contact/,2026-12-04,confirmed,Dinner Wed to Sun as printed.
+rest_0789,De Swarte Ruijter,6,2,18:00,21:00,https://swarteruijter.nl/contact/,2026-12-04,confirmed,Dinner Wed to Sun as printed.
+rest_0789,De Swarte Ruijter,7,2,18:00,21:00,https://swarteruijter.nl/contact/,2026-12-04,confirmed,Dinner Wed to Sun as printed.

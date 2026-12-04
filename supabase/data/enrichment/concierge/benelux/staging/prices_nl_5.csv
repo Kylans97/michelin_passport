@@ -1,0 +1,8 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_0005,Alma,dinner_menu,Alma experience menu 4 gangen,105,€,4,,,menu,https://www.alma.nl/fine-dining/menu,2026-12-04,confirmed,On Friday and Saturday dinner only menus from 5 courses or a la carte.
+rest_0005,Alma,dinner_menu,Alma experience menu 5 gangen,135,€,5,,,menu,https://www.alma.nl/fine-dining/menu,2026-12-04,confirmed,
+rest_0005,Alma,dinner_menu,Alma experience menu 6 gangen,150,€,6,,,menu,https://www.alma.nl/fine-dining/menu,2026-12-04,confirmed,
+rest_0005,Alma,lunch_menu,Alma lunchmenu 2 gangen,70,€,2,,,menu,https://www.alma.nl/fine-dining/menu,2026-12-04,confirmed,Starter and main.
+rest_0005,Alma,lunch_menu,Alma lunchmenu 3 gangen (met dessert),80,€,3,,,menu,https://www.alma.nl/fine-dining/menu,2026-12-04,confirmed,"Starter, main, dessert."
+rest_0005,Alma,lunch_menu,Alma lunchmenu 3 gangen (met tussengerecht),85,€,3,,,menu,https://www.alma.nl/fine-dining/menu,2026-12-04,confirmed,"Starter, intermediate course, main."
+rest_0005,Alma,lunch_menu,Alma lunchmenu 4 gangen,105,€,4,,,menu,https://www.alma.nl/fine-dining/menu,2026-12-04,confirmed,"Starter, intermediate course, main, dessert."

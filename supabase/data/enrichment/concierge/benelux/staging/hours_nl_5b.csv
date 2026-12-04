@@ -1,0 +1,36 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0104,t Ganzenest,3,1,12:00,22:00,https://ganzenest.nl/nl/contact,2026-12-04,confirmed,"Contact page and FAQ: Wednesday to Sunday 12:00 to 22:00, one continuous slot. Closed Monday and Tuesday."
+rest_0104,t Ganzenest,4,1,12:00,22:00,https://ganzenest.nl/nl/contact,2026-12-04,confirmed,"Contact page and FAQ: Wednesday to Sunday 12:00 to 22:00, one continuous slot. Closed Monday and Tuesday."
+rest_0104,t Ganzenest,5,1,12:00,22:00,https://ganzenest.nl/nl/contact,2026-12-04,confirmed,"Contact page and FAQ: Wednesday to Sunday 12:00 to 22:00, one continuous slot. Closed Monday and Tuesday."
+rest_0104,t Ganzenest,6,1,12:00,22:00,https://ganzenest.nl/nl/contact,2026-12-04,confirmed,"Contact page and FAQ: Wednesday to Sunday 12:00 to 22:00, one continuous slot. Closed Monday and Tuesday."
+rest_0104,t Ganzenest,7,1,12:00,22:00,https://ganzenest.nl/nl/contact,2026-12-04,confirmed,"Contact page and FAQ: Wednesday to Sunday 12:00 to 22:00, one continuous slot. Closed Monday and Tuesday."
+rest_0076,One,5,1,12:30,16:30,https://restaurantone.nl/,2026-12-04,confirmed,"Lunch Friday and Saturday: reception 12:30 to 13:30, lunch closes 16:30."
+rest_0076,One,6,1,12:30,16:30,https://restaurantone.nl/,2026-12-04,confirmed,"Lunch Friday and Saturday: reception 12:30 to 13:30, lunch closes 16:30."
+rest_0076,One,,,,,https://restaurantone.nl/,2026-12-04,confirmed,"Dinner Wednesday to Saturday printed only as from 17:30, no closing time; lunch rows entered separately. Sunday to Tuesday only on request for 15 or more."
+rest_0084,Restaurant 1857,,,,,https://restaurant1857.com/contact/,2026-12-04,confirmed,Site gives arrival windows only: lunch Thursday and Friday arrival 12:30 to 13:30; dinner Tuesday to Saturday arrival 18:30 to 19:30; closed Monday and Sunday.
+rest_0007,Amarone,,,,,https://restaurantamarone.nl/,2026-12-04,confirmed,"Site gives no opening days or times, only latest closing: lunch at 16:00 at the latest, evening at 23:30 at the latest."
+rest_0046,FG - François Geurds,,,,,https://www.fgrestaurant.nl/en/,2026-12-04,confirmed,Site gives arrival windows only: Wednesday dinner 18:30 to 20:30; Thursday lunch 12:00 to 13:30 and dinner 18:30 to 20:30; Friday and Saturday lunch 12:00 to 13:30 and dinner 19:00 to 20:30. Sunday to Tuesday groups of 25 or more only.
+rest_0052,Joelia,,,,,https://www.joelia.eu/,2026-12-04,confirmed,Site gives arrival windows only (Aankomsttijden): Tuesday to Friday 12:00 to 13:00 and 18:00 to 20:00; Saturday 18:00 to 20:00; Sunday and Monday closed.
+rest_0107,The Millen,2,1,12:00,16:00,https://restaurantthemillen.nl/,2026-12-04,confirmed,Reception 12:00 to 14:00; site says lunch wraps up at 16:00 at the latest.
+rest_0107,The Millen,2,2,18:00,00:00,https://restaurantthemillen.nl/,2026-12-04,confirmed,Reception 18:00 to 21:00; site says dinner wraps up at 00:00 at the latest (midnight).
+rest_0107,The Millen,3,1,12:00,16:00,https://restaurantthemillen.nl/,2026-12-04,confirmed,Reception 12:00 to 14:00; site says lunch wraps up at 16:00 at the latest.
+rest_0107,The Millen,3,2,18:00,00:00,https://restaurantthemillen.nl/,2026-12-04,confirmed,Reception 18:00 to 21:00; site says dinner wraps up at 00:00 at the latest (midnight).
+rest_0107,The Millen,4,1,12:00,16:00,https://restaurantthemillen.nl/,2026-12-04,confirmed,Reception 12:00 to 14:00; site says lunch wraps up at 16:00 at the latest.
+rest_0107,The Millen,4,2,18:00,00:00,https://restaurantthemillen.nl/,2026-12-04,confirmed,Reception 18:00 to 21:00; site says dinner wraps up at 00:00 at the latest (midnight).
+rest_0107,The Millen,5,1,12:00,16:00,https://restaurantthemillen.nl/,2026-12-04,confirmed,Reception 12:00 to 14:00; site says lunch wraps up at 16:00 at the latest.
+rest_0107,The Millen,5,2,18:00,00:00,https://restaurantthemillen.nl/,2026-12-04,confirmed,Reception 18:00 to 21:00; site says dinner wraps up at 00:00 at the latest (midnight).
+rest_0107,The Millen,6,1,18:00,00:00,https://restaurantthemillen.nl/,2026-12-04,confirmed,Saturday dinner only. Reception 18:00 to 21:00; wraps up at 00:00. Closed Sunday and Monday.
+rest_0121,Zeezout,,,,,https://restaurantzeezout.nl/,2026-12-04,confirmed,"Site gives arrival windows only: Wednesday to Saturday, lunch arrival 12:00 to 13:30, dinner arrival 18:00 to 20:00. Closed 10 Aug to 2 Sep and 24 Dec to 6 Jan."
+rest_1403,SUIS,1,1,18:30,01:00,https://suisralfberendsen.com/,2026-12-04,confirmed,"Dinner: arrival 18:30 to 20:00, served until 01:00 at the latest."
+rest_1403,SUIS,4,1,18:30,01:00,https://suisralfberendsen.com/,2026-12-04,confirmed,"Dinner: arrival 18:30 to 20:00, served until 01:00 at the latest."
+rest_1403,SUIS,5,1,18:30,01:00,https://suisralfberendsen.com/,2026-12-04,confirmed,"Dinner: arrival 18:30 to 20:00, served until 01:00 at the latest."
+rest_1403,SUIS,6,1,12:00,17:00,https://suisralfberendsen.com/,2026-12-04,confirmed,"Lunch: arrival 12:00 to 13:30, served until 17:00 at the latest."
+rest_1403,SUIS,6,2,18:30,01:00,https://suisralfberendsen.com/,2026-12-04,confirmed,"Dinner: arrival 18:30 to 20:00, served until 01:00 at the latest."
+rest_1403,SUIS,7,1,12:00,17:00,https://suisralfberendsen.com/,2026-12-04,confirmed,"Lunch: arrival 12:00 to 13:30, served until 17:00 at the latest. Tuesday and Wednesday closed; Sunday dinner not listed."
+rest_0784,Merlet,,,,,https://merlet.nl/restaurant-merlet/openingstijden-en-reserveren,2026-12-04,confirmed,Site gives reception windows only: dinner Tuesday to Sunday 18:00 to 19:30; lunch Friday and Sunday 12:00 to 14:00. Grand Café Bourgogne (separate) open 7 days.
+rest_0074,O&O,,,,,https://www.restaurantoeno.nl/,2026-12-04,confirmed,Site prints start times only: dinner Thursday to Sunday from 18:45; lunch Friday to Sunday from 12:00; Monday to Wednesday closed (exclusive groups on request). Holiday closure 28 Dec to 3 Jan.
+rest_0075,Odille,5,1,12:30,17:00,https://odille.nl/,2026-12-04,confirmed,Lunch 12:30 to 17:00 as printed.
+rest_0075,Odille,6,1,12:30,17:00,https://odille.nl/,2026-12-04,confirmed,Lunch 12:30 to 17:00 as printed.
+rest_0075,Odille,7,1,12:30,17:00,https://odille.nl/,2026-12-04,confirmed,Lunch 12:30 to 17:00 as printed.
+rest_0075,Odille,,,,,https://odille.nl/,2026-12-04,confirmed,"Dinner Thursday, Friday and Saturday printed only as from 18:30, no closing time; lunch rows entered separately. Monday to Wednesday closed. Closures 27 Dec to 7 Jan, 1 to 10 Feb, 15 Aug to 8 Sep 2027."
+rest_0019,Calla's,,,,,https://www.restaurantcallas.nl/contact,2026-12-04,confirmed,Site gives reservation windows only: lunch Tuesday to Friday 12:00 to 13:30; dinner Tuesday to Saturday 18:30 to 19:30. Closed 25 Dec 2026 to 5 Jan 2027 and 2 to 15 Aug 2027.

@@ -1,0 +1,148 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0801,Pont neuf,2,1,,,https://pont-neuf.be/,2026-12-04,confirmed,"Conflicting pages: homepage says lunch 12:00 to 13:30, menu PDF says lunch 12 to 13u. Times left empty. Closed Sunday and Monday."
+rest_0801,Pont neuf,3,1,,,https://pont-neuf.be/,2026-12-04,confirmed,"Conflicting pages: homepage says lunch 12:00 to 13:30, menu PDF says lunch 12 to 13u. Times left empty. Closed Sunday and Monday."
+rest_0801,Pont neuf,4,1,,,https://pont-neuf.be/,2026-12-04,confirmed,"Conflicting pages: homepage says lunch 12:00 to 13:30, menu PDF says lunch 12 to 13u. Times left empty. Closed Sunday and Monday."
+rest_0801,Pont neuf,5,1,,,https://pont-neuf.be/,2026-12-04,confirmed,"Conflicting pages: homepage says lunch 12:00 to 13:30, menu PDF says lunch 12 to 13u. Times left empty. Closed Sunday and Monday."
+rest_0801,Pont neuf,6,1,,,https://pont-neuf.be/,2026-12-04,confirmed,"Conflicting pages: homepage says lunch 12:00 to 13:30, menu PDF says lunch 12 to 13u. Times left empty. Closed Sunday and Monday."
+rest_0801,Pont neuf,2,2,19:00,21:00,https://pont-neuf.be/,2026-12-04,confirmed,Homepage and menu PDF agree on dinner 19:00 to 21:00. Likely a seating window rather than a closing time.
+rest_0801,Pont neuf,3,2,19:00,21:00,https://pont-neuf.be/,2026-12-04,confirmed,Homepage and menu PDF agree on dinner 19:00 to 21:00. Likely a seating window rather than a closing time.
+rest_0801,Pont neuf,4,2,19:00,21:00,https://pont-neuf.be/,2026-12-04,confirmed,Homepage and menu PDF agree on dinner 19:00 to 21:00. Likely a seating window rather than a closing time.
+rest_0801,Pont neuf,5,2,19:00,21:00,https://pont-neuf.be/,2026-12-04,confirmed,Homepage and menu PDF agree on dinner 19:00 to 21:00. Likely a seating window rather than a closing time.
+rest_0801,Pont neuf,6,2,19:00,21:00,https://pont-neuf.be/,2026-12-04,confirmed,Homepage and menu PDF agree on dinner 19:00 to 21:00. Likely a seating window rather than a closing time.
+rest_0796,The Butcher's son,1,1,12:00,13:30,https://www.thebutchersson.be/,2026-12-04,confirmed,Openingsuren maandag tot vrijdag.
+rest_0796,The Butcher's son,2,1,12:00,13:30,https://www.thebutchersson.be/,2026-12-04,confirmed,Openingsuren maandag tot vrijdag.
+rest_0796,The Butcher's son,3,1,12:00,13:30,https://www.thebutchersson.be/,2026-12-04,confirmed,Openingsuren maandag tot vrijdag.
+rest_0796,The Butcher's son,4,1,12:00,13:30,https://www.thebutchersson.be/,2026-12-04,confirmed,Openingsuren maandag tot vrijdag.
+rest_0796,The Butcher's son,5,1,12:00,13:30,https://www.thebutchersson.be/,2026-12-04,confirmed,Openingsuren maandag tot vrijdag.
+rest_0796,The Butcher's son,1,2,18:00,21:30,https://www.thebutchersson.be/,2026-12-04,confirmed,Openingsuren maandag tot vrijdag.
+rest_0796,The Butcher's son,2,2,18:00,21:30,https://www.thebutchersson.be/,2026-12-04,confirmed,Openingsuren maandag tot vrijdag.
+rest_0796,The Butcher's son,3,2,18:00,21:30,https://www.thebutchersson.be/,2026-12-04,confirmed,Openingsuren maandag tot vrijdag.
+rest_0796,The Butcher's son,4,2,18:00,21:30,https://www.thebutchersson.be/,2026-12-04,confirmed,Openingsuren maandag tot vrijdag.
+rest_0796,The Butcher's son,5,2,18:00,21:30,https://www.thebutchersson.be/,2026-12-04,confirmed,Openingsuren maandag tot vrijdag.
+rest_0837,The Jane,4,1,,,https://www.thejaneantwerp.com/faq/,2026-12-04,confirmed,"Lunch at set seatings 12.00 or 12.30 only, no closing time. Homepage banner says lunch this week on Friday and Saturday only."
+rest_0837,The Jane,5,1,,,https://www.thejaneantwerp.com/faq/,2026-12-04,confirmed,"Lunch at set seatings 12.00 or 12.30 only, no closing time. Homepage banner says lunch this week on Friday and Saturday only."
+rest_0837,The Jane,6,1,,,https://www.thejaneantwerp.com/faq/,2026-12-04,confirmed,"Lunch at set seatings 12.00 or 12.30 only, no closing time. Homepage banner says lunch this week on Friday and Saturday only."
+rest_0837,The Jane,3,2,,,https://www.thejaneantwerp.com/faq/,2026-12-04,confirmed,"Dinner at set seatings 19.00 or 19.30 only, no closing time."
+rest_0837,The Jane,4,2,,,https://www.thejaneantwerp.com/faq/,2026-12-04,confirmed,"Dinner at set seatings 19.00 or 19.30 only, no closing time."
+rest_0837,The Jane,5,2,,,https://www.thejaneantwerp.com/faq/,2026-12-04,confirmed,"Dinner at set seatings 19.00 or 19.30 only, no closing time."
+rest_0837,The Jane,6,2,,,https://www.thejaneantwerp.com/faq/,2026-12-04,confirmed,"Dinner at set seatings 19.00 or 19.30 only, no closing time."
+rest_0154,Zilte,1,1,12:00,17:00,https://zilte.be/en,2026-12-04,confirmed,"Homepage: lunch arrival 12:00 to 1:00 pm, closes at 5:00 pm. Closed Saturday and Sunday."
+rest_0154,Zilte,2,1,12:00,17:00,https://zilte.be/en,2026-12-04,confirmed,"Homepage: lunch arrival 12:00 to 1:00 pm, closes at 5:00 pm. Closed Saturday and Sunday."
+rest_0154,Zilte,3,1,12:00,17:00,https://zilte.be/en,2026-12-04,confirmed,"Homepage: lunch arrival 12:00 to 1:00 pm, closes at 5:00 pm. Closed Saturday and Sunday."
+rest_0154,Zilte,4,1,12:00,17:00,https://zilte.be/en,2026-12-04,confirmed,"Homepage: lunch arrival 12:00 to 1:00 pm, closes at 5:00 pm. Closed Saturday and Sunday."
+rest_0154,Zilte,5,1,12:00,17:00,https://zilte.be/en,2026-12-04,confirmed,"Homepage: lunch arrival 12:00 to 1:00 pm, closes at 5:00 pm. Closed Saturday and Sunday."
+rest_0154,Zilte,1,2,19:00,00:30,https://zilte.be/en,2026-12-04,confirmed,"Homepage: dinner arrival 7:00 to 8:00 pm, closes at 12:30 am."
+rest_0154,Zilte,2,2,19:00,00:30,https://zilte.be/en,2026-12-04,confirmed,"Homepage: dinner arrival 7:00 to 8:00 pm, closes at 12:30 am."
+rest_0154,Zilte,3,2,19:00,00:30,https://zilte.be/en,2026-12-04,confirmed,"Homepage: dinner arrival 7:00 to 8:00 pm, closes at 12:30 am."
+rest_0154,Zilte,4,2,19:00,00:30,https://zilte.be/en,2026-12-04,confirmed,"Homepage: dinner arrival 7:00 to 8:00 pm, closes at 12:30 am."
+rest_0154,Zilte,5,2,19:00,00:30,https://zilte.be/en,2026-12-04,confirmed,"Homepage: dinner arrival 7:00 to 8:00 pm, closes at 12:30 am."
+rest_0172,L'Eau Vive,1,1,12:00,14:00,https://www.eau-vive.be/chambres-hotes-restaurant-gastronomique-2-etoiles-michelin-namur,2026-12-04,confirmed,"Open Thursday to Monday 12h to 14h; closed Tuesday, Wednesday and Saturday lunch. Closed late August to early September."
+rest_0172,L'Eau Vive,4,1,12:00,14:00,https://www.eau-vive.be/chambres-hotes-restaurant-gastronomique-2-etoiles-michelin-namur,2026-12-04,confirmed,"Open Thursday to Monday 12h to 14h; closed Tuesday, Wednesday and Saturday lunch. Closed late August to early September."
+rest_0172,L'Eau Vive,5,1,12:00,14:00,https://www.eau-vive.be/chambres-hotes-restaurant-gastronomique-2-etoiles-michelin-namur,2026-12-04,confirmed,"Open Thursday to Monday 12h to 14h; closed Tuesday, Wednesday and Saturday lunch. Closed late August to early September."
+rest_0172,L'Eau Vive,7,1,12:00,14:00,https://www.eau-vive.be/chambres-hotes-restaurant-gastronomique-2-etoiles-michelin-namur,2026-12-04,confirmed,"Open Thursday to Monday 12h to 14h; closed Tuesday, Wednesday and Saturday lunch. Closed late August to early September."
+rest_0172,L'Eau Vive,1,2,19:00,21:00,https://www.eau-vive.be/chambres-hotes-restaurant-gastronomique-2-etoiles-michelin-namur,2026-12-04,confirmed,Open Thursday to Monday 19h to 21h.
+rest_0172,L'Eau Vive,4,2,19:00,21:00,https://www.eau-vive.be/chambres-hotes-restaurant-gastronomique-2-etoiles-michelin-namur,2026-12-04,confirmed,Open Thursday to Monday 19h to 21h.
+rest_0172,L'Eau Vive,5,2,19:00,21:00,https://www.eau-vive.be/chambres-hotes-restaurant-gastronomique-2-etoiles-michelin-namur,2026-12-04,confirmed,Open Thursday to Monday 19h to 21h.
+rest_0172,L'Eau Vive,6,2,19:00,21:00,https://www.eau-vive.be/chambres-hotes-restaurant-gastronomique-2-etoiles-michelin-namur,2026-12-04,confirmed,Open Thursday to Monday 19h to 21h.
+rest_0172,L'Eau Vive,7,2,19:00,21:00,https://www.eau-vive.be/chambres-hotes-restaurant-gastronomique-2-etoiles-michelin-namur,2026-12-04,confirmed,Open Thursday to Monday 19h to 21h.
+rest_0888,La Grappe d'Or,2,1,,,https://lagrappedor.com/en/book/,2026-12-04,confirmed,"Site gives no times; only 'Closed Saturday, Sunday and Monday noon'. Open days follow from that statement."
+rest_0888,La Grappe d'Or,3,1,,,https://lagrappedor.com/en/book/,2026-12-04,confirmed,"Site gives no times; only 'Closed Saturday, Sunday and Monday noon'. Open days follow from that statement."
+rest_0888,La Grappe d'Or,4,1,,,https://lagrappedor.com/en/book/,2026-12-04,confirmed,"Site gives no times; only 'Closed Saturday, Sunday and Monday noon'. Open days follow from that statement."
+rest_0888,La Grappe d'Or,5,1,,,https://lagrappedor.com/en/book/,2026-12-04,confirmed,"Site gives no times; only 'Closed Saturday, Sunday and Monday noon'. Open days follow from that statement."
+rest_0888,La Grappe d'Or,1,2,,,https://lagrappedor.com/en/book/,2026-12-04,confirmed,"Site gives no times; only 'Closed Saturday, Sunday and Monday noon'. Open days follow from that statement."
+rest_0888,La Grappe d'Or,2,2,,,https://lagrappedor.com/en/book/,2026-12-04,confirmed,"Site gives no times; only 'Closed Saturday, Sunday and Monday noon'. Open days follow from that statement."
+rest_0888,La Grappe d'Or,3,2,,,https://lagrappedor.com/en/book/,2026-12-04,confirmed,"Site gives no times; only 'Closed Saturday, Sunday and Monday noon'. Open days follow from that statement."
+rest_0888,La Grappe d'Or,4,2,,,https://lagrappedor.com/en/book/,2026-12-04,confirmed,"Site gives no times; only 'Closed Saturday, Sunday and Monday noon'. Open days follow from that statement."
+rest_0888,La Grappe d'Or,5,2,,,https://lagrappedor.com/en/book/,2026-12-04,confirmed,"Site gives no times; only 'Closed Saturday, Sunday and Monday noon'. Open days follow from that statement."
+rest_0821,Hofke van Bazel,3,1,12:00,17:00,https://hofkevanbazel.be/,2026-12-04,confirmed,"Lunch arrival 12.00 to 14.00, open until 17.00. Closed Monday and Tuesday."
+rest_0821,Hofke van Bazel,4,1,12:00,17:00,https://hofkevanbazel.be/,2026-12-04,confirmed,"Lunch arrival 12.00 to 14.00, open until 17.00. Closed Monday and Tuesday."
+rest_0821,Hofke van Bazel,5,1,12:00,17:00,https://hofkevanbazel.be/,2026-12-04,confirmed,"Lunch arrival 12.00 to 14.00, open until 17.00. Closed Monday and Tuesday."
+rest_0821,Hofke van Bazel,7,1,12:00,17:00,https://hofkevanbazel.be/,2026-12-04,confirmed,"Lunch arrival 12.00 to 14.00, open until 17.00. Closed Monday and Tuesday."
+rest_0821,Hofke van Bazel,3,2,19:00,00:30,https://hofkevanbazel.be/,2026-12-04,confirmed,"Dinner arrival 19.00 to 21.00, open until 00.30. Saturday dinner only."
+rest_0821,Hofke van Bazel,4,2,19:00,00:30,https://hofkevanbazel.be/,2026-12-04,confirmed,"Dinner arrival 19.00 to 21.00, open until 00.30. Saturday dinner only."
+rest_0821,Hofke van Bazel,5,2,19:00,00:30,https://hofkevanbazel.be/,2026-12-04,confirmed,"Dinner arrival 19.00 to 21.00, open until 00.30. Saturday dinner only."
+rest_0821,Hofke van Bazel,6,2,19:00,00:30,https://hofkevanbazel.be/,2026-12-04,confirmed,"Dinner arrival 19.00 to 21.00, open until 00.30. Saturday dinner only."
+rest_0821,Hofke van Bazel,7,2,19:00,00:30,https://hofkevanbazel.be/,2026-12-04,confirmed,"Dinner arrival 19.00 to 21.00, open until 00.30. Saturday dinner only."
+rest_0876,Chai Gourmand,1,1,,,https://www.chaigourmand.be/,2026-12-04,confirmed,"Table shows 12h00 to 13h30, but 13h30 is the last order and service ends 'a partir de 16h30', so no fixed closing time. Closed Tuesday, Wednesday, Saturday lunch."
+rest_0876,Chai Gourmand,4,1,,,https://www.chaigourmand.be/,2026-12-04,confirmed,"Table shows 12h00 to 13h30, but 13h30 is the last order and service ends 'a partir de 16h30', so no fixed closing time. Closed Tuesday, Wednesday, Saturday lunch."
+rest_0876,Chai Gourmand,5,1,,,https://www.chaigourmand.be/,2026-12-04,confirmed,"Table shows 12h00 to 13h30, but 13h30 is the last order and service ends 'a partir de 16h30', so no fixed closing time. Closed Tuesday, Wednesday, Saturday lunch."
+rest_0876,Chai Gourmand,7,1,,,https://www.chaigourmand.be/,2026-12-04,confirmed,"Table shows 12h00 to 13h30, but 13h30 is the last order and service ends 'a partir de 16h30', so no fixed closing time. Closed Tuesday, Wednesday, Saturday lunch."
+rest_0876,Chai Gourmand,1,2,,,https://www.chaigourmand.be/,2026-12-04,confirmed,"Table shows 19h00 to 20h30, but 20h30 is the last order and service ends 'a partir de 00h30', so no fixed closing time. Closed Tuesday, Wednesday, Sunday dinner."
+rest_0876,Chai Gourmand,4,2,,,https://www.chaigourmand.be/,2026-12-04,confirmed,"Table shows 19h00 to 20h30, but 20h30 is the last order and service ends 'a partir de 00h30', so no fixed closing time. Closed Tuesday, Wednesday, Sunday dinner."
+rest_0876,Chai Gourmand,5,2,,,https://www.chaigourmand.be/,2026-12-04,confirmed,"Table shows 19h00 to 20h30, but 20h30 is the last order and service ends 'a partir de 00h30', so no fixed closing time. Closed Tuesday, Wednesday, Sunday dinner."
+rest_0876,Chai Gourmand,6,2,,,https://www.chaigourmand.be/,2026-12-04,confirmed,"Table shows 19h00 to 20h30, but 20h30 is the last order and service ends 'a partir de 00h30', so no fixed closing time. Closed Tuesday, Wednesday, Sunday dinner."
+rest_0160,Castor,3,,,,https://cas-tor.be/reserveren,2026-12-04,confirmed,"Site only says closed Sunday, Monday and Tuesday, no times; lunch and dinner both served but per day slots not stated (4 course menu not on Saturday lunch)."
+rest_0160,Castor,4,,,,https://cas-tor.be/reserveren,2026-12-04,confirmed,"Site only says closed Sunday, Monday and Tuesday, no times; lunch and dinner both served but per day slots not stated (4 course menu not on Saturday lunch)."
+rest_0160,Castor,5,,,,https://cas-tor.be/reserveren,2026-12-04,confirmed,"Site only says closed Sunday, Monday and Tuesday, no times; lunch and dinner both served but per day slots not stated (4 course menu not on Saturday lunch)."
+rest_0160,Castor,6,,,,https://cas-tor.be/reserveren,2026-12-04,confirmed,"Site only says closed Sunday, Monday and Tuesday, no times; lunch and dinner both served but per day slots not stated (4 course menu not on Saturday lunch)."
+rest_0866,Les Gourmands,4,1,12:00,17:00,https://www.les-gourmands.be/,2026-12-04,confirmed,"Dejeuner jeudi, vendredi et dimanche: arrivee 12h a 13h, fermeture a 17h."
+rest_0866,Les Gourmands,5,1,12:00,17:00,https://www.les-gourmands.be/,2026-12-04,confirmed,"Dejeuner jeudi, vendredi et dimanche: arrivee 12h a 13h, fermeture a 17h."
+rest_0866,Les Gourmands,7,1,12:00,17:00,https://www.les-gourmands.be/,2026-12-04,confirmed,"Dejeuner jeudi, vendredi et dimanche: arrivee 12h a 13h, fermeture a 17h."
+rest_0866,Les Gourmands,4,2,19:00,00:30,https://www.les-gourmands.be/,2026-12-04,confirmed,"Diner du jeudi au samedi: arrivee 19h a 20h, fermeture a 0h30."
+rest_0866,Les Gourmands,5,2,19:00,00:30,https://www.les-gourmands.be/,2026-12-04,confirmed,"Diner du jeudi au samedi: arrivee 19h a 20h, fermeture a 0h30."
+rest_0866,Les Gourmands,6,2,19:00,00:30,https://www.les-gourmands.be/,2026-12-04,confirmed,"Diner du jeudi au samedi: arrivee 19h a 20h, fermeture a 0h30."
+rest_0814,Bloesem,4,1,,,https://www.restaurantbloesem.com/faq,2026-12-04,confirmed,"FAQ: lunch Thursday, Friday and Saturday only; no times given."
+rest_0814,Bloesem,5,1,,,https://www.restaurantbloesem.com/faq,2026-12-04,confirmed,"FAQ: lunch Thursday, Friday and Saturday only; no times given."
+rest_0814,Bloesem,6,1,,,https://www.restaurantbloesem.com/faq,2026-12-04,confirmed,"FAQ: lunch Thursday, Friday and Saturday only; no times given."
+rest_0814,Bloesem,2,2,,,https://www.restaurantbloesem.com/faq,2026-12-04,confirmed,FAQ: dinner Tuesday to Friday; no times given.
+rest_0814,Bloesem,3,2,,,https://www.restaurantbloesem.com/faq,2026-12-04,confirmed,FAQ: dinner Tuesday to Friday; no times given.
+rest_0814,Bloesem,4,2,,,https://www.restaurantbloesem.com/faq,2026-12-04,confirmed,FAQ: dinner Tuesday to Friday; no times given.
+rest_0814,Bloesem,5,2,,,https://www.restaurantbloesem.com/faq,2026-12-04,confirmed,FAQ: dinner Tuesday to Friday; no times given.
+rest_0877,Pré de chez vous,4,1,12:00,13:30,https://www.predechezvous.be/contact-reservation/,2026-12-04,confirmed,Ouvert jeudi et vendredi de 12h a 13h30. Closed Saturday and Sunday.
+rest_0877,Pré de chez vous,5,1,12:00,13:30,https://www.predechezvous.be/contact-reservation/,2026-12-04,confirmed,Ouvert jeudi et vendredi de 12h a 13h30. Closed Saturday and Sunday.
+rest_0877,Pré de chez vous,1,2,19:00,20:45,https://www.predechezvous.be/contact-reservation/,2026-12-04,confirmed,Ouvert du lundi au vendredi de 19h a 20h45.
+rest_0877,Pré de chez vous,2,2,19:00,20:45,https://www.predechezvous.be/contact-reservation/,2026-12-04,confirmed,Ouvert du lundi au vendredi de 19h a 20h45.
+rest_0877,Pré de chez vous,3,2,19:00,20:45,https://www.predechezvous.be/contact-reservation/,2026-12-04,confirmed,Ouvert du lundi au vendredi de 19h a 20h45.
+rest_0877,Pré de chez vous,4,2,19:00,20:45,https://www.predechezvous.be/contact-reservation/,2026-12-04,confirmed,Ouvert du lundi au vendredi de 19h a 20h45.
+rest_0877,Pré de chez vous,5,2,19:00,20:45,https://www.predechezvous.be/contact-reservation/,2026-12-04,confirmed,Ouvert du lundi au vendredi de 19h a 20h45.
+rest_0884,Maison Marit,3,1,12:00,13:15,https://www.maisonmarit.be/nl/contact,2026-12-04,confirmed,Openingsuren woensdag t.e.m. zaterdag. Printed range may be an arrival window.
+rest_0884,Maison Marit,4,1,12:00,13:15,https://www.maisonmarit.be/nl/contact,2026-12-04,confirmed,Openingsuren woensdag t.e.m. zaterdag. Printed range may be an arrival window.
+rest_0884,Maison Marit,5,1,12:00,13:15,https://www.maisonmarit.be/nl/contact,2026-12-04,confirmed,Openingsuren woensdag t.e.m. zaterdag. Printed range may be an arrival window.
+rest_0884,Maison Marit,6,1,12:00,13:15,https://www.maisonmarit.be/nl/contact,2026-12-04,confirmed,Openingsuren woensdag t.e.m. zaterdag. Printed range may be an arrival window.
+rest_0884,Maison Marit,3,2,19:00,20:15,https://www.maisonmarit.be/nl/contact,2026-12-04,confirmed,Openingsuren woensdag t.e.m. zaterdag. Printed range may be an arrival window.
+rest_0884,Maison Marit,4,2,19:00,20:15,https://www.maisonmarit.be/nl/contact,2026-12-04,confirmed,Openingsuren woensdag t.e.m. zaterdag. Printed range may be an arrival window.
+rest_0884,Maison Marit,5,2,19:00,20:15,https://www.maisonmarit.be/nl/contact,2026-12-04,confirmed,Openingsuren woensdag t.e.m. zaterdag. Printed range may be an arrival window.
+rest_0884,Maison Marit,6,2,19:00,20:15,https://www.maisonmarit.be/nl/contact,2026-12-04,confirmed,Openingsuren woensdag t.e.m. zaterdag. Printed range may be an arrival window.
+rest_0885,Philippe Meyers,2,1,,,https://www.philippe-meyers.be/acces,2026-12-04,confirmed,"Only an arrival window 12h00 to 13h30, no closing time. Closed Saturday, Sunday, Monday (homepage)."
+rest_0885,Philippe Meyers,3,1,,,https://www.philippe-meyers.be/acces,2026-12-04,confirmed,"Only an arrival window 12h00 to 13h30, no closing time. Closed Saturday, Sunday, Monday (homepage)."
+rest_0885,Philippe Meyers,4,1,,,https://www.philippe-meyers.be/acces,2026-12-04,confirmed,"Only an arrival window 12h00 to 13h30, no closing time. Closed Saturday, Sunday, Monday (homepage)."
+rest_0885,Philippe Meyers,5,1,,,https://www.philippe-meyers.be/acces,2026-12-04,confirmed,"Only an arrival window 12h00 to 13h30, no closing time. Closed Saturday, Sunday, Monday (homepage)."
+rest_0885,Philippe Meyers,2,2,,,https://www.philippe-meyers.be/acces,2026-12-04,confirmed,"Only an arrival window 19h00 to 20h30, no closing time."
+rest_0885,Philippe Meyers,3,2,,,https://www.philippe-meyers.be/acces,2026-12-04,confirmed,"Only an arrival window 19h00 to 20h30, no closing time."
+rest_0885,Philippe Meyers,4,2,,,https://www.philippe-meyers.be/acces,2026-12-04,confirmed,"Only an arrival window 19h00 to 20h30, no closing time."
+rest_0885,Philippe Meyers,5,2,,,https://www.philippe-meyers.be/acces,2026-12-04,confirmed,"Only an arrival window 19h00 to 20h30, no closing time."
+rest_0886,Bistro Racine,2,1,12:00,14:00,https://www.bistroracine.be/,2026-12-04,confirmed,'Notre cuisine est ouverte du Mardi au Vendredi'; these are kitchen hours.
+rest_0886,Bistro Racine,3,1,12:00,14:00,https://www.bistroracine.be/,2026-12-04,confirmed,'Notre cuisine est ouverte du Mardi au Vendredi'; these are kitchen hours.
+rest_0886,Bistro Racine,4,1,12:00,14:00,https://www.bistroracine.be/,2026-12-04,confirmed,'Notre cuisine est ouverte du Mardi au Vendredi'; these are kitchen hours.
+rest_0886,Bistro Racine,5,1,12:00,14:00,https://www.bistroracine.be/,2026-12-04,confirmed,'Notre cuisine est ouverte du Mardi au Vendredi'; these are kitchen hours.
+rest_0886,Bistro Racine,2,2,19:00,21:30,https://www.bistroracine.be/,2026-12-04,confirmed,'Notre cuisine est ouverte du Mardi au Vendredi'; these are kitchen hours.
+rest_0886,Bistro Racine,3,2,19:00,21:30,https://www.bistroracine.be/,2026-12-04,confirmed,'Notre cuisine est ouverte du Mardi au Vendredi'; these are kitchen hours.
+rest_0886,Bistro Racine,4,2,19:00,21:30,https://www.bistroracine.be/,2026-12-04,confirmed,'Notre cuisine est ouverte du Mardi au Vendredi'; these are kitchen hours.
+rest_0886,Bistro Racine,5,2,19:00,21:30,https://www.bistroracine.be/,2026-12-04,confirmed,'Notre cuisine est ouverte du Mardi au Vendredi'; these are kitchen hours.
+rest_0169,De Jonkman,3,1,12:00,13:30,https://dejonkman.be/nl,2026-12-04,confirmed,"'Lunch vanaf 12.00 tot 13.30 u'. Closed Sunday, Monday, Tuesday. May be an arrival window."
+rest_0169,De Jonkman,4,1,12:00,13:30,https://dejonkman.be/nl,2026-12-04,confirmed,"'Lunch vanaf 12.00 tot 13.30 u'. Closed Sunday, Monday, Tuesday. May be an arrival window."
+rest_0169,De Jonkman,5,1,12:00,13:30,https://dejonkman.be/nl,2026-12-04,confirmed,"'Lunch vanaf 12.00 tot 13.30 u'. Closed Sunday, Monday, Tuesday. May be an arrival window."
+rest_0169,De Jonkman,6,1,12:00,13:30,https://dejonkman.be/nl,2026-12-04,confirmed,"'Lunch vanaf 12.00 tot 13.30 u'. Closed Sunday, Monday, Tuesday. May be an arrival window."
+rest_0169,De Jonkman,3,2,19:00,20:30,https://dejonkman.be/nl,2026-12-04,confirmed,'Diner vanaf 19.00 tot 20.30 u'. May be an arrival window.
+rest_0169,De Jonkman,4,2,19:00,20:30,https://dejonkman.be/nl,2026-12-04,confirmed,'Diner vanaf 19.00 tot 20.30 u'. May be an arrival window.
+rest_0169,De Jonkman,5,2,19:00,20:30,https://dejonkman.be/nl,2026-12-04,confirmed,'Diner vanaf 19.00 tot 20.30 u'. May be an arrival window.
+rest_0169,De Jonkman,6,2,19:00,20:30,https://dejonkman.be/nl,2026-12-04,confirmed,'Diner vanaf 19.00 tot 20.30 u'. May be an arrival window.
+rest_0832,Sans Cravate,1,1,,,https://sanscravate.be/restaurant,2026-12-04,confirmed,"Lunch from 12:00, last kitchen order 13:30; no closing time. Open Monday, Tuesday, Friday, Saturday."
+rest_0832,Sans Cravate,2,1,,,https://sanscravate.be/restaurant,2026-12-04,confirmed,"Lunch from 12:00, last kitchen order 13:30; no closing time. Open Monday, Tuesday, Friday, Saturday."
+rest_0832,Sans Cravate,5,1,,,https://sanscravate.be/restaurant,2026-12-04,confirmed,"Lunch from 12:00, last kitchen order 13:30; no closing time. Open Monday, Tuesday, Friday, Saturday."
+rest_0832,Sans Cravate,6,1,,,https://sanscravate.be/restaurant,2026-12-04,confirmed,"Lunch from 12:00, last kitchen order 13:30; no closing time. Open Monday, Tuesday, Friday, Saturday."
+rest_0832,Sans Cravate,1,2,,,https://sanscravate.be/restaurant,2026-12-04,confirmed,"Dinner from 19:00, last kitchen order 20:30; no closing time."
+rest_0832,Sans Cravate,2,2,,,https://sanscravate.be/restaurant,2026-12-04,confirmed,"Dinner from 19:00, last kitchen order 20:30; no closing time."
+rest_0832,Sans Cravate,5,2,,,https://sanscravate.be/restaurant,2026-12-04,confirmed,"Dinner from 19:00, last kitchen order 20:30; no closing time."
+rest_0832,Sans Cravate,6,2,,,https://sanscravate.be/restaurant,2026-12-04,confirmed,"Dinner from 19:00, last kitchen order 20:30; no closing time."
+rest_0843,Zet'Joe by Geert Van Hecke,2,,,,https://zetjoe.be/,2026-12-04,confirmed,Site only says closed Sunday and Monday and gives last orders 13.00u and 20.00u; no opening times and per day lunch or dinner not stated.
+rest_0843,Zet'Joe by Geert Van Hecke,3,,,,https://zetjoe.be/,2026-12-04,confirmed,Site only says closed Sunday and Monday and gives last orders 13.00u and 20.00u; no opening times and per day lunch or dinner not stated.
+rest_0843,Zet'Joe by Geert Van Hecke,4,,,,https://zetjoe.be/,2026-12-04,confirmed,Site only says closed Sunday and Monday and gives last orders 13.00u and 20.00u; no opening times and per day lunch or dinner not stated.
+rest_0843,Zet'Joe by Geert Van Hecke,5,,,,https://zetjoe.be/,2026-12-04,confirmed,Site only says closed Sunday and Monday and gives last orders 13.00u and 20.00u; no opening times and per day lunch or dinner not stated.
+rest_0843,Zet'Joe by Geert Van Hecke,6,,,,https://zetjoe.be/,2026-12-04,confirmed,Site only says closed Sunday and Monday and gives last orders 13.00u and 20.00u; no opening times and per day lunch or dinner not stated.
+rest_0860,Barge,5,1,12:00,14:30,https://bargerestaurant.be/contact/,2026-12-04,confirmed,Friday lunch only.
+rest_0860,Barge,2,2,19:00,23:00,https://bargerestaurant.be/contact/,2026-12-04,confirmed,Closed Sunday and Monday.
+rest_0860,Barge,3,2,19:00,23:00,https://bargerestaurant.be/contact/,2026-12-04,confirmed,Closed Sunday and Monday.
+rest_0860,Barge,4,2,19:00,23:00,https://bargerestaurant.be/contact/,2026-12-04,confirmed,Closed Sunday and Monday.
+rest_0860,Barge,5,2,19:00,23:00,https://bargerestaurant.be/contact/,2026-12-04,confirmed,Closed Sunday and Monday.
+rest_0860,Barge,6,2,19:00,23:00,https://bargerestaurant.be/contact/,2026-12-04,confirmed,Closed Sunday and Monday.

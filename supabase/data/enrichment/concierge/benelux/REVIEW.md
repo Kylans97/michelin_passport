@@ -1,0 +1,286 @@
+# Benelux imports: held back and for review (2026-12-04)
+
+Written by build_imports_benelux_20261204.py. Nothing listed here is in the
+prepared SQL files; each item waits for a decision or a second read.
+
+## Not researched or no confirmed row
+
+Demain (rest_0043), Sense (rest_0098), La Durée (rest_0163), Ralf Berendsen (rest_0167), Graphite by Peter Gast (rest_0781), Benoit en Bernard Dewitte (rest_0817), Mémoire (rest_0830), La Paix (rest_0836), Table d'Amis (rest_0840), Aurum by Gary Kirchens (rest_0846), La Table de Manon (rest_0890)
+
+## Features (14)
+
+- **Mémoire**: unclear in be_lu_2: No website in the input file, so nothing could be read from the venue's own site. Nothing filled.
+- **La Paix**: unclear in be_lu_3: No website in the input batch file; nothing researched, per the brief only the venue's own site may be used.
+- **La Table de Manon**: unclear in be_lu_4: No website in the input file; nothing researched. Left blank rather than searching aggregators.
+- **La Durée**: unclear in be_lu_4: No website in the input file and no stars listed; nothing researched.
+- **Table d'Amis**: unclear in be_lu_4: No website in the input file and no stars listed; nothing researched.
+- **Ralf Berendsen**: unclear in be_lu_5: No website in the input and none to read under this brief (searching by name is not allowed). Nothing filled.
+- **Aurum by Gary Kirchens**: unclear in be_lu_6: No website in the input file, so nothing could be read from the venue's own site. Needs a verified website first (find-venue-website).
+- **Benoit en Bernard Dewitte**: unclear in be_lu_6: No website in the input file, so nothing could be read from the venue's own site. Needs a verified website first (find-venue-website).
+- **Graphite by Peter Gast**: unclear in nl_1b: No website in the input file. Not researched: finding a site would mean matching on the name, which this project forbids. Needs a verified website first.
+- **Demain**: unclear in nl_2b: No website in the input and none researched: the brief allows only the venue own site and forbids finding it by name search. Nothing filled.
+- **Joann**: celebration_touch: champagne awaiting arrival or a celebratory oyster tasting, arranged in advance in the first read, champagne ready on arrival or an oyster tasting, arranged in advance in nl_3b; champagne ready on arrival or an oyster tasting, arranged in advance used
+- **Joann**: max_group: 15 in the first read, 16 in nl_3b; 16 used
+- **Brut172**: unclear in nl_5: Only the homepage was read before Firecrawl credits ran out; menu, contact and story pages not read. Homepage shows rooms to stay (Overnachten) and an Events pa
+- **Sense**: unclear in nl_6b: No website in the input and none to read under this brief (searching by name is not allowed). Nothing filled.
+
+## Hours (165)
+
+- **Alma**: some slots have no clock times on the site. Site: Site gives arrival windows only, and two pages conflict. Fine dining page: lunch Fri, Sat, Sun arrival 12:00 to 13:30; dinner Wed to Sat arrival 18:00 to 19:30.
+- **Amarone**: some slots have no clock times on the site. Site: Site gives no opening days or times, only latest closing: lunch at 16:00 at the latest, evening at 23:30 at the latest.
+- **Apicius**: some slots have no clock times on the site. Site: Site gives entry windows, not opening hours: Tuesday to Saturday, lunch arrival between 12.00 and 14.00, dinner arrival between 18.00 and 21.00. Holiday closure
+- **Au Coin des Bons Enfants**: some slots have no clock times on the site. Site: Table lists Thursday to Sunday 12:00 – 14:00, but the same page says lunch arrival between 12.00 and 14.00 and the bill is presented at 16:45 (lunch menu page: 
+- **Calla's**: some slots have no clock times on the site. Site: Site gives reservation windows only: lunch Tuesday to Friday 12:00 to 13:30; dinner Tuesday to Saturday 18:30 to 19:30. Closed 25 Dec 2026 to 5 Jan 2027 and 2 t
+- **Chateau Neercanne**: some slots have no clock times on the site. Site: "Lunch Wednesday to Sunday with arrival between 12:00 and 13:00": arrival window only, no closing time.
+- **Ciel Bleu**: some slots have no clock times on the site. Site: Site gives only an entry window (Entry from 18:30 - 20:00), no closing time. Closed Sunday and Monday; closed 27 December until 11 January.
+- **Codium**: some slots have no clock times on the site. Site: Start times only: dinner Wed to Sat from 18:00; lunch Fri and Sat from 12:00.
+- **Create by Guido Braeken**: some slots have no clock times on the site. Site: Site gives arrival windows, not opening hours: lunch Wednesday to Saturday 12:00 to 12:30, dinner Wednesday to Saturday 18:30 to 19:30; closed Sunday to Tuesday
+- **De Bokkedoorns**: some slots have no clock times on the site. Site: Start times only: Wed and Thu lunch from 12:00, dinner from 18:30; Fri and Sat lunch from 12:00, dinner from 19:00; Sun lunch from 12:00. No closing times given
+- **De Heeren van Harinxma**: some slots have no clock times on the site. Site: No opening days or times found on the restaurant page, the dining overview or the estate contact page.
+- **De Kromme Watergang**: some slots have no clock times on the site. Site: Site footer gives days only: "Open van donderdag tot en met zondag, lunch en diner. Van juni tot en met september ook op woensdag avond open." No clock times.
+- **De Leuf**: some slots have no clock times on the site. Site: Site prints 12.00-13.00 (lunch), which reads as an arrival window, not a closing time. Times left empty.
+- **De Librije**: some slots have no clock times on the site. Site: Lunch Friday and Saturday, guests welcomed between 12:00 and 12:45 only; no closing time stated.
+- **De Lindenhof**: some slots have no clock times on the site. Site: Start windows only: Wed to Sun lunch start between 12:00 and 13:30, dinner start between 18:00 and 20:30. Extra open Mon 28 and Tue 29 Dec.
+- **De Nieuwe Winkel**: some slots have no clock times on the site. Site: "open van dinsdag tot en met zaterdag vanaf 18:00 uur. Wij serveren enkel een diner dus geen lunch." Start time only, no closing time.
+- **De Treeswijkhoeve**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Lunch Thursday to Sunday as printed (12.00 to 13.30); the range may be a seating window, the site does not say. Monday and Tuesday open only for larger groups. 
+- **FG - François Geurds**: some slots have no clock times on the site. Site: Site gives arrival windows only: Wednesday dinner 18:30 to 20:30; Thursday lunch 12:00 to 13:30 and dinner 18:30 to 20:30; Friday and Saturday lunch 12:00 to 13
+- **GEM. by Soenil Bahadoer**: some slots have no clock times on the site. Site: Contact page prints arrival hours, not opening hours: Wed 19:00 to 22:00; Thu to Sat 12:00 to 16:00 and 19:00 to 22:00; Sun 12:00 to 16:00; Mon and Tue closed.
+- **Herberg Onder de Linden**: some slots have no clock times on the site. Site: Arrival windows only: dinner Wed to Sat arrival 18:00 to 20:00; lunch Sat and Sun arrival 12:00 to 13:30 (Saturday lunch ends at 16:00 for dinner preparation). 
+- **Inter Scaldes**: some slots have no clock times on the site. Site: Lunch Friday to Sunday "vanaf 12.00 uur, laatste reservering tot 13.00 uur"; dinner Thursday to Sunday "vanaf 18.30 uur, laatste reservering tot 19.45 uur". Sta
+- **Joelia**: some slots have no clock times on the site. Site: Site gives arrival windows only (Aankomsttijden): Tuesday to Friday 12:00 to 13:00 and 18:00 to 20:00; Saturday 18:00 to 20:00; Sunday and Monday closed.
+- **Kaatje bij de Sluis**: some slots have no clock times on the site. Site: Site gives entry windows, not opening hours: dinner Tuesday to Sunday entry 18:30 to 20:00, lunch Saturday and Sunday entry 12:00 to 13:30, closed Monday. Holid
+- **La Provence**: some slots have no clock times on the site. Site: Lunch 12 to 16 per homepage and FAQ.
+- **Lizz**: some slots have no clock times on the site. Site: Days without times: lunch Thu to Sat, dinner Wed to Sat. Closed 27 Dec to 6 Jan.
+- **Lutum**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Lunch Friday and Saturday, arrival 12.30 to 13.15; site states lunch is served until 17:00.
+- **Maeve**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Arrival 12:00 to 13:00; site states Maeve closes at 16.30 after lunch.
+- **Marrees**: some slots have no clock times on the site. Site: Lunch Thursday to Saturday, arrival (binnenkomst) 12.00 to 13.30 only; no closing time stated.
+- **ML**: some slots have no clock times on the site. Site: Start time only: restaurant ML Tue to Sat from 18:00. (Bistro ML hours are separate: lunch daily 10:00 to 16:00, dinner daily 17:00 to 22:00.)
+- **Monarh**: some slots have no clock times on the site. Site: Footer says lunch Wednesday to Friday 12:00 to 14:00, but the business lunch page on the same site says 12.00 to 14.30. Conflicting, times left empty.
+- **Noor**: some slots have no clock times on the site. Site: No opening hours published; site only shows closing countdown to 12 December 2026 and last available tables.
+- **Novaela**: some slots have no clock times on the site. Site: No opening days or times found on the homepage, about, menu, FAQ or contact pages. Menu page says Mestizo only on Friday and Saturday evening.
+- **O&O**: some slots have no clock times on the site. Site: Site prints start times only: dinner Thursday to Sunday from 18:45; lunch Friday to Sunday from 12:00; Monday to Wednesday closed (exclusive groups on request).
+- **Odille**: some slots have no clock times on the site. Site: Lunch 12:30 to 17:00 as printed.
+- **One**: some slots have no clock times on the site. Site: Lunch Friday and Saturday: reception 12:30 to 13:30, lunch closes 16:30.
+- **Perceel**: some slots have no clock times on the site. Site: Site gives days without times: Thursday lunch and dinner, Friday lunch and dinner, Saturday dinner, Sunday lunch and dinner; Monday to Wednesday closed (open on
+- **Pieters Restaurant**: some slots have no clock times on the site. Site: Dinner Thursday to Saturday 18.00 to 23.30 per site footer. Dinner only that day.
+- **Ratatouille Food & Wine**: some slots have no clock times on the site; the note says these times may be an arrival window, kitchen hours or in conflict. Site: Lunch Thu to Sun 12:00 to 14:00 (arrival), at the latest until 16:30, as printed.
+- **Restaurant 1857**: some slots have no clock times on the site. Site: Site gives arrival windows only: lunch Thursday and Friday arrival 12:30 to 13:30; dinner Tuesday to Saturday arrival 18:30 to 19:30; closed Monday and Sunday.
+- **Restaurant 212**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Printed under OPENING HOURS as Wednesday to Saturday Lunch 12:00 - 13:30h; may be a seating window.
+- **Restaurant Atelier**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Lunch Fri and Sat, arrival 12:00 to 12:30, end time 16:00 as printed on the contact page.
+- **Restaurant Calva**: some slots have no clock times on the site. Site: Site prints start times only: Wednesday to Saturday from 18:30, Sunday from 18:00. Closed Monday and Tuesday. No closing time given.
+- **Restaurant de Burgemeester**: some slots have no clock times on the site. Site: "Lunch ontvangst | woensdag t/m zaterdag 12:00-13:30 uur": arrival window only, no closing time.
+- **Restaurant kasteel Heemstede**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Lunch arrival 12:00 tot 13:30, "Uiterlijk tot 16:30 uur". Group requests possible Wednesday and Thursday lunch. Closing days listed incl. 27 Dec 2026 to 12 Jan 
+- **Restaurant Wolfslaar**: some slots have no clock times on the site. Site: Site gives start times only: Tuesday to Friday lunch from 12:00 and dinner from 18:00, Saturday dinner from 18:00; Sunday and Monday not listed. No closing time
+- **Rijks**: some slots have no clock times on the site. Site: Site gives only a start time: lunch dinsdag t/m zondag vanaf 12:00 uur.
+- **Rijnzicht**: some slots have no clock times on the site. Site: Site gives days without times: dinner Tuesday to Saturday, lunch Thursday to Saturday, plus lunch and dinner every last Sunday of the month.
+- **Sabero**: some slots have no clock times on the site. Site: Zaterdagmiddag van 12.00 tot 16.00 uur. Leende location closes (widget: per 1 Jan 2027; homepage: move to Eindhoven per 1 Feb 2027), so these hours will lapse.
+- **Spetters**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Arrival 12.00 to 13.30; site says service ends around 16.30 (omstreeks).
+- **Studio**: some slots have no clock times on the site. Site: Open Monday to Friday; lunch arrival 12:30 to 13:00, no lunch on Monday (widget: lunch Tuesday to Friday). Bill presented "tegen 16:00 uur". Arrival window and 
+- **t Amsterdammertje**: some slots have no clock times on the site. Site: "Donderdag en Vrijdag van 12:00 uur tot 13:00 uur inloop. (lunch eindigt om 16:00 uur)".
+- **Tante Koosje**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "De keuken serveert van 18:00 tot 22:00", Tuesday to Saturday: kitchen hours. Dinner only. Closed Koningsdag and 27 Dec to early Jan.
+- **Tribeca**: some slots have no clock times on the site. Site: Reception windows only (ontvangsttijden): lunch Wed and Thu 12:00/13:00, Fri and Sat 12:00/12:30; dinner Wed and Thu 18:30/19:00, Fri and Sat 19:00/19:30; close
+- **Vinkeles**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Tuesday through Saturday 6:30 pm - 9:00 pm (site footer); may be a seating window.
+- **Voltaire**: some slots have no clock times on the site. Site: Lunch Friday and Saturday "vanaf 12:00 uur". Start time only, no closing time.
+- **Wiesen**: some slots have no clock times on the site. Site: Start times only: Wed to Sat, lunch from 12:00, dinner from 18:00 (Sat dinner from 18:30). No closing times printed.
+- **Wils**: some slots have no clock times on the site. Site: Site gives days without opening times: dinner Tuesday to Saturday, lunch Friday and Saturday, closes daily at 00:00. Opening times not stated.
+- **Yamazato**: some slots have no clock times on the site. Site: Site gives an entry window, not opening hours: Thursday to Monday entry from 18:30 to 20:00, closed Tuesday and Wednesday; closed 22, 23, 29 Dec and 3 Jan.
+- **Zarzo**: some slots have no clock times on the site. Site: Site footer prints start windows (aanvangstijden) only: Wed dinner 18:00 to 19:30; Thu to Sat lunch 12:00 to 13:30 and dinner 18:00 to 19:30; Sun lunch 12:00 to
+- **Zeezout**: some slots have no clock times on the site. Site: Site gives arrival windows only: Wednesday to Saturday, lunch arrival 12:00 to 13:30, dinner arrival 18:00 to 20:00. Closed 10 Aug to 2 Sep and 24 Dec to 6 Jan.
+- **Zoldering**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Dinner only; site prints 17:30-24:00, closing written as 00:00 (midnight). Kitchen until 22:00. Closed 25 Dec 2026 to 3 Jan 2027.
+- **Zout & Citroen**: some slots have no clock times on the site. Site: Lunch on Monday, Friday and Sunday 12:00 to 14:00 is given as the last reservation window, not opening hours. Dinner days and times are not stated on the site.
+- **Olde Marckt**: some slots have no clock times on the site. Site: Site gives only an arrival window (inloop) 12.00-13.30, no closing time.
+- **Joann**: some slots have no clock times on the site. Site: Start time only: dinner Tue to Sat from 18:15; closed Sun and Mon. Extra open Sun 20 and Mon 21 Dec 2026; closed 24 Dec 2026 to 12 Jan 2027.
+- **Zilte**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Homepage: lunch arrival 12:00 to 1:00 pm, closes at 5:00 pm. Closed Saturday and Sunday.
+- **Boury**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Arrival for lunch 12:00 to 12:30 (contact page) or 12:45 (reservation page); lunch service ends at 17:00 at the latest. Closed Sunday, Monday, Tuesday.
+- **Le Chalet de la Forêt**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Open Monday to Friday 12:00 to 14:00 as printed.
+- **Hertog Jan at Botanic**: some slots have no clock times on the site. Site: Open two weeks per month in 2026 (10 to 21 November, 8 to 19 December); only an arrival window 12:00 to 13:15. From 2027 lunch only Friday and Saturday.
+- **Castor**: some slots have no clock times on the site. Site: Site only says closed Sunday, Monday and Tuesday, no times; lunch and dinner both served but per day slots not stated (4 course menu not on Saturday lunch).
+- **Nuance**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Contact page: kitchen open 19 to 21 uur for dinner (kitchen hours; guests asked to finish around 00:30).
+- **Vrijmoed**: some slots have no clock times on the site. Site: Hours box says lunch 12u00-13u30 and diner 19u00-21u30, but the menu page asks guests to respect closing at 16h30 (lunch) and 0h00 (dinner). Times left empty.
+- **Bartholomeus**: some slots have no clock times on the site. Site: Only an arrival window (12u-12u15 lunch, 19u-19u15 dinner), Wednesday to Saturday; no closing time.
+- **Cuchara**: some slots have no clock times on the site. Site: Site gives only arrival times: lunch Wednesday to Friday arrival between 12u00 and 13u00; dinner Wednesday to Saturday arrival 18u30 or 19u00. Closed Sunday, Mo
+- **De Jonkman**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: 'Lunch vanaf 12.00 tot 13.30 u'. Closed Sunday, Monday, Tuesday. May be an arrival window.
+- **Maison Colette**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Lunch 12u00 to 13u00 (arrival), closes 16u30. Open Wednesday to Sunday, Sunday lunch only.
+- **La Table de Maxime**: some slots have no clock times on the site. Site: Site gives days only: open Wednesday evening to Sunday evening, closed Monday, Tuesday, Wednesday noon and Saturday noon. No clock times printed.
+- **Louis Linster**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Closes at midnight; last order 20:00.
+- **Guillou Campagne**: some slots have no clock times on the site. Site: Site says open Wednesday to Sunday for lunch and dinner, no clock times.
+- **Fani**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Order taking hours; last order 13:30. Closed Sunday and Monday all day.
+- **Apdikt**: some slots have no clock times on the site. Site: Tuesday to Saturday; only an arrival window 19:15 to 19:45, no closing time. Closed 18 to 27 October and 23 to 25 December.
+- **Fields by René Mathieu**: some slots have no clock times on the site. Site: Site says Wed to Sat open for lunch and dinner without clock times.
+- **Archibald De Prince**: some slots have no clock times on the site. Site: Site says open from Thursday evening to Sunday evening inclusive, no clock times; whether lunch is served Friday to Sunday is not stated. Annual closures for 20
+- **Grünewald Chef's Table**: some slots have no clock times on the site. Site: Dinner Tuesday to Saturday; site gives only an arrival window of 19:30 to 19:45, no closing time.
+- **Basiliek**: some slots have no clock times on the site. Site: Start times only: lunch Thu to Sat from 13:00 (bill presented around 16:30 ahead of dinner); dinner Wed to Sat from 18:30. Closed Sun to Tue except listed Sunda
+- **Merlet**: some slots have no clock times on the site. Site: Site gives reception windows only: dinner Tuesday to Sunday 18:00 to 19:30; lunch Friday and Sunday 12:00 to 14:00. Grand Café Bourgogne (separate) open 7 days.
+- **Latour**: some slots have no clock times on the site. Site: "arrivé van 12.00 – 13:30 uur" and "We ronden de lunch af om 16.00 uur".
+- **Restaurant Smink**: some slots have no clock times on the site. Site: Open on reservation for lunch Friday and Saturday; no times stated. Other days by appointment.
+- **De Vlindertuin**: some slots have no clock times on the site. Site: Wednesday to Saturday, vanaf 18.00 uur (start time only, no closing time).
+- **De Woage**: some slots have no clock times on the site. Site: Conflicting pages: contact page body says Thu 17:00 to 23:00, Fri and Sat 11:00 to 00:00, Sun 11:00 to 23:00; site footer says Thu and Fri 17:00 to 23:00, Sat a
+- **'t Lansink**: some slots have no clock times on the site. Site: Start time only: restaurant open 7 days a week, Mon to Sun from 18:00. Group lunch on request.
+- **De Bloemenbeek**: some slots have no clock times on the site. Site: No opening days or times found on the homepage, the restaurant page or the contact page.
+- **Bij Jef**: some slots have no clock times on the site. Site: Site gives an arrival window, not opening hours: Tuesday to Saturday reception 18:30 to 19:30, closed Sunday and Monday; Saturday lunch only in July and August.
+- **Pont neuf**: some slots have no clock times on the site; the note says these times may be an arrival window, kitchen hours or in conflict. Site: Conflicting pages: homepage says lunch 12:00 to 13:30, menu PDF says lunch 12 to 13u. Times left empty. Closed Sunday and Monday.
+- **'t Fornuis**: some slots have no clock times on the site. Site: Site says Monday to Friday lunch and dinner, no clock times; weekend closed.
+- **Centpourcent**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Footer: lunch Wednesday to Saturday 'van 12u00 tot 13u30'. May be the arrival window rather than the closing time.
+- **De Pastorie**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Lunch open 12u00-13u15, closed 17u00; dinner open 18u30-20u15, closed 00u30 (arrival window then closing). Weekly closing Sunday evening, Monday and Tuesday. Ho
+- **Hert**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Openingsuren Lunch 12:00 to 13:30 as printed; may be the arrival window, site does not say. Closed Sunday and Monday.
+- **Sense**: some slots have no clock times on the site. Site: Lunch service from 12u, closed at 16u. Closed Saturday lunch, Sunday, Monday (contact page). Also Sense Sunday Lunch every first Sunday of the month, not a week
+- **Bloesem**: some slots have no clock times on the site. Site: FAQ: lunch Thursday, Friday and Saturday only; no times given.
+- **Komaf**: some slots have no clock times on the site. Site: Site gives aankomsturen (arrival) 12.00 to 12.45 only, no closing time. Closed Sunday, Monday, Tuesday.
+- **Fleur de Lin**: some slots have no clock times on the site. Site: Site says open Monday to Friday for lunch and dinner, no clock times.
+- **Le Julien**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Lunch 12u-13u (arrival), Einde 17u; dinner 19u-20u (arrival), Einde 00u. Closed Saturday lunch, Sunday and Monday. Christmas leave 22 December to 3 January.
+- **Publiek**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Lunch dinsdag tot en met vrijdag van 12u tot 13u30, as printed.
+- **Hofke van Bazel**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Lunch arrival 12.00 to 14.00, open until 17.00. Closed Monday and Tuesday.
+- **Carcasse**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Footer: Open do - ma, Lunch 12:00-14:00. Times may be service or arrival times rather than closing times. Leave 24/12 to 06/01.
+- **De Zuidkant**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Contact section prints 12u-14u; menu section says arrival until 12:30 and 'smiddags sluiten wij om 16 uur'. Closing time taken from the explicit closing stateme
+- **L'Envie**: some slots have no clock times on the site. Site: Contact page: 'Lunch maandag, dinsdag, vrijdag, zondag vanaf 12u - 14u'. 'Vanaf' (from) suggests an arrival range rather than a closing time. Times left empty.
+- **Sans Cravate**: some slots have no clock times on the site. Site: Lunch from 12:00, last kitchen order 13:30; no closing time. Open Monday, Tuesday, Friday, Saturday.
+- **Cuines 33**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Fixed arrival 12u00 and 19u00 (contact page: Monday, Tuesday, Friday, Saturday); story page says visits end at 17u00 and 00u30.
+- **L'air du temps**: some slots have no clock times on the site. Site: Contact page gives days only: 'du mardi au samedi soir, ainsi que le jeudi et vendredi midi'; no clock times.
+- **Arabelle Meirlaen**: some slots have no clock times on the site. Site: Footer: Thursday lunch and dinner, Friday lunch and dinner, Saturday dinner, Sunday lunch; Monday to Wednesday closed. No clock times. Annual leave 21 December 
+- **The Jane**: some slots have no clock times on the site. Site: Lunch at set seatings 12.00 or 12.30 only, no closing time. Homepage banner says lunch this week on Friday and Saturday only.
+- **Sel Gris**: some slots have no clock times on the site. Site: Contact page says 12:00-14:00 & 19:00-20:30 (Mon, Tue, Fri, Sat, Sun) while the menu site says the restaurant closes at 16u00 and 00u30. Times left empty.
+- **Vol-Ver**: some slots have no clock times on the site. Site: Site gives arrival windows only: lunch 12h00-13h00, dinner 19h00-20h00. Closed Monday evening, Tuesday, Wednesday and Saturday lunch (Saturday lunch for groups 
+- **Willem Hiele**: some slots have no clock times on the site. Site: Footer lists open days only (Thursday dinner, Friday and Saturday lunch and dinner, Sunday lunch); menu page gives a fixed arrival at 12u (lunch) and 19u (dinne
+- **Zet'Joe by Geert Van Hecke**: some slots have no clock times on the site. Site: Site only says closed Sunday and Monday and gives last orders 13.00u and 20.00u; no opening times and per day lunch or dinner not stated.
+- **Alter**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Lunch open 12u to 13u (arrival), closes 16u. Closed Monday, Tuesday, Wednesday and Saturday lunch.
+- **De Mijlpaal**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Lunch open 12u00 to 13u30 (arrival), closes 16u30. Closed Tuesday, Wednesday, Saturday afternoon and Sunday evening.
+- **Hoeve De Bies**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Lunch Friday, Saturday, Sunday; arrival 12:00 to 13:00, site says lunch closes at 16:30.
+- **Innesto**: some slots have no clock times on the site. Site: Openingsuren 12u to 13u30 printed; that span reads as arrival (dinner shows the same pattern with a stated 24u finish), lunch closing time not given. Closed Sat
+- **JER**: some slots have no clock times on the site. Site: Contact page: open Thursday to Sunday, closed Saturday lunch; 'We verwelkomen u graag tussen 12 & 13h30 en 18h30 & 21h' is an arrival window, no closing time. M
+- **Modest**: some slots have no clock times on the site. Site: Site lists Openingsuren Wednesday to Saturday 'van 12u00 tot 13u00'; a one hour window reads as the arrival window, not the closing time. Times left empty.
+- **Melchior**: some slots have no clock times on the site. Site: Site prints Tuesday to Friday middag van 12u00 tot en met 13u15 and avond van 19u00 tot en met 20u30; 'tot en met' spans read as arrival windows, so times left 
+- **Agnes**: some slots have no clock times on the site. Site: 'Open van maandagavond tot vrijdagavond'; dinner welcome 19 to 20u30 (reserve page says 19u00 to 20u00), end 23u30.
+- **EST**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Lunch 12u-13u arrival / Einde 17u.
+- **Atelier Noun**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Lunch from 12.00 to 1.30 p.m., as printed (likely the arrival window).
+- **Da Mimmo**: some slots have no clock times on the site. Site: Site prints lunch de 12h a 13h15 and dinner de 19h a 21h15; the 75 minute lunch span reads as an arrival window and both are printed the same way, so times left
+- **humus x hortense**: some slots have no clock times on the site. Site: Lunch on Friday and Saturday 12.00 - 14.30.
+- **Kamo**: some slots have no clock times on the site. Site: Site gives only entry times (dinner 18:30-20:00 Monday to Friday, lunch 12:00-13:00 Friday only), no closing time.
+- **La Villa in the Sky**: some slots have no clock times on the site. Site: Reservations 19:30 to 21:00; contact page states the restaurant closes at 1 am.
+- **Vicomté**: some slots have no clock times on the site. Site: Jours d'ouverture give days only (Wednesday evening, Thursday and Friday noon and evening, Saturday evening, Sunday noon). The embedded Zenchef widget shows eve
+- **Au Gré du Vent**: some slots have no clock times on the site. Site: Jours d'ouverture give days only: Wednesday to Saturday, noon and evening; closed Monday, Tuesday, Sunday. No clock times printed.
+- **Le Coq aux Champs**: some slots have no clock times on the site. Site: Site gives closing days only (closed Wednesday lunch, Saturday, Sunday and Monday lunch), no clock times.
+- **Le Roannay**: some slots have no clock times on the site. Site: Restaurant page gives services only (Mercredi soir, Vendredi midi & soir, Samedi soir, Dimanche midi); no clock times.
+- **Quadras**: some slots have no clock times on the site. Site: Offnungszeiten print windows of 30 minutes to one hour (Wed and Thu 19h30 to 20h00, Fri 12h00 to 13h00 and 19h00 to 20h00, Sat 19h00 to 20h00); these are arriva
+- **¡Toma!**: some slots have no clock times on the site. Site: Site: open Tuesday to Friday lunch and dinner, Saturday dinner only; no clock times printed. Closed 20/12 to 04/01/27 and 30/03/27 to 10/04/27.
+- **Zur Post**: some slots have no clock times on the site. Site: Footer prints arrival windows (19:00 to 20:15 evenings, 12:00 to 13:00 lunch Friday and Sunday) and the menu page says the restaurant opens from 12 or 19 Uhr; n
+- **Chai Gourmand**: some slots have no clock times on the site. Site: Table shows 12h00 to 13h30, but 13h30 is the last order and service ends 'a partir de 16h30', so no fixed closing time. Closed Tuesday, Wednesday, Saturday lunc
+- **La Grange d'Hamois**: some slots have no clock times on the site. Site: Site gives days only (ouvert midi et soir / le soir), no clock times.
+- **Attablez-vous**: some slots have no clock times on the site. Site: Footer lists closing days: Monday, Wednesday lunch, Saturday lunch and Sunday. Open days are what remains; no clock times printed.
+- **l'Essentiel**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Horaires: Wednesday to Saturday 12:00 to 14:00. Closed Sunday, Monday, Tuesday.
+- **Arden**: some slots have no clock times on the site. Site: Lunch Thursday, Friday and every first Sunday of the month (monthly, no weekly row); no clock times on the site.
+- **La Table-Lasne by Alain Bianchin**: some slots have no clock times on the site. Site: Open lunch and dinner Tuesday to Friday, dinner only Saturday. Site gives closing times only (lunch from 16h, evening from 00h30) and last menu times (13h30 lun
+- **Maison Marit**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Openingsuren woensdag t.e.m. zaterdag. Printed range may be an arrival window.
+- **Philippe Meyers**: some slots have no clock times on the site. Site: Only an arrival window 12h00 to 13h30, no closing time. Closed Saturday, Sunday, Monday (homepage).
+- **Bistro Racine**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: 'Notre cuisine est ouverte du Mardi au Vendredi'; these are kitchen hours.
+- **Aux petits oignons**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Restaurant open 12h00-16h30 and 19h00-24h00, closed Saturday lunch, Tuesday and Wednesday (last order 14h00 and 21h00). Homepage announces new days from 2027: M
+- **La Grappe d'Or**: some slots have no clock times on the site. Site: Site gives no times; only 'Closed Saturday, Sunday and Monday noon'. Open days follow from that statement.
+- **Le Gastronome**: some slots have no clock times on the site. Site: Contact page: 'du jeudi au dimanche, midi et soir'. No clock times printed.
+- **Le Cor de Chasse**: some slots have no clock times on the site. Site: Site prints 'Ouverture du restaurant 12h-13h00 / 19h-20h00'; one hour spans read as arrival windows, so times left empty. Restaurant closed Monday, Tuesday, Wed
+- **Ambrozijn**: some slots have no clock times on the site. Site: Site gives lunch arrival window 12:00 to 13:00 only, no closing time. Separate Wine and Bites service Mon, Thu to Sun 15:00 to 17:30 not recorded as a slot.
+- **Azurite**: some slots have no clock times on the site. Site: No opening days or times found on the homepage or the contact page. Site says the weekend menu is served on Friday and Saturday evening.
+- **Bij Sidney**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: "Donderdag en vrijdag: 12:00 – 15.00 (keuken)": kitchen hours.
+- **De Cuijt**: some slots have no clock times on the site. Site: Lunch Wednesday, Thursday and Friday "vanaf 12:30 uur". Start time only.
+- **Nassau**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Arrival from 18:00 (until 20:00 Tue to Fri, until 19:30 Sat); page states the restaurant closes at 23:30.
+- **Rozewied**: some slots have no clock times on the site. Site: Homepage prints Lunch Vr t/m Zo 12u00 to 13u00 and Diner Do t/m Zo 18u30 to 21u00; for a 4 to 6 course menu these read as arrival windows, not closing times, so
+- **SUIS**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Dinner: arrival 18:30 to 20:00, served until 01:00 at the latest.
+- **Wild Atelier**: some slots have no clock times on the site. Site: Dinner Thursday to Saturday, "ontvangst 18:00 - 19:00 uur" (arrival window, no closing time). FAQ: lunch also on Friday and Saturday, no times given.
+- **'t Stoveke**: some slots have no clock times on the site. Site: Site prints openingsuren 12.00 to 13.00 (lunch) and 19.00 to 20.00 (dinner); a one hour span reads as an arrival window, so times left empty. Open Monday, Thurs
+- **La Roseraie Modave**: some slots have no clock times on the site. Site: Footer: open from Thursday evening to Sunday lunch; no clock times. Lunch menu only on Friday.
+- **Menssa**: some slots have no clock times on the site. Site: Wednesday to Saturday lunch; site gives no start time, says the restaurant closes its doors at 16h30. Tuesday possible for events or privatisation.
+- **Nebo**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Arrival 12:00 to 13:00; site asks guests to finish lunch by 16:00. Closed Saturday lunch, Sunday, Monday and Tuesday lunch.
+- **OAK**: some slots have no clock times on the site. Site: Conflicting pages: homepage footer says Di-Vr 12-13.30 / 19-22, the English contact page says 12.00-13.30 and 19.00-20.00. Times left empty.
+- **Philippe Fauchet**: some slots have no clock times on the site. Site: Site prints 'de 12h a 13h30'; with dinner printed as 19h30 to 20h30 these read as arrival windows, not closing times. Times left empty. Closed Monday, Tuesday, 
+- **Un Max de Goût**: the note says these times may be an arrival window, kitchen hours or in conflict. Site: Printed under Horaires et conges; times may be the arrival window, no separate closing time stated.
+
+## Prices (33)
+
+- **CUE**: Volume 1 84.00 unclear: Conflict: the menu PDF (filename October 2026, internal title May 2026) and the restaurant page disagree on base prices (page: Volume 1 EUR 75, Volume 2 EUR 125
+- **CUE**: Volume 1 pairing 46.00 unclear: Conflict: the menu PDF (filename October 2026, internal title May 2026) and the restaurant page disagree on base prices (page: Volume 1 EUR 75, Volume 2 EUR 125
+- **CUE**: Volume 2 Level 1 130.00 unclear: Conflict: the menu PDF (filename October 2026, internal title May 2026) and the restaurant page disagree on base prices (page: Volume 1 EUR 75, Volume 2 EUR 125
+- **CUE**: Volume 2 Level 1 pairing 68.00 unclear: Conflict: the menu PDF (filename October 2026, internal title May 2026) and the restaurant page disagree on base prices (page: Volume 1 EUR 75, Volume 2 EUR 125
+- **CUE**: Volume 2 Level 2 160.00 unclear: Conflict: the menu PDF (filename October 2026, internal title May 2026) and the restaurant page disagree on base prices (page: Volume 1 EUR 75, Volume 2 EUR 125
+- **CUE**: Volume 2 Level 2 pairing 78.00 unclear: Conflict: the menu PDF (filename October 2026, internal title May 2026) and the restaurant page disagree on base prices (page: Volume 1 EUR 75, Volume 2 EUR 125
+- **CUE**: Vegetarian menu Volume 2 Level 1 115.00 unclear: Conflict: the menu PDF (filename October 2026, internal title May 2026) and the restaurant page disagree on base prices (page: Volume 1 EUR 75, Volume 2 EUR 125
+- **CUE**: Vegetarian menu pairing 68.00 unclear: Conflict: the menu PDF (filename October 2026, internal title May 2026) and the restaurant page disagree on base prices (page: Volume 1 EUR 75, Volume 2 EUR 125
+- **CUE**: Lunch 84.00 unclear: Conflict: the menu PDF (filename October 2026, internal title May 2026) and the restaurant page disagree on base prices (page: Volume 1 EUR 75, Volume 2 EUR 125
+- **Mosconi**: Degustazione 180.00 from userdocs.zenchef.com, not the venue's own site (mosconi.lu)
+- **Mosconi**: Accord mets et vins 4 verres 75.00 from userdocs.zenchef.com, not the venue's own site (mosconi.lu)
+- **Mosconi**: Accord mets sans alcool 4 verres 45.00 from userdocs.zenchef.com, not the venue's own site (mosconi.lu)
+- **Mosconi**: Degustazione di paste 145.00 from userdocs.zenchef.com, not the venue's own site (mosconi.lu)
+- **Mosconi**: Menu 4 plats from the carte 145.00 from userdocs.zenchef.com, not the venue's own site (mosconi.lu)
+- **Mosconi**: Repas d'affaires 4 services 70.00 from userdocs.zenchef.com, not the venue's own site (mosconi.lu)
+- **Boo Raan**: Discovery 70.00 unclear: Only on the English menu of the same page, whose a la carte prices differ from the Dutch menu; may be outdated.
+- **Boo Raan**: Surprise 70.00 unclear: Only on the English menu of the same page, whose a la carte prices differ from the Dutch menu; may be outdated.
+- **Boo Raan**: Isaan 70.00 unclear: Only on the English menu of the same page, whose a la carte prices differ from the Dutch menu; may be outdated.
+- **Sel Gris**: Essenties en Smaken 4 gangen 125.00 from frederikdeceuninck.be, not the venue's own site (selgris.be)
+- **Sel Gris**: Essenties en Smaken 4 gangen met bijpassende wijnen 203.00 from frederikdeceuninck.be, not the venue's own site (selgris.be)
+- **Sel Gris**: Essenties en Smaken 4 gangen niet-alcoholisch 178.00 from frederikdeceuninck.be, not the venue's own site (selgris.be)
+- **Sel Gris**: Essenties en Smaken 5 gangen 145.00 from frederikdeceuninck.be, not the venue's own site (selgris.be)
+- **Sel Gris**: Essenties en Smaken 5 gangen met bijpassende wijnen 233.00 from frederikdeceuninck.be, not the venue's own site (selgris.be)
+- **Sel Gris**: Essenties en Smaken 5 gangen niet-alcoholisch 208.00 from frederikdeceuninck.be, not the venue's own site (selgris.be)
+- **Sel Gris**: Lunchmenu 75.00 from frederikdeceuninck.be, not the venue's own site (selgris.be)
+- **Sel Gris**: Lunchmenu met 2 glazen wijn 124.00 from frederikdeceuninck.be, not the venue's own site (selgris.be)
+- **Sel Gris**: Lunchmenu met 2 glazen niet-alcoholisch 111.00 from frederikdeceuninck.be, not the venue's own site (selgris.be)
+- **Le Grand Verre**: Menu 150.00 unclear: Homepage carries two conflicting menu blocks (a stale Webflow tab with Menu 135 EUR, lunch 75 EUR Friday and Saturday, wine selection 80 EUR; and an embedded ap
+- **Le Grand Verre**: Accord mets et vins 85.00 unclear: Homepage carries two conflicting menu blocks (a stale Webflow tab with Menu 135 EUR, lunch 75 EUR Friday and Saturday, wine selection 80 EUR; and an embedded ap
+- **Le Grand Verre**: Selection sans alcool 70.00 unclear: Homepage carries two conflicting menu blocks (a stale Webflow tab with Menu 135 EUR, lunch 75 EUR Friday and Saturday, wine selection 80 EUR; and an embedded ap
+- **Le Grand Verre**: Menu lunch 3 services 75.00 unclear: Homepage carries two conflicting menu blocks (a stale Webflow tab with Menu 135 EUR, lunch 75 EUR Friday and Saturday, wine selection 80 EUR; and an embedded ap
+- **Le Grand Verre**: Selection de vin avec le lunch 35.00 unclear: Homepage carries two conflicting menu blocks (a stale Webflow tab with Menu 135 EUR, lunch 75 EUR Friday and Saturday, wine selection 80 EUR; and an embedded ap
+- **Le Grand Verre**: Formule all-inclusive 100.00 unclear: 5 amuses, starter with a glass of white, main with a glass of red, dessert trolley, water and coffee; Thursday to Sunday lunch. Homepage carries two conflicting
+
+## Booking (23)
+
+- **Alma**: unclear: Reserveren is a script button with no visible link in the scraped page; platform not identifiable.
+- **De Leuf**: unclear: Site embeds a Reserveer een tafel widget whose platform could not be identified from the scraped page.
+- **De Treeswijkhoeve**: unclear: Site has a Reserveren button whose target was not exposed in the scrape. The newsletter signup uses guestplan.io, which suggests Guestplan, but the booking widg
+- **Demain**: unclear: No website in the input; booking method not researched.
+- **Lutum**: unclear: Site has a RESERVEREN button but its target or platform was not exposed in the scrape.
+- **Maeve**: unclear: Site says booking only through its online system at /reserveren/; platform not identified because that page was not scraped before credits ran out. Deposit 25 e
+- **Sense**: unclear: No website to read.
+- **Vinkeles**: unclear: No external booking link in the page text; pages carry a widget anchor (#ft-open) whose provider is not named. Phone +31 20 530 2010 and vinkeles@dylanamsterdam
+- **La Durée**: unclear: No website in the input file; not researched.
+- **Ralf Berendsen**: unclear: No website to read.
+- **Graphite by Peter Gast**: unclear: No website in the input file; not researched.
+- **'t Fornuis**: unclear: Site shows only phone and email, with no statement on how to reserve and no booking link.
+- **Benoit en Bernard Dewitte**: unclear: No website in the input file; booking link not researched.
+- **Boo Raan**: unclear: 'Tafel reserveren' with prepayment of the 75 euro minimum spend; e-mail or phone bookings also accepted under the same terms. The link target was not exposed in
+- **Mémoire**: unclear: No website in the input file; nothing could be checked.
+- **La Paix**: unclear: No website in the input batch file.
+- **Table d'Amis**: unclear: No website in the input file; not researched.
+- **Subtiel**: unclear: Reserveren page gives phone 0496 25 21 23 'voor info' and email info@subtiel-dining.be; no online booking tool seen in the scrape.
+- **Aurum by Gary Kirchens**: unclear: No website in the input file; booking link not researched.
+- **Agnes**: unclear: Reserveer page found but no booking widget or platform identifiable in the scraped page. Groups from 8 by email to agnes@thomaslocus.be.
+- **La Table-Lasne by Alain Bianchin**: unclear: Réservation buttons point back to the home page; the booking widget did not render in the scrape and no platform script was found. Phone 02 332 26 61, info@lata
+- **Aux petits oignons**: unclear: Site has a 'Réserver' button but the scrape did not expose its target, so the platform is unknown.
+- **La Table de Manon**: unclear: No website in the input file; not researched.
+
+## Opened (22)
+
+- **Amarone**: 2006-01-01 held back, may not be this restaurant's opening: "Amarone werd in 2006 geopend door Gert Blom en Harrie Baas" Current chef owner Jan van Dobben since 2012, full owner since 2018.
+- **Au Coin des Bons Enfants**: 1949-01-01 unclear: Site timeline gives 1949 as the establishment of the restaurant (a cafe existed on the site since the 19th century). Current owners Timo Reichelt and Lino de Vr
+- **De kas**: 2001-01-01 unclear: Same page says the nursery was converted into a restaurant in 2000; the 2001 quote is about the philosophy. Opening year 2000 or 2001 needs review.
+- **Fred**: 2008-01-01 held back, may not be this restaurant's opening: "2008 Restaurant Fred opent de deuren in Rotterdam" Moved in 2023 to the plinth of The Terraced Tower (same timeline).
+- **Inter Scaldes**: 2024-01-01 unclear: This is the reopening of the renovated restaurant under chef Jeroen Achtien, not the original opening of Inter Scaldes. Held back for a decision on which date c
+- **ML**: 2018-01-01 held back, may not be this restaurant's opening: "In het prachtige, monumentale pand aan het Klokhuisplein huisvest sinds 2018 ML." Refers to ML as a whole (restaurant, bistro, hotel).
+- **Rijks**: 2014-01-01 held back, may not be this restaurant's opening: "In 2014 opende RIJKS® haar deuren onder leiding van Executive Chef Joris Bijdendijk." Reopened in 2023 after a major renovation.
+- **'t Nonnetje**: 1972-01-01 unclear: Held back: the sentence dates the building as a restaurant, not necessarily this business; current owner took over in 1998.
+- **Olde Marckt**: 1998-01-01 held back, may not be this restaurant's opening: "sinds 1998 onder leiding van Albert en Helga Stoverink een gerenommeerd restaurant" 1998 is when the Stoverink family took over; the building has hosted hospitality since 1925 (former herberg and Hotel Ke
+- **Castor**: 2016-01-01 unclear: Quote is about the host's service since 2016, not an explicit opening statement. Held back.
+- **Cuchara**: 2009-01-01 held back, may not be this restaurant's opening: "Hier opende Jan Tournier in 2009 zijn restaurant" Restaurant moved to the rear building of the same house in 2015.
+- **Guillou Campagne**: 2010-01-01 held back, may not be this restaurant's opening: "Katell Guillou a choisi de se consacrer au Guillou Campagne, en 2010. En reprenant le bastion de Schouweiler" Year Katell Guillou took over the Schouweiler house; a family restaurant existed there before.
+- **La Villa de Camille et Julien**: 2020-06-01 held back, may not be this restaurant's opening: "C'est en juin 2020 que le Chef Julien Lucas et son épouse Camille Tardif prennent les commandes de ce restaurant" Date the current owners took over; the site says the house has a century of restaurant history.
+- **Merlet**: 1984-01-01 held back, may not be this restaurant's opening: "Sinds de oprichting van Restaurant Hotel Merlet in 1984 door Bert en Nelleke van Bourgonje" Founding of the hotel and restaurant business; new restaurant built 1995, reopened after renovation 2019.
+- **Comme chez Soi**: 1926-06-19 held back, may not be this restaurant's opening: "Le 19 juin 1926, Georges Cuvelier ... fonde Chez Georges" Founded as Chez Georges at 137 boulevard Lemonnier; the name Comme chez Soi came soon after and the restaurant moved to 
+- **Innesto**: 2010-01-01 held back, may not be this restaurant's opening: "Sinds 2010 is Restaurant Innesto het resultaat van onze gedeelde passie" Moved in 2022 to a villa in the centre of Zonhoven.
+- **JER**: 2000-01-01 held back, may not be this restaurant's opening: "was het in het jaar 2000 tijd voor een eigen zaak" Year host John Weijnjes started his own business, which the page says grew into the current restaurant; the name JER may
+- **EST**: 2025-01-01 held back, may not be this restaurant's opening: "2025 – Overname restaurant Arenberg – Opening restaurant EST" EST replaced Restaurant Arenberg after a takeover.
+- **Le Roannay**: 2022-08-01 held back, may not be this restaurant's opening: "OUVERTURE Hôtel & Restaurant : FIN AOÛT 2022" Reopening after full renovation (works 2021 to summer 2022). The hostellerie itself dates from 1926 per the Historique p
+- **Bistro Racine**: 2015-01-01 held back, may not be this restaurant's opening: "C'est a Braine-le-Chateau qu'il s'installera en 2015. Bistro Racine est ne." Restaurant has since moved to Place de la station 3 in the same town.
+- **Aux petits oignons**: 2008-01-01 held back, may not be this restaurant's opening: "Depuis 2008, le restaurant "Aux Petits Oignons" se fait un plaisir de vous accueillir" Since then moved into a new setting (nouveau cadre), date not given.
+- **De Cuijt**: 1914-01-01 unclear: 1914 is the age of the venue as an eating place; the current restaurant under Koen van Weert and Yuki is a later takeover with no date given. Held back for a de
+
+## Bios (3)
+
+- **'t Fornuis**: no bio: No bio. The URL redirects to fornuis.be, a one-page Squarespace site titled 'Het Fornuis' at Leeuwenstraat 1, 2000 Antwerpen, showing only logo, address, phone, email and opening days (Mon to Fri lunc
+- **Héliport Brasserie**: no bio: No bio. Site is a holding page: 'Notre site est en cours de création' (site under construction), with only logo, Allée des Érables 4000 Liège, phone, email and a Google reservation link. No descriptiv
+- **Noor**: no bio: No bio. CLOSING: homepage reads '8 DAYS UNTIL NOOR CLOSES' with last available tables (updated 2 December 2026), consistent with closing 12 December 2026. The site now shows only the countdown, the fi

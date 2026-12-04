@@ -1,0 +1,4 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_0118,Wils,https://www.restaurantwils.nl/reserveringen,guestplan,https://www.restaurantwils.nl/homenl,2026-12-04,confirmed,Reserve button links to the venue page; Guestplan widget script loaded in the page source. Email reservations@restaurantwils.nl also given.
+rest_0119,Yamazato,https://www.tablecheck.com/en/okura-nl-yamazato/reserve,other,https://www.okura.nl/yamazato,2026-12-04,confirmed,Platform is TableCheck. Phone +31 20 678 8300 also given.
+rest_0122,Zoldering,https://www.tebi.com/reservations-welcome/zoldering-308607,tebi,https://www.zoldering.nl/zoldering,2026-12-04,confirmed,Tebi widget on the site; bookings up to one month ahead.

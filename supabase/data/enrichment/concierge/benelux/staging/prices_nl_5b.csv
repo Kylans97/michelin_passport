@@ -1,0 +1,12 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_0018,Brut172,dinner_menu,Menu,270,€,,,,,https://brut172.com/menu,2026-12-04,confirmed,Rates stated valid through December 2026; new rates from January 2027. Course count not stated (about seven dishes plus cheese and/or dessert listed).
+rest_0018,Brut172,dinner_menu,Menu vega,250,€,,,,,https://brut172.com/menu,2026-12-04,confirmed,Rates stated valid through December 2026; new rates from January 2027.
+rest_0018,Brut172,pairing,Wine pairing,125,€,,,,,https://brut172.com/menu,2026-12-04,confirmed,Rates stated valid through December 2026; new rates from January 2027.
+rest_0018,Brut172,pairing,Juice pairing,95,€,,,,,https://brut172.com/menu,2026-12-04,confirmed,Rates stated valid through December 2026; new rates from January 2027.
+rest_0018,Brut172,lunch_menu,Thursday lunch four course menu with three wines or juices,185,€,4,yes,yes,,https://brut172.com/menu,2026-12-04,confirmed,Rates stated valid through December 2026; new rates from January 2027. Includes three selected wines or juices and coffee or tea; excludes aperitif and cheese. Thursday lunch only.
+rest_0007,Amarone,dinner_menu,Menu Amarone 5 gangen,103,€,5,,,,https://restaurantamarone.nl/,2026-12-04,confirmed,
+rest_0007,Amarone,dinner_menu,Menu Amarone 6 gangen,127.50,€,6,,,,https://restaurantamarone.nl/,2026-12-04,confirmed,Friday and Saturday evening only the 6 or 7 course version of this menu.
+rest_0007,Amarone,dinner_menu,Menu Amarone 7 gangen,145,€,7,,,,https://restaurantamarone.nl/,2026-12-04,confirmed,
+rest_0007,Amarone,lunch_menu,Lunch menu 3 gangen,60,€,3,,,,https://restaurantamarone.nl/,2026-12-04,confirmed,
+rest_0007,Amarone,lunch_menu,Lunch menu 4 gangen,80,€,4,,,,https://restaurantamarone.nl/,2026-12-04,confirmed,
+rest_0007,Amarone,dinner_menu,Prestige Menu,260,€,4,,,,https://restaurantamarone.nl/,2026-12-04,confirmed,Listed as 4 courses; service period not stated beyond being an option on Friday and Saturday evening.

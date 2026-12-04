@@ -1,0 +1,130 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_0156,Bozar Restaurant,dinner_menu,Menu Bozar,275.00,€,7,,,,https://bozarrestaurant.be/fr/menu,2026-12-04,confirmed,Wine pairing 125 EUR listed with it. Menu served to the whole table.
+rest_0156,Bozar Restaurant,dinner_menu,Menu Horta,195.00,€,5,,,,https://bozarrestaurant.be/fr/menu,2026-12-04,confirmed,Not served on Friday and Saturday evening. Menu served to the whole table.
+rest_0156,Bozar Restaurant,lunch_menu,Menu dejeuner,115.00,€,3,,,,https://bozarrestaurant.be/fr/menu,2026-12-04,confirmed,Menu served to the whole table.
+rest_0156,Bozar Restaurant,pairing,Accords vins Menu Bozar,125.00,€,,,,,https://bozarrestaurant.be/fr/menu,2026-12-04,confirmed,
+rest_0156,Bozar Restaurant,pairing,Accords vins Menu Horta,95.00,€,,,,,https://bozarrestaurant.be/fr/menu,2026-12-04,confirmed,
+rest_0156,Bozar Restaurant,pairing,Accords vins Menu dejeuner,55.00,€,,,,,https://bozarrestaurant.be/fr/menu,2026-12-04,confirmed,
+rest_0156,Bozar Restaurant,other,"Les classiques: Wellington, Pithiviers or Granivore",325.00,€,5,yes,,minimum 2 covers,https://bozarrestaurant.be/fr/menu,2026-12-04,confirmed,"Three classic menus at the same price, 2 covers minimum, price per person. Pithiviers and Granivore only on reservation at least 48 hours ahead; Wellington limited production. Service (lunch or dinner) not stated."
+rest_0156,Bozar Restaurant,pairing,Accords vins prestige (classiques),175.00,€,,,,,https://bozarrestaurant.be/fr/menu,2026-12-04,confirmed,
+rest_0838,Comme chez Soi,dinner_menu,Menu 5 services,195.00,€,5,yes,,,https://www.commechezsoi.be/_files/ugd/dd8c4c_001196ca42f449a19c1d48e0e781499e.pdf,2026-12-04,confirmed,Autumn and winter 2026 menus PDF; last order 20:30. Service and taxes included.
+rest_0838,Comme chez Soi,dinner_menu,Menu 5 services avec selection de vins,275.00,€,5,yes,yes,,https://www.commechezsoi.be/_files/ugd/dd8c4c_001196ca42f449a19c1d48e0e781499e.pdf,2026-12-04,confirmed,One glass per dish.
+rest_0838,Comme chez Soi,dinner_menu,Menu 6 services,240.00,€,6,yes,,,https://www.commechezsoi.be/_files/ugd/dd8c4c_001196ca42f449a19c1d48e0e781499e.pdf,2026-12-04,confirmed,Last order 20:15.
+rest_0838,Comme chez Soi,dinner_menu,Menu 6 services avec selection de vins,330.00,€,6,yes,yes,,https://www.commechezsoi.be/_files/ugd/dd8c4c_001196ca42f449a19c1d48e0e781499e.pdf,2026-12-04,confirmed,One glass per dish.
+rest_0838,Comme chez Soi,dinner_menu,Menu 7 services,280.00,€,7,yes,,,https://www.commechezsoi.be/_files/ugd/dd8c4c_001196ca42f449a19c1d48e0e781499e.pdf,2026-12-04,confirmed,Last order 20:00.
+rest_0838,Comme chez Soi,dinner_menu,Menu 7 services avec selection de vins,390.00,€,7,yes,yes,,https://www.commechezsoi.be/_files/ugd/dd8c4c_001196ca42f449a19c1d48e0e781499e.pdf,2026-12-04,confirmed,One glass per dish.
+rest_0838,Comme chez Soi,lunch_menu,Menu du dejeuner,95.00,€,3,yes,,,https://www.commechezsoi.be/_files/ugd/dd8c4c_da6ed978f61e42079fa76a29f83ae3ec.pdf,2026-12-04,confirmed,"Wednesday to Saturday, for the whole table. The menu page image caption says 90 EUR; the current lunch PDF says 95 EUR, PDF value used. Supplements: ham mousse 28 EUR, cheese 19 EUR."
+rest_0838,Comme chez Soi,pairing,Selection de vins menu 3 services,42.00,€,,,,,https://www.commechezsoi.be/_files/ugd/dd8c4c_da6ed978f61e42079fa76a29f83ae3ec.pdf,2026-12-04,confirmed,
+rest_0838,Comme chez Soi,pairing,Selection de vins menu 4 services,55.00,€,,,,,https://www.commechezsoi.be/_files/ugd/dd8c4c_da6ed978f61e42079fa76a29f83ae3ec.pdf,2026-12-04,confirmed,Lunch with one supplement course.
+rest_0838,Comme chez Soi,pairing,Selection de vins menu 5 services,68.00,€,,,,,https://www.commechezsoi.be/_files/ugd/dd8c4c_da6ed978f61e42079fa76a29f83ae3ec.pdf,2026-12-04,confirmed,Lunch with both supplement courses.
+rest_0862,Eliane,dinner_menu,Menu,285.00,€,18,,,excluding drinks,https://www.elianerestaurant.be/info,2026-12-04,confirmed,About 18 courses between small bites and dishes per the English text.
+rest_0862,Eliane,pairing,Wine pairing,150.00,€,,,,,https://www.elianerestaurant.be/info,2026-12-04,confirmed,
+rest_0862,Eliane,pairing,Non alcoholic pairing,120.00,€,,,,,https://www.elianerestaurant.be/info,2026-12-04,confirmed,
+rest_0865,La Villa in the Sky,lunch_menu,Business lunch,120.00,€,3,,,,https://www.lavillainthesky.be/menu/,2026-12-04,confirmed,
+rest_0865,La Villa in the Sky,lunch_menu,Business lunch all-in,180.00,€,3,,yes,,https://www.lavillainthesky.be/menu/,2026-12-04,confirmed,"Aperitif, 3 courses, 2 glasses of wine, water and coffee."
+rest_0865,La Villa in the Sky,lunch_menu,Menu Experience,195.00,€,5,,,,https://www.lavillainthesky.be/menu/,2026-12-04,confirmed,Lunch only; not available after 13:00.
+rest_0865,La Villa in the Sky,pairing,Accord vins Menu Experience,95.00,€,,,,,https://www.lavillainthesky.be/menu/,2026-12-04,confirmed,
+rest_0865,La Villa in the Sky,dinner_menu,Menu Louise,235.00,€,5,,,,https://www.lavillainthesky.be/menu/,2026-12-04,confirmed,Not on Saturday evening; only Menu in the Sky on public holidays.
+rest_0865,La Villa in the Sky,pairing,Accord vins Menu Louise,115.00,€,,,,,https://www.lavillainthesky.be/menu/,2026-12-04,confirmed,
+rest_0865,La Villa in the Sky,dinner_menu,Menu in the Sky,295.00,€,7,,,,https://www.lavillainthesky.be/menu/,2026-12-04,confirmed,Not available after 20:30.
+rest_0865,La Villa in the Sky,pairing,Accord vins Menu in the Sky,145.00,€,,,,,https://www.lavillainthesky.be/menu/,2026-12-04,confirmed,
+rest_1839,Un Max de Goût,other,Menu Evasion,80.00,€,4,,,,https://www.maxdegout.be/carte/,2026-12-04,confirmed,"Wednesday to Saturday, lunch and dinner. Caviar supplement 15 EUR."
+rest_1839,Un Max de Goût,pairing,Selection de vin Menu Evasion,40.00,€,,,,,https://www.maxdegout.be/carte/,2026-12-04,confirmed,Half selection 25 EUR; non alcoholic pairing 25 EUR.
+rest_1839,Un Max de Goût,dinner_menu,Menu Maxime et Erika,100.00,€,5,,,,https://www.maxdegout.be/carte/,2026-12-04,confirmed,Wednesday to Saturday.
+rest_1839,Un Max de Goût,pairing,Selection de vin Menu Maxime et Erika,50.00,€,,,,,https://www.maxdegout.be/carte/,2026-12-04,confirmed,Half selection 30 EUR; non alcoholic pairing 30 EUR.
+rest_1839,Un Max de Goût,dinner_menu,Menu Prestige,115.00,€,6,,,,https://www.maxdegout.be/carte/,2026-12-04,confirmed,Wednesday to Saturday.
+rest_1839,Un Max de Goût,pairing,Selection de vin Menu Prestige,60.00,€,,,,,https://www.maxdegout.be/carte/,2026-12-04,confirmed,Half selection 35 EUR; non alcoholic pairing 35 EUR.
+rest_1839,Un Max de Goût,lunch_menu,Menu petite decouverte,65.00,€,3,,,,https://www.maxdegout.be/carte/,2026-12-04,confirmed,"Lunch only, Wednesday to Friday."
+rest_1839,Un Max de Goût,pairing,Selection de vin Menu petite decouverte,30.00,€,,,,,https://www.maxdegout.be/carte/,2026-12-04,confirmed,Half selection 20 EUR; non alcoholic pairing 20 EUR.
+rest_0827,De Zuidkant,dinner_menu,Menu 4 gangen,120.00,none,4,,,,https://www.restaurantdezuidkant.be/,2026-12-04,confirmed,
+rest_0827,De Zuidkant,pairing,Aangepaste wijnen t/m hoofdgerecht (4 gangen),46.00,none,,,,,https://www.restaurantdezuidkant.be/,2026-12-04,confirmed,Wines up to and including the main course.
+rest_0827,De Zuidkant,dinner_menu,Menu 5 gangen,135.00,none,5,,,,https://www.restaurantdezuidkant.be/,2026-12-04,confirmed,
+rest_0827,De Zuidkant,pairing,Aangepaste wijnen t/m hoofdgerecht (5 gangen),55.00,none,,,,,https://www.restaurantdezuidkant.be/,2026-12-04,confirmed,Wines up to and including the main course.
+rest_0827,De Zuidkant,dinner_menu,Menu 6 gangen,145.00,none,6,,,,https://www.restaurantdezuidkant.be/,2026-12-04,confirmed,
+rest_0827,De Zuidkant,pairing,Aangepaste wijnen t/m hoofdgerecht (6 gangen),55.00,none,,,,,https://www.restaurantdezuidkant.be/,2026-12-04,confirmed,Wines up to and including the main course.
+rest_0827,De Zuidkant,lunch_menu,3 gangen menu (middag),85.00,EUR,3,,,,https://www.restaurantdezuidkant.be/,2026-12-04,confirmed,Written as '85 euro'.
+rest_0878,Le Beau Rivage by Curtis,lunch_menu,Lunch,50.00,€,,,,,http://www.curtismaquet.be/wp-content/uploads/2026/11/Menu_Novembre_Decembre_2026_updated_FR.pdf,2026-12-04,confirmed,"Two amuses, starter, main, two mignardises. Lunch only, not Saturday or public holidays; changes weekly."
+rest_0878,Le Beau Rivage by Curtis,lunch_menu,Menu Decouverte,70.00,€,3,,,,http://www.curtismaquet.be/wp-content/uploads/2026/11/Menu_Novembre_Decembre_2026_updated_FR.pdf,2026-12-04,confirmed,Lunch only.
+rest_0878,Le Beau Rivage by Curtis,pairing,Selection vins Menu Decouverte,35.00,€,,,,,http://www.curtismaquet.be/wp-content/uploads/2026/11/Menu_Novembre_Decembre_2026_updated_FR.pdf,2026-12-04,confirmed,Non alcoholic selection 25 EUR.
+rest_0878,Le Beau Rivage by Curtis,other,Menu Experience,85.00,€,4,,,,http://www.curtismaquet.be/wp-content/uploads/2026/11/Menu_Novembre_Decembre_2026_updated_FR.pdf,2026-12-04,confirmed,"Every day, lunch and dinner."
+rest_0878,Le Beau Rivage by Curtis,pairing,Selection vins Menu Experience,45.00,€,,,,,http://www.curtismaquet.be/wp-content/uploads/2026/11/Menu_Novembre_Decembre_2026_updated_FR.pdf,2026-12-04,confirmed,Non alcoholic selection 32 EUR.
+rest_0878,Le Beau Rivage by Curtis,other,Menu Rivage,100.00,€,5,,,,http://www.curtismaquet.be/wp-content/uploads/2026/11/Menu_Novembre_Decembre_2026_updated_FR.pdf,2026-12-04,confirmed,"Every day, lunch and dinner."
+rest_0878,Le Beau Rivage by Curtis,pairing,Selection vins Menu Rivage,52.00,€,,,,,http://www.curtismaquet.be/wp-content/uploads/2026/11/Menu_Novembre_Decembre_2026_updated_FR.pdf,2026-12-04,confirmed,Non alcoholic selection 40 EUR.
+rest_0844,Subtiel,lunch_menu,Drie gangen keuzelunch,71.00,€,3,,,,https://www.subtiel-dining.be/nl/a-la-carte,2026-12-04,confirmed,"Every midday, according to the market."
+rest_0850,Hostellerie Vivendum,lunch_menu,Lunch menu,70.00,€,3,,,,https://www.restaurant-vivendum.com/restaurant,2026-12-04,confirmed,"Monday, Tuesday and Friday lunch only, not on public holidays."
+rest_0850,Hostellerie Vivendum,pairing,Selectie bijpassende wijnen (lunch),38.00,€,,,,,https://www.restaurant-vivendum.com/restaurant,2026-12-04,confirmed,
+rest_0850,Hostellerie Vivendum,other,Puur Maasland menu 4 gangen,100.00,€,4,,,,https://www.restaurant-vivendum.com/restaurant,2026-12-04,confirmed,Every day except Saturday.
+rest_0850,Hostellerie Vivendum,pairing,Selectie bijpassende wijnen (4 gangen),50.00,€,,,,,https://www.restaurant-vivendum.com/restaurant,2026-12-04,confirmed,
+rest_0850,Hostellerie Vivendum,other,Puur Maasland menu 5 gangen,120.00,€,5,,,,https://www.restaurant-vivendum.com/restaurant,2026-12-04,confirmed,
+rest_0850,Hostellerie Vivendum,pairing,Selectie bijpassende wijnen (5 gangen),60.00,€,,,,,https://www.restaurant-vivendum.com/restaurant,2026-12-04,confirmed,
+rest_0850,Hostellerie Vivendum,other,Vegetarisch menu Puur Maasvallei 4 gangen,100.00,€,4,,,,https://www.restaurant-vivendum.com/restaurant,2026-12-04,confirmed,Only by email in advance; same wine pairing 50 EUR.
+rest_0850,Hostellerie Vivendum,other,Vegetarisch menu Puur Maasvallei 5 gangen,120.00,€,5,,,,https://www.restaurant-vivendum.com/restaurant,2026-12-04,confirmed,Only by email in advance; same wine pairing 60 EUR.
+rest_0161,Nuance,dinner_menu,Menu Smaaknuances 7 gangen,245.00,€,7,,,,https://resto-nuance.be/menu/,2026-12-04,confirmed,
+rest_0161,Nuance,pairing,Passende wijnen 7 gangen,105.00,€,,,,,https://resto-nuance.be/menu/,2026-12-04,confirmed,Collectibles wines 245 EUR.
+rest_0161,Nuance,dinner_menu,Menu Smaaknuances 5 gangen,175.00,€,5,,,,https://resto-nuance.be/menu/,2026-12-04,confirmed,Not served Friday and Saturday evening (only 7 courses then).
+rest_0161,Nuance,pairing,Passende wijnen 5 gangen,75.00,€,,,,,https://resto-nuance.be/menu/,2026-12-04,confirmed,Collectibles wines 160 EUR.
+rest_0161,Nuance,lunch_menu,Menu Lunch 4 gangen,125.00,€,4,,,,https://resto-nuance.be/menu/,2026-12-04,confirmed,Every midday except public holidays.
+rest_0889,Le Grand Verre,dinner_menu,Menu,150.00,EUR,,,,,https://www.legrandverre.be/,2026-12-04,unclear,"Homepage carries two conflicting menu blocks (a stale Webflow tab with Menu 135 EUR, lunch 75 EUR Friday and Saturday, wine selection 80 EUR; and an embedded app.faitout.be menu with the values used here). Held back until confirmed."
+rest_0889,Le Grand Verre,pairing,Accord mets et vins,85.00,EUR,,,,,https://www.legrandverre.be/,2026-12-04,unclear,"Homepage carries two conflicting menu blocks (a stale Webflow tab with Menu 135 EUR, lunch 75 EUR Friday and Saturday, wine selection 80 EUR; and an embedded app.faitout.be menu with the values used here). Held back until confirmed."
+rest_0889,Le Grand Verre,pairing,Selection sans alcool,70.00,EUR,,,,,https://www.legrandverre.be/,2026-12-04,unclear,"Homepage carries two conflicting menu blocks (a stale Webflow tab with Menu 135 EUR, lunch 75 EUR Friday and Saturday, wine selection 80 EUR; and an embedded app.faitout.be menu with the values used here). Held back until confirmed."
+rest_0889,Le Grand Verre,lunch_menu,Menu lunch 3 services,75.00,EUR,3,,,,https://www.legrandverre.be/,2026-12-04,unclear,"Homepage carries two conflicting menu blocks (a stale Webflow tab with Menu 135 EUR, lunch 75 EUR Friday and Saturday, wine selection 80 EUR; and an embedded app.faitout.be menu with the values used here). Held back until confirmed."
+rest_0889,Le Grand Verre,pairing,Selection de vin avec le lunch,35.00,EUR,,,,,https://www.legrandverre.be/,2026-12-04,unclear,"Homepage carries two conflicting menu blocks (a stale Webflow tab with Menu 135 EUR, lunch 75 EUR Friday and Saturday, wine selection 80 EUR; and an embedded app.faitout.be menu with the values used here). Held back until confirmed."
+rest_0889,Le Grand Verre,lunch_menu,Formule all-inclusive,100.00,EUR,,,yes,,https://www.legrandverre.be/,2026-12-04,unclear,"5 amuses, starter with a glass of white, main with a glass of red, dessert trolley, water and coffee; Thursday to Sunday lunch. Homepage carries two conflicting menu blocks (a stale Webflow tab with Menu 135 EUR, lunch 75 EUR Friday and Saturday, wine selection 80 EUR; and an embedded app.faitout.be menu with the values used here). Held back until confirmed."
+rest_0834,L'air du temps,dinner_menu,Menu Signature,195.00,€,5,,,,https://airdutemps.be/restaurant/,2026-12-04,confirmed,5 sequences of 2 preparations each; not on Friday and Saturday evening.
+rest_0834,L'air du temps,dinner_menu,Menu Suprematie,245.00,€,5,,,,https://airdutemps.be/restaurant/,2026-12-04,confirmed,5 sequences of 3 preparations each.
+rest_0834,L'air du temps,other,Produits d'exception,395.00,€,4,,,,https://airdutemps.be/restaurant/,2026-12-04,confirmed,"Menu 4 degustations, only on prior reservation."
+rest_0834,L'air du temps,pairing,Selection de vins Decouverte,115.00,€,,,,,https://airdutemps.be/restaurant/,2026-12-04,confirmed,
+rest_0834,L'air du temps,pairing,Selection de vins Prestige,250.00,€,,,,,https://airdutemps.be/restaurant/,2026-12-04,confirmed,
+rest_0834,L'air du temps,pairing,Selection sans alcool,65.00,€,,,,,https://airdutemps.be/restaurant/,2026-12-04,confirmed,
+rest_0834,L'air du temps,other,Table exclusive: menu Suprematie tout compris,405.00,€,,yes,yes,,https://airdutemps.be/tableexclusive/,2026-12-04,confirmed,"Aperitif and amuses, Suprematie menu, wine or non alcoholic pairing, water, coffee and mignardises; private space 8 to 18 guests."
+rest_0812,Hostellerie St-Nicolas,dinner_menu,Menu HSN 4 gangen,125.00,€,4,,,,https://hostellerie-stnicolas.com/restaurant/menuhsn/,2026-12-04,confirmed,
+rest_0812,Hostellerie St-Nicolas,dinner_menu,Menu HSN 4 gangen met 4 geselecteerde wijnen,185.00,€,4,,yes,,https://hostellerie-stnicolas.com/restaurant/menuhsn/,2026-12-04,confirmed,
+rest_0812,Hostellerie St-Nicolas,dinner_menu,Menu HSN 5 gangen,145.00,€,5,,,,https://hostellerie-stnicolas.com/restaurant/menuhsn/,2026-12-04,confirmed,
+rest_0812,Hostellerie St-Nicolas,dinner_menu,Menu HSN 5 gangen met 5 geselecteerde wijnen,220.00,€,5,,yes,,https://hostellerie-stnicolas.com/restaurant/menuhsn/,2026-12-04,confirmed,
+rest_0812,Hostellerie St-Nicolas,dinner_menu,Menu HSN 6 gangen,165.00,€,6,,,,https://hostellerie-stnicolas.com/restaurant/menuhsn/,2026-12-04,confirmed,
+rest_0812,Hostellerie St-Nicolas,dinner_menu,Menu HSN 6 gangen met 6 geselecteerde wijnen,250.00,€,6,,yes,,https://hostellerie-stnicolas.com/restaurant/menuhsn/,2026-12-04,confirmed,
+rest_0812,Hostellerie St-Nicolas,other,HSN@midweekmenu all-in,160.00,€,4,yes,yes,,https://hostellerie-stnicolas.com/restaurant/midweek-gerechten/,2026-12-04,confirmed,"Tuesday to Friday. Aperitif with amuses, 4 course HSN menu, 3 glasses of wine, water, coffee or tea."
+rest_0812,Hostellerie St-Nicolas,lunch_menu,Middagmenu,70.00,€,,,,,https://hostellerie-stnicolas.com/restaurant/lunch/,2026-12-04,confirmed,"Tuesday to Friday midday (not Wednesday), not Saturday or holidays. Page shows an example menu only."
+rest_0812,Hostellerie St-Nicolas,lunch_menu,Middagmenu met 2 geselecteerde wijnen,95.00,€,,,yes,,https://hostellerie-stnicolas.com/restaurant/lunch/,2026-12-04,confirmed,
+rest_0867,Le Vieux Château,other,Menu Le Vieux Chateau 3 services,82.00,none,3,,,,https://www.levieuxchateau.be/,2026-12-04,confirmed,Listed as valid from 08/01/2027.
+rest_0867,Le Vieux Château,pairing,Vins selectionnes 3 services,42.00,none,,,,,https://www.levieuxchateau.be/,2026-12-04,confirmed,Vins exclusifs 78; jus et infusions 31.
+rest_0867,Le Vieux Château,other,Menu Le Vieux Chateau 4 services,112.00,none,4,,,,https://www.levieuxchateau.be/,2026-12-04,confirmed,Listed as valid from 08/01/2027.
+rest_0867,Le Vieux Château,pairing,Vins selectionnes 4 services,57.00,none,,,,,https://www.levieuxchateau.be/,2026-12-04,confirmed,Vins exclusifs 103; jus et infusions 42.
+rest_0867,Le Vieux Château,other,Menu Le Vieux Chateau 5 services,142.00,none,5,,,,https://www.levieuxchateau.be/,2026-12-04,confirmed,Listed as valid from 08/01/2027.
+rest_0867,Le Vieux Château,pairing,Vins selectionnes 5 services,69.00,none,,,,,https://www.levieuxchateau.be/,2026-12-04,confirmed,Vins exclusifs 125; jus et infusions 49.
+rest_0867,Le Vieux Château,other,Menu Cote Jardin 5 services,142.00,none,5,,,,https://www.levieuxchateau.be/,2026-12-04,confirmed,
+rest_0867,Le Vieux Château,pairing,Vins selectionnes Cote Jardin,85.00,none,,,,,https://www.levieuxchateau.be/,2026-12-04,confirmed,Vins exclusifs 155; jus et infusions 59.
+rest_0867,Le Vieux Château,other,Menu Best of 2026,158.00,none,,,,,https://www.levieuxchateau.be/,2026-12-04,confirmed,"Only Wednesday 2 to Sunday 20 December 2026; signature dish supplement 37 EUR. Wines 85, exclusive 155, juices 59."
+rest_0867,Le Vieux Château,other,Menu Jeune Gastronome all-in,95.00,EUR,4,,,,https://www.levieuxchateau.be/,2026-12-04,confirmed,"Guests up to 30; Wednesday and Thursday lunch and dinner, on reservation. Called 'Menu all-in', contents of the all-in not detailed. Written as '95 euro'."
+rest_0867,Le Vieux Château,other,Menu du Marche,89.00,none,,,,,https://www.levieuxchateau.be/,2026-12-04,confirmed,"December menu; Wednesday and Thursday lunch and dinner, Friday lunch."
+rest_0872,Le Roannay,other,Menu La Decouverte,59.00,€,3,,,,https://roannay.be/restaurant-menu/,2026-12-04,confirmed,Only Wednesday evening and Friday lunch.
+rest_0872,Le Roannay,dinner_menu,Menu La Forge,95.00,€,4,,,,https://roannay.be/restaurant-menu/,2026-12-04,confirmed,
+rest_0872,Le Roannay,dinner_menu,Menu Le 1926,135.00,€,5,,,,https://roannay.be/restaurant-menu/,2026-12-04,confirmed,
+rest_0872,Le Roannay,dinner_menu,Menu Signature,160.00,€,6,,,,https://roannay.be/restaurant-menu/,2026-12-04,confirmed,
+rest_0807,La Belle,lunch_menu,Lunchmenu,80.00,€,3,,,,https://la-belle.be/nl/menu/,2026-12-04,confirmed,"Friday and Monday lunch only, not on public holidays."
+rest_0807,La Belle,pairing,Aangepaste wijnen (lunch),35.00,€,,,,,https://la-belle.be/nl/menu/,2026-12-04,confirmed,BOB wines 20 EUR; non alcoholic juices 30 EUR.
+rest_0807,La Belle,other,4 gangenmenu,125.00,€,4,,,,https://la-belle.be/nl/menu/,2026-12-04,confirmed,
+rest_0807,La Belle,pairing,Aangepaste wijnen (4 gangen),55.00,€,,,,,https://la-belle.be/nl/menu/,2026-12-04,confirmed,BOB wines 40 EUR; non alcoholic juices 50 EUR.
+rest_0807,La Belle,other,5 gangenmenu,155.00,€,5,,,,https://la-belle.be/nl/menu/,2026-12-04,confirmed,
+rest_0807,La Belle,pairing,Aangepaste wijnen (5 gangen),75.00,€,,,,,https://la-belle.be/nl/menu/,2026-12-04,confirmed,BOB wines 55 EUR; non alcoholic juices 65 EUR.
+rest_0807,La Belle,other,6 gangenmenu,175.00,€,6,,,,https://la-belle.be/nl/menu/,2026-12-04,confirmed,
+rest_0807,La Belle,pairing,Aangepaste wijnen (6 gangen),85.00,€,,,,,https://la-belle.be/nl/menu/,2026-12-04,confirmed,BOB wines 60 EUR; non alcoholic juices 80 EUR.
+rest_0807,La Belle,other,All inclusive van de chef,155.00,€,4,,yes,,https://la-belle.be/nl/menu/,2026-12-04,confirmed,"Sunday and Monday only. Aperitif with amuses, 4 course surprise menu, half litre water pp, matched wines or juices up to the main course, coffee or tea."
+rest_0847,De Kristalijn,lunch_menu,Marktmenu 3 gangen,75.00,EUR,3,,,,https://www.dekristalijn.be/menu,2026-12-04,confirmed,Written as 'euro'.
+rest_0847,De Kristalijn,pairing,Wijnarrangement Marktmenu 3 gangen,50.00,EUR,,,,,https://www.dekristalijn.be/menu,2026-12-04,confirmed,
+rest_0847,De Kristalijn,lunch_menu,Marktmenu 4 gangen,95.00,EUR,4,,,,https://www.dekristalijn.be/menu,2026-12-04,confirmed,
+rest_0847,De Kristalijn,pairing,Wijnarrangement Marktmenu 4 gangen,65.00,EUR,,,,,https://www.dekristalijn.be/menu,2026-12-04,confirmed,
+rest_0847,De Kristalijn,other,Menu Kristalijn 4 gangen,105.00,EUR,4,,,,https://www.dekristalijn.be/menu,2026-12-04,confirmed,Lunch and dinner; not valid on Friday and Saturday evening.
+rest_0847,De Kristalijn,pairing,Wijnarrangement Menu Kristalijn 4 gangen,65.00,EUR,,,,,https://www.dekristalijn.be/menu,2026-12-04,confirmed,
+rest_0847,De Kristalijn,other,Menu Kristalijn 5 gangen,135.00,EUR,5,,,,https://www.dekristalijn.be/menu,2026-12-04,confirmed,
+rest_0847,De Kristalijn,pairing,Wijnarrangement Menu Kristalijn 5 gangen,75.00,EUR,,,,,https://www.dekristalijn.be/menu,2026-12-04,confirmed,
+rest_0847,De Kristalijn,other,Menu Kristalijn 6 gangen,165.00,EUR,6,,,,https://www.dekristalijn.be/menu,2026-12-04,confirmed,
+rest_0847,De Kristalijn,pairing,Wijnarrangement Menu Kristalijn 6 gangen,90.00,EUR,,,,,https://www.dekristalijn.be/menu,2026-12-04,confirmed,
+rest_0853,La Botte,lunch_menu,Menu di pranzo,72.50,€,3,,,,https://labotte.be/menu/,2026-12-04,confirmed,Weekday lunch only; listed for 19 October to 21 December.
+rest_0853,La Botte,lunch_menu,Menu di pranzo met aangepaste wijnen,97.50,€,3,,yes,,https://labotte.be/menu/,2026-12-04,confirmed,
+rest_0853,La Botte,dinner_menu,Menu Degustazione,165.00,none,5,,,,https://labotte.be/menu/,2026-12-04,confirmed,Five dishes listed.
+rest_0853,La Botte,pairing,Degustazione met aangepaste wijnen,225.00,none,,,yes,,https://labotte.be/menu/,2026-12-04,confirmed,"Price shown is the menu including wines, not the pairing alone. Giardino Italiano 0.0% also 225."
+rest_0853,La Botte,dinner_menu,Menu Degustazione Vegetariano,165.00,none,5,,,,https://labotte.be/menu/,2026-12-04,confirmed,With wines 225; Giardino Italiano 0.0% 225.
+rest_0823,Moscou by Danny Horseele,lunch_menu,Lunch 3 gangen,130.00,€,3,,yes,,https://www.restaurantmoscou.be/menu,2026-12-04,confirmed,"Includes aperitif, matched wines or non alcoholic pairing, water, coffee or tea. No lunch on public holidays."
+rest_0823,Moscou by Danny Horseele,other,Degustatiemenu 4 gangen,215.00,€,4,,yes,,https://www.restaurantmoscou.be/menu,2026-12-04,confirmed,Same inclusions; also possible at lunch on request.
+rest_0823,Moscou by Danny Horseele,other,Degustatiemenu 5 gangen,245.00,€,5,,yes,,https://www.restaurantmoscou.be/menu,2026-12-04,confirmed,Same inclusions; served on Friday evening and public holidays.

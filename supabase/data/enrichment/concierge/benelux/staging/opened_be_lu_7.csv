@@ -1,0 +1,6 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1827,'t Stoveke,2005-10-01,day,Op 1 oktober 2005 ging voor chef-kok Daniel en zijn echtgenote Petra een langgekoesterde droom in vervulling: een eigen restaurant.,https://www.tstoveke.be/t-restaurant/,2026-12-04,confirmed,
+rest_0845,Alter,2009-01-01,year,Dit mooie verhaal begon in 2009 als ALTERMEZZO,https://www.restaurant-alter.be/,2026-12-04,confirmed,Opened as Altermezzo; renamed Alter in 2023 ('Het tweede deel start in 2023 als ALTER').
+rest_0848,De Mijlpaal,2002-01-01,year,Restaurant De Mijlpaal is het verhaal dat Jan Menten en An Penxten al sinds 2002 samen schrijven.,https://www.demijlpaal.org/,2026-12-04,confirmed,
+rest_1834,Menssa,2023-01-01,year,"En 2023, il ouvre Menssa a Bruxelles.",https://www.menssa.be/,2026-12-04,confirmed,
+rest_0851,Innesto,2010-01-01,year,Sinds 2010 is Restaurant Innesto het resultaat van onze gedeelde passie,https://www.innesto.be/,2026-12-04,confirmed,Moved in 2022 to a villa in the centre of Zonhoven.

@@ -1,0 +1,15 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_0021,Central Park,https://guestplan.io/?i=887a2a957c95a35b34ddc1465e0b33acc3c6b205,guestplan,https://www.centralparkvoorburg.com/,2026-12-04,confirmed,Restaurant reservation link on the homepage. Hotel rooms book via Namastay.
+rest_0039,De Nederlanden,https://www.nederlanden.nl/,guestplan,https://www.nederlanden.nl/menu/,2026-12-04,confirmed,Guestplan widget embedded on the site. Menu page also offers phone 0294 232326 and a contact form at /reserveren/.
+rest_0098,Sense,,,,2026-12-04,unclear,No website to read.
+rest_0041,De Treeswijkhoeve,https://treeswijkhoeve.nl/nl,,https://treeswijkhoeve.nl/nl,2026-12-04,unclear,"Site has a Reserveren button whose target was not exposed in the scrape. The newsletter signup uses guestplan.io, which suggests Guestplan, but the booking widget itself was not seen."
+rest_0793,De Moerbei,https://www.demoerbeiwarmond.nl/,guestplan,https://www.demoerbeiwarmond.nl/,2026-12-04,confirmed,Reserveren opens the Guestplan widget (gstpln_openWidget). Groups of 8 or more use a request form on /gezelschappen/.
+rest_0111,Triptyque,https://triptyque.nl/restaurant/,other,https://triptyque.nl/contact/,2026-12-04,confirmed,Frank (meetfrank.app) booking widget embedded on the site.
+rest_0065,Marrees,https://guestplan.io/?i=0d16a9cd90fdbecac3e621baf3b0172eda39d425,guestplan,https://www.restaurantmarrees.nl/,2026-12-04,confirmed,Reserveren menu link; Guestplan widget also embedded.
+rest_0063,Lutum,https://restaurantlutum.nl/,,https://restaurantlutum.nl/,2026-12-04,unclear,Site has a RESERVEREN button but its target or platform was not exposed in the scrape.
+rest_0115,Vista,https://www.vistawillemstad.nl/,other,https://www.vistawillemstad.nl/,2026-12-04,confirmed,Frank (meetfrank.app) booking widget embedded on the site. Private dining by phone 0168 852 212.
+rest_0786,Restaurant Smink,https://app.wereserve.nl/reservate/Restaurant+Smink,other,https://jansmink.com,2026-12-04,confirmed,WeReserve. Separate WeReserve links for private dining and Smink op Zoolder. Deposit 50 per person.
+rest_0787,De Vlindertuin,https://www.restaurant-devlindertuin.nl/#reserv,guestplan,https://restaurant-devlindertuin.nl,2026-12-04,confirmed,Guestplan widget embedded on the homepage; phone for last minute availability.
+rest_0017,Brass Boer Thuis,https://widget.guestplan.com/?id=A1n8Jep033598a36f2dcbbcd9bc2e61652b8ae08aa9edd37&locale=nl,guestplan,https://www.brassboer.com/thuis/,2026-12-04,confirmed,Groups of six or more use a separate Guestplan group widget. Site also has /thuis/reserveren/.
+rest_0037,De Librije,https://www.librije.com/en/reservations/,guestplan,https://www.librije.com/en/reservations/,2026-12-04,confirmed,Separate Guestplan widgets for lunch and dinner on the reservations page; phone reservations Monday to Friday 9 to 17. Site warns of unauthorised access to its former reservation system.
+rest_0086,Restaurant Affect,https://www.restaurantaffect.com/,other,https://www.restaurantaffect.com/,2026-12-04,confirmed,Frank (meetfrank.app) booking widget embedded on the site. Groups from five persons by email.

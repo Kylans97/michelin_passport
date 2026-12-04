@@ -1,0 +1,33 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0031,De Heeren van Harinxma,,,,,https://www.lauswolt.nl/eten-drinken/de-heeren-van-harinxma,2026-12-04,confirmed,"No opening days or times found on the restaurant page, the dining overview or the estate contact page."
+rest_0082,Pieters Restaurant,4,1,18:00,23:30,https://www.pietersrestaurant.nl/,2026-12-04,confirmed,Dinner Thursday to Saturday 18.00 to 23.30 per site footer. Dinner only that day.
+rest_0082,Pieters Restaurant,5,1,18:00,23:30,https://www.pietersrestaurant.nl/,2026-12-04,confirmed,Dinner Thursday to Saturday 18.00 to 23.30 per site footer. Dinner only that day.
+rest_0082,Pieters Restaurant,6,1,18:00,23:30,https://www.pietersrestaurant.nl/,2026-12-04,confirmed,Dinner Thursday to Saturday 18.00 to 23.30 per site footer. Dinner only that day.
+rest_0082,Pieters Restaurant,7,1,,,https://www.pietersrestaurant.nl/,2026-12-04,confirmed,Sunday lunch printed as from 12.30 only; no closing time stated.
+rest_0054,Kaatje bij de Sluis,,,,,https://kaatje.nl/,2026-12-04,confirmed,"Site gives entry windows, not opening hours: dinner Tuesday to Sunday entry 18:30 to 20:00, lunch Saturday and Sunday entry 12:00 to 13:30, closed Monday. Holiday closures 22 Dec 2026 to 4 Jan 2027 and 22 to 28 Jun 2027."
+rest_0092,Restaurant Wolfslaar,,,,,https://www.restaurantwolfslaar.com/,2026-12-04,confirmed,"Site gives start times only: Tuesday to Friday lunch from 12:00 and dinner from 18:00, Saturday dinner from 18:00; Sunday and Monday not listed. No closing times stated. Christmas closure 27 Dec 2026 to 9 Jan 2027."
+rest_0100,Spetters,3,1,12:00,16:30,https://www.restaurantspetters.nl/reserve,2026-12-04,confirmed,Arrival 12.00 to 13.30; site says service ends around 16.30 (omstreeks).
+rest_0100,Spetters,3,2,18:30,00:00,https://www.restaurantspetters.nl/reserve,2026-12-04,confirmed,"Arrival 18.30 to 19.30; site says service ends around 24.00 (omstreeks), written as 00:00."
+rest_0100,Spetters,4,1,12:00,16:30,https://www.restaurantspetters.nl/reserve,2026-12-04,confirmed,Arrival 12.00 to 13.30; site says service ends around 16.30 (omstreeks).
+rest_0100,Spetters,4,2,18:30,00:00,https://www.restaurantspetters.nl/reserve,2026-12-04,confirmed,"Arrival 18.30 to 19.30; site says service ends around 24.00 (omstreeks), written as 00:00."
+rest_0100,Spetters,5,1,12:00,16:30,https://www.restaurantspetters.nl/reserve,2026-12-04,confirmed,Arrival 12.00 to 13.30; site says service ends around 16.30 (omstreeks).
+rest_0100,Spetters,5,2,18:30,00:00,https://www.restaurantspetters.nl/reserve,2026-12-04,confirmed,"Arrival 18.30 to 19.30; site says service ends around 24.00 (omstreeks), written as 00:00."
+rest_0100,Spetters,6,1,12:00,16:30,https://www.restaurantspetters.nl/reserve,2026-12-04,confirmed,Arrival 12.00 to 13.30; site says service ends around 16.30 (omstreeks).
+rest_0100,Spetters,6,2,18:30,00:00,https://www.restaurantspetters.nl/reserve,2026-12-04,confirmed,"Arrival 18.30 to 19.30; site says service ends around 24.00 (omstreeks), written as 00:00."
+rest_0100,Spetters,7,1,12:00,16:30,https://www.restaurantspetters.nl/reserve,2026-12-04,confirmed,"Sunday lunch only, arrival 12.00 to 13.30; service ends around 16.30. Closed Monday and Tuesday. Holiday closure 30 Dec 2026 to 24 Jan 2027."
+rest_0043,Demain,,,,,,2026-12-04,unclear,No website in the input; hours not researched.
+rest_0081,Perceel,,,,,https://restaurantperceel.nl/,2026-12-04,confirmed,"Site gives days without times: Thursday lunch and dinner, Friday lunch and dinner, Saturday dinner, Sunday lunch and dinner; Monday to Wednesday closed (open on request)."
+rest_0009,Apicius,,,,,https://apicius.nl/,2026-12-04,confirmed,"Site gives entry windows, not opening hours: Tuesday to Saturday, lunch arrival between 12.00 and 14.00, dinner arrival between 18.00 and 21.00. Holiday closure 27 Sep to 12 Oct 2026."
+rest_0791,De Bloemenbeek,,,,,https://www.bloemenbeek.nl/gastronomie/restaurant/,2026-12-04,confirmed,"No opening days or times found on the homepage, the restaurant page or the contact page."
+rest_1397,Azurite,,,,,https://restaurantazurite.nl/,2026-12-04,confirmed,No opening days or times found on the homepage or the contact page. Site says the weekend menu is served on Friday and Saturday evening.
+rest_0073,Novaela,,,,,https://novaela.nl/,2026-12-04,confirmed,"No opening days or times found on the homepage, about, menu, FAQ or contact pages. Menu page says Mestizo only on Friday and Saturday evening."
+rest_0794,Bij Jef,,,,,https://bijjef.nl/nl/contact,2026-12-04,confirmed,"Site gives an arrival window, not opening hours: Tuesday to Saturday reception 18:30 to 19:30, closed Sunday and Monday; Saturday lunch only in July and August. Holiday closures 29 Nov to 15 Dec 2026 and 31 Dec 2026 to 1 Jan 2027."
+rest_0094,Rijnzicht,,,,,https://www.rijnzicht.nl/,2026-12-04,confirmed,"Site gives days without times: dinner Tuesday to Saturday, lunch Thursday to Saturday, plus lunch and dinner every last Sunday of the month."
+rest_0056,La Provence,4,1,12:00,16:00,https://restaurantlaprovence.nl/restaurant/,2026-12-04,confirmed,Lunch 12 to 16 per homepage and FAQ.
+rest_0056,La Provence,5,1,12:00,16:00,https://restaurantlaprovence.nl/restaurant/,2026-12-04,confirmed,Lunch 12 to 16 per homepage and FAQ.
+rest_0056,La Provence,6,1,12:00,16:00,https://restaurantlaprovence.nl/restaurant/,2026-12-04,confirmed,Lunch 12 to 16 per homepage and FAQ.
+rest_0056,La Provence,3,2,,,https://restaurantlaprovence.nl/restaurant/,2026-12-04,confirmed,Dinner printed as from 18:00 only; no closing time stated.
+rest_0056,La Provence,4,2,,,https://restaurantlaprovence.nl/restaurant/,2026-12-04,confirmed,Dinner printed as from 18:00 only; no closing time stated.
+rest_0056,La Provence,5,2,,,https://restaurantlaprovence.nl/restaurant/,2026-12-04,confirmed,Dinner printed as from 18:00 only; no closing time stated.
+rest_0056,La Provence,6,2,,,https://restaurantlaprovence.nl/restaurant/,2026-12-04,confirmed,Dinner printed as from 18:00 only; no closing time stated.
+rest_0027,Create by Guido Braeken,,,,,https://restaurant-create.nl/contact/,2026-12-04,confirmed,"Site gives arrival windows, not opening hours: lunch Wednesday to Saturday 12:00 to 12:30, dinner Wednesday to Saturday 18:30 to 19:30; closed Sunday to Tuesday. Holiday closure 31 Dec 2026 to 14 Jan 2027."

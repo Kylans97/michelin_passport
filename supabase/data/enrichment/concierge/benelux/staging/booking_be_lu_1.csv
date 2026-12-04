@@ -1,0 +1,22 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_0293,Fields by René Mathieu,https://www.airfield.lu/book-a-table/,zenchef,https://www.airfield.lu/book-a-table/,2026-12-04,confirmed,Book a table page embeds a Zenchef widget (bookings.zenchef.com rid 362344 found in the page source).
+rest_0286,Louis Linster,https://bookings.zenchef.com/results?rid=376614&pid=1001,zenchef,https://louis-linster.lu/fr/,2026-12-04,confirmed,Réserver links straight to Zenchef.
+rest_0294,Archibald De Prince,https://www.archibalddeprince.lu/reservation/,other,https://www.archibalddeprince.lu/reservation/,2026-12-04,confirmed,Reservation page embeds a Brydge widget.
+rest_0295,Grünewald Chef's Table,https://gct.lu/reservations/,zenchef,https://gct.lu/,2026-12-04,confirmed,"Book a table page; Zenchef widget on the site. Site says all reservations are online only, opened two months ahead."
+rest_0291,La Villa de Camille et Julien,https://bookings.zenchef.com/results?rid=358292&pid=1001,zenchef,https://www.lavilla.lu/fr,2026-12-04,confirmed,Réserver en ligne links to Zenchef; groups above 4 contact the restaurant directly.
+rest_1368,Le Lys,https://bookings.zenchef.com/results?rid=373671&pid=1001,zenchef,https://villapetrusse.lu/fr/restaurant-le-lys.html,2026-12-04,confirmed,Réserver une table au Lys links to Zenchef (Villa Pétrusse hotel site).
+rest_0289,Mosconi,https://www.mosconi.lu/,zenchef,https://www.mosconi.lu/,2026-12-04,confirmed,Réserver opens an embedded Zenchef widget; site is built on Zenchef.
+rest_0290,Ryôdô,https://bookings.zenchef.com/results?rid=361126&pid=1001,zenchef,https://ryodoes.com/,2026-12-04,confirmed,Réserver une table links to Zenchef; groups over 5 by email.
+rest_0285,Ma langue sourit,https://bookings.zenchef.com/results?rid=352060&lang=fr&type=web&pid=1001,zenchef,https://www.mls.lu/fr/,2026-12-04,confirmed,Réserver links to Zenchef.
+rest_0288,Fani,https://fani.lu/reserver/,zenchef,https://fani.lu/reserver/,2026-12-04,confirmed,Réserver page embeds Zenchef (rid 371520 found in the page source). Phone and email also listed for reservations.
+rest_0287,Guillou Campagne,,phone_only,https://www.guilloucampagne.lu/infos-pratiques,2026-12-04,confirmed,Site advises reserving by phone on +352 37 00 08; the header Réservez button is a tel link. No online booking found.
+rest_0292,Apdikt,https://www.restaurantapdikt.lu/rsvp,other,https://www.restaurantapdikt.lu/rsvp,2026-12-04,confirmed,RSVP page embeds a Brydge widget (brydge.app loader in the page source).
+rest_0809,Kelderman,https://visrestaurant-kelderman.be/?page_id=493,other,https://visrestaurant-kelderman.be/?page_id=493,2026-12-04,confirmed,TableFever widget on the own site; site says reservations preferably by phone (053 77 61 25) or email.
+rest_0802,'t Fornuis,,,https://fornuisantwerpen.be/,2026-12-04,unclear,"Site shows only phone and email, with no statement on how to reserve and no booking link."
+rest_0795,Bistrot du Nord,https://www.bistrotdunord.be/menu/,tbls,https://www.bistrotdunord.be/praktisch/,2026-12-04,confirmed,"Reserveren button is a tbls.app widget on the own site; online for 1 to 6 people, larger by email or phone."
+rest_0797,Fine Fleur,https://www.restaurantfinefleur.be/en,other,https://www.restaurantfinefleur.be/en,2026-12-04,confirmed,TableFever reservation widget on the own site.
+rest_0159,Hertog Jan at Botanic,https://www.sevenrooms.com/experiences/hertogjan,sevenrooms,https://hertog-jan.com/,2026-12-04,confirmed,Reservatie links to SevenRooms experiences.
+rest_0798,Kommilfoo,https://www.restaurantkommilfoo.be/,other,https://www.restaurantkommilfoo.be/,2026-12-04,confirmed,TableFever reservation widget on the own site.
+rest_0799,Misera,https://tbls.app/w/reserve/957e1350-bb09-4672-8188-eeed69bf04c3?implementation_id=e54f40ae-357c-4f9e-ba6f-22c7a2e2a6ba,tbls,https://nicolasmisera.com/restaurant-misera,2026-12-04,confirmed,Book restaurant links to tbls; phone also offered. Bookings open two months ahead. Private dining by email.
+rest_0800,Nathan,https://www.restaurant-nathan.be/en/reserve/,tbls,https://www.restaurant-nathan.be/en/reserve/,2026-12-04,confirmed,"tbls widget on the own site; online up to 6, dinner prepayment 50 euros per person, waitlist available."
+rest_1835,Nebo,https://www.restaurantnebo.be/,zenchef,https://www.restaurantnebo.be/,2026-12-04,confirmed,Embedded Zenchef widget; more than 6 people by phone.

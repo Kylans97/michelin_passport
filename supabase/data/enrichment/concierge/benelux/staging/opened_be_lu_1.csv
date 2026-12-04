@@ -1,0 +1,3 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_0291,La Villa de Camille et Julien,2020-06-01,month,C'est en juin 2020 que le Chef Julien Lucas et son épouse Camille Tardif prennent les commandes de ce restaurant,https://www.lavilla.lu/fr,2026-12-04,confirmed,Date the current owners took over; the site says the house has a century of restaurant history.
+rest_0287,Guillou Campagne,2010-01-01,year,"Katell Guillou a choisi de se consacrer au Guillou Campagne, en 2010. En reprenant le bastion de Schouweiler",https://www.guilloucampagne.lu/,2026-12-04,confirmed,Year Katell Guillou took over the Schouweiler house; a family restaurant existed there before.

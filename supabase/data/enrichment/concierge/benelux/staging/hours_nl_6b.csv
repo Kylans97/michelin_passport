@@ -1,0 +1,71 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0021,Central Park,2,1,12:00,14:00,https://www.centralparkvoorburg.com/restaurant/,2026-12-04,confirmed,"Lunch Tuesday to Saturday 12.00 to 14.00. Sunday restaurant closed, breakfast only."
+rest_0021,Central Park,3,1,12:00,14:00,https://www.centralparkvoorburg.com/restaurant/,2026-12-04,confirmed,"Lunch Tuesday to Saturday 12.00 to 14.00. Sunday restaurant closed, breakfast only."
+rest_0021,Central Park,4,1,12:00,14:00,https://www.centralparkvoorburg.com/restaurant/,2026-12-04,confirmed,"Lunch Tuesday to Saturday 12.00 to 14.00. Sunday restaurant closed, breakfast only."
+rest_0021,Central Park,5,1,12:00,14:00,https://www.centralparkvoorburg.com/restaurant/,2026-12-04,confirmed,"Lunch Tuesday to Saturday 12.00 to 14.00. Sunday restaurant closed, breakfast only."
+rest_0021,Central Park,6,1,12:00,14:00,https://www.centralparkvoorburg.com/restaurant/,2026-12-04,confirmed,"Lunch Tuesday to Saturday 12.00 to 14.00. Sunday restaurant closed, breakfast only."
+rest_0021,Central Park,2,2,18:00,21:00,https://www.centralparkvoorburg.com/restaurant/,2026-12-04,confirmed,Dinner Tuesday to Saturday 18.00 to 21.00.
+rest_0021,Central Park,3,2,18:00,21:00,https://www.centralparkvoorburg.com/restaurant/,2026-12-04,confirmed,Dinner Tuesday to Saturday 18.00 to 21.00.
+rest_0021,Central Park,4,2,18:00,21:00,https://www.centralparkvoorburg.com/restaurant/,2026-12-04,confirmed,Dinner Tuesday to Saturday 18.00 to 21.00.
+rest_0021,Central Park,5,2,18:00,21:00,https://www.centralparkvoorburg.com/restaurant/,2026-12-04,confirmed,Dinner Tuesday to Saturday 18.00 to 21.00.
+rest_0021,Central Park,6,2,18:00,21:00,https://www.centralparkvoorburg.com/restaurant/,2026-12-04,confirmed,Dinner Tuesday to Saturday 18.00 to 21.00.
+rest_0039,De Nederlanden,4,1,12:00,16:30,https://www.nederlanden.nl/contact/,2026-12-04,confirmed,"Lunch Thursday to Sunday, seating 12:00 to 13:30, closing time 16:30 as stated. Holiday closure 28 December 2026 to 3 January 2027."
+rest_0039,De Nederlanden,5,1,12:00,16:30,https://www.nederlanden.nl/contact/,2026-12-04,confirmed,"Lunch Thursday to Sunday, seating 12:00 to 13:30, closing time 16:30 as stated. Holiday closure 28 December 2026 to 3 January 2027."
+rest_0039,De Nederlanden,6,1,12:00,16:30,https://www.nederlanden.nl/contact/,2026-12-04,confirmed,"Lunch Thursday to Sunday, seating 12:00 to 13:30, closing time 16:30 as stated. Holiday closure 28 December 2026 to 3 January 2027."
+rest_0039,De Nederlanden,7,1,12:00,16:30,https://www.nederlanden.nl/contact/,2026-12-04,confirmed,"Lunch Thursday to Sunday, seating 12:00 to 13:30, closing time 16:30 as stated. Holiday closure 28 December 2026 to 3 January 2027."
+rest_0039,De Nederlanden,3,2,18:00,00:00,https://www.nederlanden.nl/contact/,2026-12-04,confirmed,"Dinner Wednesday to Saturday, seating between 18:00 and 19:30, closing time 00:00 as stated."
+rest_0039,De Nederlanden,4,2,18:00,00:00,https://www.nederlanden.nl/contact/,2026-12-04,confirmed,"Dinner Wednesday to Saturday, seating between 18:00 and 19:30, closing time 00:00 as stated."
+rest_0039,De Nederlanden,5,2,18:00,00:00,https://www.nederlanden.nl/contact/,2026-12-04,confirmed,"Dinner Wednesday to Saturday, seating between 18:00 and 19:30, closing time 00:00 as stated."
+rest_0039,De Nederlanden,6,2,18:00,00:00,https://www.nederlanden.nl/contact/,2026-12-04,confirmed,"Dinner Wednesday to Saturday, seating between 18:00 and 19:30, closing time 00:00 as stated."
+rest_0041,De Treeswijkhoeve,4,1,12:00,13:30,https://treeswijkhoeve.nl/nl,2026-12-04,confirmed,"Lunch Thursday to Sunday as printed (12.00 to 13.30); the range may be a seating window, the site does not say. Monday and Tuesday open only for larger groups. Holiday 27 December 2026 to 13 January 2027."
+rest_0041,De Treeswijkhoeve,5,1,12:00,13:30,https://treeswijkhoeve.nl/nl,2026-12-04,confirmed,"Lunch Thursday to Sunday as printed (12.00 to 13.30); the range may be a seating window, the site does not say. Monday and Tuesday open only for larger groups. Holiday 27 December 2026 to 13 January 2027."
+rest_0041,De Treeswijkhoeve,6,1,12:00,13:30,https://treeswijkhoeve.nl/nl,2026-12-04,confirmed,"Lunch Thursday to Sunday as printed (12.00 to 13.30); the range may be a seating window, the site does not say. Monday and Tuesday open only for larger groups. Holiday 27 December 2026 to 13 January 2027."
+rest_0041,De Treeswijkhoeve,7,1,12:00,13:30,https://treeswijkhoeve.nl/nl,2026-12-04,confirmed,"Lunch Thursday to Sunday as printed (12.00 to 13.30); the range may be a seating window, the site does not say. Monday and Tuesday open only for larger groups. Holiday 27 December 2026 to 13 January 2027."
+rest_0041,De Treeswijkhoeve,3,2,18:30,20:30,https://treeswijkhoeve.nl/nl,2026-12-04,confirmed,"Dinner Wednesday to Saturday as printed (18.30 to 20.30); the range may be a seating window, the site does not say."
+rest_0041,De Treeswijkhoeve,4,2,18:30,20:30,https://treeswijkhoeve.nl/nl,2026-12-04,confirmed,"Dinner Wednesday to Saturday as printed (18.30 to 20.30); the range may be a seating window, the site does not say."
+rest_0041,De Treeswijkhoeve,5,2,18:30,20:30,https://treeswijkhoeve.nl/nl,2026-12-04,confirmed,"Dinner Wednesday to Saturday as printed (18.30 to 20.30); the range may be a seating window, the site does not say."
+rest_0041,De Treeswijkhoeve,6,2,18:30,20:30,https://treeswijkhoeve.nl/nl,2026-12-04,confirmed,"Dinner Wednesday to Saturday as printed (18.30 to 20.30); the range may be a seating window, the site does not say."
+rest_0111,Triptyque,6,1,12:00,16:00,https://triptyque.nl/contact/,2026-12-04,confirmed,Lunch Saturday 12.00 to 16.00. Closed 25 December 2026 to 5 January 2027.
+rest_0111,Triptyque,3,2,18:00,22:00,https://triptyque.nl/contact/,2026-12-04,confirmed,Dinner Wednesday to Saturday 18:00 to 22.00.
+rest_0111,Triptyque,4,2,18:00,22:00,https://triptyque.nl/contact/,2026-12-04,confirmed,Dinner Wednesday to Saturday 18:00 to 22.00.
+rest_0111,Triptyque,5,2,18:00,22:00,https://triptyque.nl/contact/,2026-12-04,confirmed,Dinner Wednesday to Saturday 18:00 to 22.00.
+rest_0111,Triptyque,6,2,18:00,22:00,https://triptyque.nl/contact/,2026-12-04,confirmed,Dinner Wednesday to Saturday 18:00 to 22.00.
+rest_0065,Marrees,4,1,,,https://www.restaurantmarrees.nl/,2026-12-04,confirmed,"Lunch Thursday to Saturday, arrival (binnenkomst) 12.00 to 13.30 only; no closing time stated."
+rest_0065,Marrees,5,1,,,https://www.restaurantmarrees.nl/,2026-12-04,confirmed,"Lunch Thursday to Saturday, arrival (binnenkomst) 12.00 to 13.30 only; no closing time stated."
+rest_0065,Marrees,6,1,,,https://www.restaurantmarrees.nl/,2026-12-04,confirmed,"Lunch Thursday to Saturday, arrival (binnenkomst) 12.00 to 13.30 only; no closing time stated."
+rest_0065,Marrees,2,2,,,https://www.restaurantmarrees.nl/,2026-12-04,confirmed,"Dinner Tuesday and Thursday to Saturday, arrival (binnenkomst) 18.00 to 20.30 only; no closing time stated. Monday, Wednesday and Sunday closed."
+rest_0065,Marrees,4,2,,,https://www.restaurantmarrees.nl/,2026-12-04,confirmed,"Dinner Tuesday and Thursday to Saturday, arrival (binnenkomst) 18.00 to 20.30 only; no closing time stated. Monday, Wednesday and Sunday closed."
+rest_0065,Marrees,5,2,,,https://www.restaurantmarrees.nl/,2026-12-04,confirmed,"Dinner Tuesday and Thursday to Saturday, arrival (binnenkomst) 18.00 to 20.30 only; no closing time stated. Monday, Wednesday and Sunday closed."
+rest_0065,Marrees,6,2,,,https://www.restaurantmarrees.nl/,2026-12-04,confirmed,"Dinner Tuesday and Thursday to Saturday, arrival (binnenkomst) 18.00 to 20.30 only; no closing time stated. Monday, Wednesday and Sunday closed."
+rest_0063,Lutum,5,1,12:30,17:00,https://restaurantlutum.nl/,2026-12-04,confirmed,"Lunch Friday and Saturday, arrival 12.30 to 13.15; site states lunch is served until 17:00."
+rest_0063,Lutum,6,1,12:30,17:00,https://restaurantlutum.nl/,2026-12-04,confirmed,"Lunch Friday and Saturday, arrival 12.30 to 13.15; site states lunch is served until 17:00."
+rest_0063,Lutum,3,2,18:30,00:00,https://restaurantlutum.nl/,2026-12-04,confirmed,"Dinner Wednesday to Saturday, arrival 18.30 to 20.30; site states dinner is served until 00:00."
+rest_0063,Lutum,4,2,18:30,00:00,https://restaurantlutum.nl/,2026-12-04,confirmed,"Dinner Wednesday to Saturday, arrival 18.30 to 20.30; site states dinner is served until 00:00."
+rest_0063,Lutum,5,2,18:30,00:00,https://restaurantlutum.nl/,2026-12-04,confirmed,"Dinner Wednesday to Saturday, arrival 18.30 to 20.30; site states dinner is served until 00:00."
+rest_0063,Lutum,6,2,18:30,00:00,https://restaurantlutum.nl/,2026-12-04,confirmed,"Dinner Wednesday to Saturday, arrival 18.30 to 20.30; site states dinner is served until 00:00."
+rest_0115,Vista,3,1,12:00,17:00,https://www.vistawillemstad.nl/menu/,2026-12-04,confirmed,Lunch reception 12:00 to 14:00 Wednesday to Sunday; menu page states lunch closes at 17:00.
+rest_0115,Vista,4,1,12:00,17:00,https://www.vistawillemstad.nl/menu/,2026-12-04,confirmed,Lunch reception 12:00 to 14:00 Wednesday to Sunday; menu page states lunch closes at 17:00.
+rest_0115,Vista,5,1,12:00,17:00,https://www.vistawillemstad.nl/menu/,2026-12-04,confirmed,Lunch reception 12:00 to 14:00 Wednesday to Sunday; menu page states lunch closes at 17:00.
+rest_0115,Vista,6,1,12:00,17:00,https://www.vistawillemstad.nl/menu/,2026-12-04,confirmed,Lunch reception 12:00 to 14:00 Wednesday to Sunday; menu page states lunch closes at 17:00.
+rest_0115,Vista,7,1,12:00,17:00,https://www.vistawillemstad.nl/menu/,2026-12-04,confirmed,Lunch reception 12:00 to 14:00 Wednesday to Sunday; menu page states lunch closes at 17:00.
+rest_0115,Vista,3,2,17:30,00:00,https://www.vistawillemstad.nl/menu/,2026-12-04,confirmed,Dinner reception 17:30 to 20:30 Wednesday to Saturday; menu page states dinner closes at 24:00 at the latest.
+rest_0115,Vista,4,2,17:30,00:00,https://www.vistawillemstad.nl/menu/,2026-12-04,confirmed,Dinner reception 17:30 to 20:30 Wednesday to Saturday; menu page states dinner closes at 24:00 at the latest.
+rest_0115,Vista,5,2,17:30,00:00,https://www.vistawillemstad.nl/menu/,2026-12-04,confirmed,Dinner reception 17:30 to 20:30 Wednesday to Saturday; menu page states dinner closes at 24:00 at the latest.
+rest_0115,Vista,6,2,17:30,00:00,https://www.vistawillemstad.nl/menu/,2026-12-04,confirmed,Dinner reception 17:30 to 20:30 Wednesday to Saturday; menu page states dinner closes at 24:00 at the latest.
+rest_0115,Vista,7,2,17:30,00:00,https://www.vistawillemstad.nl/menu/,2026-12-04,confirmed,Sunday dinner reception 17:30 to 19:00; menu page states dinner closes at 24:00 at the latest.
+rest_0786,Restaurant Smink,5,1,,,https://jansmink.com,2026-12-04,confirmed,Open on reservation for lunch Friday and Saturday; no times stated. Other days by appointment.
+rest_0786,Restaurant Smink,6,1,,,https://jansmink.com,2026-12-04,confirmed,Open on reservation for lunch Friday and Saturday; no times stated. Other days by appointment.
+rest_0786,Restaurant Smink,3,2,,,https://jansmink.com,2026-12-04,confirmed,Open on reservation for dinner Wednesday to Saturday; no times stated.
+rest_0786,Restaurant Smink,4,2,,,https://jansmink.com,2026-12-04,confirmed,Open on reservation for dinner Wednesday to Saturday; no times stated.
+rest_0786,Restaurant Smink,5,2,,,https://jansmink.com,2026-12-04,confirmed,Open on reservation for dinner Wednesday to Saturday; no times stated.
+rest_0786,Restaurant Smink,6,2,,,https://jansmink.com,2026-12-04,confirmed,Open on reservation for dinner Wednesday to Saturday; no times stated.
+rest_0787,De Vlindertuin,3,2,,,https://restaurant-devlindertuin.nl,2026-12-04,confirmed,"Wednesday to Saturday, vanaf 18.00 uur (start time only, no closing time)."
+rest_0787,De Vlindertuin,4,2,,,https://restaurant-devlindertuin.nl,2026-12-04,confirmed,"Wednesday to Saturday, vanaf 18.00 uur (start time only, no closing time)."
+rest_0787,De Vlindertuin,5,2,,,https://restaurant-devlindertuin.nl,2026-12-04,confirmed,"Wednesday to Saturday, vanaf 18.00 uur (start time only, no closing time)."
+rest_0787,De Vlindertuin,6,2,,,https://restaurant-devlindertuin.nl,2026-12-04,confirmed,"Wednesday to Saturday, vanaf 18.00 uur (start time only, no closing time)."
+rest_0037,De Librije,5,1,,,https://www.librije.com/en/de-librije/practical-information/,2026-12-04,confirmed,"Lunch Friday and Saturday, guests welcomed between 12:00 and 12:45 only; no closing time stated."
+rest_0037,De Librije,6,1,,,https://www.librije.com/en/de-librije/practical-information/,2026-12-04,confirmed,"Lunch Friday and Saturday, guests welcomed between 12:00 and 12:45 only; no closing time stated."
+rest_0037,De Librije,3,2,,,https://www.librije.com/en/de-librije/practical-information/,2026-12-04,confirmed,"Dinner Wednesday to Saturday, guests welcomed between 19:00 and 19:45 only; no closing time stated. Holiday 27 December 2026 to 12 January 2027."
+rest_0037,De Librije,4,2,,,https://www.librije.com/en/de-librije/practical-information/,2026-12-04,confirmed,"Dinner Wednesday to Saturday, guests welcomed between 19:00 and 19:45 only; no closing time stated. Holiday 27 December 2026 to 12 January 2027."
+rest_0037,De Librije,5,2,,,https://www.librije.com/en/de-librije/practical-information/,2026-12-04,confirmed,"Dinner Wednesday to Saturday, guests welcomed between 19:00 and 19:45 only; no closing time stated. Holiday 27 December 2026 to 12 January 2027."
+rest_0037,De Librije,6,2,,,https://www.librije.com/en/de-librije/practical-information/,2026-12-04,confirmed,"Dinner Wednesday to Saturday, guests welcomed between 19:00 and 19:45 only; no closing time stated. Holiday 27 December 2026 to 12 January 2027."

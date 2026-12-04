@@ -1,0 +1,8 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_0782,Zheng,https://restaurantzheng.com/reserveren/,guestplan,https://restaurantzheng.com/,2026-12-04,confirmed,Guestplan widget embedded on the site.
+rest_0068,Monarh,https://www.monarh.nl/reserveren,other,https://www.monarh.nl/,2026-12-04,confirmed,"Frank (meetfrank.app) widget, widget.workspace.meetfrank.app."
+rest_0036,De Leuf,https://deleuf.nl/,,https://deleuf.nl/,2026-12-04,unclear,Site embeds a Reserveer een tafel widget whose platform could not be identified from the scraped page.
+rest_0055,Karel 5,https://bookings.zenchef.com/results?rid=365042&pid=1001,zenchef,https://www.karelv.nl/eten-drinken/restaurant-karel-5,2026-12-04,confirmed,
+rest_0064,Maeve,https://restaurantmaeve.nl/reserveren/,,https://restaurantmaeve.nl/contact/,2026-12-04,unclear,Site says booking only through its online system at /reserveren/; platform not identified because that page was not scraped before credits ran out. Deposit 25 euro per guest.
+rest_1396,Ambrozijn,https://www.restaurantambrozijn.nl/,guestplan,https://www.restaurantambrozijn.nl/,2026-12-04,confirmed,Guestplan widget embedded; deposit 40 euro per person; above 5 guests by email.
+rest_1400,Le Epifaan,https://leepifaan.com/#reserveren,guestplan,https://leepifaan.com/,2026-12-04,confirmed,Guestplan widget embedded; phone 0522 463116 also given.

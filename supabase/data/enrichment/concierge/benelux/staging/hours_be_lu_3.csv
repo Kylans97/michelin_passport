@@ -1,0 +1,133 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0865,La Villa in the Sky,2,2,19:30,01:00,https://www.lavillainthesky.be/contact/,2026-12-04,confirmed,Reservations 19:30 to 21:00; contact page states the restaurant closes at 1 am.
+rest_0865,La Villa in the Sky,3,1,,,https://www.lavillainthesky.be/contact/,2026-12-04,confirmed,"Site gives only a reservation window 12:00 to 13:15 for lunch, no closing time for the lunch service."
+rest_0865,La Villa in the Sky,3,2,19:30,01:00,https://www.lavillainthesky.be/contact/,2026-12-04,confirmed,Reservations 19:30 to 21:00; contact page states the restaurant closes at 1 am.
+rest_0865,La Villa in the Sky,4,1,,,https://www.lavillainthesky.be/contact/,2026-12-04,confirmed,"Site gives only a reservation window 12:00 to 13:15 for lunch, no closing time for the lunch service."
+rest_0865,La Villa in the Sky,4,2,19:30,01:00,https://www.lavillainthesky.be/contact/,2026-12-04,confirmed,Reservations 19:30 to 21:00; contact page states the restaurant closes at 1 am.
+rest_0865,La Villa in the Sky,5,1,,,https://www.lavillainthesky.be/contact/,2026-12-04,confirmed,"Site gives only a reservation window 12:00 to 13:15 for lunch, no closing time for the lunch service."
+rest_0865,La Villa in the Sky,5,2,19:30,01:00,https://www.lavillainthesky.be/contact/,2026-12-04,confirmed,Reservations 19:30 to 21:00; contact page states the restaurant closes at 1 am.
+rest_0865,La Villa in the Sky,6,2,19:30,01:00,https://www.lavillainthesky.be/contact/,2026-12-04,confirmed,Reservations 19:30 to 21:00; contact page states the restaurant closes at 1 am.
+rest_1839,Un Max de Goût,3,1,12:00,13:30,https://www.maxdegout.be/,2026-12-04,confirmed,"Printed under Horaires et conges; times may be the arrival window, no separate closing time stated."
+rest_1839,Un Max de Goût,4,1,12:00,13:30,https://www.maxdegout.be/,2026-12-04,confirmed,"Printed under Horaires et conges; times may be the arrival window, no separate closing time stated."
+rest_1839,Un Max de Goût,5,1,12:00,13:30,https://www.maxdegout.be/,2026-12-04,confirmed,"Printed under Horaires et conges; times may be the arrival window, no separate closing time stated."
+rest_1839,Un Max de Goût,3,2,19:00,20:30,https://www.maxdegout.be/,2026-12-04,confirmed,"Printed under Horaires et conges; times may be the arrival window, no separate closing time stated."
+rest_1839,Un Max de Goût,4,2,19:00,20:30,https://www.maxdegout.be/,2026-12-04,confirmed,"Printed under Horaires et conges; times may be the arrival window, no separate closing time stated."
+rest_1839,Un Max de Goût,5,2,19:00,20:30,https://www.maxdegout.be/,2026-12-04,confirmed,"Printed under Horaires et conges; times may be the arrival window, no separate closing time stated."
+rest_1839,Un Max de Goût,6,2,19:00,20:30,https://www.maxdegout.be/,2026-12-04,confirmed,"Printed under Horaires et conges; times may be the arrival window, no separate closing time stated."
+rest_0827,De Zuidkant,1,1,12:00,16:00,https://www.restaurantdezuidkant.be/,2026-12-04,confirmed,Contact section prints 12u-14u; menu section says arrival until 12:30 and 'smiddags sluiten wij om 16 uur'. Closing time taken from the explicit closing statement.
+rest_0827,De Zuidkant,2,1,12:00,16:00,https://www.restaurantdezuidkant.be/,2026-12-04,confirmed,Contact section prints 12u-14u; menu section says arrival until 12:30 and 'smiddags sluiten wij om 16 uur'. Closing time taken from the explicit closing statement.
+rest_0827,De Zuidkant,5,1,12:00,16:00,https://www.restaurantdezuidkant.be/,2026-12-04,confirmed,Contact section prints 12u-14u; menu section says arrival until 12:30 and 'smiddags sluiten wij om 16 uur'. Closing time taken from the explicit closing statement.
+rest_0827,De Zuidkant,6,1,12:00,16:00,https://www.restaurantdezuidkant.be/,2026-12-04,confirmed,Contact section prints 12u-14u; menu section says arrival until 12:30 and 'smiddags sluiten wij om 16 uur'. Closing time taken from the explicit closing statement.
+rest_0827,De Zuidkant,1,2,19:00,00:00,https://www.restaurantdezuidkant.be/,2026-12-04,confirmed,Contact section prints 19u-21u; menu section says arrival until 19:30 and closing at midnight. Closing time taken from the explicit closing statement.
+rest_0827,De Zuidkant,2,2,19:00,00:00,https://www.restaurantdezuidkant.be/,2026-12-04,confirmed,Contact section prints 19u-21u; menu section says arrival until 19:30 and closing at midnight. Closing time taken from the explicit closing statement.
+rest_0827,De Zuidkant,5,2,19:00,00:00,https://www.restaurantdezuidkant.be/,2026-12-04,confirmed,Contact section prints 19u-21u; menu section says arrival until 19:30 and closing at midnight. Closing time taken from the explicit closing statement.
+rest_0827,De Zuidkant,6,2,19:00,00:00,https://www.restaurantdezuidkant.be/,2026-12-04,confirmed,Contact section prints 19u-21u; menu section says arrival until 19:30 and closing at midnight. Closing time taken from the explicit closing statement.
+rest_0878,Le Beau Rivage by Curtis,2,1,12:00,17:00,https://www.curtismaquet.be/index.php/main-home-restaurant/,2026-12-04,confirmed,Restaurant page prints Midi 12h00 to 13h30; menu PDF says tables must be vacated at 17h. Closing time taken from that statement.
+rest_0878,Le Beau Rivage by Curtis,3,1,12:00,17:00,https://www.curtismaquet.be/index.php/main-home-restaurant/,2026-12-04,confirmed,Restaurant page prints Midi 12h00 to 13h30; menu PDF says tables must be vacated at 17h. Closing time taken from that statement.
+rest_0878,Le Beau Rivage by Curtis,4,1,12:00,17:00,https://www.curtismaquet.be/index.php/main-home-restaurant/,2026-12-04,confirmed,Restaurant page prints Midi 12h00 to 13h30; menu PDF says tables must be vacated at 17h. Closing time taken from that statement.
+rest_0878,Le Beau Rivage by Curtis,5,1,12:00,17:00,https://www.curtismaquet.be/index.php/main-home-restaurant/,2026-12-04,confirmed,Restaurant page prints Midi 12h00 to 13h30; menu PDF says tables must be vacated at 17h. Closing time taken from that statement.
+rest_0878,Le Beau Rivage by Curtis,6,1,12:00,17:00,https://www.curtismaquet.be/index.php/main-home-restaurant/,2026-12-04,confirmed,Restaurant page prints Midi 12h00 to 13h30; menu PDF says tables must be vacated at 17h. Closing time taken from that statement.
+rest_0878,Le Beau Rivage by Curtis,2,2,19:00,01:00,https://www.curtismaquet.be/index.php/main-home-restaurant/,2026-12-04,confirmed,Restaurant page prints Soir 19h00 to 20h30; menu PDF says tables must be vacated at 1h. Closing time taken from that statement.
+rest_0878,Le Beau Rivage by Curtis,3,2,19:00,01:00,https://www.curtismaquet.be/index.php/main-home-restaurant/,2026-12-04,confirmed,Restaurant page prints Soir 19h00 to 20h30; menu PDF says tables must be vacated at 1h. Closing time taken from that statement.
+rest_0878,Le Beau Rivage by Curtis,4,2,19:00,01:00,https://www.curtismaquet.be/index.php/main-home-restaurant/,2026-12-04,confirmed,Restaurant page prints Soir 19h00 to 20h30; menu PDF says tables must be vacated at 1h. Closing time taken from that statement.
+rest_0878,Le Beau Rivage by Curtis,5,2,19:00,01:00,https://www.curtismaquet.be/index.php/main-home-restaurant/,2026-12-04,confirmed,Restaurant page prints Soir 19h00 to 20h30; menu PDF says tables must be vacated at 1h. Closing time taken from that statement.
+rest_0878,Le Beau Rivage by Curtis,6,2,19:00,01:00,https://www.curtismaquet.be/index.php/main-home-restaurant/,2026-12-04,confirmed,Restaurant page prints Soir 19h00 to 20h30; menu PDF says tables must be vacated at 1h. Closing time taken from that statement.
+rest_0844,Subtiel,2,1,12:00,16:00,https://www.subtiel-dining.be/nl/a-la-carte,2026-12-04,confirmed,"A la carte page: 'Zondag, maandag en donderdagavond gesloten' and 'genieten van 12h00 tot 16h00 en van 19h00 tot 23h00'."
+rest_0844,Subtiel,2,2,19:00,23:00,https://www.subtiel-dining.be/nl/a-la-carte,2026-12-04,confirmed,"A la carte page: 'Zondag, maandag en donderdagavond gesloten' and 'genieten van 12h00 tot 16h00 en van 19h00 tot 23h00'."
+rest_0844,Subtiel,3,1,12:00,16:00,https://www.subtiel-dining.be/nl/a-la-carte,2026-12-04,confirmed,"A la carte page: 'Zondag, maandag en donderdagavond gesloten' and 'genieten van 12h00 tot 16h00 en van 19h00 tot 23h00'."
+rest_0844,Subtiel,3,2,19:00,23:00,https://www.subtiel-dining.be/nl/a-la-carte,2026-12-04,confirmed,"A la carte page: 'Zondag, maandag en donderdagavond gesloten' and 'genieten van 12h00 tot 16h00 en van 19h00 tot 23h00'."
+rest_0844,Subtiel,4,1,12:00,16:00,https://www.subtiel-dining.be/nl/a-la-carte,2026-12-04,confirmed,"A la carte page: 'Zondag, maandag en donderdagavond gesloten' and 'genieten van 12h00 tot 16h00 en van 19h00 tot 23h00'. Thursday lunch open under either reading of the closing sentence; Sunday and Monday lunch left out because the sentence may mean only evenings are closed."
+rest_0844,Subtiel,5,1,12:00,16:00,https://www.subtiel-dining.be/nl/a-la-carte,2026-12-04,confirmed,"A la carte page: 'Zondag, maandag en donderdagavond gesloten' and 'genieten van 12h00 tot 16h00 en van 19h00 tot 23h00'."
+rest_0844,Subtiel,5,2,19:00,23:00,https://www.subtiel-dining.be/nl/a-la-carte,2026-12-04,confirmed,"A la carte page: 'Zondag, maandag en donderdagavond gesloten' and 'genieten van 12h00 tot 16h00 en van 19h00 tot 23h00'."
+rest_0844,Subtiel,6,1,12:00,16:00,https://www.subtiel-dining.be/nl/a-la-carte,2026-12-04,confirmed,"A la carte page: 'Zondag, maandag en donderdagavond gesloten' and 'genieten van 12h00 tot 16h00 en van 19h00 tot 23h00'."
+rest_0844,Subtiel,6,2,19:00,23:00,https://www.subtiel-dining.be/nl/a-la-carte,2026-12-04,confirmed,"A la carte page: 'Zondag, maandag en donderdagavond gesloten' and 'genieten van 12h00 tot 16h00 en van 19h00 tot 23h00'."
+rest_0850,Hostellerie Vivendum,1,1,12:00,13:30,https://www.restaurant-vivendum.com/,2026-12-04,confirmed,12u00-13u30 as printed.
+rest_0850,Hostellerie Vivendum,1,2,19:00,20:30,https://www.restaurant-vivendum.com/,2026-12-04,confirmed,19u00-20u30 as printed.
+rest_0850,Hostellerie Vivendum,2,1,12:00,13:30,https://www.restaurant-vivendum.com/,2026-12-04,confirmed,12u00-13u30 as printed.
+rest_0850,Hostellerie Vivendum,2,2,19:00,20:30,https://www.restaurant-vivendum.com/,2026-12-04,confirmed,19u00-20u30 as printed.
+rest_0850,Hostellerie Vivendum,5,1,12:00,13:30,https://www.restaurant-vivendum.com/,2026-12-04,confirmed,12u00-13u30 as printed.
+rest_0850,Hostellerie Vivendum,5,2,19:00,20:30,https://www.restaurant-vivendum.com/,2026-12-04,confirmed,19u00-20u30 as printed.
+rest_0850,Hostellerie Vivendum,6,2,19:00,20:30,https://www.restaurant-vivendum.com/,2026-12-04,confirmed,19u00-20u30 as printed.
+rest_0850,Hostellerie Vivendum,7,1,12:00,13:30,https://www.restaurant-vivendum.com/,2026-12-04,confirmed,12u00-13u30 as printed.
+rest_0850,Hostellerie Vivendum,7,2,19:00,20:30,https://www.restaurant-vivendum.com/,2026-12-04,confirmed,19u00-20u30 as printed.
+rest_0161,Nuance,2,2,19:00,21:00,https://resto-nuance.be/contact/,2026-12-04,confirmed,Contact page: kitchen open 19 to 21 uur for dinner (kitchen hours; guests asked to finish around 00:30).
+rest_0161,Nuance,3,1,12:00,14:00,https://resto-nuance.be/contact/,2026-12-04,confirmed,Contact page: 'Onze keuken is open van 12 tot 14 uur voor de lunch' (kitchen hours; guests asked to finish around 17:00).
+rest_0161,Nuance,3,2,19:00,21:00,https://resto-nuance.be/contact/,2026-12-04,confirmed,Contact page: kitchen open 19 to 21 uur for dinner (kitchen hours; guests asked to finish around 00:30).
+rest_0161,Nuance,4,1,12:00,14:00,https://resto-nuance.be/contact/,2026-12-04,confirmed,Contact page: 'Onze keuken is open van 12 tot 14 uur voor de lunch' (kitchen hours; guests asked to finish around 17:00).
+rest_0161,Nuance,4,2,19:00,21:00,https://resto-nuance.be/contact/,2026-12-04,confirmed,Contact page: kitchen open 19 to 21 uur for dinner (kitchen hours; guests asked to finish around 00:30).
+rest_0161,Nuance,5,1,12:00,14:00,https://resto-nuance.be/contact/,2026-12-04,confirmed,Contact page: 'Onze keuken is open van 12 tot 14 uur voor de lunch' (kitchen hours; guests asked to finish around 17:00).
+rest_0161,Nuance,5,2,19:00,21:00,https://resto-nuance.be/contact/,2026-12-04,confirmed,Contact page: kitchen open 19 to 21 uur for dinner (kitchen hours; guests asked to finish around 00:30).
+rest_0161,Nuance,6,2,19:00,21:00,https://resto-nuance.be/contact/,2026-12-04,confirmed,Contact page: kitchen open 19 to 21 uur for dinner (kitchen hours; guests asked to finish around 00:30).
+rest_0889,Le Grand Verre,4,2,19:00,21:00,https://www.legrandverre.be/,2026-12-04,confirmed,Footer: Jeudi de 19h a 21h (another block says 'a partir de 19h').
+rest_0889,Le Grand Verre,5,1,12:00,14:00,https://www.legrandverre.be/,2026-12-04,confirmed,"Vendredi, samedi et dimanche 12h a 14h."
+rest_0889,Le Grand Verre,6,1,12:00,14:00,https://www.legrandverre.be/,2026-12-04,confirmed,"Vendredi, samedi et dimanche 12h a 14h."
+rest_0889,Le Grand Verre,7,1,12:00,14:00,https://www.legrandverre.be/,2026-12-04,confirmed,"Vendredi, samedi et dimanche 12h a 14h."
+rest_0889,Le Grand Verre,5,2,19:00,21:00,https://www.legrandverre.be/,2026-12-04,confirmed,"Vendredi, samedi et dimanche 19h a 21h."
+rest_0889,Le Grand Verre,6,2,19:00,21:00,https://www.legrandverre.be/,2026-12-04,confirmed,"Vendredi, samedi et dimanche 19h a 21h."
+rest_0889,Le Grand Verre,7,2,19:00,21:00,https://www.legrandverre.be/,2026-12-04,confirmed,"Vendredi, samedi et dimanche 19h a 21h."
+rest_0834,L'air du temps,2,2,,,https://airdutemps.be/contact/,2026-12-04,confirmed,"Contact page gives days only: 'du mardi au samedi soir, ainsi que le jeudi et vendredi midi'; no clock times."
+rest_0834,L'air du temps,3,2,,,https://airdutemps.be/contact/,2026-12-04,confirmed,"Contact page gives days only: 'du mardi au samedi soir, ainsi que le jeudi et vendredi midi'; no clock times."
+rest_0834,L'air du temps,4,2,,,https://airdutemps.be/contact/,2026-12-04,confirmed,"Contact page gives days only: 'du mardi au samedi soir, ainsi que le jeudi et vendredi midi'; no clock times."
+rest_0834,L'air du temps,5,2,,,https://airdutemps.be/contact/,2026-12-04,confirmed,"Contact page gives days only: 'du mardi au samedi soir, ainsi que le jeudi et vendredi midi'; no clock times."
+rest_0834,L'air du temps,6,2,,,https://airdutemps.be/contact/,2026-12-04,confirmed,"Contact page gives days only: 'du mardi au samedi soir, ainsi que le jeudi et vendredi midi'; no clock times."
+rest_0834,L'air du temps,4,1,,,https://airdutemps.be/contact/,2026-12-04,confirmed,"Contact page gives days only: 'du mardi au samedi soir, ainsi que le jeudi et vendredi midi'; no clock times."
+rest_0834,L'air du temps,5,1,,,https://airdutemps.be/contact/,2026-12-04,confirmed,"Contact page gives days only: 'du mardi au samedi soir, ainsi que le jeudi et vendredi midi'; no clock times."
+rest_0812,Hostellerie St-Nicolas,2,1,12:00,13:30,https://hostellerie-stnicolas.com/,2026-12-04,confirmed,12u-13u30 as printed.
+rest_0812,Hostellerie St-Nicolas,4,1,12:00,13:30,https://hostellerie-stnicolas.com/,2026-12-04,confirmed,12u-13u30 as printed.
+rest_0812,Hostellerie St-Nicolas,5,1,12:00,13:30,https://hostellerie-stnicolas.com/,2026-12-04,confirmed,12u-13u30 as printed.
+rest_0812,Hostellerie St-Nicolas,6,1,12:00,13:30,https://hostellerie-stnicolas.com/,2026-12-04,confirmed,12u-13u30 as printed.
+rest_0812,Hostellerie St-Nicolas,2,2,19:00,20:30,https://hostellerie-stnicolas.com/,2026-12-04,confirmed,19u-20u30 as printed.
+rest_0812,Hostellerie St-Nicolas,4,2,19:00,20:30,https://hostellerie-stnicolas.com/,2026-12-04,confirmed,19u-20u30 as printed.
+rest_0812,Hostellerie St-Nicolas,5,2,19:00,20:30,https://hostellerie-stnicolas.com/,2026-12-04,confirmed,19u-20u30 as printed.
+rest_0812,Hostellerie St-Nicolas,6,2,19:00,20:30,https://hostellerie-stnicolas.com/,2026-12-04,confirmed,19u-20u30 as printed.
+rest_0879,La Grange d'Hamois,2,1,,,https://www.lagrangedhamois.be/,2026-12-04,confirmed,"Site gives days only (ouvert midi et soir / le soir), no clock times."
+rest_0879,La Grange d'Hamois,2,2,,,https://www.lagrangedhamois.be/,2026-12-04,confirmed,"Site gives days only (ouvert midi et soir / le soir), no clock times."
+rest_0879,La Grange d'Hamois,3,2,,,https://www.lagrangedhamois.be/,2026-12-04,confirmed,"Site gives days only (ouvert midi et soir / le soir), no clock times."
+rest_0879,La Grange d'Hamois,4,1,,,https://www.lagrangedhamois.be/,2026-12-04,confirmed,"Site gives days only (ouvert midi et soir / le soir), no clock times."
+rest_0879,La Grange d'Hamois,4,2,,,https://www.lagrangedhamois.be/,2026-12-04,confirmed,"Site gives days only (ouvert midi et soir / le soir), no clock times."
+rest_0879,La Grange d'Hamois,5,1,,,https://www.lagrangedhamois.be/,2026-12-04,confirmed,"Site gives days only (ouvert midi et soir / le soir), no clock times."
+rest_0879,La Grange d'Hamois,5,2,,,https://www.lagrangedhamois.be/,2026-12-04,confirmed,"Site gives days only (ouvert midi et soir / le soir), no clock times."
+rest_0879,La Grange d'Hamois,6,2,,,https://www.lagrangedhamois.be/,2026-12-04,confirmed,"Site gives days only (ouvert midi et soir / le soir), no clock times."
+rest_0867,Le Vieux Château,3,1,12:00,14:00,https://www.levieuxchateau.be/,2026-12-04,confirmed,"mer, jeu, ven: 12-14h."
+rest_0867,Le Vieux Château,4,1,12:00,14:00,https://www.levieuxchateau.be/,2026-12-04,confirmed,"mer, jeu, ven: 12-14h."
+rest_0867,Le Vieux Château,5,1,12:00,14:00,https://www.levieuxchateau.be/,2026-12-04,confirmed,"mer, jeu, ven: 12-14h."
+rest_0867,Le Vieux Château,3,2,19:00,21:00,https://www.levieuxchateau.be/,2026-12-04,confirmed,19-21h.
+rest_0867,Le Vieux Château,4,2,19:00,21:00,https://www.levieuxchateau.be/,2026-12-04,confirmed,19-21h.
+rest_0867,Le Vieux Château,5,2,19:00,21:00,https://www.levieuxchateau.be/,2026-12-04,confirmed,19-21h.
+rest_0867,Le Vieux Château,6,2,19:00,21:00,https://www.levieuxchateau.be/,2026-12-04,confirmed,19-21h.
+rest_0872,Le Roannay,3,2,,,https://roannay.be/restaurant/,2026-12-04,confirmed,"Restaurant page gives services only (Mercredi soir, Vendredi midi & soir, Samedi soir, Dimanche midi); no clock times."
+rest_0872,Le Roannay,5,1,,,https://roannay.be/restaurant/,2026-12-04,confirmed,"Restaurant page gives services only (Mercredi soir, Vendredi midi & soir, Samedi soir, Dimanche midi); no clock times."
+rest_0872,Le Roannay,5,2,,,https://roannay.be/restaurant/,2026-12-04,confirmed,"Restaurant page gives services only (Mercredi soir, Vendredi midi & soir, Samedi soir, Dimanche midi); no clock times."
+rest_0872,Le Roannay,6,2,,,https://roannay.be/restaurant/,2026-12-04,confirmed,"Restaurant page gives services only (Mercredi soir, Vendredi midi & soir, Samedi soir, Dimanche midi); no clock times."
+rest_0872,Le Roannay,7,1,,,https://roannay.be/restaurant/,2026-12-04,confirmed,"Restaurant page gives services only (Mercredi soir, Vendredi midi & soir, Samedi soir, Dimanche midi); no clock times."
+rest_0807,La Belle,1,1,12:00,13:00,https://la-belle.be/nl/contact/,2026-12-04,confirmed,Contact page: open van 12 u. to 13:00 u.
+rest_0807,La Belle,1,2,18:30,20:00,https://la-belle.be/nl/contact/,2026-12-04,confirmed,Contact page: open van 18:30 u. to 20:00 u.
+rest_0807,La Belle,5,1,12:00,13:00,https://la-belle.be/nl/contact/,2026-12-04,confirmed,Contact page: open van 12 u. to 13:00 u.
+rest_0807,La Belle,5,2,18:30,20:00,https://la-belle.be/nl/contact/,2026-12-04,confirmed,Contact page: open van 18:30 u. to 20:00 u.
+rest_0807,La Belle,6,2,18:30,20:00,https://la-belle.be/nl/contact/,2026-12-04,confirmed,Contact page: open van 18:30 u. to 20:00 u.
+rest_0807,La Belle,7,1,12:00,13:00,https://la-belle.be/nl/contact/,2026-12-04,confirmed,Contact page: open van 12 u. to 13:00 u.
+rest_0807,La Belle,7,2,18:30,20:00,https://la-belle.be/nl/contact/,2026-12-04,confirmed,Contact page: open van 18:30 u. to 20:00 u.
+rest_0847,De Kristalijn,2,2,18:30,00:00,https://www.dekristalijn.be/praktisch,2026-12-04,confirmed,Praktisch table prints diner 18:30 to 20:00 and the page asks guests to respect 'het sluitingsuur van 24u00'; closing time taken from that statement.
+rest_0847,De Kristalijn,3,1,12:00,13:00,https://www.dekristalijn.be/praktisch,2026-12-04,confirmed,Praktisch table: lunch 12:00 to 13:00 as printed.
+rest_0847,De Kristalijn,3,2,18:30,00:00,https://www.dekristalijn.be/praktisch,2026-12-04,confirmed,Praktisch table prints diner 18:30 to 20:00 and the page asks guests to respect 'het sluitingsuur van 24u00'; closing time taken from that statement.
+rest_0847,De Kristalijn,4,1,12:00,13:00,https://www.dekristalijn.be/praktisch,2026-12-04,confirmed,Praktisch table: lunch 12:00 to 13:00 as printed.
+rest_0847,De Kristalijn,4,2,18:30,00:00,https://www.dekristalijn.be/praktisch,2026-12-04,confirmed,Praktisch table prints diner 18:30 to 20:00 and the page asks guests to respect 'het sluitingsuur van 24u00'; closing time taken from that statement.
+rest_0847,De Kristalijn,5,1,12:00,13:00,https://www.dekristalijn.be/praktisch,2026-12-04,confirmed,Praktisch table: lunch 12:00 to 13:00 as printed.
+rest_0847,De Kristalijn,5,2,18:30,00:00,https://www.dekristalijn.be/praktisch,2026-12-04,confirmed,Praktisch table prints diner 18:30 to 20:00 and the page asks guests to respect 'het sluitingsuur van 24u00'; closing time taken from that statement.
+rest_0847,De Kristalijn,6,2,18:30,00:00,https://www.dekristalijn.be/praktisch,2026-12-04,confirmed,Praktisch table prints diner 18:30 to 20:00 and the page asks guests to respect 'het sluitingsuur van 24u00'; closing time taken from that statement.
+rest_0853,La Botte,1,1,12:00,13:30,https://labotte.be/,2026-12-04,confirmed,Lunch: 12u00 to 13u30 as printed.
+rest_0853,La Botte,1,2,18:30,00:00,https://labotte.be/,2026-12-04,confirmed,Diner printed as 18u30 to 20u30 '(gesloten om 00u00)'; closing time taken from that statement.
+rest_0853,La Botte,4,1,12:00,13:30,https://labotte.be/,2026-12-04,confirmed,Lunch: 12u00 to 13u30 as printed.
+rest_0853,La Botte,4,2,18:30,00:00,https://labotte.be/,2026-12-04,confirmed,Diner printed as 18u30 to 20u30 '(gesloten om 00u00)'; closing time taken from that statement.
+rest_0853,La Botte,5,1,12:00,13:30,https://labotte.be/,2026-12-04,confirmed,Lunch: 12u00 to 13u30 as printed.
+rest_0853,La Botte,5,2,18:30,00:00,https://labotte.be/,2026-12-04,confirmed,Diner printed as 18u30 to 20u30 '(gesloten om 00u00)'; closing time taken from that statement.
+rest_0853,La Botte,6,2,18:30,00:00,https://labotte.be/,2026-12-04,confirmed,Diner printed as 18u30 to 20u30 '(gesloten om 00u00)'; closing time taken from that statement.
+rest_0853,La Botte,7,1,12:00,13:30,https://labotte.be/,2026-12-04,confirmed,Lunch: 12u00 to 13u30 as printed.
+rest_0823,Moscou by Danny Horseele,2,1,12:00,13:30,https://www.restaurantmoscou.be/,2026-12-04,confirmed,12u00-13u30 as printed.
+rest_0823,Moscou by Danny Horseele,3,1,12:00,13:30,https://www.restaurantmoscou.be/,2026-12-04,confirmed,12u00-13u30 as printed.
+rest_0823,Moscou by Danny Horseele,4,1,12:00,13:30,https://www.restaurantmoscou.be/,2026-12-04,confirmed,12u00-13u30 as printed.
+rest_0823,Moscou by Danny Horseele,5,1,12:00,13:30,https://www.restaurantmoscou.be/,2026-12-04,confirmed,12u00-13u30 as printed.
+rest_0823,Moscou by Danny Horseele,2,2,19:00,20:30,https://www.restaurantmoscou.be/,2026-12-04,confirmed,19u00-20u30 as printed.
+rest_0823,Moscou by Danny Horseele,3,2,19:00,20:30,https://www.restaurantmoscou.be/,2026-12-04,confirmed,19u00-20u30 as printed.
+rest_0823,Moscou by Danny Horseele,4,2,19:00,20:30,https://www.restaurantmoscou.be/,2026-12-04,confirmed,19u00-20u30 as printed.
+rest_0823,Moscou by Danny Horseele,5,2,19:00,20:30,https://www.restaurantmoscou.be/,2026-12-04,confirmed,19u00-20u30 as printed.

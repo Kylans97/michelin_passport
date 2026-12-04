@@ -1,0 +1,29 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0068,Monarh,3,1,,,https://www.monarh.nl/,2026-12-04,confirmed,"Footer says lunch Wednesday to Friday 12:00 to 14:00, but the business lunch page on the same site says 12.00 to 14.30. Conflicting, times left empty."
+rest_0068,Monarh,4,1,,,https://www.monarh.nl/,2026-12-04,confirmed,"Footer says lunch Wednesday to Friday 12:00 to 14:00, but the business lunch page on the same site says 12.00 to 14.30. Conflicting, times left empty."
+rest_0068,Monarh,5,1,,,https://www.monarh.nl/,2026-12-04,confirmed,"Footer says lunch Wednesday to Friday 12:00 to 14:00, but the business lunch page on the same site says 12.00 to 14.30. Conflicting, times left empty."
+rest_0068,Monarh,2,2,,,https://www.monarh.nl/,2026-12-04,confirmed,"Dinner Tuesday to Saturday vanaf 18:00, no closing time printed."
+rest_0068,Monarh,3,2,,,https://www.monarh.nl/,2026-12-04,confirmed,"Dinner Tuesday to Saturday vanaf 18:00, no closing time printed."
+rest_0068,Monarh,4,2,,,https://www.monarh.nl/,2026-12-04,confirmed,"Dinner Tuesday to Saturday vanaf 18:00, no closing time printed."
+rest_0068,Monarh,5,2,,,https://www.monarh.nl/,2026-12-04,confirmed,"Dinner Tuesday to Saturday vanaf 18:00, no closing time printed."
+rest_0068,Monarh,6,2,,,https://www.monarh.nl/,2026-12-04,confirmed,"Dinner Tuesday to Saturday vanaf 18:00, no closing time printed."
+rest_0036,De Leuf,4,1,,,https://deleuf.nl/contact/,2026-12-04,confirmed,"Site prints 12.00-13.00 (lunch), which reads as an arrival window, not a closing time. Times left empty."
+rest_0036,De Leuf,5,1,,,https://deleuf.nl/contact/,2026-12-04,confirmed,"Site prints 12.00-13.00 (lunch), which reads as an arrival window, not a closing time. Times left empty."
+rest_0036,De Leuf,6,1,,,https://deleuf.nl/contact/,2026-12-04,confirmed,"Site prints 12.00-13.00 (lunch), which reads as an arrival window, not a closing time. Times left empty."
+rest_0036,De Leuf,2,2,,,https://deleuf.nl/contact/,2026-12-04,confirmed,"Dinner vanaf 18.30, no closing time printed."
+rest_0036,De Leuf,4,2,,,https://deleuf.nl/contact/,2026-12-04,confirmed,"Dinner vanaf 18.30, no closing time printed."
+rest_0036,De Leuf,5,2,,,https://deleuf.nl/contact/,2026-12-04,confirmed,"Dinner vanaf 18.30, no closing time printed."
+rest_0036,De Leuf,6,2,,,https://deleuf.nl/contact/,2026-12-04,confirmed,"Dinner vanaf 18.30, no closing time printed."
+rest_0064,Maeve,5,1,12:00,16:30,https://restaurantmaeve.nl/contact/,2026-12-04,confirmed,Arrival 12:00 to 13:00; site states Maeve closes at 16.30 after lunch.
+rest_0064,Maeve,6,1,12:00,16:30,https://restaurantmaeve.nl/contact/,2026-12-04,confirmed,Arrival 12:00 to 13:00; site states Maeve closes at 16.30 after lunch.
+rest_0064,Maeve,2,2,18:30,00:00,https://restaurantmaeve.nl/contact/,2026-12-04,confirmed,Arrival 18:30 to 19:30; site states Maeve closes at 24.00 after dinner.
+rest_0064,Maeve,3,2,18:30,00:00,https://restaurantmaeve.nl/contact/,2026-12-04,confirmed,Arrival 18:30 to 19:30; site states Maeve closes at 24.00 after dinner.
+rest_0064,Maeve,4,2,18:30,00:00,https://restaurantmaeve.nl/contact/,2026-12-04,confirmed,Arrival 18:30 to 19:30; site states Maeve closes at 24.00 after dinner.
+rest_0064,Maeve,5,2,18:30,00:00,https://restaurantmaeve.nl/contact/,2026-12-04,confirmed,Arrival 18:30 to 19:30; site states Maeve closes at 24.00 after dinner.
+rest_0064,Maeve,6,2,18:30,00:00,https://restaurantmaeve.nl/contact/,2026-12-04,confirmed,Arrival 18:30 to 19:30; site states Maeve closes at 24.00 after dinner.
+rest_1396,Ambrozijn,5,1,,,https://www.restaurantambrozijn.nl/,2026-12-04,confirmed,"Site gives lunch arrival window 12:00 to 13:00 only, no closing time. Separate Wine and Bites service Mon, Thu to Sun 15:00 to 17:30 not recorded as a slot."
+rest_1396,Ambrozijn,6,1,,,https://www.restaurantambrozijn.nl/,2026-12-04,confirmed,"Site gives lunch arrival window 12:00 to 13:00 only, no closing time. Separate Wine and Bites service Mon, Thu to Sun 15:00 to 17:30 not recorded as a slot."
+rest_1396,Ambrozijn,3,2,,,https://www.restaurantambrozijn.nl/,2026-12-04,confirmed,"Site gives dinner arrival window 18:30 to 19:30 only, no closing time."
+rest_1396,Ambrozijn,4,2,,,https://www.restaurantambrozijn.nl/,2026-12-04,confirmed,"Site gives dinner arrival window 18:30 to 19:30 only, no closing time."
+rest_1396,Ambrozijn,5,2,,,https://www.restaurantambrozijn.nl/,2026-12-04,confirmed,"Site gives dinner arrival window 18:30 to 19:30 only, no closing time."
+rest_1396,Ambrozijn,6,2,,,https://www.restaurantambrozijn.nl/,2026-12-04,confirmed,"Site gives dinner arrival window 18:30 to 19:30 only, no closing time."

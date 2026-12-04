@@ -1,0 +1,159 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0293,Fields by René Mathieu,3,1,,,https://www.airfield.lu/fields-restaurant/,2026-12-04,confirmed,Site says Wed to Sat open for lunch and dinner without clock times.
+rest_0293,Fields by René Mathieu,4,1,,,https://www.airfield.lu/fields-restaurant/,2026-12-04,confirmed,Site says Wed to Sat open for lunch and dinner without clock times.
+rest_0293,Fields by René Mathieu,5,1,,,https://www.airfield.lu/fields-restaurant/,2026-12-04,confirmed,Site says Wed to Sat open for lunch and dinner without clock times.
+rest_0293,Fields by René Mathieu,6,1,,,https://www.airfield.lu/fields-restaurant/,2026-12-04,confirmed,Site says Wed to Sat open for lunch and dinner without clock times.
+rest_0293,Fields by René Mathieu,3,2,,,https://www.airfield.lu/fields-restaurant/,2026-12-04,confirmed,Site says Wed to Sat open for lunch and dinner without clock times.
+rest_0293,Fields by René Mathieu,4,2,,,https://www.airfield.lu/fields-restaurant/,2026-12-04,confirmed,Site says Wed to Sat open for lunch and dinner without clock times.
+rest_0293,Fields by René Mathieu,5,2,,,https://www.airfield.lu/fields-restaurant/,2026-12-04,confirmed,Site says Wed to Sat open for lunch and dinner without clock times.
+rest_0293,Fields by René Mathieu,6,2,,,https://www.airfield.lu/fields-restaurant/,2026-12-04,confirmed,Site says Wed to Sat open for lunch and dinner without clock times.
+rest_0293,Fields by René Mathieu,7,1,,,https://www.airfield.lu/fields-restaurant/,2026-12-04,confirmed,"Site says Sunday open for lunch two Sundays per month, no times and no dates given."
+rest_0286,Louis Linster,3,2,19:00,00:00,https://louis-linster.lu/fr/,2026-12-04,confirmed,Closes at midnight; last order 20:00.
+rest_0286,Louis Linster,4,2,19:00,00:00,https://louis-linster.lu/fr/,2026-12-04,confirmed,Closes at midnight; last order 20:00.
+rest_0286,Louis Linster,5,2,19:00,00:00,https://louis-linster.lu/fr/,2026-12-04,confirmed,Closes at midnight; last order 20:00.
+rest_0286,Louis Linster,6,2,19:00,00:00,https://louis-linster.lu/fr/,2026-12-04,confirmed,Closes at midnight; last order 20:00.
+rest_0286,Louis Linster,7,1,12:00,16:30,https://louis-linster.lu/fr/,2026-12-04,confirmed,Last order 13:00.
+rest_0286,Louis Linster,7,2,19:00,00:00,https://louis-linster.lu/fr/,2026-12-04,confirmed,Closes at midnight; last order 20:00.
+rest_0294,Archibald De Prince,4,2,,,https://www.archibalddeprince.lu/contact/,2026-12-04,confirmed,"Site says open from Thursday evening to Sunday evening inclusive, no clock times; whether lunch is served Friday to Sunday is not stated. Annual closures for 2027 listed."
+rest_0294,Archibald De Prince,5,2,,,https://www.archibalddeprince.lu/contact/,2026-12-04,confirmed,"Site says open from Thursday evening to Sunday evening inclusive, no clock times; whether lunch is served Friday to Sunday is not stated. Annual closures for 2027 listed."
+rest_0294,Archibald De Prince,6,2,,,https://www.archibalddeprince.lu/contact/,2026-12-04,confirmed,"Site says open from Thursday evening to Sunday evening inclusive, no clock times; whether lunch is served Friday to Sunday is not stated. Annual closures for 2027 listed."
+rest_0294,Archibald De Prince,7,2,,,https://www.archibalddeprince.lu/contact/,2026-12-04,confirmed,"Site says open from Thursday evening to Sunday evening inclusive, no clock times; whether lunch is served Friday to Sunday is not stated. Annual closures for 2027 listed."
+rest_0295,Grünewald Chef's Table,2,2,,,https://gct.lu/,2026-12-04,confirmed,"Dinner Tuesday to Saturday; site gives only an arrival window of 19:30 to 19:45, no closing time."
+rest_0295,Grünewald Chef's Table,3,2,,,https://gct.lu/,2026-12-04,confirmed,"Dinner Tuesday to Saturday; site gives only an arrival window of 19:30 to 19:45, no closing time."
+rest_0295,Grünewald Chef's Table,4,2,,,https://gct.lu/,2026-12-04,confirmed,"Dinner Tuesday to Saturday; site gives only an arrival window of 19:30 to 19:45, no closing time."
+rest_0295,Grünewald Chef's Table,5,2,,,https://gct.lu/,2026-12-04,confirmed,"Dinner Tuesday to Saturday; site gives only an arrival window of 19:30 to 19:45, no closing time."
+rest_0295,Grünewald Chef's Table,6,2,,,https://gct.lu/,2026-12-04,confirmed,"Dinner Tuesday to Saturday; site gives only an arrival window of 19:30 to 19:45, no closing time."
+rest_0291,La Villa de Camille et Julien,2,1,12:00,13:45,https://www.lavilla.lu/fr,2026-12-04,confirmed,
+rest_0291,La Villa de Camille et Julien,3,1,12:00,13:45,https://www.lavilla.lu/fr,2026-12-04,confirmed,
+rest_0291,La Villa de Camille et Julien,4,1,12:00,13:45,https://www.lavilla.lu/fr,2026-12-04,confirmed,
+rest_0291,La Villa de Camille et Julien,5,1,12:00,13:45,https://www.lavilla.lu/fr,2026-12-04,confirmed,
+rest_0291,La Villa de Camille et Julien,6,1,12:00,13:45,https://www.lavilla.lu/fr,2026-12-04,confirmed,
+rest_0291,La Villa de Camille et Julien,2,2,19:00,20:45,https://www.lavilla.lu/fr,2026-12-04,confirmed,
+rest_0291,La Villa de Camille et Julien,3,2,19:00,20:45,https://www.lavilla.lu/fr,2026-12-04,confirmed,
+rest_0291,La Villa de Camille et Julien,4,2,19:00,20:45,https://www.lavilla.lu/fr,2026-12-04,confirmed,
+rest_0291,La Villa de Camille et Julien,5,2,19:00,20:45,https://www.lavilla.lu/fr,2026-12-04,confirmed,
+rest_0291,La Villa de Camille et Julien,6,2,19:00,20:45,https://www.lavilla.lu/fr,2026-12-04,confirmed,
+rest_1368,Le Lys,2,2,18:30,20:30,https://villapetrusse.lu/fr/restaurant-le-lys.html,2026-12-04,confirmed,
+rest_1368,Le Lys,3,2,18:30,20:30,https://villapetrusse.lu/fr/restaurant-le-lys.html,2026-12-04,confirmed,
+rest_1368,Le Lys,4,2,18:30,20:30,https://villapetrusse.lu/fr/restaurant-le-lys.html,2026-12-04,confirmed,
+rest_1368,Le Lys,5,2,18:30,20:30,https://villapetrusse.lu/fr/restaurant-le-lys.html,2026-12-04,confirmed,
+rest_1368,Le Lys,6,2,18:30,20:30,https://villapetrusse.lu/fr/restaurant-le-lys.html,2026-12-04,confirmed,
+rest_0289,Mosconi,2,1,12:00,16:00,https://www.mosconi.lu/,2026-12-04,confirmed,
+rest_0289,Mosconi,3,1,12:00,16:00,https://www.mosconi.lu/,2026-12-04,confirmed,
+rest_0289,Mosconi,4,1,12:00,16:00,https://www.mosconi.lu/,2026-12-04,confirmed,
+rest_0289,Mosconi,5,1,12:00,16:00,https://www.mosconi.lu/,2026-12-04,confirmed,
+rest_0289,Mosconi,2,2,19:00,00:00,https://www.mosconi.lu/,2026-12-04,confirmed,Closes at midnight.
+rest_0289,Mosconi,3,2,19:00,00:00,https://www.mosconi.lu/,2026-12-04,confirmed,Closes at midnight.
+rest_0289,Mosconi,4,2,19:00,00:00,https://www.mosconi.lu/,2026-12-04,confirmed,Closes at midnight.
+rest_0289,Mosconi,5,2,19:00,00:00,https://www.mosconi.lu/,2026-12-04,confirmed,Closes at midnight.
+rest_0289,Mosconi,6,2,19:00,00:00,https://www.mosconi.lu/,2026-12-04,confirmed,Closes at midnight.
+rest_0290,Ryôdô,4,1,12:00,13:30,https://ryodoes.com/,2026-12-04,confirmed,Closed 23 December to 7 January.
+rest_0290,Ryôdô,5,1,12:00,13:30,https://ryodoes.com/,2026-12-04,confirmed,Closed 23 December to 7 January.
+rest_0290,Ryôdô,6,1,12:00,13:30,https://ryodoes.com/,2026-12-04,confirmed,Closed 23 December to 7 January.
+rest_0290,Ryôdô,2,2,19:00,20:30,https://ryodoes.com/,2026-12-04,confirmed,Closed 23 December to 7 January.
+rest_0290,Ryôdô,3,2,19:00,20:30,https://ryodoes.com/,2026-12-04,confirmed,Closed 23 December to 7 January.
+rest_0290,Ryôdô,4,2,19:00,20:30,https://ryodoes.com/,2026-12-04,confirmed,Closed 23 December to 7 January.
+rest_0290,Ryôdô,5,2,19:00,20:30,https://ryodoes.com/,2026-12-04,confirmed,Closed 23 December to 7 January.
+rest_0290,Ryôdô,6,2,19:00,20:30,https://ryodoes.com/,2026-12-04,confirmed,Closed 23 December to 7 January.
+rest_0285,Ma langue sourit,2,1,12:00,16:00,https://www.mls.lu/fr/,2026-12-04,confirmed,
+rest_0285,Ma langue sourit,3,1,12:00,16:00,https://www.mls.lu/fr/,2026-12-04,confirmed,
+rest_0285,Ma langue sourit,4,1,12:00,16:00,https://www.mls.lu/fr/,2026-12-04,confirmed,
+rest_0285,Ma langue sourit,5,1,12:00,16:00,https://www.mls.lu/fr/,2026-12-04,confirmed,
+rest_0285,Ma langue sourit,6,1,12:00,16:00,https://www.mls.lu/fr/,2026-12-04,confirmed,
+rest_0285,Ma langue sourit,2,2,19:00,00:00,https://www.mls.lu/fr/,2026-12-04,confirmed,Closes at midnight.
+rest_0285,Ma langue sourit,3,2,19:00,00:00,https://www.mls.lu/fr/,2026-12-04,confirmed,Closes at midnight.
+rest_0285,Ma langue sourit,4,2,19:00,00:00,https://www.mls.lu/fr/,2026-12-04,confirmed,Closes at midnight.
+rest_0285,Ma langue sourit,5,2,19:00,00:00,https://www.mls.lu/fr/,2026-12-04,confirmed,Closes at midnight.
+rest_0285,Ma langue sourit,6,2,19:00,00:00,https://www.mls.lu/fr/,2026-12-04,confirmed,Closes at midnight.
+rest_0288,Fani,2,1,12:00,16:00,https://fani.lu/contact/,2026-12-04,confirmed,Order taking hours; last order 13:30. Closed Sunday and Monday all day.
+rest_0288,Fani,3,1,12:00,16:00,https://fani.lu/contact/,2026-12-04,confirmed,Order taking hours; last order 13:30. Closed Sunday and Monday all day.
+rest_0288,Fani,4,1,12:00,16:00,https://fani.lu/contact/,2026-12-04,confirmed,Order taking hours; last order 13:30. Closed Sunday and Monday all day.
+rest_0288,Fani,5,1,12:00,16:00,https://fani.lu/contact/,2026-12-04,confirmed,Order taking hours; last order 13:30. Closed Sunday and Monday all day.
+rest_0288,Fani,6,1,12:00,16:00,https://fani.lu/contact/,2026-12-04,confirmed,Order taking hours; last order 13:30. Closed Sunday and Monday all day.
+rest_0288,Fani,2,2,19:00,00:00,https://fani.lu/contact/,2026-12-04,confirmed,Order taking hours printed as 19h to 24h; last order 20:30.
+rest_0288,Fani,3,2,19:00,00:00,https://fani.lu/contact/,2026-12-04,confirmed,Order taking hours printed as 19h to 24h; last order 20:30.
+rest_0288,Fani,4,2,19:00,00:00,https://fani.lu/contact/,2026-12-04,confirmed,Order taking hours printed as 19h to 24h; last order 20:30.
+rest_0288,Fani,5,2,19:00,00:00,https://fani.lu/contact/,2026-12-04,confirmed,Order taking hours printed as 19h to 24h; last order 20:30.
+rest_0288,Fani,6,2,19:00,00:00,https://fani.lu/contact/,2026-12-04,confirmed,Order taking hours printed as 19h to 24h; last order 20:30.
+rest_0287,Guillou Campagne,3,1,,,https://www.guilloucampagne.lu/infos-pratiques,2026-12-04,confirmed,"Site says open Wednesday to Sunday for lunch and dinner, no clock times."
+rest_0287,Guillou Campagne,4,1,,,https://www.guilloucampagne.lu/infos-pratiques,2026-12-04,confirmed,"Site says open Wednesday to Sunday for lunch and dinner, no clock times."
+rest_0287,Guillou Campagne,5,1,,,https://www.guilloucampagne.lu/infos-pratiques,2026-12-04,confirmed,"Site says open Wednesday to Sunday for lunch and dinner, no clock times."
+rest_0287,Guillou Campagne,6,1,,,https://www.guilloucampagne.lu/infos-pratiques,2026-12-04,confirmed,"Site says open Wednesday to Sunday for lunch and dinner, no clock times."
+rest_0287,Guillou Campagne,7,1,,,https://www.guilloucampagne.lu/infos-pratiques,2026-12-04,confirmed,"Site says open Wednesday to Sunday for lunch and dinner, no clock times."
+rest_0287,Guillou Campagne,3,2,,,https://www.guilloucampagne.lu/infos-pratiques,2026-12-04,confirmed,"Site says open Wednesday to Sunday for lunch and dinner, no clock times."
+rest_0287,Guillou Campagne,4,2,,,https://www.guilloucampagne.lu/infos-pratiques,2026-12-04,confirmed,"Site says open Wednesday to Sunday for lunch and dinner, no clock times."
+rest_0287,Guillou Campagne,5,2,,,https://www.guilloucampagne.lu/infos-pratiques,2026-12-04,confirmed,"Site says open Wednesday to Sunday for lunch and dinner, no clock times."
+rest_0287,Guillou Campagne,6,2,,,https://www.guilloucampagne.lu/infos-pratiques,2026-12-04,confirmed,"Site says open Wednesday to Sunday for lunch and dinner, no clock times."
+rest_0287,Guillou Campagne,7,2,,,https://www.guilloucampagne.lu/infos-pratiques,2026-12-04,confirmed,"Site says open Wednesday to Sunday for lunch and dinner, no clock times."
+rest_0292,Apdikt,2,2,,,https://www.restaurantapdikt.lu/rsvp,2026-12-04,confirmed,"Tuesday to Saturday; only an arrival window 19:15 to 19:45, no closing time. Closed 18 to 27 October and 23 to 25 December."
+rest_0292,Apdikt,3,2,,,https://www.restaurantapdikt.lu/rsvp,2026-12-04,confirmed,"Tuesday to Saturday; only an arrival window 19:15 to 19:45, no closing time. Closed 18 to 27 October and 23 to 25 December."
+rest_0292,Apdikt,4,2,,,https://www.restaurantapdikt.lu/rsvp,2026-12-04,confirmed,"Tuesday to Saturday; only an arrival window 19:15 to 19:45, no closing time. Closed 18 to 27 October and 23 to 25 December."
+rest_0292,Apdikt,5,2,,,https://www.restaurantapdikt.lu/rsvp,2026-12-04,confirmed,"Tuesday to Saturday; only an arrival window 19:15 to 19:45, no closing time. Closed 18 to 27 October and 23 to 25 December."
+rest_0292,Apdikt,6,2,,,https://www.restaurantapdikt.lu/rsvp,2026-12-04,confirmed,"Tuesday to Saturday; only an arrival window 19:15 to 19:45, no closing time. Closed 18 to 27 October and 23 to 25 December."
+rest_0809,Kelderman,3,1,12:00,14:00,https://visrestaurant-kelderman.be/?page_id=18,2026-12-04,confirmed,Closed on public holidays and the first three weeks of September.
+rest_0809,Kelderman,4,1,12:00,14:00,https://visrestaurant-kelderman.be/?page_id=18,2026-12-04,confirmed,Closed on public holidays and the first three weeks of September.
+rest_0809,Kelderman,5,1,12:00,14:00,https://visrestaurant-kelderman.be/?page_id=18,2026-12-04,confirmed,Closed on public holidays and the first three weeks of September.
+rest_0809,Kelderman,6,1,12:00,14:00,https://visrestaurant-kelderman.be/?page_id=18,2026-12-04,confirmed,Closed on public holidays and the first three weeks of September.
+rest_0809,Kelderman,3,2,19:00,21:00,https://visrestaurant-kelderman.be/?page_id=18,2026-12-04,confirmed,Closed on public holidays and the first three weeks of September.
+rest_0809,Kelderman,4,2,19:00,21:00,https://visrestaurant-kelderman.be/?page_id=18,2026-12-04,confirmed,Closed on public holidays and the first three weeks of September.
+rest_0809,Kelderman,5,2,19:00,21:00,https://visrestaurant-kelderman.be/?page_id=18,2026-12-04,confirmed,Closed on public holidays and the first three weeks of September.
+rest_0809,Kelderman,6,2,19:00,21:00,https://visrestaurant-kelderman.be/?page_id=18,2026-12-04,confirmed,Closed on public holidays and the first three weeks of September.
+rest_0802,'t Fornuis,1,1,,,https://fornuisantwerpen.be/,2026-12-04,confirmed,"Site says Monday to Friday lunch and dinner, no clock times; weekend closed."
+rest_0802,'t Fornuis,2,1,,,https://fornuisantwerpen.be/,2026-12-04,confirmed,"Site says Monday to Friday lunch and dinner, no clock times; weekend closed."
+rest_0802,'t Fornuis,3,1,,,https://fornuisantwerpen.be/,2026-12-04,confirmed,"Site says Monday to Friday lunch and dinner, no clock times; weekend closed."
+rest_0802,'t Fornuis,4,1,,,https://fornuisantwerpen.be/,2026-12-04,confirmed,"Site says Monday to Friday lunch and dinner, no clock times; weekend closed."
+rest_0802,'t Fornuis,5,1,,,https://fornuisantwerpen.be/,2026-12-04,confirmed,"Site says Monday to Friday lunch and dinner, no clock times; weekend closed."
+rest_0802,'t Fornuis,1,2,,,https://fornuisantwerpen.be/,2026-12-04,confirmed,"Site says Monday to Friday lunch and dinner, no clock times; weekend closed."
+rest_0802,'t Fornuis,2,2,,,https://fornuisantwerpen.be/,2026-12-04,confirmed,"Site says Monday to Friday lunch and dinner, no clock times; weekend closed."
+rest_0802,'t Fornuis,3,2,,,https://fornuisantwerpen.be/,2026-12-04,confirmed,"Site says Monday to Friday lunch and dinner, no clock times; weekend closed."
+rest_0802,'t Fornuis,4,2,,,https://fornuisantwerpen.be/,2026-12-04,confirmed,"Site says Monday to Friday lunch and dinner, no clock times; weekend closed."
+rest_0802,'t Fornuis,5,2,,,https://fornuisantwerpen.be/,2026-12-04,confirmed,"Site says Monday to Friday lunch and dinner, no clock times; weekend closed."
+rest_0795,Bistrot du Nord,1,1,12:00,14:00,https://www.bistrotdunord.be/,2026-12-04,confirmed,"Wednesday, Saturday and Sunday closed."
+rest_0795,Bistrot du Nord,2,1,12:00,14:00,https://www.bistrotdunord.be/,2026-12-04,confirmed,"Wednesday, Saturday and Sunday closed."
+rest_0795,Bistrot du Nord,4,1,12:00,14:00,https://www.bistrotdunord.be/,2026-12-04,confirmed,"Wednesday, Saturday and Sunday closed."
+rest_0795,Bistrot du Nord,5,1,12:00,14:00,https://www.bistrotdunord.be/,2026-12-04,confirmed,"Wednesday, Saturday and Sunday closed."
+rest_0795,Bistrot du Nord,1,2,19:00,21:00,https://www.bistrotdunord.be/,2026-12-04,confirmed,"Wednesday, Saturday and Sunday closed."
+rest_0795,Bistrot du Nord,2,2,19:00,21:00,https://www.bistrotdunord.be/,2026-12-04,confirmed,"Wednesday, Saturday and Sunday closed."
+rest_0795,Bistrot du Nord,4,2,19:00,21:00,https://www.bistrotdunord.be/,2026-12-04,confirmed,"Wednesday, Saturday and Sunday closed."
+rest_0795,Bistrot du Nord,5,2,19:00,21:00,https://www.bistrotdunord.be/,2026-12-04,confirmed,"Wednesday, Saturday and Sunday closed."
+rest_0797,Fine Fleur,3,1,12:00,13:30,https://www.restaurantfinefleur.be/en,2026-12-04,confirmed,
+rest_0797,Fine Fleur,4,1,12:00,13:30,https://www.restaurantfinefleur.be/en,2026-12-04,confirmed,
+rest_0797,Fine Fleur,5,1,12:00,13:30,https://www.restaurantfinefleur.be/en,2026-12-04,confirmed,
+rest_0797,Fine Fleur,6,1,12:00,13:30,https://www.restaurantfinefleur.be/en,2026-12-04,confirmed,
+rest_0797,Fine Fleur,3,2,18:30,20:00,https://www.restaurantfinefleur.be/en,2026-12-04,confirmed,
+rest_0797,Fine Fleur,4,2,18:30,20:00,https://www.restaurantfinefleur.be/en,2026-12-04,confirmed,
+rest_0797,Fine Fleur,5,2,18:30,20:00,https://www.restaurantfinefleur.be/en,2026-12-04,confirmed,
+rest_0797,Fine Fleur,6,2,18:30,20:00,https://www.restaurantfinefleur.be/en,2026-12-04,confirmed,
+rest_0159,Hertog Jan at Botanic,2,1,,,https://hertog-jan.com/,2026-12-04,confirmed,"Open two weeks per month in 2026 (10 to 21 November, 8 to 19 December); only an arrival window 12:00 to 13:15. From 2027 lunch only Friday and Saturday."
+rest_0159,Hertog Jan at Botanic,3,1,,,https://hertog-jan.com/,2026-12-04,confirmed,"Open two weeks per month in 2026 (10 to 21 November, 8 to 19 December); only an arrival window 12:00 to 13:15. From 2027 lunch only Friday and Saturday."
+rest_0159,Hertog Jan at Botanic,4,1,,,https://hertog-jan.com/,2026-12-04,confirmed,"Open two weeks per month in 2026 (10 to 21 November, 8 to 19 December); only an arrival window 12:00 to 13:15. From 2027 lunch only Friday and Saturday."
+rest_0159,Hertog Jan at Botanic,5,1,,,https://hertog-jan.com/,2026-12-04,confirmed,"Open two weeks per month in 2026 (10 to 21 November, 8 to 19 December); only an arrival window 12:00 to 13:15. From 2027 lunch only Friday and Saturday."
+rest_0159,Hertog Jan at Botanic,6,1,,,https://hertog-jan.com/,2026-12-04,confirmed,"Open two weeks per month in 2026 (10 to 21 November, 8 to 19 December); only an arrival window 12:00 to 13:15. From 2027 lunch only Friday and Saturday."
+rest_0159,Hertog Jan at Botanic,2,2,,,https://hertog-jan.com/,2026-12-04,confirmed,"Open two weeks per month in 2026 (10 to 21 November, 8 to 19 December); only an arrival window 19:00 to 20:15. From 2027 dinner Tuesday to Saturday with listed closures."
+rest_0159,Hertog Jan at Botanic,3,2,,,https://hertog-jan.com/,2026-12-04,confirmed,"Open two weeks per month in 2026 (10 to 21 November, 8 to 19 December); only an arrival window 19:00 to 20:15. From 2027 dinner Tuesday to Saturday with listed closures."
+rest_0159,Hertog Jan at Botanic,4,2,,,https://hertog-jan.com/,2026-12-04,confirmed,"Open two weeks per month in 2026 (10 to 21 November, 8 to 19 December); only an arrival window 19:00 to 20:15. From 2027 dinner Tuesday to Saturday with listed closures."
+rest_0159,Hertog Jan at Botanic,5,2,,,https://hertog-jan.com/,2026-12-04,confirmed,"Open two weeks per month in 2026 (10 to 21 November, 8 to 19 December); only an arrival window 19:00 to 20:15. From 2027 dinner Tuesday to Saturday with listed closures."
+rest_0159,Hertog Jan at Botanic,6,2,,,https://hertog-jan.com/,2026-12-04,confirmed,"Open two weeks per month in 2026 (10 to 21 November, 8 to 19 December); only an arrival window 19:00 to 20:15. From 2027 dinner Tuesday to Saturday with listed closures."
+rest_0798,Kommilfoo,4,1,12:00,13:30,https://www.restaurantkommilfoo.be/nl/contact,2026-12-04,confirmed,
+rest_0798,Kommilfoo,5,1,12:00,13:30,https://www.restaurantkommilfoo.be/nl/contact,2026-12-04,confirmed,
+rest_0798,Kommilfoo,3,2,19:00,20:30,https://www.restaurantkommilfoo.be/nl/contact,2026-12-04,confirmed,
+rest_0798,Kommilfoo,4,2,19:00,20:30,https://www.restaurantkommilfoo.be/nl/contact,2026-12-04,confirmed,
+rest_0798,Kommilfoo,5,2,19:00,20:30,https://www.restaurantkommilfoo.be/nl/contact,2026-12-04,confirmed,
+rest_0798,Kommilfoo,6,2,19:00,20:30,https://www.restaurantkommilfoo.be/nl/contact,2026-12-04,confirmed,
+rest_0799,Misera,3,2,19:00,21:00,https://nicolasmisera.com/restaurant-misera,2026-12-04,confirmed,"Saturday private dinings only, so no public Saturday row."
+rest_0799,Misera,4,2,19:00,21:00,https://nicolasmisera.com/restaurant-misera,2026-12-04,confirmed,"Saturday private dinings only, so no public Saturday row."
+rest_0799,Misera,5,2,19:00,21:00,https://nicolasmisera.com/restaurant-misera,2026-12-04,confirmed,"Saturday private dinings only, so no public Saturday row."
+rest_0800,Nathan,4,1,12:00,13:30,https://www.restaurant-nathan.be/en/opening-hours/,2026-12-04,confirmed,
+rest_0800,Nathan,5,1,12:00,13:30,https://www.restaurant-nathan.be/en/opening-hours/,2026-12-04,confirmed,
+rest_0800,Nathan,3,2,19:00,20:30,https://www.restaurant-nathan.be/en/opening-hours/,2026-12-04,confirmed,
+rest_0800,Nathan,4,2,19:00,20:30,https://www.restaurant-nathan.be/en/opening-hours/,2026-12-04,confirmed,
+rest_0800,Nathan,5,2,19:00,20:30,https://www.restaurant-nathan.be/en/opening-hours/,2026-12-04,confirmed,
+rest_0800,Nathan,6,2,19:00,20:30,https://www.restaurant-nathan.be/en/opening-hours/,2026-12-04,confirmed,
+rest_1835,Nebo,3,1,12:00,16:00,https://www.restaurantnebo.be/contact,2026-12-04,confirmed,"Arrival 12:00 to 13:00; site asks guests to finish lunch by 16:00. Closed Saturday lunch, Sunday, Monday and Tuesday lunch."
+rest_1835,Nebo,4,1,12:00,16:00,https://www.restaurantnebo.be/contact,2026-12-04,confirmed,"Arrival 12:00 to 13:00; site asks guests to finish lunch by 16:00. Closed Saturday lunch, Sunday, Monday and Tuesday lunch."
+rest_1835,Nebo,5,1,12:00,16:00,https://www.restaurantnebo.be/contact,2026-12-04,confirmed,"Arrival 12:00 to 13:00; site asks guests to finish lunch by 16:00. Closed Saturday lunch, Sunday, Monday and Tuesday lunch."
+rest_1835,Nebo,2,2,19:00,00:00,https://www.restaurantnebo.be/contact,2026-12-04,confirmed,Arrival 19:00 to 19:30; site asks guests to finish dinner by 00:00 (midnight).
+rest_1835,Nebo,3,2,19:00,00:00,https://www.restaurantnebo.be/contact,2026-12-04,confirmed,Arrival 19:00 to 19:30; site asks guests to finish dinner by 00:00 (midnight).
+rest_1835,Nebo,4,2,19:00,00:00,https://www.restaurantnebo.be/contact,2026-12-04,confirmed,Arrival 19:00 to 19:30; site asks guests to finish dinner by 00:00 (midnight).
+rest_1835,Nebo,5,2,19:00,00:00,https://www.restaurantnebo.be/contact,2026-12-04,confirmed,Arrival 19:00 to 19:30; site asks guests to finish dinner by 00:00 (midnight).
+rest_1835,Nebo,6,2,19:00,00:00,https://www.restaurantnebo.be/contact,2026-12-04,confirmed,Arrival 19:00 to 19:30; site asks guests to finish dinner by 00:00 (midnight).

@@ -1,0 +1,5 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_0788,De Woage,2019-01-01,year,In 2019 opent De Woage haar deuren.,https://restobardewoage.nl/ons-verhaal/,2026-12-04,confirmed,
+rest_0066,ML,2018-01-01,year,"In het prachtige, monumentale pand aan het Klokhuisplein huisvest sinds 2018 ML.",https://www.mlinhaarlem.nl/,2026-12-04,confirmed,"Refers to ML as a whole (restaurant, bistro, hotel)."
+rest_0146,'t Nonnetje,1972-01-01,year,Sinds 1972 is het pand een restaurant.,https://www.hetnonnetje.nl/het-verhaal,2026-12-04,unclear,"Held back: the sentence dates the building as a restaurant, not necessarily this business; current owner took over in 1998."
+rest_0023,Cheval Blanc,1996-01-01,year,Sinds 1996 ligt in de Jan van Goyenstraat te Heemstede,https://cheval-blanc.nl/over-ons/,2026-12-04,confirmed,

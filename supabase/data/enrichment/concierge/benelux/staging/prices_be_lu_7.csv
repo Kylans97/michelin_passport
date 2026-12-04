@@ -1,0 +1,106 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_0849,Hoeve De Bies,dinner_menu,Smaken van de Bies,125,€,,,,,https://www.hoevedebies.be/nl/menu,2026-12-04,confirmed,Served at lunch and dinner; course count not on the page.
+rest_0849,Hoeve De Bies,dinner_menu,Smaken van de Bies met uitbreiding,150,€,,,,,https://www.hoevedebies.be/nl/menu,2026-12-04,confirmed,Only this menu on Saturday evening and holidays.
+rest_0849,Hoeve De Bies,lunch_menu,Smaken van de Bies 4 gangen,95,€,4,yes,no,,https://www.hoevedebies.be/nl/menu,2026-12-04,confirmed,Friday and Saturday lunch only; mention at booking.
+rest_0849,Hoeve De Bies,lunch_menu,Smaken van de Bies 4 gangen met wijn,130,€,4,yes,yes,,https://www.hoevedebies.be/nl/menu,2026-12-04,confirmed,"Includes 2 glasses of wine, water and coffee, excludes aperitif. Friday and Saturday lunch."
+rest_0871,Le Coq aux Champs,dinner_menu,La saison,100,€,,yes,,,https://www.lecoqauxchamps.be/menu,2026-12-04,confirmed,"Seasonal menu, lunch and dinner."
+rest_0871,Le Coq aux Champs,pairing,L'accord des vins (La saison 100),48,€,,,,,https://www.lecoqauxchamps.be/menu,2026-12-04,confirmed,
+rest_0871,Le Coq aux Champs,pairing,L'accord sans alcool (La saison 100),40,€,,,,,https://www.lecoqauxchamps.be/menu,2026-12-04,confirmed,
+rest_0871,Le Coq aux Champs,dinner_menu,La saison (extended),130,€,,yes,,,https://www.lecoqauxchamps.be/menu,2026-12-04,confirmed,"Larger version of the seasonal menu, marked with a bullet on the page."
+rest_0871,Le Coq aux Champs,pairing,L'accord des vins (La saison 130),60,€,,,,,https://www.lecoqauxchamps.be/menu,2026-12-04,confirmed,
+rest_0871,Le Coq aux Champs,pairing,L'accord sans alcool (La saison 130),50,€,,,,,https://www.lecoqauxchamps.be/menu,2026-12-04,confirmed,
+rest_0871,Le Coq aux Champs,lunch_menu,Dejeuner ou diner de la semaine,70,€,,yes,,,https://www.lecoqauxchamps.be/menu,2026-12-04,confirmed,"Lunch and dinner except eves of holidays, holidays and Friday evening."
+rest_0871,Le Coq aux Champs,pairing,L'accord des vins (menu de la semaine),36,€,,,,,https://www.lecoqauxchamps.be/menu,2026-12-04,confirmed,
+rest_0871,Le Coq aux Champs,pairing,L'accord sans alcool (menu de la semaine),30,€,,,,,https://www.lecoqauxchamps.be/menu,2026-12-04,confirmed,
+rest_1827,'t Stoveke,lunch_menu,Marktmenu,52,€,2,,,,https://www.tstoveke.be/onze-kaart/,2026-12-04,confirmed,"Starter and main, Monday and Friday lunch except holidays."
+rest_1827,'t Stoveke,dinner_menu,Menu Stoveke 5 gangen,122,€,5,,,,https://www.tstoveke.be/onze-kaart/,2026-12-04,confirmed,Whole table only; only menu on Friday and Saturday evening. Menu served until 28 December 2026.
+rest_1827,'t Stoveke,dinner_menu,Menu Stoveke 4 gangen,102,€,4,,,,https://www.tstoveke.be/onze-kaart/,2026-12-04,confirmed,Whole table only.
+rest_1827,'t Stoveke,dinner_menu,Menu Veggie 5 gangen,115,€,5,,,,https://www.tstoveke.be/onze-kaart/,2026-12-04,confirmed,
+rest_1827,'t Stoveke,dinner_menu,Menu Veggie 4 gangen,95,€,4,,,,https://www.tstoveke.be/onze-kaart/,2026-12-04,confirmed,
+rest_0881,l'Essentiel,dinner_menu,Menu Plaisir,72,€,4,,,,https://www.lessentiel.be/carte-menus-2/,2026-12-04,confirmed,Served for the whole table.
+rest_0881,l'Essentiel,pairing,Selection de vins Decouverte (Plaisir),38,€,,,,,https://www.lessentiel.be/carte-menus-2/,2026-12-04,confirmed,
+rest_0881,l'Essentiel,pairing,Selection de vins Francais (Plaisir),48,€,,,,,https://www.lessentiel.be/carte-menus-2/,2026-12-04,confirmed,
+rest_0881,l'Essentiel,pairing,Selection sans alcool Aromatisee (Plaisir),30,€,,,,,https://www.lessentiel.be/carte-menus-2/,2026-12-04,confirmed,
+rest_0881,l'Essentiel,dinner_menu,Menu Balade,90,€,6,,,,https://www.lessentiel.be/carte-menus-2/,2026-12-04,confirmed,Served for the whole table.
+rest_0881,l'Essentiel,pairing,Selection de vins Decouverte (Balade),45,€,,,,,https://www.lessentiel.be/carte-menus-2/,2026-12-04,confirmed,
+rest_0881,l'Essentiel,pairing,Selection de vins Francais (Balade),58,€,,,,,https://www.lessentiel.be/carte-menus-2/,2026-12-04,confirmed,
+rest_0881,l'Essentiel,pairing,Selection sans alcool Aromatisee (Balade),35,€,,,,,https://www.lessentiel.be/carte-menus-2/,2026-12-04,confirmed,
+rest_0881,l'Essentiel,lunch_menu,Menu Affaire,50,€,3,,no,,https://www.lessentiel.be/carte-menus-2/,2026-12-04,confirmed,"Weekday lunch only, not holidays; starter, main, dessert."
+rest_0881,l'Essentiel,lunch_menu,Menu Affaire avec vins,75,€,3,,yes,,https://www.lessentiel.be/carte-menus-2/,2026-12-04,confirmed,Same menu with wines.
+rest_0856,Melchior,dinner_menu,Melchiors' choice 5 gerechten,120,€,5,,,,https://www.melchi-or.be/nl/menu,2026-12-04,confirmed,Also available vegetarian. Prices valid until end 2026.
+rest_0856,Melchior,pairing,Wijnarrangement 5 gerechten,48,€,,,,,https://www.melchi-or.be/nl/menu,2026-12-04,confirmed,
+rest_0856,Melchior,pairing,Alcoholvrij arrangement 5 gerechten,40,€,,,,,https://www.melchi-or.be/nl/menu,2026-12-04,confirmed,
+rest_0856,Melchior,dinner_menu,Melchiors' choice 6 gerechten,150,€,6,,,,https://www.melchi-or.be/nl/menu,2026-12-04,confirmed,
+rest_0856,Melchior,pairing,Wijnarrangement 6 gerechten,60,€,,,,,https://www.melchi-or.be/nl/menu,2026-12-04,confirmed,
+rest_0856,Melchior,pairing,Alcoholvrij arrangement 6 gerechten,50,€,,,,,https://www.melchi-or.be/nl/menu,2026-12-04,confirmed,
+rest_0856,Melchior,lunch_menu,Lunchmenu 3 gangen,68,€,3,,,,https://www.melchi-or.be/nl/menu,2026-12-04,confirmed,"Not on holidays, not adaptable."
+rest_0856,Melchior,pairing,Wijnarrangement lunch 3 gangen,24,€,,,,,https://www.melchi-or.be/nl/menu,2026-12-04,confirmed,
+rest_0856,Melchior,pairing,Alcoholvrij arrangement lunch 3 gangen,20,€,,,,,https://www.melchi-or.be/nl/menu,2026-12-04,confirmed,
+rest_0856,Melchior,lunch_menu,Lunchmenu 4 gangen,88,€,4,,,,https://www.melchi-or.be/nl/menu,2026-12-04,confirmed,
+rest_0856,Melchior,pairing,Wijnarrangement lunch 4 gangen,36,€,,,,,https://www.melchi-or.be/nl/menu,2026-12-04,confirmed,
+rest_0856,Melchior,pairing,Alcoholvrij arrangement lunch 4 gangen,30,€,,,,,https://www.melchi-or.be/nl/menu,2026-12-04,confirmed,
+rest_0845,Alter,dinner_menu,Alter Experience 4 gangen,120,none,4,,,,https://www.restaurant-alter.be/,2026-12-04,confirmed,Page shows numbers without a currency sign. Waters and bread 10 pp extra.
+rest_0845,Alter,dinner_menu,Alter Experience 5 gangen,150,none,5,,,,https://www.restaurant-alter.be/,2026-12-04,confirmed,Only menu on Saturday evening and holidays.
+rest_0845,Alter,pairing,Alter Wine Experience 4 gangen,45,none,,,,,https://www.restaurant-alter.be/,2026-12-04,confirmed,
+rest_0845,Alter,pairing,Alter Wine Experience 5 gangen,65,none,,,,,https://www.restaurant-alter.be/,2026-12-04,confirmed,
+rest_0845,Alter,pairing,BOB Pairing 4 gangen,35,none,,,,,https://www.restaurant-alter.be/,2026-12-04,confirmed,
+rest_0845,Alter,pairing,BOB Pairing 5 gangen,50,none,,,,,https://www.restaurant-alter.be/,2026-12-04,confirmed,
+rest_0845,Alter,pairing,Non Alcoholische Paring 4 gangen,35,none,,,,,https://www.restaurant-alter.be/,2026-12-04,confirmed,
+rest_0845,Alter,pairing,Non Alcoholische Paring 5 gangen,50,none,,,,,https://www.restaurant-alter.be/,2026-12-04,confirmed,
+rest_0845,Alter,dinner_menu,Marktmenu,115,none,3,,yes,,https://www.restaurant-alter.be/,2026-12-04,confirmed,"Written as '115 euro all-in': waters, 2 glasses of wine and tea ceremony, excluding aperitif. Thursday lunch and dinner and Friday lunch, not holidays."
+rest_0171,Maison Colette,dinner_menu,Signatuurmenu,230,€,,,,,https://maison-colette.be/signatuurmenu,2026-12-04,confirmed,
+rest_0171,Maison Colette,pairing,Aangepaste wijnen,100,€,,,,,https://maison-colette.be/signatuurmenu,2026-12-04,confirmed,Printed as 'vanaf' (from) 100.
+rest_0171,Maison Colette,pairing,Proeverarrangement,80,€,,,,,https://maison-colette.be/signatuurmenu,2026-12-04,confirmed,
+rest_0171,Maison Colette,pairing,Alcoholvrij arrangement,80,€,,,,,https://maison-colette.be/signatuurmenu,2026-12-04,confirmed,
+rest_0171,Maison Colette,lunch_menu,Marktmenu,155,€,4,,,,https://maison-colette.be/signatuurmenu,2026-12-04,confirmed,"4 preparations; Wednesday, Thursday and Friday lunch only, not Sundays or holidays."
+rest_0805,Hert,lunch_menu,Menu Lunch 4-gangen,115,none,4,,,,https://hert.be/menu/lunch/,2026-12-04,confirmed,"Prices printed as '115,-' without a currency sign."
+rest_0805,Hert,lunch_menu,Menu Lunch 5-gangen,140,none,5,,,,https://hert.be/menu/lunch/,2026-12-04,confirmed,
+rest_0805,Hert,pairing,4-gangen begeleidend wijnarrangement,54,none,,,,,https://hert.be/menu/lunch/,2026-12-04,confirmed,Includes water.
+rest_0805,Hert,pairing,5-gangen begeleidend wijnarrangement,57,none,,,,,https://hert.be/menu/lunch/,2026-12-04,confirmed,Includes water; same price for the dinner menu.
+rest_0805,Hert,pairing,4-gangen begeleidend theearrangement,37,none,,,,,https://hert.be/menu/lunch/,2026-12-04,confirmed,Non alcoholic tea pairing.
+rest_0805,Hert,pairing,5-gangen begeleidend theearrangement,42,none,,,,,https://hert.be/menu/lunch/,2026-12-04,confirmed,Non alcoholic tea pairing; same price at dinner.
+rest_0805,Hert,dinner_menu,Menu diner 5-gangen,140,none,5,,,,https://hert.be/menu/diner/,2026-12-04,confirmed,Only 5 courses on Friday and Saturday evening.
+rest_0882,Arden,lunch_menu,3 course lunch,65,€,3,,,,https://www.chateaudevignee.be/arden/,2026-12-04,confirmed,Prices valid until 04/27.
+rest_0882,Arden,dinner_menu,6 course menu,165,€,6,,,,https://www.chateaudevignee.be/arden/,2026-12-04,confirmed,
+rest_0882,Arden,dinner_menu,7 course menu,185,€,7,,,,https://www.chateaudevignee.be/arden/,2026-12-04,confirmed,
+rest_0810,Sense,lunch_menu,Lunch 3 gangen,69,none,3,,,,https://www.restaurantsense.be/menu,2026-12-04,confirmed,"Written as '69 euro'. Lunch only, not on holidays."
+rest_0810,Sense,lunch_menu,Lunch 4 gangen,89,none,4,,,,https://www.restaurantsense.be/menu,2026-12-04,confirmed,
+rest_0810,Sense,dinner_menu,Carte blanche menu 5 gangen,120,none,5,,,,https://www.restaurantsense.be/menu,2026-12-04,confirmed,
+rest_0810,Sense,dinner_menu,Carte blanche menu 6 gangen,145,none,6,,,,https://www.restaurantsense.be/menu,2026-12-04,confirmed,Only menu on Saturday evening.
+rest_0810,Sense,lunch_menu,Sense Sunday Lunch,100,€,4,yes,no,,https://www.restaurantsense.be/menu,2026-12-04,confirmed,First Sunday of each month only.
+rest_0894,Le Cor de Chasse,dinner_menu,Menu Prestige,115,€,6,,,,https://www.lecordechasse.be/media/images/upload/menu-prestige-291026.pdf,2026-12-04,confirmed,Only menu on Saturday evening.
+rest_0894,Le Cor de Chasse,pairing,Selection de vins (Prestige),59,€,,,,,https://www.lecordechasse.be/media/images/upload/menu-prestige-291026.pdf,2026-12-04,confirmed,5 glasses.
+rest_0894,Le Cor de Chasse,pairing,Selection sans alcool (Prestige),39,€,,,,,https://www.lecordechasse.be/media/images/upload/menu-prestige-291026.pdf,2026-12-04,confirmed,5 glasses.
+rest_0894,Le Cor de Chasse,dinner_menu,Menu Decouverte,100,€,5,,,,https://www.lecordechasse.be/media/images/upload/menu-decouverte-291026.pdf,2026-12-04,confirmed,
+rest_0894,Le Cor de Chasse,pairing,Selection de vins (Decouverte),51,€,,,,,https://www.lecordechasse.be/media/images/upload/menu-decouverte-291026.pdf,2026-12-04,confirmed,4 glasses.
+rest_0894,Le Cor de Chasse,pairing,Selection sans alcool (Decouverte),33,€,,,,,https://www.lecordechasse.be/media/images/upload/menu-decouverte-291026.pdf,2026-12-04,confirmed,4 glasses.
+rest_1834,Menssa,dinner_menu,Menu de saison,200,€,5,,,,https://www.menssa.be/,2026-12-04,confirmed,5 sequences; drinks not included.
+rest_1834,Menssa,pairing,Accord vins (menu de saison),85,€,,,,,https://www.menssa.be/,2026-12-04,confirmed,
+rest_1834,Menssa,dinner_menu,Menu a la carte entree/plat/dessert,155,€,3,,,,https://www.menssa.be/,2026-12-04,confirmed,Three course format priced as a menu.
+rest_1834,Menssa,pairing,Accord vins (menu a la carte),55,€,,,,,https://www.menssa.be/,2026-12-04,confirmed,
+rest_1834,Menssa,lunch_menu,Lunch 3 sequences,90,€,3,,,,https://www.menssa.be/,2026-12-04,confirmed,"Wednesday, Thursday and Friday lunch, about 45 minutes."
+rest_0815,Komaf,lunch_menu,Lunch,99,€,,,,,https://restaurantkomaf.be/menu,2026-12-04,confirmed,"Wednesday, Thursday, Friday; course count not stated on the menu page."
+rest_0815,Komaf,dinner_menu,Ontdekking,165,€,5,,,,https://restaurantkomaf.be/menu,2026-12-04,confirmed,Served for the whole party.
+rest_0815,Komaf,dinner_menu,Sensatie,189,€,7,,,,https://restaurantkomaf.be/menu,2026-12-04,confirmed,
+rest_0815,Komaf,dinner_menu,Signatuurmenu,254,€,8,,,,https://restaurantkomaf.be/menu,2026-12-04,confirmed,
+rest_0824,Bar Bulot Zedelgem,lunch_menu,Lunchmenu,49,€,2,yes,,,https://barbulot.be/winactiecadzand/whats-on-the-menu-2/,2026-12-04,confirmed,"Weekly changing starter and main, Lavazza coffee or tea included. Same page serves the Antwerp location."
+rest_0818,Fleur de Lin,lunch_menu,Menu proeven 2 gangen,75,€,2,,,,https://fleurdelin.be/page/menu,2026-12-04,confirmed,"Lunch only, not on holidays."
+rest_0818,Fleur de Lin,lunch_menu,Menu proeven 3 gangen,90,€,3,,,,https://fleurdelin.be/page/menu,2026-12-04,confirmed,"Lunch only, not on holidays."
+rest_0818,Fleur de Lin,pairing,Aangepaste wijnen (proeven),35,€,,,,,https://fleurdelin.be/page/menu,2026-12-04,confirmed,Up to and including the main course.
+rest_0818,Fleur de Lin,pairing,Alcoholvrije begeleiding (proeven),25,€,,,,,https://fleurdelin.be/page/menu,2026-12-04,confirmed,Up to and including the main course.
+rest_0818,Fleur de Lin,dinner_menu,Menu ontdekken,120,€,4,,,,https://fleurdelin.be/page/menu,2026-12-04,confirmed,Not on Friday evening.
+rest_0818,Fleur de Lin,pairing,Aangepaste wijnen (ontdekken),55,€,,,,,https://fleurdelin.be/page/menu,2026-12-04,confirmed,
+rest_0818,Fleur de Lin,pairing,Alcoholvrije begeleiding (ontdekken),45,€,,,,,https://fleurdelin.be/page/menu,2026-12-04,confirmed,
+rest_0818,Fleur de Lin,dinner_menu,Menu genieten,145,€,5,,,,https://fleurdelin.be/page/menu,2026-12-04,confirmed,5 courses without the signature dish (signature langoustine +35).
+rest_0818,Fleur de Lin,pairing,Aangepaste wijnen (genieten),65,€,,,,,https://fleurdelin.be/page/menu,2026-12-04,confirmed,
+rest_0818,Fleur de Lin,pairing,Alcoholvrije begeleiding (genieten),50,€,,,,,https://fleurdelin.be/page/menu,2026-12-04,confirmed,
+rest_0851,Innesto,dinner_menu,Menu Innesto 5 gangen,110,€,5,,,,https://www.innesto.be/menu/,2026-12-04,confirmed,
+rest_0851,Innesto,dinner_menu,Menu Innesto 6 gangen,135,€,6,,,,https://www.innesto.be/menu/,2026-12-04,confirmed,Only menu on Saturday evening.
+rest_0851,Innesto,pairing,Wines Essentials 5 gangen,55,€,,,,,https://www.innesto.be/menu/,2026-12-04,confirmed,
+rest_0851,Innesto,pairing,Wines Essentials 6 gangen,65,€,,,,,https://www.innesto.be/menu/,2026-12-04,confirmed,
+rest_0851,Innesto,pairing,Wines Exclusives 5 gangen,80,€,,,,,https://www.innesto.be/menu/,2026-12-04,confirmed,
+rest_0851,Innesto,pairing,Wines Exclusives 6 gangen,90,€,,,,,https://www.innesto.be/menu/,2026-12-04,confirmed,
+rest_0851,Innesto,lunch_menu,Lunch menu,60,€,,,,,https://www.innesto.be/menu/,2026-12-04,confirmed,Tuesday to Friday lunch; course count not stated.
+rest_0851,Innesto,pairing,Aangepaste wijnen lunch menu,25,€,,,,,https://www.innesto.be/menu/,2026-12-04,confirmed,
+rest_0851,Innesto,pairing,Wijnarrangement The Exclusives (lunch),38,€,,,,,https://www.innesto.be/menu/,2026-12-04,confirmed,
+rest_0851,Innesto,lunch_menu,4-gangen menu all-in,135,€,4,,yes,,https://www.innesto.be/menu/,2026-12-04,confirmed,"Includes a cocktail, matching wines, water and coffee or tea. Tuesday to Friday lunch."

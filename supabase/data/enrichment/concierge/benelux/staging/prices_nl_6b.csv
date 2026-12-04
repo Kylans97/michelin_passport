@@ -1,0 +1,7 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_0115,Vista,lunch_menu,Vista Menu,100,€,4,,,,https://www.vistawillemstad.nl/menu/,2026-12-04,confirmed,"4 courses served at lunch only. Surprise menu, whole table."
+rest_0115,Vista,dinner_menu,Vista Menu,120,€,5,,,,https://www.vistawillemstad.nl/menu/,2026-12-04,confirmed,"Surprise menu, whole table; served at lunch and dinner."
+rest_0115,Vista,dinner_menu,Vista Menu,135,€,6,,,,https://www.vistawillemstad.nl/menu/,2026-12-04,confirmed,Order by 13:30 (lunch) or 20:00 (dinner).
+rest_0115,Vista,dinner_menu,Vista Menu,150,€,7,,,,https://www.vistawillemstad.nl/menu/,2026-12-04,confirmed,Order by 13:30 (lunch) or 20:00 (dinner).
+rest_0115,Vista,dinner_menu,Menu Prestige,175,€,4,,,,https://www.vistawillemstad.nl/menu/,2026-12-04,confirmed,Most exclusive products of the moment.
+rest_0115,Vista,dinner_menu,Menu Prestige,235,€,5,,,,https://www.vistawillemstad.nl/menu/,2026-12-04,confirmed,Most exclusive products of the moment.

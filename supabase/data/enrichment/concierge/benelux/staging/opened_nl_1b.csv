@@ -1,0 +1,4 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_0033,De kas,2001-01-01,year,"We've been working with this philosophy, from plant to plate, since 2001.",https://restaurantdekas.com/eng/garden,2026-12-04,unclear,Same page says the nursery was converted into a restaurant in 2000; the 2001 quote is about the philosophy. Opening year 2000 or 2001 needs review.
+rest_0057,Lars Amsterdam,2018-01-01,year,"Lars Amsterdam, opgericht in 2018 door Lars Scharp en Floor Wiggers",https://larsamsterdam.nl/,2026-12-04,confirmed,Michelin star 2022; roof garden since 2023.
+rest_0093,Rijks,2014-01-01,year,In 2014 opende RIJKS® haar deuren onder leiding van Executive Chef Joris Bijdendijk.,https://www.rijksrestaurant.nl/over-rijks/,2026-12-04,confirmed,Reopened in 2023 after a major renovation.

@@ -1,0 +1,61 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0025,Ciel Bleu,2,2,,,https://www.cielbleu.nl/,2026-12-04,confirmed,"Site gives only an entry window (Entry from 18:30 - 20:00), no closing time. Closed Sunday and Monday; closed 27 December until 11 January."
+rest_0025,Ciel Bleu,3,2,,,https://www.cielbleu.nl/,2026-12-04,confirmed,"Site gives only an entry window (Entry from 18:30 - 20:00), no closing time. Closed Sunday and Monday; closed 27 December until 11 January."
+rest_0025,Ciel Bleu,4,2,,,https://www.cielbleu.nl/,2026-12-04,confirmed,"Site gives only an entry window (Entry from 18:30 - 20:00), no closing time. Closed Sunday and Monday; closed 27 December until 11 January."
+rest_0025,Ciel Bleu,5,2,,,https://www.cielbleu.nl/,2026-12-04,confirmed,"Site gives only an entry window (Entry from 18:30 - 20:00), no closing time. Closed Sunday and Monday; closed 27 December until 11 January."
+rest_0025,Ciel Bleu,6,2,,,https://www.cielbleu.nl/,2026-12-04,confirmed,"Site gives only an entry window (Entry from 18:30 - 20:00), no closing time. Closed Sunday and Monday; closed 27 December until 11 January."
+rest_0783,Daalder,4,2,17:30,00:00,https://daalderamsterdam.nl/reserveren,2026-12-04,confirmed,Diner DO-MA 17:30 - 00:00 uur.
+rest_0783,Daalder,5,2,17:30,00:00,https://daalderamsterdam.nl/reserveren,2026-12-04,confirmed,Diner DO-MA 17:30 - 00:00 uur.
+rest_0783,Daalder,6,2,17:30,00:00,https://daalderamsterdam.nl/reserveren,2026-12-04,confirmed,Diner DO-MA 17:30 - 00:00 uur.
+rest_0783,Daalder,7,2,17:30,00:00,https://daalderamsterdam.nl/reserveren,2026-12-04,confirmed,Diner DO-MA 17:30 - 00:00 uur.
+rest_0783,Daalder,1,2,17:30,00:00,https://daalderamsterdam.nl/reserveren,2026-12-04,confirmed,Diner DO-MA 17:30 - 00:00 uur.
+rest_0033,De kas,1,1,12:00,16:00,https://restaurantdekas.com/eng/faq,2026-12-04,confirmed,"FAQ: lunch seating 12:00 to 13:45, lunch end time 16:00. Closed 23 December to 4 January."
+rest_0033,De kas,2,1,12:00,16:00,https://restaurantdekas.com/eng/faq,2026-12-04,confirmed,"FAQ: lunch seating 12:00 to 13:45, lunch end time 16:00. Closed 23 December to 4 January."
+rest_0033,De kas,3,1,12:00,16:00,https://restaurantdekas.com/eng/faq,2026-12-04,confirmed,"FAQ: lunch seating 12:00 to 13:45, lunch end time 16:00. Closed 23 December to 4 January."
+rest_0033,De kas,4,1,12:00,16:00,https://restaurantdekas.com/eng/faq,2026-12-04,confirmed,"FAQ: lunch seating 12:00 to 13:45, lunch end time 16:00. Closed 23 December to 4 January."
+rest_0033,De kas,5,1,12:00,16:00,https://restaurantdekas.com/eng/faq,2026-12-04,confirmed,"FAQ: lunch seating 12:00 to 13:45, lunch end time 16:00. Closed 23 December to 4 January."
+rest_0033,De kas,6,1,12:00,16:00,https://restaurantdekas.com/eng/faq,2026-12-04,confirmed,"FAQ: lunch seating 12:00 to 13:45, lunch end time 16:00. Closed 23 December to 4 January."
+rest_0033,De kas,1,2,18:00,00:00,https://restaurantdekas.com/eng/faq,2026-12-04,confirmed,"FAQ: dinner seating 18:00 to 21:00, dinner end time 00:00 (early dinner ends 20:30). Closed 23 December to 4 January."
+rest_0033,De kas,2,2,18:00,00:00,https://restaurantdekas.com/eng/faq,2026-12-04,confirmed,"FAQ: dinner seating 18:00 to 21:00, dinner end time 00:00 (early dinner ends 20:30). Closed 23 December to 4 January."
+rest_0033,De kas,3,2,18:00,00:00,https://restaurantdekas.com/eng/faq,2026-12-04,confirmed,"FAQ: dinner seating 18:00 to 21:00, dinner end time 00:00 (early dinner ends 20:30). Closed 23 December to 4 January."
+rest_0033,De kas,4,2,18:00,00:00,https://restaurantdekas.com/eng/faq,2026-12-04,confirmed,"FAQ: dinner seating 18:00 to 21:00, dinner end time 00:00 (early dinner ends 20:30). Closed 23 December to 4 January."
+rest_0033,De kas,5,2,18:00,00:00,https://restaurantdekas.com/eng/faq,2026-12-04,confirmed,"FAQ: dinner seating 18:00 to 21:00, dinner end time 00:00 (early dinner ends 20:30). Closed 23 December to 4 January."
+rest_0033,De kas,6,2,18:00,00:00,https://restaurantdekas.com/eng/faq,2026-12-04,confirmed,"FAQ: dinner seating 18:00 to 21:00, dinner end time 00:00 (early dinner ends 20:30). Closed 23 December to 4 January."
+rest_0047,Flore,3,2,18:30,22:00,https://restaurantflore.com/private-dining/,2026-12-04,confirmed,Footer opening hours: Dinner Wednesday to Saturday 18.30 to 22.00.
+rest_0047,Flore,4,2,18:30,22:00,https://restaurantflore.com/private-dining/,2026-12-04,confirmed,Footer opening hours: Dinner Wednesday to Saturday 18.30 to 22.00.
+rest_0047,Flore,5,2,18:30,22:00,https://restaurantflore.com/private-dining/,2026-12-04,confirmed,Footer opening hours: Dinner Wednesday to Saturday 18.30 to 22.00.
+rest_0047,Flore,6,2,18:30,22:00,https://restaurantflore.com/private-dining/,2026-12-04,confirmed,Footer opening hours: Dinner Wednesday to Saturday 18.30 to 22.00.
+rest_0047,Flore,5,1,12:00,16:00,https://restaurantflore.com/private-dining/,2026-12-04,confirmed,Footer opening hours: Lunch Friday and Saturday 12.00 to 16.00.
+rest_0047,Flore,6,1,12:00,16:00,https://restaurantflore.com/private-dining/,2026-12-04,confirmed,Footer opening hours: Lunch Friday and Saturday 12.00 to 16.00.
+rest_0085,Restaurant 212,3,1,12:00,13:30,https://www.212.amsterdam/,2026-12-04,confirmed,Printed under OPENING HOURS as Wednesday to Saturday Lunch 12:00 - 13:30h; may be a seating window.
+rest_0085,Restaurant 212,4,1,12:00,13:30,https://www.212.amsterdam/,2026-12-04,confirmed,Printed under OPENING HOURS as Wednesday to Saturday Lunch 12:00 - 13:30h; may be a seating window.
+rest_0085,Restaurant 212,5,1,12:00,13:30,https://www.212.amsterdam/,2026-12-04,confirmed,Printed under OPENING HOURS as Wednesday to Saturday Lunch 12:00 - 13:30h; may be a seating window.
+rest_0085,Restaurant 212,6,1,12:00,13:30,https://www.212.amsterdam/,2026-12-04,confirmed,Printed under OPENING HOURS as Wednesday to Saturday Lunch 12:00 - 13:30h; may be a seating window.
+rest_0085,Restaurant 212,2,2,18:30,21:00,https://www.212.amsterdam/,2026-12-04,confirmed,Printed under OPENING HOURS as Tuesday to Saturday Dinner 18:30 - 21:00h; may be a seating window.
+rest_0085,Restaurant 212,3,2,18:30,21:00,https://www.212.amsterdam/,2026-12-04,confirmed,Printed under OPENING HOURS as Tuesday to Saturday Dinner 18:30 - 21:00h; may be a seating window.
+rest_0085,Restaurant 212,4,2,18:30,21:00,https://www.212.amsterdam/,2026-12-04,confirmed,Printed under OPENING HOURS as Tuesday to Saturday Dinner 18:30 - 21:00h; may be a seating window.
+rest_0085,Restaurant 212,5,2,18:30,21:00,https://www.212.amsterdam/,2026-12-04,confirmed,Printed under OPENING HOURS as Tuesday to Saturday Dinner 18:30 - 21:00h; may be a seating window.
+rest_0085,Restaurant 212,6,2,18:30,21:00,https://www.212.amsterdam/,2026-12-04,confirmed,Printed under OPENING HOURS as Tuesday to Saturday Dinner 18:30 - 21:00h; may be a seating window.
+rest_0093,Rijks,2,1,,,https://www.rijksrestaurant.nl/over-rijks/,2026-12-04,confirmed,Site gives only a start time: lunch dinsdag t/m zondag vanaf 12:00 uur.
+rest_0093,Rijks,3,1,,,https://www.rijksrestaurant.nl/over-rijks/,2026-12-04,confirmed,Site gives only a start time: lunch dinsdag t/m zondag vanaf 12:00 uur.
+rest_0093,Rijks,4,1,,,https://www.rijksrestaurant.nl/over-rijks/,2026-12-04,confirmed,Site gives only a start time: lunch dinsdag t/m zondag vanaf 12:00 uur.
+rest_0093,Rijks,5,1,,,https://www.rijksrestaurant.nl/over-rijks/,2026-12-04,confirmed,Site gives only a start time: lunch dinsdag t/m zondag vanaf 12:00 uur.
+rest_0093,Rijks,6,1,,,https://www.rijksrestaurant.nl/over-rijks/,2026-12-04,confirmed,Site gives only a start time: lunch dinsdag t/m zondag vanaf 12:00 uur.
+rest_0093,Rijks,7,1,,,https://www.rijksrestaurant.nl/over-rijks/,2026-12-04,confirmed,Site gives only a start time: lunch dinsdag t/m zondag vanaf 12:00 uur.
+rest_0093,Rijks,2,2,,,https://www.rijksrestaurant.nl/over-rijks/,2026-12-04,confirmed,Site gives only a start time: diner dinsdag t/m zondag vanaf 18:00 uur.
+rest_0093,Rijks,3,2,,,https://www.rijksrestaurant.nl/over-rijks/,2026-12-04,confirmed,Site gives only a start time: diner dinsdag t/m zondag vanaf 18:00 uur.
+rest_0093,Rijks,4,2,,,https://www.rijksrestaurant.nl/over-rijks/,2026-12-04,confirmed,Site gives only a start time: diner dinsdag t/m zondag vanaf 18:00 uur.
+rest_0093,Rijks,5,2,,,https://www.rijksrestaurant.nl/over-rijks/,2026-12-04,confirmed,Site gives only a start time: diner dinsdag t/m zondag vanaf 18:00 uur.
+rest_0093,Rijks,6,2,,,https://www.rijksrestaurant.nl/over-rijks/,2026-12-04,confirmed,Site gives only a start time: diner dinsdag t/m zondag vanaf 18:00 uur.
+rest_0093,Rijks,7,2,,,https://www.rijksrestaurant.nl/over-rijks/,2026-12-04,confirmed,Site gives only a start time: diner dinsdag t/m zondag vanaf 18:00 uur.
+rest_0099,Sinne,4,2,18:00,22:00,https://restaurantsinne.nl/,2026-12-04,confirmed,Openingstijden: Donderdag & Vrijdag diner 18.00 - 22.00; Zaterdag & Zondag diner 18:00 - 22:00.
+rest_0099,Sinne,5,2,18:00,22:00,https://restaurantsinne.nl/,2026-12-04,confirmed,Openingstijden: Donderdag & Vrijdag diner 18.00 - 22.00; Zaterdag & Zondag diner 18:00 - 22:00.
+rest_0099,Sinne,6,2,18:00,22:00,https://restaurantsinne.nl/,2026-12-04,confirmed,Openingstijden: Donderdag & Vrijdag diner 18.00 - 22.00; Zaterdag & Zondag diner 18:00 - 22:00.
+rest_0099,Sinne,7,2,18:00,22:00,https://restaurantsinne.nl/,2026-12-04,confirmed,Openingstijden: Donderdag & Vrijdag diner 18.00 - 22.00; Zaterdag & Zondag diner 18:00 - 22:00.
+rest_0099,Sinne,6,1,12:00,16:00,https://restaurantsinne.nl/,2026-12-04,confirmed,Openingstijden: Zaterdag & Zondag lunch 12:00 - 16:00.
+rest_0099,Sinne,7,1,12:00,16:00,https://restaurantsinne.nl/,2026-12-04,confirmed,Openingstijden: Zaterdag & Zondag lunch 12:00 - 16:00.
+rest_0114,Vinkeles,2,2,18:30,21:00,https://www.vinkeles.com/,2026-12-04,confirmed,Tuesday through Saturday 6:30 pm - 9:00 pm (site footer); may be a seating window.
+rest_0114,Vinkeles,3,2,18:30,21:00,https://www.vinkeles.com/,2026-12-04,confirmed,Tuesday through Saturday 6:30 pm - 9:00 pm (site footer); may be a seating window.
+rest_0114,Vinkeles,4,2,18:30,21:00,https://www.vinkeles.com/,2026-12-04,confirmed,Tuesday through Saturday 6:30 pm - 9:00 pm (site footer); may be a seating window.
+rest_0114,Vinkeles,5,2,18:30,21:00,https://www.vinkeles.com/,2026-12-04,confirmed,Tuesday through Saturday 6:30 pm - 9:00 pm (site footer); may be a seating window.
+rest_0114,Vinkeles,6,2,18:30,21:00,https://www.vinkeles.com/,2026-12-04,confirmed,Tuesday through Saturday 6:30 pm - 9:00 pm (site footer); may be a seating window.

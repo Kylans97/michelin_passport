@@ -1,0 +1,93 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1830,EED,dinner_menu,Menu Eed,175,none,6,,,,https://eedleuven.be/,2026-12-04,confirmed,Six dishes listed. No currency sign on the price list.
+rest_1830,EED,dinner_menu,Weekmenu,120,none,4,,,,https://eedleuven.be/,2026-12-04,confirmed,"Tuesday, Wednesday and Thursday only."
+rest_1830,EED,pairing,Aangepast glas wijn per gang,15,none,,,yes,per glass per course,https://eedleuven.be/,2026-12-04,confirmed,120 ml per course. Alcohol free glass per course 12; BOB glass (50 ml) 8.
+rest_1831,EssenCiel,lunch_menu,Menu Essence lunch,70,€,3,,,,https://www.essenciel.be/nl/menu,2026-12-04,confirmed,Prices valid until end of December 2026.
+rest_1831,EssenCiel,lunch_menu,Menu Essence lunch,100,€,4,,,,https://www.essenciel.be/nl/menu,2026-12-04,confirmed,Prices valid until end of December 2026.
+rest_1831,EssenCiel,lunch_menu,Menu Essence lunch,125,€,5,,,,https://www.essenciel.be/nl/menu,2026-12-04,confirmed,Order by 12.45. Prices valid until end of December 2026.
+rest_1831,EssenCiel,lunch_menu,Menu Essence lunch,145,€,6,,,,https://www.essenciel.be/nl/menu,2026-12-04,confirmed,Order by 12.45. Prices valid until end of December 2026.
+rest_1831,EssenCiel,dinner_menu,Menu Essence diner,125,€,5,,,,https://www.essenciel.be/nl/menu,2026-12-04,confirmed,Not on Friday evening or holidays. Prices valid until end of December 2026.
+rest_1831,EssenCiel,dinner_menu,Menu Essence diner,145,€,6,,,,https://www.essenciel.be/nl/menu,2026-12-04,confirmed,Order by 20.00. Only menu on Friday evening and holidays. Prices valid until end of December 2026.
+rest_1831,EssenCiel,pairing,Wijnarrangement,12,€,,,yes,per glass per course,https://www.essenciel.be/nl/menu,2026-12-04,confirmed,"12 cl per glass. Alcohol free glass 9, BOB glass 7, dessert wine 12."
+rest_0804,De Pastorie,dinner_menu,Menu Alliance (Alles naar Wens),140,none,6,,,,https://restaurantdepastorie.be/menu/,2026-12-04,confirmed,Prelude plus six dishes listed. Served lunch and dinner.
+rest_0804,De Pastorie,pairing,Aangepaste wijnselectie (Menu Alliance),50,none,,,yes,,https://restaurantdepastorie.be/menu/,2026-12-04,confirmed,Juice pairing 43.
+rest_0804,De Pastorie,other,Mid-Week Special,115,none,4,,,,https://restaurantdepastorie.be/menu/,2026-12-04,confirmed,"Wednesday lunch to Saturday lunch, not Friday evening or holidays."
+rest_0804,De Pastorie,pairing,Aangepaste wijnselectie (Mid-Week Special),38,none,,,yes,,https://restaurantdepastorie.be/menu/,2026-12-04,confirmed,
+rest_0804,De Pastorie,lunch_menu,Business club lunch,85,none,3,,,,https://restaurantdepastorie.be/menu/,2026-12-04,confirmed,Wednesday to Friday lunch.
+rest_0804,De Pastorie,pairing,Aangepaste wijnselectie (business lunch),28,none,,,yes,,https://restaurantdepastorie.be/menu/,2026-12-04,confirmed,
+rest_0874,¡Toma!,dinner_menu,Immersion,130,€,,,,,https://www.toma-restaurant.be/menu-par-saison/,2026-12-04,confirmed,Seasonal menu; number of courses not stated.
+rest_0874,¡Toma!,pairing,Immersion avec vins,65,€,,,yes,,https://www.toma-restaurant.be/menu-par-saison/,2026-12-04,confirmed,Non alcoholic pairing 35.
+rest_1832,Héliport Brasserie,,,,,,,,,https://www.heliportbrasserie.be/,2026-12-04,unclear,"Placeholder site, no menus or prices published."
+rest_0808,Neon,dinner_menu,Diner,136,€,7,,,,https://www.neonrestaurant.be/menu,2026-12-04,confirmed,"7 bereidingen, Herfst 26."
+rest_0808,Neon,pairing,Winepairing / Juicepairing (diner),52,€,,,yes,,https://www.neonrestaurant.be/menu,2026-12-04,confirmed,
+rest_0808,Neon,lunch_menu,Lunch,82,€,4,,,,https://www.neonrestaurant.be/menu,2026-12-04,confirmed,4 bereidingen.
+rest_0808,Neon,pairing,Winepairing / Juicepairing (lunch),38,€,,,yes,,https://www.neonrestaurant.be/menu,2026-12-04,confirmed,
+rest_0166,Cuchara,dinner_menu,Ingekort degustatiemenu,185,€,,,,,https://cuchara.be/menu/,2026-12-04,confirmed,Also served at lunch.
+rest_0166,Cuchara,pairing,Aangepaste wijnen (ingekort degustatiemenu),95,€,,,yes,,https://cuchara.be/menu/,2026-12-04,confirmed,Alcohol free pairing 85.
+rest_0166,Cuchara,dinner_menu,Degustatiemenu,235,€,,,,,https://cuchara.be/menu/,2026-12-04,confirmed,Also served at lunch.
+rest_0166,Cuchara,pairing,Aangepaste wijnen (degustatiemenu),135,€,,,yes,,https://cuchara.be/menu/,2026-12-04,confirmed,Alcohol free pairing 95.
+rest_0166,Cuchara,lunch_menu,Lunchmenu,125,€,,,,,https://cuchara.be/menu/,2026-12-04,confirmed,
+rest_0166,Cuchara,pairing,Aangepaste wijnen (lunchmenu),60,€,,,yes,,https://cuchara.be/menu/,2026-12-04,confirmed,Alcohol free pairing 55.
+rest_0166,Cuchara,other,Chefsmenu Iconic Dishes (18 years of Cuchara),145,€,4,yes,,,https://cuchara.be/menu/,2026-12-04,confirmed,"Four courses preceded by bites. December and January only, Wednesday and Thursday evening, by reservation."
+rest_0819,Le Julien,lunch_menu,"La Signature de Julien, lunch",125,€,,,,,https://lejulien.be/menu,2026-12-04,confirmed,Business lunch Tuesday to Friday lunch; course count not printed beside the price (lunch is described as 5 or 7 courses). Prices valid to end 2026.
+rest_0819,Le Julien,other,"La Signature de Julien, 5 gangen",150,€,5,,,,https://lejulien.be/menu,2026-12-04,confirmed,"Dinner is described as 7 courses or a la carte, so this 5 course price appears to apply at lunch. Prices valid to end 2026."
+rest_0819,Le Julien,dinner_menu,"La Signature de Julien, 7 gangen",185,€,7,,,,https://lejulien.be/menu,2026-12-04,confirmed,Only menu on Friday and Saturday evening and holidays. Prices valid to end 2026.
+rest_0891,Bistrot Blaise,lunch_menu,Menu Lunch,54,€,3,,,,https://bistrotblaise.be/,2026-12-04,confirmed,"Weekday lunches only, not holidays."
+rest_0891,Bistrot Blaise,pairing,Accord mets et vins (lunch),24,none,,,yes,,https://bistrotblaise.be/,2026-12-04,confirmed,Excluding dessert.
+rest_0835,Arabelle Meirlaen,dinner_menu,Menu intuitif 7 services,160,€,7,,,incl. service and VAT,https://www.arabelle.be/cuisine-intuitive/,2026-12-04,confirmed,
+rest_0835,Arabelle Meirlaen,pairing,"Menu intuitif 7 services, sélection de vins",60,€,,,yes,incl. service and VAT,https://www.arabelle.be/cuisine-intuitive/,2026-12-04,confirmed,5 glasses of wine; 5 flavoured waters 40.
+rest_0835,Arabelle Meirlaen,dinner_menu,Menu intuitif 6 services,130,€,6,,,incl. service and VAT,https://www.arabelle.be/cuisine-intuitive/,2026-12-04,confirmed,
+rest_0835,Arabelle Meirlaen,pairing,"Menu intuitif 6 services, sélection de vins",48,€,,,yes,incl. service and VAT,https://www.arabelle.be/cuisine-intuitive/,2026-12-04,confirmed,4 glasses of wine; 4 flavoured waters 32.
+rest_0835,Arabelle Meirlaen,dinner_menu,Menu intuitif 5 services,100,€,5,,,incl. service and VAT,https://www.arabelle.be/cuisine-intuitive/,2026-12-04,confirmed,"Weekdays only: Thursday lunch and dinner, Friday lunch."
+rest_0835,Arabelle Meirlaen,pairing,"Menu intuitif 5 services, sélection de vins",36,€,,,yes,incl. service and VAT,https://www.arabelle.be/cuisine-intuitive/,2026-12-04,confirmed,3 glasses of wine; 3 flavoured waters 24.
+rest_0835,Arabelle Meirlaen,dinner_menu,Menu végétal 7 services,160,€,7,,,incl. service and VAT,https://www.arabelle.be/cuisine-intuitive/,2026-12-04,confirmed,
+rest_0835,Arabelle Meirlaen,pairing,"Menu végétal 7 services, sélection de vins",60,€,,,yes,incl. service and VAT,https://www.arabelle.be/cuisine-intuitive/,2026-12-04,confirmed,5 glasses of wine; 5 flavoured waters 40.
+rest_0835,Arabelle Meirlaen,dinner_menu,Menu végétal 6 services,130,€,6,,,incl. service and VAT,https://www.arabelle.be/cuisine-intuitive/,2026-12-04,confirmed,
+rest_0835,Arabelle Meirlaen,pairing,"Menu végétal 6 services, sélection de vins",48,€,,,yes,incl. service and VAT,https://www.arabelle.be/cuisine-intuitive/,2026-12-04,confirmed,4 glasses of wine; 4 flavoured waters 32.
+rest_0835,Arabelle Meirlaen,dinner_menu,Menu végétal 5 services,100,€,5,,,incl. service and VAT,https://www.arabelle.be/cuisine-intuitive/,2026-12-04,confirmed,Only Thursday evening and Friday lunch.
+rest_0835,Arabelle Meirlaen,pairing,"Menu végétal 5 services, sélection de vins",36,€,,,yes,incl. service and VAT,https://www.arabelle.be/cuisine-intuitive/,2026-12-04,confirmed,3 glasses of wine; 3 flavoured waters 24.
+rest_0892,Les Pieds dans le Plat,lunch_menu,Formule Lunch,55,€,,,,,https://www.lespiedsdansleplat.be/general-6,2026-12-04,confirmed,Weekday lunch. Course count not stated.
+rest_0892,Les Pieds dans le Plat,pairing,Forfait vins (lunch),25,€,,,yes,,https://www.lespiedsdansleplat.be/general-6,2026-12-04,confirmed,
+rest_0892,Les Pieds dans le Plat,dinner_menu,Menu L'Authentique,95,€,5,,,,https://www.lespiedsdansleplat.be/general-6,2026-12-04,confirmed,Whole table. Menus served from Friday 20/11.
+rest_0892,Les Pieds dans le Plat,pairing,Forfait vins (L'Authentique),50,€,,,yes,,https://www.lespiedsdansleplat.be/general-6,2026-12-04,confirmed,
+rest_0892,Les Pieds dans le Plat,other,Menu Table d'hôtes,240,€,8,,yes,,https://www.lespiedsdansleplat.be/general-6,2026-12-04,confirmed,"Whole table. Eight services based on L'Authentique, with aperitif, amuse bouche, wines, coffee and mignardises."
+rest_0892,Les Pieds dans le Plat,dinner_menu,"Le Traditionnel (menu Touring), all in",120,€,4,,yes,,https://www.lespiedsdansleplat.be/general-6,2026-12-04,confirmed,"House aperitif, matched wines, table water and coffee included. Four dishes plus moka and mignardises."
+rest_0892,Les Pieds dans le Plat,dinner_menu,"Le Traditionnel (menu Touring), hors boisson",80,€,4,,no,,https://www.lespiedsdansleplat.be/general-6,2026-12-04,confirmed,
+rest_0831,Rebelle,lunch_menu,3 gangen,69,€,3,,no,,https://restaurantrebelle.be/menu,2026-12-04,confirmed,"Lunch only, Tuesday to Friday."
+rest_0831,Rebelle,dinner_menu,6 gangen,135,€,6,,no,,https://restaurantrebelle.be/menu,2026-12-04,confirmed,Not on Friday evening.
+rest_0831,Rebelle,dinner_menu,7 gangen,175,€,7,,no,,https://restaurantrebelle.be/menu,2026-12-04,confirmed,Always possible; fixed menu on Friday evening.
+rest_0841,Vol-Ver,lunch_menu,Menu 3 gangen,65,€,3,yes,,,https://www.vol-ver.be/nl/menu/vol-ver-menu.html,2026-12-04,confirmed,"Market menu, Monday, Thursday and Friday lunch, not holidays."
+rest_0841,Vol-Ver,dinner_menu,Menu 4 gangen,90,€,4,yes,,,https://www.vol-ver.be/nl/menu/vol-ver-menu.html,2026-12-04,confirmed,Not on Saturday evening.
+rest_0841,Vol-Ver,dinner_menu,Menu 5 gangen,113,€,5,yes,,,https://www.vol-ver.be/nl/menu/vol-ver-menu.html,2026-12-04,confirmed,
+rest_0841,Vol-Ver,dinner_menu,Menu 6 gangen,135,€,6,yes,,,https://www.vol-ver.be/nl/menu/vol-ver-menu.html,2026-12-04,confirmed,
+rest_0813,Tinèlle,lunch_menu,Lunch Menu,58,none,3,,,,https://tinelle.be/home/,2026-12-04,confirmed,Changing 3 course menu every midday.
+rest_1833,La Roseraie Modave,dinner_menu,Menu 6 services,135,€,6,,,,https://www.laroseraiemodave.com/fr/menus/,2026-12-04,confirmed,Whole table.
+rest_1833,La Roseraie Modave,pairing,Vins accompagnants (6 services),70,€,,,yes,,https://www.laroseraiemodave.com/fr/menus/,2026-12-04,confirmed,Non alcoholic pairing 50.
+rest_1833,La Roseraie Modave,dinner_menu,Menu 5 services,110,€,5,,,,https://www.laroseraiemodave.com/fr/menus/,2026-12-04,confirmed,Whole table.
+rest_1833,La Roseraie Modave,pairing,Vins accompagnants (5 services),60,€,,,yes,,https://www.laroseraiemodave.com/fr/menus/,2026-12-04,confirmed,Non alcoholic pairing 40.
+rest_1833,La Roseraie Modave,lunch_menu,Lunch,62,€,3,,,,https://www.laroseraiemodave.com/fr/menus/,2026-12-04,confirmed,Friday lunch only. Whole table.
+rest_1833,La Roseraie Modave,pairing,Accompagnement vins (lunch),45,€,,,yes,,https://www.laroseraiemodave.com/fr/menus/,2026-12-04,confirmed,Three wines. Non alcoholic 30.
+rest_0880,Attablez-vous,,,,,,,,,https://www.attablezvous.be/fr/menus/,2026-12-04,unclear,Menus and prices published only as images on the menus page; not readable as text.
+rest_0167,Ralf Berendsen,,,,,,,,,,2026-12-04,unclear,No website in the input; prices not researched.
+rest_0822,'t Korennaer,lunch_menu,Lunch Uit de Kunst,69,€,2,,,,https://www.korennaer.be/nl/,2026-12-04,confirmed,Friday and Sunday lunch.
+rest_0822,'t Korennaer,lunch_menu,Lunch Uit de Kunst,79,€,3,,,,https://www.korennaer.be/nl/,2026-12-04,confirmed,Friday and Sunday lunch.
+rest_0822,'t Korennaer,pairing,Wijnarrangement (lunch),30,€,,,yes,,https://www.korennaer.be/nl/,2026-12-04,confirmed,Mocktail pairing 20.
+rest_0822,'t Korennaer,dinner_menu,Luxe Promenade,125,€,,,,,https://www.korennaer.be/nl/,2026-12-04,confirmed,
+rest_0822,'t Korennaer,pairing,Wijnarrangement Luxe,50,€,,,yes,,https://www.korennaer.be/nl/,2026-12-04,confirmed,
+rest_0822,'t Korennaer,dinner_menu,Exclusieve Promenade,155,€,,,,,https://www.korennaer.be/nl/,2026-12-04,confirmed,
+rest_0822,'t Korennaer,pairing,Wijnarrangement Exclusief,65,€,,,yes,,https://www.korennaer.be/nl/,2026-12-04,confirmed,Mocktail pairing 30 to 40 for the Promenade menus.
+rest_0822,'t Korennaer,dinner_menu,Chef's Diner,89,€,4,,,,https://www.korennaer.be/nl/,2026-12-04,confirmed,Thursday and Sunday evening.
+rest_0822,'t Korennaer,pairing,Wijnarrangement (Chef's Diner),45,€,,,yes,,https://www.korennaer.be/nl/,2026-12-04,confirmed,Mocktail pairing 30.
+rest_1829,De Bakermat,lunch_menu,Lunch 4 gangen,97,€,4,,,,https://www.debakermatninove.be/menu/,2026-12-04,confirmed,"Two starters, main and dessert. Every midday, not holidays."
+rest_1829,De Bakermat,pairing,Aangepaste wijnen (lunch),59,€,,,yes,,https://www.debakermatninove.be/menu/,2026-12-04,confirmed,Through dessert. Alcohol free 48.
+rest_1829,De Bakermat,dinner_menu,Smaaknuances 5 gangen,145,€,5,,,,https://www.debakermatninove.be/menu/,2026-12-04,confirmed,
+rest_1829,De Bakermat,pairing,Aangepaste wijnen (5 gangen),85,€,,,yes,,https://www.debakermatninove.be/menu/,2026-12-04,confirmed,Through dessert. Alcohol free 70.
+rest_1829,De Bakermat,dinner_menu,Smaaknuances 7 gangen,175,€,7,,,,https://www.debakermatninove.be/menu/,2026-12-04,confirmed,Only menu on Friday evening.
+rest_1829,De Bakermat,pairing,Aangepaste wijnen (7 gangen),98,€,,,yes,,https://www.debakermatninove.be/menu/,2026-12-04,confirmed,Through dessert. Alcohol free 84.
+rest_0883,La Table-Lasne by Alain Bianchin,lunch_menu,Lunch,65,€,3,,,,https://www.latablelasne.be/menu-la-table,2026-12-04,confirmed,"Mises en bouche, starter, main, dessert, mignardises. Until 13h30. Whole table."
+rest_0883,La Table-Lasne by Alain Bianchin,pairing,Sélection de 3 verres de vin (lunch),33,€,,,yes,,https://www.latablelasne.be/menu-la-table,2026-12-04,confirmed,
+rest_0883,La Table-Lasne by Alain Bianchin,lunch_menu,Saison: Menu 4 services,105,€,4,,,,https://www.latablelasne.be/menu-la-table,2026-12-04,confirmed,Until 13h30. Whole table.
+rest_0883,La Table-Lasne by Alain Bianchin,pairing,Sélection de 4 verres de vin,46,€,,,yes,,https://www.latablelasne.be/menu-la-table,2026-12-04,confirmed,
+rest_0883,La Table-Lasne by Alain Bianchin,dinner_menu,Découverte: Menu 5 services,130,€,5,,,,https://www.latablelasne.be/menu-la-table,2026-12-04,confirmed,Evening until 21h00; only menu on Friday and Saturday evening. Whole table.
+rest_0883,La Table-Lasne by Alain Bianchin,pairing,Sélection de 5 verres de vin,56,€,,,yes,,https://www.latablelasne.be/menu-la-table,2026-12-04,confirmed,
+rest_0828,HAUT,dinner_menu,Zesgangenmenu,195,€,6,yes,,,https://hautrestaurant.be/menu/,2026-12-04,confirmed,

@@ -1,0 +1,6 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_0150,Olde Marckt,https://www.oldemarckt.nl/,other,https://www.oldemarckt.nl/menukaart/,2026-12-04,confirmed,Direct reserveren opens an embedded Frank (meetfrank.app) widget on the own site. Site also says reserve by email (not same day) or phone.
+rest_0001,Aan de Poel,https://aandepoel.nl/,guestplan,https://aandepoel.nl/,2026-12-04,confirmed,BOOK button on the homepage; Guestplan widget script identified in the page source of the own site.
+rest_0013,Bistro de la Mer,https://www.bistrodelamer.com/bistrodelamer,guestplan,https://www.bistrodelamer.com/bistrodelamer,2026-12-04,confirmed,Embedded Guestplan booking widget. Private room booked through a separate Guestplan link on the Group 212 page.
+rest_0014,Bolenius Rembrandtpark,https://widget.workspace.meetfrank.app/9f8efe3d-5834-4576-9cb1-f0c5901adb0c/open,other,https://bolenius-rembrandtpark.nl/,2026-12-04,confirmed,Frank (meetfrank.app) reservation widget linked from the own site.
+rest_0016,Bougainville,https://bookings.zenchef.com/results?rid=375527&pid=1001&lang=en,zenchef,https://www.restaurantbougainville.com/,2026-12-04,confirmed,BOOK A TABLE link on the homepage.

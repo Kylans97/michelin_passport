@@ -1,0 +1,17 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_0018,Brut172,https://brut172.com/,guestplan,https://brut172.com/,2026-12-04,confirmed,"Reserveren button opens a Guestplan widget (cdn.guestplan.com in page source). Contact page: reservations and waiting list online only, not by phone or email."
+rest_0104,t Ganzenest,https://ganzenest.nl/nl/,other,https://ganzenest.nl/nl/,2026-12-04,confirmed,Frank (meetfrank.app) widget embedded on every page (chef's table and group bookings too). FAQ: also by phone 070 307 79 70 or email.
+rest_0076,One,https://restaurantone.nl/reserveren/,guestplan,https://restaurantone.nl/,2026-12-04,confirmed,Guestplan widget; deposit 25 euro per person shown.
+rest_0084,Restaurant 1857,https://restaurant1857.com/,zenchef,https://restaurant1857.com/,2026-12-04,confirmed,"Embedded Zenchef widget (restaurant id 366312 in page source), ""Reserveer een tafel""."
+rest_0007,Amarone,https://restaurantamarone.nl/,zenchef,https://restaurantamarone.nl/,2026-12-04,confirmed,Embedded Zenchef widget (restaurant id 381738 in page source). Site warns of fraudulent WhatsApp deposit requests; no deposit for regular reservations.
+rest_0046,FG - François Geurds,https://www.fgrestaurant.nl/en/reservations,guestplan,https://www.fgrestaurant.nl/en/reservations,2026-12-04,confirmed,Guestplan widget; online or by phone (reception Wednesday to Saturday 10:00 to 18:00). Deposit 50 euro per person after approval.
+rest_0048,Fred,https://www.restaurantfred.nl/,other,https://www.restaurantfred.nl/,2026-12-04,confirmed,Frank (meetfrank.app) widget embedded on the site; deposit 50 euro shown.
+rest_0052,Joelia,https://www.joelia.eu/,other,https://www.joelia.eu/,2026-12-04,confirmed,Frank (meetfrank.app) widget embedded on the site.
+rest_0079,Parkheuvel,https://www.parkheuvel.nl/,guestplan,https://www.parkheuvel.nl/,2026-12-04,confirmed,Guestplan widget embedded; deposit 50 euro per person.
+rest_0107,The Millen,https://restaurantthemillen.nl/,other,https://restaurantthemillen.nl/,2026-12-04,confirmed,"Frank (meetfrank.app) widget, #frank-app-open."
+rest_0121,Zeezout,https://restaurantzeezout.nl/,other,https://restaurantzeezout.nl/,2026-12-04,confirmed,"Frank (meetfrank.app) widget, #frank-app-open; also by phone 010 436 50 49."
+rest_1403,SUIS,https://suisralfberendsen.com/,guestplan,https://suisralfberendsen.com/,2026-12-04,confirmed,RESERVEREN button opens a Guestplan widget (cdn.guestplan.com in page source).
+rest_0784,Merlet,https://merlet.nl/restaurant-merlet/openingstijden-en-reserveren,guestplan,https://merlet.nl/restaurant-merlet/openingstijden-en-reserveren,2026-12-04,confirmed,Guestplan widget (#gstpln_openWidget); also by phone +31 72 509 36 44.
+rest_0074,O&O,https://www.restaurantoeno.nl/,other,https://www.restaurantoeno.nl/faq,2026-12-04,confirmed,Frank (meetfrank.app) widget; deposit 50 euro per person; online up to 8 persons.
+rest_0075,Odille,https://odille.nl/,guestplan,https://odille.nl/,2026-12-04,confirmed,Guestplan widget in page source; deposit 30 euro per person; bookings released daily at 10:00 three months ahead.
+rest_0019,Calla's,https://www.restaurantcallas.nl/,other,https://www.restaurantcallas.nl/contact,2026-12-04,confirmed,Frank (meetfrank.app) widget embedded on every page.

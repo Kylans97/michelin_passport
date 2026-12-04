@@ -1,0 +1,7 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_0088,Restaurant Calva,https://bookings.zenchef.com/results?rid=382862&pid=1001,zenchef,https://restaurantcalva.nl/,2026-12-04,confirmed,Reserveren button links to Zenchef; WhatsApp and phone also offered.
+rest_0005,Alma,https://www.alma.nl/fine-dining/contact,,https://www.alma.nl/fine-dining/contact,2026-12-04,unclear,Reserveren is a script button with no visible link in the scraped page; platform not identifiable.
+rest_0123,Zout & Citroen,https://www.zoutencitroen.nl/,other,https://www.zoutencitroen.nl/,2026-12-04,confirmed,Embedded Frank (meetfrank.app) reservation widget: https://widget.workspace.meetfrank.app/a180afc9-0fd1-4577-8d41-fa5d11713794
+rest_0030,De Bokkedoorns,https://www.bokkedoorns.nl/reserveren/,zenchef,https://www.bokkedoorns.nl/reserveren/,2026-12-04,confirmed,Embedded Zenchef widget.
+rest_0113,Versaen,https://restaurantversaen.nl/reserveren-bij-restaurant-versaen-in-ravenstein/,zenchef,https://restaurantversaen.nl/,2026-12-04,confirmed,Embedded Zenchef widget; phone and email also offered (email bookings only fixed after confirmation).
+rest_0018,Brut172,,,https://www.brut172.com/,2026-12-04,unclear,Homepage has a Reserveren button but no link could be read; Firecrawl credits ran out before the contact page.

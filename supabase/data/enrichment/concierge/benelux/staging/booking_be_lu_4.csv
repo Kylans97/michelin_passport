@@ -1,0 +1,22 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_1836,OAK,https://oakgent.be/reservaties/,tock,https://oakgent.be/reservaties/,2026-12-04,confirmed,Reservations until 30/12/2026 via an embedded Tock widget ('Powered by Tock'); from 2027 via a PlateMate widget (app.platemate.be). From 7 people by email.
+rest_0820,Publiek,https://www.publiekgent.be/nl/reserveren,zenchef,https://www.publiekgent.be/,2026-12-04,confirmed,"Zenchef iframe (bookings.zenchef.com, rid 381344) in the page source. Daily last minute places by phone."
+rest_0162,Vrijmoed,https://www.vrijmoed.be/nl/reserveren,other,https://www.vrijmoed.be/nl/reserveren,2026-12-04,confirmed,TableFever reservation widget on the own site. Phone booking also possible.
+rest_0890,La Table de Manon,,,,2026-12-04,unclear,No website in the input file; not researched.
+rest_0852,JER,https://www.jer.be/reserveren/,zenchef,https://www.jer.be/reserveren/,2026-12-04,confirmed,"Embedded widget titled 'Restaurant JER - Wim Schildermans - online reserveren' with 'Reserveer een tafel', the same widget confirmed as Zenchef (bookings.zenchef.com iframe) on Publiek's site in this batch. Over 8 people by phone."
+rest_0855,Ogst,https://www.ogst.be/,zenchef,https://www.ogst.be/,2026-12-04,confirmed,"Embedded widget titled 'Ogst - online reserveren' with 'Reserveer een tafel', the same widget confirmed as Zenchef (bookings.zenchef.com iframe) on Publiek's site in this batch."
+rest_1828,Couvert Couvert,https://couvertcouvert.be/reserveer,other,https://couvertcouvert.be/,2026-12-04,confirmed,TableFever reservation widget ('Powered by TableFever') embedded on the own site.
+rest_0858,EST,https://restaurant-est.be/,other,https://restaurant-est.be/,2026-12-04,confirmed,TableFever reservation widget on the own site; credit card guarantee for online bookings.
+rest_0806,Hof Ter Hulst,https://www.hofterhulst.be/,other,https://www.hofterhulst.be/,2026-12-04,confirmed,TableFever reservation widget; site powered by TableFever.
+rest_0863,humus x hortense,https://www.exploretock.com/humus-x-hortense,tock,https://humushortense.be/menu-reservations/,2026-12-04,confirmed,"'book a table' links to exploretock.com; online for 1 to 5 guests, 6 or more via reservations@humushortense.be."
+rest_0864,Kamo,https://www.restaurant-kamo.be/reservations/,zenchef,https://www.restaurant-kamo.be/,2026-12-04,confirmed,Embedded widget 'Rendu possible par Zenchef'. Reservation only possible online.
+rest_0163,La Durée,,,,2026-12-04,unclear,No website in the input file; not researched.
+rest_0887,Aux petits oignons,https://www.auxpetitsoignons.be/fran%C3%A7ais,,https://www.auxpetitsoignons.be/fran%C3%A7ais,2026-12-04,unclear,"Site has a 'Réserver' button but the scrape did not expose its target, so the platform is unknown."
+rest_0164,Bartholomeus,https://www.restaurantbartholomeus.be/reserveren/,own_site,https://www.restaurantbartholomeus.be/reserveren/,2026-12-04,confirmed,Own calendar and form on the reservation page; binding 200 euro per person on no-show. Site also recommends the YEAT app for freed-up places.
+rest_0825,Boo Raan,https://booraan.be/,,https://booraan.be/,2026-12-04,unclear,"'Tafel reserveren' with prepayment of the 75 euro minimum spend; e-mail or phone bookings also accepted under the same terms. The link target was not exposed in the scrape, so the platform is unknown."
+rest_0833,Cuines 33,https://cuines33.be/,other,https://cuines33.be/,2026-12-04,confirmed,TableFever reservation widget ('Powered by TableFever').
+rest_0839,Sel Gris,https://www.selgris.be/nl,other,https://www.selgris.be/nl,2026-12-04,confirmed,TableFever reservation widget; site powered by TableFever.
+rest_0816,Vintage,https://vintagekontich.be/reserveren/,zenchef,https://vintagekontich.be/reserveren/,2026-12-04,confirmed,"Embedded widget titled 'Vintage - online reserveren' with 'Reserveer een tafel', the same widget confirmed as Zenchef (bookings.zenchef.com iframe) on Publiek's site in this batch. Online up to 10 people; larger groups by phone."
+rest_0840,Table d'Amis,,,,2026-12-04,unclear,No website in the input file; not researched.
+rest_0165,Hof van Cleve,https://hofvancleve.com/reserveren,other,https://hofvancleve.com/reserveren,2026-12-04,confirmed,TableFever reservation widget on the own reservation page.
+rest_0859,Atelier Noun,https://www.ateliernoun.be/en/reserveren,other,https://www.ateliernoun.be/en,2026-12-04,confirmed,TableFever reservation widget; site powered by TableFever.

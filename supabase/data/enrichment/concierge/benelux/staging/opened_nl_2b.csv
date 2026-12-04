@@ -1,0 +1,4 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_0081,Perceel,2010-01-01,year,In 2010 openden wij de deuren van ons restaurantPERCEEL.,https://restaurantperceel.nl/,2026-12-04,confirmed,
+rest_0056,La Provence,1962-01-01,year,In 1962 namen zijn ouders het over en openden ze een van de eerste bistro's in Nederland: La Provence.,https://restaurantlaprovence.nl/restaurant/,2026-12-04,confirmed,"Year the La Provence bistro opened under the family; André van Alten in charge since 1995, star since 2011."
+rest_0027,Create by Guido Braeken,2025-01-01,year,When Create opened its doors in 2025,https://restaurant-create.nl/menu/wine/,2026-12-04,confirmed,Stated in the sommelier profile on the wine page.
