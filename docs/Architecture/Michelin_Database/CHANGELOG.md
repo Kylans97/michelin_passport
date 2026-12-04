@@ -6,6 +6,26 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-12-04 — Benelux facts for the concierge: features, hours, arrival times, prices, booking links, opening dates, bios (QA-625)
+
+| | |
+|---|---|
+| Applied | 2026-12-04, to production, at the product owner's request ("No let's start with your four points on how to make it work", "can we do something with the arrival times only?", "Yes, build it", then "Yes, apply"). Migrations first (`supabase db push --linked` by the product owner; ledger 224/224), then seven guarded transactions. Read back for the 271 Benelux restaurants: 1,380 venue features on 257; restaurants with hours 25 → 84; 340 arrival-time rows on 47, none on a restaurant with opening hours; 851 menu prices on 129; booking links 0 → 246; opening dates 0 → 37; 14 bios. `restaurant_moods` 270 → 378 rows on 358 restaurants (Celebrate 89, Wine first 44, Something new 6, Cocktails & dance 3, Date night 2, Easy weeknight 2, Worth the journey 232; Cosy night still 0, it needs the editorial features) |
+| Migration | `20261102400000_add_concierge_measurement_and_venue_features.sql` and `20261102410000_add_restaurant_arrival_times.sql` (the new `restaurant_arrival_times`) |
+| Data files | `supabase/data/enrichment/concierge/benelux/`: `inputs/`, `staging/*.csv` (13 research batches, 3 arrival re-reads, bios), `state_20261204.csv` (production before the build), `build_imports_benelux_20261204.py`, `REVIEW.md`, and `prepared_venue_features_`, `prepared_opening_hours_`, `prepared_arrival_times_`, `prepared_menu_prices_`, `prepared_booking_links_`, `prepared_opening_dates_`, `prepared_bios_benelux_20261204.sql` |
+
+**Sources.** Every value from the venue's own site, menus and PDFs, read with Firecrawl (and plain fetches of the venue's own pages for footers) by research agents, then merged and checked here: allowed values, clock times, currencies, a source behind every filled cell. A rerun batch wins cell by cell over its first read, disagreements listed. Identity by code and country. Nothing written where production already had a value.
+
+**Arrival times.** About 120 restaurants publish only when guests arrive or when a service starts. Those are stored in `restaurant_arrival_times` with the venue's own words, never as a closing time. Held back: a restaurant whose arrival times cover only part of its week, plain ranges without arrival wording, conflicting times, and kitchen or last-order times.
+
+**Held back:** everything in `REVIEW.md`. Opening dates that describe a takeover, a reopening or a wider business are not written. Bios only for restaurants with no about text at all, 2 to 4 sentences from the venue's own words, with no award words and no sentence-break dashes; none for 't Fornuis (identity unclear), Héliport (holding page) or Noor (farewell page).
+
+**Tested before the write** on a fresh local replay of every migration, seeded with the 271 real codes and production's state: each file applied cleanly with the expected counts, and each second run was refused.
+
+**Found on the way, not changed:** see QA-625 (closures, moves, operator and chef changes, Calva's new address, Bar Bulot Zedelgem's award row).
+
+---
+
 # 2026-12-04 — Selection facts for the concierge: features, hours, prices, booking links, opening dates (QA-624)
 
 | | |
