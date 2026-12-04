@@ -27,7 +27,19 @@ import re
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-FEATURES = {'candlelit': {'yes'}, 'fireplace': {'yes'}, 'warm_interior': {'yes'}, 'noise': {'quiet', 'lively'}}
+FEATURES = {'candlelit': {'yes'}, 'fireplace': {'yes'}, 'warm_interior': {'yes'}, 'noise': {'quiet', 'lively'},
+            # From the deep read: only the rows that rest on a photo alone come
+            # here; what the site says in words goes straight into the import.
+            'garden': {'yes'}, 'view': {'water', 'city', 'garden', 'countryside'},
+            'rooftop': {'yes'}, 'open_kitchen': {'yes'}}
+PHOTO_FEATURES = {'garden', 'view', 'rooftop', 'open_kitchen'}
+# Text facts from the deep read that a researcher doubted come here too.
+DEEP_KINDS = {'sharing_plates': {'yes', 'no'}, 'wine_by_glass': {'yes', 'no'},
+              'dress_code': {'casual', 'smart', 'formal'}, 'children_welcome': {'yes', 'no'},
+              'dogs_welcome': {'yes', 'no'}, 'wheelchair_access': {'yes', 'no'}, 'live_music': {'yes', 'no'},
+              'has_rooms': {'yes', 'no'}, 'own_produce': {'yes', 'no'}}
+DOUBT = re.compile(r'\bonly\b|part of|sister|group|passing|weak|\bmay\b|might|unclear|not clear|reviewer|'
+                   r'check|belongs|bar\b|private room|chef.s table|upper bound|nearby|separate', re.I)
 DATE = '2026-12-04'
 
 
@@ -43,6 +55,13 @@ def staged():
     rows = []
     for p in sorted(glob.glob(os.path.join(HERE, 'staging', 'atmosphere_*.csv'))):
         rows += list(csv.DictReader(open(p)))
+    for p in sorted(glob.glob(os.path.join(HERE, 'staging', 'deep_*.csv'))):
+        for r in csv.DictReader(open(p)):
+            photo_only = r['feature'] in PHOTO_FEATURES and r['evidence_kind'] == 'photo'
+            doubted = r['evidence_kind'] in ('text', 'both') and DOUBT.search(r['notes'] or '')
+            if photo_only or doubted:
+                r.setdefault('photo_count', '')
+                rows.append(r)
     return rows
 
 
@@ -57,8 +76,11 @@ def seed():
         if not f:
             none += 1
             continue
+        allowed = {**FEATURES, **DEEP_KINDS}
+        if f not in allowed:
+            continue
         v = (r['value'] or '').strip()
-        if f not in FEATURES or v not in FEATURES[f]:
+        if v not in allowed[f]:
             problems.append(f"{meta[code]['name']}: {f} = {v!r} is not allowed")
             continue
         if f == 'noise' and r['evidence_kind'] != 'text':

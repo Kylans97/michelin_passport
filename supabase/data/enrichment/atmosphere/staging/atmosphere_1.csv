@@ -1,0 +1,60 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,photo_count,source_url,checked_on,notes
+rest_4260,Album,,,,,5,https://albumantwerpen.be/,2026-12-04,"2 room photos only (one table under a spot, one wide shot with low warm light and wood floor); 3 others are dishes/detail. Not enough for warm_interior; no candles seen"
+rest_4245,Fismuler,,,,,0,https://www.fismuler.com/madrid/,2026-12-04,"Site (Framer) renders only a menu, booking link and legal text; no interior photos or descriptive text"
+rest_4252,Haku,,,,,0,https://hakuvalencia.es/,2026-12-04,Homepage shows only dish photos; no interior photos; no atmosphere wording
+rest_4288,Cafe Binnenvisser,noise,lively,text,"""embrace a buzzing café where the vibe is energetic""; ""an electric atmosphere""; ""we play our favorite tunes""",0,https://binnenvisser.nl/,2026-12-04,"Site also says ""keep the lights low""; no photos on the site"
+rest_4255,Fyr,candlelit,yes,photo,Evening dining room photo: lit pillar candles on a white-clothed table and on a second table behind,2,https://www.restaurantfyr.nl/about,2026-12-04,"Only one room photo shows tables; another shows the wood-fired oven (cooking, not a fireplace)"
+rest_4208,Mont Blanc,fireplace,yes,photo,"Lounge corner with a burning log fire, leather Chesterfield sofa, armchairs and stools",5,https://www.restaurantmontblanc.nl/mont-blanc,2026-12-04,"One photo; seating area beside the fire, dining tables not in frame"
+rest_4233,Restobar Massalia,candlelit,yes,photo,"Long wooden dining table with several lit taper candles; wood floor, copper pans, bar behind",4,https://www.restobarmassalia.nl/,2026-12-04,"Site is shared with sister venues (Gitane, Parea, Vinfou); photo is the one labelled massalia. Only one room photo, so warm_interior not suggested"
+rest_4291,Toet,candlelit,yes,photo,"3 dining room photos: tea lights lit on the tables, evening light",5,https://www.toetamsterdam.nl/,2026-12-04,
+rest_4291,Toet,warm_interior,yes,photo,"3 room photos agree: warm low light, wood tables, upholstered green chairs, red tiles, globe lamps",5,https://www.toetamsterdam.nl/,2026-12-04,Homepage also links sister venue Troef; photos are on the Toet site
+rest_4239,Wolf Atelier,,,,,4,https://www.wolfatelier.nl/restaurant/,2026-12-04,Bright room with big windows and daylight; glass votive holders on tables but no lit candles visible
+rest_4224,Héroine,candlelit,yes,photo,"4 dining room photos: tea lights or small candles lit on the tables, evening",6,https://restaurantheroine.nl/restaurant/,2026-12-04,
+rest_4224,Héroine,warm_interior,yes,photo,"4 dining room photos agree: wood-panelled walls, amber low light, cane chairs, lit niches",6,https://restaurantheroine.nl/restaurant/,2026-12-04,
+rest_4242,Da Noi,,,,,5,https://www.danoilisboa.com/,2026-12-04,"Photos show kitchen, bar, shelves, dishes and street scenes; no dining room shot. No atmosphere wording"
+rest_0013,Bistro de la Mer,candlelit,yes,photo,Wine-room table set for dinner with three lit pillar candles,6,https://www.bistrodelamer.com/bistrodelamer,2026-12-04,"Candles seen on the wine-room (private) table; a counter shot with a pillar candle is labelled ""Juwelier en Bistro"" so not counted"
+rest_0013,Bistro de la Mer,warm_interior,yes,photo,"Wine room: wood shelving, warm pendant light, candles; counter: exposed brick, dark wood bar, bentwood stools",6,https://www.bistrodelamer.com/bistrodelamer,2026-12-04,
+rest_0783,Daalder,,,,,3,https://daalderamsterdam.nl/,2026-12-04,Photos are dishes and a street view through the door; no clear dining room shot
+rest_0085,Restaurant 212,,,,,4,https://www.212.amsterdam/restaurant-212,2026-12-04,"One room photo (wood ceiling, open kitchen, grey banquettes); others are dish/detail. Not enough for warm_interior"
+rest_0118,Wils,,,,,0,https://www.restaurantwils.nl/homenl,2026-12-04,"Text describes cooking fires (""vuurplaatsen, houtovens en takelgrills"") in the open kitchen, not a guest fireplace; no interior photos rendered"
+rest_0054,Kaatje bij de Sluis,,,,,4,https://kaatje.nl/,2026-12-04,"Photos show exterior, a canal view and one table detail; ""gezelligheid en sfeer"" alone is not enough"
+rest_0791,De Bloemenbeek,,,,,6,https://www.bloemenbeek.nl/gastronomie/restaurant/,2026-12-04,"Photos looked at were dishes, garden, greenhouse and chefs; no dining room shot among them"
+rest_0105,t Raedthuys,fireplace,yes,photo,Dining room photo: built-in fireplace set into the ochre wall behind the large table,4,https://www.raedthuys-duiven.nl/,2026-12-04,Fire not visibly lit in the photo
+rest_0105,t Raedthuys,warm_interior,yes,both,"""een prettige, warme ambiance""; ""een warme, persoonlijke sfeer"". Photos: wood floor, ochre walls, shaded lamps, moss wall",4,https://www.raedthuys-duiven.nl/over.php,2026-12-04,Photos are daytime; editor may judge the room brighter than the words
+rest_0038,De Lindenhof,,,,,0,https://restaurantdelindenhof.nl/,2026-12-04,"Text says ""Het warm ingerichte, huiselijke restaurant"" but no interior photo could be loaded (gallery is script-only), so warm_interior lacks its photo"
+rest_0072,Noor,,,,,0,https://noor.nl/,2026-12-04,"Site announces closure: ""8 DAYS UNTIL NOOR CLOSES"" (updated 2 December 2026); no interior photos on the page"
+rest_0034,De Kromme Dissel,,,,,1,https://www.krommedissel.nl/,2026-12-04,"One room photo (beamed barn, white cloths, candles on a stand, not clearly on tables); not enough"
+rest_1404,Wild Atelier,,,,,3,https://www.echoput.nl/gastronomie/wild-atelier,2026-12-04,"Bright room with tall windows, white tablecloths, daylight; no candles or fireplace seen"
+rest_0089,Restaurant de Burgemeester,,,,,6,https://www.deburgemeester.nl/over-ons/,2026-12-04,"2 room photos (window table in autumn light, private room with wall light) are inconclusive; ""intieme setting"" refers to private dining only"
+rest_0012,Beluga loves you,,,,,5,https://belugalovesyou.com/private-dining/,2026-12-04,"Tea lights seen on lounge side tables, not dining tables; dining table photo without candles; one lounge photo is bright daylight"
+rest_0792,De Gieser Wildeman,warm_interior,yes,both,"""De sfeer is warm, het tempo rustig"". Photo: brown velvet chairs, long curtains, patterned carpet, white cloths",6,https://degieserwildeman.nl/restaurant/,2026-12-04,"""rustig"" here describes the pace (""het tempo rustig"", ""Rustig, zonder haast""), so noise not suggested"
+rest_0113,Versaen,,,,,3,https://restaurantversaen.nl/verhuizing/,2026-12-04,"Site says the restaurant moves to Marktstraat 14 (Hotel de Keurvorst) mid-February 2027, so current-room evidence (""intieme en ontspannen setting"", ""gezellige ambiance"") will go stale; held back"
+rest_0046,FG - François Geurds,noise,quiet,text,"""an oasis of tranquillity"" (describing the dining room as an inverted garden)",4,https://www.fgrestaurant.nl/en/about_fg_restaurant,2026-12-04,
+rest_1403,SUIS,,,,,5,https://suisralfberendsen.com/,2026-12-04,"Photos are portraits and dishes; ""natuurlijke warmte"" describes the hosting, not the room"
+rest_0068,Monarh,,,,,2,https://www.monarh.nl/over,2026-12-04,"Bright vaulted room, white cloths, daylight; one candle on one table only"
+rest_0021,Central Park,,,,,6,https://www.centralparkvoorburg.com/restaurant/,2026-12-04,Bright room with white tablecloths and chandeliers; rest are dishes and portraits
+rest_0063,Lutum,,,,,5,https://restaurantlutum.nl/,2026-12-04,"One room photo (beamed ceiling, white chairs, blue wall, daylight); rest are dishes and chef"
+rest_0086,Restaurant Affect,,,,,5,https://www.restaurantaffect.com/,2026-12-04,"Photos are dark details (glasses, logo wall, menu, a chef); no clear room shot. ""warmte"" refers to hospitality"
+rest_1368,Le Lys,,,,,4,https://villapetrusse.lu/fr/restaurant-le-lys.html,2026-12-04,Hotel (Villa Pétrusse) photos looked at are details and lounges; none shows the Le Lys dining room itself
+rest_0292,Apdikt,,,,,6,https://www.restaurantapdikt.lu/gallery,2026-12-04,Gallery shows dishes only
+rest_0798,Kommilfoo,warm_interior,yes,both,"""een hedendaagse, warme zen uitstraling ... hout, comfort, warmte ... eiken vloeren"". Photo: wood-panelled wall, oak floor, leather chairs, wall lights",5,https://www.restaurantkommilfoo.be/nl/over-ons,2026-12-04,Photo is on the homepage. Room also has white tablecloths and pale walls; editor to judge
+rest_0837,The Jane,,,,,0,https://www.thejaneantwerp.com,"Text is mixed: ""Intimate setting"" and ""Sound and silence"" but also ""a lively kitchen""; no noise suggestion. No interior photos rendered"
+rest_0876,Chai Gourmand,,,,,6,https://www.chaigourmand.be/,2026-12-04,"One black-and-white room photo (plywood walls, white cloths); rest are dishes"
+rest_0885,Philippe Meyers,,,,,2,https://www.philippe-meyers.be/,2026-12-04,"One room photo only (stone table, upholstered chairs, warm light); not enough"
+rest_0156,Bozar Restaurant,warm_interior,yes,both,"""une ambiance discrète et chaleureuse enveloppe les convives""; photos: dark wood panelling, warm wall lights, parquet floor",4,https://bozarrestaurant.be/fr/latmosph%C3%A8re,2026-12-04,
+rest_0878,Le Beau Rivage by Curtis,,,,,5,https://www.curtismaquet.be/index.php/main-home-restaurant/,2026-12-04,"Images are theme placeholders and dishes; ""décor sobre et cosy"" appears in a guest review quoted on the site, not the venue's own words"
+rest_0812,Hostellerie St-Nicolas,,,,,5,https://hostellerie-stnicolas.com/restaurant/,2026-12-04,"Photos are chefs, wine wall, marble texture; no dining room shot"
+rest_0853,La Botte,,,,,1,https://labotte.be/,2026-12-04,"Text calls La Botte ""warm, stijlvol"" but no colour interior photo found (one black-and-white staff photo)"
+rest_0855,Ogst,,,,,6,https://www.ogst.be/,2026-12-04,"Bright room: whitewashed brick, pale walls, bare bulbs, daylight"
+rest_0887,Aux petits oignons,,,,,4,https://www.auxpetitsoignons.be/,2026-12-04,Site images reachable were a dish and logos; no interior photos
+rest_0165,Hof van Cleve,,,,,6,https://hofvancleve.com/,2026-12-04,"Bright room: white cloths, linen curtains, daylight"
+rest_1832,Héliport Brasserie,,,,,0,https://www.heliportbrasserie.be/,2026-12-04,"Holding page: ""Notre site est en cours de création""; no content"
+rest_0892,Les Pieds dans le Plat,,,,,6,https://www.lespiedsdansleplat.be/galerie,2026-12-04,"Gallery photos are kitchen, dishes, team, one table detail; no room shot"
+rest_0822,'t Korennaer,,,,,2,https://www.korennaer.be/,2026-12-04,Input URL /nl/ returns 404; homepage used. Photos show the garden terrace and kitchen only
+rest_0842,Willem Hiele,,,,,4,https://restaurant.willemhiele.be/,2026-12-04,"Photos are chef portraits, produce and a logo image; no dining room shot"
+rest_1837,Philippe Fauchet,,,,,6,https://philippefauchet.be/,2026-12-04,"Room photos are black and white (grey tones, tiled floor); not judged"
+rest_0826,Carcasse,,,,,5,https://www.carcasse.be/,2026-12-04,"Industrial room: concrete, white tiles, red tile floor, neon; not a warm interior"
+rest_0871,Le Coq aux Champs,,,,,6,https://www.lecoqauxchamps.be/,2026-12-04,"Photos are produce, dishes and a cocktail; no room shot"
+rest_0171,Maison Colette,warm_interior,yes,both,"""in een setting die als een warme thuis voelt""; photo: terracotta velvet banquettes, cushions, textiles, warm lamp light",6,https://maison-colette.be/over-maison-colette,2026-12-04,
+rest_0861,Da Mimmo,warm_interior,yes,both,"""Dans un espace chaleureux et luxueux""; ""des lumières tamisées au confort des sièges en velours"". Photo: dark room, velvet chairs, brass lamps",1,https://www.da-mimmo.be/le-restaurant/,2026-12-04,
+rest_0861,Da Mimmo,noise,quiet,text,"""l'élégance italienne dans un cadre intime""",1,https://www.da-mimmo.be/le-restaurant/,2026-12-04,

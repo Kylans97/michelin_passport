@@ -1,0 +1,76 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_4260,Album,,,,,https://albumantwerpen.be/,2026-12-04,"No stated fact: site (TBLS page) shows only menu images, hours and contact"
+rest_4245,Fismuler,,,,,https://www.fismuler.com/madrid/,2026-12-04,No stated fact: Framer site renders no content beyond navigation and legal links
+rest_4252,Haku,,,,,https://www.hakuvalencia.es,2026-12-04,"No stated fact on home, omakase, reservation or private-room pages; omakase served ""en barra"" but no text says guests see the cooks"
+rest_4288,Cafe Binnenvisser,,,,,https://binnenvisser.nl/,2026-12-04,"No stated fact: home, info, menu and wine list read; wine list does not mark wines by the glass"
+rest_4255,Fyr,,,,,https://www.restaurantfyr.nl/,2026-12-04,"No stated fact on home, about and menus pages"
+rest_4208,Mont Blanc,,,,,https://www.restaurantmontblanc.nl/,2026-12-04,"No stated fact on home, private dining, a la carte and gift card pages"
+rest_4233,Restobar Massalia,sharing_plates,yes,text,GREEK FAMILY TABLE EXPERIENCE Eat like Greeks do – 3 rondes met gerechten om te delen,https://restobarmassalia.yourhospitalitywebsite.com/upload/files/260915-Massalia-diner-A5-NL.pdf,2026-12-04,"Sharing is one menu option (whole table, up to 6), not the whole menu; dinner menu PDF linked from restobarmassalia.nl/menu"
+rest_4233,Restobar Massalia,wine_by_glass,yes,text,WIJNEN PER GLAS,https://restobarmassalia.yourhospitalitywebsite.com/upload/files/Massalia-wijnkaart(1).pdf,2026-12-04,Wine list PDF linked from restobarmassalia.nl/menu
+rest_4291,Toet,,,,,https://www.toetamsterdam.nl/,2026-12-04,No stated fact: menus and wine list open as pop-ups that could not be read
+rest_4239,Wolf Atelier,view,water,text,biedt ons restaurant een prachtig uitzicht op het IJ,https://www.wolfatelier.nl/,2026-12-04,
+rest_4224,Héroine,wine_by_glass,yes,text,"We hebben geen vast wijnarrangement, maar genoeg open wijnen als je liever per glas drinkt.",https://restaurantheroine.nl/diner/,2026-12-04,"Lunch page states lunch takes 2 to 2.5 hours; no dinner duration stated, so dinner_minutes left blank"
+rest_4242,Da Noi,sharing_plates,yes,text,we cook dishes made with love and served to SHARE,https://www.danoilisboa.com/,2026-12-04,
+rest_4242,Da Noi,children_welcome,no,text,we request that children who dine at Da NOi are over the age of 6,https://www.danoilisboa.com/reservations,2026-12-04,"Minimum age 6, not a full ban"
+rest_4242,Da Noi,dogs_welcome,no,text,Dogs are not allowed inside the restaurant.,https://www.danoilisboa.com/reservations,2026-12-04,
+rest_0013,Bistro de la Mer,,,,,https://www.bistrodelamer.com/,2026-12-04,No stated fact: homepage holds only hours and address
+rest_0783,Daalder,,,,,https://daalderamsterdam.nl,2026-12-04,"No stated fact on home, about, menu, reservation and wine list pages"
+rest_0085,Restaurant 212,,,,,https://www.212.amsterdam/,2026-12-04,"No stated fact for the restaurant; private room in the cellar is stated as not wheelchair accessible (private room only, so not recorded)"
+rest_0118,Wils,open_kitchen,yes,text,KITCHEN COUNTER Aan onze kitchen counter heb je geweldig uitzicht over de open keuken.,https://www.restaurantwils.nl/reserveringen,2026-12-04,Homepage also: 'werken ... in de open keuken aan verfijnde gerechten rechtstreeks van het vuur'
+rest_0118,Wils,dogs_welcome,no,text,Graag attenderen we je erop dat honden in het restaurant en op het terras niet toegestaan zijn.,https://www.restaurantwils.nl/reserveringen,2026-12-04,
+rest_0054,Kaatje bij de Sluis,dogs_welcome,no,text,Huisdieren zijn niet toegestaan in onze Résidence & Restaurant,https://kaatje.nl/,2026-12-04,
+rest_0054,Kaatje bij de Sluis,has_rooms,yes,text,"Het charmante pand waarin het luxe hotel gevestigd is, stamt uit 1860 en ademt grandeur.",https://kaatje.nl/,2026-12-04,"Kaatjes Résidence, the venue's own hotel in Blokzijl"
+rest_0791,De Bloemenbeek,has_rooms,yes,text,58 boutique-achtig en eigentijds ingerichte kamers en suites,https://www.bloemenbeek.nl/hotel/kamers/,2026-12-04,
+rest_0791,De Bloemenbeek,own_produce,yes,text,"menu’s op basis van het seizoen, met kruiden uit eigen tuin ... De Greenhouse ... Hier kweken wij gewassen die onze gerechten",https://www.bloemenbeek.nl/gastronomie/restaurant/,2026-12-04,Greenhouse quote from /gastronomie/signatuur-van-de-streek/
+rest_0791,De Bloemenbeek,view,countryside,text,Geniet binnen in het stijlvolle restaurant of buiten op het terras met uitzicht over het coulisselandschap.,https://www.bloemenbeek.nl/gastronomie/restaurant/,2026-12-04,Terrace view over the Twente landscape
+rest_0105,t Raedthuys,dogs_welcome,no,text,"Huisdieren worden in ons restaurant niet toegelaten, met uitzondering van assistentie-/ hulphonden.",https://www.raedthuys-duiven.nl/,2026-12-04,Assistance dogs excepted
+rest_0105,t Raedthuys,wine_by_glass,yes,text,"Wijnen uit dit arrangement zijn ook per glas verkrijgbaar vanaf 19,25",https://www.raedthuys-duiven.nl/menu.php,2026-12-04,Also: Bijpassend glas bij een à la carte gerecht
+rest_0038,De Lindenhof,has_rooms,yes,text,"Een lodge-kamer, junior suite of de chefs cottage, grenzend aan de prachtige moestuin",https://restaurantdelindenhof.nl/overnachten/,2026-12-04,
+rest_0038,De Lindenhof,own_produce,yes,text,De langgerekte moestuin ... grenzend aan de prachtige moestuin - het speelveld van het keukenteam,https://restaurantdelindenhof.nl/overnachten/,2026-12-04,Kitchen garden described as the kitchen team's playing field; homepage also describes the moestuin
+rest_0072,Noor,,,,,https://noor.nl/,2026-12-04,Closing: every page shows only 'UNTIL NOOR CLOSES / LAST AVAILABLE TABLES (updated 2 December 2026) / THE FINAL CHAPTER'; no other content left on the site
+rest_0034,De Kromme Dissel,dogs_welcome,no,text,Huisdieren zijn niet toegestaan.,https://www.krommedissel.nl/reserveren/,2026-12-04,Homepage footer also: Huisdieren zijn niet welkom
+rest_0034,De Kromme Dissel,wine_by_glass,yes,text,"Er is een ruime keuze uit wijnen per glas, halve fles, hele fles of magnum flessen.",https://www.krommedissel.nl/menu/,2026-12-04,
+rest_0034,De Kromme Dissel,has_rooms,yes,text,Fletcher Boutique Hotel De Kromme Dissel Sterrenrestaurant met overnachting,https://www.krommedissel.nl/boutique-hotel/,2026-12-04,
+rest_1404,Wild Atelier,has_rooms,yes,text,Het 5-sterren hotel van de Veluwe ... 42 royale kamers en suites,https://www.echoput.nl/hotel/faciliteiten,2026-12-04,Wild Atelier is the fine-dining restaurant of hotel De Echoput
+rest_1404,Wild Atelier,dogs_welcome,no,text,"Nee, helaas zijn honden (en andere huisdieren) niet welkom binnen in ons hotel en restaurants. Buiten op het terras is uw viervoeter wel van harte welkom!",https://www.echoput.nl/hotel,2026-12-04,Dogs allowed on the outdoor terrace only
+rest_0089,Restaurant de Burgemeester,own_produce,yes,text,Peer uit eigen tuin vanille| kaneel| karamel,https://www.deburgemeester.nl/menu/,2026-12-04,"Evidence is one dessert on the current menu using pear from their own garden; reviewer may judge this too thin. Overnight stays are at a partner (Boutique Pastorale nearby), so has_rooms not set"
+rest_0012,Beluga loves you,,,,,https://belugalovesyou.com/,2026-12-04,"No stated fact; overnachten page recommends other hotels, not own rooms"
+rest_0792,De Gieser Wildeman,,,,,https://degieserwildeman.nl,2026-12-04,No stated fact; overnight stay is via partner B&B By Ann
+rest_0113,Versaen,wine_by_glass,yes,text,Onze sommeliers adviseren ook graag over onze wijnen per glas of onze uitgebreide [wijnkaart],https://restaurantversaen.nl/menukaart-van-restaurant-versaen-in-ravenstein/,2026-12-04,"Also 'Glas Coravin v.a. 16,-'. Overnight stay is via partner Stadsherberg de Keurvorst, so has_rooms not set"
+rest_0046,FG - François Geurds,children_welcome,yes,text,"Children are welcome at François Geurds, but we do charge a minimal price for the tasting menu",https://www.fgrestaurant.nl/en/reservations,2026-12-04,"'Fabulous Garden' is an indoor private dining room styled as an inverted garden, not a garden"
+rest_1403,SUIS,,,,,https://suisralfberendsen.com/,2026-12-04,No stated fact; overnight stays are at partner accommodations
+rest_0068,Monarh,wine_by_glass,yes,text,Wij zijn je graag van dienst met een passend wijnadvies per glas of per fles.,https://www.monarh.nl/menu,2026-12-04,
+rest_0021,Central Park,has_rooms,yes,text,Dit boutique hotel met 14 hotelkamers kenmerkt zich door de verfijnde allure van dit prachtige rijksmonument.,https://www.centralparkvoorburg.com/hotel/,2026-12-04,
+rest_0021,Central Park,view,garden,text,"lunch of dineer in ons prachtige, in ons eigentijds restaurant met uitzicht op de tuin of de naastgelegen hertenkamp",https://www.centralparkvoorburg.com/hotel/,2026-12-04,Garden and the neighbouring deer park
+rest_0021,Central Park,wheelchair_access,yes,text,"Is the hotel accessible for guests with disabilities? Yes, we have accessible facilities.",https://www.centralparkvoorburg.com/faq,2026-12-04,Stated for the hotel as a whole (restaurant is in the same building); no adapted rooms
+rest_0063,Lutum,,,,,https://restaurantlutum.nl/,2026-12-04,No stated fact on home and location pages; overnight stays are at partner B&Bs
+rest_0086,Restaurant Affect,,,,,https://www.restaurantaffect.com/,2026-12-04,"No stated fact on home, about and lunch menu PDF"
+rest_1368,Le Lys,has_rooms,yes,text,"La Villa Pétrusse compte 21 chambres, suites et penthouse, réparties entre la Villa et le Pavillon.",https://villapetrusse.lu/fr/faq.html,2026-12-04,Le Lys is the gastronomic restaurant of hotel Villa Pétrusse
+rest_1368,Le Lys,dogs_welcome,no,text,Le restaurant gastronomique Le Lys privilégie une expérience sans animaux de compagnie.,https://villapetrusse.lu/fr/faq.html,2026-12-04,"Dogs are welcome in the hotel's other restaurant, brasserie Ciel, not in Le Lys"
+rest_0292,Apdikt,,,,,https://www.restaurantapdikt.lu/,2026-12-04,No stated fact: site says the menu is revealed only at the table
+rest_0798,Kommilfoo,,,,,https://www.restaurantkommilfoo.be/,2026-12-04,"No stated fact on home, menu, about, private dining and contact pages"
+rest_0837,The Jane,dress_code,casual,text,"We do not have a dress code, but when visiting The Jane, the majority of guests choose casual chic attire.",https://www.thejaneantwerp.com/faq/,2026-12-04,
+rest_0837,The Jane,children_welcome,yes,text,Is there also a menu for children? We adapt the menu for our youngest guests.,https://www.thejaneantwerp.com/faq/,2026-12-04,FAQ also: 'Can I bring children to The Jane? Every guest is welcome!'
+rest_0837,The Jane,dogs_welcome,yes,text,"Are dogs permitted in the restaurant? Small dogs, up to five kilograms in weight, are certainly welcome.",https://www.thejaneantwerp.com/faq/,2026-12-04,Small dogs only (up to 5 kg)
+rest_0837,The Jane,wheelchair_access,yes,text,Is The Jane accessible for wheelchair users? Every guest is welcome! ... We will then keep the most suitable table free for you.,https://www.thejaneantwerp.com/faq/,2026-12-04,Site notes space is limited due to the layout; asks to be told at booking
+rest_0837,The Jane,open_kitchen,yes,text,In the centre of this powerful space: a lively kitchen. The beating heart.,https://www.thejaneantwerp.com/,2026-12-04,New location (moved from the former chapel); text places the kitchen in the centre of the room
+rest_0876,Chai Gourmand,,,,,https://www.chaigourmand.be/,2026-12-04,No stated fact on the one-page site
+rest_0885,Philippe Meyers,,,,,https://www.philippe-meyers.be/,2026-12-04,No stated fact; logement page lists places to stay elsewhere
+rest_0156,Bozar Restaurant,open_kitchen,yes,text,"La cuisine ouverte, le service attentionné, la cohérence de l’assiette —rien n’est laissé au hasard.",https://bozarrestaurant.be/fr/histoire,2026-12-04,'La cuisine ouverte' could also be read as 'open-minded cooking'; context lists it beside service and plating. Reviewer please confirm
+rest_0878,Le Beau Rivage by Curtis,open_kitchen,yes,text,"Il vibre surtout quand, dans sa cuisine ouverte – question de transparence – naissent des assiettes d’artiste",https://www.curtismaquet.be/index.php/main-home-restaurant/,2026-12-04,"Building is on the banks of the Meuse ('belle bâtisse des bords de Meuse') but no text says guests see the river, so view not set"
+rest_0812,Hostellerie St-Nicolas,has_rooms,yes,text,Hotel Nicolas ... Op de verschillende buitenterrassen kunt u genieten van het mooie uitzicht,https://hostellerie-stnicolas.com/hotel-nicolas/,2026-12-04,Site menu: 'Restaurant & hotel'; Hotel Nicolas is the venue's own accommodation (a holiday house). Garden behind the terrace mentioned but no text says guests eat there
+rest_0853,La Botte,dogs_welcome,no,text,Om ervoor te zorgen dat iedereen aangenaam kan genieten in La Botte worden honden niet toegelaten.,https://labotte.be/,2026-12-04,"Overnight stay suggested at a separate hotel (La Butte aux Bois), so has_rooms not set"
+rest_0855,Ogst,,,,,https://www.ogst.be/,2026-12-04,No stated fact; one-page site lists partner places to stay
+rest_0887,Aux petits oignons,,,,,https://www.auxpetitsoignons.be/,2026-12-04,No stated fact: homepage only (new opening days from 2027)
+rest_0165,Hof van Cleve,view,countryside,text,"Met uitzicht op de weelderige Vlaamse velden, waar we dagelijks getuige zijn van de geleidelijke wisseling van de seizoenen",https://hofvancleve.com/beleving,2026-12-04,Describes the restaurant's setting; does not name the dining room specifically
+rest_1832,Héliport Brasserie,,,,,https://www.heliportbrasserie.be/,2026-12-04,"Site under construction (""Notre site est en cours de création""); nothing to read"
+rest_0892,Les Pieds dans le Plat,,,,,https://www.lespiedsdansleplat.be/,2026-12-04,No stated fact on home and contact pages
+rest_0822,'t Korennaer,,,,,https://www.korennaer.be/nl/,2026-12-04,No stated fact on the one-page site; menu PDFs could not be retrieved (server returns the homepage for every path)
+rest_0842,Willem Hiele,has_rooms,yes,text,Ons restaurant heeft zeven hotelkamers waar de polders op de ramen tikken,https://restaurant.willemhiele.be/locatie-overnachten,2026-12-04,
+rest_1837,Philippe Fauchet,,,,,https://philippefauchet.be/,2026-12-04,No stated fact; a terrace (20 couverts) is mentioned but no garden or view
+rest_0826,Carcasse,,,,,https://www.carcasse.be/,2026-12-04,"No stated fact; menu has a ""STARTERS TO SHARE"" section only, not a sharing menu"
+rest_0871,Le Coq aux Champs,,,,,https://www.lecoqauxchamps.be/,2026-12-04,"No stated fact on home, menu and contact pages"
+rest_0171,Maison Colette,dress_code,smart,text,Dresscode. We vragen onze gasten vriendelijk om gepaste en stijlvolle kledij te kiezen die past bij de sfeer,https://maison-colette.be/reserveren,2026-12-04,Stated as 'appropriate and stylish clothing'; mapped to smart
+rest_0171,Maison Colette,dogs_welcome,no,text,Huisdieren. We vragen u vriendelijk geen huisdieren mee te brengen. Assistentie- en blindengeleidehonden zijn uiteraard welkom.,https://maison-colette.be/reserveren,2026-12-04,Assistance dogs welcome
+rest_0171,Maison Colette,has_rooms,yes,text,kunt u een overnachting boeken in de luxueuze kamers,https://maison-colette.be/restaurant,2026-12-04,
+rest_0861,Da Mimmo,,,,,https://www.da-mimmo.be/,2026-12-04,No stated fact; a terrace is mentioned but no garden or view

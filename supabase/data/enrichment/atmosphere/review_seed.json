@@ -1,0 +1,3475 @@
+{
+ "rest_4288": {
+  "name": "Cafe Binnenvisser",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "lively",
+    "evidence_kind": "text",
+    "evidence": "\"embrace a buzzing café where the vibe is energetic\"; \"an electric atmosphere\"; \"we play our favorite tunes\"",
+    "photo_count": 0,
+    "source_url": "https://binnenvisser.nl/",
+    "note": "Site also says \"keep the lights low\"; no photos on the site"
+   }
+  ]
+ },
+ "rest_4255": {
+  "name": "Fyr",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "Evening dining room photo: lit pillar candles on a white-clothed table and on a second table behind",
+    "photo_count": 2,
+    "source_url": "https://www.restaurantfyr.nl/about",
+    "note": "Only one room photo shows tables; another shows the wood-fired oven (cooking, not a fireplace)"
+   }
+  ]
+ },
+ "rest_4208": {
+  "name": "Mont Blanc",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "fireplace",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "Lounge corner with a burning log fire, leather Chesterfield sofa, armchairs and stools",
+    "photo_count": 5,
+    "source_url": "https://www.restaurantmontblanc.nl/mont-blanc",
+    "note": "One photo; seating area beside the fire, dining tables not in frame"
+   }
+  ]
+ },
+ "rest_4233": {
+  "name": "Restobar Massalia",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "Long wooden dining table with several lit taper candles; wood floor, copper pans, bar behind",
+    "photo_count": 4,
+    "source_url": "https://www.restobarmassalia.nl/",
+    "note": "Site is shared with sister venues (Gitane, Parea, Vinfou); photo is the one labelled massalia. Only one room photo, so warm_interior not suggested"
+   }
+  ]
+ },
+ "rest_4291": {
+  "name": "Toet",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 dining room photos: tea lights lit on the tables, evening light",
+    "photo_count": 5,
+    "source_url": "https://www.toetamsterdam.nl/",
+    "note": ""
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 room photos agree: warm low light, wood tables, upholstered green chairs, red tiles, globe lamps",
+    "photo_count": 5,
+    "source_url": "https://www.toetamsterdam.nl/",
+    "note": "Homepage also links sister venue Troef; photos are on the Toet site"
+   }
+  ]
+ },
+ "rest_4224": {
+  "name": "Héroine",
+  "city": "Rotterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "4 dining room photos: tea lights or small candles lit on the tables, evening",
+    "photo_count": 6,
+    "source_url": "https://restaurantheroine.nl/restaurant/",
+    "note": ""
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "4 dining room photos agree: wood-panelled walls, amber low light, cane chairs, lit niches",
+    "photo_count": 6,
+    "source_url": "https://restaurantheroine.nl/restaurant/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0013": {
+  "name": "Bistro de la Mer",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "Wine-room table set for dinner with three lit pillar candles",
+    "photo_count": 6,
+    "source_url": "https://www.bistrodelamer.com/bistrodelamer",
+    "note": "Candles seen on the wine-room (private) table; a counter shot with a pillar candle is labelled \"Juwelier en Bistro\" so not counted"
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "Wine room: wood shelving, warm pendant light, candles; counter: exposed brick, dark wood bar, bentwood stools",
+    "photo_count": 6,
+    "source_url": "https://www.bistrodelamer.com/bistrodelamer",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0105": {
+  "name": "t Raedthuys",
+  "city": "Duiven",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "fireplace",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "Dining room photo: built-in fireplace set into the ochre wall behind the large table",
+    "photo_count": 4,
+    "source_url": "https://www.raedthuys-duiven.nl/",
+    "note": "Fire not visibly lit in the photo"
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "\"een prettige, warme ambiance\"; \"een warme, persoonlijke sfeer\". Photos: wood floor, ochre walls, shaded lamps, moss wall",
+    "photo_count": 4,
+    "source_url": "https://www.raedthuys-duiven.nl/over.php",
+    "note": "Photos are daytime; editor may judge the room brighter than the words"
+   }
+  ]
+ },
+ "rest_0792": {
+  "name": "De Gieser Wildeman",
+  "city": "Noordeloos",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "\"De sfeer is warm, het tempo rustig\". Photo: brown velvet chairs, long curtains, patterned carpet, white cloths",
+    "photo_count": 6,
+    "source_url": "https://degieserwildeman.nl/restaurant/",
+    "note": "\"rustig\" here describes the pace (\"het tempo rustig\", \"Rustig, zonder haast\"), so noise not suggested"
+   }
+  ]
+ },
+ "rest_0046": {
+  "name": "FG - François Geurds",
+  "city": "Rotterdam",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"an oasis of tranquillity\" (describing the dining room as an inverted garden)",
+    "photo_count": 4,
+    "source_url": "https://www.fgrestaurant.nl/en/about_fg_restaurant",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0798": {
+  "name": "Kommilfoo",
+  "city": "Antwerp",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "\"een hedendaagse, warme zen uitstraling ... hout, comfort, warmte ... eiken vloeren\". Photo: wood-panelled wall, oak floor, leather chairs, wall lights",
+    "photo_count": 5,
+    "source_url": "https://www.restaurantkommilfoo.be/nl/over-ons",
+    "note": "Photo is on the homepage. Room also has white tablecloths and pale walls; editor to judge"
+   }
+  ]
+ },
+ "rest_0156": {
+  "name": "Bozar Restaurant",
+  "city": "Brussels",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "\"une ambiance discrète et chaleureuse enveloppe les convives\"; photos: dark wood panelling, warm wall lights, parquet floor",
+    "photo_count": 4,
+    "source_url": "https://bozarrestaurant.be/fr/latmosph%C3%A8re",
+    "note": ""
+   },
+   {
+    "feature": "open_kitchen",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "La cuisine ouverte, le service attentionné, la cohérence de l’assiette —rien n’est laissé au hasard.",
+    "photo_count": 0,
+    "source_url": "https://bozarrestaurant.be/fr/histoire",
+    "note": "'La cuisine ouverte' could also be read as 'open-minded cooking'; context lists it beside service and plating. Reviewer please confirm"
+   }
+  ]
+ },
+ "rest_0171": {
+  "name": "Maison Colette",
+  "city": "Tongerlo",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "\"in een setting die als een warme thuis voelt\"; photo: terracotta velvet banquettes, cushions, textiles, warm lamp light",
+    "photo_count": 6,
+    "source_url": "https://maison-colette.be/over-maison-colette",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0861": {
+  "name": "Da Mimmo",
+  "city": "Woluwe-Saint-Lambert",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "\"Dans un espace chaleureux et luxueux\"; \"des lumières tamisées au confort des sièges en velours\". Photo: dark room, velvet chairs, brass lamps",
+    "photo_count": 1,
+    "source_url": "https://www.da-mimmo.be/le-restaurant/",
+    "note": ""
+   },
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"l'élégance italienne dans un cadre intime\"",
+    "photo_count": 1,
+    "source_url": "https://www.da-mimmo.be/le-restaurant/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_4244": {
+  "name": "Gioia",
+  "city": "Madrid",
+  "country": "ES",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 dining room photos: amber wall lights, wood floor, sheer drapes, patterned upholstered banquettes, white tablecloths",
+    "photo_count": 3,
+    "source_url": "https://www.esgioia.es/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_4232": {
+  "name": "Café de Klepel",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "1 photo of a set round table by the window: lit tea light on the table, candle on the window ledge",
+    "photo_count": 2,
+    "source_url": "https://cafedeklepel.nl/",
+    "note": "only one table shown; editor to judge"
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 interior photos: worn wooden sideboard and tables, wooden window frame, warm low light, wine racks",
+    "photo_count": 2,
+    "source_url": "https://cafedeklepel.nl/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_4235": {
+  "name": "Roux",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 table photos: lit pillar candles on set dining tables (marble tables, by the wine wall)",
+    "photo_count": 6,
+    "source_url": "https://www.restaurantroux.nl/",
+    "note": "warm_interior not suggested: only one room-wide photo"
+   },
+   {
+    "feature": "wine_by_glass",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Sommeliers favorieten Per glas",
+    "photo_count": 0,
+    "source_url": "https://www.restaurantroux.nl/wines",
+    "note": "the per-glass section heading is there but its entries render as template placeholders; reviewer to confirm"
+   },
+   {
+    "feature": "wheelchair_access",
+    "value": "no",
+    "evidence_kind": "text",
+    "evidence": "Roux is - tot onze grote spijt! - niet geheel rolstoel toegankelijk. De toiletten bevinden zich niet op dezelfde verdieping.",
+    "photo_count": 0,
+    "source_url": "https://www.restaurantroux.nl/",
+    "note": "partial: the site also says the restaurant itself is step-free (wel met rolstoel te betreden en gelijkvloers); only the toilets are on another floor"
+   }
+  ]
+ },
+ "rest_0032": {
+  "name": "De Juwelier",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 interior photos: dark wood panelling and wine shelving, wooden counter with bentwood chairs, globe pendant lights, warm low light",
+    "photo_count": 3,
+    "source_url": "https://www.restaurant-dejuwelier.nl/restaurantdejuwelier",
+    "note": "no full dining room view; counter area shown most"
+   }
+  ]
+ },
+ "rest_0119": {
+  "name": "Yamazato",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"served in a serene setting overlooking a tranquil Japanese garden\"",
+    "photo_count": 0,
+    "source_url": "https://www.okura.nl/yamazato",
+    "note": "hotel restaurant page; interior photo alt text describes a daylit room with large windows, not viewed for warm_interior"
+   }
+  ]
+ },
+ "rest_0092": {
+  "name": "Restaurant Wolfslaar",
+  "city": "Breda",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "5 room photos: taupe panelled walls, warm wall sconces, dark wood floor, upholstered chairs, white cloths; upper room under wooden ceiling beams",
+    "photo_count": 5,
+    "source_url": "https://www.restaurantwolfslaar.com/private-dining",
+    "note": ""
+   },
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 photos of the upper room (vide): small lit tea-light holders on the set tables",
+    "photo_count": 5,
+    "source_url": "https://www.restaurantwolfslaar.com/private-dining",
+    "note": "candles small; downstairs photos are daytime without visible candles"
+   }
+  ]
+ },
+ "rest_0026": {
+  "name": "Codium",
+  "city": "Goes",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "lively",
+    "evidence_kind": "text",
+    "evidence": "\"We creëerden een plek met een informele en bruisende sfeer\"",
+    "photo_count": 0,
+    "source_url": "https://restaurantcodium.nl/",
+    "note": ""
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "site: \"in een warm interieur\"; 1 table photo: green velvet chairs, dark wood table, sheer curtains, warm light on a peach wall",
+    "photo_count": 1,
+    "source_url": "https://restaurantcodium.nl/",
+    "note": "only one room photo"
+   }
+  ]
+ },
+ "rest_0087": {
+  "name": "Restaurant Atelier",
+  "city": "Gulpen",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"Kleinschalig en intiem, 10 tafels, 30 zitplaatsen.\"",
+    "photo_count": 0,
+    "source_url": "https://www.restaurantatelier.nl/",
+    "note": "warm_interior not suggested: site also says 'moderne industriële inrichting' and shows no clear room photo"
+   }
+  ]
+ },
+ "rest_1398": {
+  "name": "Bij Sidney",
+  "city": "Loenen aan de Vecht",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"Een intiem zaakje met vijf tafels in een warme klassieke ambiance.\"",
+    "photo_count": 0,
+    "source_url": "https://bijsidney.nl/",
+    "note": ""
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "site: \"in een warme klassieke ambiance\", \"klassieke huiskamerambiance\"; 1 photo (chef in the room): warm lamplight, framed pictures on dark walls",
+    "photo_count": 1,
+    "source_url": "https://bijsidney.nl/",
+    "note": "the only room view is behind a chef portrait; other photos are facade and logo"
+   }
+  ]
+ },
+ "rest_0022": {
+  "name": "Chateau Neercanne",
+  "city": "Maastricht",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 dining room photos: ochre walls, heavy patterned drapes, large tapestry, panelled dado, table lamp, round tables in white cloths, low warm light",
+    "photo_count": 2,
+    "source_url": "https://www.oostwegelcollection.nl/chateau-neercanne/en/restaurants/chateau-neercanne",
+    "note": "hotel restaurant; photos are of the restaurant room itself"
+   },
+   {
+    "feature": "garden",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 photos captioned Terras Restaurant Neercanne: guests at set tables on a gravel terrace beside the château, edged by clipped box hedges and planted beds",
+    "photo_count": 0,
+    "source_url": "https://www.oostwegelcollection.nl/chateau-neercanne/en/restaurants/chateau-neercanne",
+    "note": "FAQ text: terrace seating is for dining guests; it is a terrace within formal gardens, editor to judge"
+   }
+  ]
+ },
+ "rest_0048": {
+  "name": "Fred",
+  "city": "Rotterdam",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "site: \"het warme, eigentijdse interieur\"; room photo: wood-panelled walls and shelving, long wood table, clusters of warm globe lights, upholstered chairs",
+    "photo_count": 2,
+    "source_url": "https://www.restaurantfred.nl/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0784": {
+  "name": "Merlet",
+  "city": "Schoorl",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 room photos: amber glass pendant lights, mustard velvet chairs, heavy curtains, framed photos; green velvet banquette by a wood table, warm wall light",
+    "photo_count": 2,
+    "source_url": "https://merlet.nl/restaurant-merlet",
+    "note": "hotel restaurant; one photo is with Christmas decoration; the second is a team photo in the room"
+   }
+  ]
+ },
+ "rest_0036": {
+  "name": "De Leuf",
+  "city": "Ubachsberg",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "dining room photo: lit candles on the tables throughout the dimmed room; another photo shows a lit candle on a bench by the wall",
+    "photo_count": 3,
+    "source_url": "https://deleuf.nl/",
+    "note": "one full room photo"
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 interior photos: dim warm light, dark wood beams and floor, rust-plaster wall, cognac leather sofa and textured upholstery, candles",
+    "photo_count": 3,
+    "source_url": "https://deleuf.nl/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0289": {
+  "name": "Mosconi",
+  "city": "Luxembourg City",
+  "country": "LU",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "fireplace",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "1 photo of the lounge: marble fireplace (candles set inside it) with a basket of logs beside it, armchairs around a coffee table",
+    "photo_count": 3,
+    "source_url": "https://www.mosconi.lu/photos/",
+    "note": "fireplace is in a sitting room, not the dining room; it holds candles in the photo, no fire"
+   },
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"une atmosphère feutrée, des tables élégamment dressées\"",
+    "photo_count": 0,
+    "source_url": "https://www.mosconi.lu/",
+    "note": "dining room photos are bright cream rooms, so no warm_interior; table lamps look like candlestick lamps but may be electric, so no candlelit"
+   }
+  ]
+ },
+ "rest_0809": {
+  "name": "Kelderman",
+  "city": "Aalst",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "site: \"In een stijlvol, gezellig interieur\"; 1 room photo: charcoal walls, beige upholstered armchairs, white cloths, framed print, daylight from windows",
+    "photo_count": 2,
+    "source_url": "https://visrestaurant-kelderman.be/",
+    "note": "photo is modern and neutral rather than plainly warm; editor to judge"
+   }
+  ]
+ },
+ "rest_0799": {
+  "name": "Misera",
+  "city": "Antwerp",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"the Misera universe offers an intimate Michelin-star fine dining experience at RESTAURANT MISERA\"",
+    "photo_count": 0,
+    "source_url": "https://nicolasmisera.com/restaurant-misera",
+    "note": "room photo shows a dark grey modern counter room with sheer curtains: not warm; no candles"
+   }
+  ]
+ },
+ "rest_0154": {
+  "name": "Zilte",
+  "city": "Antwerp",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "4 room photos: dark wood wall panelling and slatted screens, warm vertical wall lights, upholstered chairs, white-clothed round tables",
+    "photo_count": 4,
+    "source_url": "https://www.zilte.be/en/",
+    "note": "top-floor room with tall daylight windows; editor to judge"
+   },
+   {
+    "feature": "view",
+    "value": "city",
+    "evidence_kind": "text",
+    "evidence": "Above the Antwerp skyline ... The Antwerp skyline as a culinary backdrop.",
+    "photo_count": 0,
+    "source_url": "https://zilte.be/en",
+    "note": "top floor of the MAS is said only in the meta description, so rooftop not recorded; FAQ answers (wheelchair, dogs, dress code) do not render, even via Firecrawl"
+   }
+  ]
+ },
+ "rest_0886": {
+  "name": "Bistro Racine",
+  "city": "Braine-le-Château",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "chef quoted on the site: \"C’est un restaurant intime, on s’y sent bien\"",
+    "photo_count": 0,
+    "source_url": "https://www.bistroracine.be/",
+    "note": "room photos are daylit and light-toned (white walls, sheer curtains, some wood slats), so no warm_interior; no candles"
+   }
+  ]
+ },
+ "rest_0838": {
+  "name": "Comme chez Soi",
+  "city": "Brussels",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "Art Nouveau dining room: mahogany woodwork and banquettes, warm wall sconces, peach walls; second interior photo shows dark wood and a painted mural wall in low light",
+    "photo_count": 2,
+    "source_url": "https://www.commechezsoi.be/copie-de-photos",
+    "note": "second photo is an owners' portrait in the room; also a stained-glass ceiling photo"
+   },
+   {
+    "feature": "open_kitchen",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "La Table d'Hôtes, au coeur de la cuisine du Comme chez Soi",
+    "photo_count": 0,
+    "source_url": "https://www.commechezsoi.be/copie-de-diners-privés-evénements",
+    "note": "a kitchen table inside the kitchen (private/group booking), not an open kitchen seen from the main room; editor to judge"
+   }
+  ]
+ },
+ "rest_0808": {
+  "name": "Neon",
+  "city": "Lier",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 room photos: lit pillar candles and tea lights on the dining tables, evening light",
+    "photo_count": 3,
+    "source_url": "https://www.neonrestaurant.be/",
+    "note": ""
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 room photos: linen curtains, herringbone wood floor, woven wall hanging, wooden tables, low warm light",
+    "photo_count": 3,
+    "source_url": "https://www.neonrestaurant.be/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0831": {
+  "name": "Rebelle",
+  "city": "Marke",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "site: \"Laat je onderdompelen in een sfeer van gezelligheid en warmte\"; 4 room photos: peach plaster walls, bouclé chairs, linen curtains, cognac leather banquette, soft warm light",
+    "photo_count": 4,
+    "source_url": "https://restaurantrebelle.be/",
+    "note": "light-toned room, warmth comes from colour and textiles rather than dark wood"
+   }
+  ]
+ },
+ "rest_0803": {
+  "name": "Centpourcent",
+  "city": "Sint-Katelijne-Waver",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "site: \"wanden en plafond ... scheppen van een rustgevende en gezellige sfeer in de zaal\"; 3 room photos: felt banquettes, sage upholstered chairs, dark wood tables, curtains",
+    "photo_count": 3,
+    "source_url": "https://www.centpourcent.be/nl/de-beleving/interieur/",
+    "note": "'rustgevende' describes the decor, not sound, so no noise suggestion"
+   }
+  ]
+ },
+ "rest_1827": {
+  "name": "'t Stoveke",
+  "city": "Strombeek-Bever",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "5 room photos: cognac leather chairs, dark wood round tables, birch-trunk screens, floor-length sheer curtains, small table lamps, beige walls",
+    "photo_count": 5,
+    "source_url": "https://www.tstoveke.be/t-restaurant/",
+    "note": "photos taken in daylight; editor to judge"
+   }
+  ]
+ },
+ "rest_1834": {
+  "name": "Menssa",
+  "city": "Woluwe-Saint-Pierre",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 room photos: long walnut counter, sculpted wooden tree-form ceiling, green velvet stools, low pendant lights, warm light",
+    "photo_count": 3,
+    "source_url": "https://www.menssa.be/",
+    "note": "counter restaurant; one photo also shows a cooler glass-walled side room"
+   }
+  ]
+ },
+ "rest_4254": {
+  "name": "Xanglot",
+  "city": "València",
+  "country": "ES",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"Nuestro espacio es reducido porque creemos que la alta cocina debe vivirse con calma, intimidad y dedicación.\"",
+    "photo_count": 0,
+    "source_url": "https://xanglotrestaurant.com/",
+    "note": "homepage photos are dishes only"
+   }
+  ]
+ },
+ "rest_4218": {
+  "name": "John Dory",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "5 room photos: tea lights in glass holders on the set tables, one visibly lit",
+    "photo_count": 5,
+    "source_url": "https://johndory.nl/about/sfeer",
+    "note": ""
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "Photos: worn wood floors, dark beams, pendant lights, wood chairs, ochre velvet banquette. Homepage: 'de sfeer van het pand, de warmte van de ruimte'",
+    "photo_count": 5,
+    "source_url": "https://johndory.nl/about/sfeer",
+    "note": "text on https://johndory.nl/"
+   },
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"In een intiem pakhuis uit 1680 aan de Prinsengracht ... Een avond die rustig begint en vanzelf uitgroeit tot iets bijzonders.\"",
+    "photo_count": 0,
+    "source_url": "https://johndory.nl/",
+    "note": "editor: 'intiem' describes the building; judge"
+   },
+   {
+    "feature": "sharing_plates",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Op de bitekaart staan gerechten die perfect zijn om te delen of om gewoon zelf van te genieten",
+    "photo_count": 0,
+    "source_url": "https://johndory.nl/",
+    "note": "applies to the John Dory Bar bite menu on the ground floor, not the restaurant menu"
+   },
+   {
+    "feature": "wine_by_glass",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "John Dory Bar. Een plek waar u eenvoudig kunt binnenlopen voor een goed glas wijn of een ander mooi drankje",
+    "photo_count": 0,
+    "source_url": "https://johndory.nl/",
+    "note": "in the bar on the ground floor"
+   }
+  ]
+ },
+ "rest_4256": {
+  "name": "Sushi Misaki",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"An intimate omakase counter on Van Woustraat.\"",
+    "photo_count": 2,
+    "source_url": "https://sushi-misaki.com/locations/amsterdam/",
+    "note": "2 room photos: bright white walls, pale wood counter; no warm_interior"
+   }
+  ]
+ },
+ "rest_4410": {
+  "name": "Bistro LOF",
+  "city": "Leersum",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "\"Het warme gevoel, de gezelligheid en het prachtige design\"; 3 dining room photos: exposed oak beams, brick, cognac leather banquettes, wood tables, rush chairs",
+    "photo_count": 3,
+    "source_url": "https://parcbroekhuizen.nl/eten-drinken/bistro-lof/",
+    "note": "estate page; photos labelled Bistro LOF"
+   }
+  ]
+ },
+ "rest_4409": {
+  "name": "Bar Bet",
+  "city": "Utrecht",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "1 dining photo (evening): lit tea lights at each place setting along the dining counter and on tables behind",
+    "photo_count": 1,
+    "source_url": "https://bar-bet.nl/",
+    "note": "only one room photo; others are kitchen, dish, bottles"
+   }
+  ]
+ },
+ "rest_4225": {
+  "name": "Ofício",
+  "city": "Lisbon",
+  "country": "PT",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"o Ofício Wine & Dining Room afirma-se como um espaço intimista\"",
+    "photo_count": 1,
+    "source_url": "https://www.paradigma.pt/venues/oficio-lisboa",
+    "note": "page also says 'ambiente acolhedor' but the one room photo (white limewashed walls, white cloth) does not clearly show a warm room; warm_interior left blank. Venue page sits on group site paradigma.pt"
+   },
+   {
+    "feature": "sharing_plates",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Uma sala para estar com tempo, partilhar pratos, garrafas e regressar.",
+    "photo_count": 0,
+    "source_url": "https://www.paradigma.pt/venues/oficio-lisboa",
+    "note": "invites sharing dishes; menu itself not seen. Site is the Paradigma group page"
+   }
+  ]
+ },
+ "rest_0016": {
+  "name": "Bougainville",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "4 dining room photos: dark wood panelling, curved velvet banquettes with cushions, herringbone wood floor, warm pendant and chandelier light",
+    "photo_count": 5,
+    "source_url": "https://www.restaurantbougainville.com/gallery",
+    "note": ""
+   },
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"Ambiance: An intimate setting.\" Concept page: \"We respect the peace and quiet of every guest\"",
+    "photo_count": 0,
+    "source_url": "https://www.restaurantbougainville.com/gallery",
+    "note": "second quote on https://www.restaurantbougainville.com/concept"
+   }
+  ]
+ },
+ "rest_0093": {
+  "name": "Rijks",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 dining room photos: full wall of wood shelving with warm backlighting, upholstered banquettes and chairs, wood tables",
+    "photo_count": 2,
+    "source_url": "https://www.rijksrestaurant.nl/over-rijks/",
+    "note": "modern room; editor to judge 'warm'. Other photos dishes, kitchen, museum facade"
+   }
+  ]
+ },
+ "rest_0073": {
+  "name": "Novaela",
+  "city": "Delft",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"Een intiem restaurant met plaats voor dertig gasten. Hier komen rust, gastvrijheid en gastronomie samen.\"",
+    "photo_count": 0,
+    "source_url": "https://novaela.nl/over-ons/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0103": {
+  "name": "t Amsterdammertje",
+  "city": "Loenen aan de Vecht",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "lively",
+    "evidence_kind": "text",
+    "evidence": "\"Bruisend, grenzeloos, creatief en speels; dat is restaurant ’t Amsterdammertje\" and \"WIJ ZORGEN ER ELKE AVOND WEER VOOR DAT HET RESTAURANT SWINGT.\"",
+    "photo_count": 0,
+    "source_url": "https://www.restaurantamsterdammertje.nl/",
+    "note": ""
+   },
+   {
+    "feature": "open_kitchen",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Wilt u van dichtbij meemaken hoe het eraan toegaat in de keuken? Neem dan plaats aan onze Chef’s Table",
+    "photo_count": 0,
+    "source_url": "https://www.restaurantamsterdammertje.nl/faciliteiten/chefs-table/",
+    "note": "only at the bookable chef's table, not from the main dining room"
+   }
+  ]
+ },
+ "rest_1402": {
+  "name": "Rozewied",
+  "city": "Kortgene",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "fireplace",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "1 dining room photo: open brick fireplace with wooden mantel and stacked logs, set tables beside it",
+    "photo_count": 2,
+    "source_url": "https://www.rozewied.nl/impressies/",
+    "note": "photo file O0A3092; three larger room photos skipped (over 3 MB)"
+   }
+  ]
+ },
+ "rest_0101": {
+  "name": "Studio",
+  "city": "Maastricht",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 dining room photos: backlit wooden shelving with warm amber light, leather and cane chairs, wood tables, exposed old brick wall",
+    "photo_count": 4,
+    "source_url": "https://www.studio.restaurant/",
+    "note": "2 other photos show steel open kitchen and bar in black and white; no atmosphere text"
+   },
+   {
+    "feature": "children_welcome",
+    "value": "no",
+    "evidence_kind": "text",
+    "evidence": "Jonge kinderen kunnen wij helaas niet ontvangen om eventuele overlast voor onze overige gasten te voorkomen.",
+    "photo_count": 0,
+    "source_url": "https://www.studio.restaurant/info",
+    "note": "no minimum age stated, only \"young children\""
+   }
+  ]
+ },
+ "rest_0088": {
+  "name": "Restaurant Calva",
+  "city": "Nootdorp",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 dining room photos: upholstered armchairs, wood slat wall panels, dark wood tables, warm spot lighting on textured walls, wood herringbone floor",
+    "photo_count": 3,
+    "source_url": "https://restaurantcalva.nl/",
+    "note": "text only says 'sfeervolle ambiance'; one photo is brighter daylight; editor to judge"
+   }
+  ]
+ },
+ "rest_0074": {
+  "name": "O&O",
+  "city": "Sint Willebrord",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"O&O in Sint Willebrord staat bekend om zijn rustige sfeer en perfect uitgevoerde gerechten.\" ... \"De ingetogen, professionele service\"",
+    "photo_count": 0,
+    "source_url": "https://www.restaurantoeno.nl/",
+    "note": "worded like a quoted review on their own homepage"
+   }
+  ]
+ },
+ "rest_0041": {
+  "name": "De Treeswijkhoeve",
+  "city": "Waalre",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "1 dining room photo: lit candles in smoked-glass holders on every white-clothed table",
+    "photo_count": 1,
+    "source_url": "https://treeswijkhoeve.nl/nl",
+    "note": "photo taken in Christmas season (string lights in foreground); other homepage photos are dishes"
+   }
+  ]
+ },
+ "rest_0290": {
+  "name": "Ryôdô",
+  "city": "Luxembourg City",
+  "country": "LU",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"Le Restaurant Ryôdô a ouvert ses portes le 4 mars 2020 dans un cadre à la fois intime, raffiné et dépouillé\"",
+    "photo_count": 3,
+    "source_url": "https://ryodoes.com/restaurant/",
+    "note": "room photos on /photos/ show white walls and daylight; warm_interior not suggested"
+   }
+  ]
+ },
+ "rest_0866": {
+  "name": "Les Gourmands",
+  "city": "Blaregnies",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"la tranquillité des lieux composent un cadre propice aux belles rencontres comme aux conversations plus confidentielles\" ... \"Chacun peut profiter pleinement de son moment, dans le calme.\"",
+    "photo_count": 3,
+    "source_url": "https://www.les-gourmands.be/le-restaurant/",
+    "note": "homepage also: 'Une ambiance intimiste'. Site says 'atmosphère chaleureuse' but 3 room photos show grey walls, grey chairs, daylight: warm_interior not suggested"
+   }
+  ]
+ },
+ "rest_0169": {
+  "name": "De Jonkman",
+  "city": "Bruges",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "\"in een rustig en gezellig kader\"; 1 dining room photo: wood-panelled wall with warm glowing wall lights, leather chairs, linen-dressed tables",
+    "photo_count": 1,
+    "source_url": "https://dejonkman.be/nl/sfeer",
+    "note": "photos embedded on page (read via Firecrawl)"
+   },
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"Bij De Jonkman geniet u van eerlijke en fijne gastronomie in een rustig en gezellig kader\"",
+    "photo_count": 0,
+    "source_url": "https://dejonkman.be/nl/sfeer",
+    "note": ""
+   },
+   {
+    "feature": "view",
+    "value": "garden",
+    "evidence_kind": "text",
+    "evidence": "groepen van min. 10 tot max.20 personen privé te plaatsen, dit met zicht op de tuin",
+    "photo_count": 0,
+    "source_url": "https://dejonkman.be/nl/private-dining",
+    "note": "stated for the private dining room only, not the main room"
+   }
+  ]
+ },
+ "rest_1830": {
+  "name": "EED",
+  "city": "Leuven",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 dining room photos: bare-bulb pendants with warm light, earth-toned plaster walls, linen curtains, upholstered chairs, small table lamps",
+    "photo_count": 3,
+    "source_url": "https://eedleuven.be/",
+    "note": "muted, dim room; no atmosphere text"
+   }
+  ]
+ },
+ "rest_0841": {
+  "name": "Vol-Ver",
+  "city": "Marke",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "fireplace",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "\"Black en White decoratie zorgt toch voor een gezellige sfeer en de open haard geeft een warmtegevoel in de winterperiode.\"",
+    "photo_count": 1,
+    "source_url": "https://www.vol-ver.be/nl/over-ons.html",
+    "note": "warm_interior not suggested: the one room photo (table close-up, white-painted brick) does not show it"
+   },
+   {
+    "feature": "garden",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "Long table laid for dinner on a paved terrace beside lawn, hedges and trees (image foto-terras-vol-ver)",
+    "photo_count": 0,
+    "source_url": "https://www.vol-ver.be/index.php/nl/",
+    "note": ""
+   },
+   {
+    "feature": "open_kitchen",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "Dining table in the foreground, a cook at work behind an open pass with the kitchen in full view (image tafel-keuken-01)",
+    "photo_count": 0,
+    "source_url": "https://www.vol-ver.be/index.php/nl/",
+    "note": "may show a kitchen table rather than the main room; reviewer to check"
+   }
+  ]
+ },
+ "rest_0157": {
+  "name": "Le Chalet de la Forêt",
+  "city": "Uccle",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "fireplace",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 photos: open fire burning in a sculpted white-tile fireplace, with leather banquettes and chairs of the dining area around it",
+    "photo_count": 2,
+    "source_url": "https://www.lechaletdelaforet.be/",
+    "note": "warm_interior not suggested: site says 'freer, warmer and more alive' but also 'more natural light'; photos show white walls and skylight with oak and leather"
+   }
+  ]
+ },
+ "rest_0815": {
+  "name": "Komaf",
+  "city": "Wommelgem",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 dining room photos: pillar candles on the clothed tables; in the evening (black-and-white) shot they are lit on both tables shown",
+    "photo_count": 6,
+    "source_url": "https://restaurantkomaf.be/",
+    "note": "daytime photo shows the candle unlit; text says only 'sfeervol fine dining restaurant'"
+   }
+  ]
+ },
+ "rest_0811": {
+  "name": "Goffin",
+  "city": "Sint-Kruis",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"In een intieme en zorgvuldig vormgegeven setting komen rust, comfort en verfijning samen.\" ... \"nodigt uit om ongestoord te genieten\"",
+    "photo_count": 0,
+    "source_url": "https://www.timothygoffin.be/",
+    "note": "site fetched via Firecrawl (direct fetch blocked); only one room photo, so warm_interior not assessed"
+   }
+  ]
+ },
+ "rest_4262": {
+  "name": "Veranda",
+  "city": "Antwerp",
+  "country": "BE",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "4 room photos; 2 show lit candles/tea lights on the dining tables in the evening room",
+    "photo_count": 4,
+    "source_url": "https://www.restaurantveranda.be/",
+    "note": "concrete, brick and steel room; warm_interior not suggested"
+   },
+   {
+    "feature": "has_rooms",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Sinds kort beschikken we over een prachtige studio op wandelafstand van Veranda die kan geboekt worden voor kort verblijf.",
+    "photo_count": 0,
+    "source_url": "https://www.restaurantveranda.be/",
+    "note": "One studio (Studio Conda, own site studioconda.be) at walking distance, not in the restaurant building; reviewer to confirm this counts."
+   }
+  ]
+ },
+ "rest_4226": {
+  "name": "Chez Hugo",
+  "city": "Seillans",
+  "country": "FR",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"l'atmosphère intimiste participent à faire de cette table une adresse gastronomique\"",
+    "photo_count": 0,
+    "source_url": "https://www.chezhugo.fr/",
+    "note": "same paragraph also says dîner dans une ambiance conviviale (about the terrace); only terrace and dish photos, no interior"
+   }
+  ]
+ },
+ "rest_4210": {
+  "name": "Dame aan de Kade",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "Alt text: De bar van Dame aan de Kade bij kaarslicht; 3 photos show candles along the bar counter where guests sit",
+    "photo_count": 3,
+    "source_url": "https://dameaandekade.nl/",
+    "note": "all photos are of the bar counter, none of the dining tables; editor to judge"
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "3 bar-room photos: amber and red lamplight, wood panelling; text: liefde voor goed eten en drinken, gezelligheid en gastvrijheid",
+    "photo_count": 3,
+    "source_url": "https://dameaandekade.nl/",
+    "note": "wine bar and restaurant; photos show the bar room only"
+   }
+  ]
+ },
+ "rest_1841": {
+  "name": "Petit Péché",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "Met slechts 30 zitplaatsen is Petit Péché ... een intiem en kleinschalig restaurant.",
+    "photo_count": 0,
+    "source_url": "https://www.petitpecheamsterdam.nl/",
+    "note": "photos on the site are of the Zandvoort beach location only, none of the Amsterdam room"
+   },
+   {
+    "feature": "open_kitchen",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Het grootste deel van onze plekken bevindt zich aan de bar, met uitzicht direct op de keuken van chef Wes ten Kleij.",
+    "photo_count": 0,
+    "source_url": "https://www.petitpecheamsterdam.nl/",
+    "note": "Amsterdam location Nov-Apr; May-Sep the restaurant moves to a seasonal beach location at Outpost, Zandvoort (also open kitchen)."
+   }
+  ]
+ },
+ "rest_4223": {
+  "name": "Umeno",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 interior photos: wooden slatted ceiling, wooden booths with cushions, tatami, shoji screens, warm lantern-style ceiling lights",
+    "photo_count": 3,
+    "source_url": "https://www.restaurant-umeno.com/",
+    "note": "some other images on the page are AI-made (file names ChatGPT Image), not counted"
+   },
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "Umeno offers an intimate Japanese omakase experience with just 16 seats.",
+    "photo_count": 0,
+    "source_url": "https://www.restaurant-umeno.com/",
+    "note": "same sentence says tucked away in a quiet residential neighbourhood (about the street)"
+   }
+  ]
+ },
+ "rest_4217": {
+  "name": "Onglet",
+  "city": "Maastricht",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 dining room photos agree: velvet banquette, fringed fabric lampshades, wooden chairs, framed pictures, soft warm light; a third (dimly lit) room photo",
+    "photo_count": 3,
+    "source_url": "https://www.onglet.nl/",
+    "note": "one of the two also shows a skylight and pale marble walls; editor to judge"
+   },
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "Om de intieme setting van ons restaurant te behouden, ontvangen we per avond maximaal 1 gezelschap van maximaal 8 personen.",
+    "photo_count": 0,
+    "source_url": "https://www.onglet.nl/",
+    "note": "from the FAQ about group size"
+   }
+  ]
+ },
+ "rest_4408": {
+  "name": "Jus & Pepper",
+  "city": "Utrecht",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "In een warme huiskamersfeer draait alles om kwaliteit; 1 photo: wooden table, bentwood chairs, dried flowers, a candle",
+    "photo_count": 1,
+    "source_url": "https://www.jusenpepper.nl/",
+    "note": "the one photo is a table-top view from above, not a room view"
+   }
+  ]
+ },
+ "rest_4240": {
+  "name": "Skizzo",
+  "city": "Lisbon",
+  "country": "PT",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "lively",
+    "evidence_kind": "text",
+    "evidence": "A neighbourhood vibe with great music, cocktails and food; The mission was to take over a restaurant. Play music.",
+    "photo_count": 0,
+    "source_url": "https://www.skizzolisboa.com/",
+    "note": "wording is music and vibe, not one of the listed keywords; editor to judge"
+   }
+  ]
+ },
+ "rest_0047": {
+  "name": "Flore",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "Our intimate main dining room features eleven tables, designed for comfort and personal service. With space for just 30 guests",
+    "photo_count": 0,
+    "source_url": "https://restaurantflore.com/",
+    "note": "homepage photos looked at (6) are dishes, chairs in close-up and the farm, no full room view; kitchen table copy mentions the buzz of the kitchen"
+   },
+   {
+    "feature": "open_kitchen",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Take a seat at our kitchen table and experience the buzz of the kitchen up close.",
+    "photo_count": 0,
+    "source_url": "https://restaurantflore.com/",
+    "note": "Kitchen table seating only; the main dining room itself is not described as having the kitchen in view."
+   }
+  ]
+ },
+ "rest_0095": {
+  "name": "Ron Gastrobar",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "lively",
+    "evidence_kind": "text",
+    "evidence": "allemaal met het Ron Gastrobar-DNA: de bruisende en ongedwongen sfeer. En waar het motto geldt: uit eten gaan is een feestje!",
+    "photo_count": 0,
+    "source_url": "https://rongastrobar.nl/",
+    "note": "group homepage covering all Ron Gastrobar locations; page title also says Levendige restaurants"
+   },
+   {
+    "feature": "dogs_welcome",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Mag je je hond meenemen naar het restaurant? Mits het een kleine en stille hond is die bij de tafel blijft.",
+    "photo_count": 0,
+    "source_url": "https://rongastrobar.nl/over/veel-gestelde-vragen",
+    "note": "Group FAQ covering all Ron Gastrobar restaurants; conditional on a small, quiet dog. Restaurant page says it plans to close mid-February 2027."
+   },
+   {
+    "feature": "children_welcome",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Er is geen kinderkaart of speelgoed maar wij weten zeker dat kinderen zich welkom voelen bij ons en zullen genieten.",
+    "photo_count": 0,
+    "source_url": "https://rongastrobar.nl/over/veel-gestelde-vragen",
+    "note": "Group FAQ covering all Ron Gastrobar restaurants; no kids' menu."
+   }
+  ]
+ },
+ "rest_0152": {
+  "name": "Zenith",
+  "city": "Apeldoorn",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "Zenith, een puur, intiem maar bovenal gezellig restaurant voor fine dining.",
+    "photo_count": 0,
+    "source_url": "https://restaurantzenith.nl/",
+    "note": "from the site's meta description; same sentence says bovenal gezellig, editor to judge; homepage photos are dishes and drinks only"
+   }
+  ]
+ },
+ "rest_0081": {
+  "name": "Perceel",
+  "city": "Capelle aan de Ijssel",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "het restaurant heeft haar warme en huiselijke uitstraling behouden ... met zachte, luxe stoffen als fluweel; 3 room photos: herringbone wood floor, upholstered banquettes, dried flowers",
+    "photo_count": 3,
+    "source_url": "https://restaurantperceel.nl/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0788": {
+  "name": "De Woage",
+  "city": "Gramsbergen",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 dining room photos show lit candles and tea lights in glass holders on the dining tables",
+    "photo_count": 6,
+    "source_url": "https://restobardewoage.nl/",
+    "note": ""
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "Gezellig lunchen, borrelen of lang en heerlijk tafelen; photos: wooden beams and floors, warm wall sconces, upholstered chairs and banquette",
+    "photo_count": 6,
+    "source_url": "https://restobardewoage.nl/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0794": {
+  "name": "Bij Jef",
+  "city": "Den Hoorn",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "Het interieur ademt Texel ... Het voelt tegelijk sereen en krachtig, met een ontspannen eilandrust die de ruimte vult.",
+    "photo_count": 1,
+    "source_url": "https://bijjef.nl/nl/restaurant",
+    "note": "wording is sereen and eilandrust, not one of the listed keywords; editor to judge; one room photo shows a bright white room"
+   }
+  ]
+ },
+ "rest_0083": {
+  "name": "Ratatouille Food & Wine",
+  "city": "Haarlem",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "4 dining room photos agree: wooden beamed ceiling, dark upholstered banquettes, warm glass pendant lights and table lamps, warm-toned walls",
+    "photo_count": 4,
+    "source_url": "https://ratatouillefoodandwine.nl/",
+    "note": "the room has an open steel kitchen in view"
+   },
+   {
+    "feature": "open_kitchen",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "Photo from the dining floor: stainless kitchen block with cooks at work, open to the room, bar and wine wall alongside.",
+    "photo_count": 0,
+    "source_url": "https://ratatouillefoodandwine.nl/",
+    "note": "Photo only; the text does not mention an open kitchen. For editor review."
+   }
+  ]
+ },
+ "rest_0106": {
+  "name": "Tante Koosje",
+  "city": "Loenen aan de Vecht",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "fireplace",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "Alt text: De eetzaal ... met houten balken, gedekte ronde tafels, een tegelschouw; 2 room photos show a hearth with tiled surround in the dining room and the Huiskamer",
+    "photo_count": 3,
+    "source_url": "https://www.tante-koosje.nl/",
+    "note": "photos do not show whether the fire is lit"
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "Sterrenkeuken met de warmte van thuis ... u eet in een huiskamer; 3 room photos: wooden beams and floors, floral curtains, red lampshades",
+    "photo_count": 3,
+    "source_url": "https://www.tante-koosje.nl/",
+    "note": ""
+   },
+   {
+    "feature": "dress_code",
+    "value": "casual",
+    "evidence_kind": "text",
+    "evidence": "Wij hebben geen strikte dresscode. ... komt u zoals u zich prettig voelt. De meeste gasten kiezen voor nette vrijetijdskleding.",
+    "photo_count": 0,
+    "source_url": "https://www.tante-koosje.nl/veelgestelde-vragen/",
+    "note": "No strict dress code; notes most guests wear smart casual. Reviewer may prefer smart."
+   },
+   {
+    "feature": "wheelchair_access",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "De begane grond van het restaurant, inclusief het toilet, is rolstoelvriendelijk. Onze wijnzolder is via een trap bereikbaar en daarmee niet rolstoeltoegankelijk.",
+    "photo_count": 0,
+    "source_url": "https://www.tante-koosje.nl/veelgestelde-vragen/",
+    "note": "Ground floor only; the wine-loft private room is not accessible."
+   }
+  ]
+ },
+ "rest_0079": {
+  "name": "Parkheuvel",
+  "city": "Rotterdam",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "De sfeer in het restaurant is intiem.",
+    "photo_count": 0,
+    "source_url": "https://www.parkheuvel.nl",
+    "note": "homepage photos are the building and dishes only"
+   },
+   {
+    "feature": "wheelchair_access",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Tevens hebben wij een aparte ingang voor mindervalide gasten.",
+    "photo_count": 0,
+    "source_url": "https://www.parkheuvel.nl/contact/",
+    "note": "Separate entrance for guests with reduced mobility; no detail on toilets."
+   }
+  ]
+ },
+ "rest_0064": {
+  "name": "Maeve",
+  "city": "Utrecht",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "Dining room photo: lit candles in glass holders on every table; a second photo shows a candle holder on a table",
+    "photo_count": 2,
+    "source_url": "https://restaurantmaeve.nl/",
+    "note": "only one full room view; editor to judge"
+   }
+  ]
+ },
+ "rest_0793": {
+  "name": "De Moerbei",
+  "city": "Warmond",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 dining room photos: amber glass candle holders on each table, glowing in 2 of them",
+    "photo_count": 3,
+    "source_url": "https://www.demoerbeiwarmond.nl/restaurant/",
+    "note": "photos taken in daylight; editor to judge whether the holders are lit"
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 room photos agree: wooden ceiling beams, herringbone wood floor, upholstered chairs, curtains, soft light",
+    "photo_count": 3,
+    "source_url": "https://www.demoerbeiwarmond.nl/restaurant/",
+    "note": "site calls the rooms sfeervolle ruimtes; walls are sage green and white tablecloths"
+   }
+  ]
+ },
+ "rest_0787": {
+  "name": "De Vlindertuin",
+  "city": "Zuidlaren",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 evening dining room photos: lit candles in glass holders on the tables and window sills",
+    "photo_count": 2,
+    "source_url": "https://restaurant-devlindertuin.nl",
+    "note": ""
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "sfeervolle Saksische boerderij; 2 evening room photos: dark wooden beams and floor, warm table lamps, upholstered chairs",
+    "photo_count": 2,
+    "source_url": "https://restaurant-devlindertuin.nl",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0795": {
+  "name": "Bistrot du Nord",
+  "city": "Antwerp",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "een warme en gastvrije ambiance in een authentieke bistro-setting. Het elegante interieur, met zijn houten lambrisering; photos: dark wood panelling, warm glass pendant lamps",
+    "photo_count": 4,
+    "source_url": "https://www.bistrotdunord.be/",
+    "note": "the 4 photos are interior details, not a full room view"
+   }
+  ]
+ },
+ "rest_1835": {
+  "name": "Nebo",
+  "city": "Antwerp",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 dining room photos agree: warm amber light, floor-length curtains, wooden booths, boucle upholstered chairs",
+    "photo_count": 2,
+    "source_url": "https://www.restaurantnebo.be/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0888": {
+  "name": "La Grappe d'Or",
+  "city": "Arlon",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "La Grappe d'Or offers you an intimate moment in a small room; FR meta: vous propose un moment intimiste",
+    "photo_count": 1,
+    "source_url": "https://lagrappedor.com/",
+    "note": "the one room photo shows a bright room with pastel sofas and daylight"
+   }
+  ]
+ },
+ "rest_0872": {
+  "name": "Le Roannay",
+  "city": "Francorchamps",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "Notre Restaurant vous accueille dans une atmosphère feutrée et luxueuse",
+    "photo_count": 0,
+    "source_url": "https://roannay.be/restaurant/",
+    "note": "feutrée means hushed or muffled; not one of the listed keywords, editor to judge"
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "une décoration contemporaine et chaleureuse; photo Nouvel-amenagement-gastro-2025: timber roof beams, stone wall, boucle armchairs, rug, warm wall lights",
+    "photo_count": 4,
+    "source_url": "https://roannay.be/restaurant/",
+    "note": "hotel restaurant; the warm photo may show a lounge corner of the gastro room; other photo is a table close-up"
+   }
+  ]
+ },
+ "rest_0820": {
+  "name": "Publiek",
+  "city": "Ghent",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "Gezelligheid en gemoedelijkheid staan centraal in deze loftachtige bistro; 1 room photo: warm table lamp light, wooden tables and shelving",
+    "photo_count": 1,
+    "source_url": "https://www.publiekgent.be/",
+    "note": "site also calls it loftachtig (loft-like); editor to judge"
+   }
+  ]
+ },
+ "rest_0819": {
+  "name": "Le Julien",
+  "city": "Lotenhulle",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "Het landelijk gelegen restaurant straalt rust uit en is in alle aspecten ontworpen om gasten te laten genieten",
+    "photo_count": 0,
+    "source_url": "https://lejulien.be/",
+    "note": "homepage photos are the chef, the hostess and dishes"
+   }
+  ]
+ },
+ "rest_0813": {
+  "name": "Tinèlle",
+  "city": "Mechelen",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "lively",
+    "evidence_kind": "text",
+    "evidence": "Hun recept is eenvoudig: een levendige plek creëren waar je geniet van de klassieke Frans-Belgische kookkunst",
+    "photo_count": 2,
+    "source_url": "https://tinelle.be/home/",
+    "note": "room photos show a bright room with daylight and tiled floor; warm_interior not suggested"
+   }
+  ]
+ },
+ "rest_0170": {
+  "name": "Sir Kwinten",
+  "city": "Sint-Kwintens-Lennik",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "Wij laten u graag tot rust komen in een stijlvol interieur.",
+    "photo_count": 3,
+    "source_url": "https://www.sirkwinten.be/",
+    "note": "tot rust komen (to unwind) is not one of the listed keywords; editor to judge; room photos show a bright white room"
+   }
+  ]
+ },
+ "rest_0824": {
+  "name": "Bar Bulot Zedelgem",
+  "city": "Zedelgem",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "lively",
+    "evidence_kind": "text",
+    "evidence": "Bar Bulot offers a lively brasserie atmosphere where gastronomy, service and ambiance come together; also: a vibrant dining experience",
+    "photo_count": 0,
+    "source_url": "https://barbulot.be/",
+    "note": "from the group site meta description covering Zedelgem, Antwerp and Cadzand; homepage shows only a Christmas box photo"
+   }
+  ]
+ },
+ "rest_4249": {
+  "name": "La Perla",
+  "city": "Benalmádena",
+  "country": "ES",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "Site: 'Nuestra Sala cálida y acogedora'; 1 dining room photo: dark wood beams and wainscoting, framed paintings, warm wall lights",
+    "photo_count": 1,
+    "source_url": "https://www.restaurantelaperla.es/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_4289": {
+  "name": "R21",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "Pillar candle on a set round dining table (2 shots) and a candle on the window table",
+    "photo_count": 3,
+    "source_url": "https://www.r21.amsterdam/about-r21/",
+    "note": ""
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "Site: 'a sleek modern interior, warm, elegant'; 3 room photos: wood floor, wood tables and chairs, panelled walls, candlelight",
+    "photo_count": 3,
+    "source_url": "https://www.r21.amsterdam/about-r21/",
+    "note": ""
+   },
+   {
+    "feature": "view",
+    "value": "city",
+    "evidence_kind": "photo",
+    "evidence": "Window table for two looking out over the street and canal (moored boats) to the Montelbaanstoren; site alt text: 'Table for two by the window at R21, looking out on the Montelbaanstoren'",
+    "photo_count": 0,
+    "source_url": "https://www.r21.amsterdam/about-r21/",
+    "note": "photo only; the view also takes in canal water (Oudeschans); street-level window, not a terrace"
+   }
+  ]
+ },
+ "rest_4234": {
+  "name": "Élan",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "Dining photo: candle in holder on a set wooden table, lit candles on the tables behind it",
+    "photo_count": 1,
+    "source_url": "https://elanamsterdam.nl/groepen-private-dining-events/",
+    "note": "only one dining room photo; others are kitchen/opening shots"
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "Over ons: 'De warmte van aanschuiven bij vrienden thuis'; photo: dark wood table, leather banquette, candlelight",
+    "photo_count": 1,
+    "source_url": "https://elanamsterdam.nl/over-ons/",
+    "note": "photo is on the private dining page"
+   },
+   {
+    "feature": "sharing_plates",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Om te delen: Pompoen en cèpes tarte tatin € 45 ... Dagvangst dagprijs",
+    "photo_count": 0,
+    "source_url": "https://elanamsterdam.nl/elan/",
+    "note": "'Om te delen' is one section of the carte, not the whole menu; reviewer to judge"
+   }
+  ]
+ },
+ "rest_4290": {
+  "name": "Vis aan de Schelde",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "Homepage photo: set white-clothed table with four lit tea lights in glass holders",
+    "photo_count": 1,
+    "source_url": "https://visaandeschelde.nl/",
+    "note": "single photo, has Christmas decorations on the table, so may be seasonal"
+   }
+  ]
+ },
+ "rest_4265": {
+  "name": "Roze Gastro",
+  "city": "Oslo",
+  "country": "NO",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 room photos: dark wood floors, wooden chairs, exposed brick, long curtains, bookshelf wall, wall sconces",
+    "photo_count": 3,
+    "source_url": "https://rozegastro.no/",
+    "note": "daylight photos; no atmosphere text on site"
+   },
+   {
+    "feature": "wine_by_glass",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "a neighborhood restaurant for everyone, whether you want a glass of wine and some snacks, a la carte, or a multi-course meal",
+    "photo_count": 0,
+    "source_url": "https://rozegastro.no/",
+    "note": "the wine pages list bottle prices only; by-the-glass rests on this sentence"
+   }
+  ]
+ },
+ "rest_0057": {
+  "name": "Lars Amsterdam",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "'in een stijlvolle en intieme setting. Met een adembenemend uitzicht over het IJ en een interieur dat elegantie en rust uitstraalt'",
+    "photo_count": 0,
+    "source_url": "https://larsamsterdam.nl/",
+    "note": "no room photos on homepage (dish and graphic backgrounds)"
+   },
+   {
+    "feature": "dogs_welcome",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Kleine honden en geleidehonden zijn welkom",
+    "photo_count": 0,
+    "source_url": "https://larsamsterdam.nl/",
+    "note": "small dogs and guide dogs only"
+   }
+  ]
+ },
+ "rest_0025": {
+  "name": "Ciel Bleu",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "'The space exudes chic, serene tranquility.'",
+    "photo_count": 0,
+    "source_url": "https://www.cielbleu.nl/",
+    "note": "quote is a Gault&Millau inspector's verdict reproduced on the venue's own homepage; 5 gallery room photos show a grey modern daylit room, no warm_interior/candles"
+   },
+   {
+    "feature": "rooftop",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Ciel Bleu is situated in Hotel Okura Amsterdam. From the 23rd floor of this five-star hotel, the restaurant offers a breathtaking view",
+    "photo_count": 0,
+    "source_url": "https://www.cielbleu.nl/",
+    "note": "the site's own text says 23rd floor; 'top floor' appears only inside a quoted MICHELIN inspector text on the page, so reviewer to confirm it is the top floor"
+   }
+  ]
+ },
+ "rest_0150": {
+  "name": "Olde Marckt",
+  "city": "Aalten",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "Over ons: 'Ons Aaltense restaurant heeft een huiselijke sfeer met een vleugje hotel chic'; 1 photo: table in warm low yellow light, upholstered chairs",
+    "photo_count": 3,
+    "source_url": "https://www.oldemarckt.nl/overons/",
+    "note": "a second room photo shows a bright white daylit room with sunflowers; photo is on homepage"
+   }
+  ]
+ },
+ "rest_0050": {
+  "name": "Herberg Onder de Linden",
+  "city": "Groningen",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "Site: 'Creatieve keuken in een warme sfeer'; 3 room photos: wooden tables with leather cloths, warm earth-tone walls, table lamps, wood floor and beams",
+    "photo_count": 3,
+    "source_url": "https://www.herbergonderdelinden.com/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0029": {
+  "name": "Da Vinci",
+  "city": "Maasbracht",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "Site: 'Ook in de warme inrichting van ons restaurant is de hand van Margo te zien'; 4 room photos: brown leather chairs, warm spot lighting, art; modern style, white cloths",
+    "photo_count": 4,
+    "source_url": "https://www.restaurantdavinci.nl/",
+    "note": "contemporary rather than rustic interior; editor to judge"
+   },
+   {
+    "feature": "wheelchair_access",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Da Vinci is voorzien van een lift en goed bereikbaar voor mensen met een beperking.",
+    "photo_count": 0,
+    "source_url": "https://www.restaurantdavinci.nl/contact/",
+    "note": "overnachten page lists other accommodation only"
+   }
+  ]
+ },
+ "rest_0295": {
+  "name": "Grünewald Chef's Table",
+  "city": "Luxembourg City",
+  "country": "LU",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "'A hidden gem among fine dining establishments, where culinary artistry and a tranquil ambiance merge'",
+    "photo_count": 0,
+    "source_url": "https://gct.lu/",
+    "note": ""
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 dining room photos: wood-panelled walls, mustard velvet banquettes with cushions, patterned carpet, low warm lighting",
+    "photo_count": 3,
+    "source_url": "https://gct.lu/",
+    "note": ""
+   },
+   {
+    "feature": "children_welcome",
+    "value": "no",
+    "evidence_kind": "text",
+    "evidence": "the products we cook are not always suitable for young children, please take this into account when making your reservation",
+    "photo_count": 0,
+    "source_url": "https://gct.lu/",
+    "note": "soft wording ('not always suitable'), no minimum age; reviewer to decide whether this counts as no"
+   }
+  ]
+ },
+ "rest_0797": {
+  "name": "Fine Fleur",
+  "city": "Antwerp",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "Dining room photo: lit taper candles in tall glass hurricanes on several dark round tables",
+    "photo_count": 1,
+    "source_url": "https://www.restaurantfinefleur.be/nl",
+    "note": ""
+   },
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "'Bij Fine Fleur tafelt u in een stijlvolle en intieme setting'; 'een toegankelijke en intieme fine dining setting'",
+    "photo_count": 0,
+    "source_url": "https://www.restaurantfinefleur.be/nl",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0801": {
+  "name": "Pont neuf",
+  "city": "Antwerp",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "'is Pont Neuf een verfijnd, intiem restaurant'",
+    "photo_count": 0,
+    "source_url": "https://pont-neuf.be/",
+    "note": "same sentence calls the neighbourhood 'het bruisende Eilandje'; 2 photos checked were dish and chef, no room photo"
+   }
+  ]
+ },
+ "rest_0807": {
+  "name": "La Belle",
+  "city": "Geel",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "Site: 'een comfortabel en warm gevoel van begin tot eind'; room photo: wood-beamed ceiling, oak floor, warm wall sconces, upholstered chairs",
+    "photo_count": 1,
+    "source_url": "https://la-belle.be/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0843": {
+  "name": "Zet'Joe by Geert Van Hecke",
+  "city": "Bruges",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 room photos: dark green velvet banquette with brown velvet cushions, textured grasscloth walls, long curtains, low light",
+    "photo_count": 4,
+    "source_url": "https://zetjoe.be/",
+    "note": "no atmosphere wording on site; white cloths"
+   }
+  ]
+ },
+ "rest_0845": {
+  "name": "Alter",
+  "city": "Tongeren",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "fireplace",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 dining room photos: open fire burning in a hearth in the middle of the dining room, set tables around it",
+    "photo_count": 3,
+    "source_url": "https://restaurant-alter.be/",
+    "note": "room itself is bright and daylit (sheer curtains), so no warm_interior claimed"
+   }
+  ]
+ },
+ "rest_0857": {
+  "name": "Agnes",
+  "city": "Sint-Martens-Bodegem",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 dining room photos: lit pillar candles on the wooden tables and candles on the window sills",
+    "photo_count": 5,
+    "source_url": "https://agnes.restaurant/",
+    "note": ""
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "Site: 'De ruimte ademt warmte en eenvoud'; photos: wooden tables, banquettes with linen cushions, candlelight, dark wood floor",
+    "photo_count": 5,
+    "source_url": "https://agnes.restaurant/",
+    "note": "walls are white; warmth comes from wood, textiles and candlelight"
+   },
+   {
+    "feature": "fireplace",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "Dining room photo: brass-framed fireplace with brick firebox between set tables (unlit in photo)",
+    "photo_count": 5,
+    "source_url": "https://agnes.restaurant/",
+    "note": ""
+   },
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "'Agnes is geen groot restaurant, maar een intiem toevluchtsoord'; 'Een huis met karakter en rust'",
+    "photo_count": 0,
+    "source_url": "https://agnes.restaurant/",
+    "note": ""
+   },
+   {
+    "feature": "has_rooms",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "kom nadien tot rust in één van de acht warm ingerichte kamers van Louis1924",
+    "photo_count": 0,
+    "source_url": "https://agnes.restaurant/overnachten/",
+    "note": "rooms are in B&B Louis 1924, which the private dining page calls 'onze B&B'; a separate building, reviewer to judge"
+   }
+  ]
+ },
+ "rest_1833": {
+  "name": "La Roseraie Modave",
+  "city": "Modave",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "fireplace",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 dining room photos: lit built-in gas-style fireplace in the wall beside set tables, in two of the dining rooms",
+    "photo_count": 4,
+    "source_url": "https://www.laroseraiemodave.com/galerie/",
+    "note": "text says 'atmosphère chaleureuse' but rooms are bright white daylit, so no warm_interior; 2 other gallery fireplaces are in hotel rooms"
+   },
+   {
+    "feature": "dogs_welcome",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Les animaux de compagnie sont acceptés uniquement au restaurant sous certaines conditions",
+    "photo_count": 0,
+    "source_url": "https://www.laroseraiemodave.com/",
+    "note": "restaurant only, under conditions (not in rooms)"
+   }
+  ]
+ },
+ "rest_0146": {
+  "name": "'t Nonnetje",
+  "city": "Harderwijk",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "Site description: ''t Nonnetje is een intiem tweesterrenrestaurant aan de historische Vischmarkt'",
+    "photo_count": 2,
+    "source_url": "https://www.hetnonnetje.nl/",
+    "note": "2 room photos: dim room, bouclé chairs, textured plaster walls, but stainless steel and grey tones; not claimed as warm_interior"
+   }
+  ]
+ },
+ "rest_4286": {
+  "name": "Bottleshop",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "4 room photos: lit candle on dining tables in 3 (tea light, tall candles, candle beside wine bottle), evening light",
+    "photo_count": 5,
+    "source_url": "https://bottleshopams.nl/group-diners",
+    "note": ""
+   }
+  ]
+ },
+ "rest_4257": {
+  "name": "Tewatashi Sushi",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"in a calm and spacious setting shared by only a few guests. An intimate way to experience A5 Japanese wagyu\"",
+    "photo_count": 2,
+    "source_url": "https://tewatashi.nl/",
+    "note": "text describes the teppan wagyu experience specifically, not the whole restaurant; editor to judge"
+   }
+  ]
+ },
+ "rest_4258": {
+  "name": "Bar Berta",
+  "city": "Rotterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 room photos: several lit pillar candles and tea lights along the wooden bar counter where guests eat (site: tapas \"aan de bar als aan hoge zittafels\")",
+    "photo_count": 6,
+    "source_url": "https://barberta.nl/bar-berta/",
+    "note": "candles are on the dining bar counter, not on separate tables"
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 room photos: wooden bar counter, warm low pendant light, brick and red tones, candles",
+    "photo_count": 6,
+    "source_url": "https://barberta.nl/bar-berta/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_4243": {
+  "name": "Bono Lisboa",
+  "city": "Lisbon",
+  "country": "PT",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 dining room photos: wooden tables, copper table lamps, dark walls, warm low light; rest are dishes and glasses",
+    "photo_count": 10,
+    "source_url": "https://www.bonolisboa.com/",
+    "note": "only two partial room views; no full-room shot"
+   }
+  ]
+ },
+ "rest_0069": {
+  "name": "MOS",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "\"aardse tinten, comfortabele stoelen en subtiele verlichting een warme, uitnodigende sfeer\"; 3 room photos: wood panelling, green velvet banquettes, warm evening light",
+    "photo_count": 6,
+    "source_url": "https://mosamsterdam.nl/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0114": {
+  "name": "Vinkeles",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "site alt text: \"the serviettes are folded, glasses are polished and the candles are lit\"; 2 room photos: a lit candle on each dining table",
+    "photo_count": 4,
+    "source_url": "https://www.vinkeles.com/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0082": {
+  "name": "Pieters Restaurant",
+  "city": "Bergambacht",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 partial dining room photos: fabric-shaded table lamps, brown upholstered chairs, dark wood tables, evening light",
+    "photo_count": 6,
+    "source_url": "https://www.pietersrestaurant.nl/impressie",
+    "note": "no full-room shot; other photos are kitchen, menus and dishes"
+   }
+  ]
+ },
+ "rest_0056": {
+  "name": "La Provence",
+  "city": "Driebergen",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "\"in een setting die als een warm thuis voelt\"; 2 room photos: dark wood-panelled dining room, warm wall sconces and small table lamps",
+    "photo_count": 6,
+    "source_url": "https://restaurantlaprovence.nl/restaurant/",
+    "note": ""
+   },
+   {
+    "feature": "garden",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Ja, in de zomermaanden serveren in onze mooie binnentuin.",
+    "photo_count": 0,
+    "source_url": "https://restaurantlaprovence.nl/restaurant/faq-van-de-mogelijkheden-in-ons-restaurant/",
+    "note": "summer months only"
+   }
+  ]
+ },
+ "rest_0049": {
+  "name": "GEM. by Soenil Bahadoer",
+  "city": "Gemert",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"transformed into an intimate fine-dining sanctuary\"; \"refined intimacy for 28 to 40 guests inside\"",
+    "photo_count": 12,
+    "source_url": "https://restaurantgem.com/about/",
+    "note": "no dining room photo found on home or about (exteriors, garden, dishes, portraits), so no warm_interior despite \"Every detail exudes warmth\""
+   }
+  ]
+ },
+ "rest_1401": {
+  "name": "Nassau",
+  "city": "Groningen",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "4 dining room photos: oak herringbone floor, wooden chairs and beams, warm-toned walls, table lamps with fabric shades",
+    "photo_count": 4,
+    "source_url": "https://prinsenhof.nl/nl/restaurant-nassau/",
+    "note": "daytime photos with large windows"
+   }
+  ]
+ },
+ "rest_0780": {
+  "name": "Basiliek",
+  "city": "Harderwijk",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 dining room photos: old red-brick walls and arches, solid wood tables, upholstered cream chairs; daylight",
+    "photo_count": 6,
+    "source_url": "https://restaurantbasiliek.nl",
+    "note": "daytime photos; editor to judge warmth of light"
+   },
+   {
+    "feature": "open_kitchen",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Een unieke tafel in ons restaurant met direct zicht op onze koks. (Chefs Table, 2-4 personen)",
+    "photo_count": 0,
+    "source_url": "https://restaurantbasiliek.nl/menukaart/",
+    "note": "only from the Chef's Table (2 to 4 guests), not stated for the whole room"
+   }
+  ]
+ },
+ "rest_0116": {
+  "name": "Voltaire",
+  "city": "Leersum",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 dining room photos: lit tea lights in glass holders on the tables",
+    "photo_count": 6,
+    "source_url": "https://parcbroekhuizen.nl/eten-drinken/restaurant-voltaire/",
+    "note": "one of the two is a Christmas event setting"
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "3 room photos: velvet banquette, wood floor, clusters of warm globe wall lights, dark walls",
+    "photo_count": 6,
+    "source_url": "https://parcbroekhuizen.nl/eten-drinken/restaurant-voltaire/",
+    "note": ""
+   },
+   {
+    "feature": "view",
+    "value": "garden",
+    "evidence_kind": "text",
+    "evidence": "Met uitzicht over ons culinaire landgoed biedt het team van Restaurant Voltaire* u een verfijnde lunch- en dinerervaring",
+    "photo_count": 0,
+    "source_url": "https://parcbroekhuizen.nl/eten-drinken/restaurant-voltaire/",
+    "note": "view over the estate grounds (landgoed); garden chosen as closest value, reviewer may prefer countryside"
+   }
+  ]
+ },
+ "rest_0011": {
+  "name": "Au Coin des Bons Enfants",
+  "city": "Maastricht",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "fireplace",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "\"in de winter luisteren ze naar de knetterende open haard\"",
+    "photo_count": 6,
+    "source_url": "https://www.aucoin.nl/",
+    "note": "site says \"warme ambiance\" but the 3 dining room photos show a bright white room with white tablecloths, so no warm_interior"
+   }
+  ]
+ },
+ "rest_0007": {
+  "name": "Amarone",
+  "city": "Rotterdam",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "fireplace",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "\"Met de open keuken, luxe fauteuils en de open haard voelt Amarone warm én gezellig aan.\"",
+    "photo_count": 4,
+    "source_url": "https://restaurantamarone.nl/",
+    "note": "site has no room photos (header video shows only dishes), so no warm_interior despite \"warm én gezellig\"; noise not suggested: text says both \"rustige setting\" and \"levendigheid ... weerspiegeld in restaurant Amarone\""
+   }
+  ]
+ },
+ "rest_1400": {
+  "name": "Le Epifaan",
+  "city": "Veeningen",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 dining room photos: copper-toned carved wood wall panels, wooden counter, upholstered chairs, warm low lighting",
+    "photo_count": 5,
+    "source_url": "https://leepifaan.com/",
+    "note": "two of the six image files were the same photo"
+   }
+  ]
+ },
+ "rest_0287": {
+  "name": "Guillou Campagne",
+  "city": "Schouweiler",
+  "country": "LU",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "fireplace",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "\"une ancienne ferme réhabilitée, réchauffée par ses deux feux de cheminée\"; 1 photo: open fire burning beside a laid dining table",
+    "photo_count": 6,
+    "source_url": "https://www.guilloucampagne.lu/le-restaurant",
+    "note": ""
+   },
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "4 dining room photos: glowing tea lights or candle lamps in glass holders on the tables",
+    "photo_count": 6,
+    "source_url": "https://www.guilloucampagne.lu/le-restaurant",
+    "note": "some may be electric candle lamps; brief counts candle lamps"
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "\"Dans un cadre chaleureux et raffiné\" (homepage); room photos: fabric table lamp, cushioned banquettes, wooden tables, open fire, warm light",
+    "photo_count": 6,
+    "source_url": "https://www.guilloucampagne.lu/le-restaurant",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0159": {
+  "name": "Hertog Jan at Botanic",
+  "city": "Antwerp",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"De intieme en serene setting, van de Belgische toparchitect Benoit Viaene\"",
+    "photo_count": 6,
+    "source_url": "https://hertog-jan.com/",
+    "note": "room photos show pillar candles on tables but unlit, so no candlelit"
+   },
+   {
+    "feature": "dress_code",
+    "value": "smart",
+    "evidence_kind": "text",
+    "evidence": "We hebben geen specifiek dresscode in het restaurant, maar verwelkomen een smart casual stijl.",
+    "photo_count": 0,
+    "source_url": "https://hertog-jan.com/veelgestelde-vragen/",
+    "note": "says no specific dress code but welcomes smart casual; reviewer may prefer casual"
+   }
+  ]
+ },
+ "rest_0821": {
+  "name": "Hofke van Bazel",
+  "city": "Bazel",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "fireplace",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "1 dining room photo: glass-fronted fireplace with burning fire in the brick wall beside the tables",
+    "photo_count": 5,
+    "source_url": "https://hofkevanbazel.be/gallery/",
+    "note": ""
+   },
+   {
+    "feature": "candlelit",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 dining room photos: lit tea lights in glasses on the tables, candles on the stair steps",
+    "photo_count": 5,
+    "source_url": "https://hofkevanbazel.be/gallery/",
+    "note": ""
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "\"een bijzonder sfeervol kader\"; 3 room photos: exposed brick, wooden beams, leather chairs, table lamps, warm light",
+    "photo_count": 5,
+    "source_url": "https://hofkevanbazel.be/gallery/",
+    "note": "text quote from https://hofkevanbazel.be/over-ons/"
+   }
+  ]
+ },
+ "rest_0827": {
+  "name": "De Zuidkant",
+  "city": "Damme",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "fireplace",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "1 dining room photo: open hearth with stacked logs at the end of the room among the tables",
+    "photo_count": 6,
+    "source_url": "https://www.restaurantdezuidkant.be/",
+    "note": "MICHELIN's text quoted on the site also mentions \"de gezellige haard\", not used as evidence"
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "\"Gezellig tafelen in een intiem decor\"; 1 room photo: old wooden beams, solid wood tables, felt banquette, low pendant lights",
+    "photo_count": 6,
+    "source_url": "https://www.restaurantdezuidkant.be/",
+    "note": ""
+   },
+   {
+    "feature": "noise",
+    "value": "quiet",
+    "evidence_kind": "text",
+    "evidence": "\"Gezellig tafelen in een intiem decor\"",
+    "photo_count": 6,
+    "source_url": "https://www.restaurantdezuidkant.be/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0852": {
+  "name": "JER",
+  "city": "Hasselt",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "\"donkere en beige tinten een huiselijke en luxueuze sfeer\"; 1 room photo: parquet floor, upholstered armchairs, long curtains, tablecloths",
+    "photo_count": 6,
+    "source_url": "https://www.jer.be/over-jer/",
+    "note": "site photos are black and white, so light warmth cannot be judged"
+   },
+   {
+    "feature": "garden",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Achter het huis ligt een fraaie binnentuin waar je bij mooi weer kan genieten van een aperitief of volledige maaltijd.",
+    "photo_count": 0,
+    "source_url": "https://www.jer.be/over-jer/",
+    "note": "fair weather only"
+   }
+  ]
+ },
+ "rest_0869": {
+  "name": "Vicomté",
+  "city": "Roucourt",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "fireplace",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "2 photos: marble fireplace in the wood-panelled lounge with leather armchairs; a fireplace mantel in the dining room with gold-toned walls",
+    "photo_count": 5,
+    "source_url": "https://www.levicomte.be",
+    "note": "neither fire is shown lit"
+   },
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "\"son décor contemporain et chaleureux dans une ambiance élégante\"; 1 dining room photo: gold-toned walls, wall sconces, fireplace; lounge photo: wood panelling, leather chairs",
+    "photo_count": 5,
+    "source_url": "https://www.levicomte.be",
+    "note": "the glass veranda dining room is bright daylight"
+   }
+  ]
+ },
+ "rest_0894": {
+  "name": "Le Cor de Chasse",
+  "city": "Wéris",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "warm_interior",
+    "value": "yes",
+    "evidence_kind": "both",
+    "evidence": "\"om heerlijk te genieten in een warm en modern kader\"; 4 restaurant photos: live-edge wood tables, fur throws on benches, stone walls, fabric table lamp",
+    "photo_count": 4,
+    "source_url": "https://www.lecordechasse.be/",
+    "note": "two other photos viewed were a corridor and a hotel room, not counted"
+   }
+  ]
+ },
+ "rest_1404": {
+  "name": "Wild Atelier",
+  "city": "Hoog Soeren",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "dogs_welcome",
+    "value": "no",
+    "evidence_kind": "text",
+    "evidence": "Nee, helaas zijn honden (en andere huisdieren) niet welkom binnen in ons hotel en restaurants. Buiten op het terras is uw viervoeter wel van harte welkom!",
+    "photo_count": 0,
+    "source_url": "https://www.echoput.nl/hotel",
+    "note": "Dogs allowed on the outdoor terrace only"
+   }
+  ]
+ },
+ "rest_0089": {
+  "name": "Restaurant de Burgemeester",
+  "city": "Linschoten",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "own_produce",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Peer uit eigen tuin vanille| kaneel| karamel",
+    "photo_count": 0,
+    "source_url": "https://www.deburgemeester.nl/menu/",
+    "note": "Evidence is one dessert on the current menu using pear from their own garden; reviewer may judge this too thin. Overnight stays are at a partner (Boutique Pastorale nearby), so has_rooms not set"
+   }
+  ]
+ },
+ "rest_0837": {
+  "name": "The Jane",
+  "city": "Antwerp",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "dogs_welcome",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Are dogs permitted in the restaurant? Small dogs, up to five kilograms in weight, are certainly welcome.",
+    "photo_count": 0,
+    "source_url": "https://www.thejaneantwerp.com/faq/",
+    "note": "Small dogs only (up to 5 kg)"
+   }
+  ]
+ },
+ "rest_0853": {
+  "name": "La Botte",
+  "city": "Genk",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "dogs_welcome",
+    "value": "no",
+    "evidence_kind": "text",
+    "evidence": "Om ervoor te zorgen dat iedereen aangenaam kan genieten in La Botte worden honden niet toegelaten.",
+    "photo_count": 0,
+    "source_url": "https://labotte.be/",
+    "note": "Overnight stay suggested at a separate hotel (La Butte aux Bois), so has_rooms not set"
+   }
+  ]
+ },
+ "rest_4261": {
+  "name": "Bar Bordell",
+  "city": "Antwerp",
+  "country": "BE",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "wine_by_glass",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Om iets nieuws te ontdekken, een glas te drinken aan de bar of gewoon te blijven hangen. Een wijnbar en bottle shop in Antwerpen",
+    "photo_count": 0,
+    "source_url": "https://barbordell.be/about/",
+    "note": "wine bar; the 18+ age gate is the website alcohol check, not a children policy, so not recorded"
+   }
+  ]
+ },
+ "rest_4219": {
+  "name": "Oocker",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "wine_by_glass",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "De meeste van deze wijnen kunnen zelfs per glas!",
+    "photo_count": 0,
+    "source_url": "https://www.oockeramsterdam.nl/",
+    "note": "separate per-glass and Coravin list PDF on the site"
+   }
+  ]
+ },
+ "rest_4259": {
+  "name": "Louise Petit",
+  "city": "Rotterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "dogs_welcome",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "HONDEN ZIJN WELKOM",
+    "photo_count": 0,
+    "source_url": "https://www.louisepetitrestaurant.com/contact",
+    "note": "terrace on the Veerhaven mentioned in photo captions only; 2 photos viewed, no view visible"
+   }
+  ]
+ },
+ "rest_4241": {
+  "name": "Familjen",
+  "city": "Lisbon",
+  "country": "PT",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "sharing_plates",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "just big, bold dishes we love to eat, shared with the people we love",
+    "photo_count": 0,
+    "source_url": "https://www.familjen.pt/",
+    "note": "groups of six or more get a set sharing menu (reservations page)"
+   },
+   {
+    "feature": "open_kitchen",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "you may be seated at a regular table, shared/communal table, or our kitchen bar",
+    "photo_count": 0,
+    "source_url": "https://www.familjen.pt/reservations",
+    "note": "a kitchen bar seat implies a view of the cooks; not stated in so many words. Reservations are for 2 hours (table slot, not menu length, so no dinner_minutes)"
+   }
+  ]
+ },
+ "rest_0027": {
+  "name": "Create by Guido Braeken",
+  "city": "Eijsden",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "has_rooms",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Reservations that include an overnight stay at Van Oys Maastricht Retreat grant early access to our booking calendar.",
+    "photo_count": 0,
+    "source_url": "https://restaurant-create.nl/courtesty-rules/",
+    "note": "Create sits on the estate of Van Oys Maastricht Retreat (experience page); rooms are the retreat's, reviewer to confirm it counts as the venue"
+   }
+  ]
+ },
+ "rest_0160": {
+  "name": "Castor",
+  "city": "Beveren-Leie",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "dogs_welcome",
+    "value": "no",
+    "evidence_kind": "text",
+    "evidence": "Honden zijn niet toegelaten.",
+    "photo_count": 0,
+    "source_url": "https://cas-tor.be/",
+    "note": "terrace only for aperitif and coffee; overnachten page lists other hotels"
+   }
+  ]
+ },
+ "rest_0823": {
+  "name": "Moscou by Danny Horseele",
+  "city": "Gentbrugge",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "open_kitchen",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Aan Chef’s tabel zit u op de eerste rij – met inkijk in de keuken waar elk gerecht tot leven komt.",
+    "photo_count": 0,
+    "source_url": "https://www.restaurantmoscou.be/chefstable",
+    "note": "chef's table only (6 to 10 guests, on request), not the main room"
+   }
+  ]
+ },
+ "rest_4246": {
+  "name": "Sala de Despiece",
+  "city": "Madrid",
+  "country": "ES",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "dogs_welcome",
+    "value": "no",
+    "evidence_kind": "text",
+    "evidence": "NO ACEPTAMOS ANIMALES DEBIDO A LAS NORMAS SANITARIAS.",
+    "photo_count": 0,
+    "source_url": "https://www.saladedespiece.com/",
+    "note": "site covers several Sala de Despiece locations (Chamberí, Centro, Salamanca); statement is group-wide. Read via Firecrawl (script-rendered site)"
+   }
+  ]
+ },
+ "rest_0033": {
+  "name": "De kas",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "garden",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "Guests seated at tables under parasols on a terrace surrounded by garden planting, greenhouse behind",
+    "photo_count": 0,
+    "source_url": "https://restaurantdekas.com/nl/tuin",
+    "note": "image file 26RESTAURANTDEKAS_TERRAS_selectie23mei"
+   }
+  ]
+ },
+ "rest_0100": {
+  "name": "Spetters",
+  "city": "Breskens",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "wheelchair_access",
+    "value": "no",
+    "evidence_kind": "text",
+    "evidence": "Daarom is het restaurant helaas niet toegankelijk voor gasten in een rolstoel",
+    "photo_count": 0,
+    "source_url": "https://www.restaurantspetters.nl/faq",
+    "note": "wheelchair guests can be seated on the covered terrace at lunch only, weather permitting; accessible toilet on the ground floor"
+   }
+  ]
+ },
+ "rest_0104": {
+  "name": "t Ganzenest",
+  "city": "Rijswijk",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "open_kitchen",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Onze keuken ... heeft nu twee chef’s tables; een unieke ervaring waar u letterlijk een kijkje in de keuken krijgt.",
+    "photo_count": 0,
+    "source_url": "https://ganzenest.nl/nl/chefs-table",
+    "note": "only at the two chef's tables, not from the main dining room"
+   }
+  ]
+ },
+ "rest_0052": {
+  "name": "Joelia",
+  "city": "Rotterdam",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "has_rooms",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Joelia zit in het Hilton Rotterdam. U kunt via ons hier een kamer boeken tegen 20% korting.",
+    "photo_count": 0,
+    "source_url": "https://www.joelia.eu/",
+    "note": "hotel restaurant in the Hilton Rotterdam; glasses on the menu are pairing prices only"
+   }
+  ]
+ },
+ "rest_0286": {
+  "name": "Louis Linster",
+  "city": "Frisange",
+  "country": "LU",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "view",
+    "value": "countryside",
+    "evidence_kind": "photo",
+    "evidence": "Table laid beside a large window, green fields, hedges and hills beyond; image alt: \"Table dressée près d’une baie vitrée avec vue sur la campagne environnante.\"",
+    "photo_count": 0,
+    "source_url": "https://louis-linster.lu/fr/",
+    "note": "alt text is the site's own caption"
+   }
+  ]
+ },
+ "rest_0172": {
+  "name": "L'Eau Vive",
+  "city": "Arbre",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "has_rooms",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Pour vos escales dans notre maison d’hôtes proche de Namur ou votre repas dans l’un de nos restaurants, réservez votre table ou votre chambre en direct",
+    "photo_count": 0,
+    "source_url": "https://www.eau-vive.be/",
+    "note": "rooms are in the group's own guesthouses Medissey and Le Cube, not in the restaurant building. Sharing plates and open kitchen on the site belong to the sister bistro Le Comptoir de l'Eau Vive, not recorded"
+   }
+  ]
+ },
+ "rest_0858": {
+  "name": "EST",
+  "city": "Heverlee",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "view",
+    "value": "garden",
+    "evidence_kind": "photo",
+    "evidence": "Dining room with floor-to-ceiling windows onto a green garden with trees and hedges (image est-home-zaal, alt \"De eetzaal van EST\")",
+    "photo_count": 0,
+    "source_url": "https://restaurant-est.be/",
+    "note": ""
+   }
+  ]
+ },
+ "rest_0790": {
+  "name": "'t Lansink",
+  "city": "Hengelo",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "open_kitchen",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Lansink's Chef's table ... U kijkt rechtstreeks mee in onze keuken",
+    "photo_count": 0,
+    "source_url": "https://hotellansink.nl/restaurant/",
+    "note": "Chef's table (bar tables, max 14 seats) only, not the main dining room."
+   }
+  ]
+ },
+ "rest_0076": {
+  "name": "One",
+  "city": "Roermond",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "open_kitchen",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Volg van dichtbij hoe Team ONE de ingrediënten uit de moestuin ... verwerkt ... Een culinaire voorstelling op de eerste rang, waar je het bruisen van de keuken voelt",
+    "photo_count": 0,
+    "source_url": "https://restaurantone.nl/chefs-table/",
+    "note": "Chef's table for max 5 guests only."
+   }
+  ]
+ },
+ "rest_0832": {
+  "name": "Sans Cravate",
+  "city": "Bruges",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "has_rooms",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "In onze B&B La Suite, recht tegenover het restaurant, geniet je gewoon verder.",
+    "photo_count": 0,
+    "source_url": "https://sanscravate.be/restaurant",
+    "note": "The rooms are the owners' B&B La Suite across the street, not in the restaurant building; reviewer to confirm this counts."
+   }
+  ]
+ },
+ "rest_0019": {
+  "name": "Calla's",
+  "city": "The Hague",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "own_produce",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Veel verse groenten en kruiden zijn afkomstig uit de eigen groentetuin “Laantje Voorham”",
+    "photo_count": 0,
+    "source_url": "https://www.restaurantcallas.nl/",
+    "note": "the garden page says Laantje Voorham is the kitchen garden of grower Arie Voorham in Wassenaar, shared with restaurant Oogst; reviewer to judge 'own'"
+   }
+  ]
+ },
+ "rest_1839": {
+  "name": "Un Max de Goût",
+  "city": "Comblain-au-Pont",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "children_welcome",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Enfant admis sur demande",
+    "photo_count": 0,
+    "source_url": "https://www.maxdegout.be/",
+    "note": "on request only"
+   }
+  ]
+ },
+ "rest_0891": {
+  "name": "Bistrot Blaise",
+  "city": "Marche-en-Famenne",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "sharing_plates",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "À la carte en ce moment À Partager… Assiette de jambon 100% Ibérique Monte Nevado 16.00 Huitre Gillardeau n°4",
+    "photo_count": 0,
+    "source_url": "https://bistrotblaise.be/",
+    "note": "'À Partager' is a small-bites section of the carte, not a whole sharing menu; reviewer to judge"
+   }
+  ]
+ },
+ "rest_0155": {
+  "name": "Boury",
+  "city": "Roeselare",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "dress_code",
+    "value": "casual",
+    "evidence_kind": "text",
+    "evidence": "Er is geen uitgesproken dresscode, maar het wordt zeer gewaardeerd wanneer u rekening houdt met de bijzondere ervaring die wij bieden.",
+    "photo_count": 0,
+    "source_url": "https://www.restaurantboury.be/reserveren",
+    "note": "no explicit dress code but neat dress is appreciated; reviewer to judge casual vs blank; restaurant closed until summer 2027"
+   }
+  ]
+ },
+ "rest_0829": {
+  "name": "L'Envie",
+  "city": "Sint-Denijs",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "own_produce",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "huisgemaakte alcoholvrije creaties, met planten, bloemen en kruiden uit onze eigen tuin",
+    "photo_count": 0,
+    "source_url": "https://lenvie-restaurant.be/nl/menu/",
+    "note": "stated for the alcohol-free drinks, not the food; reviewer to judge"
+   }
+  ]
+ },
+ "rest_4236": {
+  "name": "Enoteca Capri",
+  "city": "Amsterdam",
+  "country": "NL",
+  "group": "selection",
+  "suggestions": [
+   {
+    "feature": "wine_by_glass",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Buurtgenoten en andere bezoekers kunnen er terecht voor een aperitivo, cocktail of glas wijn",
+    "photo_count": 0,
+    "source_url": "https://enotecacapri.nl/",
+    "note": "wine bar (wijnlokaal) of Toscanini"
+   }
+  ]
+ },
+ "rest_0835": {
+  "name": "Arabelle Meirlaen",
+  "city": "Marchin",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "open_kitchen",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "celui de créer, dans sa cuisine ouverte, une nourriture vivante",
+    "photo_count": 0,
+    "source_url": "https://www.arabelle.be/philosophie/",
+    "note": "phrased in a fairy-tale intro; reviewer may want a photo check"
+   }
+  ]
+ },
+ "rest_0037": {
+  "name": "De Librije",
+  "city": "Zwolle",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "open_kitchen",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Chef's Table: enjoy your lunch or dinner with a view of the kitchen team from De Librije",
+    "photo_count": 0,
+    "source_url": "https://www.librije.com/en/restaurant/chefs-table/",
+    "note": "only from the Chef's Table (6 to 8 guests), not stated for the whole room"
+   }
+  ]
+ },
+ "rest_0070": {
+  "name": "Nami",
+  "city": "Cromvoirt",
+  "country": "NL",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "open_kitchen",
+    "value": "yes",
+    "evidence_kind": "text",
+    "evidence": "Met zicht op de keuken en onze indrukwekkende wijnkast als decor bevindt zich de Chef's Table.",
+    "photo_count": 0,
+    "source_url": "https://nami.nl/nami",
+    "note": "only from the Chef's Table (bar table up to 16), not stated for the whole room"
+   }
+  ]
+ },
+ "rest_0864": {
+  "name": "Kamo",
+  "city": "Ixelles",
+  "country": "BE",
+  "group": "benelux",
+  "suggestions": [
+   {
+    "feature": "open_kitchen",
+    "value": "yes",
+    "evidence_kind": "photo",
+    "evidence": "Sushi chef working at the counter with guests' glasses in the foreground and the kitchen line with stoves directly behind",
+    "photo_count": 0,
+    "source_url": "https://www.restaurant-kamo.be/",
+    "note": "homepage photo Kamo3; counter seating also shown in Kamo2"
+   }
+  ]
+ }
+}

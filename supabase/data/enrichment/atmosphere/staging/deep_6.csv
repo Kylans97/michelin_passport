@@ -1,0 +1,87 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_4248,La Bulla Gastrobar,view,water,text,Our privileged location offers unparalleled views of La Cala Beach,https://labullagastrobar.com/en/,2026-12-04,
+rest_4248,La Bulla Gastrobar,children_welcome,yes,text,SPECIAL MENU FOR CHILDREN,https://labullagastrobar.com/en/la-carta/,2026-12-04,
+rest_4248,La Bulla Gastrobar,wine_by_glass,yes,text,WINES BY GLASS,https://labullagastrobar.com/en/carta-de-vinos/,2026-12-04,
+rest_4236,Enoteca Capri,open_kitchen,yes,text,"Je kunt aan de open keuken, aan tafel, of aan de grote bar zitten.",https://enotecacapri.nl/,2026-12-04,
+rest_4236,Enoteca Capri,wine_by_glass,yes,text,"Buurtgenoten en andere bezoekers kunnen er terecht voor een aperitivo, cocktail of glas wijn",https://enotecacapri.nl/,2026-12-04,wine bar (wijnlokaal) of Toscanini
+rest_0069,MOS,view,water,text,Panoramische ramen openen het uitzicht over water en stad,https://mosamsterdam.nl/,2026-12-04,view over the IJ; also city
+rest_0001,Aan de Poel,view,water,text,"The view over the water, which is every season a feast for the eyes, comes for free.",https://aandepoel.nl/,2026-12-04,
+rest_0001,Aan de Poel,open_kitchen,yes,text,On your other hand is the view over the open kitchen where you can see the chefs making their magic.,https://aandepoel.nl/,2026-12-04,
+rest_0049,GEM. by Soenil Bahadoer,has_rooms,yes,text,"Stay overnight in our beautiful Garden Suite, overlooking the historic castle, or retreat to our exclusive Donjon Tower Suite",https://restaurantgem.com/,2026-12-04,
+rest_0049,GEM. by Soenil Bahadoer,own_produce,yes,text,"Local ingredients, including produce from our historic kitchen garden, meet Soenil's Surinamese-Hindustani roots",https://restaurantgem.com/,2026-12-04,
+rest_1401,Nassau,has_rooms,yes,text,"Hotel Prinsenhof: Kamers, Suites, Reserveer een kamer",https://prinsenhof.nl/nl/restaurant-nassau/,2026-12-04,restaurant of Hotel Prinsenhof
+rest_1401,Nassau,view,garden,text,Met uitzicht over de monumentale Prinsentuin dineert u in een luxe ambiance.,https://prinsenhof.nl/nl/restaurant-nassau/,2026-12-04,
+rest_0007,Amarone,open_kitchen,yes,text,"Met de open keuken, luxe fauteuils en de open haard voelt Amarone warm én gezellig aan.",https://restaurantamarone.nl/,2026-12-04,
+rest_0116,Voltaire,has_rooms,yes,text,Combineer een lunch of diner in Restaurant Voltaire met een verblijf in één van onze unieke hotelkamers- of suites.,https://parcbroekhuizen.nl/eten-drinken/restaurant-voltaire/,2026-12-04,restaurant of hotel Parc Broekhuizen
+rest_0116,Voltaire,children_welcome,no,text,Vanaf 12 jaar zijn kinderen welkom in Restaurant Voltaire.,https://parcbroekhuizen.nl/eten-drinken/restaurant-voltaire/,2026-12-04,minimum age 12
+rest_0037,De Librije,has_rooms,yes,text,"Hotel: Spacious rooms, Junior suites, Suites",https://www.librije.com/en/de-librije/,2026-12-04,
+rest_0037,De Librije,own_produce,yes,text,"De Librije has its own greenhouse and vegetable garden, and sources products from the local area.",https://www.librije.com/en/de-librije/,2026-12-04,
+rest_4257,Tewatashi Sushi,dogs_welcome,no,text,"pets are not permitted in the restaurant, with the exception of service animals",https://tewatashi.nl/policies.html,2026-12-04,service animals excepted
+rest_4257,Tewatashi Sushi,children_welcome,no,text,we kindly ask that young children (preschool age) not join for our dinner services,https://tewatashi.nl/policies.html,2026-12-04,no preschool-age children at dinner; young children welcome at special family-friendly events
+rest_4257,Tewatashi Sushi,dress_code,smart,text,we kindly encourage guests to dress in smart casual attire,https://tewatashi.nl/policies.html,2026-12-04,
+rest_4258,Bar Berta,wine_by_glass,yes,text,Wit per glas / Rood per glas,https://barberta.nl/wp-content/uploads/2026/08/wijnkaart-20260624.pdf,2026-12-04,wine list PDF
+rest_0796,The Butcher's son,dogs_welcome,no,text,Er zijn geen honden toegelaten.,https://www.thebutchersson.be/,2026-12-04,
+rest_0821,Hofke van Bazel,has_rooms,yes,text,Fine dining restaurant & Luxury suites,https://www.hofkevanbazel.be/,2026-12-04,
+rest_0159,Hertog Jan at Botanic,has_rooms,yes,text,Hertog Jan at Botanic Antwerp bevindt zich op de site van het Botanic Sanctuary hotel. U kunt uw culinaire beleving combineren met één of meer overnachtingen in het hotel.,https://hertog-jan.com/,2026-12-04,restaurant in the Botanic Sanctuary hotel
+rest_0847,De Kristalijn,open_kitchen,yes,text,"Het moderne gebouw met grote raampartijen, een open keuken en een precies opgebouwd interieur",https://www.dekristalijn.be/,2026-12-04,
+rest_0834,L'air du temps,has_rooms,yes,text,L'air du temps – Une expérience culinaire et chambres d'hôtes,https://airdutemps.be/,2026-12-04,
+rest_0894,Le Cor de Chasse,has_rooms,yes,text,vous pourrez profiter de moments au calme dans l'une de nos treize chambres (dont trois avec terrasse privée),https://www.lecordechasse.be/,2026-12-04,
+rest_0880,Attablez-vous,dress_code,smart,text,vous remercions de prévoir une tenue en harmonie avec les lieux. (pas de short pour les messieurs),https://www.attablezvous.be/,2026-12-04,"no shorts for men; ""tenue en harmonie avec les lieux"" read as smart"
+rest_0869,Vicomté,has_rooms,yes,text,Séjourner dans l'une des chambres de standing de l'hôtel*** du château.,https://www.levicomte.be,2026-12-04,
+rest_0040,De Nieuwe Winkel,dogs_welcome,no,text,Honden zijn niet toegestaan in het restaurant.,https://denieuwewinkel.com/veelgestelde-vragen/,2026-12-04,
+rest_0159,Hertog Jan at Botanic,dress_code,smart,text,"We hebben geen specifiek dresscode in het restaurant, maar verwelkomen een smart casual stijl.",https://hertog-jan.com/veelgestelde-vragen/,2026-12-04,says no specific dress code but welcomes smart casual; reviewer may prefer casual
+rest_0159,Hertog Jan at Botanic,wheelchair_access,yes,text,Het restaurant is rolstoelvriendelijk.,https://hertog-jan.com/veelgestelde-vragen/,2026-12-04,toilets are in the basement and not wheelchair accessible
+rest_0159,Hertog Jan at Botanic,dogs_welcome,no,text,Honden zijn niet toegelaten in het restaurant.,https://hertog-jan.com/veelgestelde-vragen/,2026-12-04,
+rest_0159,Hertog Jan at Botanic,children_welcome,no,text,Het restaurant is niet geschikt voor baby's en jonge kinderen. Als richtlijn geven wij de leeftijd vanaf 8 jaar mee,https://hertog-jan.com/veelgestelde-vragen/,2026-12-04,"guideline minimum age 8; older children who can enjoy the menu are welcome, no kids' menu"
+rest_0159,Hertog Jan at Botanic,dinner_minutes,240,text,een gastronomische beleving die tussen de 3 à 4 u duurt,https://hertog-jan.com/veelgestelde-vragen/,2026-12-04,stated 3 to 4 hours; longest = 240
+rest_1401,Nassau,wine_by_glass,yes,text,Mousserend per glas; Schenkselectie per glas,https://prinsenhof.nl/wp-content/uploads/2026/09/Wijnkaart-2026Q4-1.pdf,2026-12-04,wine list PDF linked from the Nassau page (Hotel Prinsenhof wine list)
+rest_0780,Basiliek,own_produce,yes,text,"Door samenwerkingen met lokale leveranciers, wildplukken en onze eigen moestuin brengen we de essentie van Basiliek rechtstreeks op uw bord",https://restaurantbasiliek.nl/menukaart/,2026-12-04,
+rest_0780,Basiliek,wine_by_glass,yes,text,"Naast onze flesselectie bieden we verschillende open wijnen per glas, zodat u veel wijnen kunt proeven.",https://restaurantbasiliek.nl/wijnkaart-4/,2026-12-04,
+rest_0780,Basiliek,open_kitchen,yes,text,"Een unieke tafel in ons restaurant met direct zicht op onze koks. (Chefs Table, 2-4 personen)",https://restaurantbasiliek.nl/menukaart/,2026-12-04,"only from the Chef's Table (2 to 4 guests), not stated for the whole room"
+rest_0782,Zheng,children_welcome,yes,text,"Ja, kinderen zijn altijd welkom bij Zheng.",https://restaurantzheng.com/faq/,2026-12-04,no high chairs and no kids' menu
+rest_1838,Sensum Gent,open_kitchen,yes,text,Dankzij de open keuken van SENSUM zit je altijd op de eerste rij en zie je hoe alle verfijnde gerechten worden bereid.,https://sensumgent.be/dining/,2026-12-04,
+rest_1838,Sensum Gent,wine_by_glass,yes,text,Of u laat u leiden door Deborah die elke dag 30 wijnen per glas aanbiedt.,https://sensumgent.be/dining/,2026-12-04,
+rest_1838,Sensum Gent,view,water,text,Gelegen aan het water en naast het kasteel van Sensum geniet je van een unieke setting,https://sensumgent.be/terrace-concept/,2026-12-04,seasonal summer terrace by the water; not stated for the dining room
+rest_0168,Slagmolen,has_rooms,yes,text,Blijf dan overnachten in één van onze vier luxueuze gastenkamers,https://slagmolen.be/overnachten/,2026-12-04,
+rest_0168,Slagmolen,open_kitchen,yes,text,een compleet vernieuwde setting met open keuken en subliem zicht op het groen,https://slagmolen.be/ons-verhaal/,2026-12-04,
+rest_0168,Slagmolen,wine_by_glass,yes,text,waarvan een dertigtal wijnen ook per glas te ontdekken zijn,https://slagmolen.be/restaurant/,2026-12-04,
+rest_0816,Vintage,dress_code,smart,text,"Een ""smart casual"" dresscode wordt zeer gewaardeerd. Korte broeken of slippers vragen wij vriendelijk te vermijden.",https://vintagekontich.be/faq/,2026-12-04,
+rest_0816,Vintage,wheelchair_access,yes,text,"Jawel, Vintage is rolstoeltoegankelijk.",https://vintagekontich.be/faq/,2026-12-04,
+rest_0816,Vintage,dogs_welcome,no,text,Honden zijn niet toegestaan in het restaurant noch op het terras.,https://vintagekontich.be/faq/,2026-12-04,
+rest_0835,Arabelle Meirlaen,open_kitchen,yes,text,"celui de créer, dans sa cuisine ouverte, une nourriture vivante",https://www.arabelle.be/philosophie/,2026-12-04,phrased in a fairy-tale intro; reviewer may want a photo check
+rest_0056,La Provence,garden,yes,text,"Ja, in de zomermaanden serveren in onze mooie binnentuin.",https://restaurantlaprovence.nl/restaurant/faq-van-de-mogelijkheden-in-ons-restaurant/,2026-12-04,summer months only
+rest_0287,Guillou Campagne,children_welcome,yes,text,Menu enfant : un plat et un dessert · 38 €,https://www.guilloucampagne.lu/les-menus,2026-12-04,
+rest_0849,Hoeve De Bies,has_rooms,yes,text,"De studio's zijn ruime appartementen met een keuken, badkamer en slaapkamer.",https://www.hoevedebies.be/nl/overnachten,2026-12-04,
+rest_0849,Hoeve De Bies,view,countryside,text,"authentieke schoonheid met zicht op het landschap, verweven in een eigentijds restaurant met een rauw randje",https://www.hoevedebies.be/nl/over-ons,2026-12-04,
+rest_0851,Innesto,wine_by_glass,yes,text,By the glass. Bovenstaande wijnen zijn steeds verkrijgbaar per glas.,https://www.innesto.be/menu/,2026-12-04,
+rest_0291,La Villa de Camille et Julien,own_produce,yes,text,"une partie des légumes, ainsi que certaines herbes aromatiques, proviennent même du potager de la Maison",https://www.lavilla.lu/fr/cuisine-et-menu.html,2026-12-04,
+rest_0037,De Librije,open_kitchen,yes,text,Chef's Table: enjoy your lunch or dinner with a view of the kitchen team from De Librije,https://www.librije.com/en/restaurant/chefs-table/,2026-12-04,"only from the Chef's Table (6 to 8 guests), not stated for the whole room"
+rest_0874,¡Toma!,view,garden,text,le restaurant offre de larges fenêtres ouvertes sur le potager et la terrasse qui font la part belle à la nature,https://www.toma-restaurant.be/restaurant/,2026-12-04,view on the vegetable garden and terrace
+rest_0869,Vicomté,view,water,text,une vue magnifique sur un point d'eau depuis la superbe verrière,https://www.levicomte.be,2026-12-04,
+rest_0035,De Kromme Watergang,own_produce,yes,text,"Onze menu's zijn gebaseerd op vis-, schaal-, en schelpdieren, groenten en kruiden uit onze eigen tuin.",https://krommewatergang.nl/menu/,2026-12-04,
+rest_0035,De Kromme Watergang,has_rooms,yes,text,Vervolledig uw ervaring bij restaurant De Kromme Watergang en verblijf in één van onze luxueuze suites.,https://krommewatergang.nl/suites/,2026-12-04,
+rest_0884,Maison Marit,garden,yes,text,"Onze faciliteiten: terras, tuin, uitzicht op de dieren en ruime privéparking.",https://www.maisonmarit.be/,2026-12-04,garden listed as a facility; site also mentions a view of the animals
+rest_0835,Arabelle Meirlaen,own_produce,yes,text,"Arabelle s'intéresse aux vertus naturelles des plantes, des produits biologiques qu'elle puise dans son potager.",https://www.arabelle.be/,2026-12-04,
+rest_0070,Nami,wine_by_glass,yes,text,Met zorg hebben wij een aantal wijnen geselecteerd die wij door middel van de Coravin per glas serveren. (Wit Glas - Fles),https://nami.nl/s/1418_NAM_Wijnkaart_202606.pdf,2026-12-04,wine list PDF
+rest_0070,Nami,open_kitchen,yes,text,Met zicht op de keuken en onze indrukwekkende wijnkast als decor bevindt zich de Chef's Table.,https://nami.nl/nami,2026-12-04,"only from the Chef's Table (bar table up to 16), not stated for the whole room"
+rest_0114,Vinkeles,has_rooms,yes,text,VINKELES at The Dylan; One night stay at the 5-star hotel The Dylan,https://www.vinkeles.com/,2026-12-04,restaurant of hotel The Dylan
+rest_4286,Bottleshop,sharing_plates,yes,text,food comes at the pace of the kitchen — sharing is always recommended,https://irp.cdn-website.com/af7a0272/files/uploaded/Menu_03_dec.pdf,2026-12-04,menu PDF linked from bottleshopams.nl/menu
+rest_4287,KID,wine_by_glass,yes,text,WINES with GLS and BTL price columns (natural wines by Sebonsa),https://drive.google.com/file/d/1hIyP_mlhHcwoZxP4hBtFXhJIQuOgpIu-/view,2026-12-04,"drinks menu PDF on Google Drive, linked from kidamsterdam.com"
+rest_0852,JER,garden,yes,text,Achter het huis ligt een fraaie binnentuin waar je bij mooi weer kan genieten van een aperitief of volledige maaltijd.,https://www.jer.be/over-jer/,2026-12-04,fair weather only
+rest_0116,Voltaire,view,garden,text,Met uitzicht over ons culinaire landgoed biedt het team van Restaurant Voltaire* u een verfijnde lunch- en dinerervaring,https://parcbroekhuizen.nl/eten-drinken/restaurant-voltaire/,2026-12-04,"view over the estate grounds (landgoed); garden chosen as closest value, reviewer may prefer countryside"
+rest_0116,Voltaire,own_produce,yes,text,"Het is zeker geen gangbare moestuin, want er staan veel bijzondere planten die de chefs in hun keukens gebruiken.",https://parcbroekhuizen.nl/historische-moestuin/,2026-12-04,estate kitchen garden used by the chefs of Parc Broekhuizen (Voltaire and Bistro LOF)
+rest_0864,Kamo,open_kitchen,yes,photo,Sushi chef working at the counter with guests' glasses in the foreground and the kitchen line with stoves directly behind,https://www.restaurant-kamo.be/,2026-12-04,homepage photo Kamo3; counter seating also shown in Kamo2
+rest_4216,Candeal,,,,,https://www.restaurantecandeal.com/,2026-12-04,"site read (home, gastronomía, contacto, reservas): no stated feature; pets rule only says to inform in advance, not a no"
+rest_4221,Remouillage,,,,,https://cafe.remouillage.com/,2026-12-04,single-page site with menu prices only; no stated feature
+rest_4220,Wils Bakery Café,,,,,https://www.wilsbakerycafe.nl/wbchome,2026-12-04,"bakery café pages (wbchome) state only hours and parking; open kitchen text on the domain is for Restaurant Wils, not the café; domain root shows Restaurant Wils and its pop-up Wils at the Farm; the bakery café is a sub-section"
+rest_4243,Bono Lisboa,,,,,https://www.bonolisboa.com/,2026-12-04,"home plus both menu PDFs (PT and EN): no stated feature; ""sharing good drinks"" is mood copy, not a sharing menu"
+rest_0028,CUE,,,,,https://www.cue-amsterdam.com/restaurant,2026-12-04,"home, restaurant, about, contact, menu and wine list PDFs: no stated feature; the Listening bar is a separate concept; no live music stated"
+rest_0082,Pieters Restaurant,,,,,https://www.pietersrestaurant.nl/,2026-12-04,"home, over ons, menus, contact: no stated feature"
+rest_0011,Au Coin des Bons Enfants,,,,,https://www.aucoin.nl/,2026-12-04,"home, ambiance, menu, contact: no stated feature"
+rest_0030,De Bokkedoorns,,,,,https://www.bokkedoorns.nl/,2026-12-04,"home, ons verhaal, menukaart, wijnen; one impressie photo shows greenery through the windows, not enough for a view"
+rest_0121,Zeezout,,,,,https://restaurantzeezout.nl/,2026-12-04,home and menu PDF: no stated feature
+rest_1400,Le Epifaan,,,,,https://leepifaan.com/,2026-12-04,"single-page site: no stated feature; overnight stays are at partner Châteauhotel De Havixhorst, not own rooms"
+rest_0065,Marrees,,,,,https://www.restaurantmarrees.nl/,2026-12-04,"home, menukaart, wijnkaart, over ons, arrangementen: no stated feature (wine list content not in page text)"
+rest_0860,Barge,,,,,https://bargerestaurant.be/,2026-12-04,"home, menu, à propos plus two photos: no stated feature"
+rest_0827,De Zuidkant,,,,,https://www.restaurantdezuidkant.be/,2026-12-04,"one-page site plus six gallery photos: open kitchen appears only in a quoted MICHELIN text, not the venue's own words; photos inconclusive"
+rest_0848,De Mijlpaal,,,,,https://www.demijlpaal.org/,2026-12-04,"home, menu, sfeer, wijnkaart, contact: no stated feature (one signature dish priced with a glass of wine only)"
