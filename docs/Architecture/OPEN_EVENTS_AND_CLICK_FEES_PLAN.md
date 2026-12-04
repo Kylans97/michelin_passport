@@ -1,6 +1,6 @@
 # Open events, hospitality venues and click fees — plan
 
-**Status:** proposal, 2026-12-04. Nothing here is built. The research behind
+**Status:** on the backlog, 2026-12-04 (product owner: not to be built yet). Nothing here is built. The research behind
 it is `reports/Kliktarief voor venue events.md` (sources in
 `research_notes/Kliktarief voor venue events/`). It extends, and does not
 replace, `VENUE_INSIGHTS_AND_SUBSCRIPTIONS_PLAN.md`.
