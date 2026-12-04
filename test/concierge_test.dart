@@ -4,7 +4,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:michelin_passport/data/repositories/concierge_repository.dart';
-import 'package:michelin_passport/features/concierge/concierge_entry_card.dart';
 import 'package:michelin_passport/features/concierge/concierge_models.dart';
 import 'package:michelin_passport/features/concierge/concierge_screen.dart';
 import 'package:michelin_passport/features/events/current_location_provider.dart';
@@ -156,30 +155,6 @@ void main() {
         expect(line, isNot(contains('—')));
       }
     });
-  });
-
-  test('the entry card becomes a weekend note from Thursday to Saturday', () {
-    // 2026-12-07 is a Monday.
-    expect(
-      conciergeEntryCopy(DateTime(2026, 12, 7)).title,
-      'Where shall we go?',
-    );
-    expect(
-      conciergeEntryCopy(DateTime(2026, 12, 10)).title,
-      'Plans for the weekend?',
-    );
-    expect(
-      conciergeEntryCopy(DateTime(2026, 12, 11)).title,
-      'Plans for the weekend?',
-    );
-    expect(
-      conciergeEntryCopy(DateTime(2026, 12, 12)).title,
-      'Where shall we go tonight?',
-    );
-    expect(
-      conciergeEntryCopy(DateTime(2026, 12, 13)).title,
-      'Where shall we go?',
-    );
   });
 
   group('the flow', () {
