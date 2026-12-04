@@ -106,3 +106,21 @@ Bar Bet, Roze Gastro, Sala de Despiece, Camarat.
 - Sushi Misaki opens a second counter in Rotterdam on 10 December 2026.
 - Closed over the holidays: Dynamit (21 Dec to 6 Jan 2027) and Remouillage (24 Dec to 6 Jan), for `restaurant_closures`.
 - Bistro LOF's site still shows a 2024 Christmas block filled with placeholder text.
+
+## Editorial pass (prepared 2026-12-04)
+
+What no website states (room size where unknown, candlelit, warm interior,
+fireplace, noise, worth the journey) is filled in by a named person:
+
+- Sheet: "Concierge: editorial pass, Mantelier Selection" in Drive, Mantelier
+  Marketing (https://docs.google.com/spreadsheets/d/1FCSlBHludusmQfCMVCQsQFFSecNo_H8MJAqbX_v6uOo),
+  started from `editorial_pass_selection_20261204.csv` with what is already
+  known and the moods each restaurant fits now.
+- Guide, in Dutch, beside it: "Concierge: editorial pass, hoe in te vullen"
+  (https://docs.google.com/document/d/1AfHT4D6bus_hDn7oGzlUU25vffSsiF7ivq3xwfjcLcY).
+- `build_editorial_import.py <filled.csv>` turns the filled sheet into a
+  guarded `prepared_editorial_features_<date>.sql`: only filled cells, the
+  allowed values, a name, a date and how it is known (`bezoek` becomes source
+  `editorial`, `venue` becomes source `venue`), never over a feature the
+  venue's own site gave. Tested on a made-up copy: it refused a missing name
+  and a wrong value, and skipped a cell the site already covered.
