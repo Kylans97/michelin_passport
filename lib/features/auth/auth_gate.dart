@@ -147,6 +147,8 @@ class _AuthGateState extends State<AuthGate> {
       userId: session.user.id,
       suggestedName: session.user.userMetadata?['apple_name'] as String?,
       needsSetup: widget.needsProfileSetup,
+      hasSeenWelcome: widget.hasSeenWelcome,
+      markWelcomeSeen: widget.markWelcomeSeen,
       // An invitation link waiting on this phone opens first: for a new
       // member right after "Your Passport is ready", before the welcome
       // flow (20261101670000).

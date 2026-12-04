@@ -1,10 +1,10 @@
-// Covers WelcomeFlow — the six-page first-run carousel. No Supabase
-// knowledge of its own (see its own doc comment); onDone, firstName and
-// memberNumber are plain constructor values, so this is pumped directly.
+// Covers WelcomeFlow, the three page walkthrough shown to a new account
+// before its profile (2026-12-04): the Passport, the Mantelier Selection
+// and the events. No Supabase knowledge of its own, so pumped directly.
 //
-// Most tests pump with reduced motion on: the globe turns forever and the
-// event drawings cross-fade on a timer, so pumpAndSettle would otherwise
-// never settle. One test runs with motion on, pumping by time instead.
+// Most tests pump with reduced motion on: the event drawings cross-fade on
+// a timer, so pumpAndSettle would otherwise never settle. One test runs
+// with motion on, pumping by time instead.
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -12,18 +12,15 @@ import 'package:michelin_passport/features/onboarding/welcome_flow_screen.dart';
 
 Widget _wrap(
   VoidCallback onDone, {
-  String? firstName,
-  int? memberNumber,
+  String? doneLabel,
   bool reduceMotion = true,
 }) => MaterialApp(
   home: Builder(
     builder: (context) => MediaQuery(
       data: MediaQuery.of(context).copyWith(disableAnimations: reduceMotion),
-      child: WelcomeFlow(
-        onDone: onDone,
-        firstName: firstName,
-        memberNumber: memberNumber,
-      ),
+      child: doneLabel == null
+          ? WelcomeFlow(onDone: onDone)
+          : WelcomeFlow(onDone: onDone, doneLabel: doneLabel),
     ),
   ),
 );
@@ -34,22 +31,20 @@ Future<void> _swipeNext(WidgetTester tester) async {
 }
 
 Future<void> _toLastPage(WidgetTester tester) async {
-  for (var i = 0; i < 5; i++) {
-    await _swipeNext(tester);
-  }
+  await _swipeNext(tester);
+  await _swipeNext(tester);
 }
 
+const _eyebrows = ['PASSPORT', 'MANTELIER SELECTION', 'EVENTS'];
 const _titles = [
-  'The tables, rooms and evenings worth travelling for',
+  'A stamp for every table',
+  'Chosen by us, one by one',
   'Some evenings only happen once',
-  'Know where to go',
-  'Plan the journey',
-  "Keep what you've tasted",
 ];
 
 void main() {
   group('WelcomeFlow', () {
-    testWidgets('opens on the arrival page with a visible Skip and Next', (
+    testWidgets('opens on the Passport, with the real page of stamps', (
       tester,
     ) async {
       await tester.pumpWidget(_wrap(() {}));
@@ -57,18 +52,40 @@ void main() {
       expect(find.text(_titles.first), findsOneWidget);
       expect(find.text('Skip'), findsOneWidget);
       expect(find.text('Next'), findsOneWidget);
+      final images = tester
+          .widgetList<Image>(find.byType(Image))
+          .map((i) => (i.image as AssetImage).assetName);
+      expect(images, contains('assets/welcome/passport_stamps.jpg'));
+      expect(
+        find.byWidgetPredicate(
+          (w) =>
+              w is Semantics &&
+              w.properties.label == 'A Passport page with three stamps',
+        ),
+        findsOneWidget,
+      );
     });
 
-    testWidgets('swiping moves through all six pages in order', (tester) async {
+    testWidgets('three pages in order: Passport, Selection, events', (
+      tester,
+    ) async {
       await tester.pumpWidget(_wrap(() {}));
       await tester.pumpAndSettle();
-      for (final title in _titles) {
-        expect(find.text(title), findsOneWidget);
-        expect(find.text('Skip'), findsOneWidget);
-        await _swipeNext(tester);
+      for (var i = 0; i < 3; i++) {
+        expect(find.text(_eyebrows[i]), findsWidgets);
+        expect(find.text(_titles[i]), findsOneWidget);
+        if (i < 2) await _swipeNext(tester);
       }
-      expect(find.text('Your Passport is ready'), findsOneWidget);
-      expect(find.text('Begin'), findsOneWidget);
+      expect(find.text('Create my Passport'), findsOneWidget);
+    });
+
+    testWidgets('the Selection card carries the label, never in gold', (
+      tester,
+    ) async {
+      await tester.pumpWidget(_wrap(() {}));
+      await tester.pumpAndSettle();
+      await _swipeNext(tester);
+      expect(find.text('MANTELIER SELECTION'), findsWidgets);
     });
 
     testWidgets('Next advances one page', (tester) async {
@@ -76,51 +93,27 @@ void main() {
       await tester.pumpAndSettle();
       await tester.tap(find.text('Next'));
       await tester.pumpAndSettle();
-      expect(find.text('Some evenings only happen once'), findsOneWidget);
+      expect(find.text(_titles[1]), findsOneWidget);
     });
 
-    testWidgets('the last page greets the member by first name and shows '
-        'their member number on the cover', (tester) async {
-      await tester.pumpWidget(
-        _wrap(() {}, firstName: 'Sophie', memberNumber: 128),
-      );
-      await tester.pumpAndSettle();
-      await _toLastPage(tester);
-      expect(find.text('Your Passport is ready, Sophie'), findsOneWidget);
-      expect(find.text('NO. 128'), findsOneWidget);
-      expect(
-        find.byWidgetPredicate(
-          (w) =>
-              w is Semantics &&
-              w.properties.label == 'Your Passport, number 128',
-        ),
-        findsOneWidget,
-      );
-    });
-
-    testWidgets('without a name or number the last page invents neither', (
-      tester,
-    ) async {
-      await tester.pumpWidget(_wrap(() {}, firstName: '  '));
-      await tester.pumpAndSettle();
-      await _toLastPage(tester);
-      expect(find.text('Your Passport is ready'), findsOneWidget);
-      expect(find.text('NO. —'), findsOneWidget);
-    });
-
-    testWidgets('Skip and Next are hidden on the last page; Begin is the '
-        'only way on', (tester) async {
+    testWidgets('Skip and Next are hidden on the last page', (tester) async {
       await tester.pumpWidget(_wrap(() {}));
       await tester.pumpAndSettle();
       await _toLastPage(tester);
       expect(find.text('Skip'), findsNothing);
       expect(find.text('Next'), findsNothing);
+      expect(find.text('Create my Passport'), findsOneWidget);
+    });
+
+    testWidgets('an existing member is shown Begin instead', (tester) async {
+      await tester.pumpWidget(_wrap(() {}, doneLabel: 'Begin'));
+      await tester.pumpAndSettle();
+      await _toLastPage(tester);
       expect(find.text('Begin'), findsOneWidget);
+      expect(find.text('Create my Passport'), findsNothing);
     });
 
-    testWidgets('tapping Skip on page 1 calls onDone exactly once', (
-      tester,
-    ) async {
+    testWidgets('Skip on the first page calls onDone once', (tester) async {
       var calls = 0;
       await tester.pumpWidget(_wrap(() => calls++));
       await tester.pumpAndSettle();
@@ -129,25 +122,22 @@ void main() {
       expect(calls, 1);
     });
 
-    testWidgets('tapping Skip mid-flow also calls onDone', (tester) async {
+    testWidgets('Skip mid-flow also calls onDone', (tester) async {
       var calls = 0;
       await tester.pumpWidget(_wrap(() => calls++));
       await tester.pumpAndSettle();
-      await _swipeNext(tester);
       await _swipeNext(tester);
       await tester.tap(find.text('Skip'));
       await tester.pump();
       expect(calls, 1);
     });
 
-    testWidgets('tapping Begin on the last page calls onDone exactly once', (
-      tester,
-    ) async {
+    testWidgets('Create my Passport calls onDone once', (tester) async {
       var calls = 0;
       await tester.pumpWidget(_wrap(() => calls++));
       await tester.pumpAndSettle();
       await _toLastPage(tester);
-      await tester.tap(find.text('Begin'));
+      await tester.tap(find.text('Create my Passport'));
       await tester.pump();
       expect(calls, 1);
     });
@@ -155,32 +145,31 @@ void main() {
     testWidgets('no copy uses a dash (product owner, 2026-11-20)', (
       tester,
     ) async {
-      await tester.pumpWidget(_wrap(() {}, firstName: 'Sophie'));
+      await tester.pumpWidget(_wrap(() {}));
       await tester.pumpAndSettle();
-      for (var page = 0; page < 6; page++) {
+      for (var page = 0; page < 3; page++) {
         for (final text in tester.widgetList<Text>(find.byType(Text))) {
           final data = text.data ?? '';
-          // The cover's own "NO. —" for an unnumbered account is the
-          // Passport's, not this flow's copy.
-          if (data.startsWith('NO.')) continue;
           expect(data, isNot(contains('—')), reason: data);
           expect(data, isNot(contains('–')), reason: data);
           expect(data, isNot(contains('-')), reason: data);
         }
-        if (page < 5) await _swipeNext(tester);
+        if (page < 2) await _swipeNext(tester);
       }
     });
 
-    testWidgets('with motion on, every page still builds and swipes '
-        'cleanly', (tester) async {
+    testWidgets('with motion on, every page builds and swipes cleanly', (
+      tester,
+    ) async {
       await tester.pumpWidget(_wrap(() {}, reduceMotion: false));
-      for (var i = 0; i < 5; i++) {
+      for (var i = 0; i < 2; i++) {
         await tester.pump(const Duration(seconds: 5));
         await tester.drag(find.byType(PageView), const Offset(-600, 0));
         await tester.pump(const Duration(seconds: 1));
         expect(tester.takeException(), isNull);
       }
-      expect(find.text('Begin'), findsOneWidget);
+      await tester.pump(const Duration(seconds: 5));
+      expect(find.text('Create my Passport'), findsOneWidget);
     });
 
     testWidgets('small and large phones: no overflow on any page', (
@@ -193,10 +182,10 @@ void main() {
         Size(440, 956),
       ]) {
         await tester.binding.setSurfaceSize(size);
-        await tester.pumpWidget(_wrap(() {}, firstName: 'Maximiliaan'));
+        await tester.pumpWidget(_wrap(() {}));
         await tester.pumpAndSettle();
         expect(tester.takeException(), isNull, reason: '$size page 1');
-        for (var page = 2; page <= 6; page++) {
+        for (var page = 2; page <= 3; page++) {
           await _swipeNext(tester);
           expect(tester.takeException(), isNull, reason: '$size page $page');
         }

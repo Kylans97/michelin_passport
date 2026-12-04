@@ -278,7 +278,7 @@ void main() {
       expect(find.text('NO. 31'), findsOneWidget);
       expect(find.text('22 XI 26'), findsOneWidget);
       expect(done, isFalse);
-      await tester.tap(find.text('Show me around'));
+      await tester.tap(find.text('Continue'));
       expect(done, isTrue);
     });
 

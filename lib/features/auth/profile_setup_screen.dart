@@ -25,7 +25,7 @@ import 'widgets/passport_preview_card.dart';
 /// (Apple's, when it shared one), a username made from it (checked, with
 /// alternatives that are free), and home, preselected from the iPhone's
 /// region. Saving issues the Passport: the next screen shows it with the
-/// member number and a welcome stamp, and "Show me around" hands over to
+/// member number and a welcome stamp, and "Continue" hands over to
 /// the welcome flow.
 ///
 /// [save], [loadCountries], [isUsernameAvailable], [loadMemberNumber] and
@@ -573,7 +573,7 @@ class _ProfileSetupScreenState extends State<ProfileSetupScreen> {
         ),
       ),
       footer: [
-        CsPrimaryButton(label: 'Show me around', onTap: widget.onSaved),
+        CsPrimaryButton(label: 'Continue', onTap: widget.onSaved),
         // One quiet way in for whoever runs a venue (product owner,
         // 2026-11-25). Ignoring it adds no step; coming back from the
         // explainer or the claim leaves them here, on Show me around.

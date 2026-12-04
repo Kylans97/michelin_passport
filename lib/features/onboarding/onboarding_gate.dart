@@ -7,6 +7,7 @@ import '../notifications/push_prompt_sheet.dart';
 import '../notifications/push_service.dart';
 import 'welcome_profile_step.dart';
 import 'welcome_flow_screen.dart';
+import 'welcome_session.dart';
 
 /// Sits between AuthGate and the real app — AuthGate only cares about
 /// "is there a session"; this is specifically about "has THIS signed-in
@@ -90,6 +91,17 @@ class _OnboardingGateState extends State<OnboardingGate> {
       _profileStep = false;
       _greeting = const WelcomeGreeting();
     });
+    // Walked through the three pages a moment ago, before the profile
+    // setup (ProfileSetupGate): on to the profile step, not the pages
+    // again.
+    if (WelcomeSession.walkedThrough(userId)) {
+      setState(() {
+        _needsWelcome = true;
+        _profileStep = true;
+      });
+      _loadGreeting(userId);
+      return;
+    }
     final fetch =
         widget.hasSeenWelcome ??
         (id) => ProfileRepository(
@@ -189,11 +201,7 @@ class _OnboardingGateState extends State<OnboardingGate> {
           );
     }
     if (_needsWelcome!) {
-      return WelcomeFlow(
-        onDone: _onDone,
-        firstName: _greeting.firstName,
-        memberNumber: _greeting.memberNumber,
-      );
+      return WelcomeFlow(onDone: _onDone, doneLabel: 'Begin');
     }
     return widget.child;
   }

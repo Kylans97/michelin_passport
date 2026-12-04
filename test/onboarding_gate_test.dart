@@ -102,8 +102,8 @@ void main() {
       await tester.pump();
       final flow = tester.widget<WelcomeFlow>(find.byType(WelcomeFlow));
       expect(fetchedFor, ['user-7']);
-      expect(flow.firstName, 'Sophie');
-      expect(flow.memberNumber, 128);
+      // An existing member who never saw it: Begin, not Create my Passport.
+      expect(flow.doneLabel, 'Begin');
     });
 
     testWidgets('a greeting failure still shows WelcomeFlow, without a '
@@ -121,9 +121,7 @@ void main() {
       await tester.pump();
       await tester.pump();
       await tester.pump();
-      final flow = tester.widget<WelcomeFlow>(find.byType(WelcomeFlow));
-      expect(flow.firstName, isNull);
-      expect(flow.memberNumber, isNull);
+      expect(find.byType(WelcomeFlow), findsOneWidget);
     });
 
     testWidgets('an account that has already seen it never fetches the '
