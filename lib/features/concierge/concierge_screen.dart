@@ -498,6 +498,30 @@ class _MoodStep extends StatelessWidget {
     padding: const EdgeInsets.only(bottom: CsSpacing.xl),
     children: [
       const _Question(title: 'What is the evening for?'),
+      // With sixteen moods the list scrolls, so the way past the question
+      // sits above it, not under the last tile.
+      Align(
+        alignment: Alignment.centerLeft,
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(
+            CsSpacing.pageHorizontal - CsSpacing.sm,
+            0,
+            CsSpacing.pageHorizontal,
+            CsSpacing.sm,
+          ),
+          child: TextButton(
+            onPressed: () => onPick(null),
+            child: Text(
+              'Surprise me',
+              style: CsTypography.bodyMedium.copyWith(
+                color: AppColors.ivory,
+                decoration: TextDecoration.underline,
+                decorationColor: AppColors.ivory,
+              ),
+            ),
+          ),
+        ),
+      ),
       Padding(
         padding: const EdgeInsets.symmetric(
           horizontal: CsSpacing.pageHorizontal,
@@ -522,16 +546,6 @@ class _MoodStep extends StatelessWidget {
               ],
             );
           },
-        ),
-      ),
-      const SizedBox(height: CsSpacing.lg),
-      Center(
-        child: TextButton(
-          onPressed: () => onPick(null),
-          child: Text(
-            'Surprise me',
-            style: CsTypography.bodyMedium.copyWith(color: AppColors.ivory),
-          ),
         ),
       ),
     ],

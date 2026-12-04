@@ -135,6 +135,14 @@ void main() {
       );
     });
 
+    test('every mood has a reason line and the slugs match the table', () {
+      expect(ConciergeMood.values.length, 16);
+      for (final m in ConciergeMood.values) {
+        expect(conciergeReasonLine(kind: 'mood', ref: m.slug), isNotNull);
+        expect(ConciergeMood.fromSlug(m.slug), m);
+      }
+    });
+
     test('no reason line uses a dash', () {
       for (final m in ConciergeMood.values) {
         final line = conciergeReasonLine(kind: 'mood', ref: m.slug)!;

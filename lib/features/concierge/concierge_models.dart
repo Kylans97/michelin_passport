@@ -1,19 +1,39 @@
 import '../../models/restaurant.dart';
 
-/// The eight moods, in the order of public.concierge_moods
-/// (20261102390000). Kept here as well so the screen draws at once; the
+/// The sixteen moods (public.concierge_moods, 20261102390000 and
+/// 20261102420000), in the order the concierge shows them. Kept here as well so the screen draws at once; the
 /// slugs must stay identical to the table's.
 enum ConciergeMood {
   celebrate('celebrate', 'Celebrate', 'A birthday, an anniversary, good news'),
   dateNight('date_night', 'Date night', 'Intimate, a room you can talk in'),
   cosyNight('cosy_night', 'Cosy night', 'Warm, candlelit, unhurried'),
+  withFriends('with_friends', 'With friends', 'A big table, dishes to share'),
+  businessLunch(
+    'business_lunch',
+    'Business lunch',
+    'A quiet room, a lunch that fits the day',
+  ),
+  longLunch('long_lunch', 'A long lunch', 'Saturday or Sunday, no hurry'),
   wineFirst('wine_first', 'Wine first', 'A serious list, a sommelier'),
+  frontRow('front_row', 'Front row', "A seat at the counter or chef's table"),
+  aView('a_view', 'A view', 'Water, city or countryside'),
+  historicSetting(
+    'historic_setting',
+    'Historic setting',
+    'A protected historic building',
+  ),
+  dinnerAndRoom(
+    'dinner_and_room',
+    'Dinner and a room',
+    'Stay the night after dinner',
+  ),
   somethingNew('something_new', 'Something new', 'Opened in the last year'),
   easyWeeknight(
     'easy_weeknight',
     'Easy weeknight',
     'Relaxed, no planning ahead',
   ),
+  lateTable('late_table', 'Late table', 'Open until 23:00 or later'),
   worthTheJourney(
     'worth_the_journey',
     'Worth the journey',
@@ -216,6 +236,14 @@ String? conciergeReasonLine({
         ConciergeMood.easyWeeknight => 'Easy on a weeknight',
         ConciergeMood.worthTheJourney => 'Worth the journey',
         ConciergeMood.cocktailsDance => 'Cocktails after dinner',
+        ConciergeMood.withFriends => 'Made for a table of friends',
+        ConciergeMood.businessLunch => 'Right for a business lunch',
+        ConciergeMood.longLunch => 'Right for a long lunch',
+        ConciergeMood.frontRow => 'A seat close to the cooks',
+        ConciergeMood.aView => 'A table with a view',
+        ConciergeMood.historicSetting => 'In a historic building',
+        ConciergeMood.dinnerAndRoom => 'Rooms to stay the night',
+        ConciergeMood.lateTable => 'Open late',
         null => null,
       };
     case 'stars':

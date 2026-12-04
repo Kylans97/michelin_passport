@@ -37,9 +37,11 @@ Widget _host(Visit visit, _FakeRepo repo) => MaterialApp(
 );
 
 void main() {
-  test('every mood but Something new is offered', () {
+  test('only the moods a night can have are offered', () {
     expect(visitMoodChoices, isNot(contains(ConciergeMood.somethingNew)));
-    expect(visitMoodChoices.length, ConciergeMood.values.length - 1);
+    expect(visitMoodChoices, isNot(contains(ConciergeMood.historicSetting)));
+    expect(visitMoodChoices, contains(ConciergeMood.withFriends));
+    expect(visitMoodChoices.length, ConciergeMood.values.length - 5);
   });
 
   testWidgets('picked moods are saved for the visit', (tester) async {

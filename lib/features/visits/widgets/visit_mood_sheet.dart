@@ -10,11 +10,21 @@ import '../../../data/repositories/visit_mood_repository.dart';
 import '../../../models/visit.dart';
 import '../../concierge/concierge_models.dart';
 
-/// The moods a member can give an evening they had. "Something new" is
-/// left out: it is a fact about the opening date, not how a night felt.
+/// The moods a member can give an evening they had. The moods that rest on
+/// a fact rather than a feeling (an opening date, a view, a historic
+/// building, rooms, late hours) are left out: a member's evening can't
+/// change those.
+const _factMoods = {
+  ConciergeMood.somethingNew,
+  ConciergeMood.aView,
+  ConciergeMood.historicSetting,
+  ConciergeMood.dinnerAndRoom,
+  ConciergeMood.lateTable,
+};
+
 final visitMoodChoices = [
   for (final m in ConciergeMood.values)
-    if (m != ConciergeMood.somethingNew) m,
+    if (!_factMoods.contains(m)) m,
 ];
 
 /// After a new restaurant visit (and its stamp), one optional question:
