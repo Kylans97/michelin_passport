@@ -6,6 +6,24 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-12-04 — Deep read and monument registers: facts for the new concierge moods (QA-626)
+
+| | |
+|---|---|
+| Applied | 2026-12-04, to production, at the product owner's request ("yes, go ahead with all of it", then "Yes, apply"). Migration first (`supabase db push --linked` by the product owner; ledger 225/225), then one guarded transaction; read back: 319 features with source `site` and 48 with source `register`, on 188 restaurants. `restaurant_moods` 378 → 1,266 rows: Dinner and a room 561, Worth the journey 232, Celebrate 89, Long lunch 66, Late table 64, With friends 48, Historic setting 48, Front row 46, Wine first 44, A view 33, Business lunch 22 |
+| Migration | `20261102420000_add_more_concierge_moods.sql` (eight moods, fifteen feature kinds, `register` as a source) |
+| Data files | `supabase/data/enrichment/atmosphere/`: `DEEP_READ_BRIEF.md`, `REGISTER_BRIEF.md`, `inputs/`, `staging/deep_*.csv`, `staging/registers_*.csv`, `existing_features_20261204.csv`, `build_deep_import.py`, `prepared_deep_features_20261204.sql`, `DEEP_REVIEW.md`, `CATALOGUE_FINDINGS.md` |
+
+**Sources.** Facts the venue's own site states in words (menus, wine lists, practical pages), read by research agents. Historic buildings from the official registers only: the Rijksmonumentenregister, linked through BAG (PDOK) to the restaurant's own address object; in Belgium the Inventaris Onroerend Erfgoed and the Walloon and Brussels lists of protected heritage. Protected only; inventory entries and protected townscapes do not count. Never matched on name.
+
+**Not written:** photo-only facts and readings a researcher doubted (a fact that belongs to a bar, a sister venue or a private room; a passing mention) wait on the editor's review page with the atmosphere suggestions. Unclear register rows (two monuments fit, or our address is doubtful) and inventory-only buildings are in `DEEP_REVIEW.md`. Municipal (gemeentelijk) monuments were not checked: there is no national register for them.
+
+**Tested before the write** on a local replay of every migration, seeded with the 335 real codes and the features production already had: the file applied cleanly and a second run was refused.
+
+**Found on the way, not changed:** QA-626 and `CATALOGUE_FINDINGS.md` (Boury closed until summer 2027, twelve addresses that disagree with the official address registers, closures and moves).
+
+---
+
 # 2026-12-04 — Benelux facts for the concierge: features, hours, arrival times, prices, booking links, opening dates, bios (QA-625)
 
 | | |
