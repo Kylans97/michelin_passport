@@ -1,0 +1,38 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_0215,Obendorfers Eisvogel,has_rooms,yes,text,Der EISVOGEL liegt im 5-Sterne Spa & Genuss Resort Der Birkenhof: Nach dem letzten Gang sind es nur wenige Schritte bis ins Bett,https://www.obendorfers-eisvogel.de/,2026-12-04,
+rest_0215,Obendorfers Eisvogel,view,countryside,text,"Eine Fensterfront, die den Blick weit über das Oberpfälzer Seenland öffnet",https://www.obendorfers-eisvogel.de/,2026-12-04,Lake district landscape; could also be read as water.
+rest_0215,Obendorfers Eisvogel,dress_code,smart,text,Elegante Freizeitkleidung passt gut zu diesem Abend. Ein Jackett ist keine Pflicht,https://www.obendorfers-eisvogel.de/menue,2026-12-04,Smart casual.
+rest_1876,Buchner Welchenberg 1658,,,,,https://www.buchner-welchenberg.de/,2026-12-04,No deep-read facts stated in words on the pages read.
+rest_2064,Seesteg,view,water,text,mit faszinierenden Blickbeziehungen zum Meer und zum Gegenüber,https://seesteg-norderney.de/restaurant/,2026-12-04,
+rest_2064,Seesteg,dogs_welcome,no,text,"Hunde sind in unserer Lobby und auch auf der Terrasse herzlich willkommen, im Restaurant bedauerlicherweise nicht.",https://seesteg-norderney.de/restaurant/,2026-12-04,Dogs allowed on the terrace and in the lobby.
+rest_2064,Seesteg,has_rooms,yes,text,"18 Zimmer, ein jedes mit Blick aufs Meer.",https://seesteg-norderney.de/,2026-12-04,
+rest_2110,Wirtshaus Meyers Keller,sharing_plates,yes,text,"Soulfood zum Teilen am Tisch, in Schüsseln und Schalen.",https://www.jockl-kaiser.de/restaurant,2026-12-04,Applies to the Wirtshaus menu.
+rest_1906,Entenstuben,dress_code,casual,text,Fine Dining in deinem Tempo. Ohne Dresscode.,https://www.entenstuben.de/,2026-12-04,No dress code stated.
+rest_0216,Essigbrätlein,,,,,https://essigbraetlein.de/,2026-12-04,No deep-read facts stated in words on the pages read.
+rest_0217,etz,own_produce,yes,text,Gemüse aus unserem Garten,https://etzrestaurant.de/pages/speisekarte,2026-12-04,Also 'aus unserem Garten im Norden der Stadt'.
+rest_2094,Tisane,open_kitchen,yes,text,Aufgrund unserer offenen Küche sind Hunde leider nicht erlaubt.,https://restaurant-tisane.de/,2026-12-04,
+rest_2094,Tisane,dogs_welcome,no,text,Aufgrund unserer offenen Küche sind Hunde leider nicht erlaubt.,https://restaurant-tisane.de/,2026-12-04,
+rest_2099,Veles,,,,,https://www.veles-restaurant.de/,2026-12-04,No deep-read facts stated in words; 'Zubereitung ... hautnah miterlebt' does not say open kitchen outright.
+rest_2103,Waidwerk,own_produce,yes,text,sourcing a large portion of our ingredients from our own hunting grounds,https://www.waidwerk-restaurant.de/,2026-12-04,Own hunting grounds; English text via translation widget.
+rest_2103,Waidwerk,has_rooms,yes,text,Book hotel,https://www.waidwerk-restaurant.de/,2026-12-04,Restaurant site links its own Hotel Rottner booking.
+rest_2111,Wonka,,,,,https://www.restaurant-wonka.de/,2026-12-04,No deep-read facts stated in words on the pages read.
+rest_2122,ZweiSinn Meiers | Fine Dining,,,,,https://www.meierszweisinn.de/,2026-12-04,No deep-read facts stated in words on the pages read.
+rest_1910,ESS ATELIER STRAUSS,has_rooms,yes,text,Sie als Gast im Alpin Lifestyle Hotel Löwen & Strauss sind nur ein paar Schritte von den ungeahnten kulinarischen Gipfelgenüssen entfernt,https://www.loewen-strauss.de/,2026-12-04,
+rest_2117,Zur Post,dogs_welcome,no,text,"Bitte beachten Sie, dass Hunde in unserem Gourmetrestaurant nicht gestattet sind.",https://www.hotel-restaurant-zur-post.de/gourmetrestaurant/,2026-12-04,
+rest_2117,Zur Post,has_rooms,yes,text,bietet seinen Gästen neben dem mit einem Michelin-Stern ausgezeichneten Gourmetrestaurant eine rustikale Postschänke und ein gemütliches Hotel,https://www.hotel-restaurant-zur-post.de/,2026-12-04,
+rest_2069,Silberdistel,view,countryside,text,all while offering breathtaking views of the Allgäu Alpine panorama,https://www.sonnenalp.de/gourmetrestaurant-silberdistel,2026-12-04,Auto-translated page; mountain view.
+rest_2069,Silberdistel,has_rooms,yes,text,the gourmet restaurant “ Silberdistel ” in the heart of our 5-star hotel in the Allgäu,https://www.sonnenalp.de/gourmetrestaurant-silberdistel,2026-12-04,
+rest_1912,Falconera,,,,,https://falconera.de/,2026-12-04,No deep-read facts stated in words on the pages read.
+rest_1949,IKO,,,,,https://iko-restaurant.de/,2026-12-04,No deep-read facts stated in words on the pages read.
+rest_1965,Kesselhaus,,,,,https://www.kesselhaus-os.de/,2026-12-04,No deep-read facts stated in words beyond the terrace; dogs 'nur auf Anfrage'.
+rest_1914,freustil,has_rooms,yes,text,"Gemütliche Ecken, seltene Fundstücke und ein ganz eigener Beat erwarten Sie in 21 individuell gestalteten Zimmern.",https://www.freustil.de/,2026-12-04,"freustil Hotel, opened March 2026, separate site freustil-hotel.de."
+rest_1865,Balthasar,,,,,https://www.restaurant-balthasar.de/,2026-12-04,No deep-read facts stated in words on the pages read.
+rest_1998,Marcel von Winckelmann,open_kitchen,yes,text,der in Hufeisenform um die offene Küche angeordnet ist,https://www.marcel-von-winckelmann.de/restaurant,2026-12-04,
+rest_1998,Marcel von Winckelmann,dress_code,casual,text,"Nein, bei uns gibt es keinen Dresscode.",https://www.marcel-von-winckelmann.de/restaurant,2026-12-04,No dress code stated.
+rest_0184,Victor's Fine Dining by Christian Bau,dress_code,smart,text,"Men do not have to wear a tie, but shorts and sandals are not allowed.",https://www.victors-fine-dining.de/en/faq,2026-12-04,
+rest_0184,Victor's Fine Dining by Christian Bau,children_welcome,yes,text,"Of course, our youngest guests are also very welcome!",https://www.victors-fine-dining.de/en/faq,2026-12-04,No children's menu.
+rest_0184,Victor's Fine Dining by Christian Bau,dogs_welcome,no,text,No; we regret dogs are not allowed.,https://www.victors-fine-dining.de/en/faq,2026-12-04,
+rest_0184,Victor's Fine Dining by Christian Bau,has_rooms,yes,text,Our restaurant is in the VICTOR'S RESIDENZ-HOTEL SCHLOSS BERG,https://www.victors-fine-dining.de/en/faq,2026-12-04,
+rest_2025,PAVO,sharing_plates,yes,text,"rund 18 kleine Gerichte, verteilt auf sechs Gänge. Kreativ, saisonal und zum gemeinsamen Probieren gedacht.",https://www.blaueburg.com/gourmet-hotel-allgaeu/sternekueche-pavo/,2026-12-04,
+rest_2025,PAVO,dress_code,casual,text,"Kommt so, wie ihr euch wohlfühlt und wie es für euch zum Abend passt.",https://www.blaueburg.com/gourmet-hotel-allgaeu/sternekueche-pavo/,2026-12-04,No code; jeans named as fine.
+rest_2025,PAVO,has_rooms,yes,text,sanft gebettet in unseren 17 Zimmern und Suiten,https://www.blaueburg.com/,2026-12-04,

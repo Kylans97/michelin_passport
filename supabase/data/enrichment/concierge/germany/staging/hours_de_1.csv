@@ -1,0 +1,109 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_1972,La Bécasse,2,1,12:00,14:00,https://labecasse.de/storage/files/MITTAGS.pdf,2026-12-04,confirmed,Lunch menu PDF: served Tuesday to Saturday from 12:00 to 14:00 (service times of the lunch menu)
+rest_1972,La Bécasse,3,1,12:00,14:00,https://labecasse.de/storage/files/MITTAGS.pdf,2026-12-04,confirmed,Lunch menu PDF: served Tuesday to Saturday from 12:00 to 14:00 (service times of the lunch menu)
+rest_1972,La Bécasse,4,1,12:00,14:00,https://labecasse.de/storage/files/MITTAGS.pdf,2026-12-04,confirmed,Lunch menu PDF: served Tuesday to Saturday from 12:00 to 14:00 (service times of the lunch menu)
+rest_1972,La Bécasse,5,1,12:00,14:00,https://labecasse.de/storage/files/MITTAGS.pdf,2026-12-04,confirmed,Lunch menu PDF: served Tuesday to Saturday from 12:00 to 14:00 (service times of the lunch menu)
+rest_1972,La Bécasse,6,1,12:00,14:00,https://labecasse.de/storage/files/MITTAGS.pdf,2026-12-04,confirmed,Lunch menu PDF: served Tuesday to Saturday from 12:00 to 14:00 (service times of the lunch menu)
+rest_1972,La Bécasse,2,2,,,https://labecasse.de/,2026-12-04,confirmed,"Site says Abends: Dienstag bis Samstag, no clock times"
+rest_1972,La Bécasse,3,2,,,https://labecasse.de/,2026-12-04,confirmed,"Site says Abends: Dienstag bis Samstag, no clock times"
+rest_1972,La Bécasse,4,2,,,https://labecasse.de/,2026-12-04,confirmed,"Site says Abends: Dienstag bis Samstag, no clock times"
+rest_1972,La Bécasse,5,2,,,https://labecasse.de/,2026-12-04,confirmed,"Site says Abends: Dienstag bis Samstag, no clock times"
+rest_1972,La Bécasse,6,2,,,https://labecasse.de/,2026-12-04,confirmed,"Site says Abends: Dienstag bis Samstag, no clock times"
+rest_2050,Sankt Benedikt,2,1,11:30,14:30,https://stbenedikt.de/,2026-12-04,confirmed,
+rest_2050,Sankt Benedikt,3,1,11:30,14:30,https://stbenedikt.de/,2026-12-04,confirmed,
+rest_2050,Sankt Benedikt,4,1,11:30,14:30,https://stbenedikt.de/,2026-12-04,confirmed,
+rest_2050,Sankt Benedikt,5,1,11:30,14:30,https://stbenedikt.de/,2026-12-04,confirmed,
+rest_2050,Sankt Benedikt,6,1,11:30,14:30,https://stbenedikt.de/,2026-12-04,confirmed,
+rest_2050,Sankt Benedikt,4,2,,,https://stbenedikt.de/,2026-12-04,confirmed,"Site prints only ab 19.00 Uhr, no closing time; see arrivals"
+rest_2050,Sankt Benedikt,5,2,,,https://stbenedikt.de/,2026-12-04,confirmed,"Site prints only ab 19.00 Uhr, no closing time; see arrivals"
+rest_2050,Sankt Benedikt,6,2,,,https://stbenedikt.de/,2026-12-04,confirmed,"Site prints only ab 19.00 Uhr, no closing time; see arrivals"
+rest_2032,PURS Nordic Japanese,3,2,,,https://purs.com/purs/purs-restaurant/,2026-12-04,confirmed,"Site prints only Mittwoch bis Samstag ab 18:30 Uhr, no closing time"
+rest_2032,PURS Nordic Japanese,4,2,,,https://purs.com/purs/purs-restaurant/,2026-12-04,confirmed,"Site prints only Mittwoch bis Samstag ab 18:30 Uhr, no closing time"
+rest_2032,PURS Nordic Japanese,5,2,,,https://purs.com/purs/purs-restaurant/,2026-12-04,confirmed,"Site prints only Mittwoch bis Samstag ab 18:30 Uhr, no closing time"
+rest_2032,PURS Nordic Japanese,6,2,,,https://purs.com/purs/purs-restaurant/,2026-12-04,confirmed,"Site prints only Mittwoch bis Samstag ab 18:30 Uhr, no closing time"
+rest_1907,Epicures,3,2,18:00,21:30,https://www.residenz-heinz-winkler.de/gourmet/kulinarik-hotel-chiemgau.html,2026-12-04,unclear,"Abends Mittwoch bis Samstag von 18:00 Uhr bis 21:30 Uhr (Bestellannahme): 21:30 is last order, not closing"
+rest_1907,Epicures,4,2,18:00,21:30,https://www.residenz-heinz-winkler.de/gourmet/kulinarik-hotel-chiemgau.html,2026-12-04,unclear,"Abends Mittwoch bis Samstag von 18:00 Uhr bis 21:30 Uhr (Bestellannahme): 21:30 is last order, not closing"
+rest_1907,Epicures,5,2,18:00,21:30,https://www.residenz-heinz-winkler.de/gourmet/kulinarik-hotel-chiemgau.html,2026-12-04,unclear,"Abends Mittwoch bis Samstag von 18:00 Uhr bis 21:30 Uhr (Bestellannahme): 21:30 is last order, not closing"
+rest_1907,Epicures,6,2,18:00,21:30,https://www.residenz-heinz-winkler.de/gourmet/kulinarik-hotel-chiemgau.html,2026-12-04,unclear,"Abends Mittwoch bis Samstag von 18:00 Uhr bis 21:30 Uhr (Bestellannahme): 21:30 is last order, not closing"
+rest_2057,Schwabenstube,3,2,18:00,23:00,https://www.adler-asperg.de/de/restaurants/schwabenstube/,2026-12-04,confirmed,
+rest_2057,Schwabenstube,4,2,18:00,23:00,https://www.adler-asperg.de/de/restaurants/schwabenstube/,2026-12-04,confirmed,
+rest_2057,Schwabenstube,5,2,18:00,23:00,https://www.adler-asperg.de/de/restaurants/schwabenstube/,2026-12-04,confirmed,
+rest_2057,Schwabenstube,6,2,18:00,23:00,https://www.adler-asperg.de/de/restaurants/schwabenstube/,2026-12-04,confirmed,
+rest_2076,St. Andreas,3,2,,,https://hotel-blauerengel.de/brauerei/st-andreas/,2026-12-04,confirmed,"Site prints only Mittwoch bis Samstag ab 18.00 Uhr, no closing time"
+rest_2076,St. Andreas,4,2,,,https://hotel-blauerengel.de/brauerei/st-andreas/,2026-12-04,confirmed,"Site prints only Mittwoch bis Samstag ab 18.00 Uhr, no closing time"
+rest_2076,St. Andreas,5,2,,,https://hotel-blauerengel.de/brauerei/st-andreas/,2026-12-04,confirmed,"Site prints only Mittwoch bis Samstag ab 18.00 Uhr, no closing time"
+rest_2076,St. Andreas,6,2,,,https://hotel-blauerengel.de/brauerei/st-andreas/,2026-12-04,confirmed,"Site prints only Mittwoch bis Samstag ab 18.00 Uhr, no closing time"
+rest_2072,SoulFood,4,2,18:00,22:00,https://restaurant-soulfood.com/kontakt.html,2026-12-04,confirmed,
+rest_2072,SoulFood,5,1,12:00,14:00,https://restaurant-soulfood.com/kontakt.html,2026-12-04,confirmed,Küchenannahmeschluss 13.15 Uhr
+rest_2072,SoulFood,6,1,12:00,14:00,https://restaurant-soulfood.com/kontakt.html,2026-12-04,confirmed,Küchenannahmeschluss 13.15 Uhr
+rest_2072,SoulFood,7,1,12:00,14:00,https://restaurant-soulfood.com/kontakt.html,2026-12-04,confirmed,Küchenannahmeschluss 13.15 Uhr
+rest_2072,SoulFood,5,2,17:30,22:00,https://restaurant-soulfood.com/kontakt.html,2026-12-04,confirmed,
+rest_2072,SoulFood,6,2,17:30,22:00,https://restaurant-soulfood.com/kontakt.html,2026-12-04,confirmed,
+rest_2072,SoulFood,7,2,17:30,22:00,https://restaurant-soulfood.com/kontakt.html,2026-12-04,confirmed,
+rest_1853,Alte Liebe,,,,,https://alte-liebe-augsburg.de/,2026-12-04,unclear,No opening hours published on the homepage or menu PDF; Zenchef widget shows only reservation slots
+rest_0187,AUGUST,7,1,,,https://restaurantaugust.de/info/,2026-12-04,confirmed,"Jeden Sonntagmittag shortened menu, no clock time given"
+rest_2017,Nose & Belly,3,2,18:00,22:00,https://www.noseandbelly.de/,2026-12-04,confirmed,
+rest_2017,Nose & Belly,4,2,18:00,22:00,https://www.noseandbelly.de/,2026-12-04,confirmed,
+rest_2017,Nose & Belly,5,2,18:00,22:00,https://www.noseandbelly.de/,2026-12-04,confirmed,
+rest_2017,Nose & Belly,6,2,18:00,22:00,https://www.noseandbelly.de/,2026-12-04,confirmed,
+rest_2051,Sartory,3,2,18:00,22:00,https://www.sartory-augsburg.de/,2026-12-04,confirmed,
+rest_2051,Sartory,4,2,18:00,22:00,https://www.sartory-augsburg.de/,2026-12-04,confirmed,
+rest_2051,Sartory,5,2,18:00,22:00,https://www.sartory-augsburg.de/,2026-12-04,confirmed,
+rest_2051,Sartory,6,2,18:00,22:00,https://www.sartory-augsburg.de/,2026-12-04,confirmed,
+rest_1916,Friedrich Franz,3,2,,,https://www.grandhotel-heiligendamm.de/gourmet-restaurant-friedrich-franz/,2026-12-04,confirmed,"Site prints only Mi-Sa ab 18.00 Uhr, no closing time; Ruhetage 22.11.2026 bis 9.12.2026"
+rest_1916,Friedrich Franz,4,2,,,https://www.grandhotel-heiligendamm.de/gourmet-restaurant-friedrich-franz/,2026-12-04,confirmed,"Site prints only Mi-Sa ab 18.00 Uhr, no closing time; Ruhetage 22.11.2026 bis 9.12.2026"
+rest_1916,Friedrich Franz,5,2,,,https://www.grandhotel-heiligendamm.de/gourmet-restaurant-friedrich-franz/,2026-12-04,confirmed,"Site prints only Mi-Sa ab 18.00 Uhr, no closing time; Ruhetage 22.11.2026 bis 9.12.2026"
+rest_1916,Friedrich Franz,6,2,,,https://www.grandhotel-heiligendamm.de/gourmet-restaurant-friedrich-franz/,2026-12-04,confirmed,"Site prints only Mi-Sa ab 18.00 Uhr, no closing time; Ruhetage 22.11.2026 bis 9.12.2026"
+rest_1989,L'étable,3,2,,,https://www.dersternhersfeld.de/kulinarik,2026-12-04,confirmed,mittwochs bis samstags abends ab 18.00 Uhr; Bestellung bis 20.00 Uhr (5 Gänge) bzw. 20.30 Uhr (3 Gänge); no closing time
+rest_1989,L'étable,4,2,,,https://www.dersternhersfeld.de/kulinarik,2026-12-04,confirmed,mittwochs bis samstags abends ab 18.00 Uhr; Bestellung bis 20.00 Uhr (5 Gänge) bzw. 20.30 Uhr (3 Gänge); no closing time
+rest_1989,L'étable,5,2,,,https://www.dersternhersfeld.de/kulinarik,2026-12-04,confirmed,mittwochs bis samstags abends ab 18.00 Uhr; Bestellung bis 20.00 Uhr (5 Gänge) bzw. 20.30 Uhr (3 Gänge); no closing time
+rest_1989,L'étable,6,2,,,https://www.dersternhersfeld.de/kulinarik,2026-12-04,confirmed,mittwochs bis samstags abends ab 18.00 Uhr; Bestellung bis 20.00 Uhr (5 Gänge) bzw. 20.30 Uhr (3 Gänge); no closing time
+rest_1982,Laudensacks Gourmet Restaurant,3,2,,,https://www.laudensacks.de/kulinarik/gourmetrestaurant/,2026-12-04,confirmed,"Mittwoch bis Samstag ab 18:30 Uhr, no closing time; open only until 31.12.2026, then moving"
+rest_1982,Laudensacks Gourmet Restaurant,4,2,,,https://www.laudensacks.de/kulinarik/gourmetrestaurant/,2026-12-04,confirmed,"Mittwoch bis Samstag ab 18:30 Uhr, no closing time; open only until 31.12.2026, then moving"
+rest_1982,Laudensacks Gourmet Restaurant,5,2,,,https://www.laudensacks.de/kulinarik/gourmetrestaurant/,2026-12-04,confirmed,"Mittwoch bis Samstag ab 18:30 Uhr, no closing time; open only until 31.12.2026, then moving"
+rest_1982,Laudensacks Gourmet Restaurant,6,2,,,https://www.laudensacks.de/kulinarik/gourmetrestaurant/,2026-12-04,confirmed,"Mittwoch bis Samstag ab 18:30 Uhr, no closing time; open only until 31.12.2026, then moving"
+rest_1987,Leos by Stephan Brandl,3,2,,,https://bayerwaldhof.de/kulinarik/leos,2026-12-04,confirmed,"Mittwoch bis Samstag ab 18:30 Uhr, no closing time"
+rest_1987,Leos by Stephan Brandl,4,2,,,https://bayerwaldhof.de/kulinarik/leos,2026-12-04,confirmed,"Mittwoch bis Samstag ab 18:30 Uhr, no closing time"
+rest_1987,Leos by Stephan Brandl,5,2,,,https://bayerwaldhof.de/kulinarik/leos,2026-12-04,confirmed,"Mittwoch bis Samstag ab 18:30 Uhr, no closing time"
+rest_1987,Leos by Stephan Brandl,6,2,,,https://bayerwaldhof.de/kulinarik/leos,2026-12-04,confirmed,"Mittwoch bis Samstag ab 18:30 Uhr, no closing time"
+rest_2082,Storchen,2,1,,,https://storchen-schmidhofen.de/,2026-12-04,confirmed,"mittags ab 12 Uhr, no closing time; Bestellannahme mittags 12 bis 12:30 Uhr"
+rest_2082,Storchen,3,1,,,https://storchen-schmidhofen.de/,2026-12-04,confirmed,"mittags ab 12 Uhr, no closing time; Bestellannahme mittags 12 bis 12:30 Uhr"
+rest_2082,Storchen,4,1,,,https://storchen-schmidhofen.de/,2026-12-04,confirmed,"mittags ab 12 Uhr, no closing time; Bestellannahme mittags 12 bis 12:30 Uhr"
+rest_2082,Storchen,6,1,,,https://storchen-schmidhofen.de/,2026-12-04,confirmed,"mittags ab 12 Uhr, no closing time; Bestellannahme mittags 12 bis 12:30 Uhr"
+rest_2082,Storchen,2,2,,,https://storchen-schmidhofen.de/,2026-12-04,confirmed,"abends ab 18 Uhr, no closing time; Bestellannahme abends 18 bis 19:30 Uhr"
+rest_2082,Storchen,3,2,,,https://storchen-schmidhofen.de/,2026-12-04,confirmed,"abends ab 18 Uhr, no closing time; Bestellannahme abends 18 bis 19:30 Uhr"
+rest_2082,Storchen,4,2,,,https://storchen-schmidhofen.de/,2026-12-04,confirmed,"abends ab 18 Uhr, no closing time; Bestellannahme abends 18 bis 19:30 Uhr"
+rest_2082,Storchen,5,2,,,https://storchen-schmidhofen.de/,2026-12-04,confirmed,"abends ab 18 Uhr, no closing time; Bestellannahme abends 18 bis 19:30 Uhr"
+rest_2082,Storchen,6,2,,,https://storchen-schmidhofen.de/,2026-12-04,confirmed,"abends ab 18 Uhr, no closing time; Bestellannahme abends 18 bis 19:30 Uhr"
+rest_2040,Restaurant Brogsitter - Historisches Gasthaus Sanct Peter,6,1,12:00,14:00,https://www.sanct-peter.de/,2026-12-04,confirmed,
+rest_2040,Restaurant Brogsitter - Historisches Gasthaus Sanct Peter,7,1,12:00,14:00,https://www.sanct-peter.de/,2026-12-04,confirmed,
+rest_2040,Restaurant Brogsitter - Historisches Gasthaus Sanct Peter,4,1,,,https://www.sanct-peter.de/speisekarte/,2026-12-04,unclear,"Conflict: menu page says Donnerstag bis Sonntag 12:00 bis 14:00 Gourmet Lunch, homepage lists lunch only Saturday and Sunday"
+rest_2040,Restaurant Brogsitter - Historisches Gasthaus Sanct Peter,5,1,,,https://www.sanct-peter.de/speisekarte/,2026-12-04,unclear,"Conflict: menu page says Donnerstag bis Sonntag 12:00 bis 14:00 Gourmet Lunch, homepage lists lunch only Saturday and Sunday"
+rest_2040,Restaurant Brogsitter - Historisches Gasthaus Sanct Peter,4,2,,,https://www.sanct-peter.de/,2026-12-04,confirmed,"ab 18.00 Uhr, no closing time"
+rest_2040,Restaurant Brogsitter - Historisches Gasthaus Sanct Peter,5,2,,,https://www.sanct-peter.de/,2026-12-04,confirmed,"ab 18.00 Uhr, no closing time"
+rest_2040,Restaurant Brogsitter - Historisches Gasthaus Sanct Peter,6,2,,,https://www.sanct-peter.de/,2026-12-04,confirmed,"ab 18.00 Uhr, no closing time"
+rest_2040,Restaurant Brogsitter - Historisches Gasthaus Sanct Peter,7,2,,,https://www.sanct-peter.de/,2026-12-04,confirmed,"ab 18.00 Uhr, no closing time"
+rest_0214,Steinheuers Restaurant,4,2,18:30,00:00,https://www.steinheuers.de/steinheuers-restaurant/,2026-12-04,confirmed,"Abends 18.30 bis 21.00 Uhr letzte Menüannahme, Schließzeit 00.00 h"
+rest_0214,Steinheuers Restaurant,5,2,18:30,00:00,https://www.steinheuers.de/steinheuers-restaurant/,2026-12-04,confirmed,"Abends 18.30 bis 21.00 Uhr letzte Menüannahme, Schließzeit 00.00 h"
+rest_0214,Steinheuers Restaurant,6,2,18:30,00:00,https://www.steinheuers.de/steinheuers-restaurant/,2026-12-04,confirmed,"Abends 18.30 bis 21.00 Uhr letzte Menüannahme, Schließzeit 00.00 h"
+rest_0214,Steinheuers Restaurant,7,2,18:30,00:00,https://www.steinheuers.de/steinheuers-restaurant/,2026-12-04,confirmed,"Abends 18.30 bis 21.00 Uhr letzte Menüannahme, Schließzeit 00.00 h"
+rest_0214,Steinheuers Restaurant,7,1,,,https://www.steinheuers.de/steinheuers-restaurant/,2026-12-04,confirmed,Sonntag mittags 12.00 bis 13.30 Uhr letzte Menüannahme; closing time not stated
+rest_0218,Le Pavillon,1,2,18:30,21:00,https://www.dollenberg.de/de/kulinarik/le-pavillon-sternekueche/,2026-12-04,confirmed,Do-Mo 18.30 Uhr - 21.00 Uhr as printed; may be kitchen hours
+rest_0218,Le Pavillon,4,2,18:30,21:00,https://www.dollenberg.de/de/kulinarik/le-pavillon-sternekueche/,2026-12-04,confirmed,Do-Mo 18.30 Uhr - 21.00 Uhr as printed; may be kitchen hours
+rest_0218,Le Pavillon,5,2,18:30,21:00,https://www.dollenberg.de/de/kulinarik/le-pavillon-sternekueche/,2026-12-04,confirmed,Do-Mo 18.30 Uhr - 21.00 Uhr as printed; may be kitchen hours
+rest_0218,Le Pavillon,6,2,18:30,21:00,https://www.dollenberg.de/de/kulinarik/le-pavillon-sternekueche/,2026-12-04,confirmed,Do-Mo 18.30 Uhr - 21.00 Uhr as printed; may be kitchen hours
+rest_0218,Le Pavillon,7,2,18:30,21:00,https://www.dollenberg.de/de/kulinarik/le-pavillon-sternekueche/,2026-12-04,confirmed,Do-Mo 18.30 Uhr - 21.00 Uhr as printed; may be kitchen hours
+rest_1920,Genuss-Apotheke,2,2,18:30,23:30,https://www.genuss-apotheke.de/,2026-12-04,confirmed,
+rest_1920,Genuss-Apotheke,3,2,18:30,23:30,https://www.genuss-apotheke.de/,2026-12-04,confirmed,
+rest_1920,Genuss-Apotheke,4,2,18:30,23:30,https://www.genuss-apotheke.de/,2026-12-04,confirmed,
+rest_1920,Genuss-Apotheke,5,2,18:30,23:30,https://www.genuss-apotheke.de/,2026-12-04,confirmed,
+rest_1920,Genuss-Apotheke,6,2,18:30,23:30,https://www.genuss-apotheke.de/,2026-12-04,confirmed,
+rest_1983,Le Jardin de France im Stahlbad,2,1,12:00,15:00,https://www.lejardindefrance.de/baden-baden/aktuell,2026-12-04,confirmed,"Restaurantzeit 12 bis 15 Uhr, Küchenzeit bis 13.45 Uhr"
+rest_1983,Le Jardin de France im Stahlbad,3,1,12:00,15:00,https://www.lejardindefrance.de/baden-baden/aktuell,2026-12-04,confirmed,"Restaurantzeit 12 bis 15 Uhr, Küchenzeit bis 13.45 Uhr"
+rest_1983,Le Jardin de France im Stahlbad,4,1,12:00,15:00,https://www.lejardindefrance.de/baden-baden/aktuell,2026-12-04,confirmed,"Restaurantzeit 12 bis 15 Uhr, Küchenzeit bis 13.45 Uhr"
+rest_1983,Le Jardin de France im Stahlbad,5,1,12:00,15:00,https://www.lejardindefrance.de/baden-baden/aktuell,2026-12-04,confirmed,"Restaurantzeit 12 bis 15 Uhr, Küchenzeit bis 13.45 Uhr"
+rest_1983,Le Jardin de France im Stahlbad,6,1,12:00,15:00,https://www.lejardindefrance.de/baden-baden/aktuell,2026-12-04,confirmed,"Restaurantzeit 12 bis 15 Uhr, Küchenzeit bis 13.45 Uhr"
+rest_1983,Le Jardin de France im Stahlbad,2,2,18:30,23:00,https://www.lejardindefrance.de/baden-baden/aktuell,2026-12-04,confirmed,"Restaurantzeit 18.30 bis 23 Uhr, Küchenzeit bis 21 Uhr; Donnerstag Abend Ruhetag"
+rest_1983,Le Jardin de France im Stahlbad,3,2,18:30,23:00,https://www.lejardindefrance.de/baden-baden/aktuell,2026-12-04,confirmed,"Restaurantzeit 18.30 bis 23 Uhr, Küchenzeit bis 21 Uhr; Donnerstag Abend Ruhetag"
+rest_1983,Le Jardin de France im Stahlbad,5,2,18:30,23:00,https://www.lejardindefrance.de/baden-baden/aktuell,2026-12-04,confirmed,"Restaurantzeit 18.30 bis 23 Uhr, Küchenzeit bis 21 Uhr; Donnerstag Abend Ruhetag"
+rest_1983,Le Jardin de France im Stahlbad,6,2,18:30,23:00,https://www.lejardindefrance.de/baden-baden/aktuell,2026-12-04,confirmed,"Restaurantzeit 18.30 bis 23 Uhr, Küchenzeit bis 21 Uhr; Donnerstag Abend Ruhetag"

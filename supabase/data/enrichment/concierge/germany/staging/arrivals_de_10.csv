@@ -1,0 +1,45 @@
+restaurant_code,name,weekday,slot,wording,first_time,last_time,quote,source_url,checked_on,certainty,notes
+rest_1889,Das Marktrestaurant,2,2,arrival,18:30,,Di – Sa ab 18:30 Uhr,https://www.das-marktrestaurant.de/,2026-12-04,confirmed,"Opening from 18:30, no end given."
+rest_1889,Das Marktrestaurant,3,2,arrival,18:30,,Di – Sa ab 18:30 Uhr,https://www.das-marktrestaurant.de/,2026-12-04,confirmed,"Opening from 18:30, no end given."
+rest_1889,Das Marktrestaurant,4,2,arrival,18:30,,Di – Sa ab 18:30 Uhr,https://www.das-marktrestaurant.de/,2026-12-04,confirmed,"Opening from 18:30, no end given."
+rest_1889,Das Marktrestaurant,5,2,arrival,18:30,,Di – Sa ab 18:30 Uhr,https://www.das-marktrestaurant.de/,2026-12-04,confirmed,"Opening from 18:30, no end given."
+rest_1889,Das Marktrestaurant,6,2,arrival,18:30,,Di – Sa ab 18:30 Uhr,https://www.das-marktrestaurant.de/,2026-12-04,confirmed,"Opening from 18:30, no end given."
+rest_0209,Alois - Dallmayr Fine Dining,5,1,arrival,12:30,,"Freitag, Samstag ab 12:30 Uhr",https://www.dallmayr.com/de/delikatessenhaus/restaurant/,2026-12-04,confirmed,"Opening from, no end given."
+rest_0209,Alois - Dallmayr Fine Dining,6,1,arrival,12:30,,"Freitag, Samstag ab 12:30 Uhr",https://www.dallmayr.com/de/delikatessenhaus/restaurant/,2026-12-04,confirmed,"Opening from, no end given."
+rest_0209,Alois - Dallmayr Fine Dining,3,2,arrival,19:00,,Mittwoch - Samstag ab 19:00 Uhr,https://www.dallmayr.com/de/delikatessenhaus/restaurant/,2026-12-04,confirmed,"Opening from, no end given."
+rest_0209,Alois - Dallmayr Fine Dining,4,2,arrival,19:00,,Mittwoch - Samstag ab 19:00 Uhr,https://www.dallmayr.com/de/delikatessenhaus/restaurant/,2026-12-04,confirmed,"Opening from, no end given."
+rest_0209,Alois - Dallmayr Fine Dining,5,2,arrival,19:00,,Mittwoch - Samstag ab 19:00 Uhr,https://www.dallmayr.com/de/delikatessenhaus/restaurant/,2026-12-04,confirmed,"Opening from, no end given."
+rest_0209,Alois - Dallmayr Fine Dining,6,2,arrival,19:00,,Mittwoch - Samstag ab 19:00 Uhr,https://www.dallmayr.com/de/delikatessenhaus/restaurant/,2026-12-04,confirmed,"Opening from, no end given."
+rest_1875,Brothers,2,2,arrival,18:30,,DI – DO: AB 18:30 UHR,https://www.brothers-munich.com/reservieren/,2026-12-04,confirmed,
+rest_1875,Brothers,3,2,arrival,18:30,,DI – DO: AB 18:30 UHR,https://www.brothers-munich.com/reservieren/,2026-12-04,confirmed,
+rest_1875,Brothers,4,2,arrival,18:30,,DI – DO: AB 18:30 UHR,https://www.brothers-munich.com/reservieren/,2026-12-04,confirmed,
+rest_1875,Brothers,5,2,arrival,19:00,,FR – SA: DINNER AB 19:00 UHR,https://www.brothers-munich.com/reservieren/,2026-12-04,confirmed,
+rest_1875,Brothers,6,2,arrival,19:00,,FR – SA: DINNER AB 19:00 UHR,https://www.brothers-munich.com/reservieren/,2026-12-04,confirmed,
+rest_1875,Brothers,6,1,arrival,12:00,,SA LUNCH : AB 12:00 UHR,https://www.brothers-munich.com/reservieren/,2026-12-04,confirmed,
+rest_0182,JAN,2,2,arrival,18:30,19:00,Dienstag | 18.30 – 19.00 Uhr,https://jan-hartwig.com/faq/,2026-12-04,confirmed,Stated as Reservierungszeiten.
+rest_0182,JAN,3,2,arrival,18:30,19:00,Dienstag | 18.30 – 19.00 Uhr,https://jan-hartwig.com/faq/,2026-12-04,confirmed,Stated as Reservierungszeiten.
+rest_0182,JAN,4,2,arrival,18:30,19:00,Dienstag | 18.30 – 19.00 Uhr,https://jan-hartwig.com/faq/,2026-12-04,confirmed,Stated as Reservierungszeiten.
+rest_0182,JAN,5,1,arrival,12:00,12:30,Freitag | 12.00 – 12.30 & 19.00 – 19.30 Uhr,https://jan-hartwig.com/faq/,2026-12-04,confirmed,Stated as Reservierungszeiten.
+rest_0182,JAN,5,2,arrival,19:00,19:30,Freitag | 12.00 – 12.30 & 19.00 – 19.30 Uhr,https://jan-hartwig.com/faq/,2026-12-04,confirmed,Stated as Reservierungszeiten.
+rest_2073,Sparkling Bistro,3,2,arrival,18:00,,Mittwoch – Samstag ab 18 Uhr,https://www.restaurantsparklingbistro.de/,2026-12-04,confirmed,"Opening from 18:00, no end given."
+rest_2073,Sparkling Bistro,4,2,arrival,18:00,,Mittwoch – Samstag ab 18 Uhr,https://www.restaurantsparklingbistro.de/,2026-12-04,confirmed,"Opening from 18:00, no end given."
+rest_2073,Sparkling Bistro,5,2,arrival,18:00,,Mittwoch – Samstag ab 18 Uhr,https://www.restaurantsparklingbistro.de/,2026-12-04,confirmed,"Opening from 18:00, no end given."
+rest_2073,Sparkling Bistro,6,2,arrival,18:00,,Mittwoch – Samstag ab 18 Uhr,https://www.restaurantsparklingbistro.de/,2026-12-04,confirmed,"Opening from 18:00, no end given."
+rest_0183,Tohru in der Schreiberei,2,2,arrival,19:00,20:00,Tuesday – Saturday from 7 pm | Last arrival 8 pm,https://www.schreiberei-muc.de/tohru,2026-12-04,confirmed,
+rest_0183,Tohru in der Schreiberei,3,2,arrival,19:00,20:00,Tuesday – Saturday from 7 pm | Last arrival 8 pm,https://www.schreiberei-muc.de/tohru,2026-12-04,confirmed,
+rest_0183,Tohru in der Schreiberei,4,2,arrival,19:00,20:00,Tuesday – Saturday from 7 pm | Last arrival 8 pm,https://www.schreiberei-muc.de/tohru,2026-12-04,confirmed,
+rest_0183,Tohru in der Schreiberei,5,2,arrival,19:00,20:00,Tuesday – Saturday from 7 pm | Last arrival 8 pm,https://www.schreiberei-muc.de/tohru,2026-12-04,confirmed,
+rest_0183,Tohru in der Schreiberei,6,2,arrival,19:00,20:00,Tuesday – Saturday from 7 pm | Last arrival 8 pm,https://www.schreiberei-muc.de/tohru,2026-12-04,confirmed,
+rest_1871,BOK Restaurant Brust oder Keule,2,2,arrival,18:00,19:30,DI - SA: 18:00 – 19:30 Uhr (Reservierungszeiten),https://www.brustoderkeule.de/,2026-12-04,confirmed,Restaurant open until 23:30.
+rest_1871,BOK Restaurant Brust oder Keule,3,2,arrival,18:00,19:30,DI - SA: 18:00 – 19:30 Uhr (Reservierungszeiten),https://www.brustoderkeule.de/,2026-12-04,confirmed,Restaurant open until 23:30.
+rest_1871,BOK Restaurant Brust oder Keule,4,2,arrival,18:00,19:30,DI - SA: 18:00 – 19:30 Uhr (Reservierungszeiten),https://www.brustoderkeule.de/,2026-12-04,confirmed,Restaurant open until 23:30.
+rest_1871,BOK Restaurant Brust oder Keule,5,2,arrival,18:00,19:30,DI - SA: 18:00 – 19:30 Uhr (Reservierungszeiten),https://www.brustoderkeule.de/,2026-12-04,confirmed,Restaurant open until 23:30.
+rest_1871,BOK Restaurant Brust oder Keule,6,2,arrival,18:00,19:30,DI - SA: 18:00 – 19:30 Uhr (Reservierungszeiten),https://www.brustoderkeule.de/,2026-12-04,confirmed,Restaurant open until 23:30.
+rest_0213,Cœur D'Artichaut,3,2,arrival,18:30,,Geöffnet sind wir ab 18:30 Uhr (mittwochs bis samstags),https://www.coeur-dartichaut.de/kontakt,2026-12-04,unclear,Same page gives kitchen times 18:00 to 20:15; conflict on the start time.
+rest_0213,Cœur D'Artichaut,4,2,arrival,18:30,,Geöffnet sind wir ab 18:30 Uhr (mittwochs bis samstags),https://www.coeur-dartichaut.de/kontakt,2026-12-04,unclear,Same page gives kitchen times 18:00 to 20:15; conflict on the start time.
+rest_0213,Cœur D'Artichaut,5,2,arrival,18:30,,Geöffnet sind wir ab 18:30 Uhr (mittwochs bis samstags),https://www.coeur-dartichaut.de/kontakt,2026-12-04,unclear,Same page gives kitchen times 18:00 to 20:15; conflict on the start time.
+rest_0213,Cœur D'Artichaut,6,2,arrival,18:30,,Geöffnet sind wir ab 18:30 Uhr (mittwochs bis samstags),https://www.coeur-dartichaut.de/kontakt,2026-12-04,unclear,Same page gives kitchen times 18:00 to 20:15; conflict on the start time.
+rest_0213,Cœur D'Artichaut,7,1,arrival,12:00,,sowie ab 12:00 Uhr (sonntags),https://www.coeur-dartichaut.de/kontakt,2026-12-04,confirmed,Kitchen times Sunday 12:00 to 13:15.
+rest_1852,Alte Baiz,4,2,arrival,18:00,18:30,"Öffnungszeiten - Donnerstag, Freitag & Samstag Menüstart - 18:00-18:30",https://altebaiz.gruenerwald.de/wp-content/uploads/GW-AB-Menu-Empfehlung-Maerz-2026-weiss-Web-V2.pdf,2026-12-04,unclear,From a menu PDF dated March 2026; the Alte Baiz page still says it is on summer break.
+rest_1852,Alte Baiz,5,2,arrival,18:00,18:30,"Öffnungszeiten - Donnerstag, Freitag & Samstag Menüstart - 18:00-18:30",https://altebaiz.gruenerwald.de/wp-content/uploads/GW-AB-Menu-Empfehlung-Maerz-2026-weiss-Web-V2.pdf,2026-12-04,unclear,From a menu PDF dated March 2026; the Alte Baiz page still says it is on summer break.
+rest_1852,Alte Baiz,6,2,arrival,18:00,18:30,"Öffnungszeiten - Donnerstag, Freitag & Samstag Menüstart - 18:00-18:30",https://altebaiz.gruenerwald.de/wp-content/uploads/GW-AB-Menu-Empfehlung-Maerz-2026-weiss-Web-V2.pdf,2026-12-04,unclear,From a menu PDF dated March 2026; the Alte Baiz page still says it is on summer break.

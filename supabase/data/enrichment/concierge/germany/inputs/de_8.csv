@@ -1,0 +1,24 @@
+restaurant_code,name,city,country_code,website_url,stars,todo_hours,todo_prices,todo_bio
+rest_0201,Jante,Hanover,DE,https://www.jante-restaurant.de/,2,yes,yes,
+rest_1999,Marie,Hanover,DE,https://www.restaurantmarie.de/,1,yes,yes,
+rest_0202,VOTUM,Hanover,DE,https://vo-tum.de/,2,yes,yes,
+rest_2037,Restaurant 1950,Hayingen,DE,https://www.tressbrueder.de/bio-fine-dining-restaurant-1950,1,yes,yes,
+rest_2018,Oben,Heidelberg,DE,https://restaurant-oben.de/,1,yes,yes,
+rest_1969,Kulmeck by Tom Wickboldt,Heringsdorf,DE,https://www.kulmeck.de/,1,yes,yes,yes
+rest_1976,La Vallée Verte,Herleshausen,DE,https://hohenhaus.de/restaurants/gourmetrestaurant-la-vallee-verte/,1,yes,yes,
+rest_2043,Restaurant Mohn,Hohnhorst,DE,https://restaurantmohn.de/,1,yes,yes,
+rest_1960,KAI3,Hörnum,DE,https://www.budersand.de/de,1,yes,yes,
+rest_1880,Cheval Blanc,Illschwang,DE,https://www.weisses-ross.de/,1,yes,yes,
+rest_0203,sein,Karlsruhe,DE,https://www.restaurant-sein.de,2,yes,yes,
+rest_2093,Tipken's by Nils Henkel,Keitum,DE,https://www.severins-sylt.de/,1,yes,yes,
+rest_1996,Malathounis,Kernen im Remstal,DE,https://www.malathounis.de/,1,yes,yes,
+rest_1850,Ahlmanns,Kiel,DE,https://www.kieler-kaufmann.de/ahlmanns,1,yes,yes,
+rest_1882,Christian's Restaurant - Gasthof Grainer,Kirchdorf,DE,https://christians-restaurant.de/,1,yes,yes,
+rest_2058,Schwarz Gourmet,Kirchheim an der Weinstraße,DE,https://schwarz-restaurant.de/,1,yes,yes,yes
+rest_1884,Cølbo,Klingenberg am Main,DE,https://www.colbo-restaurant.de/,1,yes,yes,
+rest_1952,irori,Knittelsheim,DE,https://irori.restaurant/irori-im-isenhof/,1,yes,yes,
+rest_0204,Gotthardt's by Yannick Noack,Koblenz,DE,https://faehr.haus/restaurant-bar/restaurant-gotthardts/,2,yes,yes,
+rest_2053,Schiller's Manufaktur,Koblenz,DE,https://www.hotel-stein.de,1,yes,yes,
+rest_2100,Verbene,Koblenz,DE,https://www.restaurant-verbene.de/,1,yes,yes,
+rest_2098,Ursprung,Königsbronn,DE,https://www.widmanns-albleben.de/,1,yes,yes,
+rest_0206,Ophelia,Konstanz,DE,https://www.restaurant-ophelia.de/,2,yes,yes,yes

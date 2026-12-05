@@ -1,0 +1,3 @@
+restaurant_code,name,country_code,about_text,source_url,read_on,certainty,notes
+rest_0230,Courtier,DE,,,2026-12-04,unclear,No website in input; nothing to read.
+rest_1970,KUNO 1408,DE,,https://www.restaurant-kuno.de/menue/,2026-12-04,unclear,Site says a six-course seasonal menu with optional cheese but names no dishes or products on the current menu; too little for a bio.

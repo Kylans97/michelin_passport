@@ -1,0 +1,111 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1928,"Gourmetrestaurant ""fine dining RS""",dinner_menu,Menü Fisch & Fleisch,145,€,4,,,,https://www.burg-staufeneck.de/files/content/Dokumente/Men%C3%BC%20fine%20dining%20komplett.pdf,2026-12-04,confirmed,Menu for October and November.
+rest_1928,"Gourmetrestaurant ""fine dining RS""",dinner_menu,Menü Fisch & Fleisch,165,€,5,,,,https://www.burg-staufeneck.de/files/content/Dokumente/Men%C3%BC%20fine%20dining%20komplett.pdf,2026-12-04,confirmed,Menu for October and November.
+rest_1928,"Gourmetrestaurant ""fine dining RS""",dinner_menu,Menü Fisch & Fleisch,185,€,6,,,,https://www.burg-staufeneck.de/files/content/Dokumente/Men%C3%BC%20fine%20dining%20komplett.pdf,2026-12-04,confirmed,Menu for October and November.
+rest_1928,"Gourmetrestaurant ""fine dining RS""",dinner_menu,Menü Vegetarisch,108,€,4,,,,https://www.burg-staufeneck.de/files/content/Dokumente/Men%C3%BC%20fine%20dining%20komplett.pdf,2026-12-04,confirmed,Menu for October and November.
+rest_1928,"Gourmetrestaurant ""fine dining RS""",dinner_menu,Menü Vegetarisch,118,€,5,,,,https://www.burg-staufeneck.de/files/content/Dokumente/Men%C3%BC%20fine%20dining%20komplett.pdf,2026-12-04,confirmed,Menu for October and November.
+rest_1928,"Gourmetrestaurant ""fine dining RS""",dinner_menu,Menü Vegetarisch,128,€,6,,,,https://www.burg-staufeneck.de/files/content/Dokumente/Men%C3%BC%20fine%20dining%20komplett.pdf,2026-12-04,confirmed,Menu for October and November.
+rest_1928,"Gourmetrestaurant ""fine dining RS""",other,fine dining light,145,€,,,yes,from,https://www.burg-staufeneck.de/de/fine-dining-light,2026-12-04,confirmed,"'Auswahl 4 Gang oder 5 Gang Menü inkl. Aperitif I Mineralwasser I Nespresso ab 145 €', Wednesdays and Thursdays."
+rest_2007,midi,dinner_menu,Ursprung / Botanik,159,€,5,,,,https://www.midi-restaurant.de/karte/,2026-12-04,confirmed,Each further course + 10 €. Wed to Sat evening.
+rest_2007,midi,dinner_menu,midi's first taste,89,€,3,yes,,,https://www.midi-restaurant.de/karte/,2026-12-04,confirmed,Wednesdays and Thursdays from 2 December.
+rest_2007,midi,lunch_menu,Sonntag Mittagsmenü,69,€,3,,,,https://www.midi-restaurant.de/karte/,2026-12-04,confirmed,Includes bread and butter; menu shown for 06.12.2026.
+rest_2042,Restaurant Kunz,dinner_menu,Menü Signature,128,€,4,yes,,,https://cdn.website-editor.net/s/1eb6d6e81be44f2ebdbf6b2077646358/files/uploaded/Speisekarte+Kunz+Gourmet+ab+Oktober+28.pdf,2026-12-04,confirmed,'Nur Tischweise'.
+rest_2042,Restaurant Kunz,dinner_menu,Menü Signature,148,€,5,yes,,,https://cdn.website-editor.net/s/1eb6d6e81be44f2ebdbf6b2077646358/files/uploaded/Speisekarte+Kunz+Gourmet+ab+Oktober+28.pdf,2026-12-04,confirmed,'Nur Tischweise'.
+rest_2042,Restaurant Kunz,dinner_menu,Menü Signature,168,€,6,yes,,,https://cdn.website-editor.net/s/1eb6d6e81be44f2ebdbf6b2077646358/files/uploaded/Speisekarte+Kunz+Gourmet+ab+Oktober+28.pdf,2026-12-04,confirmed,'Nur Tischweise'.
+rest_2042,Restaurant Kunz,dinner_menu,Menü Signature,188,€,7,yes,,,https://cdn.website-editor.net/s/1eb6d6e81be44f2ebdbf6b2077646358/files/uploaded/Speisekarte+Kunz+Gourmet+ab+Oktober+28.pdf,2026-12-04,confirmed,'Nur Tischweise'.
+rest_2042,Restaurant Kunz,pairing,Weinbegleitung Menü Signature,50,€,,yes,,,https://cdn.website-editor.net/s/1eb6d6e81be44f2ebdbf6b2077646358/files/uploaded/Speisekarte+Kunz+Gourmet+ab+Oktober+28.pdf,2026-12-04,unclear,PDF text extraction lists four pairing prices out of order relative to the course counts; which pairing belongs to which menu length is not certain.
+rest_2042,Restaurant Kunz,pairing,Weinbegleitung Menü Signature,60,€,,yes,,,https://cdn.website-editor.net/s/1eb6d6e81be44f2ebdbf6b2077646358/files/uploaded/Speisekarte+Kunz+Gourmet+ab+Oktober+28.pdf,2026-12-04,unclear,PDF text extraction lists four pairing prices out of order relative to the course counts; which pairing belongs to which menu length is not certain.
+rest_2042,Restaurant Kunz,pairing,Weinbegleitung Menü Signature,70,€,,yes,,,https://cdn.website-editor.net/s/1eb6d6e81be44f2ebdbf6b2077646358/files/uploaded/Speisekarte+Kunz+Gourmet+ab+Oktober+28.pdf,2026-12-04,unclear,PDF text extraction lists four pairing prices out of order relative to the course counts; which pairing belongs to which menu length is not certain.
+rest_2042,Restaurant Kunz,pairing,Weinbegleitung Menü Signature,80,€,,yes,,,https://cdn.website-editor.net/s/1eb6d6e81be44f2ebdbf6b2077646358/files/uploaded/Speisekarte+Kunz+Gourmet+ab+Oktober+28.pdf,2026-12-04,unclear,PDF text extraction lists four pairing prices out of order relative to the course counts; which pairing belongs to which menu length is not certain.
+rest_2042,Restaurant Kunz,dinner_menu,Menü Traditionell,89,€,5,yes,,,https://cdn.website-editor.net/s/1eb6d6e81be44f2ebdbf6b2077646358/files/uploaded/Speisekarte+Kunz+Gourmet+ab+Oktober+28.pdf,2026-12-04,confirmed,'Menü ab 2 Personen'.
+rest_2042,Restaurant Kunz,pairing,Weinbegleitung Menü Traditionell,45,€,,yes,,,https://cdn.website-editor.net/s/1eb6d6e81be44f2ebdbf6b2077646358/files/uploaded/Speisekarte+Kunz+Gourmet+ab+Oktober+28.pdf,2026-12-04,unclear,Printed as 'Weinbegleitung p.P. 45.00 € / 4 Gänge' after a 5-course menu; course count unclear.
+rest_1896,DiVa,dinner_menu,DiVa Menü,169,none,6,,,,https://www.hotel-belveder.de/files/pdf/DIVAMenue_171126.pdf,2026-12-04,confirmed,PDF states 'Unsere Preise sind in Euro'.
+rest_1896,DiVa,pairing,Weinbegleitung,90,none,6,,,,https://www.hotel-belveder.de/files/pdf/DIVAMenue_171126.pdf,2026-12-04,confirmed,PDF states 'Unsere Preise sind in Euro'.
+rest_1896,DiVa,dinner_menu,DiVa Menü,150,none,5,,,,https://www.hotel-belveder.de/files/pdf/DIVAMenue_171126.pdf,2026-12-04,confirmed,PDF states 'Unsere Preise sind in Euro'.
+rest_1896,DiVa,pairing,Weinbegleitung,75,none,5,,,,https://www.hotel-belveder.de/files/pdf/DIVAMenue_171126.pdf,2026-12-04,confirmed,PDF states 'Unsere Preise sind in Euro'.
+rest_1896,DiVa,dinner_menu,DiVa Menü,130,none,4,,,,https://www.hotel-belveder.de/files/pdf/DIVAMenue_171126.pdf,2026-12-04,confirmed,PDF states 'Unsere Preise sind in Euro'.
+rest_1896,DiVa,pairing,Weinbegleitung,60,none,4,,,,https://www.hotel-belveder.de/files/pdf/DIVAMenue_171126.pdf,2026-12-04,confirmed,PDF states 'Unsere Preise sind in Euro'.
+rest_1896,DiVa,dinner_menu,DiVa Menü,110,none,3,,,,https://www.hotel-belveder.de/files/pdf/DIVAMenue_171126.pdf,2026-12-04,confirmed,PDF states 'Unsere Preise sind in Euro'.
+rest_1896,DiVa,pairing,Weinbegleitung,45,none,3,,,,https://www.hotel-belveder.de/files/pdf/DIVAMenue_171126.pdf,2026-12-04,confirmed,PDF states 'Unsere Preise sind in Euro'.
+rest_1945,Hofstube Deimann,dinner_menu,Aktuelles Menü,195,€,6,,,,https://hotel-deimann.m.hotel-mssngr.com/hotel-deimann/directory/page/aktuelles-menu-19-feb-23-dot-feb-196255,2026-12-04,confirmed,Menu page linked from the Hofstube page; 6 dishes listed; site describes a fixed 6-course menu.
+rest_1945,Hofstube Deimann,pairing,Weinbegleitung,95,€,6,,,,https://hotel-deimann.m.hotel-mssngr.com/hotel-deimann/directory/page/aktuelles-menu-19-feb-23-dot-feb-196255,2026-12-04,confirmed,
+rest_1945,Hofstube Deimann,dinner_menu,Gänsemenü,109,€,3,yes,,,https://www.deimann.de/hofstube,2026-12-04,confirmed,"Seasonal, Thursday to Saturday, pre-order at least three days ahead."
+rest_1929,Gourmetrestaurant Nico Burkhardt,dinner_menu,Empfehlungsmenü,134,€,4,,,,https://pfauen-schorndorf.de/wp-content/uploads/2026/10/260930_Abendkarte_Gourmet_NB_1-2.pdf,2026-12-04,confirmed,
+rest_1929,Gourmetrestaurant Nico Burkhardt,dinner_menu,Empfehlungsmenü,158,€,5,,,,https://pfauen-schorndorf.de/wp-content/uploads/2026/10/260930_Abendkarte_Gourmet_NB_1-2.pdf,2026-12-04,confirmed,
+rest_1929,Gourmetrestaurant Nico Burkhardt,dinner_menu,Empfehlungsmenü Vollgas,172,€,,,,,https://pfauen-schorndorf.de/wp-content/uploads/2026/10/260930_Abendkarte_Gourmet_NB_1-2.pdf,2026-12-04,confirmed,Full menu; course count not stated.
+rest_2033,Raro im Mühlenhof,dinner_menu,5-Gang Menü,155,EUR,5,yes,,,https://www.raro-restaurant.de/faq,2026-12-04,confirmed,Written as 'Euro'. Wednesdays and Thursdays.
+rest_2033,Raro im Mühlenhof,dinner_menu,7-Gang Menü,185,EUR,7,,,,https://www.raro-restaurant.de/faq,2026-12-04,confirmed,Written as 'Euro'. Fridays and Saturdays. Menu page also shows 'Menüpreis 185'.
+rest_2033,Raro im Mühlenhof,pairing,Weinbegleitung,99,EUR,,yes,,,https://www.raro-restaurant.de/faq,2026-12-04,confirmed,Written as 'Euro'.
+rest_2033,Raro im Mühlenhof,pairing,Alkoholfreie Getränkebegleitung,89,EUR,,yes,,,https://www.raro-restaurant.de/faq,2026-12-04,unclear,"FAQ says 89 Euro, menu page says +79. Conflict."
+rest_1903,Eisenbahn,dinner_menu,Menü Prestige,95,€,3,,,,https://www.landhauswolf.eu/wp-content/uploads/2026/10/menue-prestige.pdf,2026-12-04,confirmed,3-course is 'mit einer Vorspeise'.
+rest_1903,Eisenbahn,dinner_menu,Menü Prestige,125,€,4,,,,https://www.landhauswolf.eu/wp-content/uploads/2026/10/menue-prestige.pdf,2026-12-04,confirmed,
+rest_1903,Eisenbahn,dinner_menu,Menü Prestige,145,€,5,,,,https://www.landhauswolf.eu/wp-content/uploads/2026/10/menue-prestige.pdf,2026-12-04,confirmed,
+rest_1903,Eisenbahn,dinner_menu,Menü Prestige,165,€,6,,,,https://www.landhauswolf.eu/wp-content/uploads/2026/10/menue-prestige.pdf,2026-12-04,confirmed,
+rest_1903,Eisenbahn,dinner_menu,Menü Prestige,185,€,7,,,,https://www.landhauswolf.eu/wp-content/uploads/2026/10/menue-prestige.pdf,2026-12-04,confirmed,
+rest_2036,Rebers Pflug,dinner_menu,Pflug-Geniesser-Menü,98,EUR,3,,,,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,
+rest_2036,Rebers Pflug,dinner_menu,Pflug-Geniesser-Menü,118,EUR,4,,,,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,
+rest_2036,Rebers Pflug,dinner_menu,Pflug-Geniesser-Menü,138,EUR,5,,,,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,
+rest_2036,Rebers Pflug,dinner_menu,Pflug-Geniesser-Menü,158,EUR,6,,,,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,
+rest_2036,Rebers Pflug,dinner_menu,Vegetarisches Menü,88,EUR,3,,,,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,
+rest_2036,Rebers Pflug,dinner_menu,Vegetarisches Menü,108,EUR,4,,,,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,
+rest_2036,Rebers Pflug,pairing,Weinbegleitung,45,EUR,3,,,,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,
+rest_2036,Rebers Pflug,pairing,Weinbegleitung,60,EUR,4,,,,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,
+rest_2036,Rebers Pflug,pairing,Weinbegleitung,75,EUR,5,,,,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,
+rest_2036,Rebers Pflug,pairing,Weinbegleitung,90,EUR,6,,,,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,
+rest_2036,Rebers Pflug,pairing,Alkoholfreie Getränkebegleitung,33,EUR,3,,,,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,
+rest_2036,Rebers Pflug,pairing,Alkoholfreie Getränkebegleitung,44,EUR,4,,,,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,
+rest_2036,Rebers Pflug,pairing,Alkoholfreie Getränkebegleitung,55,EUR,5,,,,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,
+rest_2036,Rebers Pflug,pairing,Alkoholfreie Getränkebegleitung,66,EUR,6,,,,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,
+rest_1911,Esszimmer im Oberschwäbischen Hof,dinner_menu,Menü,90,€,3,,,,https://www.oberschwaebischer-hof.de/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mjc0NCwicHVyIjoiYmxvYl9pZCJ9fQ==--146ebacb7fa02673ef4e59a34b824df7827a49da/Esszimmer%20Neu-1.pdf?disposition=attachment,2026-12-04,confirmed,
+rest_1911,Esszimmer im Oberschwäbischen Hof,dinner_menu,Menü,115,€,4,,,,https://www.oberschwaebischer-hof.de/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mjc0NCwicHVyIjoiYmxvYl9pZCJ9fQ==--146ebacb7fa02673ef4e59a34b824df7827a49da/Esszimmer%20Neu-1.pdf?disposition=attachment,2026-12-04,confirmed,
+rest_1911,Esszimmer im Oberschwäbischen Hof,dinner_menu,Menü,130,€,5,,,,https://www.oberschwaebischer-hof.de/rails/active_storage/blobs/redirect/eyJfcmFpbHMiOnsiZGF0YSI6Mjc0NCwicHVyIjoiYmxvYl9pZCJ9fQ==--146ebacb7fa02673ef4e59a34b824df7827a49da/Esszimmer%20Neu-1.pdf?disposition=attachment,2026-12-04,confirmed,
+rest_1925,"Gourmetrestaurant ""1751""",dinner_menu,Quer durch die Heimat,135,none,5,,,,https://www.weinhaus-uhle.de/restaurant,2026-12-04,confirmed,Page states 'Alle Preise verstehen sich in Euro'.
+rest_1925,"Gourmetrestaurant ""1751""",dinner_menu,Quer durch die Heimat,169,none,7,,,,https://www.weinhaus-uhle.de/restaurant,2026-12-04,confirmed,Page states 'Alle Preise verstehen sich in Euro'.
+rest_1925,"Gourmetrestaurant ""1751""",pairing,Weinbegleitung,69,none,,,,,https://www.weinhaus-uhle.de/restaurant,2026-12-04,confirmed,Printed as 'Weinbegleitung 69 · 89' below the 5 and 7 course prices; mapping not stated.
+rest_1925,"Gourmetrestaurant ""1751""",pairing,Weinbegleitung,89,none,,,,,https://www.weinhaus-uhle.de/restaurant,2026-12-04,confirmed,Printed as 'Weinbegleitung 69 · 89' below the 5 and 7 course prices; mapping not stated.
+rest_1937,Harzfenster by Johannes Steingrüber,dinner_menu,8-Gänge-Menü,170,€,8,,,,https://www.restaurant-harzfenster.de/menue.html,2026-12-04,confirmed,"Includes starter, bread course, petit fours and water."
+rest_1937,Harzfenster by Johannes Steingrüber,other,Chef's Table,149,€,4,yes,yes,,https://www.restaurant-harzfenster.de/,2026-12-04,confirmed,"Four courses with four wines, aperitif, espresso and digestif; Wed to Sat; eight seats."
+rest_1963,Kaupers Restaurant im Kapellenhof,dinner_menu,Menü,118,€,5,,,,https://www.kaupers-kapellenhof.de/wp-content/uploads/2026/06/2026-Menuepreise-Kaupers-Kapellenhof.pdf,2026-12-04,confirmed,"'nur sonntags & montags gültig, ausgenommen Feiertage'."
+rest_1963,Kaupers Restaurant im Kapellenhof,dinner_menu,Menü,138,€,6,,,,https://www.kaupers-kapellenhof.de/wp-content/uploads/2026/06/2026-Menuepreise-Kaupers-Kapellenhof.pdf,2026-12-04,confirmed,
+rest_1963,Kaupers Restaurant im Kapellenhof,dinner_menu,Schnuber Menü,154,€,7,,,,https://www.kaupers-kapellenhof.de/wp-content/uploads/2026/06/2026-Menuepreise-Kaupers-Kapellenhof.pdf,2026-12-04,confirmed,
+rest_2109,Winzerhof Stahl,dinner_menu,Fine Dining,239,EUR,9,yes,yes,,https://www.winzerhof-stahl.de/fine-dining-restaurant-stahl-auernhofen-taubertal-wuerzburg/,2026-12-04,confirmed,"Written as 'Euro'. 'mit passender Weinbegleitung, inklusive Wasser, Café'."
+rest_2109,Winzerhof Stahl,dinner_menu,Casual Dining,125,EUR,4,yes,yes,,https://www.winzerhof-stahl.de/fine-dining-restaurant-stahl-auernhofen-taubertal-wuerzburg/,2026-12-04,confirmed,Written as 'Euro'. With wine pairing and water; Fri and Sat only; not from the starred kitchen.
+rest_2027,Philipp,dinner_menu,Classique,159,€,4,,,,https://www.restaurant-philipp.de/de/menue,2026-12-04,confirmed,"Fri, Sat and holiday evenings. Saturday and Sunday lunch Classique quoted as a range '139€ bis 179€'."
+rest_2027,Philipp,dinner_menu,Classique,199,€,6,,,,https://www.restaurant-philipp.de/de/menue,2026-12-04,confirmed,
+rest_2027,Philipp,other,Carte blanche,79,€,3,,,,https://www.restaurant-philipp.de/de/menue,2026-12-04,confirmed,"Surprise menu at lunch or on Sunday evening, per table; not on holidays or Fri/Sat evening."
+rest_2027,Philipp,other,Carte blanche,95,€,4,,,,https://www.restaurant-philipp.de/de/menue,2026-12-04,confirmed,"Surprise menu at lunch or on Sunday evening, per table; not on holidays or Fri/Sat evening."
+rest_2027,Philipp,other,Carte blanche,125,€,5,,,,https://www.restaurant-philipp.de/de/menue,2026-12-04,confirmed,"Surprise menu at lunch or on Sunday evening, per table; not on holidays or Fri/Sat evening."
+rest_2027,Philipp,other,Carte blanche,139,€,6,,,,https://www.restaurant-philipp.de/de/menue,2026-12-04,confirmed,"Surprise menu at lunch or on Sunday evening, per table; not on holidays or Fri/Sat evening."
+rest_1943,Hirsch,dinner_menu,Vegetarisches Menü,85,none,,,,,https://www.romantikhotel-hirsch.de/Bilder/Kulinarik/speisekarte-restaurant.pdf,2026-12-04,confirmed,
+rest_1943,Hirsch,dinner_menu,Regionales Menü,90,none,,,,,https://www.romantikhotel-hirsch.de/Bilder/Kulinarik/speisekarte-restaurant.pdf,2026-12-04,confirmed,
+rest_1943,Hirsch,dinner_menu,Regionales Menü ohne Zwischengang,80,none,,,,,https://www.romantikhotel-hirsch.de/Bilder/Kulinarik/speisekarte-restaurant.pdf,2026-12-04,confirmed,
+rest_1943,Hirsch,dinner_menu,Feinschmecker-Menü mit Käse,148,none,,,,,https://www.romantikhotel-hirsch.de/Bilder/Kulinarik/speisekarte-restaurant.pdf,2026-12-04,confirmed,Served per table only.
+rest_1943,Hirsch,dinner_menu,Feinschmecker-Menü ohne Käse,138,none,,,,,https://www.romantikhotel-hirsch.de/Bilder/Kulinarik/speisekarte-restaurant.pdf,2026-12-04,confirmed,Served per table only.
+rest_1943,Hirsch,dinner_menu,Überraschungs-Menü,180,none,8,,,,https://www.romantikhotel-hirsch.de/Bilder/Kulinarik/speisekarte-restaurant.pdf,2026-12-04,confirmed,Served per table only.
+rest_1943,Hirsch,pairing,Weinreise,48,none,,,,,https://www.romantikhotel-hirsch.de/Bilder/Kulinarik/speisekarte-restaurant.pdf,2026-12-04,confirmed,"3 Weine, by the glass."
+rest_1943,Hirsch,pairing,Weinreise,58,none,,,,,https://www.romantikhotel-hirsch.de/Bilder/Kulinarik/speisekarte-restaurant.pdf,2026-12-04,confirmed,"4 Weine, by the glass."
+rest_1943,Hirsch,pairing,Weinreise,68,none,,,,,https://www.romantikhotel-hirsch.de/Bilder/Kulinarik/speisekarte-restaurant.pdf,2026-12-04,confirmed,"5 Weine, by the glass."
+rest_2085,Tante Anna,dinner_menu,Menü,195,none,6,,,,https://tanteanna-restaurant.de/,2026-12-04,confirmed,
+rest_2085,Tante Anna,dinner_menu,Menü,180,none,5,,,,https://tanteanna-restaurant.de/,2026-12-04,confirmed,Without Saint Pierre.
+rest_2085,Tante Anna,pairing,Weinbegleitung,72,none,6,,,,https://tanteanna-restaurant.de/,2026-12-04,confirmed,
+rest_2085,Tante Anna,pairing,Weinbegleitung,62,none,5,,,,https://tanteanna-restaurant.de/,2026-12-04,confirmed,
+rest_0224,ATAMA by Martin Stopp,dinner_menu,Menü für die Sinne,195,€,7,,,,https://atama.de/fine-dining/,2026-12-04,confirmed,"Including snack time, amuse bouche and petits fours."
+rest_0224,ATAMA by Martin Stopp,dinner_menu,Menü für die Sinne,185,€,6,,,,https://atama.de/fine-dining/,2026-12-04,confirmed,"Including snack time, amuse bouche and petits fours."
+rest_0224,ATAMA by Martin Stopp,dinner_menu,Menü für die Sinne,165,€,5,,,,https://atama.de/fine-dining/,2026-12-04,confirmed,"Including snack time, amuse bouche and petits fours."
+rest_0224,ATAMA by Martin Stopp,dinner_menu,Menü für die Seele,235,€,7,,,,https://atama.de/fine-dining/,2026-12-04,confirmed,"Including snack time, amuse bouche and petits fours."
+rest_0224,ATAMA by Martin Stopp,dinner_menu,Menü für die Seele,225,€,6,,,,https://atama.de/fine-dining/,2026-12-04,confirmed,"Including snack time, amuse bouche and petits fours."
+rest_0224,ATAMA by Martin Stopp,dinner_menu,Menü für die Seele,195,€,5,,,,https://atama.de/fine-dining/,2026-12-04,confirmed,"Including snack time, amuse bouche and petits fours."
+rest_1862,Aubergine,dinner_menu,Menü Aubergine,169,EUR,7,,,,https://www.vier-jahreszeiten-starnberg.de/menues-aubergine/,2026-12-04,confirmed,
+rest_1862,Aubergine,dinner_menu,Menü Aubergine,159,EUR,6,,,,https://www.vier-jahreszeiten-starnberg.de/menues-aubergine/,2026-12-04,confirmed,
+rest_1862,Aubergine,dinner_menu,Menü Aubergine,149,EUR,5,,,,https://www.vier-jahreszeiten-starnberg.de/menues-aubergine/,2026-12-04,confirmed,
+rest_1846,5,dinner_menu,Radikosmos,184,€,5,,,,https://www.5.fo/en/menus-prices/,2026-12-04,confirmed,Menu page in English.
+rest_1846,5,pairing,Radikosmos wine pairing,100,€,5,,,,https://www.5.fo/en/menus-prices/,2026-12-04,confirmed,
+rest_1846,5,pairing,Radikosmos non-alcoholic pairing,50,€,5,,,,https://www.5.fo/en/menus-prices/,2026-12-04,confirmed,
+rest_1846,5,dinner_menu,Grand Radikosmos,238,€,7,,,,https://www.5.fo/en/menus-prices/,2026-12-04,confirmed,
+rest_1846,5,pairing,Grand Radikosmos wine pairing,140,€,7,,,,https://www.5.fo/en/menus-prices/,2026-12-04,confirmed,
+rest_1846,5,pairing,Grand Radikosmos non-alcoholic pairing,70,€,7,,,,https://www.5.fo/en/menus-prices/,2026-12-04,confirmed,
+rest_1846,5,dinner_menu,Radikosmos Vegetarian,160,€,5,,,,https://www.5.fo/en/menus-prices/,2026-12-04,confirmed,"Wine pairing + €100, non-alcoholic + €50."
+rest_1846,5,other,Master Chef's Menu,108,€,4,,,,https://www.5.fo/en/menus-prices/,2026-12-04,confirmed,Mon and Tue evenings in the ground floor living room; the site says it is not the starred menu.
+rest_1846,5,other,Master Chef's Menu,128,€,5,,,,https://www.5.fo/en/menus-prices/,2026-12-04,confirmed,Mon and Tue evenings in the ground floor living room; the site says it is not the starred menu.
+rest_1846,5,lunch_menu,Business lunch,69,€,3,,,,https://www.5.fo/en/menus-prices/,2026-12-04,confirmed,
+rest_1891,Délice,dinner_menu,Gastrosophisches Menü,162,EUR,5,yes,,,https://www.restaurant-delice.de/de/,2026-12-04,confirmed,"Written as '162,- Euro pro Person'; includes bread and butter. Drinks pairing 5 glasses quoted as a range 66 to 77 €; 4-course reduction price not stated."

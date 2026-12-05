@@ -1,0 +1,48 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_0201,Jante,,,,,https://jante-restaurant.de/restaurant/,2026-12-04,No qualifying stated fact beyond sommelier and menu details; feature row left empty
+rest_1999,Marie,open_kitchen,yes,text,"Am Chef’s Table an der Bar gibt es keine Distanz zwischen Gast und dem Teller – jeder Handgriff, jedes Anrichten ... passieren direkt vor Euren Augen.",https://www.restaurantmarie.de/menue/chefs-table-bar,2026-12-04,Chef Table at the bar facing the kitchen
+rest_0202,VOTUM,,,,,https://vo-tum.de/,2026-12-04,Site is one short page; no qualifying stated facts
+rest_2037,Restaurant 1950,wheelchair_access,yes,text,Barrierefreier Zugang,https://www.tressbrueder.de/bio-fine-dining-restaurant-1950,2026-12-04,also Barrierefreie Toiletten
+rest_2037,Restaurant 1950,dogs_welcome,yes,text,Hunde Willkommen,https://www.tressbrueder.de/bio-fine-dining-restaurant-1950,2026-12-04,
+rest_2037,Restaurant 1950,has_rooms,yes,text,1 x Übernachtung im Doppelzimmer mit vitalem Frühstücksbuffet; 1 x Vegetarisches 5-Gang-Abendmenü für 2 Personen im Bio-Fine-Dining- Restaurant 1950,https://www.tressbrueder.de/bio-fine-dining-restaurant-1950,2026-12-04,TressBrueder hotel package with the restaurant
+rest_2018,Oben,garden,yes,text,Je nach Wetterlage findet ein Teil des Abends in unserem wunderschönen Garten statt.,https://restaurant-oben.de/faq,2026-12-04,
+rest_2018,Oben,dogs_welcome,yes,text,Hunde sind generell im Restaurant erlaubt insofern diese  sich ruhig verhalten.,https://restaurant-oben.de/faq,2026-12-04,
+rest_2018,Oben,dinner_minutes,270,text,Wir fangen geschlossen um 18:30 Uhr mit dem Abend an und dieser geht bis circa 23:00 Uhr,https://restaurant-oben.de/faq,2026-12-04,18:30 to about 23:00
+rest_1969,Kulmeck by Tom Wickboldt,,,,,https://www.kulmeck.de/,2026-12-04,No qualifying fact stated in words; dogs not allowed is shown only as an icon
+rest_1976,La Vallée Verte,own_produce,yes,text,"Wild aus unserem Forst, Obst und Gemüse vom Demeterhof Herleshausen",https://hohenhaus.de/kulinarik/la-vallee-verte/,2026-12-04,game from the estate forest
+rest_1976,La Vallée Verte,has_rooms,yes,text,La Vallée Verte - Hotel Hohenhaus ***** | L'Art de Vivre Residenz,https://hohenhaus.de/kulinarik/la-vallee-verte/,2026-12-04,"restaurant of Hotel Hohenhaus, which offers room booking via Buchen link"
+rest_2043,Restaurant Mohn,dogs_welcome,no,text,"Leider möchten wir Sie aus Rücksicht auf andere Gäste, bitten Ihren Hund zuhause zu lassen.",https://restaurantmohn.de/,2026-12-04,
+rest_2043,Restaurant Mohn,wine_by_glass,yes,text,"Die Weinkarte bietet eine Auswahl von biologischen Flaschenweinen, sowie offenen Weinen.",https://restaurantmohn.de/,2026-12-04,
+rest_1960,KAI3,has_rooms,yes,text,Im mit einem Michelin-Stern ausgezeichneten Restaurant KAI3 im BUDERSAND Hotel – Golf & Spa – Sylt,https://www.budersand.de/de/restaurants-bar/kai3,2026-12-04,restaurant inside the hotel
+rest_1880,Cheval Blanc,dogs_welcome,no,text,"Wir bitten um Verständnis, dass Hunde im Cheval Blanc nicht gestattet sind.",https://www.weisses-ross.de/de/kulinarik/gourmet-restaurant-cheval-blanc/oeffnungszeiten.html,2026-12-04,
+rest_1880,Cheval Blanc,wine_by_glass,yes,text,WEIN BY GLAS,https://www.weisses-ross.de/de/restaurant/speisekarte-cb-november-2026.pdf?rev=1794856867,2026-12-04,wines by the 0.1 l glass listed
+rest_1880,Cheval Blanc,has_rooms,yes,text,Ihr 4-Sterne-s Wellnesshotel mit Gourmetrestaurant,https://www.weisses-ross.de/,2026-12-04,"restaurant inside Landhotel Weisses Ross, 43 rooms"
+rest_1880,Cheval Blanc,own_produce,yes,text,"Dass nur Spitzenerzeugnisse, teils aus familieneigener Produktion, Verwendung finden",https://www.weisses-ross.de/de/restaurant/gourmet-restaurant-cheval-blanc.html,2026-12-04,also the hotel has its own butchery (hauseigene Metzgerei)
+rest_0203,sein,dress_code,smart,text,"wir freuen uns, wenn sie sich „smart casual“ anziehen für einen besuch bei uns",https://www.restaurant-sein.de/reservierung/,2026-12-04,smart casual; no shorts or flip flops
+rest_0203,sein,children_welcome,yes,text,kinder sind bei uns im restaurant ab 12 jahren herzlich willkommen.,https://www.restaurant-sein.de/reservierung/,2026-12-04,from age 12
+rest_0203,sein,dogs_welcome,no,text,"wir bitten sie, ihre hunde zu hause zu lassen.",https://www.restaurant-sein.de/reservierung/,2026-12-04,
+rest_0203,sein,dinner_minutes,240,text,wenn sie unser komplettes 6-gang menü genießen möchten planen sie bitte mindestens 4 stunden ein.,https://www.restaurant-sein.de/menu/,2026-12-04,at least 4 hours for 6 courses
+rest_2093,Tipken's by Nils Henkel,view,garden,text,das Menü unter freiem Himmel auf der Terrasse mit Blick in den malerischen Obstgarten zu genießen,https://www.severins-sylt.de/restaurants/tipkens-by-nils-henkel/,2026-12-04,terrace view over the orchard
+rest_2093,Tipken's by Nils Henkel,dress_code,smart,text,"Der Dresscode orientiert sich am entspannten „Sylter Schick“ - stilvoll, leger und ohne Sakko-Pflicht.",https://www.severins-sylt.de/restaurants/tipkens-by-nils-henkel/,2026-12-04,"relaxed smart, no jacket required"
+rest_2093,Tipken's by Nils Henkel,dogs_welcome,no,text,"Bitte haben Sie Verständnis, dass Ihr Vierbeiner im Restaurant Tipken's by Nils Henkel nicht erlaubt ist.",https://www.severins-sylt.de/restaurants/tipkens-by-nils-henkel/,2026-12-04,
+rest_2093,Tipken's by Nils Henkel,has_rooms,yes,text,Das Tipken’s by Nils Henkel im Severin*s Resort & Spa auf Sylt,https://www.severins-sylt.de/restaurants/tipkens-by-nils-henkel/,2026-12-04,restaurant inside the resort hotel
+rest_1996,Malathounis,,,,,https://www.malathounis.de/kontakt/,2026-12-04,No qualifying fact stated in words on pages read
+rest_1850,Ahlmanns,view,water,text,Die großzügige Außenterrasse bietet bei gutem Wetter einen weiten Blick in den Park bis hinunter zur Kieler Förde.,https://www.kieler-kaufmann.de/geniessen/ahlmanns-tisch-reservieren/,2026-12-04,terrace view over park to the Kiel fjord
+rest_1850,Ahlmanns,dogs_welcome,no,text,Hunde sind im Ahlmanns nicht erlaubt.,https://www.kieler-kaufmann.de/geniessen/ahlmanns-tisch-reservieren/,2026-12-04,
+rest_1850,Ahlmanns,has_rooms,yes,text,Herzlich Willkommen im 4* Superior Romantik Hotel Kieler Kaufmann!,https://www.kieler-kaufmann.de/geniessen/ahlmanns-tisch-reservieren/,2026-12-04,quoted from the page description; restaurant is part of the hotel
+rest_1850,Ahlmanns,own_produce,yes,text,Quitte aus Chefs Garten,https://www.kieler-kaufmann.de/wp-content/uploads/2026/10/Menue-November-und-Dezember-2026.pdf,2026-12-04,chef's garden named on the menu
+rest_1882,Christian's Restaurant - Gasthof Grainer,,,,,https://christians-restaurant.de/genuss/,2026-12-04,No qualifying fact from the deep list stated in words on pages read
+rest_2058,Schwarz Gourmet,,,,,https://schwarz-restaurant.de/themenmenues,2026-12-04,No qualifying fact from the deep list stated in words
+rest_1884,Cølbo,,,,,https://www.colbo-restaurant.de/reservierung/,2026-12-04,No qualifying fact from the deep list stated in words
+rest_1952,irori,has_rooms,yes,text,Für Gäste unseres Restaurants bieten wir 2 Gästezimmer bei uns im Haus an.,https://irori.restaurant/irori-im-isenhof/,2026-12-04,
+rest_0204,Gotthardt's by Yannick Noack,open_kitchen,yes,text,Das Herzstück des Restaurants ist die offene Küche.,https://faehr.haus/gotthardts-byyannick-noack/,2026-12-04,
+rest_0204,Gotthardt's by Yannick Noack,view,water,text,Unser Chef’s Table bietet einen einzigartigen Blick in das Geschehen der Küche und auf die Mosel.,https://faehr.haus/gotthardts-byyannick-noack/,2026-12-04,view of the Moselle from the Chef Table
+rest_0204,Gotthardt's by Yannick Noack,dogs_welcome,no,text,Hunde sind im Restaurant nicht gestattet.,https://faehr.haus/gotthardts-byyannick-noack/,2026-12-04,
+rest_2053,Schiller's Manufaktur,dress_code,smart,text,Dresscode Smart Casual,https://hotel-stein.de/manufaktur-und-brasserie/,2026-12-04,
+rest_2053,Schiller's Manufaktur,garden,yes,text,"Der lichtdurchflutete Wintergarten, die gemütliche Stube und der mediterran anmutende Garten schaffen den passenden Rahmen für genussvolle Abende.",https://hotel-stein.de/manufaktur-und-brasserie/,2026-12-04,
+rest_2053,Schiller's Manufaktur,has_rooms,yes,text,Hotel Stein & Schiller’s Manufaktur und Brasserie,https://hotel-stein.de/manufaktur-und-brasserie/,2026-12-04,"restaurant of Hotel Stein, which has rooms"
+rest_2100,Verbene,dogs_welcome,no,text,Bitte beachten Sie das Haustiere im Restaurant leider nicht erlaubt sind.,https://www.restaurant-verbene.de/kontakt/,2026-12-04,pets not allowed
+rest_2098,Ursprung,has_rooms,yes,text,"In Verbindung mit einer Übernachtung im Doppelzimmer Exquisit oder ALBstyle-Wagen 395,00€ für 2 Personen",https://www.widmanns-albleben.de/de/essen-trinken-restaurant-ursprung.html,2026-12-04,Widmann's Alb.leben hotel
+rest_0206,Ophelia,view,water,text,"Oben angekommen, öffnet sich das Foyer der Ophelia: lichtdurchflutet, offen, mit direktem Blick aufs Wasser.",https://www.restaurant-ophelia.de/,2026-12-04,Lake Constance
+rest_0206,Ophelia,open_kitchen,yes,text,Direkt am Pass – als Teil unseres offenen Küchenkonzepts – befindet sich der Chef’s Table,https://www.restaurant-ophelia.de/,2026-12-04,
+rest_0206,Ophelia,has_rooms,yes,text,Gourmetrestaurant Ophelia im Hotel RIVA Konstanz,https://www.restaurant-ophelia.de/kontakt/,2026-12-04,restaurant inside Hotel RIVA

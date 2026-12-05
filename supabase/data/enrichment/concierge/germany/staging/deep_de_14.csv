@@ -1,0 +1,49 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1947,Hupperts,,,,,https://www.hupperts-restaurant.de/,2026-12-04,"Small site (home, menu, directions); states none of the features."
+rest_1978,Laesâ,wine_by_glass,yes,text,Offener Ausschank,https://www.laesa.de/trinken,2026-12-04,Heading of a glass section on the drinks page.
+rest_0225,Speisemeisterei,wine_by_glass,yes,text,"exklusive Weine, die glasweise ausgeschenkt werden, ohne die Flasche zu entkorken",https://www.speisemeisterei.de/de/kulinarik,2026-12-04,
+rest_2108,Wielandshöhe,,,,,https://wielandshoehe.de/,2026-12-04,"Site states none of the deep features in words (view mentioned only in the meta description, not used)."
+rest_2119,ZUR WEINSTEIGE,children_welcome,yes,text,Kinder-Menü ( Für Kinder bis 14 Jahre),https://www.zur-weinsteige.de/speisekarte,2026-12-04,3-course kids menu priced by age.
+rest_2119,ZUR WEINSTEIGE,dogs_welcome,no,text,können wir leider keine Hunde in unserem Fine Dining Restaurant beherbergen,https://www.zur-weinsteige.de/speisekarte,2026-12-04,
+rest_2119,ZUR WEINSTEIGE,dinner_minutes,240,text,"Bitte planen Sie 3,5-4 Stunden für den Genuss unserer Menüs ein.",https://www.zur-weinsteige.de/speisekarte,2026-12-04,Range 3.5 to 4 hours; upper bound used.
+rest_2119,ZUR WEINSTEIGE,garden,yes,text,"Direkt hinter dem Gourmetrestaurant ... lädt Sie unser romantischer, frisch renovierter Rebgarten mit 25 Plätzen ... Hier genießen Sie Ihr Gourmet-Menü",https://www.zur-weinsteige.de/terrassen,2026-12-04,Vine garden with a retractable roof.
+rest_2119,ZUR WEINSTEIGE,has_rooms,yes,text,Herzlich Willkommen bei Familie SCHERLE im Hotel & Restaurant Zur Weinsteige,https://www.zur-weinsteige.de/,2026-12-04,Hotel with rooms and suites.
+rest_0226,Hirschen,has_rooms,yes,text,Über Nacht bleiben. Individuelle Rückzugsorte in unserem über 500 Jahre alten Haus,https://www.douce-steiner.de/,2026-12-04,Hotel Restaurant Hirschen; table and room reservation form.
+rest_0227,Söl'ring Hof,open_kitchen,yes,text,in unserer offenen Landhausküche unseres Sylter Sternerestaurants jeden Tag unser Bestes zu geben,https://www.soelring-hof.de/gourmetrestaurant-sylt/sylt-2-sterne-restaurant/,2026-12-04,Also: guests watch the team at the pass.
+rest_0227,Söl'ring Hof,has_rooms,yes,text,"in einem unserer 15 Zimmer, Maisonetten oder Suiten",https://www.soelring-hof.de/,2026-12-04,5-star hotel.
+rest_0228,Oswald's Gourmetstube,has_rooms,yes,text,Wellnesshotel im Bayerischen Wald · 2 Michelin Sterne ... Willkommen im Hotel Oswald.,https://www.hotel-oswald.de/,2026-12-04,Hotel with rooms and suites.
+rest_2021,Orangerie,open_kitchen,yes,text,"Das Geschehen in der offenen Küche, die den Blick freigibt auf die vielen, kleinen Handgriffe",https://www.orangerie-timmendorfer-strand.de/de/,2026-12-04,
+rest_2021,Orangerie,has_rooms,yes,text,Nur ein paar Meter liegen zwischen Tisch und Bett ... dem Maritim Seehotel Timmendorfer Strand,https://www.orangerie-timmendorfer-strand.de/de/,2026-12-04,Hotel restaurant.
+rest_1870,BODENDORF'S,has_rooms,yes,text,Im Landhaus Stricker persönlich wohnen ... 5-Sterne-Superior-Hotel,https://www.landhaus-stricker.com/,2026-12-04,Hotel restaurant.
+rest_1864,Bagatelle,,,,,https://bagatelle.de/,2026-12-04,Site states none of the deep features in words.
+rest_2104,Wein- und Tafelhaus,view,countryside,text,Genießen Sie nicht nur den traumhaften Blick auf die Weinlage „Trittenheimer Apotheke“ ... In unserem verglasten Kubus sitzen Sie fast direkt im Weinberg.,https://www.wein-tafelhaus.de/,2026-12-04,Vineyard view from the restaurant and terrace.
+rest_2104,Wein- und Tafelhaus,has_rooms,yes,text,Das Boutique Hotel ... freuen Sie sich auf ein paar erholsame Tage in unseren individuell gestalteten Zimmern.,https://www.wein-tafelhaus.de/,2026-12-04,
+rest_1856,ANIMA,open_kitchen,yes,text,"Auch die Küche ... präsentiert sich nicht als Séparée, sondern als an und aufgeschlossener Schauplatz unserer Arbeit.",https://www.restaurant-anima.de/,2026-12-04,Wording describes a kitchen open to the room; reviewer may confirm.
+rest_1959,June,wine_by_glass,yes,text,"Getränkebegleitung, alkoholfrei, eine Flasche von unserer Weinkarte oder glasweise.",https://www.june.restaurant/,2026-12-04,
+rest_1959,June,dress_code,casual,text,"Come as you want - fühl dich wohl, bei uns gibt es keinen Dresscode",https://www.june.restaurant/faqs-1,2026-12-04,
+rest_1959,June,dogs_welcome,yes,text,"Sind Hunde erlaubt? Grundsätzlich ja, bitte an der Leine führen.",https://www.june.restaurant/faqs-1,2026-12-04,
+rest_1959,June,dinner_minutes,210,text,Für das 8 Gang Menü sollte man 3 Stunden und für das 12 Gang 3 1/2 Stunden einplanen,https://www.june.restaurant/faqs-1,2026-12-04,Longest menu used.
+rest_1959,June,own_produce,yes,text,bauen auf unserer Terrasse & im Gewächshaus frische Kräuter & Gemüse an,https://www.june.restaurant/,2026-12-04,"Also ferments its own shoyu, miso and garum."
+rest_2039,Restaurant auf Schloss Filseck,,,,,https://www.restaurant-auf-schloss-filseck.de/index_base.html,2026-12-04,No deep feature stated for the restaurant itself; the Filstal view is described only for the Münchsaal event room.
+rest_1867,bi:braud,sharing_plates,yes,text,"Freut euch auf wechselnde Gerichte, perfekt zum Teilen oder ganz entspannt für euch allein.",https://bebrout.com/#bistro,2026-12-04,"Applies to the bistro, not the menu restaurant."
+rest_1867,bi:braud,has_rooms,yes,text,Unser neues Zuhause ist das Hotel Maison Meissner ... zu einem Hotel mit 15 Zimmern entwickelt hat. Das Restaurant bildet dabei das Herzstück des Hauses.,https://bebrout.com/,2026-12-04,Room booking link on the restaurant site.
+rest_2065,Seestern,view,water,text,Genießen Sie während Ihrem einzigartigen Menü den herrlichen Blick über den See ... im Restaurant mit großzügiger Glasfront.,https://hotel.lago-ulm.de/gourmet-restaurant-seestern/,2026-12-04,
+rest_2065,Seestern,dress_code,smart,text,"Einen festen Dresscode gibt es nicht. Wir freuen uns jedoch über gepflegte, dem Anlass entsprechende Kleidung. Für Herren: lange Hosen und geschlossene Schuhe.",https://hotel.lago-ulm.de/faq/,2026-12-04,No fixed code but long trousers and closed shoes asked of men; reviewer may prefer casual.
+rest_2065,Seestern,children_welcome,yes,text,Selbstverständlich sind auch unsere jüngsten Gäste herzlich willkommen.,https://hotel.lago-ulm.de/faq/,2026-12-04,Asks for a note at booking.
+rest_2065,Seestern,dogs_welcome,yes,text,Sind Hunde erlaubt? Ja. Sofern diese angeleint und an Restaurantbesuche gewöhnt sind.,https://hotel.lago-ulm.de/faq/,2026-12-04,
+rest_2065,Seestern,wheelchair_access,yes,text,"Ist das Restaurant mit Rollstuhl zugänglich? Ja. Auf dem Weg zum Restaurant befindet sich eine kleine Stufe, bei der unser Team Ihnen gerne behilflich ist.",https://hotel.lago-ulm.de/faq/,2026-12-04,One small step with staff help.
+rest_2065,Seestern,dinner_minutes,180,text,Gourmet-Menü: Etwa 3 Stunden,https://hotel.lago-ulm.de/faq/,2026-12-04,
+rest_2065,Seestern,has_rooms,yes,text,Wir haben 60 wunderschöne Doppel/ bzw. Einzelzimmer.,https://hotel.lago-ulm.de/faq/,2026-12-04,LAGO hotel.
+rest_1979,Lamm Rosswag,has_rooms,yes,text,"ÜBERNACHTEN IN ROSSWAG – FÜR JEDEN ANLASS, OB GESCHÄFTLICH ODER PRIVAT",https://lamm-rosswag.de/,2026-12-04,Hotel with single and double rooms.
+rest_1939,Haus Stemberg ANNO 1864,children_welcome,yes,text,für unsere kleinen Gäste stehen jeweils 2 Kindersitze bereit,https://haus-stemberg.de/,2026-12-04,
+rest_1939,Haus Stemberg ANNO 1864,own_produce,yes,text,„ZWETSCHGE AUS DEM EIGENEN GARTEN“,https://haus-stemberg.de/wp-content/uploads/2026/10/degustation_261013.jpg,2026-12-04,Text printed on the tasting menu image; one dessert from the own garden.
+rest_2059,Schwarzer Adler,has_rooms,yes,text,HOTEL SCHWARZER ADLER ... BETTEN SIE SICH SANFT ZUR RUHE IN UNSEREN ELEGANTEN UND GEMÜTLICHEN ZIMMERN.,https://www.franz-keller.de/,2026-12-04,
+rest_2105,Weinstock,own_produce,yes,text,"Seit 2022 wächst in unserem Gewächshaus am Erlachhof frisches, biologisch angebautes Gemüse, das direkt für unsere Restaurants genutzt wird.",https://www.schwane.de/,2026-12-04,Applies to both hotel restaurants.
+rest_2105,Weinstock,dogs_welcome,no,text,Für Ihren Restaurantbesuch lassen Sie Ihren Vierbeiner aus Rücksicht auf die anderen Gäste jedoch bitte im Zimmer.,https://www.schwane.de/,2026-12-04,"Hotel FAQ; pets allowed in rooms, asked to stay out of the restaurant."
+rest_2105,Weinstock,has_rooms,yes,text,"Willkommen in unserem Hotel in Volkach ... verweilen in edlen, authentischen Zimmern.",https://www.schwane.de/,2026-12-04,
+rest_0229,Intense,open_kitchen,yes,text,"Die offene Küche gibt euch einen Blick auf viele Hände, das lodernde Feuer und die Möglichkeit, uns jederzeit alle Fragen zu stellen",https://www.restaurant-inten.se/menue/,2026-12-04,
+rest_0229,Intense,dogs_welcome,no,text,Können wir unseren Hund mitbringen? ... Nein.,https://www.restaurant-inten.se/faq/,2026-12-04,A dog is allowed in one of the guest rooms on request.
+rest_0229,Intense,wheelchair_access,yes,text,"Ja, es gibt 3 kleine Stufen am Eingang wo wir gerne behilflich sind, der Rest des Gebäudes (mit Ausnahme der Zimmer) sind Rollstuhlgerecht.",https://www.restaurant-inten.se/faq/,2026-12-04,Accessible toilet; three small steps at the entrance with help.
+rest_0229,Intense,dinner_minutes,240,text,"Plant dafür bitte etwa 3,5 bis 4 Stunden ein.",https://www.restaurant-inten.se/faq/,2026-12-04,Upper bound used.
+rest_0229,Intense,has_rooms,yes,text,Wir haben zwei Gästezimmer.,https://www.restaurant-inten.se/faq/,2026-12-04,"""sleep and dine"" booking category."
+rest_1863,Bachofer,has_rooms,yes,text,das Boutique-Hotel mit acht individuellen Design-Zimmern,https://www.bachofer.info/,2026-12-04,

@@ -1,0 +1,4 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_2043,Restaurant Mohn,2024-09-01,month,Seit September 2024 möchten wir Sie auf eine abendfüllende kulinarische Reise mitnehmen.,https://restaurantmohn.de/,2026-12-04,confirmed,
+rest_2093,Tipken's by Nils Henkel,2023-01-01,year,Seit der Eröffnung im Jahr 2023 begeistert das Abendrestaurant,https://www.severins-sylt.de/restaurants/tipkens-by-nils-henkel/,2026-12-04,confirmed,
+rest_0206,Ophelia,2010-01-01,year,2010 eröffnete er als Küchenchef die Ophelia.,https://www.restaurant-ophelia.de/gastfreundschaft/,2026-12-04,confirmed,Dirk Hoberg opened Ophelia as head chef in 2010

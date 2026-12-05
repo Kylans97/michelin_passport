@@ -1,0 +1,8 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1997,Maltes hidden kitchen,2018-01-01,year,Baden-Baden Seit 2018,https://exquisite-concepts.com/fine-dining,2026-12-04,confirmed,Shown under the Malte's Hidden Kitchen heading; the same site also covers the Kaffeehaus
+rest_1866,Bandol sur mer,2007-01-01,year,2007 Gründung als klassiches französiches Bistro durch den Künstler Fred Rubin,https://www.bandolsurmer.de/,2026-12-04,confirmed,Opened as a bistro; fine dining menus since 2012
+rest_1874,Bricole,2017-01-01,year,Angefangen hat alles 2017 als „Bar d’Hors d’oeuvre“,https://www.bricole.de/,2026-12-04,confirmed,"Started as a small bar; consistent with the site anniversary line ""Das Bricole wird ZEHN"" for January 2027"
+rest_0190,CODA Dessert Dining,2016-01-01,year,Was 2016 einst als Dessertbar konzipiert war,https://coda-berlin.com/menue/,2026-12-04,unclear,"""konzipiert"" (conceived) rather than opened; site also promotes ""10 years of CODA"""
+rest_0191,FACIL,2001-01-01,year,Seit 2001 arbeitet das Team um Küchendirektor Michael Kempf und Maître Manuel Finster,https://facil.de/de/,2026-12-04,confirmed,"Same page: ""Evolution statt Revolution. Seit 25 Jahren."""
+rest_1933,hallmann & klee,2016-01-01,year,"seit dem jahr 2016 dürfen wir nun schon das treiben am böhmischen platz in neukölln, berlin begleiten",https://www.hallmann-klee.de/%C3%BCber-uns,2026-12-04,confirmed,Opened as a breakfast place and later became fine dining
+rest_1373,Nobelhart & Schmutzig,2015-02-01,month,When we opened our doors in February 2015,https://nobelhartundschmutzig.com/en/,2026-12-04,confirmed,

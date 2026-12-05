@@ -1,0 +1,75 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_0215,Obendorfers Eisvogel,,,,,https://www.obendorfers-eisvogel.de/menue,2026-12-04,confirmed,Site prints only a start time: 'Mittwoch bis Samstag ab 18:00 Uhr'. See arrivals.
+rest_1876,Buchner Welchenberg 1658,4,1,11:30,14:00,https://www.buchner-welchenberg.de/,2026-12-04,confirmed,"'DO, Fr, Sa, So & Feiertage 11:30 - 14 Uhr und 17:30 - 21.30 Uhr'. Mon to Wed closed, open by arrangement."
+rest_1876,Buchner Welchenberg 1658,4,2,17:30,21:30,https://www.buchner-welchenberg.de/,2026-12-04,confirmed,Also open on public holidays.
+rest_1876,Buchner Welchenberg 1658,5,1,11:30,14:00,https://www.buchner-welchenberg.de/,2026-12-04,confirmed,"'DO, Fr, Sa, So & Feiertage 11:30 - 14 Uhr und 17:30 - 21.30 Uhr'. Mon to Wed closed, open by arrangement."
+rest_1876,Buchner Welchenberg 1658,5,2,17:30,21:30,https://www.buchner-welchenberg.de/,2026-12-04,confirmed,Also open on public holidays.
+rest_1876,Buchner Welchenberg 1658,6,1,11:30,14:00,https://www.buchner-welchenberg.de/,2026-12-04,confirmed,"'DO, Fr, Sa, So & Feiertage 11:30 - 14 Uhr und 17:30 - 21.30 Uhr'. Mon to Wed closed, open by arrangement."
+rest_1876,Buchner Welchenberg 1658,6,2,17:30,21:30,https://www.buchner-welchenberg.de/,2026-12-04,confirmed,Also open on public holidays.
+rest_1876,Buchner Welchenberg 1658,7,1,11:30,14:00,https://www.buchner-welchenberg.de/,2026-12-04,confirmed,"'DO, Fr, Sa, So & Feiertage 11:30 - 14 Uhr und 17:30 - 21.30 Uhr'. Mon to Wed closed, open by arrangement."
+rest_1876,Buchner Welchenberg 1658,7,2,17:30,21:30,https://www.buchner-welchenberg.de/,2026-12-04,confirmed,Also open on public holidays.
+rest_2064,Seesteg,,,,,https://seesteg-norderney.de/restaurant/,2026-12-04,unclear,"Days not stated. Page says 'Küche von 12:00 bis 22:00 Uhr', 'Kleine Mittagskarte bis 13:30 Uhr', 'Abendkarte ab 18:30 Uhr'. Closed 14.12. to 26.12.2026."
+rest_2110,Wirtshaus Meyers Keller,3,2,18:00,22:00,https://jockl-kaiser.de/,2026-12-04,confirmed,'Mi 18-22 Uhr'
+rest_2110,Wirtshaus Meyers Keller,4,1,12:00,14:00,https://jockl-kaiser.de/,2026-12-04,confirmed,"'Do, Fr, Sa 12-14 & 18-22 Uhr'"
+rest_2110,Wirtshaus Meyers Keller,4,2,18:00,22:00,https://jockl-kaiser.de/,2026-12-04,confirmed,
+rest_2110,Wirtshaus Meyers Keller,5,1,12:00,14:00,https://jockl-kaiser.de/,2026-12-04,confirmed,"'Do, Fr, Sa 12-14 & 18-22 Uhr'"
+rest_2110,Wirtshaus Meyers Keller,5,2,18:00,22:00,https://jockl-kaiser.de/,2026-12-04,confirmed,
+rest_2110,Wirtshaus Meyers Keller,6,1,12:00,14:00,https://jockl-kaiser.de/,2026-12-04,confirmed,"'Do, Fr, Sa 12-14 & 18-22 Uhr'"
+rest_2110,Wirtshaus Meyers Keller,6,2,18:00,22:00,https://jockl-kaiser.de/,2026-12-04,confirmed,
+rest_2110,Wirtshaus Meyers Keller,7,1,,,https://jockl-kaiser.de/,2026-12-04,confirmed,"Sunday: 'So ab 12 Uhr durchgehend', start time only, no closing time printed."
+rest_1906,Entenstuben,,,,,https://entenstuben.de/pages/kontakt,2026-12-04,confirmed,Site prints only a start time: 'Dienstag - Samstag ab 18:00 Uhr'. See arrivals.
+rest_0216,Essigbrätlein,3,1,12:00,15:00,https://essigbraetlein.de/reservierung,2026-12-04,confirmed,"Reservation times 12:00 and 12:30, last 13:00."
+rest_0216,Essigbrätlein,3,2,19:00,00:00,https://essigbraetlein.de/reservierung,2026-12-04,confirmed,"Site prints '19:00 - 24:00 Uhr'. Reservation times 19:00 and 19:30, last 20:15."
+rest_0216,Essigbrätlein,4,1,12:00,15:00,https://essigbraetlein.de/reservierung,2026-12-04,confirmed,"Reservation times 12:00 and 12:30, last 13:00."
+rest_0216,Essigbrätlein,4,2,19:00,00:00,https://essigbraetlein.de/reservierung,2026-12-04,confirmed,"Site prints '19:00 - 24:00 Uhr'. Reservation times 19:00 and 19:30, last 20:15."
+rest_0216,Essigbrätlein,5,1,12:00,15:00,https://essigbraetlein.de/reservierung,2026-12-04,confirmed,"Reservation times 12:00 and 12:30, last 13:00."
+rest_0216,Essigbrätlein,5,2,19:00,00:00,https://essigbraetlein.de/reservierung,2026-12-04,confirmed,"Site prints '19:00 - 24:00 Uhr'. Reservation times 19:00 and 19:30, last 20:15."
+rest_0216,Essigbrätlein,6,1,12:00,15:00,https://essigbraetlein.de/reservierung,2026-12-04,confirmed,"Reservation times 12:00 and 12:30, last 13:00."
+rest_0216,Essigbrätlein,6,2,19:00,00:00,https://essigbraetlein.de/reservierung,2026-12-04,confirmed,"Site prints '19:00 - 24:00 Uhr'. Reservation times 19:00 and 19:30, last 20:15."
+rest_0217,etz,,,,,https://etzrestaurant.de/pages/speisekarte,2026-12-04,confirmed,Site prints only 'Thursday – Saturday · from 6:30 PM'. See arrivals.
+rest_2094,Tisane,,,,,https://restaurant-tisane.de/,2026-12-04,unclear,"No opening hours on the site, only telephone hours (Di & Mi 10-16, Do-Sa 13-18)."
+rest_2099,Veles,2,2,18:30,23:00,https://www.veles-restaurant.de/,2026-12-04,confirmed,'Herbst / Winter Saison Di. - Sa.: 18:30 - 23:00 Uhr'. Spring/summer season listed as 'Do. - Sa.: 18:30 - 19:30 Uhr'; season dates not stated.
+rest_2099,Veles,3,2,18:30,23:00,https://www.veles-restaurant.de/,2026-12-04,confirmed,'Herbst / Winter Saison Di. - Sa.: 18:30 - 23:00 Uhr'. Spring/summer season listed as 'Do. - Sa.: 18:30 - 19:30 Uhr'; season dates not stated.
+rest_2099,Veles,4,2,18:30,23:00,https://www.veles-restaurant.de/,2026-12-04,confirmed,'Herbst / Winter Saison Di. - Sa.: 18:30 - 23:00 Uhr'. Spring/summer season listed as 'Do. - Sa.: 18:30 - 19:30 Uhr'; season dates not stated.
+rest_2099,Veles,5,2,18:30,23:00,https://www.veles-restaurant.de/,2026-12-04,confirmed,'Herbst / Winter Saison Di. - Sa.: 18:30 - 23:00 Uhr'. Spring/summer season listed as 'Do. - Sa.: 18:30 - 19:30 Uhr'; season dates not stated.
+rest_2099,Veles,6,2,18:30,23:00,https://www.veles-restaurant.de/,2026-12-04,confirmed,'Herbst / Winter Saison Di. - Sa.: 18:30 - 23:00 Uhr'. Spring/summer season listed as 'Do. - Sa.: 18:30 - 19:30 Uhr'; season dates not stated.
+rest_2103,Waidwerk,,,,,https://www.waidwerk-restaurant.de/,2026-12-04,unclear,No opening days stated; only 'zwei feste Startzeiten: 18 Uhr und 19 Uhr'. See arrivals.
+rest_2111,Wonka,2,2,18:30,21:00,https://www.restaurant-wonka.de/KONTAKT/OeFFNUNGSZEITEN/,2026-12-04,confirmed,Printed times are kitchen hours; 'das Restaurant schließt am Mittag um 14:30 Uhr und Abends um 24:00 Uhr'.
+rest_2111,Wonka,3,1,12:00,13:15,https://www.restaurant-wonka.de/KONTAKT/OeFFNUNGSZEITEN/,2026-12-04,confirmed,Printed times are kitchen hours; 'das Restaurant schließt am Mittag um 14:30 Uhr und Abends um 24:00 Uhr'.
+rest_2111,Wonka,3,2,18:30,21:00,https://www.restaurant-wonka.de/KONTAKT/OeFFNUNGSZEITEN/,2026-12-04,confirmed,Printed times are kitchen hours; 'das Restaurant schließt am Mittag um 14:30 Uhr und Abends um 24:00 Uhr'.
+rest_2111,Wonka,4,1,12:00,13:15,https://www.restaurant-wonka.de/KONTAKT/OeFFNUNGSZEITEN/,2026-12-04,confirmed,Printed times are kitchen hours; 'das Restaurant schließt am Mittag um 14:30 Uhr und Abends um 24:00 Uhr'.
+rest_2111,Wonka,4,2,18:30,21:00,https://www.restaurant-wonka.de/KONTAKT/OeFFNUNGSZEITEN/,2026-12-04,confirmed,Printed times are kitchen hours; 'das Restaurant schließt am Mittag um 14:30 Uhr und Abends um 24:00 Uhr'.
+rest_2111,Wonka,5,1,12:00,13:15,https://www.restaurant-wonka.de/KONTAKT/OeFFNUNGSZEITEN/,2026-12-04,confirmed,Printed times are kitchen hours; 'das Restaurant schließt am Mittag um 14:30 Uhr und Abends um 24:00 Uhr'.
+rest_2111,Wonka,5,2,18:30,21:00,https://www.restaurant-wonka.de/KONTAKT/OeFFNUNGSZEITEN/,2026-12-04,confirmed,Printed times are kitchen hours; 'das Restaurant schließt am Mittag um 14:30 Uhr und Abends um 24:00 Uhr'.
+rest_2122,ZweiSinn Meiers | Fine Dining,3,2,18:00,22:00,https://www.meierszweisinn.de/,2026-12-04,confirmed,"Fine Dining hours. Bistro separately Tue to Fri 12-14 and 18-22, Sat 18-22. Closed 24.-28.12.2026 and 1.-12.1.2027."
+rest_2122,ZweiSinn Meiers | Fine Dining,4,2,18:00,22:00,https://www.meierszweisinn.de/,2026-12-04,confirmed,"Fine Dining hours. Bistro separately Tue to Fri 12-14 and 18-22, Sat 18-22. Closed 24.-28.12.2026 and 1.-12.1.2027."
+rest_2122,ZweiSinn Meiers | Fine Dining,5,2,18:00,22:00,https://www.meierszweisinn.de/,2026-12-04,confirmed,"Fine Dining hours. Bistro separately Tue to Fri 12-14 and 18-22, Sat 18-22. Closed 24.-28.12.2026 and 1.-12.1.2027."
+rest_2122,ZweiSinn Meiers | Fine Dining,6,2,18:00,22:00,https://www.meierszweisinn.de/,2026-12-04,confirmed,"Fine Dining hours. Bistro separately Tue to Fri 12-14 and 18-22, Sat 18-22. Closed 24.-28.12.2026 and 1.-12.1.2027."
+rest_1910,ESS ATELIER STRAUSS,,,,,https://www.loewen-strauss.de/de/kulinarik/ess-atelier-strauss/,2026-12-04,unclear,Page has an 'Öffnungszeiten' section but no times rendered.
+rest_2117,Zur Post,3,2,18:00,20:30,https://www.hotel-restaurant-zur-post.de/gourmetrestaurant/,2026-12-04,confirmed,'Küchenzeiten im Gourmetrestaurant: Mittwoch bis Samstag 18:00–20:30 Uhr' (kitchen times).
+rest_2117,Zur Post,4,2,18:00,20:30,https://www.hotel-restaurant-zur-post.de/gourmetrestaurant/,2026-12-04,confirmed,'Küchenzeiten im Gourmetrestaurant: Mittwoch bis Samstag 18:00–20:30 Uhr' (kitchen times).
+rest_2117,Zur Post,5,2,18:00,20:30,https://www.hotel-restaurant-zur-post.de/gourmetrestaurant/,2026-12-04,confirmed,'Küchenzeiten im Gourmetrestaurant: Mittwoch bis Samstag 18:00–20:30 Uhr' (kitchen times).
+rest_2117,Zur Post,6,2,18:00,20:30,https://www.hotel-restaurant-zur-post.de/gourmetrestaurant/,2026-12-04,confirmed,'Küchenzeiten im Gourmetrestaurant: Mittwoch bis Samstag 18:00–20:30 Uhr' (kitchen times).
+rest_2069,Silberdistel,,,,,https://www.sonnenalp.de/gourmetrestaurant-silberdistel,2026-12-04,unclear,No full hours. Live widget 'Opens at 6:30 p.m.'; Weitblick orders until 8:00 p.m.; menus named for Wed to Sun. See arrivals.
+rest_1912,Falconera,3,2,18:00,23:00,https://falconera.de/oeffnungszeiten/,2026-12-04,confirmed,Latest arrival 19:00.
+rest_1912,Falconera,4,2,18:00,23:00,https://falconera.de/oeffnungszeiten/,2026-12-04,confirmed,Latest arrival 19:00.
+rest_1912,Falconera,5,1,,,https://falconera.de/oeffnungszeiten/,2026-12-04,confirmed,"'mittags ab 12.00 Uhr', start only. Latest arrival at lunch 13:15."
+rest_1912,Falconera,5,2,18:00,23:00,https://falconera.de/oeffnungszeiten/,2026-12-04,confirmed,Latest arrival 19:00.
+rest_1912,Falconera,6,1,,,https://falconera.de/oeffnungszeiten/,2026-12-04,confirmed,"'mittags ab 12.00 Uhr', start only. Latest arrival at lunch 13:15."
+rest_1912,Falconera,6,2,18:00,23:00,https://falconera.de/oeffnungszeiten/,2026-12-04,confirmed,Latest arrival 19:00.
+rest_1949,IKO,,,,,https://iko-restaurant.de/,2026-12-04,confirmed,Site prints only 'Von Mittwoch bis Samstag ab 18:00 Uhr'. See arrivals.
+rest_1965,Kesselhaus,,,,,https://www.kesselhaus-os.de/reservieren/,2026-12-04,confirmed,"Site prints only 'Mittwoch bis Samstag ab 18:30 Uhr, samstags zusätzlich auch Lunch ab 12:00 Uhr'. See arrivals."
+rest_1914,freustil,3,2,18:00,23:00,https://www.freustil.de/,2026-12-04,confirmed,'Geöffnet ist von Mittwoch bis Sonntag 18:00 - 23:00 Uhr'. Site says all tables for 2026 are booked.
+rest_1914,freustil,4,2,18:00,23:00,https://www.freustil.de/,2026-12-04,confirmed,'Geöffnet ist von Mittwoch bis Sonntag 18:00 - 23:00 Uhr'. Site says all tables for 2026 are booked.
+rest_1914,freustil,5,2,18:00,23:00,https://www.freustil.de/,2026-12-04,confirmed,'Geöffnet ist von Mittwoch bis Sonntag 18:00 - 23:00 Uhr'. Site says all tables for 2026 are booked.
+rest_1914,freustil,6,2,18:00,23:00,https://www.freustil.de/,2026-12-04,confirmed,'Geöffnet ist von Mittwoch bis Sonntag 18:00 - 23:00 Uhr'. Site says all tables for 2026 are booked.
+rest_1914,freustil,7,2,18:00,23:00,https://www.freustil.de/,2026-12-04,confirmed,'Geöffnet ist von Mittwoch bis Sonntag 18:00 - 23:00 Uhr'. Site says all tables for 2026 are booked.
+rest_1865,Balthasar,,,,,https://www.restaurant-balthasar.de/,2026-12-04,confirmed,"Site prints only 'Di – Sa ab 19 Uhr', Sunday and Monday closed. See arrivals."
+rest_1998,Marcel von Winckelmann,,,,,https://www.marcel-von-winckelmann.de/restaurant,2026-12-04,confirmed,Site prints only 'Dienstag bis Samstag ab 18.15 Uhr' with fixed start times. See arrivals.
+rest_0184,Victor's Fine Dining by Christian Bau,4,2,19:00,00:00,https://www.victors-fine-dining.de/en/faq,2026-12-04,confirmed,'Thursday – Sunday: 7 p.m. – midnight (Orders accepted until 8:30 p.m.)'
+rest_0184,Victor's Fine Dining by Christian Bau,5,2,19:00,00:00,https://www.victors-fine-dining.de/en/faq,2026-12-04,confirmed,'Thursday – Sunday: 7 p.m. – midnight (Orders accepted until 8:30 p.m.)'
+rest_0184,Victor's Fine Dining by Christian Bau,6,2,19:00,00:00,https://www.victors-fine-dining.de/en/faq,2026-12-04,confirmed,'Thursday – Sunday: 7 p.m. – midnight (Orders accepted until 8:30 p.m.)'
+rest_0184,Victor's Fine Dining by Christian Bau,7,2,19:00,00:00,https://www.victors-fine-dining.de/en/faq,2026-12-04,confirmed,'Thursday – Sunday: 7 p.m. – midnight (Orders accepted until 8:30 p.m.)'
+rest_0184,Victor's Fine Dining by Christian Bau,6,1,12:00,16:00,https://www.victors-fine-dining.de/en/faq,2026-12-04,confirmed,'Saturday – Sunday: 12 p.m. – 4 p.m. (Orders accepted until 1 p.m.)'
+rest_0184,Victor's Fine Dining by Christian Bau,7,1,12:00,16:00,https://www.victors-fine-dining.de/en/faq,2026-12-04,confirmed,'Saturday – Sunday: 12 p.m. – 4 p.m. (Orders accepted until 1 p.m.)'
+rest_2025,PAVO,,,,,https://www.blaueburg.com/gourmet-hotel-allgaeu/sternekueche-pavo/,2026-12-04,confirmed,"Site gives a fixed start time only, 'Donnerstag-Sonntag 18.00 Uhr'. See arrivals."

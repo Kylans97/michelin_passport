@@ -69,7 +69,6 @@
 -- G.a. au Manoir de Rétival: 2009-01-01 (year), "est à la tête de son restaurant depuis 2009", https://www.restaurant-ga.fr/fr/le-restaurant-ga
 -- Aux Pesked: 2002-01-01 (year), "Sophie et Mathieu vous accueillent depuis 2002", https://www.auxpesked.com/les-menus/
 -- Frédéric Molina à Forêt Ivre: 2025-01-01 (year), "La création en 2025 de Forêt Ivre, à moins d’un km du Moulin", https://maisonmolina.fr/la-carte-de-foret-ivre/
--- Chez Hugo: 2012-01-01 (year), "Depuis 2012, l’établissement Chez Hugo séduit les gourmets du canton de Fayence", https://www.chezhugo.fr/
 -- Held back (a takeover, a reopening, a wider business, or unclear): REVIEW.md.
 --
 -- Apply only after review, from the repo root:
@@ -148,13 +147,12 @@ insert into _o values
   ('rest_1545', 'FR', '2017-01-01', 'year', 'https://www.lorqidee.fr/'),
   ('rest_1552', 'FR', '2009-01-01', 'year', 'https://www.restaurant-ga.fr/fr/le-restaurant-ga'),
   ('rest_1556', 'FR', '2002-01-01', 'year', 'https://www.auxpesked.com/les-menus/'),
-  ('rest_1570', 'FR', '2025-01-01', 'year', 'https://maisonmolina.fr/la-carte-de-foret-ivre/'),
-  ('rest_4226', 'FR', '2012-01-01', 'year', 'https://www.chezhugo.fr/');
+  ('rest_1570', 'FR', '2025-01-01', 'year', 'https://maisonmolina.fr/la-carte-de-foret-ivre/');
 
 do $$
 declare n int;
 begin
-  if (select count(*) from _o) <> 69 then raise exception 'expected 69 rows'; end if;
+  if (select count(*) from _o) <> 68 then raise exception 'expected 68 rows'; end if;
   select count(distinct t.restaurant_code) into n from _o t
     left join public.restaurants r on r.restaurant_code = t.restaurant_code and r.country_code = t.country_code
    where r.id is null;

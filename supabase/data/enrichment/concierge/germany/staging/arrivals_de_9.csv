@@ -1,0 +1,15 @@
+restaurant_code,name,weekday,slot,wording,first_time,last_time,quote,source_url,checked_on,certainty,notes
+rest_1964,Keidenzeller Hof,4,2,arrival,18:30,19:30,Donnerstag bis Samstag:  Platzierungen von 18:30 Uhr bis 19:30 Uhr,https://www.keidenzeller-hof.de/,2026-12-04,confirmed,Seating window
+rest_1964,Keidenzeller Hof,5,2,arrival,18:30,19:30,Donnerstag bis Samstag:  Platzierungen von 18:30 Uhr bis 19:30 Uhr,https://www.keidenzeller-hof.de/,2026-12-04,confirmed,Seating window
+rest_1964,Keidenzeller Hof,6,2,arrival,18:30,19:30,Donnerstag bis Samstag:  Platzierungen von 18:30 Uhr bis 19:30 Uhr,https://www.keidenzeller-hof.de/,2026-12-04,confirmed,Seating window
+rest_1964,Keidenzeller Hof,6,1,arrival,12:00,13:00,Samstag: Platzierungen von 12:00 Uhr bis 13:00 Uhr,https://www.keidenzeller-hof.de/,2026-12-04,confirmed,Seating window
+rest_2079,Steins Traube,4,1,arrival,12:00,13:30,Reservation hours Thu - Sat 12:00 - 13:30,https://steins-traube.de/,2026-12-04,confirmed,Labelled reservation hours on the English homepage; no opening hours given
+rest_2079,Steins Traube,5,1,arrival,12:00,13:30,Reservation hours Thu - Sat 12:00 - 13:30,https://steins-traube.de/,2026-12-04,confirmed,Labelled reservation hours on the English homepage; no opening hours given
+rest_2079,Steins Traube,6,1,arrival,12:00,13:30,Reservation hours Thu - Sat 12:00 - 13:30,https://steins-traube.de/,2026-12-04,confirmed,Labelled reservation hours on the English homepage; no opening hours given
+rest_2079,Steins Traube,2,2,arrival,18:00,20:30,Reservation hours Tue - Sat 18:00 - 20:30,https://steins-traube.de/,2026-12-04,confirmed,Labelled reservation hours; no opening hours given
+rest_2079,Steins Traube,3,2,arrival,18:00,20:30,Reservation hours Tue - Sat 18:00 - 20:30,https://steins-traube.de/,2026-12-04,confirmed,Labelled reservation hours; no opening hours given
+rest_2079,Steins Traube,4,2,arrival,18:00,20:30,Reservation hours Tue - Sat 18:00 - 20:30,https://steins-traube.de/,2026-12-04,confirmed,Labelled reservation hours; no opening hours given
+rest_2079,Steins Traube,5,2,arrival,18:00,20:30,Reservation hours Tue - Sat 18:00 - 20:30,https://steins-traube.de/,2026-12-04,confirmed,Labelled reservation hours; no opening hours given
+rest_2079,Steins Traube,6,2,arrival,18:00,20:30,Reservation hours Tue - Sat 18:00 - 20:30,https://steins-traube.de/,2026-12-04,confirmed,Labelled reservation hours; no opening hours given
+rest_2079,Steins Traube,7,1,arrival,12:00,14:00,Reservation hours Sun 12:00 - 14:00,https://steins-traube.de/,2026-12-04,confirmed,Labelled reservation hours
+rest_2079,Steins Traube,7,2,arrival,17:00,19:00,Sun 12:00 - 14:00 | 17:00 - 19:00,https://steins-traube.de/,2026-12-04,confirmed,Labelled reservation hours

@@ -1,0 +1,4 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_2087,Teko by Lange Rodriguez,2023-10-01,month,Im Oktober 2023 eröffnet er das Restaurant Teko by Lange Rodriguez in Essen Rüttenscheid,https://www.teko-by-langerodriguez.de/,2026-12-04,confirmed,
+rest_2015,Nagaya,2003-01-01,year,Im Jahr 2003 eröffnete er sein erstes Restaurant in der Düsseldorfer Altstadt,https://yoshibynagaya.wixsite.com/nagayaduesseldorf,2026-12-04,confirmed,Moved to Klosterstrasse in 2009 (Mit dem Umzug des Restaurants NAGAYA in die Klosterstrasse im Jahr 2009).
+rest_2113,Yoshi by Nagaya,2017-01-01,year,"""Yoshi by Nagaya"" wurde im  2017 von Yoshizumi Nagaya ... eröffnet",https://yoshibynagaya.wixsite.com/nagayaduesseldorf/yoshi-by-nagaya,2026-12-04,unclear,"Shared homepage says 2016 eröffnete Nagaya sein zweites Restaurant, YOSHI. Conflict."

@@ -6,6 +6,26 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-12-05 — France and Germany facts for the concierge: features, hours, arrival times, prices, booking links, opening dates, bios (QA-627, QA-628)
+
+| | |
+|---|---|
+| Applied | 2026-12-05, to production, at the product owner's request ("Kan je bij doorgaan met het vullen van die bio, prijzen, openingstijden en data voor de concierge voor openstaande restaurants land voor land?", "Ga maar door met Frankrijk", bare amounts "Yes, count as euros" for each country, then "Yes, apply both"). Fourteen guarded transactions, no migration. Read back, Germany (339 restaurants): 1,832 features on 321; hours 560 slots on 109; 223 arrival-time rows; 1,363 prices on 277; 288 booking links; 34 opening dates; bios 315 → 327. France (654 restaurants): 2,482 features on 577 (4 existed); hours 1,579 slots on 187 (one restaurant had hours); 403 arrival-time rows on 55; 2,575 prices on 535, none outside EUR; 543 booking links; opening dates 1 → 69; bios 593 (1 existed). `restaurant_moods` now 2,432 rows |
+| Migration | none |
+| Data files | `supabase/data/enrichment/concierge/germany/` and `.../france/`: `RESEARCH_BRIEF.md`, `inputs/`, `staging/*.csv`, `state_20261204.csv` (production before the build), `build_imports_<country>_20261204.py`, `REVIEW.md`, `CATALOGUE_FINDINGS.md`, and the seven `prepared_*_<country>_20261204.sql` files |
+
+**Sources.** Every value from the venue's own site, menus and PDFs, read with Firecrawl by research agents (15 German batches, 27 French), merged and checked by the builder: allowed values, clock times, currencies, a source behind every filled cell. Identity by code and country, never by name. Nothing written where production already had a value.
+
+**Held back:** everything in each country's `REVIEW.md`. The French and German sites added traps the Benelux round did not have, each now a hold in the builder: midpoints and service windows written as opening hours, last-order times, seasonal hours, guide and press quotes, facts of the hotel rather than the restaurant, takeover dates read as openings, two prices for one menu, festive menus, and a menu plus wine total read as a pairing (now kind `other` with drinks included).
+
+**Tested before the write** on a local replay of every migration, seeded with each country's real codes: every file applied cleanly and a second run was refused.
+
+**Near miss.** The French opening-dates file was refused on production by its own guard: Chez Hugo (rest_4226) already had an opening date. The builder's state check compared against `t`/`true` while the state file says `True`, so it never skipped a restaurant with an existing value; the per-file guards caught it and nothing was overwritten. Fixed, rebuilt (only Chez Hugo dropped; the six files already applied were unchanged), then applied. Germany's state had no existing values, so its files were unaffected. Also caught on the replay before any write: an hours row with no weekday passed the check (`'' in '1234567'` is true in Python).
+
+**Found on the way, not changed:** QA-627, QA-628 and each country's `CATALOGUE_FINDINGS.md`.
+
+---
+
 # 2026-12-04 — Deep read and monument registers: facts for the new concierge moods (QA-626)
 
 | | |

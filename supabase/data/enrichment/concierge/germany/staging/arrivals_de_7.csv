@@ -1,0 +1,33 @@
+restaurant_code,name,weekday,slot,wording,first_time,last_time,quote,source_url,checked_on,certainty,notes
+rest_2014,Mühlenhelle,4,2,start,18:00,,Restaurant-Küchenzeiten · Do bis So ab 18.00 Uhr,https://www.muehlenhelle.de/,2026-12-04,confirmed,
+rest_2014,Mühlenhelle,5,2,start,18:00,,Restaurant-Küchenzeiten · Do bis So ab 18.00 Uhr,https://www.muehlenhelle.de/,2026-12-04,confirmed,
+rest_2014,Mühlenhelle,6,2,start,18:00,,Restaurant-Küchenzeiten · Do bis So ab 18.00 Uhr,https://www.muehlenhelle.de/,2026-12-04,confirmed,
+rest_2014,Mühlenhelle,7,2,start,18:00,,Restaurant-Küchenzeiten · Do bis So ab 18.00 Uhr,https://www.muehlenhelle.de/,2026-12-04,confirmed,
+rest_2074,Speiseberg,3,2,arrival,18:30,19:00,MITTWOCH – SAMSTAG / ANKUNFT Gäste: 18:30 – 19:00 Uhr / START 8-Gang-Menü: 19:15 Uhr,https://bergschenke-halle.com/speiseberg/,2026-12-04,confirmed,Menu start 19:15.
+rest_2074,Speiseberg,4,2,arrival,18:30,19:00,MITTWOCH – SAMSTAG / ANKUNFT Gäste: 18:30 – 19:00 Uhr / START 8-Gang-Menü: 19:15 Uhr,https://bergschenke-halle.com/speiseberg/,2026-12-04,confirmed,Menu start 19:15.
+rest_2074,Speiseberg,5,2,arrival,18:30,19:00,MITTWOCH – SAMSTAG / ANKUNFT Gäste: 18:30 – 19:00 Uhr / START 8-Gang-Menü: 19:15 Uhr,https://bergschenke-halle.com/speiseberg/,2026-12-04,confirmed,Menu start 19:15.
+rest_2074,Speiseberg,6,2,arrival,18:30,19:00,MITTWOCH – SAMSTAG / ANKUNFT Gäste: 18:30 – 19:00 Uhr / START 8-Gang-Menü: 19:15 Uhr,https://bergschenke-halle.com/speiseberg/,2026-12-04,confirmed,Menu start 19:15.
+rest_0198,100/200 Kitchen,1,2,start,18:30,,Öffnungszeiten Donnerstag bis Montag ab 18:30 Uhr,https://www.100200.kitchen/,2026-12-04,confirmed,
+rest_0198,100/200 Kitchen,4,2,start,18:30,,Öffnungszeiten Donnerstag bis Montag ab 18:30 Uhr,https://www.100200.kitchen/,2026-12-04,confirmed,
+rest_0198,100/200 Kitchen,5,2,start,18:30,,Öffnungszeiten Donnerstag bis Montag ab 18:30 Uhr,https://www.100200.kitchen/,2026-12-04,confirmed,
+rest_0198,100/200 Kitchen,6,2,start,18:30,,Öffnungszeiten Donnerstag bis Montag ab 18:30 Uhr,https://www.100200.kitchen/,2026-12-04,confirmed,
+rest_0198,100/200 Kitchen,7,2,start,18:30,,Öffnungszeiten Donnerstag bis Montag ab 18:30 Uhr,https://www.100200.kitchen/,2026-12-04,confirmed,
+rest_1922,GLORIE,1,2,start,18:30,,Öffnungszeiten Donnerstag bis Montag ab 18:30 Uhr,https://www.glorie.kitchen/,2026-12-04,confirmed,
+rest_1922,GLORIE,4,2,start,18:30,,Öffnungszeiten Donnerstag bis Montag ab 18:30 Uhr,https://www.glorie.kitchen/,2026-12-04,confirmed,
+rest_1922,GLORIE,5,2,start,18:30,,Öffnungszeiten Donnerstag bis Montag ab 18:30 Uhr,https://www.glorie.kitchen/,2026-12-04,confirmed,
+rest_1922,GLORIE,6,2,start,18:30,,Öffnungszeiten Donnerstag bis Montag ab 18:30 Uhr,https://www.glorie.kitchen/,2026-12-04,confirmed,
+rest_1922,GLORIE,7,2,start,18:30,,Öffnungszeiten Donnerstag bis Montag ab 18:30 Uhr,https://www.glorie.kitchen/,2026-12-04,confirmed,
+rest_1967,Koer,1,2,start,18:00,,"Montag, Donnerstag: ab 18:00 Uhr / Freitag, Samstag: ab 18:00 Uhr",https://www.koer-hamburg.de/,2026-12-04,confirmed,
+rest_1967,Koer,4,2,start,18:00,,"Montag, Donnerstag: ab 18:00 Uhr / Freitag, Samstag: ab 18:00 Uhr",https://www.koer-hamburg.de/,2026-12-04,confirmed,
+rest_1967,Koer,5,2,start,18:00,,"Montag, Donnerstag: ab 18:00 Uhr / Freitag, Samstag: ab 18:00 Uhr",https://www.koer-hamburg.de/,2026-12-04,confirmed,
+rest_1967,Koer,6,2,start,18:00,,"Montag, Donnerstag: ab 18:00 Uhr / Freitag, Samstag: ab 18:00 Uhr",https://www.koer-hamburg.de/,2026-12-04,confirmed,
+rest_0181,The Table Kevin Fehling,2,2,start,19:00,20:00,Dienstag bis Samstag Reservierungszeiten 19:00 und 20:00 Uhr,https://the-table-hamburg.de/reservierungen/,2026-12-04,confirmed,Two fixed seatings at 19:00 and 20:00; Einlass 15 minutes before.
+rest_0181,The Table Kevin Fehling,3,2,start,19:00,20:00,Dienstag bis Samstag Reservierungszeiten 19:00 und 20:00 Uhr,https://the-table-hamburg.de/reservierungen/,2026-12-04,confirmed,Two fixed seatings at 19:00 and 20:00; Einlass 15 minutes before.
+rest_0181,The Table Kevin Fehling,4,2,start,19:00,20:00,Dienstag bis Samstag Reservierungszeiten 19:00 und 20:00 Uhr,https://the-table-hamburg.de/reservierungen/,2026-12-04,confirmed,Two fixed seatings at 19:00 and 20:00; Einlass 15 minutes before.
+rest_0181,The Table Kevin Fehling,5,2,start,19:00,20:00,Dienstag bis Samstag Reservierungszeiten 19:00 und 20:00 Uhr,https://the-table-hamburg.de/reservierungen/,2026-12-04,confirmed,Two fixed seatings at 19:00 and 20:00; Einlass 15 minutes before.
+rest_0181,The Table Kevin Fehling,6,2,start,19:00,20:00,Dienstag bis Samstag Reservierungszeiten 19:00 und 20:00 Uhr,https://the-table-hamburg.de/reservierungen/,2026-12-04,confirmed,Two fixed seatings at 19:00 and 20:00; Einlass 15 minutes before.
+rest_1935,Handwerk,3,2,start,18:00,,Mittwoch bis Sonntag ab 18 Uhr.,https://www.handwerk-hannover.com,2026-12-04,confirmed,
+rest_1935,Handwerk,4,2,start,18:00,,Mittwoch bis Sonntag ab 18 Uhr.,https://www.handwerk-hannover.com,2026-12-04,confirmed,
+rest_1935,Handwerk,5,2,start,18:00,,Mittwoch bis Sonntag ab 18 Uhr.,https://www.handwerk-hannover.com,2026-12-04,confirmed,
+rest_1935,Handwerk,6,2,start,18:00,,Mittwoch bis Sonntag ab 18 Uhr.,https://www.handwerk-hannover.com,2026-12-04,confirmed,
+rest_1935,Handwerk,7,2,start,18:00,,Mittwoch bis Sonntag ab 18 Uhr.,https://www.handwerk-hannover.com,2026-12-04,confirmed,

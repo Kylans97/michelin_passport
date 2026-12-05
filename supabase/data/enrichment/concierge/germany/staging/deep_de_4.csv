@@ -1,0 +1,39 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_2118,Zur Tant,view,water,text,Das Restaurant Zur Tant mit einem herrlichen Rheinblick von allen Plätzen des Restaurants,https://www.zurtant.de/,2026-12-04,
+rest_2081,Sterneck,view,water,text,genussvolles Erlebnis mit weitem Panoramablick auf Nordsee und Wattenmeer,https://badhotel-sternhagen.de/kulinarik/restaurants/sternerestaurant-sterneck,2026-12-04,
+rest_2081,Sterneck,dogs_welcome,no,text,"Bitte haben Sie Verständnis, dass wir Hunde in diesem Restaurant leider nicht empfangen können.",https://badhotel-sternhagen.de/kulinarik/restaurants/sternerestaurant-sterneck,2026-12-04,
+rest_2081,Sterneck,has_rooms,yes,text,Die Zimmer und Suiten des Badhotel Sternhagen verbinden hanseatische Eleganz mit maritimem Komfort.,https://www.badhotel-sternhagen.de/,2026-12-04,Restaurant inside the hotel
+rest_2023,OX,,,,,,2026-12-04,Site states no qualifying fact in its own words; terrace appears only in a quoted Guide MICHELIN text
+rest_1968,Kucher's Gourmet,dogs_welcome,no,text,"Bitte haben Sie Verständnis dafür, dass Hunde in unserem Gourmet Restaurant nicht erlaubt sind.",https://www.kucherslandhotel.de/genuss-restaurant-eifel/michelin-sterne-restaurant/,2026-12-04,
+rest_1968,Kucher's Gourmet,has_rooms,yes,text,Kombinieren Sie Ihre Genuss.Momente mit einer Übernachtung,https://www.kucherslandhotel.de/genuss-restaurant-eifel/,2026-12-04,Restaurant is in Kucher's Landhotel
+rest_1901,edl.eins,view,city,text,Feiert eure Hochzeit über den Dächern Deggendorfs! ... Genießt den Panoramablick über Deggendorf,https://www.edleins.de/hochzeitslocation-deggendorf/,2026-12-04,Stated on the wedding page
+rest_0194,L.A. Jordan,dogs_welcome,no,text,Aufgrund unserer Hygienestandards sind Hunde nicht gestattet.,https://www.ketschauer-hof.com/kulinarik/restaurant-l-a-jordan/,2026-12-04,
+rest_0194,L.A. Jordan,wine_by_glass,yes,text,Wer hingegen lieber zu einem Glas Wein einzelne Gänge à la carte wählen möchte,https://www.ketschauer-hof.com/kulinarik/restaurant-l-a-jordan/,2026-12-04,In the L.A. Jordan Lounge
+rest_0194,L.A. Jordan,has_rooms,yes,text,[Hotel] Ketschauer Hof,https://www.ketschauer-hof.com/kulinarik/restaurant-l-a-jordan/,2026-12-04,Restaurant is part of the Ketschauer Hof hotel; site navigation links its hotel page
+rest_2060,Schwarzer Hahn,has_rooms,yes,text,"Hotel & Restaurant Deidesheimer Hof – Deidesheim, Deutschland",https://www.deidesheimerhof.de/de/restaurants/schwarzer-hahn,2026-12-04,
+rest_1869,BjörnsOx,,,,,https://www.rhoener-botschaft.de/,2026-12-04,"CLOSED: the site states insolvency proceedings against Rhöner Botschaft GmbH opened on 1 December 2026 and business has ceased; Genusshotel SaxenHof, restaurants WohnZimmer and BjoernsOx and EdenSpa are closed, no new reservations, existing bookings void."
+rest_2030,Porte Neuf,,,,,https://www.porteneuf.de/,2026-12-04,Site states no qualifying fact in words
+rest_2022,Ostseelounge,view,water,text,In exklusiver Atmosphäre mit Blick auf die Ostsee erleben Sie die kreative Handschrift,https://www.strandhotel-duenenmeer.de/kulinarik/ostseeloungeimduenenmeer/,2026-12-04,
+rest_2022,Ostseelounge,children_welcome,no,text,Reservierungszeiten 3-Gang-Menü: 18:00 Uhr bis 20:30 Uhr – Adults Only,https://www.strandhotel-duenenmeer.de/kulinarik/ostseeloungeimduenenmeer/,2026-12-04,
+rest_2022,Ostseelounge,own_produce,yes,text,inspiriert von frischen Kräutern aus dem hauseigenen Kräuterbeet,https://www.strandhotel-duenenmeer.de/kulinarik/ostseeloungeimduenenmeer/,2026-12-04,Herb bed only
+rest_2022,Ostseelounge,has_rooms,yes,text,Gourmetrestaurant Ostseelounge ... bei einem traumhaften Ausblick über das Meer am Strandhotel Dünenmeer,https://www.strandhotel-duenenmeer.de/kulinarik/ostseeloungeimduenenmeer/,2026-12-04,Restaurant inside the hotel
+rest_1894,die burg - fine dining,has_rooms,yes,text,"schlafen: zimmer, übernachtungs angebote",https://www.burg-aasen.de/reservieren/,2026-12-04,Site navigation offers zimmer buchen
+rest_0195,Ösch Noir,dogs_welcome,no,text,"Bitte beachten Sie, dass Hunde nicht gestattet sind.",https://www.oeschberghof.com/restaurants-bars/oesch-noir,2026-12-04,
+rest_0195,Ösch Noir,wine_by_glass,yes,text,"Michael Häni schenkt regelmäßig Raritäten wie Petrus, Romanée Conti und Masseto glasweise aus.",https://www.oeschberghof.com/restaurants-bars/oesch-noir,2026-12-04,
+rest_0195,Ösch Noir,has_rooms,yes,text,in eine grenzenlose Welt der Genüsse im Severin*s Resort & Spa Öschberghof,https://www.oeschberghof.com/restaurants-bars/oesch-noir,2026-12-04,Restaurant inside the resort
+rest_1923,Goldener Anker,dogs_welcome,yes,text,Hunde sind bei uns ausdrücklich willkommen – wir freuen uns über jeden vierbeinigen Gast.,https://www.goldeneranker.info/,2026-12-04,
+rest_2047,Rosin,dogs_welcome,no,text,"Wir bitten um Verständnis, dass Hunde bei uns nicht gestattet sind.",https://www.frankrosin.de/,2026-12-04,
+rest_2047,Rosin,wine_by_glass,yes,text,Menüpreis 175 € mit glasweiser Wein- oder alkoholfreier Begleitung,https://www.frankrosin.de/restaurant-rosin/speisekarte,2026-12-04,
+rest_2061,SchwarzGold,open_kitchen,yes,text,Qualität und Frische in der offenen Küche,https://schwarzgold-dortmund.de/faq,2026-12-04,
+rest_2061,SchwarzGold,wheelchair_access,yes,text,Sowohl das Restaurant als auch die Bar im SchwarzGold sind barrierefrei.,https://schwarzgold-dortmund.de/faq,2026-12-04,
+rest_2061,SchwarzGold,dress_code,casual,text,"Dresscode: Komm‘, wie du bist!",https://schwarzgold-dortmund.de/faq,2026-12-04,
+rest_2061,SchwarzGold,own_produce,yes,text,erzeugen wir einige unserer Lebensmittel im Aquaponik-Verfahren direkt hier vor Ort auf der Kokerei Hansa,https://schwarzgold-dortmund.de/,2026-12-04,Aquaponics on site
+rest_0178,Waldhotel Sonnora,has_rooms,yes,text,Unsere neu gestalteten und komfortablen Zimmer laden Sie ein den Charme des Sonnora länger zu genießen.,https://www.hotel-sonnora.de/,2026-12-04,
+rest_1904,elements,wheelchair_access,yes,text,Unser Restaurant ist barrierefrei und bietet Gästen mit eingeschränkter Mobilität einen entsprechenden Sanitärraum.,https://www.restaurant-elements.de/,2026-12-04,
+rest_1921,Genuss-Atelier,dinner_minutes,180,text,A dining experience with us takes approximately 3 to 3.5 hours.,https://genuss-atelier.net/en/pages/speisekarte,2026-12-04,Stated as 3 to 3.5 hours; lower bound used
+rest_1941,Heiderand,,,,,https://www.heiderand.restaurant/restaurant,2026-12-04,Site states no qualifying fact in words
+rest_1895,DIE GOURMET STUBE im Gasthaus Hummel,dogs_welcome,no,text,Hunde sind in der Gourmetstube nicht erlaubt.,https://gasthaushummel.de/die-gourmet-stube,2026-12-04,
+rest_1895,DIE GOURMET STUBE im Gasthaus Hummel,has_rooms,yes,text,Bei uns warten vier voll ausgestattete Gästezimmer mit Platz für bis zu vier Personen.,https://gasthaushummel.de/journal,2026-12-04,
+rest_2011,Mod by Sven Nöthel,,,,,https://www.mod-dining.com/,2026-12-04,Site states no qualifying fact in words
+rest_1844,1876 Daniel Dal-Ben,,,,,https://1876.restaurant/,2026-12-04,Site states no qualifying fact in words beyond the terrace (a features column)
+rest_1849,Agata's,,,,,https://www.agatas.de/cms/,2026-12-04,Site states no qualifying fact in words

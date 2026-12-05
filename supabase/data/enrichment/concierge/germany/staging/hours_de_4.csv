@@ -1,0 +1,60 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_2118,Zur Tant,5,1,12:00,15:00,https://www.zurtant.de/,2026-12-04,confirmed,Site: 12.00 bis 13.30 Uhr (Restaurant geschlossen ab 15 Uhr); last orders 13:30
+rest_2118,Zur Tant,5,2,18:00,22:00,https://www.zurtant.de/,2026-12-04,confirmed,Site: 18.00 bis 20.30 Uhr (Restaurant geschlossen ab 22 Uhr); last orders 20:30
+rest_2118,Zur Tant,6,1,12:00,15:00,https://www.zurtant.de/,2026-12-04,confirmed,Site: 12.00 bis 13.30 Uhr (Restaurant geschlossen ab 15 Uhr); last orders 13:30
+rest_2118,Zur Tant,6,2,18:00,22:00,https://www.zurtant.de/,2026-12-04,confirmed,Site: 18.00 bis 20.30 Uhr (Restaurant geschlossen ab 22 Uhr); last orders 20:30
+rest_2118,Zur Tant,7,1,12:00,15:00,https://www.zurtant.de/,2026-12-04,confirmed,Site: 12.00 bis 13.30 Uhr (Restaurant geschlossen ab 15 Uhr); last orders 13:30
+rest_2118,Zur Tant,7,2,18:00,22:00,https://www.zurtant.de/,2026-12-04,confirmed,Site: 18.00 bis 20.30 Uhr (Restaurant geschlossen ab 22 Uhr); last orders 20:30
+rest_2118,Zur Tant,1,1,12:00,15:00,https://www.zurtant.de/,2026-12-04,confirmed,Site: 12.00 bis 13.30 Uhr (Restaurant geschlossen ab 15 Uhr); last orders 13:30
+rest_2118,Zur Tant,1,2,18:00,22:00,https://www.zurtant.de/,2026-12-04,confirmed,Site: 18.00 bis 20.30 Uhr (Restaurant geschlossen ab 22 Uhr); last orders 20:30
+rest_2081,Sterneck,3,2,18:00,00:00,https://badhotel-sternhagen.de/kulinarik/restaurants/sternerestaurant-sterneck,2026-12-04,confirmed,Site prints 18:00 Uhr bis 24:00 Uhr; kitchen orders 18:00 to 20:00
+rest_2081,Sterneck,4,2,18:00,00:00,https://badhotel-sternhagen.de/kulinarik/restaurants/sternerestaurant-sterneck,2026-12-04,confirmed,Site prints 18:00 Uhr bis 24:00 Uhr; kitchen orders 18:00 to 20:00
+rest_2081,Sterneck,5,2,18:00,00:00,https://badhotel-sternhagen.de/kulinarik/restaurants/sternerestaurant-sterneck,2026-12-04,confirmed,Site prints 18:00 Uhr bis 24:00 Uhr; kitchen orders 18:00 to 20:00
+rest_2081,Sterneck,6,1,13:00,17:00,https://badhotel-sternhagen.de/kulinarik/restaurants/sternerestaurant-sterneck,2026-12-04,confirmed,Kitchen orders 13:00 to 14:00
+rest_2081,Sterneck,6,2,18:00,00:00,https://badhotel-sternhagen.de/kulinarik/restaurants/sternerestaurant-sterneck,2026-12-04,confirmed,Site prints 18:00 Uhr bis 24:00 Uhr; kitchen orders 18:00 to 20:00
+rest_2023,OX,,,,,https://ox-restaurant.de/kontakt/,2026-12-04,unclear,Conflicting hours on the site: pop-up events Fr. bis Sa. 18.30 bis 24.00 Uhr (homepage and contact) and an older block Mi. bis Sa. 18.00 bis 24.00 Uhr on the contact page. Restaurant currently runs only as a ticketed pop-up after water damage.
+rest_1968,Kucher's Gourmet,,,,,https://www.kucherslandhotel.de/genuss-restaurant-eifel/,2026-12-04,confirmed,Site gives only reservation times: Mittwoch bis Samstag 17:30 Uhr bis 19:00 Uhr; see arrivals
+rest_1901,edl.eins,,,,,https://www.edleins.de/gourmetrestaurant/,2026-12-04,confirmed,Site prints only a start time: Mi. bis Sa. ab 18:30 Uhr; no closing time
+rest_0194,L.A. Jordan,,,,,https://www.ketschauer-hof.com/kulinarik/restaurant-l-a-jordan/,2026-12-04,confirmed,"Conflicting times on one page: Mi bis Sa 18.30 bis 22 Uhr, yet Restaurant schließt um 24 Uhr; last seating 19.30 (lounge 21.00). Closing time left empty; see arrivals."
+rest_2060,Schwarzer Hahn,,,,,https://www.deidesheimerhof.de/de/restaurants/schwarzer-hahn,2026-12-04,confirmed,"Site prints only a start time: Donnerstags bis Samstags ab 18.00 Uhr; Winterferien Januar, Sommerferien Anfang Juli bis Ende August"
+rest_1869,BjörnsOx,,,,,https://www.rhoener-botschaft.de/,2026-12-04,unclear,"CLOSED: the site states insolvency proceedings against Rhöner Botschaft GmbH opened on 1 December 2026 and business has ceased; Genusshotel SaxenHof, restaurants WohnZimmer and BjoernsOx and EdenSpa are closed, no new reservations, existing bookings void."
+rest_2030,Porte Neuf,2,2,18:00,22:00,https://www.porteneuf.de/,2026-12-04,confirmed,
+rest_2030,Porte Neuf,3,2,18:00,22:00,https://www.porteneuf.de/,2026-12-04,confirmed,
+rest_2030,Porte Neuf,4,2,18:00,22:00,https://www.porteneuf.de/,2026-12-04,confirmed,
+rest_2030,Porte Neuf,5,2,18:00,22:00,https://www.porteneuf.de/,2026-12-04,confirmed,
+rest_2030,Porte Neuf,6,2,18:00,22:00,https://www.porteneuf.de/,2026-12-04,confirmed,
+rest_2022,Ostseelounge,,,,,https://www.strandhotel-duenenmeer.de/kulinarik/gourmetrestaurantostseelounge/,2026-12-04,confirmed,Site prints only a start time: immer Mittwoch bis Samstag ab 18.00 Uhr; see arrivals
+rest_1894,die burg - fine dining,,,,,https://www.burg-aasen.de/zeiten/,2026-12-04,confirmed,Site gives only kitchen order times: Fine Dining Mittwoch bis Samstag 18 bis 20 Uhr (Küchenannahme); see arrivals. Mondays closed.
+rest_0195,Ösch Noir,,,,,https://www.oeschberghof.com/restaurants-bars/oesch-noir,2026-12-04,confirmed,"Site prints only a start time: Mittwoch bis Samstag ab 19.00 Uhr, letzte Bestellannahme 20.00 Uhr; see arrivals"
+rest_1923,Goldener Anker,3,2,18:00,23:00,https://www.goldeneranker.info/kontakt,2026-12-04,confirmed,
+rest_1923,Goldener Anker,4,2,18:00,23:00,https://www.goldeneranker.info/kontakt,2026-12-04,confirmed,
+rest_1923,Goldener Anker,5,2,18:00,23:00,https://www.goldeneranker.info/kontakt,2026-12-04,confirmed,
+rest_1923,Goldener Anker,6,2,18:00,23:00,https://www.goldeneranker.info/kontakt,2026-12-04,confirmed,
+rest_2047,Rosin,,,,,https://www.frankrosin.de/,2026-12-04,confirmed,Site prints only a start time: Dienstags bis samstags ab 18 Uhr geöffnet
+rest_2061,SchwarzGold,,,,,https://schwarzgold-dortmund.de/,2026-12-04,confirmed,"Site gives Mittwoch bis Samstag with only start times: Aperitif ab 18:00 Uhr, Menü ab 18:30 Uhr; no closing time; see arrivals"
+rest_0178,Waldhotel Sonnora,,,,,https://hotel-sonnora.de/kontakt/,2026-12-04,confirmed,"Site gives days and order times only: Donnerstag abends, Freitag bis Sonntag mittags und abends; see arrivals"
+rest_1904,elements,3,2,18:00,22:00,https://www.restaurant-elements.de/,2026-12-04,confirmed,Fine dining restaurant; DELI & LOUNGE separately Tue to Sat 12 to 22
+rest_1904,elements,4,2,18:00,22:00,https://www.restaurant-elements.de/,2026-12-04,confirmed,Fine dining restaurant; DELI & LOUNGE separately Tue to Sat 12 to 22
+rest_1904,elements,5,2,18:00,22:00,https://www.restaurant-elements.de/,2026-12-04,confirmed,Fine dining restaurant; DELI & LOUNGE separately Tue to Sat 12 to 22
+rest_1904,elements,6,2,18:00,22:00,https://www.restaurant-elements.de/,2026-12-04,confirmed,Fine dining restaurant; DELI & LOUNGE separately Tue to Sat 12 to 22
+rest_1921,Genuss-Atelier,2,2,17:00,23:00,https://genuss-atelier.net/en/pages/speisekarte,2026-12-04,confirmed,Kitchen closes 21:00
+rest_1921,Genuss-Atelier,3,2,17:00,23:00,https://genuss-atelier.net/en/pages/speisekarte,2026-12-04,confirmed,Kitchen closes 21:00
+rest_1921,Genuss-Atelier,4,2,17:00,23:00,https://genuss-atelier.net/en/pages/speisekarte,2026-12-04,confirmed,Kitchen closes 21:00
+rest_1921,Genuss-Atelier,5,2,17:00,23:00,https://genuss-atelier.net/en/pages/speisekarte,2026-12-04,confirmed,Kitchen closes 21:00
+rest_1921,Genuss-Atelier,6,1,12:00,15:30,https://genuss-atelier.net/en/pages/speisekarte,2026-12-04,confirmed,Saturday lunch
+rest_1921,Genuss-Atelier,6,2,17:00,23:00,https://genuss-atelier.net/en/pages/speisekarte,2026-12-04,confirmed,Kitchen closes 21:00
+rest_1941,Heiderand,3,2,18:00,22:30,https://www.heiderand.restaurant/restaurant,2026-12-04,confirmed,
+rest_1941,Heiderand,4,2,18:00,22:30,https://www.heiderand.restaurant/restaurant,2026-12-04,confirmed,
+rest_1941,Heiderand,5,2,18:00,22:30,https://www.heiderand.restaurant/restaurant,2026-12-04,confirmed,
+rest_1941,Heiderand,6,2,18:00,22:30,https://www.heiderand.restaurant/restaurant,2026-12-04,confirmed,
+rest_1941,Heiderand,7,2,18:00,22:30,https://www.heiderand.restaurant/restaurant,2026-12-04,confirmed,
+rest_1895,DIE GOURMET STUBE im Gasthaus Hummel,4,2,18:30,23:30,https://gasthaushummel.de/die-gourmet-stube,2026-12-04,confirmed,Reservations at 18:30 or 19:00
+rest_1895,DIE GOURMET STUBE im Gasthaus Hummel,5,2,18:30,23:30,https://gasthaushummel.de/die-gourmet-stube,2026-12-04,confirmed,Reservations at 18:30 or 19:00
+rest_1895,DIE GOURMET STUBE im Gasthaus Hummel,6,2,18:30,23:30,https://gasthaushummel.de/die-gourmet-stube,2026-12-04,confirmed,Reservations at 18:30 or 19:00
+rest_1895,DIE GOURMET STUBE im Gasthaus Hummel,7,2,18:00,23:00,https://gasthaushummel.de/die-gourmet-stube,2026-12-04,confirmed,Reservations at 18:30 or 19:00
+rest_2011,Mod by Sven Nöthel,,,,,https://www.mod-dining.com/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 18:00 Uhr; Sun to Tue Kreativpause
+rest_1844,1876 Daniel Dal-Ben,3,2,18:45,23:00,https://1876.restaurant/,2026-12-04,confirmed,
+rest_1844,1876 Daniel Dal-Ben,4,2,18:45,23:00,https://1876.restaurant/,2026-12-04,confirmed,
+rest_1844,1876 Daniel Dal-Ben,5,2,18:45,23:30,https://1876.restaurant/,2026-12-04,confirmed,
+rest_1844,1876 Daniel Dal-Ben,6,2,18:45,23:30,https://1876.restaurant/,2026-12-04,confirmed,
+rest_1849,Agata's,,,,,https://www.agatas.de/cms/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag: ab 18 Uhr

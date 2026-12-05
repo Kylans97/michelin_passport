@@ -1,0 +1,102 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1947,Hupperts,dinner_menu,Menü 5 Gänge,144,€,5,,,set menu,https://www.hupperts-restaurant.de/abendkarte.html,2026-12-04,confirmed,
+rest_1947,Hupperts,dinner_menu,Menü 6 Gänge,154,€,6,,,set menu,https://www.hupperts-restaurant.de/abendkarte.html,2026-12-04,confirmed,
+rest_1978,Laesâ,dinner_menu,Menü 6 Gänge,185,EUR,6,,no,set menu,https://www.laesa.de/essen,2026-12-04,confirmed,"Printed as ""Euro""."
+rest_1978,Laesâ,dinner_menu,Menü 5 Gänge,170,EUR,5,,no,set menu,https://www.laesa.de/essen,2026-12-04,confirmed,"Printed as ""Euro""."
+rest_1978,Laesâ,dinner_menu,Menü 4 Gänge,160,EUR,4,,no,set menu,https://www.laesa.de/essen,2026-12-04,confirmed,"Printed as ""Euro""."
+rest_1978,Laesâ,pairing,Getränkebegleitung 6 Gänge,130,EUR,6,,yes,drinks pairing,https://www.laesa.de/essen,2026-12-04,confirmed,"Printed as ""Euro""."
+rest_1978,Laesâ,pairing,Getränkebegleitung 5 Gänge,115,EUR,5,,yes,drinks pairing,https://www.laesa.de/essen,2026-12-04,confirmed,"Printed as ""Euro""."
+rest_1978,Laesâ,pairing,Getränkebegleitung 4 Gänge,105,EUR,4,,yes,drinks pairing,https://www.laesa.de/essen,2026-12-04,confirmed,"Printed as ""Euro""."
+rest_1978,Laesâ,pairing,Alkoholfreie Getränkebegleitung 6 Gänge,105,EUR,6,,yes,non-alcoholic pairing,https://www.laesa.de/essen,2026-12-04,confirmed,"Printed as ""Euro""."
+rest_1978,Laesâ,pairing,Alkoholfreie Getränkebegleitung 5 Gänge,90,EUR,5,,yes,non-alcoholic pairing,https://www.laesa.de/essen,2026-12-04,confirmed,"Printed as ""Euro""."
+rest_1978,Laesâ,pairing,Alkoholfreie Getränkebegleitung 4 Gänge,80,EUR,4,,yes,non-alcoholic pairing,https://www.laesa.de/essen,2026-12-04,confirmed,"Printed as ""Euro""."
+rest_0225,Speisemeisterei,pairing,Weinreise,133,EUR,,,yes,wine pairing,https://www.speisemeisterei.de/de/kulinarik,2026-12-04,confirmed,"Written in words: ""Einhundertdreiunddreißig Euro"". Menu price itself not published."
+rest_0225,Speisemeisterei,pairing,Alkoholfreie Begleitung,85,EUR,,,yes,non-alcoholic pairing,https://www.speisemeisterei.de/de/kulinarik,2026-12-04,confirmed,"Written in words: ""Fünfundachtzig Euro""."
+rest_2108,Wielandshöhe,lunch_menu,Menü mittags 4 Gänge,130,none,4,,,set menu,https://wielandshoehe.de/wp-content/uploads/Speisekarte-1.pdf,2026-12-04,confirmed,"Printed ""4 GÄNGE 130.–""."
+rest_2108,Wielandshöhe,dinner_menu,Menü abends 5 Gänge ohne Käse,150,none,5,,,set menu,https://wielandshoehe.de/wp-content/uploads/Speisekarte-1.pdf,2026-12-04,confirmed,"Printed ""5 GÄNGE OHNE KÄSE 150.–""."
+rest_2108,Wielandshöhe,dinner_menu,Menü abends 6 Gänge,160,none,6,,,set menu,https://wielandshoehe.de/wp-content/uploads/Speisekarte-1.pdf,2026-12-04,confirmed,"Printed ""6 GÄNGE 160.–""."
+rest_2119,ZUR WEINSTEIGE,dinner_menu,Signature Menü 6 Gänge,189,€,6,,no,set menu,https://www.zur-weinsteige.de/speisekarte,2026-12-04,confirmed,
+rest_2119,ZUR WEINSTEIGE,pairing,Weinbegleitung zum 6-Gänge Menü,89,€,6,,yes,wine pairing,https://www.zur-weinsteige.de/speisekarte,2026-12-04,confirmed,"""vom Sommelier kommentiert"""
+rest_2119,ZUR WEINSTEIGE,dinner_menu,Signature Menü 5 Gänge ohne Schwein,169,€,5,,no,set menu,https://www.zur-weinsteige.de/speisekarte,2026-12-04,confirmed,
+rest_2119,ZUR WEINSTEIGE,pairing,Weinbegleitung zum 5-Gänge Menü,79,€,5,,yes,wine pairing,https://www.zur-weinsteige.de/speisekarte,2026-12-04,confirmed,
+rest_2119,ZUR WEINSTEIGE,dinner_menu,Vegetarisches Menü 6 Gänge,185,€,6,,no,set menu,https://www.zur-weinsteige.de/speisekarte,2026-12-04,confirmed,Wine pairing 89 € as for the signature menu.
+rest_2119,ZUR WEINSTEIGE,dinner_menu,Vegetarisches Menü 5 Gänge ohne Pilz-Maultasche,165,€,5,,no,set menu,https://www.zur-weinsteige.de/speisekarte,2026-12-04,confirmed,Wine pairing 79 €.
+rest_2119,ZUR WEINSTEIGE,other,Kinder-Menü 3 Gänge (3-10 J),39,€,3,,,kids menu,https://www.zur-weinsteige.de/speisekarte,2026-12-04,confirmed,55 € for ages 11 to 14.
+rest_0227,Söl'ring Hof,dinner_menu,Degustationsmenü,319,€,,,no,tasting menu,https://www.soelring-hof.de/gourmetrestaurant-sylt/sylt-2-sterne-restaurant/,2026-12-04,confirmed,Winter menu; optional extra courses priced separately.
+rest_0228,Oswald's Gourmetstube,dinner_menu,"Menü 5 Gänge (ohne Petitesse, Käse und Pre-Dessert)",219,€,5,,no,set menu,https://www.hotel-oswald.de/de/gourmet/oswalds-gourmetstube.html,2026-12-04,confirmed,
+rest_0228,Oswald's Gourmetstube,dinner_menu,Menü 8 Gänge,259,€,8,,no,set menu,https://www.hotel-oswald.de/de/gourmet/oswalds-gourmetstube.html,2026-12-04,confirmed,
+rest_0228,Oswald's Gourmetstube,pairing,Weinbegleitung Sommelier-Sélection 6 Weine,119,€,,,yes,"wine pairing, 0.1 l per glass",https://www.hotel-oswald.de/de/gourmet/oswalds-gourmetstube.html,2026-12-04,confirmed,"Also 2 wines 48, 3 wines 68, 4 wines 84, 5 wines 104 €."
+rest_0228,Oswald's Gourmetstube,pairing,Alkoholfreie Begleitung 8 Drinks,84,€,,,yes,non-alcoholic pairing,https://www.hotel-oswald.de/de/gourmet/oswalds-gourmetstube.html,2026-12-04,confirmed,Scaled from 2 drinks 24 € to 8 drinks 84 €.
+rest_2021,Orangerie,dinner_menu,Orangerie Menü 4 Gänge,145,€,4,,no,set menu,https://www.orangerie-timmendorfer-strand.de/de/speisekarte-orangerie,2026-12-04,confirmed,
+rest_2021,Orangerie,pairing,Weinbegleitung 4-Gang-Menü,69,€,4,,yes,"wine pairing, surcharge on menu",https://www.orangerie-timmendorfer-strand.de/de/speisekarte-orangerie,2026-12-04,confirmed,"Printed as ""+69 €""."
+rest_2021,Orangerie,pairing,Alkoholfreie Getränke-Begleitung 4-Gang-Menü,49,€,4,,yes,"non-alcoholic pairing, surcharge on menu",https://www.orangerie-timmendorfer-strand.de/de/speisekarte-orangerie,2026-12-04,confirmed,"Printed as ""+49 €""."
+rest_2021,Orangerie,dinner_menu,Orangerie Menü 5 Gänge,160,€,5,,no,set menu,https://www.orangerie-timmendorfer-strand.de/de/speisekarte-orangerie,2026-12-04,confirmed,
+rest_2021,Orangerie,pairing,Weinbegleitung 5-Gang-Menü,79,€,5,,yes,"wine pairing, surcharge on menu",https://www.orangerie-timmendorfer-strand.de/de/speisekarte-orangerie,2026-12-04,confirmed,"Printed as ""+79 €""."
+rest_2021,Orangerie,pairing,Alkoholfreie Getränke-Begleitung 5-Gang-Menü,59,€,5,,yes,"non-alcoholic pairing, surcharge on menu",https://www.orangerie-timmendorfer-strand.de/de/speisekarte-orangerie,2026-12-04,confirmed,"Printed as ""+59 €""."
+rest_2021,Orangerie,dinner_menu,Orangerie Menü 6 Gänge,175,€,6,,no,set menu,https://www.orangerie-timmendorfer-strand.de/de/speisekarte-orangerie,2026-12-04,confirmed,
+rest_2021,Orangerie,pairing,Weinbegleitung 6-Gang-Menü,89,€,6,,yes,"wine pairing, surcharge on menu",https://www.orangerie-timmendorfer-strand.de/de/speisekarte-orangerie,2026-12-04,confirmed,"Printed as ""+89 €""."
+rest_2021,Orangerie,pairing,Alkoholfreie Getränke-Begleitung 6-Gang-Menü,69,€,6,,yes,"non-alcoholic pairing, surcharge on menu",https://www.orangerie-timmendorfer-strand.de/de/speisekarte-orangerie,2026-12-04,confirmed,"Printed as ""+69 €""."
+rest_2021,Orangerie,dinner_menu,Orangerie Menü 7 Gänge,190,€,7,,no,set menu,https://www.orangerie-timmendorfer-strand.de/de/speisekarte-orangerie,2026-12-04,confirmed,
+rest_2021,Orangerie,pairing,Weinbegleitung 7-Gang-Menü,99,€,7,,yes,"wine pairing, surcharge on menu",https://www.orangerie-timmendorfer-strand.de/de/speisekarte-orangerie,2026-12-04,confirmed,"Printed as ""+99 €""."
+rest_2021,Orangerie,pairing,Alkoholfreie Getränke-Begleitung 7-Gang-Menü,79,€,7,,yes,"non-alcoholic pairing, surcharge on menu",https://www.orangerie-timmendorfer-strand.de/de/speisekarte-orangerie,2026-12-04,confirmed,"Printed as ""+79 €""."
+rest_1870,BODENDORF'S,dinner_menu,Gourmetmenü 9 Gänge,318,€,9,,no,set menu,https://www.landhaus-stricker.com/de/speisekarte,2026-12-04,confirmed,"Menu page lists spring or summer produce (Spargel, Pfifferlinge); may not be the current season."
+rest_1870,BODENDORF'S,pairing,Weinreise zu 9 Gängen,144,€,9,,yes,"wine pairing, 100 ml per glass",https://www.landhaus-stricker.com/de/speisekarte,2026-12-04,confirmed,
+rest_1870,BODENDORF'S,dinner_menu,Gourmetmenü 8 Gänge,294,€,8,,no,set menu,https://www.landhaus-stricker.com/de/speisekarte,2026-12-04,confirmed,"Menu page lists spring or summer produce (Spargel, Pfifferlinge); may not be the current season."
+rest_1870,BODENDORF'S,pairing,Weinreise zu 8 Gängen,132,€,8,,yes,"wine pairing, 100 ml per glass",https://www.landhaus-stricker.com/de/speisekarte,2026-12-04,confirmed,
+rest_1870,BODENDORF'S,dinner_menu,Gourmetmenü 7 Gänge,278,€,7,,no,set menu,https://www.landhaus-stricker.com/de/speisekarte,2026-12-04,confirmed,"Menu page lists spring or summer produce (Spargel, Pfifferlinge); may not be the current season."
+rest_1870,BODENDORF'S,pairing,Weinreise zu 7 Gängen,118,€,7,,yes,"wine pairing, 100 ml per glass",https://www.landhaus-stricker.com/de/speisekarte,2026-12-04,confirmed,
+rest_1870,BODENDORF'S,dinner_menu,Gourmetmenü 6 Gänge,264,€,6,,no,set menu,https://www.landhaus-stricker.com/de/speisekarte,2026-12-04,confirmed,"Menu page lists spring or summer produce (Spargel, Pfifferlinge); may not be the current season."
+rest_1870,BODENDORF'S,pairing,Weinreise zu 6 Gängen,106,€,6,,yes,"wine pairing, 100 ml per glass",https://www.landhaus-stricker.com/de/speisekarte,2026-12-04,confirmed,
+rest_1864,Bagatelle,dinner_menu,Menü 7 Gang,245,€,7,,no,set menu,https://bagatelle.de/menue/,2026-12-04,confirmed,
+rest_1864,Bagatelle,pairing,Weinbegleitung 7 Gang,120,€,7,,yes,wine pairing,https://bagatelle.de/menue/,2026-12-04,confirmed,
+rest_1864,Bagatelle,pairing,Alkoholfreie Begleitung 7 Gang,90,€,7,,yes,non-alcoholic pairing,https://bagatelle.de/menue/,2026-12-04,confirmed,
+rest_1864,Bagatelle,dinner_menu,Menü 6 Gang,225,€,6,,no,set menu,https://bagatelle.de/menue/,2026-12-04,confirmed,
+rest_1864,Bagatelle,pairing,Weinbegleitung 6 Gang,105,€,6,,yes,wine pairing,https://bagatelle.de/menue/,2026-12-04,confirmed,
+rest_1864,Bagatelle,pairing,Alkoholfreie Begleitung 6 Gang,80,€,6,,yes,non-alcoholic pairing,https://bagatelle.de/menue/,2026-12-04,confirmed,
+rest_1864,Bagatelle,dinner_menu,Menü 5 Gang,195,€,5,,no,set menu,https://bagatelle.de/menue/,2026-12-04,confirmed,
+rest_1864,Bagatelle,pairing,Weinbegleitung 5 Gang,90,€,5,,yes,wine pairing,https://bagatelle.de/menue/,2026-12-04,confirmed,
+rest_1864,Bagatelle,pairing,Alkoholfreie Begleitung 5 Gang,70,€,5,,yes,non-alcoholic pairing,https://bagatelle.de/menue/,2026-12-04,confirmed,
+rest_1864,Bagatelle,dinner_menu,Menü 4 Gang,165,€,4,,no,set menu,https://bagatelle.de/menue/,2026-12-04,confirmed,
+rest_1864,Bagatelle,pairing,Weinbegleitung 4 Gang,75,€,4,,yes,wine pairing,https://bagatelle.de/menue/,2026-12-04,confirmed,
+rest_1864,Bagatelle,pairing,Alkoholfreie Begleitung 4 Gang,60,€,4,,yes,non-alcoholic pairing,https://bagatelle.de/menue/,2026-12-04,confirmed,
+rest_2104,Wein- und Tafelhaus,dinner_menu,Menü 4 Gänge,170,€,4,,no,set menu,https://www.wein-tafelhaus.de/wp-content/uploads/sites/12/2026/11/Speisekarte-Aenderung-vorbehalten.pdf,2026-12-04,confirmed,
+rest_2104,Wein- und Tafelhaus,pairing,Weinbegleitung 4er,70,€,4,,yes,"wine pairing, 0.1 l each",https://www.wein-tafelhaus.de/wp-content/uploads/sites/12/2026/11/Speisekarte-Aenderung-vorbehalten.pdf,2026-12-04,confirmed,
+rest_2104,Wein- und Tafelhaus,dinner_menu,Menü 5 Gänge,195,€,5,,no,set menu,https://www.wein-tafelhaus.de/wp-content/uploads/sites/12/2026/11/Speisekarte-Aenderung-vorbehalten.pdf,2026-12-04,confirmed,
+rest_2104,Wein- und Tafelhaus,pairing,Weinbegleitung 5er,85,€,5,,yes,"wine pairing, 0.1 l each",https://www.wein-tafelhaus.de/wp-content/uploads/sites/12/2026/11/Speisekarte-Aenderung-vorbehalten.pdf,2026-12-04,confirmed,
+rest_2104,Wein- und Tafelhaus,dinner_menu,Menü 6 Gänge,220,€,6,,no,set menu,https://www.wein-tafelhaus.de/wp-content/uploads/sites/12/2026/11/Speisekarte-Aenderung-vorbehalten.pdf,2026-12-04,confirmed,
+rest_2104,Wein- und Tafelhaus,pairing,Weinbegleitung 6er,100,€,6,,yes,"wine pairing, 0.1 l each",https://www.wein-tafelhaus.de/wp-content/uploads/sites/12/2026/11/Speisekarte-Aenderung-vorbehalten.pdf,2026-12-04,confirmed,
+rest_2104,Wein- und Tafelhaus,dinner_menu,Menü 7 Gänge,245,€,7,,no,set menu,https://www.wein-tafelhaus.de/wp-content/uploads/sites/12/2026/11/Speisekarte-Aenderung-vorbehalten.pdf,2026-12-04,confirmed,
+rest_2104,Wein- und Tafelhaus,pairing,Weinbegleitung 7er,115,€,7,,yes,"wine pairing, 0.1 l each",https://www.wein-tafelhaus.de/wp-content/uploads/sites/12/2026/11/Speisekarte-Aenderung-vorbehalten.pdf,2026-12-04,confirmed,
+rest_1856,ANIMA,dinner_menu,"Menü ""Mit Leib und Seele""",189,none,,,no,set menu,https://www.restaurant-anima.de/sites/default/files/Karte%20neu%2026%20no11.pdf,2026-12-04,confirmed,"Printed ""| 189"". Also without cheese 179, without cheese and scallop 169."
+rest_1856,ANIMA,dinner_menu,"Menü ""Mit Leib und Seele"" ohne Käsegang",179,none,,,no,set menu,https://www.restaurant-anima.de/sites/default/files/Karte%20neu%2026%20no11.pdf,2026-12-04,confirmed,
+rest_1856,ANIMA,dinner_menu,"Menü ""Mit Leib und Seele"" ohne Käsegang und Jakobsmuschel",169,none,,,no,set menu,https://www.restaurant-anima.de/sites/default/files/Karte%20neu%2026%20no11.pdf,2026-12-04,confirmed,
+rest_2039,Restaurant auf Schloss Filseck,dinner_menu,Grande Via Francigena,185,€,,,no,set menu,https://www.restaurant-auf-schloss-filseck.de/download/menue.pdf,2026-12-04,confirmed,Water and a 2 € donation per menu included.
+rest_2039,Restaurant auf Schloss Filseck,dinner_menu,Piccola Via Francigena,169,€,,,no,set menu,https://www.restaurant-auf-schloss-filseck.de/download/menue.pdf,2026-12-04,confirmed,"Shorter version without fish, Frico and Valpollicella courses. Water included."
+rest_1867,bi:braud,dinner_menu,Menü mit,159,none,5,,no,set menu,https://bebrout.com/assets/img/speisekarte/Menu.pdf,2026-12-04,confirmed,"Printed ""159,-"". Five menu courses plus snacks and petits fours."
+rest_1867,bi:braud,dinner_menu,Menü ohne (vegetarisch),149,none,5,,no,set menu,https://bebrout.com/assets/img/speisekarte/Menu.pdf,2026-12-04,confirmed,"Printed ""149,-"". Meat-free version."
+rest_1867,bi:braud,pairing,"Weinbegleitung 5 mal 0,1l",89,none,5,,yes,wine pairing,https://bebrout.com/assets/img/speisekarte/Menu.pdf,2026-12-04,confirmed,"Printed ""89,-""."
+rest_2065,Seestern,dinner_menu,6-Gang Gourmet Menü,169,€,6,yes,no,set menu,https://hotel.lago-ulm.de/gourmet-restaurant-seestern/,2026-12-04,confirmed,Winter menu.
+rest_2065,Seestern,dinner_menu,Vegetarisches 6-Gang Gourmet Menü,159,€,6,yes,no,set menu,https://hotel.lago-ulm.de/gourmet-restaurant-seestern/,2026-12-04,confirmed,
+rest_2065,Seestern,dinner_menu,Weekday Gourmet 4-Gang-Menü,98,€,4,yes,no,"set menu, Tue to Thu",https://hotel.lago-ulm.de/gourmet-restaurant-seestern/,2026-12-04,confirmed,
+rest_2065,Seestern,dinner_menu,Weekday Gourmet vegetarisch 4-Gang-Menü,89,€,4,yes,no,"set menu, Tue to Thu",https://hotel.lago-ulm.de/gourmet-restaurant-seestern/,2026-12-04,confirmed,
+rest_1979,Lamm Rosswag,dinner_menu,Klassiker Menü,72,€,3,,no,set menu,https://lamm-rosswag.de/menues/,2026-12-04,confirmed,Served by table. Courses counted from the listed dishes.
+rest_1979,Lamm Rosswag,dinner_menu,Abendmenü,92,€,4,,no,set menu,https://lamm-rosswag.de/menues/,2026-12-04,confirmed,Without the prawn course 78 €. Courses counted from the listed dishes.
+rest_1979,Lamm Rosswag,dinner_menu,Abendmenü ohne Garnele,78,€,3,,no,set menu,https://lamm-rosswag.de/menues/,2026-12-04,confirmed,
+rest_1979,Lamm Rosswag,dinner_menu,Carte Blanche Überraschungsmenü,92,€,4,,no,"surprise menu, whole table only",https://lamm-rosswag.de/,2026-12-04,confirmed,"""4 Gänge 92€""."
+rest_1939,Haus Stemberg ANNO 1864,dinner_menu,Degustationsmenü 6 Gänge,155,€,6,,no,"tasting menu, by table",https://haus-stemberg.de/wp-content/uploads/2026/10/degustation_261013.jpg,2026-12-04,confirmed,Also served at lunch (order before 12:30). Read from menu image.
+rest_1939,Haus Stemberg ANNO 1864,dinner_menu,Menü 4 Gänge,125,€,4,,no,"set menu, by table",https://haus-stemberg.de/wp-content/uploads/2026/10/degustation_261013.jpg,2026-12-04,confirmed,Read from menu image.
+rest_1939,Haus Stemberg ANNO 1864,pairing,Große Weinreise,69,€,,,yes,wine pairing,https://haus-stemberg.de/wp-content/uploads/2026/10/degustation_261013.jpg,2026-12-04,confirmed,Big pairing; page does not say which menu it matches.
+rest_1939,Haus Stemberg ANNO 1864,pairing,Kleine Weinreise,49,€,,,yes,wine pairing,https://haus-stemberg.de/wp-content/uploads/2026/10/degustation_261013.jpg,2026-12-04,confirmed,
+rest_1939,Haus Stemberg ANNO 1864,pairing,Große van Nahmen Saftreise,34,€,,,yes,juice pairing,https://haus-stemberg.de/wp-content/uploads/2026/10/degustation_261013.jpg,2026-12-04,confirmed,Kleine Saftreise 26 €.
+rest_0229,Intense,dinner_menu,Menü (Dienstag und Donnerstag),250,€,,yes,no,set menu without extra courses,https://www.restaurant-inten.se/faq/,2026-12-04,confirmed,"Menu page writes it in words: ""zweihundertfünfzig Euro""."
+rest_0229,Intense,dinner_menu,Menü (Freitag und Samstag),270,€,,yes,no,set menu without extra courses,https://www.restaurant-inten.se/faq/,2026-12-04,confirmed,Also on and before public holidays.
+rest_1863,Bachofer,dinner_menu,Aroma-Reise 4-Gang Menü,135,€,4,,no,set menu,https://www.bachofer.info/speisen.php,2026-12-04,confirmed,Uniform menu requested from 4 guests.
+rest_1863,Bachofer,dinner_menu,Vegetarisches 4-Gang Menü,110,€,4,,no,set menu,https://www.bachofer.info/speisen.php,2026-12-04,confirmed,
+rest_1863,Bachofer,dinner_menu,Aroma-Reise 5-Gang Menü,145,€,5,,no,set menu,https://www.bachofer.info/speisen.php,2026-12-04,confirmed,Uniform menu requested from 4 guests.
+rest_1863,Bachofer,dinner_menu,Vegetarisches 5-Gang Menü,120,€,5,,no,set menu,https://www.bachofer.info/speisen.php,2026-12-04,confirmed,
+rest_1863,Bachofer,dinner_menu,Aroma-Reise 6-Gang Menü,156,€,6,,no,set menu,https://www.bachofer.info/speisen.php,2026-12-04,confirmed,Uniform menu requested from 4 guests.
+rest_1863,Bachofer,dinner_menu,Vegetarisches 6-Gang Menü,130,€,6,,no,set menu,https://www.bachofer.info/speisen.php,2026-12-04,confirmed,
+rest_1863,Bachofer,dinner_menu,Aroma-Reise 7-Gang Menü,169,€,7,,no,set menu,https://www.bachofer.info/speisen.php,2026-12-04,confirmed,Uniform menu requested from 4 guests.
+rest_1863,Bachofer,dinner_menu,Vegetarisches 7-Gang Menü,139,€,7,,no,set menu,https://www.bachofer.info/speisen.php,2026-12-04,confirmed,
+rest_1863,Bachofer,dinner_menu,Aroma-Reise 8-Gang Menü,182,€,8,,no,set menu,https://www.bachofer.info/speisen.php,2026-12-04,confirmed,Uniform menu requested from 4 guests.
+rest_1863,Bachofer,dinner_menu,Vegetarisches 8-Gang Menü,150,€,8,,no,set menu,https://www.bachofer.info/speisen.php,2026-12-04,confirmed,

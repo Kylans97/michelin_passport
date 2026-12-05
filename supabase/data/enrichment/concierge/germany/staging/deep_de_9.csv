@@ -1,0 +1,41 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1948,Ich weiß ein Haus am See,garden,yes,text,"Abends kehrt am See wohltuende Stille ein, zum Aperitif setzt man sich in den Garten",https://www.hausamsee.de/,2026-12-04,Garden used for aperitif
+rest_1948,Ich weiß ein Haus am See,view,water,text,Entspannter Genuss mit großzügigem Blick auf Park und See.,https://www.hausamsee.de/sterne-restaurant-mecklenburger-seenplatte-gourmetkueche/,2026-12-04,
+rest_1948,Ich weiß ein Haus am See,has_rooms,yes,text,"Das „Haus am See“ ist ein kleines Hotel in Mecklenburg mit acht Doppelzimmern, einem Sommerhäuschen am Schilf",https://www.hausamsee.de/,2026-12-04,
+rest_1948,Ich weiß ein Haus am See,dogs_welcome,no,text,Im Restaurantbereich sind Hunde leider nicht gestattet.,https://www.hausamsee.de/haeufige-fragen-faq-hotel-restaurant-krakow-kuchelmiss/,2026-12-04,Dogs allowed in hotel and garden only
+rest_1973,La Boucherie,has_rooms,yes,text,Lassen Sie den Abend entspannt ausklingen und fallen Sie direkt in die bequemen Betten unseres Landgasthofs.,https://www.landgasthofzumkaffelstein.de/kulinarik/la-boucherie/,2026-12-04,
+rest_1847,Adler,has_rooms,yes,text,erwartet Sie unser traditionsreiches Hotel-Restaurant mit komfortabel ausgestatteten Zimmern und zwei Restaurants.,https://adler-lahr.de/,2026-12-04,
+rest_1847,Adler,wine_by_glass,yes,text,"Weinreise pro Gang 0,1 l € 13",https://adler-lahr.de/restaurant/speisenkarte,2026-12-04,Wine per course by the glass
+rest_1986,LECH-LINE,wheelchair_access,yes,text,"Unser Restaurant bietet barrierefreien Zugang, sowie entsprechend ausgestattete Toiletten.",https://www.lech-line.de/,2026-12-04,
+rest_1986,LECH-LINE,dinner_minutes,270,text,"7-Gang-Menü (Freitag & Samstag): bis zu ca. 4,5 Stunden",https://www.lech-line.de/lech-line-reservierung/,2026-12-04,Up to about 4.5 hours for the 7-course menu
+rest_1986,LECH-LINE,dogs_welcome,no,text,Daher sind Haustiere im Restaurant grundsätzlich nicht gestattet.,https://www.lech-line.de/lech-line-reservierung/,2026-12-04,Exception: separate wine table (up to 10 persons) where calm dogs are allowed
+rest_1944,HOCHZWEI,dress_code,smart,text,"Im HochZwei: gepflegt, gern elegant. Eine Krawatte ist keine Pflicht.",https://gasthof-zum-bad.de/restaurant/,2026-12-04,
+rest_1944,HOCHZWEI,has_rooms,yes,text,Nach einem genussvollen Abend erwartet Sie eine erholsame Nacht im Hotel GASTHOF ZUM BAD,https://gasthof-zum-bad.de/restaurant/,2026-12-04,
+rest_1964,Keidenzeller Hof,,,,,https://www.keidenzeller-hof.de/,2026-12-04,No text-stated deep feature found (terrace and private room recorded in features)
+rest_1915,Frieda,children_welcome,yes,text,"Bitte geben Sie uns im Vorfeld Bescheid, ob bei Ihrer Reservierung kleine Gäste bis 12 Jahren anwesend sind und wir extra etwas dafür vorbereiten dürfen.",https://www.frieda-restaurant.de/,2026-12-04,
+rest_1971,Kuultivo,open_kitchen,yes,text,"Die offene Küche überblickt die Bar, sodass sich die Gäste in die kreative Energie einbezogen fühlen.",https://www.kuultivo.com/konzept,2026-12-04,
+rest_1971,Kuultivo,dress_code,casual,text,"Genau das Richtige also auch für unkonventionelle Feinschmecker, die das formlose Gourmeterlebnis jenseits des üblichen Dresscodes suchen.",https://www.kuultivo.com/konzept,2026-12-04,
+rest_2078,Stadtpfeiffer,wine_by_glass,yes,text,"accompaniment non-alcoholic / wine 0,1l / course",https://www.stadtpfeiffer.de/ein-menue.php,2026-12-04,Pairing served by the glass per course
+rest_1845,360°,,,,,https://www.restaurant360grad.de/,2026-12-04,No text-stated deep feature found
+rest_1962,KARRisma,children_welcome,yes,text,Sehr gerne! Auf Anfrage passen wir die Portionen an oder bereiten sogar kinderfreundliche Gerichte zu,https://karrisma-lindau.de/faq/,2026-12-04,
+rest_1962,KARRisma,dress_code,casual,text,"Deshalb gilt bei uns: Trag, worin du Dich wohlfühlst. Schöne, gepflegte Kleidung ist natürlich immer willkommen",https://karrisma-lindau.de/faq/,2026-12-04,No formal code; comfortable clothing
+rest_2101,VILLINO,view,garden,text,"der Blick in den Garten, die ehrlichen Weine, der herzliche, unaufgeregte Service",https://www.villino.de/kulinarik/restaurant/,2026-12-04,
+rest_2101,VILLINO,dogs_welcome,no,text,"Wir bitten um Ihr Verständnis, dass Vierbeiner im Restaurant nicht erlaubt sind.",https://www.villino.de/kulinarik/restaurant/,2026-12-04,
+rest_2101,VILLINO,has_rooms,yes,text,"In den 21 Zimmern und Suiten, toskanisch-modern im Stil",https://www.villino.de/,2026-12-04,
+rest_2112,Wullenwever,wine_by_glass,yes,text,"eine abendfüllende, gefühlvoll zusammengestellte Weindramaturgie oder auch nur eine klare Empfehlung für ein einziges Glas Wein.",https://www.wullenwever.de/karte.html,2026-12-04,
+rest_1913,FAVORITE restaurant,has_rooms,yes,text,"Our 145 guest rooms are equipped with spacious sleeping, living and working areas",https://favorite-mainz.de/,2026-12-04,Site English version; restaurant is inside the FAVORITE parkhotel
+rest_2079,Steins Traube,,,,,https://steins-traube.de/,2026-12-04,No text-stated deep feature found in pages read
+rest_1897,Dobler's,,,,,https://doblers-restaurant.de/web/,2026-12-04,No text-stated deep feature found
+rest_0208,OPUS V,dress_code,casual,text,"Nein, es gibt keinen Dresscode Das OPUS V steht für einen casual Lebensstil.",https://info.engelhorn.com/gastronomie/opus-v/,2026-12-04,
+rest_0208,OPUS V,rooftop,yes,text,Unsere große Rooftop-Terrasse bietet im Sommer einen wunderschönen Blick über die Stadt,https://info.engelhorn.com/gastronomie/opus-v/,2026-12-04,
+rest_0208,OPUS V,view,city,text,Unsere große Rooftop-Terrasse bietet im Sommer einen wunderschönen Blick über die Stadt,https://info.engelhorn.com/gastronomie/opus-v/,2026-12-04,
+rest_0208,OPUS V,dogs_welcome,yes,text,"Ja, Hunde sind erlaubt.",https://info.engelhorn.com/gastronomie/opus-v/,2026-12-04,
+rest_0208,OPUS V,children_welcome,yes,text,Gerne bereitet unser Küchenteam auch passende Gerichte für unsere kleinen Gäste zu.,https://info.engelhorn.com/gastronomie/opus-v/,2026-12-04,
+rest_2091,The Tourist Trap,sharing_plates,yes,text,"unsere Munchies, kleine Gerichte zum Teilen und Genießen",https://the-tourist-trap.de/,2026-12-04,
+rest_2008,MIND,own_produce,yes,text,unsere alkoholfreie Getränkebegleitung aus eigener Herstellung und mit vielen Zutaten aus unserem eigenen Garten,https://www.mind-dining.de/,2026-12-04,
+rest_2008,MIND,open_kitchen,yes,text,Chef's Table Genießen Sie Ihr Mittag- oder Abendessen direkt am Pass in unserer Open Kitchen.,https://www.mind-dining.de/restaurant,2026-12-04,
+rest_1873,Borst,dogs_welcome,no,text,"Aus Rücksicht auf den Großteil unserer Gäste sind Hunde, Katzen u.ä. in unserem Restaurant, Hotel und Terrasse leider nicht gestattet.",https://www.restaurant-borst.de/,2026-12-04,
+rest_1873,Borst,has_rooms,yes,text,Neue Zimmer ab Mai 2023,https://www.restaurant-borst.de/,2026-12-04,Site has a Hotel section
+rest_1857,Anthony's Kitchen,,,,,https://anthonys.kitchen/pages/sternerestaurant,2026-12-04,No text-stated deep feature found
+rest_2004,Meisenheimer Hof,has_rooms,yes,text,Anreise ab 15.00 Uhr,https://www.meisenheimer-hof.de/kulinarik,2026-12-04,Hotel reception and rooms listed on the site
+rest_0207,IKIGAI,,,,,,2026-12-04,No text-stated deep feature found

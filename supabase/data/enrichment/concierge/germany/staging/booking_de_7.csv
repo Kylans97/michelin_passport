@@ -1,0 +1,24 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_0179,ES:SENZ,https://www.das-achental.com/de/tisch-reservieren.html,other,https://www.das-achental.com/de/es-senz-edip-sigl.html,2026-12-04,confirmed,Reservision widget (widget.reservision.com) embedded on the resort site; also phone and essenz@das-achental.com.
+rest_1900,Eckert | Fine Dining,https://www.eckert-grenzach.de/restaurant,phone_only,https://www.eckert-grenzach.de/speisekarten,2026-12-04,unclear,"""Tisch reservieren"" button is script-driven and no booking URL could be read; Speisekarten page says reservations via +49 7624 91720."
+rest_2014,Mühlenhelle,https://www.muehlenhelle.de/,opentable,https://www.muehlenhelle.de/,2026-12-04,confirmed,OpenTable widget on the homepage for restaurant and bistro; phone +49 2261 290000.
+rest_2074,Speiseberg,https://guestbooking.seatris.ai/speiseberg,other,https://bergschenke-halle.com/speiseberg/,2026-12-04,confirmed,Seatris guest booking link; the page also embeds a Gastronaut widget (gastronaut.ai/reservations/restaurant-speiseberg).
+rest_2034,Ratsstuben,https://widget.thefork.com/de/97fb94fb-0560-4d1d-ab41-458261e23794,thefork,https://hotel-haltern.de/ratsstuben/,2026-12-04,confirmed,
+rest_0198,100/200 Kitchen,https://www.100200.kitchen/reservieren,zenchef,https://www.100200.kitchen/faq,2026-12-04,confirmed,"FAQ: reservations via Zenchef, menu paid in advance; booking links bookings.zenchef.com rid=387851."
+rest_1858,Arc Restaurant,https://www.arcrestaurant.de/,other,https://www.arcrestaurant.de/,2026-12-04,unclear,"Homepage embeds an ""Online reservation / Reserve a table"" widget whose provider could not be read (site blocks raw fetch); email reservations@arcrestaurant.de for groups."
+rest_1922,GLORIE,https://bookings.zenchef.com/results?rid=387850&pid=1001,zenchef,https://www.glorie.kitchen/essen,2026-12-04,confirmed,
+rest_1861,Atlantic Restaurant,https://www.opentable.de/r/atlantic-restaurant-reservations-hamburg?restref=203763&lang=de-DE&ot_source=Restaurant%20website,opentable,https://www.atlantic.de/taste/,2026-12-04,confirmed,
+rest_0199,bianc,,,,2026-12-04,unclear,No website in input.
+rest_1931,HAEBEL,https://www.opentable.de/r/haebel-reservations-hamburg?restref=141015&lang=de-DE&ot_source=Restaurant%20website,opentable,https://www.haebel.hamburg/,2026-12-04,confirmed,Restaurant announced closing on 31.12.2026.
+rest_1942,Heimatjuwel,https://heimatjuwel.de/reservieren,zenchef,https://heimatjuwel.de/,2026-12-04,confirmed,Zenchef SDK widget on the reservation page.
+rest_1956,Jellyfish,https://bookings.zenchef.com/results?rid=364439&pid=1001&primaryColor=0033FF,zenchef,https://jellyfish-restaurant.de/fine-dining/,2026-12-04,confirmed,Groups from 6 by phone or email.
+rest_1967,Koer,https://www.opentable.de/r/koer-kulinarik-and-bar-reservations-hamburg?restref=333234&lang=de-DE&ot_source=Restaurant%20website,opentable,https://www.koer-hamburg.de/,2026-12-04,confirmed,
+rest_0200,Lakeside,https://www.opentable.de/restref/client/?rid=271965&restref=271965&lang=de-DE,opentable,https://www.thefontenay.com/restaurants-bar/lakeside-restaurant/,2026-12-04,confirmed,OpenTable restref 271965; phone +49 40 6056605-0.
+rest_1981,Landhaus Scherrer,https://landhausscherrer.de/kontakt/tisch-reservieren/,other,https://landhausscherrer.de/kontakt/,2026-12-04,confirmed,Reservation page with request form; site says WhatsApp is the best way for enquiries and reservations; also email.
+rest_1990,LISBETH,https://www.cantinepapalisbeth.de/_dm/s/rt/widgets/opentable/opentable.jsp?restid=318180&ref=&country=de&return=%2F%3Fnull&device=desktop,opentable,https://www.cantinepapalisbeth.de/,2026-12-04,confirmed,
+rest_2026,Petit Amour,https://petitamour-hh.com/,opentable,https://petitamour-hh.com/,2026-12-04,confirmed,OpenTable widget on the homepage; from 6 guests by phone or email.
+rest_2029,Piment,https://restaurant-piment.de/kontakt/,own_site,https://restaurant-piment.de/kontakt/,2026-12-04,confirmed,Reservation request form on the contact page; also phone +49 40 42937788.
+rest_0180,Restaurant Haerlin,https://restaurant-haerlin.de/en/book-a-table.html,opentable,https://restaurant-haerlin.de/en/book-a-table.html,2026-12-04,confirmed,OpenTable widget (rid 320520) on the book-a-table page.
+rest_0181,The Table Kevin Fehling,https://the-table-hamburg.de/reservierungen/,opentable,https://the-table-hamburg.de/faqs/,2026-12-04,confirmed,"FAQ names OpenTable booking confirmations; online only for 2 or 4 guests, others by email or phone."
+rest_2115,Zeik,https://zeik.de/reservieren/,zenchef,https://zeik.de/reservieren/,2026-12-04,confirmed,Zenchef SDK widget on the reservation page.
+rest_1935,Handwerk,https://www.handwerk-hannover.com,opentable,https://www.handwerk-hannover.com,2026-12-04,confirmed,OpenTable widget (rid 160689) on the homepage.

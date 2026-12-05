@@ -1,0 +1,24 @@
+restaurant_code,name,booking_url,booking_platform,source_url,checked_on,certainty,notes
+rest_2024,pars Restaurant,https://www.pars.berlin/,zenchef,https://parspralinen.com/pages/das-restaurant,2026-12-04,confirmed,"RESERVIEREN links to pars.berlin, which embeds a Zenchef widget. Last evening 20 December 2026."
+rest_0177,Rutz,https://rutz-restaurant.de/,zenchef,https://rutz-restaurant.de/,2026-12-04,confirmed,Zenchef widget on own site; Berlin Size page links bookings.zenchef.com rid 375409.
+rest_0193,Tim Raue,https://bookings.zenchef.com/results?rid=rpid_P5ATV853&pid=1001,zenchef,https://tim-raue.com/,2026-12-04,confirmed,'Wir akzeptieren Reservierungen ausschließlich über unser Online-Buchungssystem'; up to three months ahead.
+rest_2097,tulus lotrek,https://www.tuluslotrek.de/,zenchef,https://www.tuluslotrek.de/,2026-12-04,confirmed,Zenchef widget on homepage.
+rest_2062,Schwingshackl ESSKULTUR,https://naturhotel-rebling.de/index.php/kulinarik-wein/schwingshackl-esskultur,phone_only,https://naturhotel-rebling.de/index.php/kulinarik-wein/schwingshackl-esskultur,2026-12-04,confirmed,Phone Mon to Sat 9 to 17 or email info@naturhotel-rebling.de; same evening bookings only by phone until 12:00.
+rest_1994,Maerz - Das Restaurant,https://www.opentable.de/restref/client/?rid=16179&restref=16179&partysize=2,opentable,https://www.maerzundmaerz.de/de/restaurant/tischreservierung.html,2026-12-04,confirmed,
+rest_2055,Schockes Küche,https://bookings.zenchef.com/results?rid=375872&pid=1001,zenchef,https://schockes-laurentiushof.de/schockes-kuche-restaurant-in-birkweiler/,2026-12-04,confirmed,
+rest_2070,Solo Du,https://module.lafourchette.com/de_DE/module/713555-316f9,thefork,https://www.kulturhof.bayern/solo-du/speisekarte/,2026-12-04,confirmed,Also by phone or email info@solodu.bayern.
+rest_2001,Masters,https://www.restaurant-masters.de/#kontakt,phone_only,https://www.restaurant-masters.de/,2026-12-04,confirmed,Phone +49 36459 61640 or email reservierung@spahotel-weimar.de.
+rest_2090,The First,https://restaurant-thefirst.de/#kontakt,phone_only,https://restaurant-thefirst.de/,2026-12-04,confirmed,Phone 036459 61640 or email reservierung@spahotel-weimar.de.
+rest_1934,Hämmerle's Restaurant,https://haemmerles.de/kontakt/,opentable,https://haemmerles.de/kontakt/,2026-12-04,confirmed,"OpenTable widget, 90 days ahead; also by phone or in person; 'bitte keine Reservierungsanfragen per E-mail'."
+rest_1932,halbedel's Gasthaus,,,https://www.halbedels-gasthaus.de/Kontakt.htm,2026-12-04,unclear,Contact page text is an image; no readable booking information.
+rest_2092,Theodor's,https://theodors-restaurant.de/reservierung/,thefork,https://theodors-restaurant.de/reservierung/,2026-12-04,confirmed,Page embeds a thefork.com widget.
+rest_2114,Yunico,https://www.kamehabonn.de/yunico/,opentable,https://www.kamehabonn.de/yunico/,2026-12-04,confirmed,OpenTable widget; phone 0228 4334 5500.
+rest_1974,La Cuisine Rademacher,https://la-cuisine-koeln.de/reservierung/,opentable,https://la-cuisine-koeln.de/reservierung/,2026-12-04,confirmed,Groups from 5 by phone.
+rest_1975,La Société,https://www.restaurant-lasociete.de/,opentable,https://www.restaurant-lasociete.de/,2026-12-04,confirmed,OpenTable widget (rid 257871) on homepage.
+rest_1984,Le Moissonnier Bistro,https://www.lemoissonnier.de/Le-Moissonnier-Bistro/OEFFNUNGSZEITEN-INFORMATIONEN/,phone_only,https://www.lemoissonnier.de/Le-Moissonnier-Bistro/OEFFNUNGSZEITEN-INFORMATIONEN/,2026-12-04,confirmed,"Phone Tue to Fri 9.30 to 11.30, Sat 10.30 to 11.30, or email info@lemoissonnier.de; Friday dinner only in writing by email with card guarantee."
+rest_2003,maximilian lorenz,https://maximilianlorenz.de/restaurant-maximilian-lorenz/#reservierung-restaurant,other,https://maximilianlorenz.de/restaurant-maximilian-lorenz/,2026-12-04,unclear,Online booking tool embedded on own page; provider not named in page text. Groups from 8 by email.
+rest_2016,NeoBiota,https://www.restaurant-neobiota.de/reservieren,opentable,https://www.restaurant-neobiota.de/reservieren,2026-12-04,confirmed,
+rest_0205,Ox & Klee,https://oxundklee.de/,own_site,https://oxundklee.de/,2026-12-04,confirmed,Own booking form with menu selection and prepayment option.
+rest_2031,Pottkind,,,https://www.restaurant-pottkind.de/deutsch,2026-12-04,unclear,Site mentions an online reservation but no booking link was found in the pages read; phone 0221 42318030.
+rest_2049,Sahila - The Restaurant,https://sahila-restaurant.de/reservierung/,other,https://sahila-restaurant.de/reservierung/,2026-12-04,unclear,Booking tool embedded on own page; provider not named in page text. Over 10 guests by email.
+rest_2084,taku,https://taku.de/#Opentable,opentable,https://www.taku.de,2026-12-04,confirmed,Also by phone 0221 2703909.

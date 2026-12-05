@@ -1,0 +1,37 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_2024,pars Restaurant,,,,,https://www.pars.berlin/,2026-12-04,No listed fact stated on the pages read.
+rest_0177,Rutz,open_kitchen,yes,text,An einem Stehtisch gegenüber dem Küchenpass können Gäste einen Gang im Stehen einnehmen und die Küchenmannschaft in Aktion erleben.,https://rutz-restaurant.de/atmosphaere/,2026-12-04,"Same page: 'Küche, Bevorratung und Raum der Gäste sind eins.'"
+rest_0193,Tim Raue,children_welcome,yes,text,Wir freuen uns zum Dinner über Kinder ab 6 Jahren und älter.,https://tim-raue.com/kontakt/,2026-12-04,From age 6.
+rest_0193,Tim Raue,dogs_welcome,yes,text,"Hunde sind bei uns herzlich willkommen, davon ausgehend, sie passen unter den Tisch.",https://tim-raue.com/kontakt/,2026-12-04,
+rest_2097,tulus lotrek,,,,,https://www.tuluslotrek.de/,2026-12-04,No listed fact stated on the page read.
+rest_2062,Schwingshackl ESSKULTUR,view,countryside,text,Neben den genussvollen Freuden können Sie den Blick über das weite Donautal schweifen lassen.,https://naturhotel-rebling.de/index.php/kulinarik-wein/schwingshackl-esskultur,2026-12-04,View over the Danube valley.
+rest_2062,Schwingshackl ESSKULTUR,has_rooms,yes,text,Zimmer,https://naturhotel-rebling.de/index.php/kulinarik-wein/schwingshackl-esskultur,2026-12-04,Restaurant is part of Naturhotel Rebling; rooms in the site navigation.
+rest_1994,Maerz - Das Restaurant,has_rooms,yes,text,Mit aufrichtiger Gastfreundschaft machen wir Ihren Aufenthalt in unserem modernen Hotel und innovativen Sterne-Restaurant zu etwas ganz Besonderem.,https://maerzundmaerz.de/,2026-12-04,Hotel Rose.
+rest_2055,Schockes Küche,has_rooms,yes,text,Restaurant & Hotel in Birkweiler,https://schockes-laurentiushof.de/,2026-12-04,Rooms under 'Schockes Zimmer'.
+rest_2070,Solo Du,view,countryside,text,"Im besonderen Ambiente des ehemaligen Gewächshauses, mit direktem Blick auf den Watzmann",https://www.kulturhof.bayern/solo-du,2026-12-04,Mountain view; nearest allowed value is countryside.
+rest_2070,Solo Du,has_rooms,yes,text,Genusstage 2 Übernachtungen,https://www.kulturhof.bayern/solo-du,2026-12-04,Hotel Kulturhof Stanggass stays offered on the same page.
+rest_2001,Masters,has_rooms,yes,text,"Wie überall im Spa & GolfResort, finden Sie auch in unserem Fine Dining Restaurant Masters ein einmaliges Ambiente",https://www.restaurant-masters.de/,2026-12-04,Resort hotel; rooms not described on this site.
+rest_2090,The First,open_kitchen,yes,text,Marcello Fabbri leitet die Show-Küche in unserem lichtdurchfluteten Wintergarten.,https://restaurant-thefirst.de/,2026-12-04,
+rest_2090,The First,own_produce,yes,text,"mediterraner, aber auch regionaler Produkte aus dem eigenen Gemüsegarten",https://restaurant-thefirst.de/,2026-12-04,
+rest_1934,Hämmerle's Restaurant,open_kitchen,yes,text,die Köche bereiten die Speisen vor Ihren Augen zu,https://haemmerles.de/restaurant-barrique/,2026-12-04,From a Guide Michelin quote reproduced on the venue's page.
+rest_1934,Hämmerle's Restaurant,own_produce,yes,text,Hämmerle’s Hochbeete/ Blüten& Kräuter; Walnussbaum,https://haemmerles.de/restaurant-barrique/,2026-12-04,Own raised beds listed among the producers.
+rest_1932,halbedel's Gasthaus,,,,,https://www.halbedels-gasthaus.de/,2026-12-04,Site text is image-only; nothing readable.
+rest_2092,Theodor's,dogs_welcome,no,text,"Aufgrund unseres offenen Küchenkonzepts, sind Hunde in unserem Restaurant nicht gestattet.",https://theodors-restaurant.de/reservierung/,2026-12-04,
+rest_2092,Theodor's,open_kitchen,yes,text,Aufgrund unseres offenen Küchenkonzepts,https://theodors-restaurant.de/reservierung/,2026-12-04,
+rest_2092,Theodor's,wheelchair_access,yes,text,Zu unserem Restaurant und durch unseren Gastraum gelangen Sie barrierefrei.,https://theodors-restaurant.de/reservierung/,2026-12-04,Toilets are downstairs and reachable only by stairs.
+rest_2114,Yunico,dogs_welcome,no,text,"Aus Rücksicht auf andere Gäste bitten wir um Verständnis dafür, dass das Mitbringen von Hunden in unserem Restaurant nicht gestattet ist.",https://www.kamehabonn.de/yunico/,2026-12-04,
+rest_2114,Yunico,view,water,text,das gesamte stilvolle Ambiente des Restaurants hoch über dem Rhein auf der obersten Etage des Kameha Grand Bonns,https://www.kamehabonn.de/yunico/,2026-12-04,Rhine view also in a Michelin quote on the page.
+rest_2114,Yunico,has_rooms,yes,text,auf der obersten Etage des Kameha Grand Bonns,https://www.kamehabonn.de/yunico/,2026-12-04,Hotel stays bookable via 'Jetzt buchen' on the same site.
+rest_1974,La Cuisine Rademacher,,,,,https://la-cuisine-koeln.de/speisen/,2026-12-04,No listed fact stated on the pages read.
+rest_1975,La Société,dogs_welcome,no,text,"Bitte haben Sie Verständnis dafür, dass Haustiere bei uns leider nicht erlaubt sind.",https://www.restaurant-lasociete.de/,2026-12-04,
+rest_1975,La Société,open_kitchen,yes,text,"Im stilvollen, gemütlichen Ambiente mit der halboffenen Küche und einer geschwungenen Marmorbar",https://www.restaurant-lasociete.de/,2026-12-04,Semi-open kitchen.
+rest_1984,Le Moissonnier Bistro,dogs_welcome,yes,text,"Kleine bis mittelgroße gut erzogene Hunde sind willkommen, wenn sie uns im Vorfeld darüber informieren.",https://www.lemoissonnier.de/Le-Moissonnier-Bistro/OEFFNUNGSZEITEN-INFORMATIONEN/,2026-12-04,"Small to medium dogs, announced in advance."
+rest_2003,maximilian lorenz,dogs_welcome,no,text,Hunde sind bei uns im Restaurant nicht gestattet.,https://maximilianlorenz.de/speisekarte-restaurant-maximilian-lorenz/,2026-12-04,
+rest_2016,NeoBiota,open_kitchen,yes,text,Tradition und Innovation sind gleichberechtigte Impulsgeber in unserer offenen Küche.,https://www.restaurant-neobiota.de/sterne-restaurant-koeln,2026-12-04,
+rest_0205,Ox & Klee,,,,,https://oxundklee.de/faq-information-ueber-das-oxklee/,2026-12-04,No listed fact; FAQ says there is no dress code ('es gibt keinen Dresscode').
+rest_2031,Pottkind,open_kitchen,yes,text,liebevolle Details und die vollständige Offenheit aller Arbeitsbereiche das Pottkind-Erlebnis,https://www.restaurant-pottkind.de/deutsch,2026-12-04,
+rest_2049,Sahila - The Restaurant,dogs_welcome,no,text,Aufgrund von Platzmangel müssen Vierbeiner leider draußen bleiben.,https://sahila-restaurant.de/reservierung/,2026-12-04,
+rest_2084,taku,dress_code,smart,text,Gibt es eine Kleiderordnung? Smart Casual.,https://taku.de/faq/,2026-12-04,Stated as Smart Casual.
+rest_2084,taku,children_welcome,yes,text,Sind Kinder im taku willkommen? Ja. Das Menü eignet sich jedoch ab etwa 12 Jahren,https://taku.de/faq/,2026-12-04,Separate dish for younger children.
+rest_2084,taku,dogs_welcome,no,text,Sind Hunde im Restaurant erlaubt? Nein.,https://taku.de/faq/,2026-12-04,
+rest_2084,taku,has_rooms,yes,text,"Im Excelsior Hotel Ernst, direkt gegenüber des Kölner Doms.",https://taku.de/faq/,2026-12-04,

@@ -1,0 +1,140 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1954,Jae,pairing,Emi's Weinbegleitung,99,EUR,,,yes,,https://jae-restaurant.de/wp-content/uploads/2026/06/Menue.pdf,2026-12-04,confirmed,"Printed as + 99, served in 6 glasses; PDF states Alle angegebenen Preise sind in Euro. Menu price itself not printed in readable text."
+rest_1954,Jae,pairing,Emi's Alkoholfreie Begleitung,85,EUR,,,yes,,https://jae-restaurant.de/wp-content/uploads/2026/06/Menue.pdf,2026-12-04,confirmed,"Printed as + 85, 6 glasses, non-alcoholic."
+rest_1977,LA VIE by thomas bühner,dinner_menu,"Omnivore / Botanical+ menu, 4 courses",188,€,4,,,,https://laviebythomasbuehner.de/en/menu-omnivory/,2026-12-04,confirmed,Page states 4–8 Courses: €188-258; same range on the Botanical+ page.
+rest_1977,LA VIE by thomas bühner,dinner_menu,"Omnivore / Botanical+ menu, 8 courses",258,€,8,,,,https://laviebythomasbuehner.de/en/menu-omnivory/,2026-12-04,confirmed,Upper end of the stated range €188-258.
+rest_1977,LA VIE by thomas bühner,pairing,Wine Pairing (low end),98,€,,,yes,,https://laviebythomasbuehner.de/en/menu-omnivory/,2026-12-04,confirmed,"Stated range €98 - 178, by menu length (mapping per course count not stated)."
+rest_1977,LA VIE by thomas bühner,pairing,Wine Pairing (high end),178,€,,,yes,,https://laviebythomasbuehner.de/en/menu-omnivory/,2026-12-04,confirmed,Stated range €98 - 178.
+rest_2015,Nagaya,dinner_menu,Omakase,229,€,,,,,https://yoshibynagaya.wixsite.com/nagayaduesseldorf/nagaya-menu,2026-12-04,unclear,Menu page says OMAKASE 229 €; the Nagaya reservation page says ganzes Menue 218 € pro Person. Conflict.
+rest_2015,Nagaya,dinner_menu,Omakase kurz/short,189,€,,,,,https://yoshibynagaya.wixsite.com/nagayaduesseldorf/nagaya-menu,2026-12-04,unclear,Menu page says short 189 €; reservation page says short Menue 178 €. Conflict.
+rest_2015,Nagaya,lunch_menu,Lunch 6-Gang Menü,108,EUR,6,yes,,,https://yoshibynagaya.wixsite.com/nagayaduesseldorf/nagaya-lunch,2026-12-04,confirmed,Lunch 6-Gang Menue fuer 108EUR p.P.
+rest_2066,Setzkasten,dinner_menu,"4-Gang-Menü (Abend, Montag bis Mittwoch)",115,€,4,,,,https://www.setzkasten-duesseldorf.de/speisen.php,2026-12-04,confirmed,
+rest_2066,Setzkasten,dinner_menu,6-Gang-Menü (Abend),165,€,6,,,,https://www.setzkasten-duesseldorf.de/speisen.php,2026-12-04,confirmed,
+rest_2066,Setzkasten,lunch_menu,"4-Gang-Menü (Mittag, Freitag und Samstag)",115,€,4,,,,https://www.setzkasten-duesseldorf.de/speisen.php,2026-12-04,confirmed,
+rest_2113,Yoshi by Nagaya,dinner_menu,YOSHI OMAKASE,198,€,,,,,https://yoshibynagaya.wixsite.com/nagayaduesseldorf/yoshi-menu,2026-12-04,confirmed,
+rest_2113,Yoshi by Nagaya,dinner_menu,short Menü,178,€,,,,,https://yoshibynagaya.wixsite.com/nagayaduesseldorf/yoshi-menu,2026-12-04,confirmed,
+rest_2095,Traube,dinner_menu,Six Courses,170,€,6,,,,https://www.traube-blansingen.de/restaurant-new/,2026-12-04,confirmed,
+rest_2095,Traube,pairing,Six Wines,100,€,,,yes,,https://www.traube-blansingen.de/restaurant-new/,2026-12-04,confirmed,
+rest_2095,Traube,pairing,Six Juices,75,€,,,yes,,https://www.traube-blansingen.de/restaurant-new/,2026-12-04,confirmed,Non-alcoholic juice pairing.
+rest_1887,Das garbo zum Löwen,dinner_menu,Inspiration Menü a la Kazda 4 Gang,134,€,4,,,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,dinner_menu,Inspiration Menü a la Kazda 5 Gang,149,€,5,,,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,dinner_menu,Inspiration Menü a la Kazda 6 Gang,164,€,6,,,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,dinner_menu,Inspiration Menü a la Kazda 7 Gang,179,€,7,,,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,dinner_menu,Mein badisch-kulinarischer Fussabdruck 4 Gang,114,€,4,,,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,dinner_menu,Mein badisch-kulinarischer Fussabdruck 5 Gang,129,€,5,,,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,dinner_menu,Mein badisch-kulinarischer Fussabdruck 6 Gang,144,€,6,,,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,dinner_menu,Mein badisch-kulinarischer Fussabdruck 7 Gang,159,€,7,,,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,pairing,Klassische Weinreise 4-Gang,79,€,4,,yes,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,pairing,Klassische Weinreise 5-Gang,89,€,5,,yes,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,pairing,Klassische Weinreise 6-Gang,99,€,6,,yes,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,pairing,Klassische Weinreise 7-Gang,109,€,7,,yes,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,pairing,Grand Cru Weinreise 4-Gang,119,€,4,,yes,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,pairing,Grand Cru Weinreise 5-Gang,139,€,5,,yes,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,pairing,Grand Cru Weinreise 6-Gang,159,€,6,,yes,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,pairing,Grand Cru Weinreise 7-Gang,169,€,7,,yes,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,pairing,Regionales Trinken 4-Gang,64,€,4,,yes,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,pairing,Regionales Trinken 5-Gang,74,€,5,,yes,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,pairing,Regionales Trinken 6-Gang,84,€,6,,yes,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,pairing,Regionales Trinken 7-Gang,94,€,7,,yes,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,pairing,Alkoholfreie Begleitung 4-Gang,64,€,4,,yes,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,pairing,Alkoholfreie Begleitung 5-Gang,74,€,5,,yes,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,pairing,Alkoholfreie Begleitung 6-Gang,84,€,6,,yes,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,pairing,Alkoholfreie Begleitung 7-Gang,94,€,7,,yes,,https://www.garbo-loewen.de/images/pdf/01--menus_oktober_-stand-29-10-2026.pdf,2026-12-04,confirmed,
+rest_1887,Das garbo zum Löwen,dinner_menu,"3 Gang-Überraschungsmenü (Dienstag, Mittwoch, Donnerstag)",69,€,3,yes,,,https://www.garbo-loewen.de/,2026-12-04,confirmed,Homepage promotion: NEW €69 pro Person.
+rest_1980,Landhaus Feckl,dinner_menu,Komplettes Menü,140,€,4,,,,https://www.landhausfeckl.de/de/speisekarte/speisekarte-.pdf,2026-12-04,confirmed,"4 courses counted on the card (Rotbarbe, Stoer, Hirsch, Kaese or dessert)."
+rest_1980,Landhaus Feckl,dinner_menu,Menü Vorspeise/Hauptgang/Dessert,108,€,3,,,,https://www.landhausfeckl.de/de/speisekarte/speisekarte-.pdf,2026-12-04,confirmed,
+rest_1980,Landhaus Feckl,dinner_menu,Vegetarisches Menü komplett,111,€,4,,,,https://www.landhausfeckl.de/de/speisekarte/speisekarte-.pdf,2026-12-04,confirmed,
+rest_1980,Landhaus Feckl,dinner_menu,Vegetarisches Menü Vorspeise/Hauptgang/Dessert,96,€,3,,,,https://www.landhausfeckl.de/de/speisekarte/speisekarte-.pdf,2026-12-04,confirmed,
+rest_1980,Landhaus Feckl,pairing,Weinbegleitung 3 Gänge,40,€,3,yes,yes,,https://www.landhausfeckl.de/de/speisekarte/speisekarte-.pdf,2026-12-04,confirmed,
+rest_1980,Landhaus Feckl,pairing,Weinbegleitung 4 Gänge,48,€,4,yes,yes,,https://www.landhausfeckl.de/de/speisekarte/speisekarte-.pdf,2026-12-04,confirmed,
+rest_1980,Landhaus Feckl,lunch_menu,3-Gang-Mittagsmenü,64,€,3,yes,,,https://www.landhausfeckl.de/de/sternerestaurant-stuttgart/speisekarte-oeffnungszeiten.html,2026-12-04,confirmed,
+rest_2077,Staderer,dinner_menu,Menü,179,€,5,,,,https://dasaltmuehltal.de/kulinarik/staderer/,2026-12-04,confirmed,
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,dinner_menu,Küchenrunde 8 Gang,250,€,8,,,,https://nassauer-hof-wiesbaden.hommage-hotels.com/fileadmin/Media/Nassauer-Hof/PDF/Kuechenrunde_18.11.26.pdf,2026-12-04,confirmed,
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,dinner_menu,Küchenrunde 7 Gang,240,€,7,,,,https://nassauer-hof-wiesbaden.hommage-hotels.com/fileadmin/Media/Nassauer-Hof/PDF/Kuechenrunde_18.11.26.pdf,2026-12-04,confirmed,Without Languste.
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,dinner_menu,Küchenrunde 6 Gang,225,€,6,,,,https://nassauer-hof-wiesbaden.hommage-hotels.com/fileadmin/Media/Nassauer-Hof/PDF/Kuechenrunde_18.11.26.pdf,2026-12-04,confirmed,Without Languste and Rind.
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,dinner_menu,Küchenrunde 5 Gang,200,€,5,,,,https://nassauer-hof-wiesbaden.hommage-hotels.com/fileadmin/Media/Nassauer-Hof/PDF/Kuechenrunde_18.11.26.pdf,2026-12-04,confirmed,"Without Languste, Rind and Presa."
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,dinner_menu,Querbeet (vegetarisch) 8 Gang,200,€,8,,,,https://nassauer-hof-wiesbaden.hommage-hotels.com/fileadmin/Media/Nassauer-Hof/PDF/Kuechenrunde_18.11.26.pdf,2026-12-04,confirmed,
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,dinner_menu,Querbeet (vegetarisch) 7 Gang,190,€,7,,,,https://nassauer-hof-wiesbaden.hommage-hotels.com/fileadmin/Media/Nassauer-Hof/PDF/Kuechenrunde_18.11.26.pdf,2026-12-04,confirmed,
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,dinner_menu,Querbeet (vegetarisch) 6 Gang,180,€,6,,,,https://nassauer-hof-wiesbaden.hommage-hotels.com/fileadmin/Media/Nassauer-Hof/PDF/Kuechenrunde_18.11.26.pdf,2026-12-04,confirmed,
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,dinner_menu,Querbeet (vegetarisch) 5 Gang,170,€,5,,,,https://nassauer-hof-wiesbaden.hommage-hotels.com/fileadmin/Media/Nassauer-Hof/PDF/Kuechenrunde_18.11.26.pdf,2026-12-04,confirmed,
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,pairing,8 Gang Weinmenü,150,€,8,,yes,,https://nassauer-hof-wiesbaden.hommage-hotels.com/fileadmin/Media/Nassauer-Hof/PDF/Kuechenrunde_18.11.26.pdf,2026-12-04,confirmed,
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,pairing,7 Gang Weinmenü,140,€,7,,yes,,https://nassauer-hof-wiesbaden.hommage-hotels.com/fileadmin/Media/Nassauer-Hof/PDF/Kuechenrunde_18.11.26.pdf,2026-12-04,confirmed,
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,pairing,6 Gang Weinmenü,125,€,6,,yes,,https://nassauer-hof-wiesbaden.hommage-hotels.com/fileadmin/Media/Nassauer-Hof/PDF/Kuechenrunde_18.11.26.pdf,2026-12-04,confirmed,
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,pairing,5 Gang Weinmenü,100,€,5,,yes,,https://nassauer-hof-wiesbaden.hommage-hotels.com/fileadmin/Media/Nassauer-Hof/PDF/Kuechenrunde_18.11.26.pdf,2026-12-04,confirmed,
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,lunch_menu,Entenmenü (Adventssonntage),95,€,,yes,,,https://nassauer-hof-wiesbaden.hommage-hotels.com/kulinarik/restaurant-ente/,2026-12-04,confirmed,Seasonal: Advent Sundays 12:00 to 14:00 only.
+rest_1955,Jean,dinner_menu,Gourmet Menu 3-Gang,85,€,3,,,,https://www.hotel-frankenbach.de/.cm4all/uproc.php/0/Speisekarte%20November-Dezember%202026.pdf,2026-12-04,confirmed,
+rest_1955,Jean,dinner_menu,Gourmet Menu 3-Gang mit korrespondierenden Weinen,109,€,3,,yes,,https://www.hotel-frankenbach.de/.cm4all/uproc.php/0/Speisekarte%20November-Dezember%202026.pdf,2026-12-04,confirmed,"Total price of menu with wines 0,1 l per course."
+rest_1955,Jean,dinner_menu,Gourmet Menu 4-Gang,100,€,4,,,,https://www.hotel-frankenbach.de/.cm4all/uproc.php/0/Speisekarte%20November-Dezember%202026.pdf,2026-12-04,confirmed,
+rest_1955,Jean,dinner_menu,Gourmet Menu 4-Gang mit korrespondierenden Weinen,132,€,4,,yes,,https://www.hotel-frankenbach.de/.cm4all/uproc.php/0/Speisekarte%20November-Dezember%202026.pdf,2026-12-04,confirmed,"Total price of menu with wines 0,1 l per course."
+rest_1955,Jean,dinner_menu,Gourmet Menu 5-Gang,130,€,5,,,,https://www.hotel-frankenbach.de/.cm4all/uproc.php/0/Speisekarte%20November-Dezember%202026.pdf,2026-12-04,confirmed,
+rest_1955,Jean,dinner_menu,Gourmet Menu 5-Gang mit korrespondierenden Weinen,170,€,5,,yes,,https://www.hotel-frankenbach.de/.cm4all/uproc.php/0/Speisekarte%20November-Dezember%202026.pdf,2026-12-04,confirmed,"Total price of menu with wines 0,1 l per course."
+rest_1955,Jean,dinner_menu,Gourmet Menu 6-Gang,145,€,6,,,,https://www.hotel-frankenbach.de/.cm4all/uproc.php/0/Speisekarte%20November-Dezember%202026.pdf,2026-12-04,confirmed,
+rest_1955,Jean,dinner_menu,Gourmet Menu 6-Gang mit korrespondierenden Weinen,193,€,6,,yes,,https://www.hotel-frankenbach.de/.cm4all/uproc.php/0/Speisekarte%20November-Dezember%202026.pdf,2026-12-04,confirmed,"Total price of menu with wines 0,1 l per course."
+rest_1955,Jean,dinner_menu,Komplettes Gourmet-Menu,160,€,7,,,,https://www.hotel-frankenbach.de/.cm4all/uproc.php/0/Speisekarte%20November-Dezember%202026.pdf,2026-12-04,confirmed,7 courses counted on the card.
+rest_1955,Jean,dinner_menu,Komplettes Gourmet-Menu mit korrespondierenden Weinen,216,€,7,,yes,,https://www.hotel-frankenbach.de/.cm4all/uproc.php/0/Speisekarte%20November-Dezember%202026.pdf,2026-12-04,confirmed,"Total price of menu with wines 0,1 l per course."
+rest_1955,Jean,dinner_menu,Saisonales Menu 3-Gang,80,€,3,,,,https://www.hotel-frankenbach.de/.cm4all/uproc.php/0/Speisekarte%20November-Dezember%202026.pdf,2026-12-04,confirmed,
+rest_1955,Jean,dinner_menu,Saisonales Menu 3-Gang mit korrespondierenden Weinen,104,€,3,,yes,,https://www.hotel-frankenbach.de/.cm4all/uproc.php/0/Speisekarte%20November-Dezember%202026.pdf,2026-12-04,confirmed,"Total price of menu with wines 0,1 l per course."
+rest_1955,Jean,dinner_menu,Saisonales Menu 4-Gang,95,€,4,,,,https://www.hotel-frankenbach.de/.cm4all/uproc.php/0/Speisekarte%20November-Dezember%202026.pdf,2026-12-04,confirmed,
+rest_1955,Jean,dinner_menu,Saisonales Menu 4-Gang mit korrespondierenden Weinen,127,€,4,,yes,,https://www.hotel-frankenbach.de/.cm4all/uproc.php/0/Speisekarte%20November-Dezember%202026.pdf,2026-12-04,confirmed,"Total price of menu with wines 0,1 l per course."
+rest_1955,Jean,dinner_menu,Saisonales Menu 5-Gang,110,€,5,,,,https://www.hotel-frankenbach.de/.cm4all/uproc.php/0/Speisekarte%20November-Dezember%202026.pdf,2026-12-04,confirmed,
+rest_1955,Jean,dinner_menu,Saisonales Menu 5-Gang mit korrespondierenden Weinen,150,€,5,,yes,,https://www.hotel-frankenbach.de/.cm4all/uproc.php/0/Speisekarte%20November-Dezember%202026.pdf,2026-12-04,confirmed,"Total price of menu with wines 0,1 l per course."
+rest_2005,Merkles Restaurant,dinner_menu,Einfach Merkle 7 oder 8 Gänge,179,€,7,,,,https://www.merkles-restaurant.de/merkles-restaurant/,2026-12-04,confirmed,Stated as ab 179 € for 7 or 8 courses; 8 course price not stated.
+rest_2005,Merkles Restaurant,dinner_menu,Überraschungsmenü 4 Gänge,129,€,4,,,,https://www.merkles-restaurant.de/merkles-restaurant/,2026-12-04,confirmed,
+rest_2005,Merkles Restaurant,dinner_menu,"Chefs Table (Mittwoch, Pfarrwirtschaft)",89,€,4,yes,,,https://www.merkles-restaurant.de/merkles-restaurant/,2026-12-04,confirmed,Stated ab 89 € p. P.
+rest_2005,Merkles Restaurant,dinner_menu,Merkles First Date (Donnerstag),109,€,4,yes,,,https://www.merkles-restaurant.de/merkles-restaurant/,2026-12-04,confirmed,Stated ab 109 € p. P.
+rest_1883,Clara - Restaurant im Kaisersaal,dinner_menu,Entdecken (5 Gänge),158,EUR,5,,,,https://www.restaurant-clara.de/media/karte_aktuell.pdf,2026-12-04,confirmed,PDF prints the four prices 158/170/185/195 Euro after the menu names; matched by ascending course count.
+rest_1883,Clara - Restaurant im Kaisersaal,pairing,Weinbegleitung Entdecken,70,EUR,5,,yes,,https://www.restaurant-clara.de/media/karte_aktuell.pdf,2026-12-04,confirmed,Printed as Euro in words.
+rest_1883,Clara - Restaurant im Kaisersaal,dinner_menu,Kleine Reise (6 Gänge),170,EUR,6,,,,https://www.restaurant-clara.de/media/karte_aktuell.pdf,2026-12-04,confirmed,PDF prints the four prices 158/170/185/195 Euro after the menu names; matched by ascending course count.
+rest_1883,Clara - Restaurant im Kaisersaal,pairing,Weinbegleitung Kleine Reise,75,EUR,6,,yes,,https://www.restaurant-clara.de/media/karte_aktuell.pdf,2026-12-04,confirmed,Printed as Euro in words.
+rest_1883,Clara - Restaurant im Kaisersaal,dinner_menu,Große Reise (7 Gänge),185,EUR,7,,,,https://www.restaurant-clara.de/media/karte_aktuell.pdf,2026-12-04,confirmed,PDF prints the four prices 158/170/185/195 Euro after the menu names; matched by ascending course count.
+rest_1883,Clara - Restaurant im Kaisersaal,pairing,Weinbegleitung Große Reise,85,EUR,7,,yes,,https://www.restaurant-clara.de/media/karte_aktuell.pdf,2026-12-04,confirmed,Printed as Euro in words.
+rest_1883,Clara - Restaurant im Kaisersaal,dinner_menu,Weltreise (8 Gänge),195,EUR,8,,,,https://www.restaurant-clara.de/media/karte_aktuell.pdf,2026-12-04,confirmed,PDF prints the four prices 158/170/185/195 Euro after the menu names; matched by ascending course count.
+rest_1883,Clara - Restaurant im Kaisersaal,pairing,Weinbegleitung Weltreise,95,EUR,8,,yes,,https://www.restaurant-clara.de/media/karte_aktuell.pdf,2026-12-04,confirmed,Printed as Euro in words.
+rest_2096,Troyka,dinner_menu,Gourmet Menü,179,€,,yes,,,https://www.troyka.de/gourmet,2026-12-04,confirmed,
+rest_1879,Chefs Atelier,dinner_menu,"Menü (3 Apéro, 6 Gänge, 5 Petit Fours)",199,€,6,yes,yes,,https://www.chefsatelier.de/ca-menue.pdf,2026-12-04,confirmed,Includes aperitif (inkl. Aperitif); no other drinks stated.
+rest_1879,Chefs Atelier,dinner_menu,4 Gang Menü,149,€,4,yes,,,https://www.chefsatelier.de/ca-menue.pdf,2026-12-04,confirmed,
+rest_1936,Hannappel,dinner_menu,Viergang Menü,155,€,4,,,,https://restaurant-hannappel.de/menu/,2026-12-04,confirmed,
+rest_1936,Hannappel,dinner_menu,Menü komplett,175,€,6,,,,https://restaurant-hannappel.de/menu/,2026-12-04,confirmed,6 courses counted on the page.
+rest_1936,Hannappel,dinner_menu,Menü vegetarisch Viergang,148,€,4,,,,https://restaurant-hannappel.de/menu/,2026-12-04,confirmed,Only on preorder.
+rest_1936,Hannappel,dinner_menu,Menü vegetarisch komplett,158,€,6,,,,https://restaurant-hannappel.de/menu/,2026-12-04,confirmed,Only on preorder; 6 courses counted.
+rest_1936,Hannappel,pairing,Wein zum Viergang Menü,64,€,4,,yes,,https://restaurant-hannappel.de/menu/,2026-12-04,confirmed,Printed as a supplement (+).
+rest_1936,Hannappel,pairing,Wein zum Menü komplett,84,€,6,,yes,,https://restaurant-hannappel.de/menu/,2026-12-04,confirmed,Printed as a supplement (+).
+rest_1936,Hannappel,pairing,Wein Selektion zum Viergang Menü,106,€,4,,yes,,https://restaurant-hannappel.de/menu/,2026-12-04,confirmed,Printed as a supplement (+).
+rest_1936,Hannappel,pairing,Wein Selektion zum Menü komplett,156,€,6,,yes,,https://restaurant-hannappel.de/menu/,2026-12-04,confirmed,Printed as a supplement (+).
+rest_1936,Hannappel,pairing,Alkoholfrei zum Viergang Menü,58,€,4,,yes,,https://restaurant-hannappel.de/menu/,2026-12-04,confirmed,Printed as a supplement (+).
+rest_1936,Hannappel,pairing,Alkoholfrei zum Menü komplett,78,€,6,,yes,,https://restaurant-hannappel.de/menu/,2026-12-04,confirmed,Printed as a supplement (+).
+rest_1966,Kettner's Kamota,dinner_menu,Degustationsmenü 6 Gänge,177,none,6,,,,https://kettnerskamota.de/wp-content/uploads/2026/01/Speisekarte_Kettners_Kamota.pdf,2026-12-04,confirmed,"Bare number; PDF states Alle Preise in Euro. PDF in a January 2026 upload folder, linked as current menu."
+rest_1966,Kettner's Kamota,dinner_menu,Degustationsmenü 4 Gänge,137,none,4,,,,https://kettnerskamota.de/wp-content/uploads/2026/01/Speisekarte_Kettners_Kamota.pdf,2026-12-04,confirmed,Bare number; PDF states Alle Preise in Euro.
+rest_1966,Kettner's Kamota,pairing,Weinbegleitung 6 Gänge,99,none,6,,yes,,https://kettnerskamota.de/wp-content/uploads/2026/01/Speisekarte_Kettners_Kamota.pdf,2026-12-04,confirmed,
+rest_1966,Kettner's Kamota,pairing,Weinbegleitung 4 Gänge,66,none,4,,yes,,https://kettnerskamota.de/wp-content/uploads/2026/01/Speisekarte_Kettners_Kamota.pdf,2026-12-04,confirmed,
+rest_1966,Kettner's Kamota,pairing,Hausgemachte alkoholfreie Begleitung 6 Gänge,99,none,6,,yes,,https://kettnerskamota.de/wp-content/uploads/2026/01/Speisekarte_Kettners_Kamota.pdf,2026-12-04,confirmed,
+rest_1966,Kettner's Kamota,pairing,Hausgemachte alkoholfreie Begleitung 4 Gänge,66,none,4,,yes,,https://kettnerskamota.de/wp-content/uploads/2026/01/Speisekarte_Kettners_Kamota.pdf,2026-12-04,confirmed,
+rest_2087,Teko by Lange Rodriguez,dinner_menu,5-Gang Menü,110,€,5,,,,https://www.teko-by-langerodriguez.de/men-ue/,2026-12-04,confirmed,
+rest_2087,Teko by Lange Rodriguez,dinner_menu,7-Gang Menü,155,€,7,,,,https://www.teko-by-langerodriguez.de/men-ue/,2026-12-04,confirmed,
+rest_2087,Teko by Lange Rodriguez,pairing,Weinbegleitung 5-Gang,59,€,5,,yes,,https://www.teko-by-langerodriguez.de/men-ue/,2026-12-04,confirmed,
+rest_2087,Teko by Lange Rodriguez,pairing,Weinbegleitung 7-Gang,79,€,7,,yes,,https://www.teko-by-langerodriguez.de/men-ue/,2026-12-04,confirmed,
+rest_2087,Teko by Lange Rodriguez,pairing,Alkoholfreie Begleitung 5-Gang,39,€,5,,yes,,https://www.teko-by-langerodriguez.de/men-ue/,2026-12-04,confirmed,
+rest_2087,Teko by Lange Rodriguez,pairing,Alkoholfreie Begleitung 7-Gang,49,€,7,,yes,,https://www.teko-by-langerodriguez.de/men-ue/,2026-12-04,confirmed,
+rest_2052,Sawito,dinner_menu,Sawito Menü,135,€,5,,,,https://restaurant-sawito.com/sawito-menue/,2026-12-04,confirmed,"5 main courses counted plus amuse, sorbet and petit fours."
+rest_2052,Sawito,dinner_menu,Sawito Menü 4 Gänge (ohne Mimolette),115,€,4,,,,https://restaurant-sawito.com/sawito-menue/,2026-12-04,confirmed,
+rest_2052,Sawito,dinner_menu,Sawito Menü 3 Gänge (ohne Hummer und Mimolette),90,€,3,,,,https://restaurant-sawito.com/sawito-menue/,2026-12-04,confirmed,
+rest_2052,Sawito,pairing,Weinbegleitung 5 Gänge,62,€,5,,yes,,https://restaurant-sawito.com/sawito-menue/,2026-12-04,confirmed,"Printed 62€ / 54€ / 44€ in menu order, je 0,1 l."
+rest_2052,Sawito,pairing,Weinbegleitung 4 Gänge,54,€,4,,yes,,https://restaurant-sawito.com/sawito-menue/,2026-12-04,confirmed,"Printed 62€ / 54€ / 44€ in menu order, je 0,1 l."
+rest_2052,Sawito,pairing,Weinbegleitung 3 Gänge,44,€,3,,yes,,https://restaurant-sawito.com/sawito-menue/,2026-12-04,confirmed,"Printed 62€ / 54€ / 44€ in menu order, je 0,1 l."
+rest_2052,Sawito,pairing,Alkoholfreie Getränkebegleitung 5 Gänge,52,€,5,,yes,,https://restaurant-sawito.com/sawito-menue/,2026-12-04,confirmed,Printed 52€ / 44€ / 35€ in menu order.
+rest_2052,Sawito,pairing,Alkoholfreie Getränkebegleitung 4 Gänge,44,€,4,,yes,,https://restaurant-sawito.com/sawito-menue/,2026-12-04,confirmed,Printed 52€ / 44€ / 35€ in menu order.
+rest_2052,Sawito,pairing,Alkoholfreie Getränkebegleitung 3 Gänge,35,€,3,,yes,,https://restaurant-sawito.com/sawito-menue/,2026-12-04,confirmed,Printed 52€ / 44€ / 35€ in menu order.
+rest_2052,Sawito,dinner_menu,Überraschungsmenü 3 Gänge (Mittwoch und Donnerstag),80,€,3,,,,https://restaurant-sawito.com/sawito-menue/,2026-12-04,confirmed,
+rest_2052,Sawito,dinner_menu,Überraschungsmenü 4 Gänge (Mittwoch und Donnerstag),90,€,4,,,,https://restaurant-sawito.com/sawito-menue/,2026-12-04,confirmed,
+rest_1854,Alte Schule - Klassenzimmer,dinner_menu,Menü Klassenzimmer 6 Etappen,120,€,6,,,,https://www.hotelalteschule.de/kulinarik/,2026-12-04,confirmed,
+rest_1854,Alte Schule - Klassenzimmer,pairing,Getränkebegleitung klassisch 6 Etappen,58,€,6,,yes,,https://www.hotelalteschule.de/kulinarik/,2026-12-04,confirmed,
+rest_1854,Alte Schule - Klassenzimmer,pairing,Getränkebegleitung alkoholfrei 6 Etappen,40,€,6,,yes,,https://www.hotelalteschule.de/kulinarik/,2026-12-04,confirmed,
+rest_1854,Alte Schule - Klassenzimmer,dinner_menu,Menü Klassenzimmer 7 Etappen,140,€,7,,,,https://www.hotelalteschule.de/kulinarik/,2026-12-04,confirmed,
+rest_1854,Alte Schule - Klassenzimmer,pairing,Getränkebegleitung klassisch 7 Etappen,69,€,7,,yes,,https://www.hotelalteschule.de/kulinarik/,2026-12-04,confirmed,
+rest_1854,Alte Schule - Klassenzimmer,pairing,Getränkebegleitung alkoholfrei 7 Etappen,49,€,7,,yes,,https://www.hotelalteschule.de/kulinarik/,2026-12-04,confirmed,
+rest_1854,Alte Schule - Klassenzimmer,dinner_menu,Menü Klassenzimmer 8 Etappen,160,€,8,,,,https://www.hotelalteschule.de/kulinarik/,2026-12-04,confirmed,
+rest_1854,Alte Schule - Klassenzimmer,pairing,Getränkebegleitung klassisch 8 Etappen,78,€,8,,yes,,https://www.hotelalteschule.de/kulinarik/,2026-12-04,confirmed,
+rest_1854,Alte Schule - Klassenzimmer,pairing,Getränkebegleitung alkoholfrei 8 Etappen,58,€,8,,yes,,https://www.hotelalteschule.de/kulinarik/,2026-12-04,confirmed,
+rest_1854,Alte Schule - Klassenzimmer,dinner_menu,Freitags-Menü im Klassenzimmer,120,€,4,,,,https://www.hotelalteschule.de/kulinarik/,2026-12-04,confirmed,
+rest_1854,Alte Schule - Klassenzimmer,dinner_menu,Menü Wintergarten (nur Hotelgäste),69,€,3,,,,https://www.hotelalteschule.de/kulinarik/,2026-12-04,confirmed,Bookable by hotel guests only.
+rest_2019,Oettinger's Restaurant,dinner_menu,Jubiläumsdegustationsmenü,186,€,,,,,https://www.hirsch-fellbach.de/data/uploads/speisekarten/restaurant.pdf,2026-12-04,unclear,Only served on 03/04/05/10/11/17/19 December 2026; regular menu prices not found.

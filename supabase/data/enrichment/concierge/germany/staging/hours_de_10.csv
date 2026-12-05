@@ -1,0 +1,116 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_1889,Das Marktrestaurant,2,2,,,https://www.das-marktrestaurant.de/,2026-12-04,confirmed,Site prints only a start time: Di bis Sa ab 18:30 Uhr; So and Mo closed.
+rest_1889,Das Marktrestaurant,3,2,,,https://www.das-marktrestaurant.de/,2026-12-04,confirmed,Site prints only a start time: Di bis Sa ab 18:30 Uhr; So and Mo closed.
+rest_1889,Das Marktrestaurant,4,2,,,https://www.das-marktrestaurant.de/,2026-12-04,confirmed,Site prints only a start time: Di bis Sa ab 18:30 Uhr; So and Mo closed.
+rest_1889,Das Marktrestaurant,5,2,,,https://www.das-marktrestaurant.de/,2026-12-04,confirmed,Site prints only a start time: Di bis Sa ab 18:30 Uhr; So and Mo closed.
+rest_1889,Das Marktrestaurant,6,2,,,https://www.das-marktrestaurant.de/,2026-12-04,confirmed,Site prints only a start time: Di bis Sa ab 18:30 Uhr; So and Mo closed.
+rest_1843,1804 Hirschau,3,2,18:00,23:00,https://www.1804muc.de/,2026-12-04,confirmed,
+rest_1843,1804 Hirschau,4,2,18:00,23:00,https://www.1804muc.de/,2026-12-04,confirmed,
+rest_1843,1804 Hirschau,5,2,18:00,23:00,https://www.1804muc.de/,2026-12-04,confirmed,
+rest_1843,1804 Hirschau,6,2,18:00,23:00,https://www.1804muc.de/,2026-12-04,confirmed,
+rest_0209,Alois - Dallmayr Fine Dining,5,1,,,https://www.dallmayr.com/de/delikatessenhaus/restaurant/,2026-12-04,confirmed,"Site prints only a start time: Freitag, Samstag ab 12:30 Uhr. Closed 24 Dec 2026 to 13 Jan 2027."
+rest_0209,Alois - Dallmayr Fine Dining,6,1,,,https://www.dallmayr.com/de/delikatessenhaus/restaurant/,2026-12-04,confirmed,"Site prints only a start time: Freitag, Samstag ab 12:30 Uhr. Closed 24 Dec 2026 to 13 Jan 2027."
+rest_0209,Alois - Dallmayr Fine Dining,3,2,,,https://www.dallmayr.com/de/delikatessenhaus/restaurant/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 19:00 Uhr. Closed 24 Dec 2026 to 13 Jan 2027.
+rest_0209,Alois - Dallmayr Fine Dining,4,2,,,https://www.dallmayr.com/de/delikatessenhaus/restaurant/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 19:00 Uhr. Closed 24 Dec 2026 to 13 Jan 2027.
+rest_0209,Alois - Dallmayr Fine Dining,5,2,,,https://www.dallmayr.com/de/delikatessenhaus/restaurant/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 19:00 Uhr. Closed 24 Dec 2026 to 13 Jan 2027.
+rest_0209,Alois - Dallmayr Fine Dining,6,2,,,https://www.dallmayr.com/de/delikatessenhaus/restaurant/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 19:00 Uhr. Closed 24 Dec 2026 to 13 Jan 2027.
+rest_0210,Atelier,2,2,18:30,23:00,https://www.bayerischerhof.de/de/erleben-geniessen/restaurants-bars/restaurants/atelier.html,2026-12-04,confirmed,Menu orders taken until 20:15. Winter break 24 Dec 2026 to 12 Jan 2027.
+rest_0210,Atelier,3,2,18:30,23:00,https://www.bayerischerhof.de/de/erleben-geniessen/restaurants-bars/restaurants/atelier.html,2026-12-04,confirmed,Menu orders taken until 20:15. Winter break 24 Dec 2026 to 12 Jan 2027.
+rest_0210,Atelier,4,2,18:30,23:00,https://www.bayerischerhof.de/de/erleben-geniessen/restaurants-bars/restaurants/atelier.html,2026-12-04,confirmed,Menu orders taken until 20:15. Winter break 24 Dec 2026 to 12 Jan 2027.
+rest_0210,Atelier,5,2,18:30,23:00,https://www.bayerischerhof.de/de/erleben-geniessen/restaurants-bars/restaurants/atelier.html,2026-12-04,confirmed,Menu orders taken until 20:15. Winter break 24 Dec 2026 to 12 Jan 2027.
+rest_0210,Atelier,6,2,18:30,23:00,https://www.bayerischerhof.de/de/erleben-geniessen/restaurants-bars/restaurants/atelier.html,2026-12-04,confirmed,Menu orders taken until 20:15. Winter break 24 Dec 2026 to 12 Jan 2027.
+rest_1875,Brothers,2,2,,,https://www.brothers-munich.com/reservieren/,2026-12-04,confirmed,Site prints only a start time: Di bis Do ab 18:30 Uhr.
+rest_1875,Brothers,3,2,,,https://www.brothers-munich.com/reservieren/,2026-12-04,confirmed,Site prints only a start time: Di bis Do ab 18:30 Uhr.
+rest_1875,Brothers,4,2,,,https://www.brothers-munich.com/reservieren/,2026-12-04,confirmed,Site prints only a start time: Di bis Do ab 18:30 Uhr.
+rest_1875,Brothers,5,2,,,https://www.brothers-munich.com/reservieren/,2026-12-04,confirmed,Site prints only a start time: Fr bis Sa Dinner ab 19:00 Uhr.
+rest_1875,Brothers,6,2,,,https://www.brothers-munich.com/reservieren/,2026-12-04,confirmed,Site prints only a start time: Fr bis Sa Dinner ab 19:00 Uhr.
+rest_1875,Brothers,6,1,,,https://www.brothers-munich.com/reservieren/,2026-12-04,confirmed,Site prints only a start time: Sa Lunch ab 12:00 Uhr.
+rest_1917,Gabelspiel,2,2,18:30,00:00,https://www.restaurant-gabelspiel.de/reservierung/,2026-12-04,confirmed,Stated as 18.30 bis 24 Uhr.
+rest_1917,Gabelspiel,3,2,18:30,00:00,https://www.restaurant-gabelspiel.de/reservierung/,2026-12-04,confirmed,Stated as 18.30 bis 24 Uhr.
+rest_1917,Gabelspiel,4,2,18:30,00:00,https://www.restaurant-gabelspiel.de/reservierung/,2026-12-04,confirmed,Stated as 18.30 bis 24 Uhr.
+rest_1917,Gabelspiel,5,2,18:30,00:00,https://www.restaurant-gabelspiel.de/reservierung/,2026-12-04,confirmed,Stated as 18.30 bis 24 Uhr.
+rest_1917,Gabelspiel,6,2,18:30,00:00,https://www.restaurant-gabelspiel.de/reservierung/,2026-12-04,confirmed,Stated as 18.30 bis 24 Uhr.
+rest_0182,JAN,2,2,,,https://jan-hartwig.com/faq/,2026-12-04,confirmed,Site gives reservation times only (18.30 to 19.00); see arrivals.
+rest_0182,JAN,3,2,,,https://jan-hartwig.com/faq/,2026-12-04,confirmed,Site gives reservation times only (18.30 to 19.00); see arrivals.
+rest_0182,JAN,4,2,,,https://jan-hartwig.com/faq/,2026-12-04,confirmed,Site gives reservation times only (18.30 to 19.00); see arrivals.
+rest_0182,JAN,5,1,,,https://jan-hartwig.com/faq/,2026-12-04,confirmed,Site gives reservation times only (12.00 to 12.30); see arrivals.
+rest_0182,JAN,5,2,,,https://jan-hartwig.com/faq/,2026-12-04,confirmed,Site gives reservation times only (19.00 to 19.30); see arrivals.
+rest_0211,KOMU,3,2,18:30,00:00,https://komu-restaurant.de/,2026-12-04,confirmed,
+rest_0211,KOMU,4,2,18:30,00:00,https://komu-restaurant.de/,2026-12-04,confirmed,
+rest_0211,KOMU,5,2,18:30,00:00,https://komu-restaurant.de/,2026-12-04,confirmed,
+rest_0211,KOMU,6,2,18:30,00:00,https://komu-restaurant.de/,2026-12-04,confirmed,
+rest_0211,KOMU,4,1,12:00,15:00,https://komu-restaurant.de/,2026-12-04,confirmed,
+rest_0211,KOMU,5,1,12:00,15:00,https://komu-restaurant.de/,2026-12-04,confirmed,
+rest_0211,KOMU,6,1,12:00,15:00,https://komu-restaurant.de/,2026-12-04,confirmed,
+rest_1988,Les Deux,1,2,18:30,00:00,https://lesdeux-muc.de/reservierung,2026-12-04,confirmed,Gourmet restaurant. Also open Wednesdays from 11 Nov to 23 Dec; winter break 24 Dec 2026 to 6 Jan 2027.
+rest_1988,Les Deux,2,2,18:30,00:00,https://lesdeux-muc.de/reservierung,2026-12-04,confirmed,Gourmet restaurant. Also open Wednesdays from 11 Nov to 23 Dec; winter break 24 Dec 2026 to 6 Jan 2027.
+rest_1988,Les Deux,4,2,18:30,00:00,https://lesdeux-muc.de/reservierung,2026-12-04,confirmed,Gourmet restaurant. Also open Wednesdays from 11 Nov to 23 Dec; winter break 24 Dec 2026 to 6 Jan 2027.
+rest_1988,Les Deux,5,2,18:30,00:00,https://lesdeux-muc.de/reservierung,2026-12-04,confirmed,Gourmet restaurant. Also open Wednesdays from 11 Nov to 23 Dec; winter break 24 Dec 2026 to 6 Jan 2027.
+rest_2073,Sparkling Bistro,5,1,12:00,15:00,https://www.restaurantsparklingbistro.de/,2026-12-04,confirmed,
+rest_2073,Sparkling Bistro,6,1,12:00,15:00,https://www.restaurantsparklingbistro.de/,2026-12-04,confirmed,
+rest_2073,Sparkling Bistro,3,2,,,https://www.restaurantsparklingbistro.de/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 18 Uhr.
+rest_2073,Sparkling Bistro,4,2,,,https://www.restaurantsparklingbistro.de/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 18 Uhr.
+rest_2073,Sparkling Bistro,5,2,,,https://www.restaurantsparklingbistro.de/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 18 Uhr.
+rest_2073,Sparkling Bistro,6,2,,,https://www.restaurantsparklingbistro.de/,2026-12-04,confirmed,Site prints only a start time: Mittwoch bis Samstag ab 18 Uhr.
+rest_0212,Tantris,3,1,12:00,16:00,https://tantris.de/,2026-12-04,confirmed,Closed 21 to 29 Dec 2026 and 1 to 13 Jan 2027. Open on public holidays.
+rest_0212,Tantris,4,1,12:00,16:00,https://tantris.de/,2026-12-04,confirmed,Closed 21 to 29 Dec 2026 and 1 to 13 Jan 2027. Open on public holidays.
+rest_0212,Tantris,5,1,12:00,16:00,https://tantris.de/,2026-12-04,confirmed,Closed 21 to 29 Dec 2026 and 1 to 13 Jan 2027. Open on public holidays.
+rest_0212,Tantris,6,1,12:00,16:00,https://tantris.de/,2026-12-04,confirmed,Closed 21 to 29 Dec 2026 and 1 to 13 Jan 2027. Open on public holidays.
+rest_0212,Tantris,3,2,18:30,00:00,https://tantris.de/,2026-12-04,confirmed,Closed 21 to 29 Dec 2026 and 1 to 13 Jan 2027. Open on public holidays.
+rest_0212,Tantris,4,2,18:30,00:00,https://tantris.de/,2026-12-04,confirmed,Closed 21 to 29 Dec 2026 and 1 to 13 Jan 2027. Open on public holidays.
+rest_0212,Tantris,5,2,18:30,00:00,https://tantris.de/,2026-12-04,confirmed,Closed 21 to 29 Dec 2026 and 1 to 13 Jan 2027. Open on public holidays.
+rest_0212,Tantris,6,2,18:30,00:00,https://tantris.de/,2026-12-04,confirmed,Closed 21 to 29 Dec 2026 and 1 to 13 Jan 2027. Open on public holidays.
+rest_2086,Tantris DNA,3,1,12:00,16:00,https://tantris.de/,2026-12-04,confirmed,Closed 21 to 29 Dec 2026 and 1 to 13 Jan 2027. Open on public holidays.
+rest_2086,Tantris DNA,4,1,12:00,16:00,https://tantris.de/,2026-12-04,confirmed,Closed 21 to 29 Dec 2026 and 1 to 13 Jan 2027. Open on public holidays.
+rest_2086,Tantris DNA,5,1,12:00,16:00,https://tantris.de/,2026-12-04,confirmed,Closed 21 to 29 Dec 2026 and 1 to 13 Jan 2027. Open on public holidays.
+rest_2086,Tantris DNA,6,1,12:00,16:00,https://tantris.de/,2026-12-04,confirmed,Closed 21 to 29 Dec 2026 and 1 to 13 Jan 2027. Open on public holidays.
+rest_2086,Tantris DNA,3,2,18:30,00:00,https://tantris.de/,2026-12-04,confirmed,Closed 21 to 29 Dec 2026 and 1 to 13 Jan 2027. Open on public holidays.
+rest_2086,Tantris DNA,4,2,18:30,00:00,https://tantris.de/,2026-12-04,confirmed,Closed 21 to 29 Dec 2026 and 1 to 13 Jan 2027. Open on public holidays.
+rest_2086,Tantris DNA,5,2,18:30,00:00,https://tantris.de/,2026-12-04,confirmed,Closed 21 to 29 Dec 2026 and 1 to 13 Jan 2027. Open on public holidays.
+rest_2086,Tantris DNA,6,2,18:30,00:00,https://tantris.de/,2026-12-04,confirmed,Closed 21 to 29 Dec 2026 and 1 to 13 Jan 2027. Open on public holidays.
+rest_2088,THE CLOUD by Käfer,2,2,19:00,00:00,https://thecloud.restaurant/,2026-12-04,confirmed,Stated as 19 bis 24 Uhr.
+rest_2088,THE CLOUD by Käfer,3,2,19:00,00:00,https://thecloud.restaurant/,2026-12-04,confirmed,Stated as 19 bis 24 Uhr.
+rest_2088,THE CLOUD by Käfer,4,2,19:00,00:00,https://thecloud.restaurant/,2026-12-04,confirmed,Stated as 19 bis 24 Uhr.
+rest_2088,THE CLOUD by Käfer,5,2,19:00,00:00,https://thecloud.restaurant/,2026-12-04,confirmed,Stated as 19 bis 24 Uhr.
+rest_2088,THE CLOUD by Käfer,6,2,19:00,00:00,https://thecloud.restaurant/,2026-12-04,confirmed,Stated as 19 bis 24 Uhr.
+rest_0183,Tohru in der Schreiberei,2,2,,,https://www.schreiberei-muc.de/tohru,2026-12-04,confirmed,"Site gives from 7 pm with last arrival 8 pm, no closing time; see arrivals."
+rest_0183,Tohru in der Schreiberei,3,2,,,https://www.schreiberei-muc.de/tohru,2026-12-04,confirmed,"Site gives from 7 pm with last arrival 8 pm, no closing time; see arrivals."
+rest_0183,Tohru in der Schreiberei,4,2,,,https://www.schreiberei-muc.de/tohru,2026-12-04,confirmed,"Site gives from 7 pm with last arrival 8 pm, no closing time; see arrivals."
+rest_0183,Tohru in der Schreiberei,5,2,,,https://www.schreiberei-muc.de/tohru,2026-12-04,confirmed,"Site gives from 7 pm with last arrival 8 pm, no closing time; see arrivals."
+rest_0183,Tohru in der Schreiberei,6,2,,,https://www.schreiberei-muc.de/tohru,2026-12-04,confirmed,"Site gives from 7 pm with last arrival 8 pm, no closing time; see arrivals."
+rest_2106,Werneckhof Sigi Schelling,3,1,12:00,16:00,https://werneckhof-schelling.de/,2026-12-04,confirmed,Kitchen 12:00 to 13:30.
+rest_2106,Werneckhof Sigi Schelling,4,1,12:00,16:00,https://werneckhof-schelling.de/,2026-12-04,confirmed,Kitchen 12:00 to 13:30.
+rest_2106,Werneckhof Sigi Schelling,5,1,12:00,16:00,https://werneckhof-schelling.de/,2026-12-04,confirmed,Kitchen 12:00 to 13:30.
+rest_2106,Werneckhof Sigi Schelling,6,1,12:00,16:00,https://werneckhof-schelling.de/,2026-12-04,confirmed,Kitchen 12:00 to 13:30.
+rest_2106,Werneckhof Sigi Schelling,3,2,18:30,00:00,https://werneckhof-schelling.de/,2026-12-04,confirmed,Kitchen 18:30 to 21:00.
+rest_2106,Werneckhof Sigi Schelling,4,2,18:30,00:00,https://werneckhof-schelling.de/,2026-12-04,confirmed,Kitchen 18:30 to 21:00.
+rest_2106,Werneckhof Sigi Schelling,5,2,18:30,00:00,https://werneckhof-schelling.de/,2026-12-04,confirmed,Kitchen 18:30 to 21:00.
+rest_2106,Werneckhof Sigi Schelling,6,2,18:30,00:00,https://werneckhof-schelling.de/,2026-12-04,confirmed,Kitchen 18:30 to 21:00.
+rest_1871,BOK Restaurant Brust oder Keule,2,2,,,https://www.brustoderkeule.de/,2026-12-04,confirmed,Site gives reservation times 18:00 to 19:30 and says the restaurant is open until 23:30; no opening time stated. See arrivals.
+rest_1871,BOK Restaurant Brust oder Keule,3,2,,,https://www.brustoderkeule.de/,2026-12-04,confirmed,Site gives reservation times 18:00 to 19:30 and says the restaurant is open until 23:30; no opening time stated. See arrivals.
+rest_1871,BOK Restaurant Brust oder Keule,4,2,,,https://www.brustoderkeule.de/,2026-12-04,confirmed,Site gives reservation times 18:00 to 19:30 and says the restaurant is open until 23:30; no opening time stated. See arrivals.
+rest_1871,BOK Restaurant Brust oder Keule,5,2,,,https://www.brustoderkeule.de/,2026-12-04,confirmed,Site gives reservation times 18:00 to 19:30 and says the restaurant is open until 23:30; no opening time stated. See arrivals.
+rest_1871,BOK Restaurant Brust oder Keule,6,2,,,https://www.brustoderkeule.de/,2026-12-04,confirmed,Site gives reservation times 18:00 to 19:30 and says the restaurant is open until 23:30; no opening time stated. See arrivals.
+rest_0213,Cœur D'Artichaut,3,2,,,https://www.coeur-dartichaut.de/kontakt,2026-12-04,confirmed,"Site gives kitchen times 18:00 to 20:15 but also says open from 18:30; no closing time. Conflicting, see arrivals."
+rest_0213,Cœur D'Artichaut,4,2,,,https://www.coeur-dartichaut.de/kontakt,2026-12-04,confirmed,"Site gives kitchen times 18:00 to 20:15 but also says open from 18:30; no closing time. Conflicting, see arrivals."
+rest_0213,Cœur D'Artichaut,5,2,,,https://www.coeur-dartichaut.de/kontakt,2026-12-04,confirmed,"Site gives kitchen times 18:00 to 20:15 but also says open from 18:30; no closing time. Conflicting, see arrivals."
+rest_0213,Cœur D'Artichaut,6,2,,,https://www.coeur-dartichaut.de/kontakt,2026-12-04,confirmed,"Site gives kitchen times 18:00 to 20:15 but also says open from 18:30; no closing time. Conflicting, see arrivals."
+rest_0213,Cœur D'Artichaut,7,1,,,https://www.coeur-dartichaut.de/kontakt,2026-12-04,confirmed,Site gives kitchen times 12:00 to 13:15 and open from 12:00; no closing time.
+rest_2075,Spitzner,2,2,18:30,00:00,https://www.spitzner-restaurant.de/,2026-12-04,confirmed,Kitchen orders 18:30 to 20:30. Closed on public holidays.
+rest_2075,Spitzner,3,2,18:30,00:00,https://www.spitzner-restaurant.de/,2026-12-04,confirmed,Kitchen orders 18:30 to 20:30. Closed on public holidays.
+rest_2075,Spitzner,4,2,18:30,00:00,https://www.spitzner-restaurant.de/,2026-12-04,confirmed,Kitchen orders 18:30 to 20:30. Closed on public holidays.
+rest_2075,Spitzner,5,2,18:30,00:00,https://www.spitzner-restaurant.de/,2026-12-04,confirmed,Kitchen orders 18:30 to 20:30. Closed on public holidays.
+rest_2075,Spitzner,6,2,18:30,00:00,https://www.spitzner-restaurant.de/,2026-12-04,confirmed,Kitchen orders 18:30 to 20:30. Closed on public holidays.
+rest_2075,Spitzner,6,1,12:00,15:00,https://www.spitzner-restaurant.de/,2026-12-04,confirmed,Kitchen orders 12:00 to 13:30.
+rest_2048,Rüssel's Landhaus,5,1,12:00,14:00,https://www.ruessels-landhaus.de/kontakt/,2026-12-04,confirmed,Gourmet restaurant lunch only on request with a firm reservation.
+rest_2048,Rüssel's Landhaus,6,1,12:00,14:00,https://www.ruessels-landhaus.de/kontakt/,2026-12-04,confirmed,Gourmet restaurant lunch only on request with a firm reservation.
+rest_2048,Rüssel's Landhaus,7,1,12:00,14:00,https://www.ruessels-landhaus.de/kontakt/,2026-12-04,confirmed,Gourmet restaurant lunch only on request with a firm reservation.
+rest_2048,Rüssel's Landhaus,1,2,18:30,22:00,https://www.ruessels-landhaus.de/kontakt/,2026-12-04,confirmed,Last kitchen orders 20:00. Summer holiday 16 to 25 June.
+rest_2048,Rüssel's Landhaus,4,2,18:30,22:00,https://www.ruessels-landhaus.de/kontakt/,2026-12-04,confirmed,Last kitchen orders 20:00. Summer holiday 16 to 25 June.
+rest_2048,Rüssel's Landhaus,5,2,18:30,22:00,https://www.ruessels-landhaus.de/kontakt/,2026-12-04,confirmed,Last kitchen orders 20:00. Summer holiday 16 to 25 June.
+rest_2048,Rüssel's Landhaus,6,2,18:30,22:00,https://www.ruessels-landhaus.de/kontakt/,2026-12-04,confirmed,Last kitchen orders 20:00. Summer holiday 16 to 25 June.
+rest_2048,Rüssel's Landhaus,7,2,18:30,22:00,https://www.ruessels-landhaus.de/kontakt/,2026-12-04,confirmed,Last kitchen orders 20:00. Summer holiday 16 to 25 June.
+rest_2080,Stephans Stuben by Marco Langer,3,2,18:00,23:00,https://stephansstuben.com/kontakt/,2026-12-04,confirmed,Contact page still lists the 2025/26 holiday closure.
+rest_2080,Stephans Stuben by Marco Langer,4,2,18:00,23:00,https://stephansstuben.com/kontakt/,2026-12-04,confirmed,Contact page still lists the 2025/26 holiday closure.
+rest_2080,Stephans Stuben by Marco Langer,5,2,18:00,23:00,https://stephansstuben.com/kontakt/,2026-12-04,confirmed,Contact page still lists the 2025/26 holiday closure.
+rest_2080,Stephans Stuben by Marco Langer,6,2,18:00,23:00,https://stephansstuben.com/kontakt/,2026-12-04,confirmed,Contact page still lists the 2025/26 holiday closure.

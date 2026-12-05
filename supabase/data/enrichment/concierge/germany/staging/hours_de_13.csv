@@ -1,0 +1,91 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_1928,"Gourmetrestaurant ""fine dining RS""",3,2,18:00,22:00,https://www.burg-staufeneck.de/de/gourmetrestaurant-fine-dining,2026-12-04,confirmed,"Hours for October to April; latest reservation 18:30, joint menu start 19:30. Closed 06 to 16 December 2026."
+rest_1928,"Gourmetrestaurant ""fine dining RS""",4,2,18:00,22:00,https://www.burg-staufeneck.de/de/gourmetrestaurant-fine-dining,2026-12-04,confirmed,"Hours for October to April; latest reservation 18:30, joint menu start 19:30. Closed 06 to 16 December 2026."
+rest_1928,"Gourmetrestaurant ""fine dining RS""",5,2,18:00,22:00,https://www.burg-staufeneck.de/de/gourmetrestaurant-fine-dining,2026-12-04,confirmed,"Hours for October to April; latest reservation 18:30, joint menu start 19:30. Closed 06 to 16 December 2026."
+rest_1928,"Gourmetrestaurant ""fine dining RS""",6,2,18:00,22:00,https://www.burg-staufeneck.de/de/gourmetrestaurant-fine-dining,2026-12-04,confirmed,"Hours for October to April; latest reservation 18:30, joint menu start 19:30. Closed 06 to 16 December 2026."
+rest_2007,midi,3,2,18:00,23:00,https://www.midi-restaurant.de/tisch-reservieren/,2026-12-04,confirmed,"Menu orders until 19:30. Open 25, 26 and 31 December."
+rest_2007,midi,4,2,18:00,23:00,https://www.midi-restaurant.de/tisch-reservieren/,2026-12-04,confirmed,"Menu orders until 19:30. Open 25, 26 and 31 December."
+rest_2007,midi,5,2,18:00,23:00,https://www.midi-restaurant.de/tisch-reservieren/,2026-12-04,confirmed,"Menu orders until 19:30. Open 25, 26 and 31 December."
+rest_2007,midi,6,2,18:00,23:00,https://www.midi-restaurant.de/tisch-reservieren/,2026-12-04,confirmed,"Menu orders until 19:30. Open 25, 26 and 31 December."
+rest_2007,midi,7,1,12:00,15:00,https://www.midi-restaurant.de/tisch-reservieren/,2026-12-04,confirmed,Sunday lunch; menu orders until 13:00.
+rest_2042,Restaurant Kunz,3,2,18:00,22:00,https://www.restaurant-kunz.de/,2026-12-04,confirmed,Homepage block 'Mi - Sa 18:00 - 22:00'; text also says 'Mittwoch bis Samstag ab 18:00 Uhr'.
+rest_2042,Restaurant Kunz,4,2,18:00,22:00,https://www.restaurant-kunz.de/,2026-12-04,confirmed,Homepage block 'Mi - Sa 18:00 - 22:00'; text also says 'Mittwoch bis Samstag ab 18:00 Uhr'.
+rest_2042,Restaurant Kunz,5,2,18:00,22:00,https://www.restaurant-kunz.de/,2026-12-04,confirmed,Homepage block 'Mi - Sa 18:00 - 22:00'; text also says 'Mittwoch bis Samstag ab 18:00 Uhr'.
+rest_2042,Restaurant Kunz,6,2,18:00,22:00,https://www.restaurant-kunz.de/,2026-12-04,confirmed,Homepage block 'Mi - Sa 18:00 - 22:00'; text also says 'Mittwoch bis Samstag ab 18:00 Uhr'.
+rest_1896,DiVa,3,2,18:00,21:00,https://www.hotel-belveder.de/bar-restaurants.html,2026-12-04,confirmed,DiVa opening hours 'Mi - Sa: 18.00 - 21.00 Uhr'.
+rest_1896,DiVa,4,2,18:00,21:00,https://www.hotel-belveder.de/bar-restaurants.html,2026-12-04,confirmed,DiVa opening hours 'Mi - Sa: 18.00 - 21.00 Uhr'.
+rest_1896,DiVa,5,2,18:00,21:00,https://www.hotel-belveder.de/bar-restaurants.html,2026-12-04,confirmed,DiVa opening hours 'Mi - Sa: 18.00 - 21.00 Uhr'.
+rest_1896,DiVa,6,2,18:00,21:00,https://www.hotel-belveder.de/bar-restaurants.html,2026-12-04,confirmed,DiVa opening hours 'Mi - Sa: 18.00 - 21.00 Uhr'.
+rest_2013,Mühle,2,2,18:30,00:00,https://muehle-schluchsee.de/,2026-12-04,confirmed,"Homepage: 'von 18:30 Uhr bis 24:00 Uhr'. Restaurant subsite: 'ab 18:30 Uhr, Letzte Reservierung um 19:00 Uhr'."
+rest_2013,Mühle,3,2,18:30,00:00,https://muehle-schluchsee.de/,2026-12-04,confirmed,"Homepage: 'von 18:30 Uhr bis 24:00 Uhr'. Restaurant subsite: 'ab 18:30 Uhr, Letzte Reservierung um 19:00 Uhr'."
+rest_2013,Mühle,4,2,18:30,00:00,https://muehle-schluchsee.de/,2026-12-04,confirmed,"Homepage: 'von 18:30 Uhr bis 24:00 Uhr'. Restaurant subsite: 'ab 18:30 Uhr, Letzte Reservierung um 19:00 Uhr'."
+rest_2013,Mühle,5,2,18:30,00:00,https://muehle-schluchsee.de/,2026-12-04,confirmed,"Homepage: 'von 18:30 Uhr bis 24:00 Uhr'. Restaurant subsite: 'ab 18:30 Uhr, Letzte Reservierung um 19:00 Uhr'."
+rest_2013,Mühle,6,2,18:30,00:00,https://muehle-schluchsee.de/,2026-12-04,confirmed,"Homepage: 'von 18:30 Uhr bis 24:00 Uhr'. Restaurant subsite: 'ab 18:30 Uhr, Letzte Reservierung um 19:00 Uhr'."
+rest_1929,Gourmetrestaurant Nico Burkhardt,3,2,19:00,23:00,https://pfauen-schorndorf.de/gourmetrestaurant-nico-burkhardt-3/,2026-12-04,confirmed,Kitchen orders until 19:30. Closed 24 December 2026.
+rest_1929,Gourmetrestaurant Nico Burkhardt,4,2,19:00,23:00,https://pfauen-schorndorf.de/gourmetrestaurant-nico-burkhardt-3/,2026-12-04,confirmed,Kitchen orders until 19:30. Closed 24 December 2026.
+rest_1929,Gourmetrestaurant Nico Burkhardt,5,2,19:00,23:00,https://pfauen-schorndorf.de/gourmetrestaurant-nico-burkhardt-3/,2026-12-04,confirmed,Kitchen orders until 19:30. Closed 24 December 2026.
+rest_1929,Gourmetrestaurant Nico Burkhardt,6,2,19:00,23:00,https://pfauen-schorndorf.de/gourmetrestaurant-nico-burkhardt-3/,2026-12-04,confirmed,Kitchen orders until 19:30. Closed 24 December 2026.
+rest_2033,Raro im Mühlenhof,3,2,18:30,23:00,https://www.raro-restaurant.de/kontakt,2026-12-04,unclear,"Times printed under the 'Telefon' heading on the contact page, so it is unclear whether they are restaurant or phone hours. Kreativpause 21.12 to 05.01."
+rest_2033,Raro im Mühlenhof,4,2,18:30,23:00,https://www.raro-restaurant.de/kontakt,2026-12-04,unclear,"Times printed under the 'Telefon' heading on the contact page, so it is unclear whether they are restaurant or phone hours. Kreativpause 21.12 to 05.01."
+rest_2033,Raro im Mühlenhof,5,2,18:30,23:00,https://www.raro-restaurant.de/kontakt,2026-12-04,unclear,"Times printed under the 'Telefon' heading on the contact page, so it is unclear whether they are restaurant or phone hours. Kreativpause 21.12 to 05.01."
+rest_2033,Raro im Mühlenhof,6,2,18:30,23:00,https://www.raro-restaurant.de/kontakt,2026-12-04,unclear,"Times printed under the 'Telefon' heading on the contact page, so it is unclear whether they are restaurant or phone hours. Kreativpause 21.12 to 05.01."
+rest_1903,Eisenbahn,,,,,https://www.landhauswolf.eu/restaurants/eisenbahn/,2026-12-04,unclear,"No opening hours found on the restaurant, reservation or contact pages."
+rest_2036,Rebers Pflug,1,2,18:00,22:00,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,Monday with the Montagskarte. Warm kitchen until 20:30.
+rest_2036,Rebers Pflug,2,2,18:00,23:00,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,Warm kitchen until 20:30.
+rest_2036,Rebers Pflug,3,2,18:00,23:00,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,Warm kitchen until 20:30.
+rest_2036,Rebers Pflug,4,2,18:00,23:00,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,Warm kitchen until 20:30.
+rest_2036,Rebers Pflug,5,2,17:30,23:00,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,Warm kitchen until 20:30.
+rest_2036,Rebers Pflug,6,2,17:30,23:00,https://rebers-pflug.de/kulinarik/,2026-12-04,confirmed,Warm kitchen until 20:30.
+rest_1911,Esszimmer im Oberschwäbischen Hof,3,2,18:00,21:00,https://www.oberschwaebischer-hof.de/restaurant,2026-12-04,confirmed,Last kitchen order 20:30. Hours of the merged restaurant (Esszimmer and Lazarus Stube).
+rest_1911,Esszimmer im Oberschwäbischen Hof,4,2,18:00,21:00,https://www.oberschwaebischer-hof.de/restaurant,2026-12-04,confirmed,Last kitchen order 20:30. Hours of the merged restaurant (Esszimmer and Lazarus Stube).
+rest_1911,Esszimmer im Oberschwäbischen Hof,5,2,18:00,21:00,https://www.oberschwaebischer-hof.de/restaurant,2026-12-04,confirmed,Last kitchen order 20:30. Hours of the merged restaurant (Esszimmer and Lazarus Stube).
+rest_1911,Esszimmer im Oberschwäbischen Hof,6,2,18:00,21:00,https://www.oberschwaebischer-hof.de/restaurant,2026-12-04,confirmed,Last kitchen order 20:30. Hours of the merged restaurant (Esszimmer and Lazarus Stube).
+rest_1911,Esszimmer im Oberschwäbischen Hof,6,1,12:00,14:00,https://www.oberschwaebischer-hof.de/restaurant,2026-12-04,confirmed,Last kitchen order 13:30.
+rest_1925,"Gourmetrestaurant ""1751""",3,2,,,https://www.weinhaus-uhle.de/restaurant,2026-12-04,confirmed,Conflicting start times on the same page: 'Mittwoch - Samstag ab 17.30 oder auf Anfrage' and footer 'Restaurant Mi - Sa ab 18:00 Uhr'; no closing time.
+rest_1925,"Gourmetrestaurant ""1751""",4,2,,,https://www.weinhaus-uhle.de/restaurant,2026-12-04,confirmed,Conflicting start times on the same page: 'Mittwoch - Samstag ab 17.30 oder auf Anfrage' and footer 'Restaurant Mi - Sa ab 18:00 Uhr'; no closing time.
+rest_1925,"Gourmetrestaurant ""1751""",5,2,,,https://www.weinhaus-uhle.de/restaurant,2026-12-04,confirmed,Conflicting start times on the same page: 'Mittwoch - Samstag ab 17.30 oder auf Anfrage' and footer 'Restaurant Mi - Sa ab 18:00 Uhr'; no closing time.
+rest_1925,"Gourmetrestaurant ""1751""",6,2,,,https://www.weinhaus-uhle.de/restaurant,2026-12-04,confirmed,Conflicting start times on the same page: 'Mittwoch - Samstag ab 17.30 oder auf Anfrage' and footer 'Restaurant Mi - Sa ab 18:00 Uhr'; no closing time.
+rest_1937,Harzfenster by Johannes Steingrüber,3,2,18:00,22:00,https://www.restaurant-harzfenster.de/reservieren.html,2026-12-04,confirmed,Kitchen 18:00 to 20:00; seatings 18:00 and 19:00. Also open 21 to 23 and 28 to 30 December incl. Mon and Tue; closed 24 to 26 December.
+rest_1937,Harzfenster by Johannes Steingrüber,4,2,18:00,22:00,https://www.restaurant-harzfenster.de/reservieren.html,2026-12-04,confirmed,Kitchen 18:00 to 20:00; seatings 18:00 and 19:00. Also open 21 to 23 and 28 to 30 December incl. Mon and Tue; closed 24 to 26 December.
+rest_1937,Harzfenster by Johannes Steingrüber,5,2,18:00,22:00,https://www.restaurant-harzfenster.de/reservieren.html,2026-12-04,confirmed,Kitchen 18:00 to 20:00; seatings 18:00 and 19:00. Also open 21 to 23 and 28 to 30 December incl. Mon and Tue; closed 24 to 26 December.
+rest_1937,Harzfenster by Johannes Steingrüber,6,2,18:00,22:00,https://www.restaurant-harzfenster.de/reservieren.html,2026-12-04,confirmed,Kitchen 18:00 to 20:00; seatings 18:00 and 19:00. Also open 21 to 23 and 28 to 30 December incl. Mon and Tue; closed 24 to 26 December.
+rest_1963,Kaupers Restaurant im Kapellenhof,7,1,14:00,19:00,https://www.kaupers-kapellenhof.de/,2026-12-04,confirmed,"'Late Lunch' every Sunday in autumn, winter and spring: 'beginnt ... erst um 14 Uhr und endet um 19 Uhr'. No other opening hours found on the site; the 5-course menu is said to be valid Sundays and Mondays."
+rest_2109,Winzerhof Stahl,3,2,,,https://www.winzerhof-stahl.de/fine-dining-restaurant-stahl-auernhofen-taubertal-wuerzburg/,2026-12-04,confirmed,Only a start time: 'Mittwoch bis Samstag ab 18 Uhr'. Saturday lunch at 12:00 is in arrivals.
+rest_2109,Winzerhof Stahl,4,2,,,https://www.winzerhof-stahl.de/fine-dining-restaurant-stahl-auernhofen-taubertal-wuerzburg/,2026-12-04,confirmed,Only a start time: 'Mittwoch bis Samstag ab 18 Uhr'. Saturday lunch at 12:00 is in arrivals.
+rest_2109,Winzerhof Stahl,5,2,,,https://www.winzerhof-stahl.de/fine-dining-restaurant-stahl-auernhofen-taubertal-wuerzburg/,2026-12-04,confirmed,Only a start time: 'Mittwoch bis Samstag ab 18 Uhr'. Saturday lunch at 12:00 is in arrivals.
+rest_2109,Winzerhof Stahl,6,2,,,https://www.winzerhof-stahl.de/fine-dining-restaurant-stahl-auernhofen-taubertal-wuerzburg/,2026-12-04,confirmed,Only a start time: 'Mittwoch bis Samstag ab 18 Uhr'. Saturday lunch at 12:00 is in arrivals.
+rest_2027,Philipp,5,2,18:30,23:00,https://www.restaurant-philipp.de/,2026-12-04,confirmed,Reservation time 18:30 to 19:30. Saturday and Sunday lunch is in arrivals.
+rest_2027,Philipp,6,2,18:30,23:00,https://www.restaurant-philipp.de/,2026-12-04,confirmed,Reservation time 18:30 to 19:30. Saturday and Sunday lunch is in arrivals.
+rest_2027,Philipp,7,2,18:30,23:00,https://www.restaurant-philipp.de/,2026-12-04,confirmed,Reservation time 18:30 to 19:30. Saturday and Sunday lunch is in arrivals.
+rest_1943,Hirsch,4,2,18:00,20:30,https://www.romantikhotel-hirsch.de/de/sterne-restaurant-hirsch.html,2026-12-04,confirmed,Kitchen opening hours ('Küchen-Öffnungszeiten'). Mon to Wed closed.
+rest_1943,Hirsch,5,1,12:00,13:30,https://www.romantikhotel-hirsch.de/de/sterne-restaurant-hirsch.html,2026-12-04,confirmed,Kitchen opening hours.
+rest_1943,Hirsch,6,1,12:00,13:30,https://www.romantikhotel-hirsch.de/de/sterne-restaurant-hirsch.html,2026-12-04,confirmed,Kitchen opening hours.
+rest_1943,Hirsch,7,1,12:00,13:30,https://www.romantikhotel-hirsch.de/de/sterne-restaurant-hirsch.html,2026-12-04,confirmed,Kitchen opening hours.
+rest_1943,Hirsch,5,2,18:00,20:30,https://www.romantikhotel-hirsch.de/de/sterne-restaurant-hirsch.html,2026-12-04,confirmed,Kitchen opening hours.
+rest_1943,Hirsch,6,2,18:00,20:30,https://www.romantikhotel-hirsch.de/de/sterne-restaurant-hirsch.html,2026-12-04,confirmed,Kitchen opening hours.
+rest_1943,Hirsch,7,2,18:00,20:30,https://www.romantikhotel-hirsch.de/de/sterne-restaurant-hirsch.html,2026-12-04,confirmed,Kitchen opening hours.
+rest_2085,Tante Anna,2,2,18:30,23:30,https://tanteanna-restaurant.de/,2026-12-04,confirmed,Kitchen order stop 21:00. Closed 21 to 31 December 2026.
+rest_2085,Tante Anna,3,2,18:30,23:30,https://tanteanna-restaurant.de/,2026-12-04,confirmed,Kitchen order stop 21:00. Closed 21 to 31 December 2026.
+rest_2085,Tante Anna,4,2,18:30,23:30,https://tanteanna-restaurant.de/,2026-12-04,confirmed,Kitchen order stop 21:00. Closed 21 to 31 December 2026.
+rest_2085,Tante Anna,5,2,18:30,23:30,https://tanteanna-restaurant.de/,2026-12-04,confirmed,Kitchen order stop 21:00. Closed 21 to 31 December 2026.
+rest_2085,Tante Anna,6,2,18:30,23:30,https://tanteanna-restaurant.de/,2026-12-04,confirmed,Kitchen order stop 21:00. Closed 21 to 31 December 2026.
+rest_0224,ATAMA by Martin Stopp,4,2,18:30,00:00,https://atama.de/,2026-12-04,confirmed,Restaurant hours. Bar Wed to Sat 17:00 to 00:00.
+rest_0224,ATAMA by Martin Stopp,5,2,18:30,00:00,https://atama.de/,2026-12-04,confirmed,Restaurant hours. Bar Wed to Sat 17:00 to 00:00.
+rest_0224,ATAMA by Martin Stopp,6,2,18:30,00:00,https://atama.de/,2026-12-04,confirmed,Restaurant hours. Bar Wed to Sat 17:00 to 00:00.
+rest_0224,ATAMA by Martin Stopp,3,1,12:00,14:30,https://atama.de/,2026-12-04,confirmed,Lunch.
+rest_0224,ATAMA by Martin Stopp,4,1,12:00,14:30,https://atama.de/,2026-12-04,confirmed,Lunch.
+rest_0224,ATAMA by Martin Stopp,5,1,12:00,14:30,https://atama.de/,2026-12-04,confirmed,Lunch.
+rest_1862,Aubergine,3,2,18:30,22:00,https://www.vier-jahreszeiten-starnberg.de/gourmetrestaurant-aubergine/,2026-12-04,confirmed,Reservations until 20:00. Closed 27.12 to 12.01.2027.
+rest_1862,Aubergine,4,2,18:30,22:00,https://www.vier-jahreszeiten-starnberg.de/gourmetrestaurant-aubergine/,2026-12-04,confirmed,Reservations until 20:00. Closed 27.12 to 12.01.2027.
+rest_1862,Aubergine,5,2,18:30,22:00,https://www.vier-jahreszeiten-starnberg.de/gourmetrestaurant-aubergine/,2026-12-04,confirmed,Reservations until 20:00. Closed 27.12 to 12.01.2027.
+rest_1862,Aubergine,6,2,18:30,22:00,https://www.vier-jahreszeiten-starnberg.de/gourmetrestaurant-aubergine/,2026-12-04,confirmed,Reservations until 20:00. Closed 27.12 to 12.01.2027.
+rest_1891,Délice,2,2,19:00,00:00,https://www.restaurant-delice.de/de/,2026-12-04,confirmed,'Dienstag - Freitag 19:00 - 24:00 Uhr'; last kitchen order 20:00. Monday 21.12.2026 open; closed 23 December 2026 to 11 January 2027.
+rest_1891,Délice,3,2,19:00,00:00,https://www.restaurant-delice.de/de/,2026-12-04,confirmed,'Dienstag - Freitag 19:00 - 24:00 Uhr'; last kitchen order 20:00. Monday 21.12.2026 open; closed 23 December 2026 to 11 January 2027.
+rest_1891,Délice,4,2,19:00,00:00,https://www.restaurant-delice.de/de/,2026-12-04,confirmed,'Dienstag - Freitag 19:00 - 24:00 Uhr'; last kitchen order 20:00. Monday 21.12.2026 open; closed 23 December 2026 to 11 January 2027.
+rest_1891,Délice,5,2,19:00,00:00,https://www.restaurant-delice.de/de/,2026-12-04,confirmed,'Dienstag - Freitag 19:00 - 24:00 Uhr'; last kitchen order 20:00. Monday 21.12.2026 open; closed 23 December 2026 to 11 January 2027.
+rest_1892,Der Zauberlehrling,1,2,,,https://www.zauberlehrling.de/Restaurant/Restaurant/Oeffnungszeiten._%23Info/,2026-12-04,confirmed,Only a start time: 'Montag bis Freitag ab 18.30 Uhr'. Saturday theme evening is in arrivals. Sunday and holidays closed.
+rest_1892,Der Zauberlehrling,2,2,,,https://www.zauberlehrling.de/Restaurant/Restaurant/Oeffnungszeiten._%23Info/,2026-12-04,confirmed,Only a start time: 'Montag bis Freitag ab 18.30 Uhr'. Saturday theme evening is in arrivals. Sunday and holidays closed.
+rest_1892,Der Zauberlehrling,3,2,,,https://www.zauberlehrling.de/Restaurant/Restaurant/Oeffnungszeiten._%23Info/,2026-12-04,confirmed,Only a start time: 'Montag bis Freitag ab 18.30 Uhr'. Saturday theme evening is in arrivals. Sunday and holidays closed.
+rest_1892,Der Zauberlehrling,4,2,,,https://www.zauberlehrling.de/Restaurant/Restaurant/Oeffnungszeiten._%23Info/,2026-12-04,confirmed,Only a start time: 'Montag bis Freitag ab 18.30 Uhr'. Saturday theme evening is in arrivals. Sunday and holidays closed.
+rest_1892,Der Zauberlehrling,5,2,,,https://www.zauberlehrling.de/Restaurant/Restaurant/Oeffnungszeiten._%23Info/,2026-12-04,confirmed,Only a start time: 'Montag bis Freitag ab 18.30 Uhr'. Saturday theme evening is in arrivals. Sunday and holidays closed.
+rest_1892,Der Zauberlehrling,4,1,12:00,14:00,https://www.zauberlehrling.de/Restaurant/Restaurant/Oeffnungszeiten._%23Info/,2026-12-04,confirmed,'Donnerstags Lunch 12-14h'.

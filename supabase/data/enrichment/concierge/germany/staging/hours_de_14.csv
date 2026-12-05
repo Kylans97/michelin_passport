@@ -1,0 +1,108 @@
+restaurant_code,name,weekday,slot,opens_at,closes_at,source_url,checked_on,certainty,notes
+rest_1947,Hupperts,2,2,,,https://www.hupperts-restaurant.de/,2026-12-04,confirmed,"Site prints only a start time: ""Dienstag-Samstag: ab 18.30 Uhr"". Closed 24 and 25 Dec and 1 to 13 Jan."
+rest_1947,Hupperts,3,2,,,https://www.hupperts-restaurant.de/,2026-12-04,confirmed,"Site prints only a start time: ""Dienstag-Samstag: ab 18.30 Uhr"". Closed 24 and 25 Dec and 1 to 13 Jan."
+rest_1947,Hupperts,4,2,,,https://www.hupperts-restaurant.de/,2026-12-04,confirmed,"Site prints only a start time: ""Dienstag-Samstag: ab 18.30 Uhr"". Closed 24 and 25 Dec and 1 to 13 Jan."
+rest_1947,Hupperts,5,2,,,https://www.hupperts-restaurant.de/,2026-12-04,confirmed,"Site prints only a start time: ""Dienstag-Samstag: ab 18.30 Uhr"". Closed 24 and 25 Dec and 1 to 13 Jan."
+rest_1947,Hupperts,6,2,,,https://www.hupperts-restaurant.de/,2026-12-04,confirmed,"Site prints only a start time: ""Dienstag-Samstag: ab 18.30 Uhr"". Closed 24 and 25 Dec and 1 to 13 Jan."
+rest_1978,Laesâ,2,2,,,https://www.laesa.de/,2026-12-04,confirmed,"Site prints only a start time: ""Dienstag - Samstag ab 18:30 Uhr"". Bistro Fri and Sat temporarily closed."
+rest_1978,Laesâ,3,2,,,https://www.laesa.de/,2026-12-04,confirmed,"Site prints only a start time: ""Dienstag - Samstag ab 18:30 Uhr"". Bistro Fri and Sat temporarily closed."
+rest_1978,Laesâ,4,2,,,https://www.laesa.de/,2026-12-04,confirmed,"Site prints only a start time: ""Dienstag - Samstag ab 18:30 Uhr"". Bistro Fri and Sat temporarily closed."
+rest_1978,Laesâ,5,2,,,https://www.laesa.de/,2026-12-04,confirmed,"Site prints only a start time: ""Dienstag - Samstag ab 18:30 Uhr"". Bistro Fri and Sat temporarily closed."
+rest_1978,Laesâ,6,2,,,https://www.laesa.de/,2026-12-04,confirmed,"Site prints only a start time: ""Dienstag - Samstag ab 18:30 Uhr"". Bistro Fri and Sat temporarily closed."
+rest_0225,Speisemeisterei,1,2,18:30,23:00,https://www.speisemeisterei.de/de/reservierung,2026-12-04,confirmed,"""Do. bis Mo. 18:30 – 23:00 Uhr"", Tue and Wed Ruhetag."
+rest_0225,Speisemeisterei,4,2,18:30,23:00,https://www.speisemeisterei.de/de/reservierung,2026-12-04,confirmed,"""Do. bis Mo. 18:30 – 23:00 Uhr"", Tue and Wed Ruhetag."
+rest_0225,Speisemeisterei,5,2,18:30,23:00,https://www.speisemeisterei.de/de/reservierung,2026-12-04,confirmed,"""Do. bis Mo. 18:30 – 23:00 Uhr"", Tue and Wed Ruhetag."
+rest_0225,Speisemeisterei,6,2,18:30,23:00,https://www.speisemeisterei.de/de/reservierung,2026-12-04,confirmed,"""Do. bis Mo. 18:30 – 23:00 Uhr"", Tue and Wed Ruhetag."
+rest_0225,Speisemeisterei,7,2,18:30,23:00,https://www.speisemeisterei.de/de/reservierung,2026-12-04,confirmed,"""Do. bis Mo. 18:30 – 23:00 Uhr"", Tue and Wed Ruhetag."
+rest_2108,Wielandshöhe,3,1,12:00,15:30,https://wielandshoehe.de/kuechenzeiten/,2026-12-04,confirmed,
+rest_2108,Wielandshöhe,3,2,18:00,23:30,https://wielandshoehe.de/kuechenzeiten/,2026-12-04,confirmed,
+rest_2108,Wielandshöhe,4,1,12:00,15:30,https://wielandshoehe.de/kuechenzeiten/,2026-12-04,confirmed,
+rest_2108,Wielandshöhe,4,2,18:00,23:30,https://wielandshoehe.de/kuechenzeiten/,2026-12-04,confirmed,
+rest_2108,Wielandshöhe,5,1,12:00,15:30,https://wielandshoehe.de/kuechenzeiten/,2026-12-04,confirmed,
+rest_2108,Wielandshöhe,5,2,18:00,23:30,https://wielandshoehe.de/kuechenzeiten/,2026-12-04,confirmed,
+rest_2108,Wielandshöhe,6,1,12:00,15:30,https://wielandshoehe.de/kuechenzeiten/,2026-12-04,confirmed,
+rest_2108,Wielandshöhe,6,2,18:00,23:30,https://wielandshoehe.de/kuechenzeiten/,2026-12-04,confirmed,
+rest_2119,ZUR WEINSTEIGE,2,2,18:15,23:30,https://www.zur-weinsteige.de/speisekarte,2026-12-04,confirmed,"""Dienstags bis Samstags 18:15 - 23:30 Uhr"", table reservations 18:15 to 19:15. Closed on public holidays; open lunch and dinner on Christmas days."
+rest_2119,ZUR WEINSTEIGE,3,2,18:15,23:30,https://www.zur-weinsteige.de/speisekarte,2026-12-04,confirmed,"""Dienstags bis Samstags 18:15 - 23:30 Uhr"", table reservations 18:15 to 19:15. Closed on public holidays; open lunch and dinner on Christmas days."
+rest_2119,ZUR WEINSTEIGE,4,2,18:15,23:30,https://www.zur-weinsteige.de/speisekarte,2026-12-04,confirmed,"""Dienstags bis Samstags 18:15 - 23:30 Uhr"", table reservations 18:15 to 19:15. Closed on public holidays; open lunch and dinner on Christmas days."
+rest_2119,ZUR WEINSTEIGE,5,2,18:15,23:30,https://www.zur-weinsteige.de/speisekarte,2026-12-04,confirmed,"""Dienstags bis Samstags 18:15 - 23:30 Uhr"", table reservations 18:15 to 19:15. Closed on public holidays; open lunch and dinner on Christmas days."
+rest_2119,ZUR WEINSTEIGE,6,2,18:15,23:30,https://www.zur-weinsteige.de/speisekarte,2026-12-04,confirmed,"""Dienstags bis Samstags 18:15 - 23:30 Uhr"", table reservations 18:15 to 19:15. Closed on public holidays; open lunch and dinner on Christmas days."
+rest_0226,Hirschen,3,2,,,https://www.douce-steiner.de/kontakt.html,2026-12-04,confirmed,"Site prints only a start time: ""Mittwoch bis Samstag ab 18:00 Uhr"" (from 17:00 by arrangement). Booking form offers table times 18:00 to 20:00. Closed 21 to 29 Dec 2026, 1 Jan 2027 and 31 Jan to 24 Feb 2027."
+rest_0226,Hirschen,4,2,,,https://www.douce-steiner.de/kontakt.html,2026-12-04,confirmed,"Site prints only a start time: ""Mittwoch bis Samstag ab 18:00 Uhr"" (from 17:00 by arrangement). Booking form offers table times 18:00 to 20:00. Closed 21 to 29 Dec 2026, 1 Jan 2027 and 31 Jan to 24 Feb 2027."
+rest_0226,Hirschen,5,2,,,https://www.douce-steiner.de/kontakt.html,2026-12-04,confirmed,"Site prints only a start time: ""Mittwoch bis Samstag ab 18:00 Uhr"" (from 17:00 by arrangement). Booking form offers table times 18:00 to 20:00. Closed 21 to 29 Dec 2026, 1 Jan 2027 and 31 Jan to 24 Feb 2027."
+rest_0226,Hirschen,6,2,,,https://www.douce-steiner.de/kontakt.html,2026-12-04,confirmed,"Site prints only a start time: ""Mittwoch bis Samstag ab 18:00 Uhr"" (from 17:00 by arrangement). Booking form offers table times 18:00 to 20:00. Closed 21 to 29 Dec 2026, 1 Jan 2027 and 31 Jan to 24 Feb 2027."
+rest_0227,Söl'ring Hof,2,2,18:30,23:00,https://www.soelring-hof.de/gourmetrestaurant-sylt/sylt-2-sterne-restaurant/,2026-12-04,confirmed,"""Dienstag bis Samstag ab 18:30 Uhr ... die Küche schließt um 22:00 Uhr, das Restaurant schließt um 23:00 Uhr"". November 2026 open only on listed dates."
+rest_0227,Söl'ring Hof,3,2,18:30,23:00,https://www.soelring-hof.de/gourmetrestaurant-sylt/sylt-2-sterne-restaurant/,2026-12-04,confirmed,"""Dienstag bis Samstag ab 18:30 Uhr ... die Küche schließt um 22:00 Uhr, das Restaurant schließt um 23:00 Uhr"". November 2026 open only on listed dates."
+rest_0227,Söl'ring Hof,4,2,18:30,23:00,https://www.soelring-hof.de/gourmetrestaurant-sylt/sylt-2-sterne-restaurant/,2026-12-04,confirmed,"""Dienstag bis Samstag ab 18:30 Uhr ... die Küche schließt um 22:00 Uhr, das Restaurant schließt um 23:00 Uhr"". November 2026 open only on listed dates."
+rest_0227,Söl'ring Hof,5,2,18:30,23:00,https://www.soelring-hof.de/gourmetrestaurant-sylt/sylt-2-sterne-restaurant/,2026-12-04,confirmed,"""Dienstag bis Samstag ab 18:30 Uhr ... die Küche schließt um 22:00 Uhr, das Restaurant schließt um 23:00 Uhr"". November 2026 open only on listed dates."
+rest_0227,Söl'ring Hof,6,2,18:30,23:00,https://www.soelring-hof.de/gourmetrestaurant-sylt/sylt-2-sterne-restaurant/,2026-12-04,confirmed,"""Dienstag bis Samstag ab 18:30 Uhr ... die Küche schließt um 22:00 Uhr, das Restaurant schließt um 23:00 Uhr"". November 2026 open only on listed dates."
+rest_2021,Orangerie,3,2,18:30,22:00,https://www.orangerie-timmendorfer-strand.de/de/,2026-12-04,confirmed,"""Mittwoch bis Samstag 18.30 Uhr bis 22 Uhr (Küche geöffnet bis 21.30 Uhr)""."
+rest_2021,Orangerie,4,2,18:30,22:00,https://www.orangerie-timmendorfer-strand.de/de/,2026-12-04,confirmed,"""Mittwoch bis Samstag 18.30 Uhr bis 22 Uhr (Küche geöffnet bis 21.30 Uhr)""."
+rest_2021,Orangerie,5,2,18:30,22:00,https://www.orangerie-timmendorfer-strand.de/de/,2026-12-04,confirmed,"""Mittwoch bis Samstag 18.30 Uhr bis 22 Uhr (Küche geöffnet bis 21.30 Uhr)""."
+rest_2021,Orangerie,6,2,18:30,22:00,https://www.orangerie-timmendorfer-strand.de/de/,2026-12-04,confirmed,"""Mittwoch bis Samstag 18.30 Uhr bis 22 Uhr (Küche geöffnet bis 21.30 Uhr)""."
+rest_1870,BODENDORF'S,2,2,,,https://www.landhaus-stricker.com/genuss/bodendorf-s.html,2026-12-04,confirmed,"Site prints only a start time: ""Dienstag bis Freitag ab 18:45 Uhr geöffnet."" Closed 6 Oct to 26 Dec 2026."
+rest_1870,BODENDORF'S,3,2,,,https://www.landhaus-stricker.com/genuss/bodendorf-s.html,2026-12-04,confirmed,"Site prints only a start time: ""Dienstag bis Freitag ab 18:45 Uhr geöffnet."" Closed 6 Oct to 26 Dec 2026."
+rest_1870,BODENDORF'S,4,2,,,https://www.landhaus-stricker.com/genuss/bodendorf-s.html,2026-12-04,confirmed,"Site prints only a start time: ""Dienstag bis Freitag ab 18:45 Uhr geöffnet."" Closed 6 Oct to 26 Dec 2026."
+rest_1870,BODENDORF'S,5,2,,,https://www.landhaus-stricker.com/genuss/bodendorf-s.html,2026-12-04,confirmed,"Site prints only a start time: ""Dienstag bis Freitag ab 18:45 Uhr geöffnet."" Closed 6 Oct to 26 Dec 2026."
+rest_1864,Bagatelle,3,2,18:30,22:00,https://bagatelle.de/kontakt/,2026-12-04,confirmed,"Kitchen times 18:30 to 20:30; ""18:30 – Menüstart 19:00""."
+rest_1864,Bagatelle,4,2,18:30,22:00,https://bagatelle.de/kontakt/,2026-12-04,confirmed,"Kitchen times 18:30 to 20:30; ""18:30 – Menüstart 19:00""."
+rest_1864,Bagatelle,6,2,18:30,22:00,https://bagatelle.de/kontakt/,2026-12-04,confirmed,"Kitchen times 18:30 to 20:30; ""18:30 – Menüstart 19:00""."
+rest_1864,Bagatelle,5,1,12:00,15:00,https://bagatelle.de/kontakt/,2026-12-04,confirmed,Kitchen 12:00 to 13:30.
+rest_1864,Bagatelle,5,2,18:30,22:00,https://bagatelle.de/kontakt/,2026-12-04,confirmed,Kitchen 18:30 to 20:30.
+rest_1864,Bagatelle,7,1,12:00,15:00,https://bagatelle.de/kontakt/,2026-12-04,confirmed,Kitchen 12:00 to 13:30.
+rest_2104,Wein- und Tafelhaus,2,2,18:30,00:00,https://www.wein-tafelhaus.de/,2026-12-04,confirmed,"Printed ""18.30 – 24.00 Uhr""; last kitchen orders 20:00."
+rest_2104,Wein- und Tafelhaus,3,2,18:30,00:00,https://www.wein-tafelhaus.de/,2026-12-04,confirmed,"Printed ""18.30 – 24.00 Uhr""; last kitchen orders 20:00."
+rest_2104,Wein- und Tafelhaus,4,2,18:30,00:00,https://www.wein-tafelhaus.de/,2026-12-04,confirmed,"Printed ""18.30 – 24.00 Uhr""; last kitchen orders 20:00."
+rest_2104,Wein- und Tafelhaus,5,2,18:30,00:00,https://www.wein-tafelhaus.de/,2026-12-04,confirmed,"Printed ""18.30 – 24.00 Uhr""; last kitchen orders 20:00."
+rest_2104,Wein- und Tafelhaus,6,2,18:30,00:00,https://www.wein-tafelhaus.de/,2026-12-04,confirmed,"Printed ""18.30 – 24.00 Uhr""; last kitchen orders 20:00."
+rest_2104,Wein- und Tafelhaus,6,1,12:00,14:00,https://www.wein-tafelhaus.de/,2026-12-04,confirmed,"Homepage: ""Samstagmittag von 12 – 14 Uhr"" (Gasthauskarte). Reservation page instead prints ""Samstag 12 – 24 Uhr, Küche von 12-14 Uhr Landmenü""; kitchen times agree."
+rest_1856,ANIMA,3,2,18:00,21:30,https://www.restaurant-anima.de/,2026-12-04,confirmed,"""MI - SA 18:00 – 21:30"", Sun to Tue Ruhetag."
+rest_1856,ANIMA,4,2,18:00,21:30,https://www.restaurant-anima.de/,2026-12-04,confirmed,"""MI - SA 18:00 – 21:30"", Sun to Tue Ruhetag."
+rest_1856,ANIMA,5,2,18:00,21:30,https://www.restaurant-anima.de/,2026-12-04,confirmed,"""MI - SA 18:00 – 21:30"", Sun to Tue Ruhetag."
+rest_1856,ANIMA,6,2,18:00,21:30,https://www.restaurant-anima.de/,2026-12-04,confirmed,"""MI - SA 18:00 – 21:30"", Sun to Tue Ruhetag."
+rest_1959,June,3,2,,,https://www.june.restaurant/,2026-12-04,confirmed,"Site prints only a start time: ""Mittwoch – Samstag ab 18 Uhr""."
+rest_1959,June,4,2,,,https://www.june.restaurant/,2026-12-04,confirmed,"Site prints only a start time: ""Mittwoch – Samstag ab 18 Uhr""."
+rest_1959,June,5,2,,,https://www.june.restaurant/,2026-12-04,confirmed,"Site prints only a start time: ""Mittwoch – Samstag ab 18 Uhr""."
+rest_1959,June,6,2,,,https://www.june.restaurant/,2026-12-04,confirmed,"Site prints only a start time: ""Mittwoch – Samstag ab 18 Uhr""."
+rest_2039,Restaurant auf Schloss Filseck,2,2,18:00,22:30,https://www.restaurant-auf-schloss-filseck.de/index_base.html#reservieren,2026-12-04,confirmed,"Restaurant auf Schloss Filseck, Tue to Sat 18.00 - 22.30 Uhr; Mon Ruhetag; Sunday for events."
+rest_2039,Restaurant auf Schloss Filseck,3,2,18:00,22:30,https://www.restaurant-auf-schloss-filseck.de/index_base.html#reservieren,2026-12-04,confirmed,"Restaurant auf Schloss Filseck, Tue to Sat 18.00 - 22.30 Uhr; Mon Ruhetag; Sunday for events."
+rest_2039,Restaurant auf Schloss Filseck,4,2,18:00,22:30,https://www.restaurant-auf-schloss-filseck.de/index_base.html#reservieren,2026-12-04,confirmed,"Restaurant auf Schloss Filseck, Tue to Sat 18.00 - 22.30 Uhr; Mon Ruhetag; Sunday for events."
+rest_2039,Restaurant auf Schloss Filseck,5,2,18:00,22:30,https://www.restaurant-auf-schloss-filseck.de/index_base.html#reservieren,2026-12-04,confirmed,"Restaurant auf Schloss Filseck, Tue to Sat 18.00 - 22.30 Uhr; Mon Ruhetag; Sunday for events."
+rest_2039,Restaurant auf Schloss Filseck,6,2,18:00,22:30,https://www.restaurant-auf-schloss-filseck.de/index_base.html#reservieren,2026-12-04,confirmed,"Restaurant auf Schloss Filseck, Tue to Sat 18.00 - 22.30 Uhr; Mon Ruhetag; Sunday for events."
+rest_1867,bi:braud,2,2,18:00,22:30,https://bebrout.com/#oeffnungszeiten,2026-12-04,confirmed,Restaurant; reservation times 18:00 to 19:30.
+rest_1867,bi:braud,3,2,18:00,22:30,https://bebrout.com/#oeffnungszeiten,2026-12-04,confirmed,Restaurant; reservation times 18:00 to 19:30.
+rest_1867,bi:braud,4,2,18:00,22:30,https://bebrout.com/#oeffnungszeiten,2026-12-04,confirmed,Restaurant; reservation times 18:00 to 19:30.
+rest_1867,bi:braud,5,2,18:00,22:30,https://bebrout.com/#oeffnungszeiten,2026-12-04,confirmed,Restaurant; reservation times 18:00 to 19:30.
+rest_1867,bi:braud,6,2,18:00,22:30,https://bebrout.com/#oeffnungszeiten,2026-12-04,confirmed,Restaurant; reservation times 18:00 to 19:30.
+rest_1867,bi:braud,6,1,12:30,15:30,https://bebrout.com/#oeffnungszeiten,2026-12-04,confirmed,Saturday lunch.
+rest_2065,Seestern,3,2,18:30,00:00,https://hotel.lago-ulm.de/faq/,2026-12-04,confirmed,"FAQ: ""Mittwoch – Samstag: 18:30 – 24:00 Uhr (Reservierungszeitfenster 18:30 – 19:30 Uhr)""; latest menu start 19:30. Restaurant page prints only ""Mittwoch bis Samstag ab 18:30 Uhr""."
+rest_2065,Seestern,4,2,18:30,00:00,https://hotel.lago-ulm.de/faq/,2026-12-04,confirmed,"FAQ: ""Mittwoch – Samstag: 18:30 – 24:00 Uhr (Reservierungszeitfenster 18:30 – 19:30 Uhr)""; latest menu start 19:30. Restaurant page prints only ""Mittwoch bis Samstag ab 18:30 Uhr""."
+rest_2065,Seestern,5,2,18:30,00:00,https://hotel.lago-ulm.de/faq/,2026-12-04,confirmed,"FAQ: ""Mittwoch – Samstag: 18:30 – 24:00 Uhr (Reservierungszeitfenster 18:30 – 19:30 Uhr)""; latest menu start 19:30. Restaurant page prints only ""Mittwoch bis Samstag ab 18:30 Uhr""."
+rest_2065,Seestern,6,2,18:30,00:00,https://hotel.lago-ulm.de/faq/,2026-12-04,confirmed,"FAQ: ""Mittwoch – Samstag: 18:30 – 24:00 Uhr (Reservierungszeitfenster 18:30 – 19:30 Uhr)""; latest menu start 19:30. Restaurant page prints only ""Mittwoch bis Samstag ab 18:30 Uhr""."
+rest_2065,Seestern,2,2,,,https://hotel.lago-ulm.de/faq/,2026-12-04,unclear,"FAQ: ""Dienstag: Vegetarischer Abend ab 18:30 Uhr"" and the Weekday Gourmet menu runs Tue to Thu, but the restaurant page lists opening hours as Wednesday to Saturday only. Conflicting pages."
+rest_1979,Lamm Rosswag,3,2,18:30,23:00,https://lamm-rosswag.de/,2026-12-04,confirmed,"""Mittwoch bis Samstag: 18.30H - 23H"", Küchenannahmeschluss 19H."
+rest_1979,Lamm Rosswag,4,2,18:30,23:00,https://lamm-rosswag.de/,2026-12-04,confirmed,"""Mittwoch bis Samstag: 18.30H - 23H"", Küchenannahmeschluss 19H."
+rest_1979,Lamm Rosswag,5,2,18:30,23:00,https://lamm-rosswag.de/,2026-12-04,confirmed,"""Mittwoch bis Samstag: 18.30H - 23H"", Küchenannahmeschluss 19H."
+rest_1979,Lamm Rosswag,6,2,18:30,23:00,https://lamm-rosswag.de/,2026-12-04,confirmed,"""Mittwoch bis Samstag: 18.30H - 23H"", Küchenannahmeschluss 19H."
+rest_1939,Haus Stemberg ANNO 1864,1,2,18:00,23:00,https://haus-stemberg.de/kontakt-und-reservierung/,2026-12-04,confirmed,Kitchen 18:00 to 21:30.
+rest_1939,Haus Stemberg ANNO 1864,2,2,18:00,23:00,https://haus-stemberg.de/kontakt-und-reservierung/,2026-12-04,confirmed,Kitchen 18:00 to 21:30.
+rest_1939,Haus Stemberg ANNO 1864,3,2,18:00,23:00,https://haus-stemberg.de/kontakt-und-reservierung/,2026-12-04,confirmed,Kitchen 18:00 to 21:30.
+rest_1939,Haus Stemberg ANNO 1864,6,1,12:00,15:00,https://haus-stemberg.de/kontakt-und-reservierung/,2026-12-04,confirmed,Kitchen 12:00 to 14:00.
+rest_1939,Haus Stemberg ANNO 1864,6,2,18:00,23:00,https://haus-stemberg.de/kontakt-und-reservierung/,2026-12-04,confirmed,Kitchen 18:00 to 21:30.
+rest_1939,Haus Stemberg ANNO 1864,7,1,12:00,15:00,https://haus-stemberg.de/kontakt-und-reservierung/,2026-12-04,confirmed,Kitchen 12:00 to 14:00.
+rest_1939,Haus Stemberg ANNO 1864,7,2,18:00,23:00,https://haus-stemberg.de/kontakt-und-reservierung/,2026-12-04,confirmed,Kitchen 18:00 to 21:30.
+rest_2059,Schwarzer Adler,1,2,18:30,23:00,https://www.franz-keller.de/kontakt-oeffnungszeiten,2026-12-04,confirmed,"""Freitag bis Dienstag von 18.30 - 23.00 Uhr""; last orders 20:15. Closed 10 Jan to 4 Feb 2027 and on listed holiday dates."
+rest_2059,Schwarzer Adler,2,2,18:30,23:00,https://www.franz-keller.de/kontakt-oeffnungszeiten,2026-12-04,confirmed,"""Freitag bis Dienstag von 18.30 - 23.00 Uhr""; last orders 20:15. Closed 10 Jan to 4 Feb 2027 and on listed holiday dates."
+rest_2059,Schwarzer Adler,5,2,18:30,23:00,https://www.franz-keller.de/kontakt-oeffnungszeiten,2026-12-04,confirmed,"""Freitag bis Dienstag von 18.30 - 23.00 Uhr""; last orders 20:15. Closed 10 Jan to 4 Feb 2027 and on listed holiday dates."
+rest_2059,Schwarzer Adler,6,2,18:30,23:00,https://www.franz-keller.de/kontakt-oeffnungszeiten,2026-12-04,confirmed,"""Freitag bis Dienstag von 18.30 - 23.00 Uhr""; last orders 20:15. Closed 10 Jan to 4 Feb 2027 and on listed holiday dates."
+rest_2059,Schwarzer Adler,7,2,18:30,23:00,https://www.franz-keller.de/kontakt-oeffnungszeiten,2026-12-04,confirmed,"""Freitag bis Dienstag von 18.30 - 23.00 Uhr""; last orders 20:15. Closed 10 Jan to 4 Feb 2027 and on listed holiday dates."
+rest_2059,Schwarzer Adler,7,1,12:00,15:00,https://www.franz-keller.de/kontakt-oeffnungszeiten,2026-12-04,confirmed,Sunday lunch; last orders 13:15. Lunch on other days on request.
+rest_2105,Weinstock,3,2,,,https://www.schwane.de/,2026-12-04,confirmed,"Site prints only a start time: ""Mi - Sa: ab 18 Uhr"", Sunday to Tuesday Ruhetag."
+rest_2105,Weinstock,4,2,,,https://www.schwane.de/,2026-12-04,confirmed,"Site prints only a start time: ""Mi - Sa: ab 18 Uhr"", Sunday to Tuesday Ruhetag."
+rest_2105,Weinstock,5,2,,,https://www.schwane.de/,2026-12-04,confirmed,"Site prints only a start time: ""Mi - Sa: ab 18 Uhr"", Sunday to Tuesday Ruhetag."
+rest_2105,Weinstock,6,2,,,https://www.schwane.de/,2026-12-04,confirmed,"Site prints only a start time: ""Mi - Sa: ab 18 Uhr"", Sunday to Tuesday Ruhetag."
+rest_1863,Bachofer,3,2,18:30,00:00,https://www.bachofer.info/kontakt.php,2026-12-04,confirmed,"Printed ""18:30 - 24:00 Uhr"". Closed Sun, Mon, Tue and public holidays."
+rest_1863,Bachofer,4,2,18:30,00:00,https://www.bachofer.info/kontakt.php,2026-12-04,confirmed,"Printed ""18:30 - 24:00 Uhr"". Closed Sun, Mon, Tue and public holidays."
+rest_1863,Bachofer,5,2,18:30,00:00,https://www.bachofer.info/kontakt.php,2026-12-04,confirmed,"Printed ""18:30 - 24:00 Uhr"". Closed Sun, Mon, Tue and public holidays."
+rest_1863,Bachofer,6,2,18:30,00:00,https://www.bachofer.info/kontakt.php,2026-12-04,confirmed,"Printed ""18:30 - 24:00 Uhr"". Closed Sun, Mon, Tue and public holidays."
+rest_1863,Bachofer,4,1,12:00,14:30,https://www.bachofer.info/kontakt.php,2026-12-04,confirmed,Thursday lunch.

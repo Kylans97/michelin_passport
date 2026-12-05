@@ -1,0 +1,25 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_2063,Schwitzer's Gourmet-Restaurant,open_kitchen,yes,text,Hier präsentiert Cédric Schwitzer live vor Ihren Augen mit herausragender Kochkunst und erstklassigen Zutaten.,https://schwitzers.com/gourmet-restaurant/,2026-12-04,Chefs Table lets guests watch the team over the shoulder.
+rest_2063,Schwitzer's Gourmet-Restaurant,has_rooms,yes,text,Cédric Schwitzer´s Gourmet-Restaurant finden Sie direkt in Schwitzer´s Hotel am Park.,https://schwitzers.com/gourmet-restaurant/,2026-12-04,
+rest_1919,Gasthof Krone,children_welcome,yes,text,Für unsere kleinen Gäste,https://krone-waldenbuch.de/speisekarte.html,2026-12-04,Children's menu published.
+rest_1957,Johanns,wine_by_glass,yes,text,"2023 Riesling „Pettenthal“ Auslese I Kühling Gillot I Rheinhessen 0,1 – 14,-",https://cdn.prod.website-files.com/6a6712c52c7e6dc2eac4a76f/6b0fd5d28499cf54128fa4fc_Johanns_Mittag_Dez_2026.pdf,2026-12-04,Dessert wines listed by the glass.
+rest_0230,Courtier,,,,,,2026-12-04,No website in input.
+rest_1877,Café GUPI,wine_by_glass,yes,text,Eine ständig wechselnde Auswahl an Weinen kann glasweise bestellt werden.,https://www.cafegupi.de/ueberuns,2026-12-04,
+rest_1878,Cédric,dogs_welcome,no,text,Wir bitten um Verständnis: Die lieben Vierbeiner bitte zuhause lassen,https://www.restaurant-cedric.de/tisch-reservieren/,2026-12-04,
+rest_1848,Admiral,has_rooms,yes,text,In unserem einzigen Gästezimmer im Sandsteinpavillon erleben sie Gemütlichkeit und Ruhe,https://www.admiral-weisenheim.de/,2026-12-04,
+rest_1848,Admiral,wine_by_glass,yes,text,Gerne begleiten wir ihr Menü mit glasweise korrespondierenden Weinen,https://www.admiral-weisenheim.de/speisekarte/,2026-12-04,
+rest_1918,Gasthof Alex,has_rooms,yes,text,"Einfach traumhaft sind unsere Zimmer, die Entspannung und Erholung vom ersten Augenblick an versprechen.",https://www.gasthofalex.de/,2026-12-04,
+rest_1855,Alte Überfahrt,view,water,text,an kühlen Tagen unser modern und einladend gestaltetes Restaurant mit Blick aufs Wasser,https://www.alte-ueberfahrt.de/,2026-12-04,
+rest_1855,Alte Überfahrt,own_produce,yes,text,Der darin angelegte Gemüsegarten steht uns exklusiv für Anbau und Ernte zur Verfügung.,https://www.alte-ueberfahrt.de/,2026-12-04,"Garden in Schlossgarten Petzow is used exclusively by the restaurant, not owned by it."
+rest_0231,Pietsch,dogs_welcome,no,text,"Bitte haben Sie Verständnis dafür, dass Hunde in unserem Restaurant nicht erlaubt sind.",https://robin-pietsch.de/restaurant-pietsch/,2026-12-04,
+rest_0231,Pietsch,dinner_minutes,240,text,"Restaurantaufenthalte sind wie ein Besuch im Theater, etwas Besonderes, und sie können bis zu 4 Stunden dauern.",https://robin-pietsch.de/restaurant-pietsch/,2026-12-04,Stated as up to 4 hours.
+rest_2116,Zeitwerk,dogs_welcome,no,text,"Bitte haben Sie Verständnis dafür, dass Hunde in unserem Restaurant nicht erlaubt sind.",https://robin-pietsch.de/zeitwerk/,2026-12-04,
+rest_2116,Zeitwerk,open_kitchen,yes,text,Durch die große Glasscheibe erhalten unsere Gäste zudem einen direkten Einblick in die Küche.,https://robin-pietsch.de/zeitwerk/,2026-12-04,View through a glass pane.
+rest_2116,Zeitwerk,dinner_minutes,240,text,"Restaurantaufenthalte sind wie ein Besuch im Theater, etwas Besonderes, und sie können bis zu 4 Stunden dauern.",https://robin-pietsch.de/zeitwerk/,2026-12-04,Stated as up to 4 hours.
+rest_0232,AURA by Alexander Herrmann & Tobias Bätz,has_rooms,yes,text,Eine Übernachtung im Power Sleeping Room® M,https://www.herrmanns-posthotel.de/de/gourmetwelten/aura.html,2026-12-04,Restaurant in Herrmanns Posthotel; overnight packages with the AURA menu.
+rest_0232,AURA by Alexander Herrmann & Tobias Bätz,wine_by_glass,yes,text,"2019 SISTER ACT Riesling, Alte Reben, trocken Weingut Hans Wirsching, Iphofen 0,1 l | 14 €",https://www.herrmanns-posthotel.de/de/speisekarten/aura_speisekarte.pdf,2026-12-04,Pairing wines priced per 0.1 l.
+rest_2068,Shiraz,,,,,,2026-12-04,No stated deep facts found on the site's homepage or hours page.
+rest_1970,KUNO 1408,has_rooms,yes,text,Bis heute führt der Hof zum Rebstock die über 600-jährige Tradition als Gasthaus und Herberge für gehobene Ansprüche fort.,https://www.restaurant-kuno.de/geschichte/,2026-12-04,Restaurant history page describes the Hof zum Rebstock as inn and lodging.
+rest_2010,MiZAR,,,,,,2026-12-04,No stated deep facts on the one-page site.
+rest_1851,Alt Wyk,dogs_welcome,no,text,"Im Sinne Ihres Hundes und aller Gäste, bitten wir Sie Ihren vierbeinigen besten Freund zuhause zu lassen.",https://www.alt-wyk.de/,2026-12-04,
+rest_0233,Le Cerf,has_rooms,yes,text,Zimmer & Suiten,https://schlosshotel-friedrichsruhe.de/gourmet-restaurant-le-cerf/,2026-12-04,Restaurant page sits within the Wald & Schlosshotel Friedrichsruhe site with rooms and suites.

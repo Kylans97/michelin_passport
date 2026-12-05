@@ -1,0 +1,120 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1948,Ich weiß ein Haus am See,dinner_menu,Gourmetmenü (täglich wechselnd),135,€,4,,,,https://www.hausamsee.de/sterne-restaurant-mecklenburger-seenplatte-gourmetkueche/,2026-12-04,confirmed,"Wine pairing on request, no price shown"
+rest_1973,La Boucherie,dinner_menu,Menu 6 Gang,160,€,6,,,,https://storage.e.jimdo.com/file/f7f69ec0-a0de-4126-91d0-13e5ee5cd9d9/MENU%20+%20VIN.pdf,2026-12-04,confirmed,
+rest_1973,La Boucherie,dinner_menu,Menu 5 Gang (ohne Jakobsmuschel),140,€,5,,,,https://storage.e.jimdo.com/file/f7f69ec0-a0de-4126-91d0-13e5ee5cd9d9/MENU%20+%20VIN.pdf,2026-12-04,confirmed,
+rest_1973,La Boucherie,pairing,Weinbegleitung 6 Gang,89,€,6,,,,https://storage.e.jimdo.com/file/f7f69ec0-a0de-4126-91d0-13e5ee5cd9d9/MENU%20+%20VIN.pdf,2026-12-04,confirmed,
+rest_1973,La Boucherie,pairing,Weinbegleitung 5 Gang,79,€,5,,,,https://storage.e.jimdo.com/file/f7f69ec0-a0de-4126-91d0-13e5ee5cd9d9/MENU%20+%20VIN.pdf,2026-12-04,confirmed,
+rest_0207,IKIGAI,dinner_menu,Menü Ikigai,269,EUR,,,,,https://www.schloss-elmau.de/fileadmin/Downloads/Restaurants/IKIGAI/IKIGAI_MEN%C3%9C_DE.pdf,2026-12-04,confirmed,"Printed EURO 269,-; Wagyu upgrade plus 50 not included"
+rest_1847,Adler,dinner_menu,Gourmet-Menü 3 Gänge,99,€,3,,,,https://adler-lahr.de/restaurant/speisenkarte,2026-12-04,confirmed,
+rest_1847,Adler,dinner_menu,Gourmet-Menü 4 Gänge,126,€,4,,,,https://adler-lahr.de/restaurant/speisenkarte,2026-12-04,confirmed,
+rest_1847,Adler,dinner_menu,Gourmet-Menü 5 Gänge,154,€,5,,,,https://adler-lahr.de/restaurant/speisenkarte,2026-12-04,confirmed,
+rest_1847,Adler,dinner_menu,Gourmet-Menü 6 Gänge,179,€,6,,,,https://adler-lahr.de/restaurant/speisenkarte,2026-12-04,confirmed,
+rest_1847,Adler,dinner_menu,Gourmet-Menü 7 Gänge,205,€,7,,,,https://adler-lahr.de/restaurant/speisenkarte,2026-12-04,confirmed,
+rest_1847,Adler,dinner_menu,Gourmet-Menü 8 Gänge,228,€,8,,,,https://adler-lahr.de/restaurant/speisenkarte,2026-12-04,confirmed,
+rest_1847,Adler,dinner_menu,Gourmet-Menü Alles,252,€,,,,,https://adler-lahr.de/restaurant/speisenkarte,2026-12-04,confirmed,Whole menu; nine dishes listed
+rest_1847,Adler,pairing,"Weinreise pro Gang 0,1 l",13,€,,,,per course,https://adler-lahr.de/restaurant/speisenkarte,2026-12-04,confirmed,"Price per course, not per menu"
+rest_1847,Adler,other,Chef's Table,289,EUR,,yes,yes,,https://adler-lahr.de/restaurant/chefs-table,2026-12-04,confirmed,"15 tastings incl. all food and drinks, 18:30 to 23:00, max 3 persons"
+rest_1847,Adler,other,TWENÜ (Gäste unter 30),95,EUR,3,yes,yes,,https://adler-lahr.de/restaurant,2026-12-04,confirmed,"Under-30 offer incl. aperitif, two glasses of wine, water and coffee"
+rest_1986,LECH-LINE,dinner_menu,"Fine Dining 7-Gang (Fr, Sa)",195,EUR,7,,,,https://www.lech-line.de/,2026-12-04,confirmed,"Printed 195 Euro; plus 3 amuse-bouches, bread, petit fours"
+rest_1986,LECH-LINE,dinner_menu,Überraschungsmenü 3-Gang (Do),89,EUR,3,,,,https://www.lech-line.de/,2026-12-04,confirmed,Printed 89 Euro
+rest_1986,LECH-LINE,lunch_menu,Mittags-Überraschungsmenü 5-Gang (one Sunday a month),138,EUR,5,,,,https://www.lech-line.de/,2026-12-04,confirmed,Only one Sunday a month
+rest_1944,HOCHZWEI,dinner_menu,Signature Menu 4 Gänge,135,€,4,,,,https://kartenwerkstatt-gasthof.v-boka.workers.dev/karte?gruppe=Abendkarte,2026-12-04,confirmed,Menu page hosted on a workers.dev domain linked from the venue site
+rest_1944,HOCHZWEI,dinner_menu,Signature Menu 5 Gänge,159,€,5,,,,https://kartenwerkstatt-gasthof.v-boka.workers.dev/karte?gruppe=Abendkarte,2026-12-04,confirmed,
+rest_1944,HOCHZWEI,dinner_menu,Signature Menu 6 Gänge,176,€,6,,,,https://kartenwerkstatt-gasthof.v-boka.workers.dev/karte?gruppe=Abendkarte,2026-12-04,confirmed,
+rest_1964,Keidenzeller Hof,dinner_menu,Winter 2026,145,€,,,,,https://www.keidenzeller-hof.de/unser-menue/,2026-12-04,confirmed,
+rest_1964,Keidenzeller Hof,lunch_menu,Gourmet Lunch Winter 2026,110,€,,,,,https://www.keidenzeller-hof.de/unser-menue/,2026-12-04,confirmed,
+rest_1915,Frieda,dinner_menu,FRIEDA EN VOGUE (ohne Steinpilze),132,€,,,,,https://www.frieda-restaurant.de/wp-content/uploads/2026/09/FRIEDA-Menu_09-26.pdf,2026-12-04,confirmed,Homepage no-show text mentions a current menu price of 125 EUR; menu PDF used
+rest_1915,Frieda,dinner_menu,FRIEDA EN VOGUE (komplett),149,€,,,,,https://www.frieda-restaurant.de/wp-content/uploads/2026/09/FRIEDA-Menu_09-26.pdf,2026-12-04,confirmed,
+rest_1915,Frieda,dinner_menu,FRIEDA NATURELL vegetarisch (ohne Steinpilze),132,€,,,,,https://www.frieda-restaurant.de/wp-content/uploads/2026/09/FRIEDA-Menu_09-26.pdf,2026-12-04,confirmed,
+rest_1915,Frieda,dinner_menu,FRIEDA NATURELL vegetarisch (komplett),149,€,,,,,https://www.frieda-restaurant.de/wp-content/uploads/2026/09/FRIEDA-Menu_09-26.pdf,2026-12-04,confirmed,
+rest_1915,Frieda,pairing,"Menü Weinbegleitung (5 x 0,1 L)",67,€,5,,,,https://www.frieda-restaurant.de/wp-content/uploads/2026/09/FRIEDA-Menu_09-26.pdf,2026-12-04,confirmed,
+rest_1971,Kuultivo,dinner_menu,Menü,110,€,,yes,,,https://www.kuultivo.com/reservieren,2026-12-04,confirmed,Stated in the cancellation terms: 100% des Menüpreises (aktuell 110€/Person)
+rest_2078,Stadtpfeiffer,dinner_menu,Menü 6 Gänge,180,EUR,6,,,,https://www.stadtpfeiffer.de/ein-menue.php,2026-12-04,confirmed,Printed as Euro
+rest_2078,Stadtpfeiffer,pairing,Begleitung alkoholfrei / Wein (6 Gänge),84,EUR,6,,,,https://www.stadtpfeiffer.de/ein-menue.php,2026-12-04,confirmed,"0,1 l per course; amount matched to course count by order on page"
+rest_2078,Stadtpfeiffer,dinner_menu,Menü 5 Gänge,165,EUR,5,,,,https://www.stadtpfeiffer.de/ein-menue.php,2026-12-04,confirmed,Printed as Euro
+rest_2078,Stadtpfeiffer,pairing,Begleitung alkoholfrei / Wein (5 Gänge),72,EUR,5,,,,https://www.stadtpfeiffer.de/ein-menue.php,2026-12-04,confirmed,"0,1 l per course; amount matched to course count by order on page"
+rest_2078,Stadtpfeiffer,dinner_menu,Menü 4 Gänge,150,EUR,4,,,,https://www.stadtpfeiffer.de/ein-menue.php,2026-12-04,confirmed,Printed as Euro
+rest_2078,Stadtpfeiffer,pairing,Begleitung alkoholfrei / Wein (4 Gänge),60,EUR,4,,,,https://www.stadtpfeiffer.de/ein-menue.php,2026-12-04,confirmed,"0,1 l per course; amount matched to course count by order on page"
+rest_2078,Stadtpfeiffer,dinner_menu,Menü 3 Gänge,135,EUR,3,,,,https://www.stadtpfeiffer.de/ein-menue.php,2026-12-04,confirmed,Printed as Euro
+rest_2078,Stadtpfeiffer,pairing,Begleitung alkoholfrei / Wein (3 Gänge),48,EUR,3,,,,https://www.stadtpfeiffer.de/ein-menue.php,2026-12-04,confirmed,"0,1 l per course; amount matched to course count by order on page"
+rest_1845,360°,dinner_menu,"Stadtbummel (ohne Auster, Languste & Schweinebauch)",145,€,,,,,https://www.restaurant360grad.de/downloads/Karte_Dinner_360Grad_20261118.pdf,2026-12-04,confirmed,Menu lists 7 numbered dishes
+rest_1845,360°,dinner_menu,Spritztour (ohne Languste & Schweinebauch),170,€,,,,,https://www.restaurant360grad.de/downloads/Karte_Dinner_360Grad_20261118.pdf,2026-12-04,confirmed,
+rest_1845,360°,dinner_menu,Entdeckungsreise (ohne Languste),195,€,,,,,https://www.restaurant360grad.de/downloads/Karte_Dinner_360Grad_20261118.pdf,2026-12-04,confirmed,
+rest_1845,360°,dinner_menu,Kleine Weltreise (komplett),220,€,,,,,https://www.restaurant360grad.de/downloads/Karte_Dinner_360Grad_20261118.pdf,2026-12-04,confirmed,
+rest_1845,360°,lunch_menu,Lunch Menü in 3 Gängen,62,€,3,,,,https://www.restaurant360grad.de/downloads/Karte_Lunch_360Grad_20261118.pdf,2026-12-04,confirmed,
+rest_1845,360°,lunch_menu,Lunch Menü in 4 Gängen,78,€,4,,,,https://www.restaurant360grad.de/downloads/Karte_Lunch_360Grad_20261118.pdf,2026-12-04,confirmed,
+rest_1962,KARRisma,dinner_menu,Genussmenü 5-Gang,155,€,5,,,,https://karrisma-lindau.de/,2026-12-04,confirmed,
+rest_1962,KARRisma,dinner_menu,Genussmenü 6-Gang (mit Überraschungsgang),179,€,6,,,,https://karrisma-lindau.de/,2026-12-04,confirmed,
+rest_2101,VILLINO,dinner_menu,CUCINA DELLA PASSIONE komplett,188,€,,yes,,,https://www.villino.de/kulinarik/restaurant/,2026-12-04,confirmed,Cucina della Passione served from two persons
+rest_2101,VILLINO,dinner_menu,CUCINA DELLA PASSIONE ohne Muschel,168,€,,yes,,,https://www.villino.de/kulinarik/restaurant/,2026-12-04,confirmed,
+rest_2101,VILLINO,dinner_menu,CUCINA DELLA PASSIONE ohne Muschel + Lychee,158,€,,yes,,,https://www.villino.de/kulinarik/restaurant/,2026-12-04,confirmed,
+rest_2101,VILLINO,dinner_menu,VILLINO TRADIZIONALE komplett,174,€,,yes,,,https://www.villino.de/kulinarik/restaurant/,2026-12-04,confirmed,
+rest_2101,VILLINO,dinner_menu,VILLINO TRADIZIONALE ohne Seezunge,158,€,,yes,,,https://www.villino.de/kulinarik/restaurant/,2026-12-04,confirmed,
+rest_2101,VILLINO,dinner_menu,VILLINO TRADIZIONALE ohne Seezunge + Käse,148,€,,yes,,,https://www.villino.de/kulinarik/restaurant/,2026-12-04,confirmed,
+rest_2101,VILLINO,dinner_menu,CUCINA NATURALE komplett (vegetarisch),158,€,,yes,,,https://www.villino.de/kulinarik/restaurant/,2026-12-04,confirmed,
+rest_2112,Wullenwever,dinner_menu,Menü 5 Gänge,150,EUR,5,,no,,https://www.wullenwever.de/karte.html,2026-12-04,confirmed,
+rest_2112,Wullenwever,dinner_menu,Menü 5 Gänge inkl. Getränke,225,EUR,5,,yes,,https://www.wullenwever.de/karte.html,2026-12-04,confirmed,
+rest_2112,Wullenwever,dinner_menu,3 Gänge nach Wahl,95,EUR,3,,no,,https://www.wullenwever.de/karte.html,2026-12-04,confirmed,
+rest_2112,Wullenwever,dinner_menu,3 Gänge nach Wahl inkl. Getränke,150,EUR,3,,yes,,https://www.wullenwever.de/karte.html,2026-12-04,confirmed,
+rest_2112,Wullenwever,dinner_menu,Überraschungsmenü 7 Gänge (tischweise vorbestellt),185,EUR,7,,no,,https://www.wullenwever.de/karte.html,2026-12-04,confirmed,
+rest_2112,Wullenwever,dinner_menu,Überraschungsmenü 7 Gänge inkl. Getränke,275,EUR,7,,yes,,https://www.wullenwever.de/karte.html,2026-12-04,confirmed,
+rest_2112,Wullenwever,other,Vegetarisches Menü (vorbestellt),35,EUR,,,,per course,https://www.wullenwever.de/karte.html,2026-12-04,confirmed,"35 EUR per course, pre-order"
+rest_1913,FAVORITE restaurant,dinner_menu,5-Gang Menü,179,€,5,,,,https://www.favorite-mainz.de/wp-content/uploads/2025/10/Speisekarte_Favorite-Restaurant_Aniello-Casalino.pdf,2026-12-04,confirmed,Menu PDF stored under a 2025/10 upload path but is the one linked from the current restaurant page
+rest_1913,FAVORITE restaurant,pairing,Weinbegleitung silber (5 Gänge),75,€,5,,,,https://www.favorite-mainz.de/wp-content/uploads/2025/10/Speisekarte_Favorite-Restaurant_Aniello-Casalino.pdf,2026-12-04,confirmed,
+rest_1913,FAVORITE restaurant,pairing,Weinbegleitung gold (5 Gänge),100,€,5,,,,https://www.favorite-mainz.de/wp-content/uploads/2025/10/Speisekarte_Favorite-Restaurant_Aniello-Casalino.pdf,2026-12-04,confirmed,
+rest_1913,FAVORITE restaurant,dinner_menu,6-Gang Menü,189,€,6,,,,https://www.favorite-mainz.de/wp-content/uploads/2025/10/Speisekarte_Favorite-Restaurant_Aniello-Casalino.pdf,2026-12-04,confirmed,Menu PDF stored under a 2025/10 upload path but is the one linked from the current restaurant page
+rest_1913,FAVORITE restaurant,pairing,Weinbegleitung silber (6 Gänge),90,€,6,,,,https://www.favorite-mainz.de/wp-content/uploads/2025/10/Speisekarte_Favorite-Restaurant_Aniello-Casalino.pdf,2026-12-04,confirmed,
+rest_1913,FAVORITE restaurant,pairing,Weinbegleitung gold (6 Gänge),120,€,6,,,,https://www.favorite-mainz.de/wp-content/uploads/2025/10/Speisekarte_Favorite-Restaurant_Aniello-Casalino.pdf,2026-12-04,confirmed,
+rest_1913,FAVORITE restaurant,dinner_menu,7-Gang Menü,199,€,7,,,,https://www.favorite-mainz.de/wp-content/uploads/2025/10/Speisekarte_Favorite-Restaurant_Aniello-Casalino.pdf,2026-12-04,confirmed,Menu PDF stored under a 2025/10 upload path but is the one linked from the current restaurant page
+rest_1913,FAVORITE restaurant,pairing,Weinbegleitung silber (7 Gänge),105,€,7,,,,https://www.favorite-mainz.de/wp-content/uploads/2025/10/Speisekarte_Favorite-Restaurant_Aniello-Casalino.pdf,2026-12-04,confirmed,
+rest_1913,FAVORITE restaurant,pairing,Weinbegleitung gold (7 Gänge),140,€,7,,,,https://www.favorite-mainz.de/wp-content/uploads/2025/10/Speisekarte_Favorite-Restaurant_Aniello-Casalino.pdf,2026-12-04,confirmed,
+rest_1913,FAVORITE restaurant,dinner_menu,Vegetarisches Menü 5-Gang,160,€,5,,,,https://www.favorite-mainz.de/wp-content/uploads/2025/10/Speisekarte_Favorite-Restaurant_Aniello-Casalino.pdf,2026-12-04,confirmed,
+rest_1913,FAVORITE restaurant,dinner_menu,Vegetarisches Menü 6-Gang,170,€,6,,,,https://www.favorite-mainz.de/wp-content/uploads/2025/10/Speisekarte_Favorite-Restaurant_Aniello-Casalino.pdf,2026-12-04,confirmed,
+rest_1913,FAVORITE restaurant,dinner_menu,Vegetarisches Menü 7-Gang,180,€,7,,,,https://www.favorite-mainz.de/wp-content/uploads/2025/10/Speisekarte_Favorite-Restaurant_Aniello-Casalino.pdf,2026-12-04,confirmed,
+rest_2079,Steins Traube,dinner_menu,Menu Kabinett,91,none,,,,,https://steins-traube.de/en/meals/,2026-12-04,confirmed,English site version; no currency sign printed
+rest_2079,Steins Traube,pairing,Menu Kabinett wine pairing,41,none,,,,,https://steins-traube.de/en/meals/,2026-12-04,confirmed,
+rest_2079,Steins Traube,dinner_menu,Menu Auslese,185,none,,,,,https://steins-traube.de/en/meals/,2026-12-04,unclear,"Printed split by markup as ""18 5"" on both language URLs; reading 185 not certain"
+rest_2079,Steins Traube,pairing,Menu Auslese wine pairing,81,none,,,,,https://steins-traube.de/en/meals/,2026-12-04,confirmed,
+rest_1897,Dobler's,lunch_menu,Lunch-Angebot (täglich wechselnd),63,€,,,,,https://doblers-restaurant.de/web/,2026-12-04,confirmed,
+rest_1897,Dobler's,dinner_menu,5-Gang-Menü zum Abend,158,€,5,,,,https://doblers-restaurant.de/wp-content/uploads/2026/06/A-Menue-zur-Jahreszeit-Abend-24.pdf,2026-12-04,unclear,Site says menus shown are only examples; PDF has spring dishes
+rest_1897,Dobler's,dinner_menu,Menü mit 4 Gängen,138,€,4,,,,https://doblers-restaurant.de/wp-content/uploads/2026/06/A-Menue-zur-Jahreszeit-Abend-24.pdf,2026-12-04,unclear,Site says menus shown are only examples
+rest_0208,OPUS V,dinner_menu,Urban Nature 6 Gänge,249,€,6,,,,https://info.engelhorn.com/gastronomie/opus-v/abendkarte/,2026-12-04,confirmed,
+rest_0208,OPUS V,pairing,Urban Nature Getränkebegleitung,149,€,6,,,,https://info.engelhorn.com/gastronomie/opus-v/abendkarte/,2026-12-04,confirmed,
+rest_0208,OPUS V,pairing,Urban Nature alkoholfreie Getränkebegleitung,95,€,6,,,,https://info.engelhorn.com/gastronomie/opus-v/abendkarte/,2026-12-04,confirmed,
+rest_0208,OPUS V,dinner_menu,Chef's Choice 4 Gänge (Mi bis Sa),159,€,4,,,,https://info.engelhorn.com/gastronomie/opus-v/chefs-choice/,2026-12-04,confirmed,
+rest_0208,OPUS V,pairing,Chef's Choice Getränkebegleitung,119,€,4,,,,https://info.engelhorn.com/gastronomie/opus-v/chefs-choice/,2026-12-04,confirmed,
+rest_0208,OPUS V,pairing,Chef's Choice alkoholfreie Getränkebegleitung,69,€,4,,,,https://info.engelhorn.com/gastronomie/opus-v/chefs-choice/,2026-12-04,confirmed,
+rest_0208,OPUS V,dinner_menu,Drei-Gänge Abendmenü,99,€,3,,,,https://info.engelhorn.com/gastronomie/opus-v/drei-gaenge-abendmenue/,2026-12-04,confirmed,
+rest_0208,OPUS V,pairing,Drei-Gänge Abendmenü Getränkebegleitung,75,€,3,,,,https://info.engelhorn.com/gastronomie/opus-v/drei-gaenge-abendmenue/,2026-12-04,confirmed,
+rest_0208,OPUS V,lunch_menu,Drei-Gänge Mittagsmenü,99,€,3,,,,https://info.engelhorn.com/gastronomie/opus-v/mittagskarte/,2026-12-04,confirmed,
+rest_0208,OPUS V,pairing,Drei-Gänge Mittagsmenü Getränkebegleitung,75,€,3,,,,https://info.engelhorn.com/gastronomie/opus-v/mittagskarte/,2026-12-04,confirmed,
+rest_2091,The Tourist Trap,dinner_menu,"Side Season All-In (Mi, Do)",165,€,6,,,,https://the-tourist-trap.de/,2026-12-04,confirmed,
+rest_2091,The Tourist Trap,dinner_menu,"Side Season Vegetarisch/Vegan (Mi, Do)",120,€,6,,,,https://the-tourist-trap.de/,2026-12-04,confirmed,
+rest_2091,The Tourist Trap,dinner_menu,"Main Season All-In (Fr, Sa)",195,€,7,,,,https://the-tourist-trap.de/,2026-12-04,confirmed,
+rest_2091,The Tourist Trap,dinner_menu,"Main Season Vegetarisch/Vegan (Fr, Sa)",150,€,7,,,,https://the-tourist-trap.de/,2026-12-04,confirmed,
+rest_2091,The Tourist Trap,lunch_menu,Easy Sunday (So ab 13 Uhr),79,€,3,,,,https://the-tourist-trap.de/,2026-12-04,confirmed,"Sunday afternoon surprise menu, vegetarian, vegan or all-in"
+rest_2008,MIND,lunch_menu,Mittag 4 Gänge (Freitag),119,€,4,,,,https://www.mind-dining.de/restaurant,2026-12-04,confirmed,
+rest_2008,MIND,lunch_menu,Mittag 6 Gänge (Freitag),159,€,6,,,,https://www.mind-dining.de/restaurant,2026-12-04,confirmed,
+rest_2008,MIND,lunch_menu,Mittag 8 Gänge (Freitag),199,€,8,,,,https://www.mind-dining.de/restaurant,2026-12-04,confirmed,
+rest_2008,MIND,dinner_menu,Abend 6 Gänge,189,€,6,,,,https://www.mind-dining.de/restaurant,2026-12-04,confirmed,
+rest_2008,MIND,dinner_menu,Abend 8 Gänge,225,€,8,,,,https://www.mind-dining.de/restaurant,2026-12-04,confirmed,
+rest_2008,MIND,pairing,Wein oder nicht-alkoholische Begleitung in 5 Gläsern,99,€,,,,,https://www.mind-dining.de/restaurant,2026-12-04,confirmed,
+rest_2008,MIND,pairing,Wein oder nicht-alkoholische Begleitung in 4 Gläsern,89,€,,,,,https://www.mind-dining.de/restaurant,2026-12-04,confirmed,
+rest_2008,MIND,pairing,Sommelier's Choice Weinbegleitung,149,€,,,,,https://www.mind-dining.de/restaurant,2026-12-04,confirmed,Printed as ab 149 EUR (from)
+rest_1873,Borst,dinner_menu,7-Gang-Menü,145,€,7,,,,https://www.restaurant-borst.de/k%C3%BCche,2026-12-04,confirmed,
+rest_1873,Borst,dinner_menu,5-Gang-Menü,120,€,5,,,,https://www.restaurant-borst.de/k%C3%BCche,2026-12-04,confirmed,
+rest_1873,Borst,dinner_menu,4-Gang-Menü,98,€,4,,,,https://www.restaurant-borst.de/k%C3%BCche,2026-12-04,confirmed,
+rest_1873,Borst,dinner_menu,3-Gang-Menü,86,€,3,,,,https://www.restaurant-borst.de/k%C3%BCche,2026-12-04,confirmed,
+rest_1857,Anthony's Kitchen,dinner_menu,GREEN JOURNEY 4 Gänge,164,€,4,,,,https://anthonys.kitchen/pages/menu,2026-12-04,confirmed,
+rest_1857,Anthony's Kitchen,dinner_menu,GREEN JOURNEY 5 Gänge,184,€,5,,,,https://anthonys.kitchen/pages/menu,2026-12-04,confirmed,
+rest_1857,Anthony's Kitchen,dinner_menu,GREEN JOURNEY 6 Gänge,214,€,6,,,,https://anthonys.kitchen/pages/menu,2026-12-04,confirmed,
+rest_1857,Anthony's Kitchen,dinner_menu,THE EXPEDITION 4 Gänge,164,€,4,,,,https://anthonys.kitchen/pages/menu,2026-12-04,confirmed,
+rest_1857,Anthony's Kitchen,dinner_menu,THE EXPEDITION 5 Gänge,194,€,5,,,,https://anthonys.kitchen/pages/menu,2026-12-04,confirmed,
+rest_1857,Anthony's Kitchen,dinner_menu,THE EXPEDITION 6 Gänge,224,€,6,,,,https://anthonys.kitchen/pages/menu,2026-12-04,confirmed,
+rest_1857,Anthony's Kitchen,pairing,Weinbegleitung 4 Gänge,98,€,4,,,,https://anthonys.kitchen/pages/menu,2026-12-04,confirmed,Listed under GREEN JOURNEY
+rest_1857,Anthony's Kitchen,pairing,Weinbegleitung 5 Gänge,124,€,5,,,,https://anthonys.kitchen/pages/menu,2026-12-04,confirmed,Listed under GREEN JOURNEY
+rest_1857,Anthony's Kitchen,pairing,Weinbegleitung 6 Gänge,148,€,6,,,,https://anthonys.kitchen/pages/menu,2026-12-04,confirmed,Listed under GREEN JOURNEY
+rest_2004,Meisenheimer Hof,dinner_menu,La Mesange Menu Dégustation / Menu Végétal 4 Gänge,155,EUR,4,,,,https://www.meisenheimer-hof.de/s/speisekarte_lamesange_einzelseiten_202611.pdf,2026-12-04,confirmed,Price written in words: EINHUNDERTFÜNFUNDFÜNFZIG EURO. Restaurant now named La Mesange (see features note)
+rest_2004,Meisenheimer Hof,dinner_menu,La Mesange Menu Dégustation / Menu Végétal 5 Gänge,169,EUR,5,,,,https://www.meisenheimer-hof.de/s/speisekarte_lamesange_einzelseiten_202611.pdf,2026-12-04,confirmed,Price written in words: EINHUNDERTUNDNEUNUNDSECHSZIG EURO. Restaurant now named La Mesange (see features note)
+rest_2004,Meisenheimer Hof,dinner_menu,La Mesange Menu Dégustation / Menu Végétal 6 Gänge,179,EUR,6,,,,https://www.meisenheimer-hof.de/s/speisekarte_lamesange_einzelseiten_202611.pdf,2026-12-04,confirmed,Price written in words: EINHUNDERTUNDNEUNUNDSIEBZIG EURO. Restaurant now named La Mesange (see features note)
+rest_2004,Meisenheimer Hof,dinner_menu,La Mesange Menu Dégustation / Menu Végétal 7 Gänge,189,EUR,7,,,,https://www.meisenheimer-hof.de/s/speisekarte_lamesange_einzelseiten_202611.pdf,2026-12-04,confirmed,Price written in words: EINHUNDERTUNDNEUNUNDACHTZIG EURO. Restaurant now named La Mesange (see features note)

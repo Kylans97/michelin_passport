@@ -1,0 +1,91 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_0201,Jante,dinner_menu,Long Story Menu,200,€,,yes,,inklusive Wasser,https://jante-restaurant.de/restaurant/,2026-12-04,confirmed,"Wed to Sat, includes water; menu lists 8 items"
+rest_0201,Jante,pairing,Weinreise (Long Story),126,€,,,yes,,https://jante-restaurant.de/restaurant/,2026-12-04,confirmed,wine pairing to the Long Story menu
+rest_0201,Jante,dinner_menu,Short Story Menu,160,€,,yes,,inklusive Wasser,https://jante-restaurant.de/restaurant/,2026-12-04,confirmed,"Wed to Sat, includes water"
+rest_0201,Jante,pairing,Weine zum Short Story Menu,84,€,,,yes,,https://jante-restaurant.de/restaurant/,2026-12-04,confirmed,
+rest_1999,Marie,dinner_menu,Menü Classique,135,none,5,,,,https://www.restaurantmarie.de/menue/,2026-12-04,confirmed,5 Gänge - 135; supplements extra; water charge 9 per person
+rest_1999,Marie,dinner_menu,Menü Vegetarisch,135,none,5,,,,https://www.restaurantmarie.de/menue/,2026-12-04,confirmed,5 Gänge - 135
+rest_1999,Marie,pairing,Getränke Begleitung,60,none,5,,yes,,https://www.restaurantmarie.de/menue/,2026-12-04,confirmed,
+rest_1999,Marie,pairing,Premium Getränke Begleitung,109,none,5,,yes,,https://www.restaurantmarie.de/menue/,2026-12-04,confirmed,
+rest_1999,Marie,pairing,Alkoholfreie Begleitung,52,none,5,,yes,,https://www.restaurantmarie.de/menue/,2026-12-04,confirmed,non-alcoholic pairing
+rest_1999,Marie,dinner_menu,Chefs Table Carte-Blanche-Menü,89,none,3,yes,,p.P,https://www.restaurantmarie.de/menue/chefs-table-bar,2026-12-04,confirmed,served at the Chef Table bar
+rest_2037,Restaurant 1950,dinner_menu,5-Gang Vegetarisch,125,€,5,,,,https://www.tressbrueder.de/bio-fine-dining-restaurant-1950,2026-12-04,confirmed,"meat side dishes optional at +13, +15, +20 €"
+rest_2037,Restaurant 1950,other,Gockel in 3 Gängen (Zuschlag),40,€,3,,,supplement,https://www.tressbrueder.de/bio-fine-dining-restaurant-1950,2026-12-04,confirmed,+40 € supplement to the vegetarian menu
+rest_2037,Restaurant 1950,pairing,Wein-Begleitung,65,€,,,yes,,https://www.tressbrueder.de/bio-fine-dining-restaurant-1950,2026-12-04,confirmed,
+rest_2037,Restaurant 1950,pairing,Saft-Begleitung,49,€,,,yes,,https://www.tressbrueder.de/bio-fine-dining-restaurant-1950,2026-12-04,confirmed,juice pairing
+rest_2018,Oben,dinner_menu,Menü,185,€,,yes,no,pro Person,https://restaurant-oben.de/faq,2026-12-04,confirmed,13 combinations incl. small bites per menu PDF; drinks extra
+rest_2018,Oben,pairing,Weinbegleitung,90,€,7,,yes,,https://restaurant-oben.de/wp-content/uploads/2026/09/2026-herbst.pdf,2026-12-04,confirmed,7-Gang
+rest_2018,Oben,pairing,Alkoholfreie Begleitung,60,none,7,,yes,,https://restaurant-oben.de/wp-content/uploads/2026/09/2026-herbst.pdf,2026-12-04,confirmed,"7-Gang, no currency sign on PDF"
+rest_1969,Kulmeck by Tom Wickboldt,dinner_menu,Gourmetmenü,215,none,,yes,,pro Person,https://www.kulmeck.de/menue/gourmetmenue.pdf?v=2026-11-27,2026-12-04,confirmed,"Amount written as 215 Euro (word, no sign). Smaller menu selection possible; truffle risotto +25"
+rest_1969,Kulmeck by Tom Wickboldt,pairing,Weinreise,100,none,,,yes,,https://www.kulmeck.de/menue/gourmetmenue.pdf?v=2026-11-27,2026-12-04,confirmed,"Amount written as 100 Euro (word, no sign)"
+rest_1976,La Vallée Verte,dinner_menu,Menü 7 Gänge,200,none,7,,,,https://hohenhaus.de/kulinarik/la-vallee-verte/,2026-12-04,confirmed,November 2026 menu; no currency sign shown
+rest_1976,La Vallée Verte,dinner_menu,Menü 6 Gänge,190,none,6,,,,https://hohenhaus.de/kulinarik/la-vallee-verte/,2026-12-04,confirmed,November 2026 menu; no currency sign shown
+rest_1976,La Vallée Verte,dinner_menu,Menü 5 Gänge,175,none,5,,,,https://hohenhaus.de/kulinarik/la-vallee-verte/,2026-12-04,confirmed,November 2026 menu; no currency sign shown
+rest_1976,La Vallée Verte,dinner_menu,Menü 4 Gänge,160,none,4,,,,https://hohenhaus.de/kulinarik/la-vallee-verte/,2026-12-04,confirmed,November 2026 menu; no currency sign shown
+rest_2043,Restaurant Mohn,dinner_menu,Menü 4 Gänge,72.00,€,4,,,,https://restaurantmohn.de/,2026-12-04,confirmed,vegetarian or with fish and meat
+rest_2043,Restaurant Mohn,dinner_menu,Menü 5 Gänge,85.00,€,5,,,,https://restaurantmohn.de/,2026-12-04,confirmed,vegetarian or with fish and meat
+rest_2043,Restaurant Mohn,pairing,Weinbegleitung 4 Gläser,34.00,€,4,,yes,,https://restaurantmohn.de/,2026-12-04,confirmed,
+rest_2043,Restaurant Mohn,pairing,Weinbegleitung 5 Gläser,42.50,€,5,,yes,,https://restaurantmohn.de/,2026-12-04,confirmed,
+rest_2043,Restaurant Mohn,dinner_menu,Mohn Menü,155.00,€,5,,yes,,https://restaurantmohn.de/,2026-12-04,confirmed,"5 Gänge, Käse und 6 Gläser; Aperitif, Wasser, Kaffee oder Tee included"
+rest_1960,KAI3,dinner_menu,Große Aromenreise 4 Gang,218,EUR,4,,,inkl. MwSt.,https://www.budersand.de/files/uploads/0_kai3/2026.09_KAI3_Gro%C3%9FeAromenreise_.pdf,2026-12-04,confirmed,PDF states alle Preise in EURO inkl. MwSt.; September 2026 menu
+rest_1960,KAI3,dinner_menu,Große Aromenreise 6 Gang,248,EUR,6,,,inkl. MwSt.,https://www.budersand.de/files/uploads/0_kai3/2026.09_KAI3_Gro%C3%9FeAromenreise_.pdf,2026-12-04,confirmed,PDF states alle Preise in EURO inkl. MwSt.; September 2026 menu
+rest_1960,KAI3,dinner_menu,Große Aromenreise 8 Gang,268,EUR,8,,,inkl. MwSt.,https://www.budersand.de/files/uploads/0_kai3/2026.09_KAI3_Gro%C3%9FeAromenreise_.pdf,2026-12-04,confirmed,PDF states alle Preise in EURO inkl. MwSt.; September 2026 menu
+rest_1960,KAI3,pairing,Große Weinreise 4 Glas,55,EUR,4,,yes,,https://www.budersand.de/files/uploads/0_kai3/2026.09_KAI3_Gro%C3%9FeAromenreise_.pdf,2026-12-04,confirmed,
+rest_1960,KAI3,pairing,Große Weinreise 6 Glas,85,EUR,6,,yes,,https://www.budersand.de/files/uploads/0_kai3/2026.09_KAI3_Gro%C3%9FeAromenreise_.pdf,2026-12-04,confirmed,
+rest_1960,KAI3,pairing,Große Weinreise 8 Glas,110,EUR,8,,yes,,https://www.budersand.de/files/uploads/0_kai3/2026.09_KAI3_Gro%C3%9FeAromenreise_.pdf,2026-12-04,confirmed,
+rest_1880,Cheval Blanc,dinner_menu,Menü (November 2026),188.00,€,,,,,https://www.weisses-ross.de/de/restaurant/speisekarte-cb-november-2026.pdf?rev=1794856867,2026-12-04,confirmed,"Menu PDF lists five dishes (dessert or cheese as the last); amount printed 188,00 €"
+rest_1880,Cheval Blanc,other,+1 Surprise Gang,36,€,1,,,supplement,https://www.weisses-ross.de/de/restaurant/speisekarte-cb-november-2026.pdf?rev=1794856867,2026-12-04,confirmed,extra surprise course
+rest_1880,Cheval Blanc,pairing,korrespondierendes Glas Wein,72,€,,,yes,,https://www.weisses-ross.de/de/restaurant/speisekarte-cb-november-2026.pdf?rev=1794856867,2026-12-04,confirmed,
+rest_0203,sein,dinner_menu,kondate 4 gänge,180,none,4,,,,https://www.restaurant-sein.de/menu/,2026-12-04,confirmed,menus served per table
+rest_0203,sein,dinner_menu,kondate 5 gänge,220,none,5,,,,https://www.restaurant-sein.de/menu/,2026-12-04,confirmed,menus served per table
+rest_0203,sein,dinner_menu,kondate 6 gänge,260,none,6,,,,https://www.restaurant-sein.de/menu/,2026-12-04,confirmed,menus served per table
+rest_2093,Tipken's by Nils Henkel,dinner_menu,Flora 6 Gänge,230,EUR,6,,no,,https://www.severins-sylt.de//fileadmin/mediacenter/srs/severin-s-resort-spa-sylt-speisekarte-tipkens-by-nils-henkel.pdf,2026-12-04,confirmed,Amount written with EURO; mineral water and hot drinks included per site
+rest_2093,Tipken's by Nils Henkel,dinner_menu,Flora 3 Gänge,150,EUR,3,,no,,https://www.severins-sylt.de//fileadmin/mediacenter/srs/severin-s-resort-spa-sylt-speisekarte-tipkens-by-nils-henkel.pdf,2026-12-04,confirmed,Amount written with EURO; mineral water and hot drinks included per site
+rest_2093,Tipken's by Nils Henkel,dinner_menu,Fauna 6 Gänge,270,EUR,6,,no,,https://www.severins-sylt.de//fileadmin/mediacenter/srs/severin-s-resort-spa-sylt-speisekarte-tipkens-by-nils-henkel.pdf,2026-12-04,confirmed,Amount written with EURO; mineral water and hot drinks included per site
+rest_2093,Tipken's by Nils Henkel,dinner_menu,Fauna 3 Gänge,165,EUR,3,,no,,https://www.severins-sylt.de//fileadmin/mediacenter/srs/severin-s-resort-spa-sylt-speisekarte-tipkens-by-nils-henkel.pdf,2026-12-04,confirmed,Amount written with EURO; mineral water and hot drinks included per site
+rest_1996,Malathounis,dinner_menu,Vegetarisches Menu 5 Gänge,105,€,5,,,,https://www.malathounis.de/speisekarte/,2026-12-04,confirmed,
+rest_1996,Malathounis,dinner_menu,Vegetarisches Menu 4 Gänge,89,€,4,,,,https://www.malathounis.de/speisekarte/,2026-12-04,confirmed,mit Käse oder Dessert
+rest_1996,Malathounis,dinner_menu,Menu 5 Gänge,115,€,5,,,,https://www.malathounis.de/speisekarte/,2026-12-04,confirmed,
+rest_1996,Malathounis,dinner_menu,Menu 4 Gänge,99,€,4,,,,https://www.malathounis.de/speisekarte/,2026-12-04,confirmed,mit Käse oder Dessert
+rest_1996,Malathounis,pairing,begleitendes Wein-Menu (5 Gänge),40,€,5,,yes,,https://www.malathounis.de/speisekarte/,2026-12-04,unclear,"Printed as 40 / 32 €; which amount belongs to 5 or 4 courses is not stated, inferred from order"
+rest_1996,Malathounis,pairing,begleitendes Wein-Menu (4 Gänge),32,€,4,,yes,,https://www.malathounis.de/speisekarte/,2026-12-04,unclear,Printed as 40 / 32 €; inferred from order
+rest_1996,Malathounis,pairing,alkoholfreie Getränkebegleitung (5 Gänge),30,€,5,,yes,,https://www.malathounis.de/speisekarte/,2026-12-04,unclear,Printed as 30 / 24 €; inferred from order
+rest_1996,Malathounis,pairing,alkoholfreie Getränkebegleitung (4 Gänge),24,€,4,,yes,,https://www.malathounis.de/speisekarte/,2026-12-04,unclear,Printed as 30 / 24 €; inferred from order
+rest_1850,Ahlmanns,dinner_menu,Menü 3-Gang,109.00,€,3,,,,https://www.kieler-kaufmann.de/wp-content/uploads/2026/10/Menue-November-und-Dezember-2026.pdf,2026-12-04,confirmed,"The 109,00 line has no sign; the next line (Jeder weitere Gang 22,00 €) shows €. Same price for vegetarian menu"
+rest_1850,Ahlmanns,other,Jeder weitere Gang,22.00,€,1,,,supplement per extra course,https://www.kieler-kaufmann.de/wp-content/uploads/2026/10/Menue-November-und-Dezember-2026.pdf,2026-12-04,confirmed,
+rest_1850,Ahlmanns,dinner_menu,Business-Dinner 4-Gang-Menü,150.00,none,4,yes,yes,Preis pro Person,https://www.kieler-kaufmann.de/geniessen/ahlmanns-tisch-reservieren/,2026-12-04,confirmed,"Written as 150,00 Euro; groups of 5 to 14 Wed and Thu; includes aperitif, two glasses of wine, water, tea and coffee"
+rest_1882,Christian's Restaurant - Gasthof Grainer,dinner_menu,Genussmenü 3 Gänge,90,€,3,,,,https://christians-restaurant.de/genuss/,2026-12-04,confirmed,surprise menu
+rest_1882,Christian's Restaurant - Gasthof Grainer,dinner_menu,Genussmenü 4 Gänge mit Suppe,105,€,4,,,,https://christians-restaurant.de/genuss/,2026-12-04,confirmed,surprise menu
+rest_1882,Christian's Restaurant - Gasthof Grainer,dinner_menu,Genussmenü 4 Gänge mit 2 Vorspeisen,115,€,4,,,,https://christians-restaurant.de/genuss/,2026-12-04,confirmed,surprise menu
+rest_1882,Christian's Restaurant - Gasthof Grainer,dinner_menu,Genussmenü 5 Gänge,139,€,5,,,,https://christians-restaurant.de/genuss/,2026-12-04,confirmed,surprise menu
+rest_1882,Christian's Restaurant - Gasthof Grainer,dinner_menu,Genussmenü 6 Gänge,155,€,6,,,,https://christians-restaurant.de/genuss/,2026-12-04,confirmed,surprise menu
+rest_1882,Christian's Restaurant - Gasthof Grainer,pairing,Begleitende Weinreise pro Gang/Glas,12.00,€,,,yes,per course / glass,https://christians-restaurant.de/genuss/,2026-12-04,confirmed,"price per course and glass, not a total"
+rest_2058,Schwarz Gourmet,other,Themenmenü Meine schöne Pfalz,69,€,4,yes,,ab ... pro Person,https://schwarz-restaurant.de/themenmenues,2026-12-04,confirmed,Dated themed menu 9 and 10 Jan 2027; listed as from price (ab) except Valentinstag
+rest_2058,Schwarz Gourmet,other,Themenmenü Trüffelmenü,95,€,5,yes,,ab ... pro Person,https://schwarz-restaurant.de/themenmenues,2026-12-04,confirmed,Dated themed menu 16 and 17 Jan 2027; listed as from price (ab) except Valentinstag
+rest_2058,Schwarz Gourmet,other,Themenmenü Pfalz mal anders,74,€,4,yes,,ab ... pro Person,https://schwarz-restaurant.de/themenmenues,2026-12-04,confirmed,Dated themed menu 23 and 24 Jan 2027; listed as from price (ab) except Valentinstag
+rest_2058,Schwarz Gourmet,other,Themenmenü Das Beste aus dem Meer,85,€,4,yes,,ab ... pro Person,https://schwarz-restaurant.de/themenmenues,2026-12-04,confirmed,Dated themed menu 7 Feb 2027; listed as from price (ab) except Valentinstag
+rest_2058,Schwarz Gourmet,other,Themenmenü Valentinstag,95,€,6,yes,,pro Person,https://schwarz-restaurant.de/themenmenues,2026-12-04,confirmed,Dated themed menu 13 and 14 Feb 2027; listed as from price (ab) except Valentinstag
+rest_2058,Schwarz Gourmet,other,Themenmenü Wald und Wiese,79,€,4,yes,,ab ... pro Person,https://schwarz-restaurant.de/themenmenues,2026-12-04,confirmed,Dated themed menu 20 and 21 Feb 2027; listed as from price (ab) except Valentinstag
+rest_2058,Schwarz Gourmet,other,Themenmenü Italien zu Gast,65,€,4,yes,,ab ... pro Person,https://schwarz-restaurant.de/themenmenues,2026-12-04,confirmed,Dated themed menu 27 and 28 Feb 2027; listed as from price (ab) except Valentinstag
+rest_1884,Cølbo,dinner_menu,Überraschungsmenü,159,€,,yes,,,https://www.colbo-restaurant.de/reservierung/,2026-12-04,confirmed,circa zehn kleinere und größere Gänge
+rest_1952,irori,dinner_menu,Menü 9 Gänge,140,€,9,yes,,pro Person,https://irori.restaurant/irori-im-isenhof/,2026-12-04,confirmed,same menu at dinner and Sunday late lunch
+rest_0204,Gotthardt's by Yannick Noack,dinner_menu,Menü 5-Gang,239,none,5,,,,https://faehr.haus/gotthardts-byyannick-noack/,2026-12-04,confirmed,"printed as 239,-"
+rest_0204,Gotthardt's by Yannick Noack,dinner_menu,Menü 6-Gang,259,none,6,,,,https://faehr.haus/gotthardts-byyannick-noack/,2026-12-04,confirmed,"printed as 259,-"
+rest_0204,Gotthardt's by Yannick Noack,dinner_menu,Menü 7-Gang,275,none,7,,,,https://faehr.haus/gotthardts-byyannick-noack/,2026-12-04,confirmed,"printed as 275,-"
+rest_0204,Gotthardt's by Yannick Noack,dinner_menu,Menü 8-Gang,295,none,8,,,,https://faehr.haus/gotthardts-byyannick-noack/,2026-12-04,confirmed,"printed as 295,-"
+rest_0204,Gotthardt's by Yannick Noack,dinner_menu,Midweek Signature Days 4-Gang Menü inkl. Aperitif,205,€,4,yes,,pro Person,https://faehr.haus/gotthardts-byyannick-noack/,2026-12-04,confirmed,Wed and Thu only; includes a glass of Champagne as aperitif
+rest_2053,Schiller's Manufaktur,dinner_menu,Menu Classique 3-Gang mit Foie gras,99.50,none,3,yes,,pro Person,https://hotel-stein.de/manufaktur-und-brasserie/,2026-12-04,confirmed,ab 2 Personen
+rest_2053,Schiller's Manufaktur,dinner_menu,Menu Classique 3-Gang mit Soupe à l'Oignon,79.00,none,3,yes,,pro Person,https://hotel-stein.de/manufaktur-und-brasserie/,2026-12-04,confirmed,ab 2 Personen
+rest_2053,Schiller's Manufaktur,dinner_menu,Menu Classique 4-Gang,115.00,none,4,yes,,pro Person,https://hotel-stein.de/manufaktur-und-brasserie/,2026-12-04,confirmed,ab 2 Personen
+rest_2053,Schiller's Manufaktur,dinner_menu,Menu végétarien en trois plats,89.00,none,3,,,,https://hotel-stein.de/manufaktur-und-brasserie/,2026-12-04,confirmed,vegetarian 3 course menu
+rest_2053,Schiller's Manufaktur,other,Gänseessen,89.00,none,,yes,,pro Person,https://hotel-stein.de/manufaktur-und-brasserie/,2026-12-04,confirmed,"Seasonal goose menu until 23 Dec, pre-order at least 24 h, from 2 persons; written as 89,00 Euro"
+rest_2100,Verbene,dinner_menu,Menü 4 Gänge,139,€,4,,,,https://www.restaurant-verbene.de/restaurant/,2026-12-04,confirmed,courses I. III. V. VI.; can be served fully vegetarian
+rest_2100,Verbene,dinner_menu,Menü 5 Gänge,159,€,5,,,,https://www.restaurant-verbene.de/restaurant/,2026-12-04,confirmed,courses I. II. III. V. VI.; can be served fully vegetarian
+rest_2100,Verbene,dinner_menu,Menü 6 Gänge,179,€,6,,,,https://www.restaurant-verbene.de/restaurant/,2026-12-04,confirmed,courses I. II. III. IV. V. VI.; can be served fully vegetarian
+rest_2098,Ursprung,dinner_menu,Ursprung 7,170,€,7,,,,https://www.widmanns-albleben.de/de/gourmetrestaurant-ursprung/ursprung-menue.html,2026-12-04,confirmed,same price for vegetarian menu
+rest_2098,Ursprung,dinner_menu,Ursprung 5,145,€,5,,,,https://www.widmanns-albleben.de/de/gourmetrestaurant-ursprung/ursprung-menue.html,2026-12-04,confirmed,same price for vegetarian menu
+rest_2098,Ursprung,pairing,Weinbegleitung in 6 Gläsern,98.00,€,6,,yes,,https://www.widmanns-albleben.de/de/gourmetrestaurant-ursprung/ursprung-menue.html,2026-12-04,confirmed,
+rest_2098,Ursprung,dinner_menu,Ursprung Reinschmeckerle,120,€,4,yes,,pro Person,https://www.widmanns-albleben.de/de/essen-trinken-restaurant-ursprung.html,2026-12-04,confirmed,"Thu and Sun only; includes house aperitif, Brotzeit and filtered tap water; printed as 120,- €"
+rest_0206,Ophelia,dinner_menu,Menü (4/26),305,€,7,,,,https://www.restaurant-ophelia.de/wp-content/uploads/2026/11/Menue_ophelia_de-2.pdf,2026-12-04,confirmed,7-Gänge Menü per site; PDF text extraction slightly broken but amounts legible
+rest_0206,Ophelia,dinner_menu,Menü ohne Leber,295,€,,,,,https://www.restaurant-ophelia.de/wp-content/uploads/2026/11/Menue_ophelia_de-2.pdf,2026-12-04,confirmed,variant without liver course
+rest_0206,Ophelia,dinner_menu,Menü ohne Leber und Kalbsbries,285,€,,,,,https://www.restaurant-ophelia.de/wp-content/uploads/2026/11/Menue_ophelia_de-2.pdf,2026-12-04,confirmed,variant without liver and sweetbread

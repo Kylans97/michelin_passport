@@ -1,0 +1,7 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_2119,ZUR WEINSTEIGE,1955-01-01,year,70 Jahre 1955-2025,https://www.zur-weinsteige.de/,2026-12-04,unclear,"Navigation item under ""Das Haus""; refers to the family hotel and restaurant as a house, not specifically the current gourmet restaurant. Page itself not read."
+rest_2021,Orangerie,1994-01-01,year,seit 1994 durchgehend auf sternegekröntem Niveau gepflegt wird,https://www.orangerie-timmendorfer-strand.de/de/,2026-12-04,unclear,"States star-level cooking since 1994 and ""seit über 30 Jahren""; not explicitly the opening date."
+rest_1864,Bagatelle,2022-01-01,year,FINE DINING TRIER ... SINCE 2022,https://bagatelle.de/,2026-12-04,confirmed,Homepage tagline; may refer to the current fine dining concept.
+rest_1856,ANIMA,2016-09-01,month,"seit September 2016, Selbstständig im Restaurant ANIMA",https://www.restaurant-anima.de/,2026-12-04,confirmed,From the chef CV on the homepage.
+rest_1867,bi:braud,2014-01-01,year,Alina Meissner-Bebrout hat das bibraud 2014 gegründet,https://bebrout.com/,2026-12-04,confirmed,Founded 2014 at the former address; moved to Kohlgasse 6 in 2026.
+rest_1939,Haus Stemberg ANNO 1864,1864-01-01,year,"Schmiedemeister Heinrich Stemberg, der 1864 am heutigen Standort eine Schmiede und einen Fuhrmannsgasthof betrieb",https://haus-stemberg.de/,2026-12-04,confirmed,Inn since 1864; pure Gasthaus from 1947; gourmet restaurant developed from 1975.

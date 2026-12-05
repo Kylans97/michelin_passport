@@ -58,7 +58,7 @@ review = []  # (section, restaurant, what)
 
 
 def is_true(v):
-    return v in ('t', 'true')
+    return (v or '').strip().lower() in ('t', 'true')
 
 
 def batches(kind):

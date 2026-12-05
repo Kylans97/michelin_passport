@@ -1,0 +1,96 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_1997,Maltes hidden kitchen,dinner_menu,3 Gang Menü,140,€,3,,,,https://exquisite-concepts.com/__l5e/assets-v1/274195a8-8a2e-432e-b912-b9987bd629aa/menu-2026-11-28.pdf,2026-12-04,confirmed,
+rest_1997,Maltes hidden kitchen,dinner_menu,4 Gang Menü,150,€,4,,,,https://exquisite-concepts.com/__l5e/assets-v1/274195a8-8a2e-432e-b912-b9987bd629aa/menu-2026-11-28.pdf,2026-12-04,confirmed,
+rest_1997,Maltes hidden kitchen,dinner_menu,5 Gang Menü,160,€,5,,,,https://exquisite-concepts.com/__l5e/assets-v1/274195a8-8a2e-432e-b912-b9987bd629aa/menu-2026-11-28.pdf,2026-12-04,confirmed,
+rest_1997,Maltes hidden kitchen,dinner_menu,6 Gang Menü,170,€,6,,,,https://exquisite-concepts.com/__l5e/assets-v1/274195a8-8a2e-432e-b912-b9987bd629aa/menu-2026-11-28.pdf,2026-12-04,confirmed,
+rest_1997,Maltes hidden kitchen,pairing,Weinbegleitung 3 Gang,54,€,3,,yes,,https://exquisite-concepts.com/__l5e/assets-v1/274195a8-8a2e-432e-b912-b9987bd629aa/menu-2026-11-28.pdf,2026-12-04,confirmed,
+rest_1997,Maltes hidden kitchen,pairing,Weinbegleitung 4 Gang,72,€,4,,yes,,https://exquisite-concepts.com/__l5e/assets-v1/274195a8-8a2e-432e-b912-b9987bd629aa/menu-2026-11-28.pdf,2026-12-04,confirmed,
+rest_1997,Maltes hidden kitchen,pairing,Weinbegleitung 5 Gang,90,€,5,,yes,,https://exquisite-concepts.com/__l5e/assets-v1/274195a8-8a2e-432e-b912-b9987bd629aa/menu-2026-11-28.pdf,2026-12-04,confirmed,
+rest_1997,Maltes hidden kitchen,pairing,Weinbegleitung 6 Gang,108,€,6,,yes,,https://exquisite-concepts.com/__l5e/assets-v1/274195a8-8a2e-432e-b912-b9987bd629aa/menu-2026-11-28.pdf,2026-12-04,confirmed,
+rest_1997,Maltes hidden kitchen,pairing,Alkoholfreie Begleitung 3 Gang,45,€,3,,yes,,https://exquisite-concepts.com/__l5e/assets-v1/274195a8-8a2e-432e-b912-b9987bd629aa/menu-2026-11-28.pdf,2026-12-04,confirmed,
+rest_1997,Maltes hidden kitchen,pairing,Alkoholfreie Begleitung 4 Gang,60,€,4,,yes,,https://exquisite-concepts.com/__l5e/assets-v1/274195a8-8a2e-432e-b912-b9987bd629aa/menu-2026-11-28.pdf,2026-12-04,confirmed,
+rest_1997,Maltes hidden kitchen,pairing,Alkoholfreie Begleitung 5 Gang,75,€,5,,yes,,https://exquisite-concepts.com/__l5e/assets-v1/274195a8-8a2e-432e-b912-b9987bd629aa/menu-2026-11-28.pdf,2026-12-04,confirmed,
+rest_1997,Maltes hidden kitchen,pairing,Alkoholfreie Begleitung 6 Gang,90,€,6,,yes,,https://exquisite-concepts.com/__l5e/assets-v1/274195a8-8a2e-432e-b912-b9987bd629aa/menu-2026-11-28.pdf,2026-12-04,confirmed,
+rest_0175,Restaurant Bareiss,dinner_menu,The tasting menu,350,none,,,,,https://www.bareiss.com/fileadmin/images/DOWNLOADS/Speisekarten_Menus/RB_Menu_26.11.2026_E.pdf,2026-12-04,unclear,"PDF text extraction is garbled (""3"" and ""50"" split by image markers); amount read as 350, needs a human check against the PDF. Lunch, vegetarian and advent menu prices could not be extracted."
+rest_2054,Schlossberg,dinner_menu,Schlossberg Menü 8 Gänge,235,€,8,,,,https://www.hotel-sackmann.de/_Resources/Persistent/f/a/c/2/fac21790ffa9de7e3cfc56e34253d1653e577cba/Schlossberg%20ab%2030.09.2026.pdf,2026-12-04,confirmed,
+rest_2054,Schlossberg,dinner_menu,Schlossberg Menü 7 Gänge,215,€,7,,,,https://www.hotel-sackmann.de/_Resources/Persistent/f/a/c/2/fac21790ffa9de7e3cfc56e34253d1653e577cba/Schlossberg%20ab%2030.09.2026.pdf,2026-12-04,confirmed,
+rest_2054,Schlossberg,dinner_menu,Schlossberg Menü 6 Gänge,198,€,6,,,,https://www.hotel-sackmann.de/_Resources/Persistent/f/a/c/2/fac21790ffa9de7e3cfc56e34253d1653e577cba/Schlossberg%20ab%2030.09.2026.pdf,2026-12-04,confirmed,
+rest_2054,Schlossberg,dinner_menu,Schlossberg Menü 5 Gänge,184,€,5,,,,https://www.hotel-sackmann.de/_Resources/Persistent/f/a/c/2/fac21790ffa9de7e3cfc56e34253d1653e577cba/Schlossberg%20ab%2030.09.2026.pdf,2026-12-04,confirmed,
+rest_2054,Schlossberg,dinner_menu,Vegetarisch 7 Gänge,205,€,7,,,,https://www.hotel-sackmann.de/_Resources/Persistent/f/a/c/2/fac21790ffa9de7e3cfc56e34253d1653e577cba/Schlossberg%20ab%2030.09.2026.pdf,2026-12-04,confirmed,
+rest_2054,Schlossberg,dinner_menu,Vegetarisch 6 Gänge,186,€,6,,,,https://www.hotel-sackmann.de/_Resources/Persistent/f/a/c/2/fac21790ffa9de7e3cfc56e34253d1653e577cba/Schlossberg%20ab%2030.09.2026.pdf,2026-12-04,confirmed,
+rest_2054,Schlossberg,dinner_menu,Vegetarisch 5 Gänge,168,€,5,,,,https://www.hotel-sackmann.de/_Resources/Persistent/f/a/c/2/fac21790ffa9de7e3cfc56e34253d1653e577cba/Schlossberg%20ab%2030.09.2026.pdf,2026-12-04,confirmed,
+rest_2054,Schlossberg,pairing,Weinbegleitung zum Schlossberg Menü 8 Gänge,120,€,8,,yes,,https://www.hotel-sackmann.de/_Resources/Persistent/f/a/c/2/fac21790ffa9de7e3cfc56e34253d1653e577cba/Schlossberg%20ab%2030.09.2026.pdf,2026-12-04,confirmed,
+rest_2054,Schlossberg,pairing,Weinbegleitung zum Schlossberg Menü 7 Gänge,110,€,7,,yes,,https://www.hotel-sackmann.de/_Resources/Persistent/f/a/c/2/fac21790ffa9de7e3cfc56e34253d1653e577cba/Schlossberg%20ab%2030.09.2026.pdf,2026-12-04,confirmed,
+rest_2054,Schlossberg,pairing,Weinbegleitung zum Schlossberg Menü 6 Gänge,100,€,6,,yes,,https://www.hotel-sackmann.de/_Resources/Persistent/f/a/c/2/fac21790ffa9de7e3cfc56e34253d1653e577cba/Schlossberg%20ab%2030.09.2026.pdf,2026-12-04,confirmed,
+rest_2054,Schlossberg,pairing,Weinbegleitung zum Schlossberg Menü 5 Gänge,90,€,5,,yes,,https://www.hotel-sackmann.de/_Resources/Persistent/f/a/c/2/fac21790ffa9de7e3cfc56e34253d1653e577cba/Schlossberg%20ab%2030.09.2026.pdf,2026-12-04,confirmed,
+rest_2054,Schlossberg,pairing,Weinbegleitung zum vegetarischen Menü 7 Gänge,110,€,7,,yes,,https://www.hotel-sackmann.de/_Resources/Persistent/f/a/c/2/fac21790ffa9de7e3cfc56e34253d1653e577cba/Schlossberg%20ab%2030.09.2026.pdf,2026-12-04,confirmed,
+rest_2054,Schlossberg,pairing,Weinbegleitung zum vegetarischen Menü 6 Gänge,100,€,6,,yes,,https://www.hotel-sackmann.de/_Resources/Persistent/f/a/c/2/fac21790ffa9de7e3cfc56e34253d1653e577cba/Schlossberg%20ab%2030.09.2026.pdf,2026-12-04,confirmed,
+rest_2054,Schlossberg,pairing,Weinbegleitung zum vegetarischen Menü 5 Gänge,90,€,5,,yes,,https://www.hotel-sackmann.de/_Resources/Persistent/f/a/c/2/fac21790ffa9de7e3cfc56e34253d1653e577cba/Schlossberg%20ab%2030.09.2026.pdf,2026-12-04,confirmed,
+rest_2056,Schote,dinner_menu,6-Gang-Menü,215,€,6,,,,https://www.diepeschrather-muehle.de/dining-drinks/gourmetrestaurant-schote,2026-12-04,confirmed,
+rest_2056,Schote,pairing,Weinbegleitung zum 6-Gang-Menü,110,€,6,,yes,,https://www.diepeschrather-muehle.de/dining-drinks/gourmetrestaurant-schote,2026-12-04,confirmed,
+rest_2056,Schote,dinner_menu,5-Gang-Menü,185,€,5,,,,https://www.diepeschrather-muehle.de/dining-drinks/gourmetrestaurant-schote,2026-12-04,confirmed,
+rest_2056,Schote,pairing,Weinbegleitung zum 5-Gang-Menü,95,€,5,,yes,,https://www.diepeschrather-muehle.de/dining-drinks/gourmetrestaurant-schote,2026-12-04,confirmed,
+rest_0189,Vendôme,dinner_menu,Menü Fisch & Fleisch 7 Gang Degustation,300,€,7,,,,https://www.althoffcollection.com/fileadmin/Althoff_Grandhotel_Schloss_Bensberg/Restaurant_Vendome/Menues/althoff-grandhotel-schloss-bensberg-restaurant-vendome-menue_112026.pdf,2026-12-04,confirmed,
+rest_0189,Vendôme,dinner_menu,Menü Fisch & Fleisch 5 Gang Degustation,255,€,5,,,,https://www.althoffcollection.com/fileadmin/Althoff_Grandhotel_Schloss_Bensberg/Restaurant_Vendome/Menues/althoff-grandhotel-schloss-bensberg-restaurant-vendome-menue_112026.pdf,2026-12-04,confirmed,"5 courses ""ohne Kalbsbries und Fourme d´Ambert"""
+rest_0189,Vendôme,dinner_menu,Menü vegetarisch 7 Gang Degustation,285,EUR,7,,,,https://www.althoffcollection.com/fileadmin/Althoff_Grandhotel_Schloss_Bensberg/Restaurant_Vendome/Menues/althoff-grandhotel-schloss-bensberg-restaurant-vendome-menue-vegetarisch_112026.pdf,2026-12-04,confirmed,
+rest_0189,Vendôme,dinner_menu,Menü vegetarisch 5 Gang Degustation,250,EUR,5,,,,https://www.althoffcollection.com/fileadmin/Althoff_Grandhotel_Schloss_Bensberg/Restaurant_Vendome/Menues/althoff-grandhotel-schloss-bensberg-restaurant-vendome-menue-vegetarisch_112026.pdf,2026-12-04,confirmed,
+rest_0189,Vendôme,pairing,Alkoholfrei 5 Gang,100,€,5,,yes,,https://www.althoffcollection.com/fileadmin/Althoff_Grandhotel_Schloss_Bensberg/Restaurant_Vendome/Menues/althoff-grandhotel-schloss-bensberg-restaurant-vendome-menue_112026.pdf,2026-12-04,confirmed,
+rest_0189,Vendôme,pairing,Alkoholfrei 7 Gang,130,€,7,,yes,,https://www.althoffcollection.com/fileadmin/Althoff_Grandhotel_Schloss_Bensberg/Restaurant_Vendome/Menues/althoff-grandhotel-schloss-bensberg-restaurant-vendome-menue_112026.pdf,2026-12-04,confirmed,
+rest_0189,Vendôme,pairing,Weinbegleitung 5 Gang,135,€,5,,yes,,https://www.althoffcollection.com/fileadmin/Althoff_Grandhotel_Schloss_Bensberg/Restaurant_Vendome/Menues/althoff-grandhotel-schloss-bensberg-restaurant-vendome-menue_112026.pdf,2026-12-04,confirmed,
+rest_0189,Vendôme,pairing,Weinbegleitung 7 Gang,175,€,7,,yes,,https://www.althoffcollection.com/fileadmin/Althoff_Grandhotel_Schloss_Bensberg/Restaurant_Vendome/Menues/althoff-grandhotel-schloss-bensberg-restaurant-vendome-menue_112026.pdf,2026-12-04,confirmed,
+rest_0189,Vendôme,pairing,Premium Weinbegleitung 5 Gang,255,€,5,,yes,,https://www.althoffcollection.com/fileadmin/Althoff_Grandhotel_Schloss_Bensberg/Restaurant_Vendome/Menues/althoff-grandhotel-schloss-bensberg-restaurant-vendome-menue_112026.pdf,2026-12-04,confirmed,
+rest_0189,Vendôme,pairing,Premium Weinbegleitung 7 Gang,295,€,7,,yes,,https://www.althoffcollection.com/fileadmin/Althoff_Grandhotel_Schloss_Bensberg/Restaurant_Vendome/Menues/althoff-grandhotel-schloss-bensberg-restaurant-vendome-menue_112026.pdf,2026-12-04,confirmed,
+rest_1866,Bandol sur mer,dinner_menu,Menü,184,€,,,,,https://www.bandolsurmer.de/,2026-12-04,confirmed,"""Preise sind in Euro inkl. MwSt."" Course count not stated."
+rest_1866,Bandol sur mer,dinner_menu,Vegetarisches Menü,174,€,,,,,https://www.bandolsurmer.de/,2026-12-04,confirmed,
+rest_1872,Bonvivant,dinner_menu,7-Course Menu without pairing,159,none,7,,,,https://bonvivant.berlin/en/menu.htm,2026-12-04,confirmed,"Amounts printed without a sign; the page states ""All prices are in € and include VAT."""
+rest_1872,Bonvivant,pairing,Drink pairing (alcoholic/non-alcoholic) for 7 courses,97,none,7,,yes,,https://bonvivant.berlin/en/menu.htm,2026-12-04,confirmed,"Shown as ""+97""; page states prices are in €"
+rest_1872,Bonvivant,dinner_menu,6-Course Menu without pairing,146,none,6,,,,https://bonvivant.berlin/en/menu.htm,2026-12-04,confirmed,"""without Summer Salad""; page states prices are in €"
+rest_1872,Bonvivant,pairing,Drink pairing (alcoholic/non-alcoholic) for 6 courses,89,none,6,,yes,,https://bonvivant.berlin/en/menu.htm,2026-12-04,confirmed,"Shown as ""+89""; page states prices are in €"
+rest_1874,Bricole,dinner_menu,Menü,134,none,6,,,,https://www.bricole.de/,2026-12-04,confirmed,"Shown as ""134,-""; six numbered courses plus snacks and petits fours"
+rest_1874,Bricole,pairing,Weinbegleitung,86,none,,,yes,,https://www.bricole.de/,2026-12-04,confirmed,"Shown as ""86,-"""
+rest_1874,Bricole,pairing,Alkoholfrei,72,none,,,yes,,https://www.bricole.de/,2026-12-04,confirmed,"Shown as ""72,-"""
+rest_1874,Bricole,dinner_menu,ZEHN Gänge (Jubiläum),100,none,10,,,,https://www.bricole.de/,2026-12-04,confirmed,"Written as ""100 Euro""; January 2027 anniversary offer only"
+rest_0190,CODA Dessert Dining,dinner_menu,CODA Menü (Mi – Fr),264,€,,,,from,https://coda-berlin.com/menue/,2026-12-04,confirmed,"""Mi – Fr ab 264 €"", drinks extra"
+rest_0190,CODA Dessert Dining,dinner_menu,CODA Menü (Sa & vor/an Feiertagen),294,€,,,,from,https://coda-berlin.com/menue/,2026-12-04,confirmed,"""Sa & vor/an Feiertagen ab 294 €"""
+rest_1886,Cookies Cream,dinner_menu,Menu 5 courses,129,EUR,5,,,,https://cookiescream.com/menu-2/,2026-12-04,confirmed,"Written as ""euros"""
+rest_1886,Cookies Cream,dinner_menu,Menu 6 courses,139,EUR,6,,,,https://cookiescream.com/menu-2/,2026-12-04,confirmed,"Written as ""euros"""
+rest_1886,Cookies Cream,dinner_menu,Menu 7 courses,149,EUR,7,,,,https://cookiescream.com/menu-2/,2026-12-04,confirmed,"Written as ""euros"""
+rest_1886,Cookies Cream,pairing,Drinks pairing 5 courses,70,EUR,5,,yes,,https://cookiescream.com/menu-2/,2026-12-04,confirmed,"Written as ""euros""; wine or non-alcoholic; pairing amounts listed in the same order as the 5/6/7 course menus"
+rest_1886,Cookies Cream,pairing,Drinks pairing 6 courses,80,EUR,6,,yes,,https://cookiescream.com/menu-2/,2026-12-04,confirmed,"Written as ""euros""; wine or non-alcoholic; pairing amounts listed in the same order as the 5/6/7 course menus"
+rest_1886,Cookies Cream,pairing,Drinks pairing 7 courses,90,EUR,7,,yes,,https://cookiescream.com/menu-2/,2026-12-04,confirmed,"Written as ""euros""; wine or non-alcoholic; pairing amounts listed in the same order as the 5/6/7 course menus"
+rest_0191,FACIL,dinner_menu,Gourmet Menü 5 Gänge,238,EUR,5,,,,https://facil.de/site/assets/files/53841/2_menu.pdf,2026-12-04,confirmed,"Written as ""EURO"""
+rest_0191,FACIL,dinner_menu,Gourmet Menü 6 Gänge,262,EUR,6,,,,https://facil.de/site/assets/files/53841/2_menu.pdf,2026-12-04,confirmed,"Written as ""EURO"""
+rest_0191,FACIL,dinner_menu,Gourmet Menü 7 Gänge,284,EUR,7,,,,https://facil.de/site/assets/files/53841/2_menu.pdf,2026-12-04,confirmed,"Written as ""EURO"""
+rest_0191,FACIL,dinner_menu,Gourmet Menü 8 Gänge,295,EUR,8,,,,https://facil.de/site/assets/files/53841/2_menu.pdf,2026-12-04,confirmed,"Written as ""EURO"""
+rest_0191,FACIL,dinner_menu,Menü vegetarisch 5 Gänge,175,EUR,5,,,,https://facil.de/site/assets/files/53782/4_vegetmenu.pdf,2026-12-04,confirmed,"Written as ""EURO"""
+rest_0191,FACIL,dinner_menu,Menü vegetarisch 6 Gänge,198,EUR,6,,,,https://facil.de/site/assets/files/53782/4_vegetmenu.pdf,2026-12-04,confirmed,"Written as ""EURO"""
+rest_0191,FACIL,dinner_menu,Menü vegetarisch 7 Gänge,218,EUR,7,,,,https://facil.de/site/assets/files/53782/4_vegetmenu.pdf,2026-12-04,confirmed,"Written as ""EURO"""
+rest_0191,FACIL,dinner_menu,Menü vegetarisch 8 Gänge,235,EUR,8,,,,https://facil.de/site/assets/files/53782/4_vegetmenu.pdf,2026-12-04,confirmed,"Written as ""EURO"""
+rest_0191,FACIL,pairing,Weinbegleitung für 8 Gänge,145,EUR,8,,yes,,https://facil.de/site/assets/files/53841/2_menu.pdf,2026-12-04,confirmed,"""WEINBEGLEITUNG (GLASWEISE BERECHNET)"""
+rest_0191,FACIL,lunch_menu,Mittagskarte drei Gänge,88,EUR,3,yes,,,https://facil.de/site/assets/files/53840/1_mittagskarte.pdf,2026-12-04,confirmed,"""88 EURO DREI GÄNGE PRO PERSON""; ""25 EURO JEDER WEITERE GANG PRO PERSON"""
+rest_1924,GOLVET,dinner_menu,GOLVET 5 Gang,169,none,5,,,,https://golvet.de/wp-content/uploads/2026/09/GOLVET-Dinner-Menu-DE.pdf,2026-12-04,confirmed,
+rest_1924,GOLVET,dinner_menu,GOLVET 7 Gang Menü,199,none,7,,,,https://golvet.de/wp-content/uploads/2026/09/GOLVET-Dinner-Menu-DE.pdf,2026-12-04,confirmed,
+rest_1933,hallmann & klee,dinner_menu,Menü (vegetarisch oder nicht-vegetarisch),135,none,,,,,https://www.hallmann-klee.de/_files/ugd/d25d4b_3e58ca97196545988eb0dd2944fdeb05.pdf,2026-12-04,confirmed,"""menü inkl. gefiltertes wasser 135""; same price for both menus"
+rest_1933,hallmann & klee,pairing,Getränkebegleitung,75,none,,,yes,from,https://www.hallmann-klee.de/_files/ugd/d25d4b_3e58ca97196545988eb0dd2944fdeb05.pdf,2026-12-04,confirmed,"""getränkebegleitung ab 75"""
+rest_1933,hallmann & klee,pairing,Alkoholfrei,65,none,,,yes,,https://www.hallmann-klee.de/_files/ugd/d25d4b_3e58ca97196545988eb0dd2944fdeb05.pdf,2026-12-04,confirmed,
+rest_0192,Horváth,dinner_menu,Horváth Experience,240,EUR,,,,,https://restaurant-horvath.de/en/restaurant/dinner-beverages,2026-12-04,confirmed,"Includes snacks, bread course, petit four and water; additional course 40 EUR"
+rest_0192,Horváth,pairing,Juice pairing (Horváth Experience),115,EUR,,,yes,,https://restaurant-horvath.de/en/restaurant/dinner-beverages,2026-12-04,confirmed,
+rest_0192,Horváth,pairing,Wine pairing (Horváth Experience),145,EUR,,,yes,,https://restaurant-horvath.de/en/restaurant/dinner-beverages,2026-12-04,confirmed,
+rest_1992,Lorenz Adlon Esszimmer,dinner_menu,Fünf-Gang-Menü,275,EUR,5,,,,https://www.lorenzadlon-esszimmer.de/menue,2026-12-04,confirmed,
+rest_1992,Lorenz Adlon Esszimmer,dinner_menu,Fünf-Gang-Menü inkl. Weinbegleitung,430,EUR,5,,yes,,https://www.lorenzadlon-esszimmer.de/menue,2026-12-04,confirmed,Menu price including wine pairing
+rest_1992,Lorenz Adlon Esszimmer,dinner_menu,Vegetarisches Fünf-Gang-Menü,275,EUR,5,,,,https://www.lorenzadlon-esszimmer.de/menue,2026-12-04,confirmed,
+rest_1992,Lorenz Adlon Esszimmer,dinner_menu,Vegetarisches Fünf-Gang-Menü inkl. Weinbegleitung,430,EUR,5,,yes,,https://www.lorenzadlon-esszimmer.de/menue,2026-12-04,confirmed,Menu price including wine pairing
+rest_1992,Lorenz Adlon Esszimmer,dinner_menu,Sechs-Gang-Menü,295,EUR,6,,,,https://www.lorenzadlon-esszimmer.de/menue,2026-12-04,confirmed,
+rest_1992,Lorenz Adlon Esszimmer,dinner_menu,Sechs-Gang-Menü inkl. Weinbegleitung,475,EUR,6,,yes,,https://www.lorenzadlon-esszimmer.de/menue,2026-12-04,confirmed,Menu price including wine pairing
+rest_1992,Lorenz Adlon Esszimmer,dinner_menu,Vegetarisches Sechs-Gang-Menü,295,EUR,6,,,,https://www.lorenzadlon-esszimmer.de/menue,2026-12-04,confirmed,
+rest_1992,Lorenz Adlon Esszimmer,dinner_menu,Vegetarisches Sechs-Gang-Menü inkl. Weinbegleitung,475,EUR,6,,yes,,https://www.lorenzadlon-esszimmer.de/menue,2026-12-04,confirmed,Menu price including wine pairing
+rest_1992,Lorenz Adlon Esszimmer,dinner_menu,Signatures als 6 Gang-Menü,525,EUR,6,,,,https://www.lorenzadlon-esszimmer.de/menue,2026-12-04,confirmed,
+rest_1993,Loumi,dinner_menu,Menu (Wednesday to Saturday),189,€,,yes,,,https://www.loumi-dining.com/en/loumi-dining,2026-12-04,confirmed,"""We offer our menu for €189 per person""; optional extra dishes"
+rest_2002,Matthias,dinner_menu,5-Gänge-Menü,135,€,5,,,,https://www.matthiasrestaurant.com/speisen-wein,2026-12-04,confirmed,
+rest_2002,Matthias,dinner_menu,6-Gänge-Menü,145,€,6,,,,https://www.matthiasrestaurant.com/speisen-wein,2026-12-04,confirmed,
+rest_1373,Nobelhart & Schmutzig,dinner_menu,Mahlzeit Dezember (Mo/Di/Mi/Do) 6 Gang,135,€,6,,,,https://nobelhartundschmutzig.com/en/,2026-12-04,confirmed,From the Zenchef booking widget embedded on the venue site
+rest_1373,Nobelhart & Schmutzig,dinner_menu,Mahlzeit Dezember (Mo/Di/Mi/Do) 8 Gang,205,€,8,,,,https://nobelhartundschmutzig.com/en/,2026-12-04,confirmed,From the Zenchef booking widget embedded on the venue site
+rest_1373,Nobelhart & Schmutzig,dinner_menu,Mahlzeit (Fr) 6 Gang,135,€,6,,,,https://nobelhartundschmutzig.com/en/,2026-12-04,confirmed,From the Zenchef booking widget embedded on the venue site
+rest_1373,Nobelhart & Schmutzig,dinner_menu,Mahlzeit (Fr) 8 Gang,210,€,8,,,,https://nobelhartundschmutzig.com/en/,2026-12-04,confirmed,From the Zenchef booking widget embedded on the venue site
+rest_1373,Nobelhart & Schmutzig,dinner_menu,Mahlzeit (Sa) 6 Gang,140,€,6,,,,https://nobelhartundschmutzig.com/en/,2026-12-04,confirmed,From the Zenchef booking widget embedded on the venue site
+rest_1373,Nobelhart & Schmutzig,dinner_menu,Mahlzeit (Sa) 8 Gang,215,€,8,,,,https://nobelhartundschmutzig.com/en/,2026-12-04,confirmed,From the Zenchef booking widget embedded on the venue site

@@ -1,0 +1,36 @@
+restaurant_code,name,feature,value,evidence_kind,evidence,source_url,checked_on,notes
+rest_1954,Jae,,,,,https://jae-restaurant.de/,2026-12-04,No stated fact for the deep features on the homepage or menu PDF.
+rest_1977,LA VIE by thomas bühner,dress_code,smart,text,Unser Dresscode ist Smart Casual.,https://laviebythomasbuehner.de/faq/,2026-12-04,
+rest_1977,LA VIE by thomas bühner,dogs_welcome,yes,text,Auch die vierbeinigen Begleiter unserer Gäste sind uns herzlich willkommen.,https://laviebythomasbuehner.de/faq/,2026-12-04,Announce in advance; one dog at a time.
+rest_1977,LA VIE by thomas bühner,children_welcome,yes,text,"Wir freuen uns sehr, Kinder bei uns begrüßen zu dürfen, vorausgesetzt, sie können aktiv am gastronomischen Erlebnis teilnehmen.",https://laviebythomasbuehner.de/faq/,2026-12-04,No separate kids menu.
+rest_1977,LA VIE by thomas bühner,wheelchair_access,yes,text,"Ja, unser Restaurant ist barrierefrei und rollstuhlgerecht zugänglich.",https://laviebythomasbuehner.de/faq/,2026-12-04,
+rest_1977,LA VIE by thomas bühner,dinner_minutes,240,text,"Bitte planen Sie etwa 3,5 bis 4 Stunden für das komplette Menü ein",https://laviebythomasbuehner.de/faq/,2026-12-04,Stated as 3.5 to 4 hours; longest value used.
+rest_2015,Nagaya,,,,,https://yoshibynagaya.wixsite.com/nagayaduesseldorf/nagaya-d%C3%BCsseldorf,2026-12-04,No stated fact for the deep features; listed site nagaya.de was down.
+rest_2066,Setzkasten,,,,,https://www.setzkasten-duesseldorf.de/,2026-12-04,"No stated fact in page text; open kitchen only in meta description, not used."
+rest_2113,Yoshi by Nagaya,,,,,https://yoshibynagaya.wixsite.com/nagayaduesseldorf/yoshi-by-nagaya,2026-12-04,No stated fact for the deep features.
+rest_2121,Zwanzig23 by Lukas Jakobi,dress_code,casual,text,"Hier ist kein Dresscode nötig, sondern nur Appetit auf gutes Essen und gemeinsame Erlebnisse.",https://zwanzig23.com/,2026-12-04,No dress code stated; read as casual.
+rest_2095,Traube,has_rooms,yes,text,Book a Room,https://www.traube-blansingen.de/home-new/,2026-12-04,Traube Restaurant & Hotel with Rooms page.
+rest_2095,Traube,dogs_welcome,no,text,"Unfortunately, dogs are not allowed in our restaurant.",https://www.traube-blansingen.de/restaurant-new/,2026-12-04,
+rest_2095,Traube,children_welcome,no,text,We are happy to welcome children from the age of 12.,https://www.traube-blansingen.de/restaurant-new/,2026-12-04,Minimum age 12.
+rest_2095,Traube,dinner_minutes,180,text,(Menu duration about 3 hours.,https://www.traube-blansingen.de/restaurant-new/,2026-12-04,
+rest_1887,Das garbo zum Löwen,dogs_welcome,no,text,"Deswegen haben wir uns dazu entschlossen, unser Restaurant hundefrei zu halten.",https://www.garbo-loewen.de/,2026-12-04,
+rest_1887,Das garbo zum Löwen,children_welcome,yes,text,Kinder Menü Kinder sind gerne Willkommen,https://www.garbo-loewen.de/index.php/restaurant-garbo/speisekarte,2026-12-04,
+rest_1980,Landhaus Feckl,has_rooms,yes,text,"Unser Hotel empfängt Sie mit hellen, freundlichen Komfort- und Business-Zimmern",https://www.landhausfeckl.de/,2026-12-04,
+rest_2077,Staderer,has_rooms,yes,text,"Gemeinsam mit dem Designhotel DAS ALTMÜHLTAL entsteht ein Ort für Menschen, die Genuss, Zeit und echte Gastlichkeit schätzen.",https://dasaltmuehltal.de/kulinarik/staderer/,2026-12-04,
+rest_1905,Ente Wiesbaden - Pfortenhaus Kloster Eberbach,,,,,https://nassauer-hof-wiesbaden.hommage-hotels.com/kulinarik/restaurant-ente/,2026-12-04,"No stated fact for the deep features; restaurant moved to Webergasse 8, Wiesbaden."
+rest_1955,Jean,has_rooms,yes,text,Übernachten Sie in gemütlichem Ambiente und genießen Sie Ihren Aufenthalt in Eltville am Rhein.,https://www.hotel-frankenbach.de/,2026-12-04,
+rest_1955,Jean,dogs_welcome,no,text,Hunde sind im Restaurant leider nicht erlaubt.,https://www.hotel-frankenbach.de/de/jean/,2026-12-04,
+rest_2005,Merkles Restaurant,,,,,https://www.merkles-restaurant.de/merkles-restaurant/,2026-12-04,No stated fact for the deep features.
+rest_1883,Clara - Restaurant im Kaisersaal,wine_by_glass,yes,text,Unsere Weinkarte umfasst knapp 150 Weine ... Viele davon bieten wir auch offen an.,https://www.restaurant-clara.de/,2026-12-04,
+rest_2096,Troyka,,,,,https://www.troyka.de/gourmet,2026-12-04,No stated fact for the deep features.
+rest_1879,Chefs Atelier,open_kitchen,yes,text,Das Herzstück unserer Location ist die offene Küche.,https://www.chefsatelier.de/,2026-12-04,
+rest_1936,Hannappel,,,,,https://restaurant-hannappel.de/menu/,2026-12-04,No stated fact for the deep features.
+rest_1966,Kettner's Kamota,wine_by_glass,yes,text,"OFFENE CHAMPAGNER BONNAIRE Cramant Glaserl 0,15 l | Flascherl 0,75 l",https://kettnerskamota.de/wp-content/uploads/2026/01/Speisekarte_Kettners_Kamota.pdf,2026-12-04,Champagne by the glass.
+rest_2087,Teko by Lange Rodriguez,,,,,https://www.teko-by-langerodriguez.de/,2026-12-04,No stated fact for the deep features.
+rest_1908,Erbprinz,has_rooms,yes,text,"122 zimmer, suiten & appartements",https://www.erbprinz.de/de,2026-12-04,
+rest_1908,Erbprinz,dress_code,smart,text,"Bitte beachten Sie, dass wir um einen dem Rahmen entsprechenden, gepflegten Dresscode bitten.",https://www.erbprinz.de/de/gourmetrestaurant-erbprinz-ettlingen,2026-12-04,
+rest_1908,Erbprinz,dogs_welcome,no,text,in unserem Gourmet-Restaurant Erbprinz keine Hunde erlaubt sind.,https://www.erbprinz.de/de/gourmetrestaurant-erbprinz-ettlingen,2026-12-04,
+rest_2052,Sawito,wheelchair_access,yes,text,Unser Restaurant ist barrierefrei und mit einem rollstuhlgerechten WC ausgestattet.,https://restaurant-sawito.com/contact/,2026-12-04,
+rest_1854,Alte Schule - Klassenzimmer,has_rooms,yes,text,zu acht hellen und gemütlichen Doppelzimmern im Landhausstil umgestaltet,https://www.hotelalteschule.de/,2026-12-04,
+rest_1854,Alte Schule - Klassenzimmer,dogs_welcome,no,text,Im Restaurant sind Hunde leider nicht gestattet.,https://www.hotelalteschule.de/kulinarik/,2026-12-04,
+rest_2019,Oettinger's Restaurant,has_rooms,yes,text,Hotel Hirsch in Fellbach,https://www.hirsch-fellbach.de/,2026-12-04,Restaurant inside Hotel Hirsch with Rooms and Rates page.

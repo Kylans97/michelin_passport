@@ -1,0 +1,7 @@
+restaurant_code,name,opened_on,precision,quote,source_url,checked_on,certainty,notes
+rest_1948,Ich weiß ein Haus am See,1994-01-01,year,Von 1994 – 2004 schwang Michael Laumen – als Autodidakt – den Kochlöffel für das neu gegründete Hotel & Restaurant.,https://www.hausamsee.de/sterne-restaurant-mecklenburger-seenplatte-gourmetkueche/,2026-12-04,confirmed,
+rest_1971,Kuultivo,2020-02-01,month,"Im Februar 2020 eröffnet, hat das KUULTIVO schon in jungen Jahren eine wilde Reise hinter sich.",https://www.kuultivo.com/konzept,2026-12-04,confirmed,
+rest_1845,360°,2016-03-01,month,Seit März 2016 betreibt Küchenchef & Inhaber Alexander Hohlwein gemeinsam mit seiner Partnerin Rebekka Weickert das Restaurant 360°.,https://www.restaurant360grad.de/,2026-12-04,confirmed,
+rest_1962,KARRisma,2017-01-01,year,KARRisma – gegründet im Jahr 2017,https://karrisma-lindau.de/,2026-12-04,confirmed,
+rest_1897,Dobler's,1987-01-01,year,Seit 1987 entführt das Dobler’s die Geschmackssinne der Mannheimer auf eine kulinarische Reise.,https://doblers-restaurant.de/web/,2026-12-04,confirmed,
+rest_0208,OPUS V,2013-01-01,year,Unser Küchenchef erfuhr von der Eröffnung des OPUS V in Mannheim im Jahr 2013,https://info.engelhorn.com/gastronomie/opus-v/,2026-12-04,confirmed,

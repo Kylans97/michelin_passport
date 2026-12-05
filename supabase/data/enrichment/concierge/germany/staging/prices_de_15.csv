@@ -1,0 +1,70 @@
+restaurant_code,name,kind,menu_name,amount,currency_on_page,courses,per_person,includes_drinks,price_basis,source_url,checked_on,certainty,notes
+rest_2063,Schwitzer's Gourmet-Restaurant,dinner_menu,4-Gang Genussreise,159,€,4,yes,no,,https://schwitzers.com/gourmet-restaurant/,2026-12-04,confirmed,
+rest_2063,Schwitzer's Gourmet-Restaurant,dinner_menu,6-Gang Genussreise,189,€,6,yes,no,,https://schwitzers.com/gourmet-restaurant/,2026-12-04,confirmed,Wed and Thu the 6-course menu is sold at the 4-course price.
+rest_2063,Schwitzer's Gourmet-Restaurant,other,U30 Menu für 2 (4 Gänge),125,€,4,yes,,,https://schwitzers.com/gourmet-restaurant/,2026-12-04,confirmed,"Wed and Thu, guests up to their 30th birthday."
+rest_2063,Schwitzer's Gourmet-Restaurant,other,U30 Menu für 2 (6 Gänge),150,€,6,yes,,,https://schwitzers.com/gourmet-restaurant/,2026-12-04,confirmed,"Wed and Thu, guests up to their 30th birthday."
+rest_1919,Gasthof Krone,dinner_menu,Vegetarisches Menü 6 Gänge,121,€,6,,,,https://krone-waldenbuch.de/speisekarte.html?file=files/downloads/Speisekarte_Krone_Waldenbuch.pdf,2026-12-04,confirmed,Old pre-VAT-cut price shown beside it (alter Preis); this is the current price.
+rest_1919,Gasthof Krone,dinner_menu,Vegetarisches Menü 5 Gänge,101,€,5,,,,https://krone-waldenbuch.de/speisekarte.html?file=files/downloads/Speisekarte_Krone_Waldenbuch.pdf,2026-12-04,confirmed,Old pre-VAT-cut price shown beside it (alter Preis); this is the current price.
+rest_1919,Gasthof Krone,dinner_menu,Vegetarisches Menü 4 Gänge,93,€,4,,,,https://krone-waldenbuch.de/speisekarte.html?file=files/downloads/Speisekarte_Krone_Waldenbuch.pdf,2026-12-04,confirmed,Old pre-VAT-cut price shown beside it (alter Preis); this is the current price.
+rest_1919,Gasthof Krone,dinner_menu,Vegetarisches Menü 3 Gänge,89,€,3,,,,https://krone-waldenbuch.de/speisekarte.html?file=files/downloads/Speisekarte_Krone_Waldenbuch.pdf,2026-12-04,confirmed,Old pre-VAT-cut price shown beside it (alter Preis); this is the current price.
+rest_1919,Gasthof Krone,pairing,Vegetarisches Menü komplette Weinreise,49.50,€,,,yes,,https://krone-waldenbuch.de/speisekarte.html?file=files/downloads/Speisekarte_Krone_Waldenbuch.pdf,2026-12-04,confirmed,"0.1 l per course, without aperitif; non-alcoholic pairing also offered (no price)."
+rest_1919,Gasthof Krone,dinner_menu,Großes Menü 6 Gänge,150,€,6,,,,https://krone-waldenbuch.de/speisekarte.html?file=files/downloads/Speisekarte_Krone_Waldenbuch.pdf,2026-12-04,confirmed,Old pre-VAT-cut price shown beside it (alter Preis); this is the current price.
+rest_1919,Gasthof Krone,dinner_menu,Großes Menü 5 Gänge,129,€,5,,,,https://krone-waldenbuch.de/speisekarte.html?file=files/downloads/Speisekarte_Krone_Waldenbuch.pdf,2026-12-04,confirmed,Old pre-VAT-cut price shown beside it (alter Preis); this is the current price.
+rest_1919,Gasthof Krone,dinner_menu,Großes Menü 4 Gänge,123,€,4,,,,https://krone-waldenbuch.de/speisekarte.html?file=files/downloads/Speisekarte_Krone_Waldenbuch.pdf,2026-12-04,confirmed,Old pre-VAT-cut price shown beside it (alter Preis); this is the current price.
+rest_1919,Gasthof Krone,dinner_menu,Großes Menü 3 Gänge,105,€,3,,,,https://krone-waldenbuch.de/speisekarte.html?file=files/downloads/Speisekarte_Krone_Waldenbuch.pdf,2026-12-04,confirmed,Old pre-VAT-cut price shown beside it (alter Preis); this is the current price.
+rest_1919,Gasthof Krone,pairing,Großes Menü komplette Weinreise,61.50,€,,,yes,,https://krone-waldenbuch.de/speisekarte.html?file=files/downloads/Speisekarte_Krone_Waldenbuch.pdf,2026-12-04,confirmed,"0.1 l per course, without aperitif; non-alcoholic pairing also offered (no price)."
+rest_1957,Johanns,dinner_menu,Abendmenü 6 Gänge,169,€,6,,,,https://cdn.prod.website-files.com/6a6712c52c7e6dc2eac4a76f/6b0fd6932e85e1cc68d875cf_Johanns_Abend_Dez_2026.pdf,2026-12-04,confirmed,
+rest_1957,Johanns,pairing,Weinbegleitung 6 Gänge,80,€,,,yes,,https://cdn.prod.website-files.com/6a6712c52c7e6dc2eac4a76f/6b0fd6932e85e1cc68d875cf_Johanns_Abend_Dez_2026.pdf,2026-12-04,confirmed,
+rest_1957,Johanns,pairing,Alkoholfreie Begleitung 6 Gänge,60,€,,,yes,,https://cdn.prod.website-files.com/6a6712c52c7e6dc2eac4a76f/6b0fd6932e85e1cc68d875cf_Johanns_Abend_Dez_2026.pdf,2026-12-04,confirmed,
+rest_1957,Johanns,dinner_menu,Abendmenü 5 Gänge,149,€,5,,,,https://cdn.prod.website-files.com/6a6712c52c7e6dc2eac4a76f/6b0fd6932e85e1cc68d875cf_Johanns_Abend_Dez_2026.pdf,2026-12-04,confirmed,
+rest_1957,Johanns,pairing,Weinbegleitung 5 Gänge,70,€,,,yes,,https://cdn.prod.website-files.com/6a6712c52c7e6dc2eac4a76f/6b0fd6932e85e1cc68d875cf_Johanns_Abend_Dez_2026.pdf,2026-12-04,confirmed,
+rest_1957,Johanns,pairing,Alkoholfreie Begleitung 5 Gänge,50,€,,,yes,,https://cdn.prod.website-files.com/6a6712c52c7e6dc2eac4a76f/6b0fd6932e85e1cc68d875cf_Johanns_Abend_Dez_2026.pdf,2026-12-04,confirmed,
+rest_1957,Johanns,dinner_menu,Abendmenü 4 Gänge,129,€,4,,,,https://cdn.prod.website-files.com/6a6712c52c7e6dc2eac4a76f/6b0fd6932e85e1cc68d875cf_Johanns_Abend_Dez_2026.pdf,2026-12-04,confirmed,
+rest_1957,Johanns,pairing,Weinbegleitung 4 Gänge,60,€,,,yes,,https://cdn.prod.website-files.com/6a6712c52c7e6dc2eac4a76f/6b0fd6932e85e1cc68d875cf_Johanns_Abend_Dez_2026.pdf,2026-12-04,confirmed,
+rest_1957,Johanns,pairing,Alkoholfreie Begleitung 4 Gänge,40,€,,,yes,,https://cdn.prod.website-files.com/6a6712c52c7e6dc2eac4a76f/6b0fd6932e85e1cc68d875cf_Johanns_Abend_Dez_2026.pdf,2026-12-04,confirmed,
+rest_1957,Johanns,lunch_menu,Mittagsmenü 3 Gänge,59,€,3,,,,https://cdn.prod.website-files.com/6a6712c52c7e6dc2eac4a76f/6b0fd5d28499cf54128fa4fc_Johanns_Mittag_Dez_2026.pdf,2026-12-04,confirmed,
+rest_1957,Johanns,pairing,Mittag Weinbegleitung 3 Gänge,35,€,,,yes,,https://cdn.prod.website-files.com/6a6712c52c7e6dc2eac4a76f/6b0fd5d28499cf54128fa4fc_Johanns_Mittag_Dez_2026.pdf,2026-12-04,confirmed,
+rest_1957,Johanns,pairing,Mittag Alkoholfreie Begleitung 3 Gänge,24,€,,,yes,,https://cdn.prod.website-files.com/6a6712c52c7e6dc2eac4a76f/6b0fd5d28499cf54128fa4fc_Johanns_Mittag_Dez_2026.pdf,2026-12-04,confirmed,
+rest_1957,Johanns,lunch_menu,Mittagsmenü 4 Gänge,79,€,4,,,,https://cdn.prod.website-files.com/6a6712c52c7e6dc2eac4a76f/6b0fd5d28499cf54128fa4fc_Johanns_Mittag_Dez_2026.pdf,2026-12-04,confirmed,
+rest_1957,Johanns,pairing,Mittag Weinbegleitung 4 Gänge,45,€,,,yes,,https://cdn.prod.website-files.com/6a6712c52c7e6dc2eac4a76f/6b0fd5d28499cf54128fa4fc_Johanns_Mittag_Dez_2026.pdf,2026-12-04,confirmed,
+rest_1957,Johanns,pairing,Mittag Alkoholfreie Begleitung 4 Gänge,30,€,,,yes,,https://cdn.prod.website-files.com/6a6712c52c7e6dc2eac4a76f/6b0fd5d28499cf54128fa4fc_Johanns_Mittag_Dez_2026.pdf,2026-12-04,confirmed,
+rest_1877,Café GUPI,dinner_menu,Menü,89,EUR,4,,,,https://www.cafegupi.de/s/MenuApril2026.pdf,2026-12-04,unclear,Bare number on a PDF named April 2026 that states prices in EUR; homepage confirms a 4-course menu but the PDF may be outdated.
+rest_1877,Café GUPI,pairing,Weinbegleitung,38,EUR,,,yes,,https://www.cafegupi.de/s/MenuApril2026.pdf,2026-12-04,unclear,Same April 2026 PDF; may be outdated.
+rest_1878,Cédric,dinner_menu,Menü 19.10.-18.12.,139,€,5,,,,https://www.restaurant-cedric.de/menu/,2026-12-04,confirmed,Menu valid 19.10. to 18.12.
+rest_1878,Cédric,pairing,Weinbegleitung,41,€,,,yes,,https://www.restaurant-cedric.de/menu/,2026-12-04,confirmed,
+rest_1878,Cédric,pairing,Exklusive Weinbegleitung,71,€,,,yes,,https://www.restaurant-cedric.de/menu/,2026-12-04,confirmed,
+rest_1878,Cédric,pairing,Alkoholfreie Getränkebegleitung,28,€,,,yes,,https://www.restaurant-cedric.de/menu/,2026-12-04,confirmed,
+rest_1848,Admiral,dinner_menu,Menü 5 Gänge,165,€,5,,,,https://www.admiral-weisenheim.de/speisekarte/,2026-12-04,confirmed,
+rest_1848,Admiral,dinner_menu,Menü 6 Gänge,180,€,6,,,,https://www.admiral-weisenheim.de/speisekarte/,2026-12-04,confirmed,
+rest_1848,Admiral,dinner_menu,Menü 7 Gänge,190,€,7,,,,https://www.admiral-weisenheim.de/speisekarte/,2026-12-04,confirmed,
+rest_1918,Gasthof Alex,dinner_menu,6 Gang Menü,185,none,6,,,,https://www.gasthofalex.de/s/2026-11-06-Menukarte-Gasthof-Alex-2026-11-06-HOMEPAGE.pdf,2026-12-04,confirmed,"Printed as 6 GANG MENÜ 185 (aktueller Preis inkl. 7 % MwSt.), no currency sign."
+rest_1855,Alte Überfahrt,dinner_menu,Geniesserzeit 5 Gänge,135,€,5,,,,https://www.alte-ueberfahrt.de/wp-content/uploads/2021/06/neue-speisekarte-januar-2026-mit-1-3zg-dessert-1.pdf,2026-12-04,confirmed,Prices in € per the PDF; menu price includes filtered water.
+rest_1855,Alte Überfahrt,dinner_menu,Geniesserzeit 6 Gänge,145,€,6,,,,https://www.alte-ueberfahrt.de/wp-content/uploads/2021/06/neue-speisekarte-januar-2026-mit-1-3zg-dessert-1.pdf,2026-12-04,confirmed,Menu price includes filtered water.
+rest_1855,Alte Überfahrt,pairing,Getränkebegleitung 5 Gänge,70,€,,,yes,,https://www.alte-ueberfahrt.de/wp-content/uploads/2021/06/neue-speisekarte-januar-2026-mit-1-3zg-dessert-1.pdf,2026-12-04,confirmed,
+rest_1855,Alte Überfahrt,pairing,Getränkebegleitung 6 Gänge,84,€,,,yes,,https://www.alte-ueberfahrt.de/wp-content/uploads/2021/06/neue-speisekarte-januar-2026-mit-1-3zg-dessert-1.pdf,2026-12-04,confirmed,
+rest_0231,Pietsch,dinner_menu,Menü Pietsch (Mi & Do),205,EUR,,yes,,,https://robin-pietsch.de/restaurant-pietsch/,2026-12-04,confirmed,"Written as Zweihundertfünf Euro p.Pers., from May 2026; includes water and tea or coffee tasting."
+rest_0231,Pietsch,dinner_menu,"Menü Pietsch (Fr, Sa, vor und an Feiertagen)",225,EUR,,yes,,,https://robin-pietsch.de/restaurant-pietsch/,2026-12-04,confirmed,Written as Zweihundertfünfundzwanzig Euro p.Pers.; includes water and tea or coffee tasting.
+rest_0231,Pietsch,pairing,Korrespondierende Weinbegleitung,105,EUR,,,yes,,https://robin-pietsch.de/restaurant-pietsch/,2026-12-04,confirmed,"From (ab) 105 Euro, written in words."
+rest_0231,Pietsch,pairing,Alkoholfreie Begleitung,75,EUR,,,yes,,https://robin-pietsch.de/restaurant-pietsch/,2026-12-04,confirmed,"From (ab) 75 Euro, written in words."
+rest_2116,Zeitwerk,dinner_menu,Das Menü (Mi & Do),170,EUR,,yes,,,https://robin-pietsch.de/zeitwerk/,2026-12-04,confirmed,"Written as Einhundertsiebzig Euro p.Pers., from May 2026; includes water and tea or coffee tasting."
+rest_2116,Zeitwerk,dinner_menu,"Das Menü (Fr, Sa, vor und an Feiertagen)",190,EUR,,yes,,,https://robin-pietsch.de/zeitwerk/,2026-12-04,confirmed,Written as Einhundertneunzig Euro p.Pers.; includes water and tea or coffee tasting.
+rest_2116,Zeitwerk,pairing,Korrespondierende Weinbegleitung,89,EUR,,,yes,,https://robin-pietsch.de/zeitwerk/,2026-12-04,confirmed,"From (ab) 89 Euro, written in words."
+rest_2116,Zeitwerk,pairing,Alkoholfreie Begleitung,65,EUR,,,yes,,https://robin-pietsch.de/zeitwerk/,2026-12-04,confirmed,"From (ab) 65 Euro, written in words."
+rest_2068,Shiraz,dinner_menu,Menü 5 Gang,149,€,5,,,,https://restaurant-shiraz.com/,2026-12-04,confirmed,Without oyster and risotto.
+rest_2068,Shiraz,dinner_menu,Menü 6 Gang,176,€,6,,,,https://restaurant-shiraz.com/,2026-12-04,confirmed,With oyster or risotto.
+rest_2068,Shiraz,dinner_menu,Menü komplett,199,€,,,,,https://restaurant-shiraz.com/,2026-12-04,confirmed,With oyster and risotto; course count not stated.
+rest_2068,Shiraz,lunch_menu,Genussreise Sonntag Mittag 3 Gang,95,€,3,,,,https://restaurant-shiraz.com/,2026-12-04,confirmed,
+rest_2068,Shiraz,pairing,Korrespondierende Weinbegleitung,75,€,,,yes,,https://restaurant-shiraz.com/,2026-12-04,confirmed,"Printed + 75 € / 88 € / 99 €; presumably matching 5, 6 and full menu but not stated."
+rest_2068,Shiraz,pairing,Korrespondierende Weinbegleitung,88,€,,,yes,,https://restaurant-shiraz.com/,2026-12-04,confirmed,Second of three printed pairing prices.
+rest_2068,Shiraz,pairing,Korrespondierende Weinbegleitung,99,€,,,yes,,https://restaurant-shiraz.com/,2026-12-04,confirmed,Third of three printed pairing prices.
+rest_2010,MiZAR,dinner_menu,Degustationsmenü (Mi & Do),175,EUR,,yes,,,https://restaurant-mizar.de/,2026-12-04,confirmed,"Menu shows 175,- pro Person; reservations text says 175 Euro."
+rest_2010,MiZAR,dinner_menu,"Degustationsmenü (Fr, Sa & Feiertag)",185,EUR,,yes,,,https://restaurant-mizar.de/,2026-12-04,confirmed,
+rest_2010,MiZAR,pairing,Weinreise,80,EUR,,yes,yes,,https://restaurant-mizar.de/,2026-12-04,confirmed,
+rest_2010,MiZAR,pairing,Sober,80,EUR,,yes,yes,,https://restaurant-mizar.de/,2026-12-04,confirmed,Non-alcoholic pairing.
+rest_1851,Alt Wyk,dinner_menu,Menü 4 Gänge,135,€,4,,,,https://www.alt-wyk.de/menue,2026-12-04,confirmed,
+rest_1851,Alt Wyk,dinner_menu,Menü 5 Gänge,157,€,5,,,,https://www.alt-wyk.de/menue,2026-12-04,confirmed,
+rest_1851,Alt Wyk,dinner_menu,Menü 6 Gänge,172,€,6,,,,https://www.alt-wyk.de/menue,2026-12-04,confirmed,
+rest_0233,Le Cerf,dinner_menu,Menu Chef 6 Gänge,298,EUR,6,,,,https://schlosshotel-friedrichsruhe.de/wp-content/uploads/2026/09/Le-Cerf-ab-10.-September.pdf,2026-12-04,confirmed,"Written 298,00 Euro."
+rest_0233,Le Cerf,dinner_menu,Menu Chef 5 Gänge (ohne Steinbutt),268,EUR,5,,,,https://schlosshotel-friedrichsruhe.de/wp-content/uploads/2026/09/Le-Cerf-ab-10.-September.pdf,2026-12-04,confirmed,
+rest_0233,Le Cerf,dinner_menu,Menu Légumes 6 Gänge,218,EUR,6,,,,https://schlosshotel-friedrichsruhe.de/wp-content/uploads/2026/09/Le-Cerf-ab-10.-September.pdf,2026-12-04,confirmed,
+rest_0233,Le Cerf,dinner_menu,Menu Légumes 5 Gänge,198,EUR,5,,,,https://schlosshotel-friedrichsruhe.de/wp-content/uploads/2026/09/Le-Cerf-ab-10.-September.pdf,2026-12-04,confirmed,
