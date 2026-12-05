@@ -7,8 +7,8 @@ Adapted from benelux/build_imports_benelux_20261204.py. Differences: the deep
 site read (staging/deep_*.csv, text facts only) joins the venue features; a
 restaurant with arrival times in production gets no hours or arrivals; bios
 come from staging/bios_fr_*.csv; and a price with no currency sign on the page
-is held for review unless BARE_AMOUNT_IS_EURO is set (the product owner's call:
-PRICE_CATEGORIES_PLAN.md decision 7 named NL and BE only).
+counts as euros (the product owner, 2026-12-05: "Yes, count as euros", as for
+Germany; PRICE_CATEGORIES_PLAN.md decision 7 had named NL and BE only).
 
 Reads staging/*_<batch>.csv written by the research agents (RESEARCH_BRIEF.md)
 and the read-only snapshot of production taken before the build
@@ -39,8 +39,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 STAGING = os.path.join(HERE, 'staging')
 DATE = '2026-12-04'
 APPLY_DIR = 'supabase/data/enrichment/concierge/france'
-# A bare amount on a French menu: held until the product owner decides (set to True then).
-BARE_AMOUNT_IS_EURO = os.environ.get('BARE_AMOUNT_IS_EURO') == '1'
+# A bare amount on a French menu counts as euros: the product owner's decision, 2026-12-05.
+BARE_AMOUNT_IS_EURO = True
 
 inputs = {r['restaurant_code']: r for r in csv.DictReader(open(os.path.join(HERE, 'inputs', 'france_all.csv')))}
 state = {r['restaurant_code']: r for r in csv.DictReader(open(os.path.join(HERE, 'state_20261204.csv')))}
@@ -388,8 +388,8 @@ venues = sorted({name_of[p[0]] for p in prices})
 out = header('Menu prices for French restaurants (2026-12-04)', [
     "From staging/prices_*.csv: set menus and pairings from each venue's own site",
     'and menus. Only confirmed rows, and only restaurants without prices in',
-    'production. A bare amount counts as euros only once the product owner has decided',
-    'so for France (BARE_AMOUNT_IS_EURO). per_person stays NULL',
+    'production. A bare amount counts as euros (the product owner, 2026-12-05).',
+    'per_person stays NULL',
     'where the venue is silent (read as per person by the view, decision 4).',
     f'{len(venues)} restaurants: ' + ', '.join(venues) + '.',
 ], name)

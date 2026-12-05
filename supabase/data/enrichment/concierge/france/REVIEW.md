@@ -638,15 +638,11 @@ Yozora (rest_0899), Les Voiles d'Or (rest_0900), Ginko (rest_0908), Pureté (res
 - **Ōrtensia**: a last-order or kitchen time, not an arrival time: Du Mardi au Samedi : 19h30 – 20h30 (dernière commande 21h00) / Vendredi et Samedi : 12h30 – 13h00 (dernière commande 13h30)
 - **L'Étape Dorée**: unclear: site heads these "Horaires"; window read as arrival window, not confirmed by wording
 
-## Prices (412)
+## Prices (339)
 
 - **rest_0998**: code not in the French input list; dropped
 - **Le Gabriel - La Reserve Paris**: Virée or Périple (7 courses) 350 held, the note says it is inferred or a range: Dinner, either menu
 - **Le Gabriel - La Reserve Paris**: Virée or Périple (9 courses) 450 held, the note says it is inferred or a range: Dinner, either menu
-- **Septime**: Menu carte blanche en 5 étapes 85: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Septime**: Accord mets vins (déjeuner) 60: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Septime**: Menu carte blanche en 7 étapes 135: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Septime**: Accord mets vins (dîner) 75: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **Assiette Champenoise**: Accord vins (lunch menu) 85 unclear: Printed directly after the weekday lunch menu; attribution by position only
 - **Assiette Champenoise**: other 395 held, the note says it is inferred or a range: Price printed under 'Composé au gré du marché, de la nature', menu name not beside it (tabs Émotion, Saveur, Goût, Expérience Krug, Saveur Potagère, Truffe blan
 - **Assiette Champenoise**: Expérience champagnes et vins de grands vignerons adorés 255 unclear: Pairing whose menu is not named beside it
@@ -655,11 +651,6 @@ Yozora (rest_0899), Les Voiles d'Or (rest_0900), Ginko (rest_0908), Pureté (res
 - **Le Royal**: Effervescence (champagne excluded) 230 held, the note says it is inferred or a range: Menu PDF text is scrambled; price to menu assignment not certain. 'Hors champagnes -230. Servi pour l'ensemble de la table'.
 - **Le Royal**: Effervescence champagne pairing 195 held, the note says it is inferred or a range: Menu PDF text is scrambled; price to menu assignment not certain. 'Accord mets et champagnes proposé au tarif de 195.'
 - **Le Royal**: Whole-table menu (name not readable) 185 held, the note says it is inferred or a range: Menu PDF text is scrambled; price to menu assignment not certain. '185. Servi pour l'ensemble de la table'.
-- **Villa René Lalique**: Menu René Lalique 8 plats 285: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Villa René Lalique**: Menu René Lalique 6 plats 250: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Villa René Lalique**: Caviar et Truffe 6 plats 385: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Villa René Lalique**: Caviar et Truffe 5 plats 325: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Villa René Lalique**: Caviar et Truffe 4 plats 265: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **Le K**: Menu Collection Maraîchère 115 held, the note says it is inferred or a range: Menus shown as seasonal examples, prices indicative.
 - **La Table de Courcelles - Château de Courcelles**: Tasting Menu 160 from menumodofiles.s3.amazonaws.com, not the venue's own site (chateau-de-courcelles.fr)
 - **La Table de Courcelles - Château de Courcelles**: Discovery Menu 110 from menumodofiles.s3.amazonaws.com, not the venue's own site (chateau-de-courcelles.fr)
@@ -688,9 +679,6 @@ Yozora (rest_0899), Les Voiles d'Or (rest_0900), Ginko (rest_0908), Pureté (res
 - **Frenchie**: Accord sans alcool 49 from frenchie-ruedunil.com, not the venue's own site (frenchie-restaurant.com)
 - **Datil**: Menu dégustation en 5 temps 95 held, the note says it is inferred or a range: Written out as euros; different festive offer 14 to 31 December
 - **Datil**: Menu dégustation en 7 temps 160 held, the note says it is inferred or a range: Written out as euros; different festive offer 14 to 31 December
-- **Trente-Trois**: 4 actes: accord Signature 65: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Trente-Trois**: 4 actes: accord Prestige 115: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Trente-Trois**: 6 actes: accord Signature 85: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **Le Baudelaire**: Terre 125 from menumodo.com, not the venue's own site (leburgundy.com)
 - **Le Baudelaire**: Accord mets & vins (Terre) 65 from menumodo.com, not the venue's own site (leburgundy.com)
 - **Le Baudelaire**: Matière & Marée 165 from menumodo.com, not the venue's own site (leburgundy.com)
@@ -707,8 +695,8 @@ Yozora (rest_0899), Les Voiles d'Or (rest_0900), Ginko (rest_0908), Pureté (res
 - **Le Grand Restaurant - Jean-François Piège**: Le Plat de Légende de la Cuisine Française 190 from xn--jeanfranoispiege-jpb.com, not the venue's own site (jeanfrançoispiege.com)
 - **Le Grand Restaurant - Jean-François Piège**: Balade des Territoires de France 246 from xn--jeanfranoispiege-jpb.com, not the venue's own site (jeanfrançoispiege.com)
 - **Le Grand Restaurant - Jean-François Piège**: Tour de France des Territoires & Mijotés Modernes 376 from xn--jeanfranoispiege-jpb.com, not the venue's own site (jeanfrançoispiege.com)
-- **Le Grand Restaurant - Jean-François Piège**: Tour de France des Territoires Zéro viande Zéro poisson 366: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Le Grand Restaurant - Jean-François Piège**: Découverte des signatures du Tour de France des Territoires & Mijotés Modernes 466: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Le Grand Restaurant - Jean-François Piège**: Tour de France des Territoires Zéro viande Zéro poisson 366 from xn--jeanfranoispiege-jpb.com, not the venue's own site (jeanfrançoispiege.com)
+- **Le Grand Restaurant - Jean-François Piège**: Découverte des signatures du Tour de France des Territoires & Mijotés Modernes 466 from xn--jeanfranoispiege-jpb.com, not the venue's own site (jeanfrançoispiege.com)
 - **Le Taillevent**: Au déjeuner 158 from menumodofiles.s3.amazonaws.com, not the venue's own site (letaillevent.com)
 - **Le Taillevent**: n°15 Taillevent 245 from menumodofiles.s3.amazonaws.com, not the venue's own site (letaillevent.com)
 - **Le Taillevent**: Chapitre I 295 from menumodofiles.s3.amazonaws.com, not the venue's own site (letaillevent.com)
@@ -736,31 +724,17 @@ Yozora (rest_0899), Les Voiles d'Or (rest_0900), Ginko (rest_0908), Pureté (res
 - **Pierre Gagnaire**: Menu de Noël (menu du déjeuner) 265 from redirect.tiptoque.com, not the venue's own site (pierregagnaire-lerestaurant.com)
 - **Pierre Gagnaire**: Accord mets et vins (Menu de Noël) 125 from redirect.tiptoque.com, not the venue's own site (pierregagnaire-lerestaurant.com)
 - **Pierre Gagnaire**: Truffe blanche d'Alba saison 2026 (menu) 795 from redirect.tiptoque.com, not the venue's own site (pierregagnaire-lerestaurant.com)
-- **L'Abysse Paris**: Menu Saiho-ji 115: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **L'Abysse Paris**: Accords découverte (Saiho-ji) 60: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **L'Abysse Paris**: Accords d'exception (Saiho-ji) 150: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **L'Abysse Paris**: Menu Collection 260: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **L'Abysse Paris**: Accords découverte Keitaku-en 130: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **L'Abysse Paris**: Accords découverte Collection 110: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **L'Abysse Paris**: Accords découverte Omakase 180: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **L'Abysse Paris**: Accords exception Keitaku-en 280: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **L'Abysse Paris**: Accords exception Collection 220: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **L'Abysse Paris**: Accords exception Omakase 390: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **Prévelle**: not valid as written: lunch_menu 'Menu déjeuner en deux temps' 65,00 € 2
 - **Prévelle**: not valid as written: lunch_menu 'Menu déjeuner en trois temps' 85,00 € 3
 - **Prévelle**: not valid as written: dinner_menu 'Menu dégustation en cinq temps' 155,00 € 5
 - **Prévelle**: not valid as written: dinner_menu 'Menu dégustation en sept temps' 175,00 € 7
 - **Pavyllon Paris**: Menu Champs-Élysées 4 services 145 held, the note says it is inferred or a range: Festive carte 2026; "Prix nets, service compris"; lunch or dinner not stated
 - **Pavyllon Paris**: Menu Champs-Élysées 5 services 175 held, the note says it is inferred or a range: Festive carte 2026
-- **Pavyllon Paris**: Accord mets & vins 4 services 89: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Pavyllon Paris**: Accord mets & vins 5 services 105: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **Pavyllon Paris**: Menu Pavyllon 7 services 248 held, the note says it is inferred or a range: Festive carte 2026
-- **Pavyllon Paris**: Accord mets & vins (Menu Pavyllon) 170: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **Pavyllon Paris**: Noël (24 et 25 décembre) 360 held, the note says it is inferred or a range: Christmas menu 2026
 - **Pavyllon Paris**: Saint-Sylvestre (31 décembre) 540 held, the note says it is inferred or a range: New Year's Eve 2026
 - **Alan Geaam**: Accords mets & vins 70 held, the note says it is inferred or a range: "À partir de 70 €"
 - **Tour d'Argent**: Temps & Saisons 390 held, the note says it is inferred or a range: "Cinq services", "par convive", for the whole table; menu section not labelled lunch or dinner. Lunch menu price digits garbled in PDF, not recorded.
-- **Tour d'Argent**: Renommées 480: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **Geoélia**: Accord mets et vins du sommelier 95 from redirect.tiptoque.com, not the venue's own site (geoelia.com)
 - **Geoélia**: Accord mets et vins prestige 280 from redirect.tiptoque.com, not the venue's own site (geoelia.com)
 - **Pilgrim**: Menu de fêtes (24, 25 et 31 décembre 2026) 180 held, the note says it is inferred or a range: Single festive menu at dinner on those dates; composition to be announced
@@ -776,15 +750,6 @@ Yozora (rest_0899), Les Voiles d'Or (rest_0900), Ginko (rest_0908), Pureté (res
 - **Le Jules Verne**: Menu Dégustation 5 plats 305 held, the note says it is inferred or a range: "à partir de 305 €"; also served at lunch
 - **Le Jules Verne**: Menu Dégustation 7 plats 345 held, the note says it is inferred or a range: "à partir de 345 €"; also served at lunch
 - **Solstice**: Le réveillon (31 décembre) 350 held, the note says it is inferred or a range: New Year's Eve, six services
-- **Maison Avoise**: Le temps d’un déjeuner 64: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Maison Avoise**: Le temps d’un déjeuner, accord mets et vins 46: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Maison Avoise**: Le temps d’un déjeuner, accord mets et sans alcool 36: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Maison Avoise**: Menu Maison 110: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Maison Avoise**: Menu Maison, accord mets et vins 82: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Maison Avoise**: Menu Maison, accord mets et sans alcool 67: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Maison Avoise**: Menu Avoise 150: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Maison Avoise**: Menu Avoise, accord mets et vins 105: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Maison Avoise**: Menu Avoise, accord mets et sans alcool 90: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **Le Panoramique - Domaine de la Corniche**: Menu 3 services (Beaucoup) 64 from hapi.mmcreation.com, not the venue's own site (domainedelacorniche.com)
 - **Le Panoramique - Domaine de la Corniche**: Menu 5 services (Passionnément) 94 from hapi.mmcreation.com, not the venue's own site (domainedelacorniche.com)
 - **Le Panoramique - Domaine de la Corniche**: Menu 7 services (A la folie) 118 from hapi.mmcreation.com, not the venue's own site (domainedelacorniche.com)
@@ -792,8 +757,6 @@ Yozora (rest_0899), Les Voiles d'Or (rest_0900), Ginko (rest_0908), Pureté (res
 - **La Merise**: Sans Alcool (déjeuner, après 3 verres) 36 held, the note says it is inferred or a range: Lunch pairings; the page does not say which lunch menu each goes with, not matched by order.
 - **La Merise**: 2 Verres de Vin en Accord (déjeuner) 34 held, the note says it is inferred or a range: Lunch pairings; the page does not say which lunch menu each goes with, not matched by order.
 - **La Merise**: Sans Alcool (déjeuner, après 2 verres) 28 held, the note says it is inferred or a range: Lunch pairings; the page does not say which lunch menu each goes with, not matched by order.
-- **Château d'Adoménil**: Menu Enfant 39: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Château d'Adoménil**: Menu Enfant avec foie gras 49: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **Burnel**: Menu Balade 95 held, the note says it is inferred or a range: for the whole table; courses counted from the five listed dishes
 - **Hostellerie la Montagne**: Menu Végétarien sur demande 70 held, the note says it is inferred or a range: 'à partir de 70€'.
 - **Hostellerie la Montagne**: Forfait Boisson 64 held, the note says it is inferred or a range: Glass of champagne, glass of white, glass of red, half bottle of water, coffee or tea. Wine packages of 2 to 6 glasses also listed (36 to 108 €).
@@ -803,7 +766,6 @@ Yozora (rest_0899), Les Voiles d'Or (rest_0900), Ginko (rest_0908), Pureté (res
 - **1741**: Menu en 3 Temps 55 held, the note says it is inferred or a range: "Hors boissons". lunch Wed to Fri only, not during the Christmas market
 - **Les Funambules**: Menu "sur le fil" midi 75 unclear: "Menu « sur le fil » à 75/85€ ... en 4/5 temps": not stated which price goes with which length
 - **Les Funambules**: Menu "sur le fil" midi 85 unclear: see 75 row
-- **Les Funambules**: Accord mets et vins, 4 verres 42: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **La Cheneaudière - Le Feuillage**: Tasting menu 175 from wordpress.wihphotels.com, not the venue's own site (cheneaudiere.com)
 - **La Cheneaudière - Le Feuillage**: Vegetable garden 150 from wordpress.wihphotels.com, not the venue's own site (cheneaudiere.com)
 - **Auberge Chez Guth**: Altitude 286, 3 verres 30 unclear: menu page 30,00€; home page says 28,00€
@@ -841,7 +803,6 @@ Yozora (rest_0899), Les Voiles d'Or (rest_0900), Ginko (rest_0908), Pureté (res
 - **Allium**: Effet Mer 145 unclear: Menu card says 145 €, summary list on the same page says 142 €. Lunch and dinner
 - **Les Cèdres**: Carte du restaurant 130 held, the note says it is inferred or a range: "Choix entre 3 entrées, 3 poissons et 3 viandes 130€ ou 160€"; what distinguishes the two prices is not stated.
 - **Pic**: Immersion menu 7 stops 310 held, the note says it is inferred or a range: "310 Euros (excluding drinks)"; Tuesday to Friday lunch only. Tuesday lunch conflicts with "from Tuesday evening" and is not in hours
-- **Pic**: Immersion menu 10 stops 410: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **La Ribaudière**: dinner_menu 69 held, the note says it is inferred or a range: Page lists four menu names (marché, gourmand, découverte, saveurs) but only three priced menus, so the name is not tied to this price; first menu, potimarron so
 - **La Ribaudière**: dinner_menu 85 held, the note says it is inferred or a range: "85 € ou 97 € (avec la seconde entrée *)"; menu name not tied to price on the page
 - **La Ribaudière**: dinner_menu 97 held, the note says it is inferred or a range: Same menu as the 85 € one with the second starter; name not tied to price on the page
@@ -854,16 +815,6 @@ Yozora (rest_0899), Les Voiles d'Or (rest_0900), Ginko (rest_0908), Pureté (res
 - **Le Puy Tilleul**: Menu Charmille 47 unclear: Entrée/plat or plat/dessert; PDF says Thursday and Friday only, web page says Wednesday, Thursday and Friday; lunch or dinner not stated
 - **Le Kléber - La Maison Bonnet**: Au Gré Des Sens 85 held, the note says it is inferred or a range: "85€ / 110€", valid 05/11/2026 to 03/01/2027; the difference between the two prices is not stated on the page.
 - **Le Kléber - La Maison Bonnet**: Au Gré Des Sens 110 held, the note says it is inferred or a range: "85€ / 110€"; difference not stated on the page.
-- **Le Petit Léon**: Menu du chef 5 services 115: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Le Petit Léon**: Menu du chef 7 services 145: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Le Petit Léon**: Accord mets et vins 5 verres 75: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Le Petit Léon**: Accord sans alcool 60: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Le Colombier**: Accords mets et vins Rhapsodie, Harmonie 80: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Le Colombier**: Accords mets et vins Fantaisie 100: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Le Colombier**: Accords mets et vins Fantaisie Appellations françaises 145: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Le Colombier**: Accords sans alcool Rhapsodie, Harmonie 50: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Le Colombier**: Accords sans alcool Fantaisie 70: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Le Colombier**: Menu enfant (-14 ans) 39: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **Le Vieux Logis**: not valid as written: lunch_menu 'Menu Éphémère' 80 Euros 
 - **Le Vieux Logis**: not valid as written: other 'Balade Automnale' 130 Euros 
 - **Le Vieux Logis**: not valid as written: pairing 'Balade Automnale, la sélection des vins de notre sommelier' 30 Euros 
@@ -883,9 +834,6 @@ Yozora (rest_0899), Les Voiles d'Or (rest_0900), Ginko (rest_0908), Pureté (res
 - **La Table de Pavie**: Empreinte Végétalisée 265 held, the note says it is inferred or a range: courses counted; includes red mullet, not vegetarian
 - **La Table de Pavie**: Table de Pavie 315 held, the note says it is inferred or a range: courses counted
 - **Le Gindreau**: Menu partage 59 held, the note says it is inferred or a range: Wednesday, Thursday, Friday lunch, not holidays or festive period
-- **Le Gindreau**: Menu Matières en trois temps 91: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Le Gindreau**: Menu Éléments en quatre temps 108: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Le Gindreau**: Menu Équilibre 145: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **Logis de la Cadène**: L'Harmonieux 140 held, the note says it is inferred or a range: courses counted; with 5 glasses 265 euros, prestige pairing 375 euros
 - **Logis de la Cadène**: Le Généreux 180 held, the note says it is inferred or a range: courses counted; with 6 glasses 335 euros, prestige pairing 485 euros
 - **Soléna**: Un déjeuner, un week-end au Soléna 98 unclear: "Avec accord mets et vins (3 verres de 8cL) 98 €": only one price printed, so it is not clear whether 98 € is the menu alone or with the pairing; "Servi uniquem
@@ -903,24 +851,14 @@ Yozora (rest_0899), Les Voiles d'Or (rest_0900), Ginko (rest_0908), Pureté (res
 - **La Table de Xavier Mathieu**: Accords Mets & Vins (2 verres) 55 from hapi.mmcreation.com, not the venue's own site (lephebus.com)
 - **La Table de Xavier Mathieu**: Accords Mets & Vins (3 verres) 70 from hapi.mmcreation.com, not the venue's own site (lephebus.com)
 - **La Table de Xavier Mathieu**: Accords Mets & Vins (4 verres) 100 from hapi.mmcreation.com, not the venue's own site (lephebus.com)
-- **Auberge de la Roche**: Menu de saison 95: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Auberge de la Roche**: Menu bistrotier (cuisine du dimanche) 65: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **Duende**: Le Menu 195 from hapi.mmcreation.com, not the venue's own site (maison-albar-hotels-l-imperator.com)
 - **Le Goût du Bonheur - La Fenière**: Le Goût du Bonheur 130 held, the note says it is inferred or a range: A partir de 130 €; exact menus not published on readable pages.
 - **L'Aupiho - Domaine de Manville**: other 130 held, the note says it is inferred or a range: à partir de 130€; no menu names or courses published.
-- **Auberge Le Prieuré**: Menu du Marché avec un verre de vin et un café 51: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Auberge Le Prieuré**: Menu Découverte avec 2 verres de vin 109: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Auberge Le Prieuré**: Menu Dégustation avec 4 verres de vin 150: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **Le Mas Bottero**: Menu Déjeuner 65 held, the note says it is inferred or a range: midi hors week-end et jours fériés; cheese option 7 €; courses counted from listed dishes
 - **Le Mas Bottero**: Menu Saison 95 held, the note says it is inferred or a range: courses counted from listed dishes
 - **Le Mas Bottero**: Menu Inspirations 130 held, the note says it is inferred or a range: courses counted from listed dishes
 - **Reflet d'Obione**: Accord mets et vins vivants 35 held, the note says it is inferred or a range: Range "de 35 à 72 €" depending on menu.
 - **Reflet d'Obione**: Accord boissons sans alcool 35 held, the note says it is inferred or a range: Range "de 35 à 45 €".
-- **Jardin des Sens**: Menu Découverte 75: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Jardin des Sens**: Menu Déjeuner 128: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Jardin des Sens**: Menu Escapade 130: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Jardin des Sens**: Menu Sens & Saveurs 195: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Jardin des Sens**: Menu Signature 240: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **Château Eza**: Menu du Château 90 from storage.googleapis.com, not the venue's own site (chateaueza.com)
 - **Château Eza**: Embruns de Méditerranée 200 from storage.googleapis.com, not the venue's own site (chateaueza.com)
 - **Alain Llorca**: Menu Riviera & Jardin 75 from restaurant-llorca.fr, not the venue's own site (alainllorca.com)
@@ -933,14 +871,12 @@ Yozora (rest_0899), Les Voiles d'Or (rest_0900), Ginko (rest_0908), Pureté (res
 - **Le Chantecler**: Le Chant d'Automne 140 held, the note says it is inferred or a range: Entrée, plat, dessert selected by the cheffe; currency sign garbled in PDF text, shown as euro sign
 - **La Passagère - Hôtel Belles Rives**: Accords cinq verres (Les Îles de la Méditerranée ou Prestige) 130 unclear: PDF layout does not tie 130 € and 190 € to a named pairing; held back Seasonal closure: site says it reopens in spring 2027 (Réouverture avril 2027).
 - **La Passagère - Hôtel Belles Rives**: Accords cinq verres (Les Îles de la Méditerranée ou Prestige) 190 unclear: PDF layout does not tie 130 € and 190 € to a named pairing; held back Seasonal closure: site says it reopens in spring 2027 (Réouverture avril 2027).
-- **La Palme d'Or**: Long-métrage 5 scènes 240: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **La Palme d'Or**: Long-métrage, Collection 0% 85: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **La Palme d'Or**: Court-métrage 3 scènes 160 held, the note says it is inferred or a range: PDF layout garbled: (160) appears after the pairing lines (vins 90, collection 0% 55); assignment of the figures not certain.
 - **La Palme d'Or**: Court-métrage, accords vins 90 held, the note says it is inferred or a range: PDF layout garbled; held back.
 - **La Palme d'Or**: Court-métrage, Collection 0% 55 held, the note says it is inferred or a range: PDF layout garbled; held back.
-- **Mareluna**: Yes I Know My Way 175: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Mareluna**: Je So Pazz 210: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Mareluna**: Terra Mia 145: no currency sign on the page; held until bare amounts on French menus are decided to be euros
+- **Mareluna**: Yes I Know My Way 175 from hapi.mmcreation.com, not the venue's own site (chateau-de-theoule.com)
+- **Mareluna**: Je So Pazz 210 from hapi.mmcreation.com, not the venue's own site (chateau-de-theoule.com)
+- **Mareluna**: Terra Mia 145 from hapi.mmcreation.com, not the venue's own site (chateau-de-theoule.com)
 - **Calice**: Menu Confidence 115 held, the note says it is inferred or a range: À partir de 115 €; 3 to 8 séquences composed with the chef; book 48 hours ahead.
 - **La Villa Madie**: Menu Anse de L'Arène 195 held, the note says it is inferred or a range: Lunch and dinner Thursdays and Fridays. Prix taxes comprises 2026; menu given as example.
 - **La Voile - La Réserve Ramatuelle**: Menu Jardin 195 unclear: PDF text order puts 195 € after the Menu Jardin heading and a dish list; pairing of price to menu not certain from extracted text
@@ -996,8 +932,6 @@ Yozora (rest_0899), Les Voiles d'Or (rest_0900), Ginko (rest_0908), Pureté (res
 - **Origines**: Menu Saint Sylvestre 340 held, the note says it is inferred or a range: Single menu for New Year Eve dinner, 31 December only.
 - **L'Atelier des Augustins**: Accord sans alcool 3 ou 4 verres 29 held, the note says it is inferred or a range: Site: '3 verres ou 4 verres 29€ / 37€'.
 - **L'Atelier des Augustins**: Accord mets, champagne & vins (dîner) 85 held, the note says it is inferred or a range: 'De 85€ à 105€'.
-- **Miraflores**: Menu Cuzco 90: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Miraflores**: Menu Machu Picchu 165: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **Têtedoie**: Menu du déjeuner 68 from tetedoie.fr, not the venue's own site (tetedoie.com)
 - **Têtedoie**: Menu du déjeuner avec boissons 85 from tetedoie.fr, not the venue's own site (tetedoie.com)
 - **Têtedoie**: Menu Découverte 98 from tetedoie.fr, not the venue's own site (tetedoie.com)
@@ -1007,15 +941,8 @@ Yozora (rest_0899), Les Voiles d'Or (rest_0900), Ginko (rest_0908), Pureté (res
 - **Têtedoie**: Menu Douceur du dimanche soir 85 from tetedoie.fr, not the venue's own site (tetedoie.com)
 - **Têtedoie**: Accord mets et boissons 3 verres 50 from tetedoie.fr, not the venue's own site (tetedoie.com)
 - **Têtedoie**: Accord mets et boissons 6 verres 85 from tetedoie.fr, not the venue's own site (tetedoie.com)
-- **Vous**: Suggestion du jour entrée et plat ou plat et dessert 70: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Vous**: Suggestion du jour entrée, plat et dessert 90: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Vous**: Menu Découverte 140: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Vous**: Menu Signature 190: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **L'Aparté**: Accord mets et vins, Dégustation 60: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **Amâlia**: Au fil des saisons 160 from redirect.tiptoque.com, not the venue's own site (amaliarestaurant.com)
 - **Amâlia**: Au fil des saveurs 160 from redirect.tiptoque.com, not the venue's own site (amaliarestaurant.com)
-- **Apicius**: Menu 4 services 180: no currency sign on the page; held until bare amounts on French menus are decided to be euros
-- **Apicius**: Menu 6 services 220: no currency sign on the page; held until bare amounts on French menus are decided to be euros
 - **G.a. au Manoir de Rétival**: Grand Menu Cuisine et l accord mets et vins 275.00 held, the note says it is inferred or a range: "à partir de 275,00 Euro par personne"
 - **Les Belles Perdrix de Troplong Mondot**: Echappée Belle 120 held, the note says it is inferred or a range: lunch and dinner; courses counted from menu PDF
 - **Les Belles Perdrix de Troplong Mondot**: L'Envol 165 held, the note says it is inferred or a range: dinner and Saturday lunch, whole table; courses counted from menu PDF
