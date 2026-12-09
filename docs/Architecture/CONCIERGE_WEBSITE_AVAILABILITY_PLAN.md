@@ -1,6 +1,7 @@
 # The concierge on the website, then availability
 
-Status: **phase 1 built; the migration applied 2026-12-09, the page not on main yet.** Written 2026-12-09; the public
+Status: **phase 1 live since 2026-12-09** (migration applied, page on
+mantelier.app/concierge, a block on the home page). Written 2026-12-09; the public
 variant decided the same day; migration `20261102460000` and the page
 `site-next/src/pages/concierge.astro` prepared and tested locally the
 same day (`docs/Plannnig/CHANGELOG.md`). The migration is on production, so
@@ -274,8 +275,8 @@ separate plan when the concierge grows to hotels.
 1. ~~Signed-out visitors: sign in first, or a public variant?~~ Public
    variant (2026-12-09).
 2. Start the Zenchef conversation now, alongside phase 1?
-3. Where the website concierge lives: its own page (`/concierge`), or a
-   block on the home page leading there.
+3. ~~Where the website concierge lives?~~ Its own page, `/concierge`,
+   reached from a block on the home page (2026-12-09).
 4. Whether concierge booking clicks are shown to venues in their
    insights (aggregate only).
 

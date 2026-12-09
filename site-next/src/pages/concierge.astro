@@ -12,8 +12,8 @@
 // get_concierge_suggestions, with friends and the member's own taste.
 // Both apply the same filters (_concierge_candidates, 20261102460000).
 //
-// Not in the navigation and not indexed until the product owner decides
-// where it lives (the plan's decision 3).
+// Reached from a block on the home page (product owner, 2026-12-09: "Zet
+// hem als blok op de homepage"); not in the navigation.
 import Base from '../layouts/Base.astro';
 import PageHeader from '../components/PageHeader.astro';
 import { select, selectAll } from '../lib/supabase';
@@ -49,7 +49,7 @@ const cities = [...cityCount.entries()]
   .sort((a, b) => b[1].n - a[1].n || a[1].label.localeCompare(b[1].label))
   .map(([id, c]) => [id, c.label] as [string, string]);
 ---
-<Base title="Concierge" description="Tell us about the evening and we suggest a few places to book." noindex>
+<Base title="Concierge" description="Tell us about the evening and we suggest a few places to book.">
   <PageHeader eyebrow="Concierge" title="Where to eat" intro="Tell us about the evening. We suggest a few places, and you book on the venue’s own page." />
 
   <div class="wrap account-body concierge">
