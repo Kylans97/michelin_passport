@@ -1,6 +1,7 @@
 # The concierge on the website, then availability
 
-Status: **plan, nothing built.** Written 2026-12-09. Builds on
+Status: **plan, nothing built.** Written 2026-12-09; the public variant
+decided the same day. Builds on
 `docs/Architecture/CONCIERGE_PLAN.md` (the algorithm and its foundation,
 on production since 2026-12-04) and does not change it.
 
@@ -84,21 +85,77 @@ suggest it.
 
 ### Signed in or not
 
-`get_concierge_suggestions` is granted to `authenticated` only and needs a
-caller: its friends and fit signals read the member's own circle. The
-website already has member sign-in (`site-next/src/pages/account/`).
+**Decided 2026-12-09 by the product owner: a public variant** ("Publieke
+variant"), so a visitor who is not signed in gets suggestions too.
 
-- **Signed in:** the full algorithm, exactly as in the app.
-- **Signed out:** two options, a decision for the product owner.
-  1. Ask to sign in before the suggestions. Simple, no new function, and
-     the concierge becomes a reason to join.
-  2. A public variant that ranks on guides, the Selection, members' totals
-     (never below 3) and "ready to go" only, without friends or fit. This
-     needs its own function, granted to `anon`, returning only what the
-     public site already shows. A new migration; its own review.
+- **Signed in:** `get_concierge_suggestions`, the full algorithm, exactly
+  as in the app.
+- **Signed out:** a new function, `get_concierge_suggestions_public`,
+  specified below. Not built yet: it needs a migration, tested on a local
+  replay, and its own yes before production.
 
-  Recommendation: option 1 first. It needs no new backend, and the
-  personal signals are what makes the concierge different from a guide.
+### The public variant
+
+**In:** the same questions as the full function, minus everything that
+needs a caller: mood, cuisine families, place (city, country or a point
+with a radius), vegetarian or vegan when asked (no stored preference
+exists for a visitor), day, lunch or dinner, party size, limit (at most
+10).
+
+**Filters:** identical to the full function: open status, closures on
+the chosen day, service on that day and moment, the largest table,
+mood, cuisine, place, vegetarian and vegan routes. A restaurant with no
+known hours stays in as `unknown`, never guessed open.
+
+So the two cannot drift apart, the filters move into one internal
+function (`_concierge_candidates`, granted to nobody) that both public
+functions call. That means redefining `get_concierge_suggestions` too:
+read production's definition back with `pg_get_functiondef` first and
+change only the candidate step; its results must stay identical, checked
+by running old and new side by side on the replay.
+
+**Ranking:** only what is not personal. Friends (0.30) and fit (0.20)
+drop out; the rest is scaled up to a whole:
+
+| Signal | Full function | Public variant (start) |
+|---|---|---|
+| Guides and editors | 0.15 | 0.40 |
+| Members | 0.20 | 0.30 |
+| Ready to go | 0.10 | 0.20 |
+| Fresh | 0.05 | 0.10 |
+
+Guides weigh more than members here because members' ratings are still
+thin for most places; the shrunk mean already pulls a place with few
+visits towards the average. Tune once there is usage.
+
+**Members' ratings stay inside the ranking.** They come from visits
+members share with their friends, not with the world, and the public
+restaurant pages show no member ratings today. So the public function
+uses them for ranking only (three or more, as everywhere), and returns
+no counts, no averages and no "Members rate it" reason line. Showing
+them publicly would be a separate decision.
+
+**Out:** venue type and id, a reason from the public signals only (the
+mood, stars, The World's 50 Best, the Selection, recently opened), and
+the day's service (`open_state`, `times_kind`, `times_from`,
+`times_until`). No score, no friend or member columns.
+
+**Access:** `SECURITY DEFINER`, because the members' totals read
+`visits` rows a visitor cannot. In the same migration: `revoke execute
+... from public, anon`, then a deliberate `grant execute ... to anon,
+authenticated`, so the grant is explicit rather than the instance's
+default. Checked afterwards with `has_function_privilege('anon', ...)`.
+The internal `_concierge_candidates` gets the revoke and no grant.
+
+**Load:** anyone can call it, so it must stay cheap. The limit is capped
+at 10, the radius at 100 km, and the query timed on production data as
+`anon` (read-only, in a transaction that is never committed) before it
+ships. If it turns out slow, the website can call it through a cached
+function instead of directly.
+
+**Signing in from the suggestions:** under the suggestions a quiet line
+says that signed-in members also get what their friends loved. The
+concierge stays useful without an account and becomes a reason to join.
 
 ### How the website runs it
 
@@ -209,7 +266,8 @@ separate plan when the concierge grows to hotels.
 
 ## Decisions for the product owner
 
-1. Signed-out visitors: sign in first, or a public variant?
+1. ~~Signed-out visitors: sign in first, or a public variant?~~ Public
+   variant (2026-12-09).
 2. Start the Zenchef conversation now, alongside phase 1?
 3. Where the website concierge lives: its own page (`/concierge`), or a
    block on the home page leading there.
