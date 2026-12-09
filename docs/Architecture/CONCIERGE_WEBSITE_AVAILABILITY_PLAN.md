@@ -65,6 +65,32 @@ The count is by host, so it misses a system embedded on the venue's own
 domain (two German links are OpenTable widgets on the restaurant's site).
 The real share of the big systems is slightly higher than shown.
 
+### Benelux, by the widget on the page (checked 2026-12-09)
+
+To get past that limit for the Benelux, each of the 320 restaurants'
+booking link (or, failing that, website) was fetched once and its HTML
+searched for the booking system's name. Grouped by owner, since Zenchef
+now owns Formitable, Resengo and Tablebooker:
+
+| System | Restaurants | Where |
+|---|---|---|
+| Zenchef group (Zenchef, Resengo, Formitable, Tablebooker) | about 100 | BE 57, NL 32, LU 9 |
+| Guestplan | about 55 | almost all NL |
+| Frank | about 24 | NL |
+| Tebi | about 22 | NL |
+| TheFork | 10 | BE, NL |
+| tbls | 7 | BE |
+| SevenRooms, Tock | 4 each | |
+| WeReserve, TableCheck, OpenTable, others | 1 to 3 each | |
+| Two systems named on one page, unclear which books | 9 | |
+| Nothing found, page failed or no link | 74 | 51 of them BE |
+
+Zenchef, Guestplan and Frank together cover about 180 of the 320, more
+than half. Limits: the check reads raw HTML, so a widget loaded only by
+script is missed (likely much of the 74), and a page naming a system
+(an old Formitable link, an OpenTable review badge) counts as using it.
+The per-restaurant result is not stored; it can be rerun.
+
 ## Phase 1: the concierge on the website
 
 ### What a visitor does
@@ -197,21 +223,41 @@ billed.
 |---|---|---|
 | TheFork | A B2B API for partners under contract: "access real-time availabilities" and build your own booking funnel. Rate limits set per contract. Separate Partners API terms of use. | docs.thefork.io/B2B-API/introduction; docs.thefork.io/pdf/LaFourchette-Partners-API-Licence-2.pdf |
 | OpenTable | An API partner programme with a request form and a sandbox. Its Booking API lets "third-party platforms" book "tapping into current availability". Partners shown include Eater and ChatGPT. | opentable.com/restaurant-solutions/api-partners/; docs.opentable.com |
-| Zenchef | A "Become a partner" route on its integrations page. **No public statement found** that it gives availability to a discovery platform; to be asked. | zenchef.com/integrations |
-| SevenRooms, Guestonline, aleno, Tebi, Frank, Guestplan | Not checked yet. | |
+| Zenchef | Owns Formitable, Resengo and Tablebooker, and merged with CoverManager (July 2025). Its API lists "check availability"; partners apply at zenchef.com/integrations. Live partners of our kind already read availability and book: AUMEALS (a hotel concierge service), Dinestar, Heerlijk.nl. The restaurant switches a partner on under Settings > Partners. Deep link takes party size and day, no time: `bookings.zenchef.com/results?rid=…&pax=…&day=YYYY-MM-DD`. | zenchef.com/integrations |
+| Mozrest | A middleman: one Booking Channel API with live availability across 40+ systems, including Zenchef, Formitable, SevenRooms and CoverManager. The MICHELIN Guide's booking partner. Wants channels "with an established product and a clear route to market". | mozrest.com |
+| Guestplan | An "Occupancy API" for partners that checks availability per time slot, a booking API, "no connection fees". Partners include Dinestar and My Lucky Table. No documented deep-link prefill. | guestplan.com |
+| Frank | Rotterdam, founder-led (also founded Heerlijk.nl). No public API or partner form, but it already takes bookings from Heerlijk.nl and Dinestar and is on Reserve with Google. Contact frank@meetfrank.app. | meetfrank.app |
+| SevenRooms | API documentation only for approved partners; no public application route found. Reachable through Mozrest. | |
+| Tebi, WeReserve, tbls | No API or booking channels found (Tebi only Google). | |
+| Tock | Its own FAQ says slots cannot be pulled. Not viable. | |
+
+Fees or commission for partner-sent bookings were found for none of the
+Benelux systems. Full findings, with a source per claim, are in
+`CONCIERGE_BOOKING_PARTNERS_RESEARCH.md` (2026-12-09).
 
 None of these is open to anyone. Each needs an application and a
 contract, and each platform decides who it takes on.
 
 ### Order and pitch
 
-1. **Zenchef** (236 of our links). French, strong in Paris, Amsterdam and
-   Berlin, and our largest group by far. Ask about availability for a
-   discovery partner, and about venue-authorised access.
-2. **TheFork** (145). The API is documented and built for exactly this.
-   Mind that TheFork is a marketplace of its own; its terms may restrict
-   how its availability is shown next to other systems'.
-3. **OpenTable** (52, mostly Germany). Open application, sandbox.
+Revised 2026-12-09 after the Benelux check above.
+
+1. **Zenchef** (about 100 Benelux restaurants, 236 links overall). One
+   deal covers four systems; the API and the venue switch already exist,
+   and AUMEALS proves they take a concierge-type partner. Ask for the
+   same access. Expect a strict security review: in December 2026 NOS
+   reported a deposit-fraud wave via WhatsApp linked to Formitable.
+2. **Frank** (about 24, many starred). Small and built for outside
+   channels, so a conversation, not a form. Ask for what Heerlijk.nl and
+   Dinestar have, plus deep-link parameters.
+3. **Guestplan** (about 55, nearly all Dutch). Partner availability API
+   and no connection fees. Ask them to document prefill links.
+4. **Mozrest** once the concierge has numbers to show: one contract for
+   SevenRooms, CoverManager and more, mainly outside the Benelux.
+5. **OpenTable** (52 links, mostly Germany): the cleanest API and an
+   open application, for later international coverage. **TheFork** sends
+   guests to book on thefork.com, which conflicts with sending them to the
+   venue's own flow; lowest priority.
 
 The pitch: a small, high-end audience that already knows where it wants
 to go, sent to the venue's own booking flow, with no paid ranking on our
