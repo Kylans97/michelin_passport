@@ -88,12 +88,12 @@ const cities = [...cityCount.entries()]
           <div class="field grow">
             <label for="city">City</label>
             <input id="city" name="city" list="cities" autocomplete="off" placeholder="Amsterdam, Paris, Antwerp…">
-            <datalist id="cities">
-              {cities.map(([, label]) => <option value={label} />)}
-            </datalist>
           </div>
           <button class="button quiet near" type="button" data-near>Near me</button>
         </div>
+        <datalist id="cities">
+          {cities.map(([, label]) => <option value={label} />)}
+        </datalist>
         <p class="help" data-near-state hidden></p>
       </fieldset>
 
@@ -146,18 +146,29 @@ const cities = [...cityCount.entries()]
   .row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
   .row.where { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
   .field .label { font-size: 14px; font-weight: 600; }
-  select, input[type='date'] {
-    font: inherit; font-size: 16px; color: var(--green);
-    background: var(--card); border: 1px solid var(--rule); border-radius: 14px;
-    padding: 13px 16px; min-height: 52px; width: 100%;
+  /* One control height for every field, so the rows line up in every
+     browser (Safari ignores padding on a native select). */
+  .ask select, .ask input[type='date'], .ask input#city {
+    -webkit-appearance: none; appearance: none; box-sizing: border-box;
+    font: inherit; font-size: 16px; line-height: 1.2; color: var(--green);
+    background-color: var(--card); border: 1px solid var(--rule); border-radius: 14px;
+    height: 52px; padding: 0 16px; width: 100%; margin: 0;
   }
-  select:focus, input[type='date']:focus { outline: none; border-color: var(--green); }
-  .segmented { display: flex; gap: 6px; background: var(--paper); border: 1px solid var(--rule); border-radius: 999px; padding: 4px; min-height: 52px; }
-  .segmented label { flex: 1; display: grid; place-items: center; border-radius: 999px; font-size: 15px; cursor: pointer; color: var(--ink-soft); }
+  .ask select {
+    padding-right: 44px; cursor: pointer;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%231B312B' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: right 18px center;
+  }
+  .ask input[type='date'] { display: flex; align-items: center; }
+  .ask input[type='date']::-webkit-date-and-time-value { text-align: left; }
+  .ask select:focus, .ask input:focus { outline: none; border-color: var(--green); }
+  .row { align-items: end; }
+  .segmented { box-sizing: border-box; display: flex; gap: 4px; background: var(--paper); border: 1px solid var(--rule); border-radius: 14px; padding: 4px; height: 52px; }
+  .segmented label { flex: 1; display: grid; place-items: center; border-radius: 10px; font-size: 15px; font-weight: 400; cursor: pointer; color: var(--ink-soft); }
   .segmented input { position: absolute; opacity: 0; pointer-events: none; }
-  .segmented label:has(input:checked) { background: var(--card); color: var(--green); font-weight: 600; box-shadow: 0 1px 4px rgba(14, 33, 28, 0.15); }
-  .segmented label:has(input:focus-visible) { outline: 2px solid var(--gold); outline-offset: 2px; }
-  .near { min-height: 52px; }
+  .segmented label:has(input:checked) { background: var(--card); color: var(--green); font-weight: 600; box-shadow: 0 1px 3px rgba(14, 33, 28, 0.12); }
+  .segmented label:has(input:focus-visible) { outline: 2px solid var(--green); outline-offset: 2px; }
+  .near { box-sizing: border-box; height: 52px; padding: 0 24px; border-radius: 14px; align-self: end; }
   .actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
   .actions .help a { text-decoration: underline; text-underline-offset: 3px; }
 
