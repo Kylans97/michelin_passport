@@ -1,10 +1,10 @@
 # The concierge on the website, then availability
 
-Status: **phase 1 built, not applied.** Written 2026-12-09; the public
+Status: **phase 1 built; the migration applied 2026-12-09, the page not on main yet.** Written 2026-12-09; the public
 variant decided the same day; migration `20261102460000` and the page
 `site-next/src/pages/concierge.astro` prepared and tested locally the
-same day (`docs/Plannnig/CHANGELOG.md`). Production needs the migration
-applied before the page is merged, or the page cannot answer. Builds on
+same day (`docs/Plannnig/CHANGELOG.md`). The migration is on production, so
+the page can be merged whenever it should go live. Builds on
 `docs/Architecture/CONCIERGE_PLAN.md` (the algorithm and its foundation,
 on production since 2026-12-04) and does not change it.
 
