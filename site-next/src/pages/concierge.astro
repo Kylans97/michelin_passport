@@ -12,8 +12,10 @@
 // get_concierge_suggestions, with friends and the member's own taste.
 // Both apply the same filters (_concierge_candidates, 20261102460000).
 //
-// Reached from a block on the home page (product owner, 2026-12-09: "Zet
-// hem als blok op de homepage"); not in the navigation.
+// Reached from a block on the home page and, since the same day, from the
+// navigation beside Behind the pass (product owner, 2026-12-09: "naast
+// behind the pass", with a page that explains what the concierge is for
+// and what we are working on, then lets you walk through the steps).
 import Base from '../layouts/Base.astro';
 import PageHeader from '../components/PageHeader.astro';
 import { select, selectAll } from '../lib/supabase';
@@ -49,12 +51,40 @@ const cities = [...cityCount.entries()]
   .sort((a, b) => b[1].n - a[1].n || a[1].label.localeCompare(b[1].label))
   .map(([id, c]) => [id, c.label] as [string, string]);
 ---
-<Base title="Concierge" description="Tell us about the evening and we suggest a few places to book.">
-  <PageHeader eyebrow="Concierge" title="Where to eat" intro="Tell us about the evening. We suggest a few places, and you book on the venue’s own page." />
+<Base title="Concierge" current="concierge" description="A few questions about the evening, and we suggest five places worth booking, with that day’s hours and the menu price.">
+  <PageHeader eyebrow="Concierge" title="Where shall we go?" intro="A few questions about the evening, and we suggest five places worth booking." />
 
-  <div class="wrap account-body concierge">
+  <section class="why wrap" aria-labelledby="why">
+    <p class="eyebrow">What it is for</p>
+    <h2 class="why-title" id="why">The right table, not the longest list.</h2>
+    <p class="why-lede">Guides tell you which restaurants are good. They don’t tell you which one suits Friday, two of you, an anniversary and a taste for wine. That is what the concierge is for: a short answer to one specific evening.</p>
+    <div class="why-grid">
+      <div>
+        <h3>How we choose</h3>
+        <p>We start from what every guide says and what our members loved, then keep only the places that are open on your day and at your moment. New openings get a fair look too.</p>
+      </div>
+      <div>
+        <h3>What you see</h3>
+        <p>Five places, each with that day’s hours and the menu price. You book on the venue’s own page, directly with the restaurant.</p>
+      </div>
+      <div>
+        <h3>What we are working on</h3>
+        <p>Next is availability: showing where a table is still free, through the venues’ own booking systems. Until then, their booking page has the final word.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap account-body concierge" id="ask">
+    <div class="ask-head">
+      <p class="eyebrow">Ask the concierge</p>
+      <ol class="steps-nav" data-steps-nav hidden>
+        <li data-step-dot="0">The evening</li>
+        <li data-step-dot="1">Where</li>
+        <li data-step-dot="2">When</li>
+      </ol>
+    </div>
     <form class="ask" data-form novalidate>
-      <fieldset>
+      <fieldset data-step="0">
         <legend class="eyebrow">The evening</legend>
         <div class="row">
           <div class="field">
@@ -82,7 +112,7 @@ const cities = [...cityCount.entries()]
         </div>
       </fieldset>
 
-      <fieldset>
+      <fieldset data-step="1">
         <legend class="eyebrow">Where</legend>
         <div class="row where">
           <div class="field grow">
@@ -97,7 +127,7 @@ const cities = [...cityCount.entries()]
         <p class="help" data-near-state hidden></p>
       </fieldset>
 
-      <fieldset>
+      <fieldset data-step="2">
         <legend class="eyebrow">When</legend>
         <div class="row">
           <div class="field">
@@ -121,6 +151,8 @@ const cities = [...cityCount.entries()]
       </fieldset>
 
       <div class="actions">
+        <button class="button quiet" type="button" data-back hidden>Back</button>
+        <button class="button" type="button" data-next hidden>Next</button>
         <button class="button" type="submit" data-submit>Suggest places</button>
         <p class="help" data-who></p>
       </div>
@@ -139,8 +171,25 @@ const cities = [...cityCount.entries()]
 <script is:inline type="application/json" id="concierge-cities" set:html={JSON.stringify(cities).replace(/</g, '\\u003c')}></script>
 
 <style>
-  .concierge { display: grid; gap: 64px; }
+  .concierge { display: grid; gap: 40px; }
   .ask { display: flex; flex-direction: column; gap: 40px; max-width: 960px; }
+  .ask.stepped fieldset > legend { display: none; }
+  .ask.stepped { gap: 32px; }
+
+  .why { padding-top: 88px; padding-bottom: 24px; max-width: 1200px; }
+  .why-title { font-family: var(--display); font-weight: 300; font-size: clamp(32px, 4vw, 52px); line-height: 1.08; letter-spacing: -0.01em; color: var(--green); margin: 12px 0 0; max-width: 18ch; }
+  .why-lede { margin: 22px 0 0; max-width: 56ch; font-size: 19px; line-height: 1.55; color: var(--ink-soft); }
+  .why-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-top: 56px; }
+  .why-grid h3 { font-family: var(--display); font-weight: 400; font-size: 24px; color: var(--green); margin: 0; }
+  .why-grid p { margin: 12px 0 0; font-size: 16px; line-height: 1.6; color: var(--ink-soft); }
+
+  .ask-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 16px 40px; max-width: 960px; border-top: 1px solid var(--rule); padding-top: 48px; }
+  .steps-nav { display: flex; gap: 28px; margin: 0; padding: 0; list-style: none; counter-reset: step; font-size: 14px; color: var(--ink-soft); }
+  .steps-nav li { counter-increment: step; display: flex; align-items: center; gap: 10px; }
+  .steps-nav li::before { content: counter(step); display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--rule); font-size: 13px; }
+  .steps-nav li.on { color: var(--green); font-weight: 600; }
+  .steps-nav li.on::before { background: var(--green); border-color: var(--green); color: var(--ivory); }
+  .steps-nav li.done::before { border-color: var(--green); color: var(--green); }
   fieldset { border: 0; margin: 0; padding: 0; }
   legend { margin-bottom: 16px; }
   .row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
@@ -182,6 +231,10 @@ const cities = [...cityCount.entries()]
   .fine { margin-top: 20px; }
 
   @media (max-width: 760px) {
+    .why { padding-top: 48px; }
+    .why-grid { grid-template-columns: minmax(0, 1fr); gap: 28px; margin-top: 36px; }
+    .ask-head { padding-top: 36px; }
+    .steps-nav { gap: 16px; }
     .row, .row.where { grid-template-columns: minmax(0, 1fr); }
     .near { justify-self: start; }
     .suggestions :global(li) { flex-direction: column; gap: 16px; }
@@ -284,6 +337,50 @@ const cities = [...cityCount.entries()]
     errorBox.textContent = text;
     errorBox.hidden = false;
   }
+
+  // One step at a time once the script runs; without it every question
+  // shows at once and the form still works.
+  const steps = [...form.querySelectorAll<HTMLFieldSetElement>('[data-step]')];
+  const dots = [...document.querySelectorAll<HTMLElement>('[data-step-dot]')];
+  const back = form.querySelector<HTMLButtonElement>('[data-back]')!;
+  const next = form.querySelector<HTMLButtonElement>('[data-next]')!;
+  let step = 0;
+  const showStep = (n: number, focus = true) => {
+    step = n;
+    steps.forEach((f, i) => { f.hidden = i !== n; });
+    dots.forEach((d, i) => {
+      d.classList.toggle('on', i === n);
+      d.classList.toggle('done', i < n);
+      if (i === n) d.setAttribute('aria-current', 'step'); else d.removeAttribute('aria-current');
+    });
+    const last = n === steps.length - 1;
+    back.hidden = n === 0;
+    next.hidden = last;
+    submit.hidden = !last;
+    errorBox.hidden = true;
+    if (focus) steps[n].querySelector<HTMLElement>('select, input')?.focus();
+  };
+  document.querySelector<HTMLElement>('[data-steps-nav]')!.hidden = false;
+  form.classList.add('stepped');
+  showStep(0, false);
+  next.addEventListener('click', () => {
+    if (step === 1) {
+      const text = cityInput.value.trim();
+      if (text && !cityByLabel.has(text.toLowerCase())) {
+        showError('Pick a city from the list, or use “Near me”.');
+        cityInput.focus();
+        return;
+      }
+    }
+    showStep(step + 1);
+  });
+  back.addEventListener('click', () => showStep(step - 1));
+  form.addEventListener('keydown', (e) => {
+    if (e.key === 'Enter' && step < steps.length - 1 && (e.target as HTMLElement).tagName === 'INPUT') {
+      e.preventDefault();
+      next.click();
+    }
+  });
 
   form.addEventListener('submit', async (event) => {
     event.preventDefault();

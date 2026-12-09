@@ -34,5 +34,6 @@ export const SECTIONS = [
   { slug: 'guides', label: 'Guides', nav: true },
   { slug: 'news', label: 'News', nav: true },
   { slug: 'behind-the-pass', label: 'Behind the pass', nav: true },
+  { slug: 'concierge', label: 'Concierge', nav: true },
   { slug: 'trends', label: 'Trends', nav: false },
 ] as const;
