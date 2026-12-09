@@ -1,0 +1,369 @@
+---
+// The concierge on the website (docs/Architecture/CONCIERGE_WEBSITE_
+// AVAILABILITY_PLAN.md). A few questions, then five places, each with that
+// day's service as the venue states it and its menu price, as the app's
+// cards (2026-12-04: why a place was chosen is not printed; it ranks in
+// the background, "dat is juist voor ons op de achtergrond"). Booking
+// happens on the venue's own page; we know nothing about free tables yet,
+// so nothing here says there is one.
+//
+// Signed out: get_concierge_suggestions_public (guides, members' totals
+// for ranking only, ready to go, fresh). Signed in: the app's own
+// get_concierge_suggestions, with friends and the member's own taste.
+// Both apply the same filters (_concierge_candidates, 20261102460000).
+//
+// Not in the navigation and not indexed until the product owner decides
+// where it lives (the plan's decision 3).
+import Base from '../layouts/Base.astro';
+import PageHeader from '../components/PageHeader.astro';
+import { select, selectAll } from '../lib/supabase';
+import '../styles/account.css';
+
+// The moods the app offers, in its order and with its labels
+// (ConciergeMood in lib/features/concierge/concierge_models.dart). The
+// table also holds a_view and dinner_and_room, which the app does not ask.
+const moods = [
+  ['celebrate', 'Celebrate'], ['date_night', 'Date night'], ['cosy_night', 'Cosy night'],
+  ['with_friends', 'With friends'], ['business_lunch', 'Business lunch'], ['long_lunch', 'A long lunch'],
+  ['wine_first', 'Wine first'], ['front_row', 'Chef’s table'], ['historic_setting', 'Historic setting'],
+  ['something_new', 'Something new'], ['easy_weeknight', 'Easy weeknight'], ['late_table', 'Late table'],
+  ['worth_the_journey', 'Worth the journey'], ['cocktails_dance', 'Cocktails & dance'],
+].map(([slug, label]) => ({ slug, label }));
+
+const [families, places] = await Promise.all([
+  select<{ slug: string; name: string }>('cuisine_families', 'select=slug,name&order=display_order'),
+  selectAll<{ city_id: string | null; city_name: string | null; country_name: string | null }>(
+    'restaurants_full', 'select=city_id,city_name,country_name&order=id'),
+]);
+
+// Every city with at least one restaurant, busiest first, as "City, Country".
+const cityCount = new Map<string, { label: string; n: number }>();
+for (const p of places) {
+  if (!p.city_id || !p.city_name) continue;
+  const label = [p.city_name, p.country_name].filter(Boolean).join(', ');
+  const c = cityCount.get(p.city_id) ?? { label, n: 0 };
+  c.n += 1;
+  cityCount.set(p.city_id, c);
+}
+const cities = [...cityCount.entries()]
+  .sort((a, b) => b[1].n - a[1].n || a[1].label.localeCompare(b[1].label))
+  .map(([id, c]) => [id, c.label] as [string, string]);
+---
+<Base title="Concierge" description="Tell us about the evening and we suggest a few places to book." noindex>
+  <PageHeader eyebrow="Concierge" title="Where to eat" intro="Tell us about the evening. We suggest a few places, and you book on the venue’s own page." />
+
+  <div class="wrap account-body concierge">
+    <form class="ask" data-form novalidate>
+      <fieldset>
+        <legend class="eyebrow">The evening</legend>
+        <div class="row">
+          <div class="field">
+            <label for="mood">What is it for?</label>
+            <select id="mood" name="mood">
+              <option value="">Anything goes</option>
+              {moods.map((m) => <option value={m.slug}>{m.label}</option>)}
+            </select>
+          </div>
+          <div class="field">
+            <label for="family">What would you like to eat?</label>
+            <select id="family" name="family">
+              <option value="">Anything</option>
+              {families.map((f) => <option value={f.slug}>{f.name}</option>)}
+            </select>
+          </div>
+          <div class="field">
+            <label for="diet">Diet</label>
+            <select id="diet" name="diet">
+              <option value="">No preference</option>
+              <option value="vegetarian">Vegetarian</option>
+              <option value="vegan">Vegan</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend class="eyebrow">Where</legend>
+        <div class="row where">
+          <div class="field grow">
+            <label for="city">City</label>
+            <input id="city" name="city" list="cities" autocomplete="off" placeholder="Amsterdam, Paris, Antwerp…">
+            <datalist id="cities">
+              {cities.map(([, label]) => <option value={label} />)}
+            </datalist>
+          </div>
+          <button class="button quiet near" type="button" data-near>Near me</button>
+        </div>
+        <p class="help" data-near-state hidden></p>
+      </fieldset>
+
+      <fieldset>
+        <legend class="eyebrow">When</legend>
+        <div class="row">
+          <div class="field">
+            <label for="day">Day</label>
+            <input id="day" name="day" type="date">
+          </div>
+          <div class="field">
+            <span class="label" id="slot-label">Moment</span>
+            <div class="segmented" role="radiogroup" aria-labelledby="slot-label">
+              <label><input type="radio" name="slot" value="lunch"> Lunch</label>
+              <label><input type="radio" name="slot" value="dinner" checked> Dinner</label>
+            </div>
+          </div>
+          <div class="field">
+            <label for="party">People</label>
+            <select id="party" name="party">
+              {[1, 2, 3, 4, 5, 6, 7, 8, 10, 12].map((n) => <option value={n} selected={n === 2}>{n === 12 ? '12 or more' : n}</option>)}
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <div class="actions">
+        <button class="button" type="submit" data-submit>Suggest places</button>
+        <p class="help" data-who></p>
+      </div>
+      <p class="notice error" data-error hidden></p>
+    </form>
+
+    <section class="answers" data-answers hidden aria-live="polite">
+      <h2 class="eyebrow" data-answers-title>Our suggestions</h2>
+      <ol class="saved-list suggestions" data-list></ol>
+      <p class="empty" data-empty hidden>Nothing fits all of that yet. Try another day, a wider area or fewer wishes.</p>
+      <p class="help fine">Times are as each venue publishes them. Whether a table is free, their own booking page will tell you.</p>
+    </section>
+  </div>
+</Base>
+
+<script is:inline type="application/json" id="concierge-cities" set:html={JSON.stringify(cities).replace(/</g, '\\u003c')}></script>
+
+<style>
+  .concierge { display: grid; gap: 64px; }
+  .ask { display: flex; flex-direction: column; gap: 40px; max-width: 960px; }
+  fieldset { border: 0; margin: 0; padding: 0; }
+  legend { margin-bottom: 16px; }
+  .row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+  .row.where { grid-template-columns: minmax(0, 1fr) auto; align-items: end; }
+  .field .label { font-size: 14px; font-weight: 600; }
+  select, input[type='date'] {
+    font: inherit; font-size: 16px; color: var(--green);
+    background: var(--card); border: 1px solid var(--rule); border-radius: 14px;
+    padding: 13px 16px; min-height: 52px; width: 100%;
+  }
+  select:focus, input[type='date']:focus { outline: none; border-color: var(--green); }
+  .segmented { display: flex; gap: 6px; background: var(--paper); border: 1px solid var(--rule); border-radius: 999px; padding: 4px; min-height: 52px; }
+  .segmented label { flex: 1; display: grid; place-items: center; border-radius: 999px; font-size: 15px; cursor: pointer; color: var(--ink-soft); }
+  .segmented input { position: absolute; opacity: 0; pointer-events: none; }
+  .segmented label:has(input:checked) { background: var(--card); color: var(--green); font-weight: 600; box-shadow: 0 1px 4px rgba(14, 33, 28, 0.15); }
+  .segmented label:has(input:focus-visible) { outline: 2px solid var(--gold); outline-offset: 2px; }
+  .near { min-height: 52px; }
+  .actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+  .actions .help a { text-decoration: underline; text-underline-offset: 3px; }
+
+  .answers { max-width: 960px; }
+  .answers h2 { margin-bottom: 20px; }
+    .suggestions :global(li) { align-items: flex-start; gap: 24px; }
+  .suggestions :global(.s-text) { min-width: 0; }
+  .suggestions :global(.s-facts) { font-size: 15px; color: var(--green); margin: 12px 0 0; }
+  .suggestions :global(.book) { flex: none; align-self: center; font-size: 14px; padding: 10px 20px; }
+  .suggestions :global(.book:hover) { text-decoration: none; border-color: var(--green); }
+  .fine { margin-top: 20px; }
+
+  @media (max-width: 760px) {
+    .row, .row.where { grid-template-columns: minmax(0, 1fr); }
+    .near { justify-self: start; }
+    .suggestions :global(li) { flex-direction: column; gap: 16px; }
+    .suggestions :global(.book) { align-self: flex-start; }
+  }
+</style>
+
+<script>
+  import { fullSession, supabase } from '../lib/account/client';
+  import { catalogue, el, starLabel } from '../lib/account/catalogue';
+
+  interface Suggestion {
+    venue_id: string;
+    open_state: string | null;
+    times_kind: string | null;
+    times_from: string | null;
+    times_until: string | null;
+  }
+
+  const form = document.querySelector<HTMLFormElement>('[data-form]')!;
+  const submit = document.querySelector<HTMLButtonElement>('[data-submit]')!;
+  const errorBox = document.querySelector<HTMLElement>('[data-error]')!;
+  const answers = document.querySelector<HTMLElement>('[data-answers]')!;
+  const list = document.querySelector<HTMLOListElement>('[data-list]')!;
+  const empty = document.querySelector<HTMLElement>('[data-empty]')!;
+  const nearState = document.querySelector<HTMLElement>('[data-near-state]')!;
+  const cityInput = form.querySelector<HTMLInputElement>('#city')!;
+  const dayInput = form.querySelector<HTMLInputElement>('#day')!;
+  const cities: [string, string][] = JSON.parse(document.getElementById('concierge-cities')!.textContent || '[]');
+  const cityByLabel = new Map(cities.map(([id, label]) => [label.toLowerCase(), id]));
+
+  const iso = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const today = new Date();
+  dayInput.value = iso(today);
+  dayInput.min = iso(today);
+  dayInput.max = iso(new Date(today.getFullYear() + 1, today.getMonth(), today.getDate() - 1));
+
+  let point: { lat: number; lng: number } | null = null;
+  let signedIn = false;
+
+  // Who is asking: the full concierge for a member, the public one for
+  // everyone else, with one quiet line about the difference.
+  const who = document.querySelector<HTMLElement>('[data-who]')!;
+  fullSession().then((session) => {
+    signedIn = !!session;
+    if (signedIn) {
+      who.textContent = 'Signed in: we also weigh what your friends loved and where you like to dine.';
+    } else {
+      who.append('Members also get what their friends loved. ');
+      const a = el('a', undefined, 'Sign in');
+      a.href = `/account/sign-in?next=${encodeURIComponent('/concierge')}`;
+      who.append(a);
+    }
+  }).catch(() => { /* signed out */ });
+
+  document.querySelector<HTMLButtonElement>('[data-near]')!.addEventListener('click', () => {
+    nearState.hidden = false;
+    if (!('geolocation' in navigator)) { nearState.textContent = 'Your browser doesn’t share a location. Type a city instead.'; return; }
+    nearState.textContent = 'Finding you…';
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        point = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+        cityInput.value = '';
+        nearState.textContent = 'Near you, within 40 km.';
+      },
+      () => { point = null; nearState.textContent = 'We couldn’t find your location. Type a city instead.'; },
+      { timeout: 10000, maximumAge: 300000 },
+    );
+  });
+  cityInput.addEventListener('input', () => {
+    if (cityInput.value && point) { point = null; nearState.hidden = true; }
+  });
+
+  const weekdays = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  const hm = (t: string | null) => (t && t.length >= 5 ? t.slice(0, 5) : t ?? '');
+  const symbols: Record<string, string> = { EUR: '€', GBP: '£', USD: '$', JPY: '¥' };
+  /** "Menus from €105", or "Lunch from €59" when only lunch is priced, as the app (RestaurantPriceBand.headline). */
+  function priceLine(b: { from_amount: number; currency: string; basis_kind: string } | undefined): string | null {
+    if (!b) return null;
+    const amount = Number(b.from_amount);
+    const number = Number.isInteger(amount) ? amount.toFixed(0) : amount.toFixed(2);
+    const symbol = symbols[b.currency] ?? b.currency;
+    return `${b.basis_kind === 'lunch_menu' ? 'Lunch' : 'Menus'} from ${symbol.length === 1 ? symbol + number : `${symbol} ${number}`}`;
+  }
+
+  /** That day's service as the venue states it; never a guess. */
+  function factsLine(s: Suggestion, day: Date): string | null {
+    if (!s.open_state) return null;
+    const name = weekdays[day.getDay()];
+    const from = hm(s.times_from), until = hm(s.times_until);
+    if (s.times_kind === 'hours' && from && until) return `Open ${name} ${from}–${until}`;
+    if (s.times_kind === 'arrival' && from && until && from !== until) return `${name}, arrival ${from}–${until}`;
+    if (s.times_kind === 'arrival' && from && from === until) return `${name}, arrival at ${from}`;
+    if ((s.times_kind === 'arrival' || s.times_kind === 'start') && from) return `${name} from ${from}`;
+    if (s.open_state === 'open') return `Open ${name}`;
+    return `Hours for ${name} not published`;
+  }
+
+  function showError(text: string) {
+    errorBox.textContent = text;
+    errorBox.hidden = false;
+  }
+
+  form.addEventListener('submit', async (event) => {
+    event.preventDefault();
+    errorBox.hidden = true;
+    const data = new FormData(form);
+    const cityText = String(data.get('city') ?? '').trim();
+    const cityId = cityText ? cityByLabel.get(cityText.toLowerCase()) ?? null : null;
+    if (cityText && !cityId) {
+      showError('Pick a city from the list, or use “Near me”.');
+      cityInput.focus();
+      return;
+    }
+    const dayValue = String(data.get('day') ?? '');
+    const day = dayValue ? new Date(`${dayValue}T12:00:00`) : null;
+    const diet = String(data.get('diet') ?? '');
+    const family = String(data.get('family') ?? '');
+    const params = {
+      p_mood: String(data.get('mood') ?? '') || null,
+      p_cuisine_families: family ? [family] : null,
+      p_city_id: cityId,
+      p_lat: !cityId && point ? point.lat : null,
+      p_lng: !cityId && point ? point.lng : null,
+      p_radius_km: 40,
+      p_vegetarian: diet === 'vegetarian' ? true : null,
+      p_vegan: diet === 'vegan' ? true : null,
+      p_limit: 5,
+      p_date: dayValue || null,
+      p_slot: String(data.get('slot') ?? 'dinner'),
+      p_party_size: Number(data.get('party') ?? 2),
+    };
+
+    submit.disabled = true;
+    submit.textContent = 'Looking…';
+    try {
+      const fn = signedIn ? 'get_concierge_suggestions' : 'get_concierge_suggestions_public';
+      const { data: rows, error } = await supabase().rpc(fn, params);
+      if (error) throw error;
+      const suggestions = (rows ?? []) as Suggestion[];
+      const ids = suggestions.map((s) => s.venue_id);
+      const [cat, links, bands] = await Promise.all([
+        catalogue(ids),
+        ids.length
+          ? supabase().from('restaurants').select('id, booking_url, website_url').in('id', ids)
+          : Promise.resolve({ data: [] as { id: string; booking_url: string | null; website_url: string | null }[] }),
+        ids.length
+          ? supabase().from('restaurant_price_bands').select('restaurant_id, from_amount, currency, basis_kind').in('restaurant_id', ids)
+          : Promise.resolve({ data: [] as { restaurant_id: string; from_amount: number; currency: string; basis_kind: string }[] }),
+      ]);
+      const linkById = new Map((links.data ?? []).map((l) => [l.id, l]));
+      const bandById = new Map((bands.data ?? []).map((b) => [b.restaurant_id, b]));
+
+      list.replaceChildren();
+      let shown = 0;
+      for (const s of suggestions) {
+        const known = cat.r[s.venue_id];
+        if (!known) continue; // newer than this build: no page to link yet
+        const [slug, name, place, stars] = known;
+        const li = el('li');
+        const text = el('div', 's-text');
+        const title = el('p', 'saved-name');
+        const a = el('a', undefined, name);
+        a.href = `/restaurants/${slug}`;
+        title.append(a);
+        const meta = el('p', 'saved-meta');
+        const st = starLabel(stars);
+        if (st) meta.append(el('span', 'gold', st), ' ');
+        meta.append(place);
+        text.append(title, meta);
+        const facts = [day ? factsLine(s, day) : null, priceLine(bandById.get(s.venue_id))].filter(Boolean).join(' · ');
+        if (facts) text.append(el('p', 's-facts', facts));
+        li.append(text);
+        const link = linkById.get(s.venue_id);
+        const href = link?.booking_url || link?.website_url;
+        if (href && /^https?:\/\//.test(href)) {
+          const book = el('a', 'button quiet book', link?.booking_url ? 'Book on their site' : 'Visit their site');
+          book.href = href;
+          book.target = '_blank';
+          book.rel = 'noopener';
+          li.append(book);
+        }
+        list.append(li);
+        shown += 1;
+      }
+      empty.hidden = shown > 0;
+      answers.hidden = false;
+      answers.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    } catch {
+      showError('The concierge couldn’t answer just now. Please try again.');
+    } finally {
+      submit.disabled = false;
+      submit.textContent = 'Suggest places';
+    }
+  });
+</script>

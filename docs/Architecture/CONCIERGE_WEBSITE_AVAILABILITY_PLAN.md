@@ -1,7 +1,10 @@
 # The concierge on the website, then availability
 
-Status: **plan, nothing built.** Written 2026-12-09; the public variant
-decided the same day. Builds on
+Status: **phase 1 built, not applied.** Written 2026-12-09; the public
+variant decided the same day; migration `20261102460000` and the page
+`site-next/src/pages/concierge.astro` prepared and tested locally the
+same day (`docs/Plannnig/CHANGELOG.md`). Production needs the migration
+applied before the page is merged, or the page cannot answer. Builds on
 `docs/Architecture/CONCIERGE_PLAN.md` (the algorithm and its foundation,
 on production since 2026-12-04) and does not change it.
 
@@ -78,8 +81,10 @@ version is about booking: a day, lunch or dinner, and the party size.
 - a restaurant with no known hours stays in and is marked `unknown`,
   **never guessed open**.
 
-Each suggestion shows that day's service as we know it ("Dinner from
-19:00") and one button: book on the venue's own page. Not "available",
+Each suggestion shows that day's service as we know it ("Open Friday
+19:00–22:00") and the menu price, like the app's cards since
+2026-12-04 (no reason line: the ranking stays in the background), and
+one button: book on the venue's own page. Not "available",
 not "tables free": we do not know that yet, and the screen must not
 suggest it.
 
@@ -153,7 +158,7 @@ at 10, the radius at 100 km, and the query timed on production data as
 ships. If it turns out slow, the website can call it through a cached
 function instead of directly.
 
-**Signing in from the suggestions:** under the suggestions a quiet line
+**Signing in from the suggestions:** beside the button a quiet line
 says that signed-in members also get what their friends loved. The
 concierge stays useful without an account and becomes a reason to join.
 
