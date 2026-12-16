@@ -1,9 +1,11 @@
 ---
 // One visit or stay from the Passport, to look at: the date, the award as
 // it was then, the member's ratings, notes, wines and photos, as the app's
-// VisitDetailScreen / StayDetailScreen show them. Editing, deleting,
-// adding photos and changing who sees it stay in the app. The visit's id
-// comes in the query string; RLS returns it only to its owner.
+// VisitDetailScreen / StayDetailScreen show them, and since phase 3 of
+// WEB_MEMBER_TOOLS_PLAN.md the app's owner actions: Edit (the log flow in
+// edit mode), Make private / visible to friends, Delete, and photos and
+// wines added or removed in place. The visit's id comes in the query
+// string; RLS returns it only to its owner.
 import Base from '../../layouts/Base.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import '../../styles/account.css';
@@ -15,7 +17,13 @@ import '../../styles/account.css';
     <p class="empty" data-loading>Loading…</p>
     <p class="notice error" data-error hidden>This visit couldn’t be found in your Passport.</p>
 
+    <p class="notice ok" data-saved role="status" hidden></p>
     <article class="visit" data-visit hidden>
+      <div class="owner" data-owner>
+        <a class="pill-link" data-edit href="#">Edit visit</a>
+        <button type="button" class="text-link" data-visibility-toggle></button>
+        <button type="button" class="text-link danger" data-delete></button>
+      </div>
       <p class="eyebrow" data-kind></p>
       <p class="when" data-when></p>
       <p class="award" data-award hidden></p>
@@ -37,18 +45,47 @@ import '../../styles/account.css';
         <p class="notes" data-notes></p>
       </section>
 
+      <p class="companions" data-companions hidden></p>
+
       <section data-wines-section hidden>
-        <h2 class="eyebrow">Wines</h2>
+        <h2 class="eyebrow">What we drank</h2>
         <ul class="wines"></ul>
+        <details class="wine-form" data-wine-form>
+          <summary class="text-link">Add a wine</summary>
+          <div class="wf-grid">
+            <label>Producer<input maxlength="120" data-w="producer" /></label>
+            <label>Wine<input maxlength="120" data-w="wine_name" /></label>
+            <label>Year<input inputmode="numeric" maxlength="4" data-w="vintage" /></label>
+            <label>Size<select data-w="bottle_size"><option value="">Not set</option><option value="glass">Glass</option><option value="half">Half</option><option value="bottle">Bottle</option><option value="magnum">Magnum</option><option value="other">Other</option></select></label>
+            <label>How was it?<select data-w="verdict"><option value="">Not set</option><option value="again">Would drink again</option><option value="fine">It was fine</option><option value="not_for_me">Not for me</option></select></label>
+            <label>Note<input maxlength="280" data-w="tasting_note" placeholder="A line to remember it by" /></label>
+          </div>
+          <label class="check"><input type="checkbox" data-w="non_vintage" /> No year</label>
+          <p class="notice error" data-wine-error hidden></p>
+          <button type="button" class="button quiet" data-wine-add>Add</button>
+        </details>
       </section>
 
-      <section data-photos-section hidden>
+      <section data-photos-section>
         <h2 class="eyebrow">Photos</h2>
         <div class="photos"></div>
+        <p class="help" data-photos-empty hidden></p>
+        <button type="button" class="button quiet" data-photo-pick>Add photos</button>
+        <input type="file" accept="image/*" multiple hidden data-photo-file />
+        <p class="notice error" data-photo-error hidden></p>
       </section>
 
       <p class="help foot" data-visibility></p>
     </article>
+
+    <dialog class="confirm" data-confirm>
+      <h2 data-confirm-title></h2>
+      <p data-confirm-text></p>
+      <div class="confirm-actions">
+        <button type="button" class="button quiet" data-confirm-no>Cancel</button>
+        <button type="button" class="button danger-button" data-confirm-yes></button>
+      </div>
+    </dialog>
   </div>
 </Base>
 
@@ -74,6 +111,28 @@ import '../../styles/account.css';
   .photos :global(a) { display: block; aspect-ratio: 4 / 3; overflow: hidden; border-radius: 6px; background: var(--placeholder); }
   .photos :global(img) { width: 100%; height: 100%; object-fit: cover; }
   .foot { margin-top: 36px; }
+  .owner { display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; margin-bottom: 28px; padding-bottom: 20px; border-bottom: 1px solid var(--rule); }
+  .pill-link { background: var(--green); color: var(--ivory); border-radius: 999px; padding: 11px 22px; font-size: 14px; font-weight: 600; }
+  .pill-link:hover { text-decoration: none; opacity: 0.9; }
+  .text-link, .wine-form summary { font: inherit; font-size: 14px; background: none; border: 0; padding: 0; color: var(--ink-soft); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+  .text-link.danger { color: #8E2F1C; }
+  .companions { margin: 24px 0 0; font-size: 15px; color: var(--ink-soft); }
+  .wines :global(li) { display: flex; justify-content: space-between; gap: 16px; align-items: baseline; }
+  .wine-form { margin-top: 14px; display: flex; flex-direction: column; gap: 12px; }
+  .wine-form summary { list-style: none; margin-bottom: 12px; }
+  .wf-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 12px; margin-bottom: 10px; }
+  .wf-grid label { display: flex; flex-direction: column; gap: 4px; font-size: 13px; font-weight: 600; }
+  .wf-grid input, .wf-grid select { font: inherit; font-size: 15px; font-weight: 400; color: var(--green); background: var(--card); border: 1px solid var(--rule); border-radius: 10px; padding: 9px 11px; }
+  .check { display: flex; gap: 8px; align-items: center; font-size: 14px; margin-bottom: 10px; }
+  .photos :global(.ph) { position: relative; }
+  .photos :global(.ph-x) { position: absolute; top: 6px; right: 6px; width: 30px; height: 30px; border-radius: 50%; border: 0; background: rgba(14, 33, 28, 0.72); color: #fff; font-size: 16px; cursor: pointer; }
+  [data-photo-pick] { margin-top: 14px; }
+  .confirm { border: 0; border-radius: 22px; padding: 28px; max-width: 460px; background: var(--ivory); color: var(--green); }
+  .confirm::backdrop { background: rgba(14, 33, 28, 0.5); }
+  .confirm h2 { font-family: var(--display); font-weight: 400; font-size: 26px; margin: 0 0 10px; }
+  .confirm p { margin: 0; color: var(--ink-soft); line-height: 1.55; white-space: pre-line; }
+  .confirm-actions { display: flex; justify-content: flex-end; gap: 12px; margin-top: 22px; }
+  .danger-button { background: #8E2F1C; border-color: #8E2F1C; }
 </style>
 
 <script>
@@ -82,6 +141,28 @@ import '../../styles/account.css';
   import { catalogue, el } from '../../lib/account/catalogue';
   import { MONTHS_LONG } from '../../lib/event-dates';
   import { venuesById } from '../../lib/account/data';
+  import {
+    addVisitPhoto, addWine, companions, deletePhoto, deleteVisit, joinNames, removeWine, setVisitVisibility, vintageProblem, visitPhotos, visitWines,
+    wineIsEmpty, type Photo, type Wine,
+  } from '../../lib/account/visit-write';
+
+  function confirmDialog(title: string, text: string, yes: string): Promise<boolean> {
+    const d = document.querySelector<HTMLDialogElement>('[data-confirm]')!;
+    d.querySelector('[data-confirm-title]')!.textContent = title;
+    d.querySelector('[data-confirm-text]')!.textContent = text;
+    d.querySelector('[data-confirm-yes]')!.textContent = yes;
+    return new Promise((resolve) => {
+      let answer = false;
+      const yesB = d.querySelector<HTMLButtonElement>('[data-confirm-yes]')!;
+      const noB = d.querySelector<HTMLButtonElement>('[data-confirm-no]')!;
+      const onYes = () => { answer = true; d.close(); };
+      const onNo = () => d.close();
+      yesB.addEventListener('click', onYes);
+      noB.addEventListener('click', onNo);
+      d.addEventListener('close', () => { yesB.removeEventListener('click', onYes); noB.removeEventListener('click', onNo); resolve(answer); }, { once: true });
+      d.showModal();
+    });
+  }
 
   const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
   const MENU: Record<string, string> = { tasting_menu: 'Tasting menu', a_la_carte: 'À la carte', both: 'Both' };
@@ -149,30 +230,138 @@ import '../../styles/account.css';
         $('[data-notes-section]').hidden = false;
       }
 
-      for (const w of v.wines) {
-        const li = el('li');
-        li.append(el('p', 'wine', [w.producer, w.wine_name].filter(Boolean).join(', ')));
-        const meta = [w.non_vintage ? 'NV' : w.vintage ? String(w.vintage) : null, w.bottle_size ? SIZE[w.bottle_size] : null].filter(Boolean).join(' · ');
-        if (meta) li.append(el('p', 'wine-meta', meta));
-        $('.wines').append(li);
-      }
-      $('[data-wines-section]').hidden = v.wines.length === 0;
+      const noun = hotel ? 'stay' : 'visit';
+      const Noun = hotel ? 'Stay' : 'Visit';
 
-      for (const p of v.photos) {
-        const a = el('a');
-        a.href = p.url;
-        a.target = '_blank';
-        a.rel = 'noopener';
-        const img = el('img');
-        img.src = p.url;
-        img.alt = p.caption ?? `Photo from ${name}`;
-        img.loading = 'lazy';
-        a.append(img);
-        $('.photos').append(a);
+      // Saved, from the log flow.
+      const saved = new URLSearchParams(location.search).get('saved');
+      if (saved) {
+        $('[data-saved]').textContent = saved === 'updated' ? `${Noun} updated.`
+          : saved === 'photos' ? `${Noun} saved, but some photos could not be uploaded.`
+          : saved === 'wines' ? `${Noun} saved, but some wines could not be added.` : `${Noun} saved`;
+        $('[data-saved]').hidden = false;
+        history.replaceState(null, '', `/account/visit?id=${v.id}`);
       }
-      $('[data-photos-section]').hidden = v.photos.length === 0;
 
-      $('[data-visibility]').textContent = `${v.visibility === 'friends' ? 'Visible to your friends.' : 'Only you can see this.'} To edit it, add photos or change who sees it, open it in the Mantelier app.`;
+      // Owner actions (RLS returned this visit only because it is theirs).
+      $<HTMLAnchorElement>('[data-edit]').href = `/account/log-visit?edit=${v.id}`;
+      $('[data-edit]').textContent = `Edit ${noun}`;
+      let visibility = v.visibility;
+      const showVisibility = () => {
+        $('[data-visibility-toggle]').textContent = visibility === 'friends' ? 'Make private' : 'Make visible to friends';
+        $('[data-visibility]').textContent = visibility === 'friends' ? 'Visible to friends' : 'Private';
+      };
+      showVisibility();
+      $('[data-visibility-toggle]').addEventListener('click', async () => {
+        const next = visibility === 'friends' ? 'private' : 'friends';
+        try {
+          await setVisitVisibility(v.id, next);
+          visibility = next;
+          showVisibility();
+          $('[data-saved]').textContent = next === 'friends' ? `Friends can now see this ${noun}.` : `This ${noun} is private again.`;
+          $('[data-saved]').hidden = false;
+        } catch {
+          $('[data-saved]').textContent = 'Could not update. Please try again.';
+          $('[data-saved]').hidden = false;
+        }
+      });
+      $('[data-delete]').textContent = `Delete ${noun}`;
+      $('[data-delete]').addEventListener('click', async () => {
+        const ok = await confirmDialog(`Delete this ${noun}?`,
+          `This will permanently remove:\n• this ${noun}\n• its ratings\n• notes\n• photos linked to this ${noun}\n\nOther ${noun}s ${hotel ? 'at this hotel' : 'to this restaurant'} will NOT be affected.`,
+          `Delete ${noun}`);
+        if (!ok) return;
+        try { await deleteVisit(v.id); location.href = '/account/passport'; }
+        catch { $('[data-saved]').textContent = `Could not delete ${noun}. Please try again.`; $('[data-saved]').hidden = false; }
+      });
+
+      // Who you were with (restaurants; edited in the log flow).
+      if (!hotel) {
+        const people = await companions(v.id).catch(() => []);
+        if (people.length) {
+          const waiting = people.filter((c) => c.status === 'pending').length;
+          $('[data-companions]').textContent = `With ${joinNames(people.map((c) => c.name))}.${waiting ? ` ${waiting === 1 ? 'One friend has' : `${waiting} friends have`} not confirmed yet.` : ''}`;
+          $('[data-companions]').hidden = false;
+        }
+      }
+
+      // Wines: restaurants only, added and removed in place.
+      const drawWines = async () => {
+        const list = await visitWines(v.id).catch(() => [] as Wine[]);
+        const ul = $('.wines');
+        ul.replaceChildren(...list.map((w) => {
+          const li = el('li');
+          const text = el('div');
+          text.append(el('p', 'wine', [w.producer, w.wine_name].filter(Boolean).join(', ') || (w.non_vintage ? 'No year' : String(w.vintage ?? ''))));
+          const meta = [w.non_vintage ? 'NV' : w.vintage ? String(w.vintage) : null, w.bottle_size ? SIZE[w.bottle_size] : null].filter(Boolean).join(' · ');
+          if (meta) text.append(el('p', 'wine-meta', meta));
+          const rm = el('button', 'text-link', 'Remove this wine');
+          rm.type = 'button';
+          rm.addEventListener('click', async () => { await removeWine(w.id!).catch(() => {}); await drawWines(); });
+          li.append(text, rm);
+          return li;
+        }));
+        return list.length;
+      };
+      if (!hotel) {
+        await drawWines();
+        $('[data-wines-section]').hidden = false;
+        const f = (k: string) => document.querySelector<HTMLInputElement>(`[data-w="${k}"]`)!;
+        $('[data-wine-add]').addEventListener('click', async () => {
+          const err = $('[data-wine-error]');
+          const year = f('vintage').value.trim() ? Number(f('vintage').value) : null;
+          const wine: Wine = {
+            producer: f('producer').value, wine_name: f('wine_name').value, vintage: Number.isFinite(year) ? year : null, non_vintage: f('non_vintage').checked,
+            bottle_size: (document.querySelector<HTMLSelectElement>('[data-w="bottle_size"]')!.value || null),
+            verdict: (document.querySelector<HTMLSelectElement>('[data-w="verdict"]')!.value || null), tasting_note: f('tasting_note').value,
+          };
+          const problem = vintageProblem(wine.vintage) ?? (wineIsEmpty(wine) ? 'Fill in what you remember. All of it is optional.' : null);
+          if (problem) { err.textContent = problem; err.hidden = false; return; }
+          try {
+            const n = $('.wines').children.length;
+            await addWine(v.id, wine, n);
+            err.hidden = true;
+            ['producer', 'wine_name', 'vintage', 'tasting_note'].forEach((k) => { f(k).value = ''; });
+            f('non_vintage').checked = false;
+            await drawWines();
+          } catch (x) { err.textContent = x instanceof Error ? x.message : 'Could not save that. Please try again.'; err.hidden = false; }
+        });
+      }
+
+      // Photos: added and deleted in place.
+      const drawPhotos = async () => {
+        const list = await visitPhotos(v.id).catch(() => [] as Photo[]);
+        $('.photos').replaceChildren(...list.map((p) => {
+          const box = el('div', 'ph');
+          const a = el('a');
+          if (p.url) { a.href = p.url; a.target = '_blank'; a.rel = 'noopener'; const img = el('img'); img.src = p.url; img.alt = `Photo from ${name}`; img.loading = 'lazy'; a.append(img); }
+          const x = el('button', 'ph-x', '×');
+          x.type = 'button';
+          x.setAttribute('aria-label', 'Delete photo');
+          x.addEventListener('click', async () => {
+            if (!(await confirmDialog('Delete photo?', 'This photo will be permanently removed.', 'Delete'))) return;
+            try { await deletePhoto(p); await drawPhotos(); } catch (e) { $('[data-photo-error]').textContent = e instanceof Error ? e.message : 'Could not delete photo. Please try again.'; $('[data-photo-error]').hidden = false; }
+          });
+          box.append(a, x);
+          return box;
+        }));
+        $('[data-photos-empty]').textContent = `No photos from this ${noun} yet.`;
+        $('[data-photos-empty]').hidden = list.length > 0;
+        $('[data-photo-pick]').textContent = list.length ? 'Add more photos' : 'Add photos';
+      };
+      await drawPhotos();
+      const file = $<HTMLInputElement>('[data-photo-file]');
+      $('[data-photo-pick]').addEventListener('click', () => file.click());
+      file.addEventListener('change', async () => {
+        const chosen = [...(file.files ?? [])];
+        file.value = '';
+        let failed = 0;
+        $('[data-photo-error]').hidden = true;
+        for (const f of chosen) { try { await addVisitPhoto(v.id, v.entity_type, v.entity_id, f); } catch { failed++; } }
+        if (failed) { $('[data-photo-error]').textContent = failed === chosen.length ? 'Could not upload photos. Please try again.' : 'Some photos could not be uploaded.'; $('[data-photo-error]').hidden = false; }
+        await drawPhotos();
+      });
+
       $('[data-visit]').hidden = false;
     } catch {
       $('[data-error]').hidden = false;

@@ -39,6 +39,8 @@ const { type, id, appLabel, variant = 'outline', event } = Astro.props;
     <button type="button" class="pill" data-wishlist aria-pressed="false">Add to wishlist</button>
     {type === 'restaurant' && <button type="button" class="pill" data-follow aria-pressed="false">Follow</button>}
     {type === 'restaurant' && <button type="button" class="pill" data-add-list>Add to a list</button>}
+    {type === 'restaurant' && <a class="pill" href={`/account/log-visit?type=restaurant&id=${id}`}>Log a visit</a>}
+    {type === 'event' && <a class="pill" data-passport hidden href={`/account/attended?event=${id}`}>Add to Passport</a>}
     <span class="error" data-save-error hidden>That didn’t save. Please try again.</span>
     <span class="added" data-added role="status" hidden></span>
   </div>
@@ -79,6 +81,7 @@ const { type, id, appLabel, variant = 'outline', event } = Astro.props;
     color: var(--green);
     cursor: pointer;
   }
+  a.pill { display: inline-block; text-decoration: none; }
   .pill[aria-pressed='true'] { background: var(--green); color: var(--ivory); }
   .pill:disabled { opacity: 0.55; cursor: default; }
   .error { font-size: 12px; color: #6E2B1A; }
@@ -149,6 +152,14 @@ const { type, id, appLabel, variant = 'outline', event } = Astro.props;
     intent = current;
     showIntent();
     if (intents) intents.hidden = !canAttend;
+    // After the event: Add to Passport, or In your Passport when confirmed.
+    const passport = box.querySelector<HTMLAnchorElement>('[data-passport]');
+    if (passport && ends && data.eventHasEnded(ends)) {
+      const { myAttendance } = await import('../lib/account/visit-write');
+      const mine = await myAttendance(id).catch(() => null);
+      passport.textContent = mine ? 'In your Passport' : 'Add to Passport';
+      passport.hidden = false;
+    }
     box.querySelector<HTMLElement>('[data-signed-out]')!.hidden = true;
     box.querySelector<HTMLElement>('[data-signed-in]')!.hidden = false;
 

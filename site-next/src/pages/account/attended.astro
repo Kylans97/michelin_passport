@@ -1,0 +1,220 @@
+---
+// An event in the Passport, as the app's attendance flow: once an event
+// has ended, a member who was Going is asked "Did you make it?" for 30
+// days; anyone else can Add to Passport. Confirming writes
+// event_confirmed_attendance, which is the event's stamp; then the
+// details (rating, would you recommend, notes, up to 6 photos), and
+// Remove from Passport. Nothing is offered before the event has ended.
+import Base from '../../layouts/Base.astro';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+---
+<Base title="Your evening" description="An event in your Mantelier Passport." noindex>
+  <header class="ve-head">
+    <div class="wrap ve-head-inner">
+      <p class="ve-back"><a href="/account/events">Your events</a></p>
+      <h1 class="ve-title" data-name>Your evening</h1>
+      <p class="ve-intro" data-when></p>
+    </div>
+  </header>
+
+  <div class="wrap ve-body" data-ve-body>
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-error hidden>This event couldn’t be found.</p>
+    <p class="notice" data-not-yet hidden>You can add this event to your Passport once it has ended.</p>
+
+    <section class="ve-card" data-ask hidden>
+      <h2>Did you make it?</h2>
+      <div class="ve-actions">
+        <button type="button" class="ve-button" data-yes>Yes</button>
+        <button type="button" class="ve-button quiet" data-no>No</button>
+        <a class="ve-link" href="/account/events">Not now</a>
+      </div>
+    </section>
+
+    <section class="ve-card" data-add hidden>
+      <h2>Were you there?</h2>
+      <div class="ve-actions"><button type="button" class="ve-button" data-manual>Add to Passport</button></div>
+    </section>
+
+    <div class="ve-stack" data-details hidden>
+      <p class="notice ok" data-in role="status">In your Passport</p>
+      <section class="ve-card">
+        <h2>Your rating</h2>
+        <div class="at-meter" data-meter role="group" aria-label="Your rating"></div>
+        <p class="ve-hint" data-rating-text>Not rated</p>
+      </section>
+      <section class="ve-card">
+        <h2>Would you recommend this event?</h2>
+        <div class="ve-chips" data-recommend>
+          <button type="button" aria-pressed="false" data-key="yes">Yes</button>
+          <button type="button" aria-pressed="false" data-key="no">No</button>
+        </div>
+      </section>
+      <section class="ve-card">
+        <h2>Photos</h2>
+        <div class="at-thumbs" data-thumbs></div>
+        <p class="ve-hint" data-photo-note></p>
+        <div class="ve-actions"><button type="button" class="ve-button quiet" data-photo-pick>Add photos</button></div>
+        <input type="file" accept="image/*" multiple hidden data-photo-file />
+      </section>
+      <section class="ve-card">
+        <h2>Notes</h2>
+        <textarea class="ve-input" rows="3" maxlength="280" data-notes placeholder="A short note for yourself (optional)"></textarea>
+      </section>
+      <p class="ve-error" data-save-error hidden></p>
+      <div class="ve-actions">
+        <button type="button" class="ve-button" data-save>Save</button>
+        <button type="button" class="ve-link danger" data-remove>Remove from Passport</button>
+      </div>
+    </div>
+
+    <dialog class="ve-confirm" data-confirm>
+      <h2>Remove from Passport?</h2>
+      <p>This removes your confirmed attendance, rating, notes and photos for this event. This cannot be undone.</p>
+      <div class="ve-actions">
+        <button class="ve-button quiet" type="button" data-cancel>Cancel</button>
+        <button class="ve-button" type="button" data-remove-yes>Remove</button>
+      </div>
+    </dialog>
+  </div>
+</Base>
+
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { eventHasEnded, myIntent, publishedEvents, removeIntent } from '../../lib/account/data';
+  import { formatDateRange } from '../../lib/event-dates';
+  import { toast } from '../../lib/account/venue-page';
+  import {
+    ATTENDANCE_PHOTO_MAX, addAttendancePhoto, attendancePhotos, confirmAttendance, deletePhoto, myAttendance, removeAttendance, updateAttendance,
+    type Attendance, type Photo,
+  } from '../../lib/account/visit-write';
+
+  const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
+  const eventId = new URLSearchParams(location.search).get('event') ?? '';
+  const DAY = 86_400_000;
+
+  async function main() {
+    const session = await requireSession();
+    const userId = session.user.id;
+    const e = (await publishedEvents([eventId]).catch(() => []))[0] as { id: string; name: string; start_date: string; end_date: string; end_at: string | null; timezone: string | null; cancelled_at: string | null; city: string | null } | undefined;
+    $('[data-loading]').hidden = true;
+    if (!e) { $('[data-error]').hidden = false; return; }
+    $('[data-name]').textContent = e.name;
+    document.title = `${e.name} · Mantelier`;
+    $('[data-when]').textContent = [formatDateRange({ startDate: e.start_date, endDate: e.end_date }), e.city].filter(Boolean).join(' · ');
+
+    let attendance: Attendance | null = await myAttendance(eventId).catch(() => null);
+    const ended = eventHasEnded({ endAt: e.end_at, endDate: e.end_date, timezone: e.timezone });
+    if (!attendance && (e.cancelled_at || !ended)) { $('[data-not-yet]').hidden = false; return; }
+
+    let rating: number | null = null;
+    let recommend: boolean | null = null;
+    const drawMeter = () => {
+      const box = $('[data-meter]');
+      box.replaceChildren();
+      for (let n = 1; n <= 10; n++) {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'at-pill';
+        b.textContent = String(n);
+        b.setAttribute('aria-pressed', String(rating === n));
+        b.addEventListener('click', () => { rating = rating === n ? null : n; drawMeter(); });
+        box.append(b);
+      }
+      $('[data-rating-text]').textContent = rating == null ? 'Not rated' : `${rating}/10`;
+    };
+    const drawRecommend = () => $('[data-recommend]').querySelectorAll<HTMLButtonElement>('button').forEach((b) =>
+      b.setAttribute('aria-pressed', String(recommend === (b.dataset.key === 'yes'))));
+    $('[data-recommend]').querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.addEventListener('click', () => {
+      const v = b.dataset.key === 'yes';
+      recommend = recommend === v ? null : v;
+      drawRecommend();
+    }));
+
+    const drawPhotos = async () => {
+      const list = await attendancePhotos(attendance!.id).catch(() => [] as Photo[]);
+      $('[data-thumbs]').replaceChildren(...list.map((p) => {
+        const box = document.createElement('div');
+        box.className = 'at-thumb';
+        if (p.url) { const img = document.createElement('img'); img.src = p.url; img.alt = ''; box.append(img); }
+        const x = document.createElement('button');
+        x.type = 'button'; x.className = 'at-x'; x.textContent = '×'; x.setAttribute('aria-label', 'Delete photo');
+        x.addEventListener('click', async () => { await deletePhoto(p).catch(() => {}); await drawPhotos(); });
+        box.append(x);
+        return box;
+      }));
+      $('[data-photo-pick]').hidden = list.length >= ATTENDANCE_PHOTO_MAX;
+      $('[data-photo-note]').textContent = list.length >= ATTENDANCE_PHOTO_MAX ? 'Maximum 6 photos' : '';
+      return list.length;
+    };
+
+    const showDetails = async (a: Attendance) => {
+      attendance = a;
+      rating = a.rating;
+      recommend = a.would_recommend;
+      $<HTMLTextAreaElement>('[data-notes]').value = a.comment ?? '';
+      $('[data-ask]').hidden = true;
+      $('[data-add]').hidden = true;
+      $('[data-details]').hidden = false;
+      drawMeter();
+      drawRecommend();
+      await drawPhotos();
+    };
+
+    if (attendance) {
+      await showDetails(attendance);
+    } else {
+      const intent = await myIntent(userId, eventId).catch(() => null);
+      const endMs = e.end_at ? new Date(e.end_at).getTime() : new Date(`${e.end_date}T23:59:59`).getTime();
+      const prompt = intent === 'going' && Date.now() - endMs <= 30 * DAY;
+      $('[data-ask]').hidden = !prompt;
+      $('[data-add]').hidden = prompt;
+    }
+
+    const confirm = async (source: 'post_event_prompt' | 'manual') => {
+      try { await showDetails(await confirmAttendance(eventId, source)); toast('In your Passport'); }
+      catch (x) { $('[data-save-error]').textContent = x instanceof Error ? x.message : 'Could not update. Please try again.'; $('[data-save-error]').hidden = false; }
+    };
+    $('[data-yes]').addEventListener('click', () => confirm('post_event_prompt'));
+    $('[data-manual]').addEventListener('click', () => confirm('manual'));
+    $('[data-no]').addEventListener('click', async () => { await removeIntent(userId, eventId).catch(() => {}); location.href = '/account/events'; });
+
+    const file = $<HTMLInputElement>('[data-photo-file]');
+    $('[data-photo-pick]').addEventListener('click', () => file.click());
+    file.addEventListener('change', async () => {
+      const chosen = [...(file.files ?? [])];
+      file.value = '';
+      const have = $('[data-thumbs]').children.length;
+      const room = Math.max(0, ATTENDANCE_PHOTO_MAX - have);
+      for (const f of chosen.slice(0, room)) await addAttendancePhoto(attendance!.id, eventId, f).catch(() => {});
+      await drawPhotos();
+      if (chosen.length > room) toast(`Only ${room} of ${chosen.length} photos were added. Maximum 6 photos per event.`);
+    });
+
+    $('[data-save]').addEventListener('click', async () => {
+      $('[data-save-error]').hidden = true;
+      try { await updateAttendance(attendance!.id, { rating, comment: $<HTMLTextAreaElement>('[data-notes]').value, would_recommend: recommend }); toast('Saved.'); }
+      catch (x) { $('[data-save-error]').textContent = x instanceof Error ? x.message : 'Could not update. Please try again.'; $('[data-save-error]').hidden = false; }
+    });
+    const dialog = $<HTMLDialogElement>('[data-confirm]');
+    $('[data-remove]').addEventListener('click', () => dialog.showModal());
+    $('[data-cancel]').addEventListener('click', () => dialog.close());
+    $('[data-remove-yes]').addEventListener('click', async () => {
+      dialog.close();
+      try { await removeAttendance(attendance!.id); location.href = '/account/events'; }
+      catch { $('[data-save-error]').textContent = 'Could not update. Please try again.'; $('[data-save-error]').hidden = false; }
+    });
+  }
+  main();
+</script>
+
+<style>
+  .at-meter { display: flex; flex-wrap: wrap; gap: 6px; }
+  .at-meter :global(.at-pill) { min-width: 40px; height: 40px; border-radius: 999px; border: 1px solid var(--rule); background: var(--ivory); color: var(--green); font: inherit; font-size: 14px; cursor: pointer; }
+  .at-meter :global(.at-pill[aria-pressed='true']) { background: var(--green); color: var(--ivory); border-color: var(--green); }
+  .at-thumbs { display: flex; flex-wrap: wrap; gap: 10px; }
+  .at-thumbs :global(.at-thumb) { position: relative; width: 96px; height: 96px; border-radius: 10px; overflow: hidden; background: var(--placeholder); }
+  .at-thumbs :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .at-thumbs :global(.at-x) { position: absolute; top: 4px; right: 4px; width: 28px; height: 28px; border-radius: 50%; border: 0; background: rgba(14, 33, 28, 0.7); color: #fff; cursor: pointer; }
+</style>

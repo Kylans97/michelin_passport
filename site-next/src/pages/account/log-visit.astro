@@ -1,0 +1,486 @@
+---
+// Log a visit or a stay, as the app's AddVisitFlow: where you went (by
+// search, or from your wishlist), then the date, the scores, the menu,
+// who sees it, who you were with, a note, the wines and photos, under the
+// stamp it will press. ?type=&id= opens at the second step; ?edit= edits
+// a visit (date, scores, menu, who sees it, note; wines and photos are
+// kept on the visit's own page, as in the app). After a new restaurant
+// visit, the app's one question about the evening.
+import Base from '../../layouts/Base.astro';
+import { BOTTLE_SIZES, MENU_TYPES, MOODS, VERDICTS } from '../../lib/account/visit-write';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+---
+<Base title="Log your visit" description="Log a visit in your Mantelier Passport." noindex>
+  <header class="ve-head">
+    <div class="wrap ve-head-inner">
+      <p class="ve-back"><a href="/account/passport">Your Passport</a></p>
+      <p class="lv-step" data-step-label>Step 1 of 2</p>
+      <h1 class="ve-title" data-heading>Where did you go?</h1>
+    </div>
+  </header>
+
+  <div class="wrap ve-body" data-ve-body>
+    <p class="empty" data-loading hidden>Loading…</p>
+    <p class="notice error" data-load-error hidden>This visit couldn’t be found in your Passport.</p>
+
+    <!-- Step 1 -->
+    <section class="ve-card" data-step1>
+      <div class="ve-chips" role="group" aria-label="Kind of place">
+        <button type="button" aria-pressed="true" data-kind="restaurant">Restaurant</button>
+        <button type="button" aria-pressed="false" data-kind="hotel">Hotel</button>
+      </div>
+      <input class="ve-input" type="search" data-q placeholder="Search by name or city" autocomplete="off" aria-label="Search by name or city" />
+      <p class="ve-label" data-shortcut-label hidden>From your wishlist</p>
+      <ul class="lv-results" data-results></ul>
+      <p class="ve-hint" data-results-note></p>
+    </section>
+
+    <!-- Step 2 -->
+    <div class="ve-stack" data-step2 hidden>
+      <section class="ve-card lv-venue">
+        <div class="lv-stamp" data-stamp role="img" aria-label="Preview of the stamp this visit will get"></div>
+        <div>
+          <p class="lv-name" data-venue-name></p>
+          <p class="ve-hint" data-venue-place></p>
+          <button type="button" class="ve-link" data-change-venue>Choose another place</button>
+        </div>
+      </section>
+
+      <section class="ve-card">
+        <h2>Date</h2>
+        <input class="ve-input lv-date" type="date" data-date aria-label="Date" />
+        <p class="ve-hint" data-date-locked hidden>Shared with you. The date follows the original visit.</p>
+      </section>
+
+      <section class="ve-card">
+        <h2>Ratings</h2>
+        <div class="lv-scores" data-scores></div>
+        <p class="lv-overall"><span>Overall</span> <b data-overall>The average of your scores</b></p>
+      </section>
+
+      <section class="ve-card" data-menu-card>
+        <h2>Menu</h2>
+        <div class="ve-chips" data-menu>{MENU_TYPES.map(([k, l]) => <button type="button" aria-pressed="false" data-key={k}>{l}</button>)}</div>
+      </section>
+
+      <section class="ve-card">
+        <label class="lv-toggle">
+          <span class="ve-switch"><input type="checkbox" data-visible /><span></span></span>
+          <span><b>Visible to friends</b><small>Friends can see this visit, your rating, wines and photos.</small></span>
+        </label>
+        <div class="lv-companions" data-companions hidden>
+          <p class="lv-sub">Who were you with?</p>
+          <p class="ve-hint" data-companions-hint>Add the friends you were with. They are asked to confirm before anyone else sees it.</p>
+          <input class="ve-input" type="search" data-friend-q placeholder="Search your friends" autocomplete="off" aria-label="Search your friends" />
+          <div class="ve-chips" data-friends></div>
+        </div>
+        <label class="ve-field"><span class="ve-flabel">Notes</span><textarea rows="3" data-notes placeholder="Add a note about your experience…"></textarea></label>
+      </section>
+
+      <section class="ve-card" data-wines-card>
+        <h2>What we drank</h2>
+        <ul class="ve-list" data-wines></ul>
+        <details class="lv-wine-form" data-wine-form>
+          <summary class="ve-link">Add a wine</summary>
+          <p class="ve-hint">Fill in what you remember. All of it is optional.</p>
+          <div class="ve-row">
+            <label class="ve-field"><span class="ve-flabel">Producer</span><input maxlength="120" data-w="producer" /></label>
+            <label class="ve-field"><span class="ve-flabel">Wine</span><input maxlength="120" data-w="wine_name" /></label>
+          </div>
+          <div class="ve-row">
+            <label class="ve-field"><span class="ve-flabel">Year</span><input inputmode="numeric" maxlength="4" data-w="vintage" /></label>
+            <label class="ve-field"><span class="ve-flabel">Size</span><select data-w="bottle_size"><option value="">Not set</option>{BOTTLE_SIZES.map(([k, l]) => <option value={k}>{l}</option>)}</select></label>
+          </div>
+          <label class="ve-check"><input type="checkbox" data-w="non_vintage" /> No year</label>
+          <div class="ve-field"><span class="ve-flabel">How was it?</span>
+            <div class="ve-chips" data-verdict>{VERDICTS.map(([k, l]) => <button type="button" aria-pressed="false" data-key={k}>{l}</button>)}</div>
+          </div>
+          <label class="ve-field"><span class="ve-flabel">Note</span><input maxlength="280" data-w="tasting_note" placeholder="A line to remember it by" /></label>
+          <p class="ve-error" data-wine-error hidden></p>
+          <div class="ve-actions"><button type="button" class="ve-button quiet" data-wine-add>Add</button></div>
+        </details>
+      </section>
+
+      <section class="ve-card" data-photos-card>
+        <h2>Photos</h2>
+        <div class="lv-thumbs" data-thumbs></div>
+        <div class="ve-actions"><button type="button" class="ve-button quiet" data-photo-pick>Add photos</button></div>
+        <input type="file" accept="image/*" multiple hidden data-photo-file />
+      </section>
+
+      <p class="ve-error" data-save-error hidden></p>
+      <div class="ve-actions"><button type="button" class="ve-button lv-save" data-save>Press the stamp</button></div>
+    </div>
+
+    <!-- After a new restaurant visit -->
+    <section class="ve-card" data-mood hidden>
+      <h2>What was the evening like?</h2>
+      <p class="ve-hint">Pick any that fit. It helps us suggest the right places, to you and to other members.</p>
+      <div class="ve-chips" data-moods>{MOODS.map(([k, l]) => <button type="button" aria-pressed="false" data-key={k}>{l}</button>)}</div>
+      <div class="ve-actions">
+        <button type="button" class="ve-button" data-mood-done disabled>Done</button>
+        <button type="button" class="ve-link" data-mood-skip>Skip</button>
+      </div>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { catalogue } from '../../lib/account/catalogue';
+  import { loadWishlist } from '../../lib/account/data';
+  import { loadFriends, memberName, type Member } from '../../lib/account/social';
+  import { searchVenues } from '../../lib/account/venues';
+  import { pickInk, pickVariant, stampSvg } from '../../lib/account/stamps';
+  import {
+    BOTTLE_SIZES, SCORES, addVisitPhoto, addWine, createVisit, joinNames, loadOwnVisit, overall, setCompanions, setMoods, today, updateVisit,
+    venueInfo, vintageProblem, wineIsEmpty, companions as loadCompanions, type VenueInfo, type VenueType, type Wine,
+  } from '../../lib/account/visit-write';
+
+  const $ = <T extends HTMLElement>(s: string, r: ParentNode = document) => r.querySelector<T>(s)!;
+  const make = <K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string) => {
+    const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e;
+  };
+  const params = new URLSearchParams(location.search);
+  const editId = params.get('edit');
+
+  let kind: VenueType = 'restaurant';
+  let venue: VenueInfo | null = null;
+  const scores: Record<string, number | null> = {};
+  let menu: string | null = null;
+  const wines: Wine[] = [];
+  const files: { file: File; url: string }[] = [];
+  let friends: Member[] = [];
+  const picked = new Set<string>();
+  let dateLocked = false;
+
+  function setHeading(step: 1 | 2) {
+    const stay = venue?.type === 'hotel';
+    const fromVenue = !!params.get('id') || !!editId;
+    $('[data-step-label]').textContent = editId ? (stay ? 'Edit your stay' : 'Edit your visit')
+      : fromVenue ? (stay ? 'Log your stay' : 'Log your visit') : `Step ${step} of 2`;
+    $('[data-heading]').textContent = step === 1 ? 'Where did you go?' : (venue?.name ?? '');
+    document.title = `${editId ? (stay ? 'Edit your stay' : 'Edit your visit') : stay ? 'Log your stay' : 'Log your visit'} · Mantelier`;
+  }
+
+  function drawStamp() {
+    if (!venue) return;
+    const id = editId ?? `preview:${venue.id}`;
+    $('[data-stamp]').innerHTML = stampSvg({
+      id, kind: venue.type, name: venue.name, city: venue.city, countryCode: venue.countryCode, date: $<HTMLInputElement>('[data-date]').value || today(),
+      stars: venue.stars, keys: venue.keys, eventType: null, href: null, latitude: null, longitude: null, placeId: venue.id, earnsStamp: true,
+    }, pickVariant(id), pickInk(id));
+  }
+
+  function drawScores() {
+    const box = $('[data-scores]');
+    box.replaceChildren();
+    for (const [key, label] of SCORES[venue!.type]) {
+      const row = make('div', 'lv-score');
+      const head = make('p', 'lv-score-head');
+      const value = make('span', 'lv-score-value', scores[key] != null ? `${scores[key]}/10` : 'Not rated');
+      head.append(make('b', undefined, label), value);
+      const meter = make('div', 'lv-meter');
+      meter.setAttribute('role', 'group');
+      meter.setAttribute('aria-label', label);
+      const clear = make('button', 'lv-pill', '—');
+      clear.type = 'button';
+      clear.setAttribute('aria-label', `${label}: not rated`);
+      meter.append(clear);
+      for (let n = 1; n <= 10; n++) {
+        const b = make('button', 'lv-pill', String(n));
+        b.type = 'button';
+        b.setAttribute('aria-pressed', String(scores[key] === n));
+        b.addEventListener('click', () => { scores[key] = n; drawScores(); });
+        meter.append(b);
+      }
+      clear.addEventListener('click', () => { scores[key] = null; drawScores(); });
+      row.append(head, meter);
+      box.append(row);
+    }
+    const o = overall(Object.fromEntries(SCORES[venue!.type].map(([k]) => [k, scores[k] ?? null])));
+    $('[data-overall]').textContent = o == null ? 'The average of your scores' : `${o.toFixed(1)}/10`;
+  }
+
+  function drawWines() {
+    $('[data-wines]').replaceChildren(...wines.map((w, i) => {
+      const li = make('li');
+      const size = BOTTLE_SIZES.find(([k]) => k === w.bottle_size)?.[1];
+      li.append(make('span', undefined, [w.producer, w.wine_name, w.non_vintage ? 'No year' : w.vintage, size].filter(Boolean).join(' · ')));
+      const rm = make('button', 've-link', 'Remove this wine');
+      rm.type = 'button';
+      rm.addEventListener('click', () => { wines.splice(i, 1); drawWines(); });
+      li.append(rm);
+      return li;
+    }));
+  }
+
+  function drawThumbs() {
+    $('[data-thumbs]').replaceChildren(...files.map((f, i) => {
+      const box = make('div', 'lv-thumb');
+      const img = make('img'); img.src = f.url; img.alt = '';
+      const rm = make('button', 'lv-thumb-x', '×'); rm.type = 'button'; rm.setAttribute('aria-label', 'Remove photo');
+      rm.addEventListener('click', () => { URL.revokeObjectURL(f.url); files.splice(i, 1); drawThumbs(); });
+      box.append(img, rm);
+      return box;
+    }));
+    $('[data-photo-pick]').textContent = files.length ? 'Add more photos' : 'Add photos';
+  }
+
+  function drawFriends() {
+    const q = $<HTMLInputElement>('[data-friend-q]').value.trim().toLowerCase();
+    const list = friends.filter((f) => picked.has(f.id) || !q || memberName(f).toLowerCase().includes(q) || (f.username ?? '').includes(q));
+    const box = $('[data-friends]');
+    box.replaceChildren(...list.slice(0, 24).map((f) => {
+      const b = make('button', undefined, memberName(f));
+      b.type = 'button';
+      b.setAttribute('aria-pressed', String(picked.has(f.id)));
+      b.addEventListener('click', () => { if (picked.has(f.id)) picked.delete(f.id); else picked.add(f.id); drawFriends(); });
+      return b;
+    }));
+    if (q && !list.length) box.append(make('span', 've-hint', 'No friend by that name.'));
+    const names = friends.filter((f) => picked.has(f.id)).map(memberName);
+    $('[data-companions-hint]').textContent = names.length
+      ? `With ${joinNames(names)}. They are asked to confirm before anyone else sees it.`
+      : 'Add the friends you were with. They are asked to confirm before anyone else sees it.';
+  }
+
+  async function openVenue(v: VenueInfo) {
+    venue = v;
+    $('[data-step1]').hidden = true;
+    $('[data-step2]').hidden = false;
+    $('[data-venue-name]').textContent = v.name;
+    $('[data-venue-place]').textContent = [v.city, v.country].filter(Boolean).join(', ');
+    $('[data-change-venue]').hidden = !!editId || !!params.get('id');
+    const restaurant = v.type === 'restaurant';
+    $('[data-menu-card]').hidden = !restaurant;
+    $('[data-wines-card]').hidden = !restaurant || !!editId;
+    $('[data-photos-card]').hidden = !!editId;
+    $('[data-save]').textContent = editId ? 'Save changes' : 'Press the stamp';
+    drawScores();
+    drawStamp();
+    setHeading(2);
+  }
+
+  async function main() {
+    await requireSession();
+    const date = $<HTMLInputElement>('[data-date]');
+    date.max = today();
+    const twenty = new Date(); twenty.setFullYear(twenty.getFullYear() - 20);
+    date.min = twenty.toISOString().slice(0, 10);
+    date.value = today();
+    date.addEventListener('input', drawStamp);
+    setHeading(1);
+
+    friends = await loadFriends().catch(() => []);
+    $('[data-companions]').hidden = !friends.length;
+    $('[data-friend-q]').addEventListener('input', drawFriends);
+
+    if (editId) {
+      $('[data-step1]').hidden = true;
+      $('[data-loading]').hidden = false;
+      const v = await loadOwnVisit(editId).catch(() => null);
+      const info = v ? await venueInfo(v.entity_type, v.entity_id) : null;
+      $('[data-loading]').hidden = true;
+      if (!v || !info) { $('[data-load-error]').hidden = false; return; }
+      Object.assign(scores, v.scores);
+      menu = v.menu_type;
+      date.value = v.visited_on;
+      dateLocked = !!v.shared_from_visit_id;
+      date.disabled = dateLocked;
+      $('[data-date-locked]').hidden = !dateLocked;
+      $<HTMLTextAreaElement>('[data-notes]').value = v.notes ?? '';
+      $<HTMLInputElement>('[data-visible]').checked = v.visibility === 'friends';
+      if (dateLocked) $('[data-companions]').hidden = true;
+      else (await loadCompanions(editId).catch(() => [])).forEach((c) => picked.add(c.userId));
+      await openVenue(info);
+    } else if (params.get('type') && params.get('id')) {
+      const info = await venueInfo(params.get('type') as VenueType, params.get('id')!).catch(() => null);
+      if (!info) { $('[data-load-error]').hidden = false; $('[data-step1]').hidden = true; return; }
+      await openVenue(info);
+    }
+    $('[data-menu]').querySelectorAll<HTMLButtonElement>('button').forEach((b) => {
+      b.setAttribute('aria-pressed', String(b.dataset.key === menu));
+      b.addEventListener('click', () => {
+        menu = menu === b.dataset.key ? null : b.dataset.key!;
+        $('[data-menu]').querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String((x as HTMLElement).dataset.key === menu)));
+      });
+    });
+    drawFriends();
+
+    // ── Step 1 ──
+    const q = $<HTMLInputElement>('[data-q]');
+    const results = $('[data-results]');
+    const note = $('[data-results-note]');
+    const row = (label: string, sub: string, onPick: () => void) => {
+      const li = make('li');
+      const b = make('button');
+      b.type = 'button';
+      b.append(make('b', undefined, label), make('small', undefined, sub));
+      b.addEventListener('click', onPick);
+      li.append(b);
+      return li;
+    };
+    const pick = async (type: VenueType, id: string) => { const info = await venueInfo(type, id); if (info) await openVenue(info); };
+    async function shortcuts() {
+      const session = await requireSession();
+      const rows = (await loadWishlist(session.user.id).catch(() => [])).filter((r) => r.entity_type === kind);
+      const cat = await catalogue(rows.map((r) => r.entity_id)).catch(() => ({ r: {}, h: {} } as never));
+      const items = rows.map((r) => {
+        const c = kind === 'restaurant' ? (cat as { r: Record<string, string[]> }).r[r.entity_id] : (cat as { h: Record<string, string[]> }).h[r.entity_id];
+        return c ? { id: r.entity_id, name: kind === 'restaurant' ? c[1] : c[0], place: kind === 'restaurant' ? c[2] : c[1] } : null;
+      }).filter(Boolean) as { id: string; name: string; place: string }[];
+      $('[data-shortcut-label]').hidden = !items.length;
+      results.replaceChildren(...items.map((i) => row(i.name, i.place, () => pick(kind, i.id))));
+      note.textContent = items.length ? '' : 'Nothing here yet. Search above.';
+    }
+    let timer: number | undefined;
+    q.addEventListener('input', () => {
+      clearTimeout(timer);
+      timer = window.setTimeout(async () => {
+        const text = q.value.trim();
+        if (text.length < 2) { await shortcuts(); return; }
+        $('[data-shortcut-label]').hidden = true;
+        const found = await searchVenues(kind, text).catch(() => []);
+        results.replaceChildren(...found.slice(0, 12).map((v) => row(v.name, v.city ?? '', () => pick(kind, v.id))));
+        note.textContent = found.length ? '' : 'No matches.';
+      }, 300);
+    });
+    document.querySelectorAll<HTMLButtonElement>('[data-kind]').forEach((b) => b.addEventListener('click', () => {
+      kind = b.dataset.kind as VenueType;
+      document.querySelectorAll('[data-kind]').forEach((x) => x.setAttribute('aria-pressed', String((x as HTMLElement).dataset.kind === kind)));
+      q.dispatchEvent(new Event('input'));
+    }));
+    if (!venue && !editId) shortcuts();
+    $('[data-change-venue]').addEventListener('click', () => {
+      venue = null; wines.length = 0; drawWines();
+      $('[data-step2]').hidden = true; $('[data-step1]').hidden = false; setHeading(1);
+    });
+
+    // ── Wines ──
+    const w = (k: string) => $<HTMLInputElement>(`[data-w="${k}"]`);
+    let verdict: string | null = null;
+    $('[data-verdict]').querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.addEventListener('click', () => {
+      verdict = verdict === b.dataset.key ? null : b.dataset.key!;
+      $('[data-verdict]').querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String((x as HTMLElement).dataset.key === verdict)));
+    }));
+    $('[data-wine-add]').addEventListener('click', () => {
+      const err = $('[data-wine-error]');
+      const year = w('vintage').value.trim() ? Number(w('vintage').value) : null;
+      const wine: Wine = {
+        producer: w('producer').value, wine_name: w('wine_name').value, vintage: Number.isFinite(year) ? year : null, non_vintage: w('non_vintage').checked,
+        bottle_size: ($<HTMLSelectElement>('[data-w="bottle_size"]').value || null), verdict, tasting_note: w('tasting_note').value,
+      };
+      const problem = vintageProblem(wine.vintage);
+      if (problem) { err.textContent = problem; err.hidden = false; return; }
+      if (wineIsEmpty(wine)) { err.textContent = 'Fill in what you remember. All of it is optional.'; err.hidden = false; return; }
+      err.hidden = true;
+      wines.push(wine);
+      drawWines();
+      ['producer', 'wine_name', 'vintage', 'tasting_note'].forEach((k) => { w(k).value = ''; });
+      w('non_vintage').checked = false;
+      $<HTMLSelectElement>('[data-w="bottle_size"]').value = '';
+      verdict = null;
+      $('[data-verdict]').querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', 'false'));
+    });
+
+    // ── Photos ──
+    const file = $<HTMLInputElement>('[data-photo-file]');
+    $('[data-photo-pick]').addEventListener('click', () => file.click());
+    file.addEventListener('change', () => {
+      for (const f of file.files ?? []) files.push({ file: f, url: URL.createObjectURL(f) });
+      file.value = '';
+      drawThumbs();
+    });
+
+    // ── Save ──
+    const save = $<HTMLButtonElement>('[data-save]');
+    save.addEventListener('click', async () => {
+      if (!venue) return;
+      const err = $('[data-save-error]');
+      err.hidden = true;
+      if (!date.value || date.value > today()) { err.textContent = 'A visit cannot be dated in the future.'; err.hidden = false; return; }
+      save.disabled = true;
+      const fields = {
+        visited_on: date.value, scores, menu_type: menu, notes: $<HTMLTextAreaElement>('[data-notes]').value,
+        visibility: ($<HTMLInputElement>('[data-visible]').checked ? 'friends' : 'private') as 'private' | 'friends',
+      };
+      try {
+        if (editId) {
+          await updateVisit(editId, venue.type, venue.id, fields);
+          if (!dateLocked && friends.length) await setCompanions(editId, [...picked]).catch(() => {});
+          location.href = `/account/visit?id=${editId}&saved=updated`;
+          return;
+        }
+        const id = await createVisit(venue.type, venue.id, fields);
+        let photoFailed = 0;
+        for (const f of files) { try { await addVisitPhoto(id, venue.type, venue.id, f.file); } catch { photoFailed++; } }
+        let wineFailed = 0;
+        if (venue.type === 'restaurant') for (const [i, wine] of wines.entries()) { try { await addWine(id, wine, i); } catch { wineFailed++; } }
+        if (picked.size) await setCompanions(id, [...picked]).catch(() => {});
+        const result = photoFailed ? 'photos' : wineFailed ? 'wines' : 'ok';
+        const next = `/account/visit?id=${id}&saved=${result}`;
+        if (venue.type === 'restaurant') {
+          // The app asks about the evening once, right after the stamp.
+          $('[data-step2]').hidden = true;
+          $('[data-mood]').hidden = false;
+          $('[data-heading]').textContent = venue.name;
+          const chosen = new Set<string>();
+          const done = $<HTMLButtonElement>('[data-mood-done]');
+          $('[data-moods]').querySelectorAll<HTMLButtonElement>('button').forEach((b) => b.addEventListener('click', () => {
+            if (chosen.has(b.dataset.key!)) chosen.delete(b.dataset.key!); else chosen.add(b.dataset.key!);
+            b.setAttribute('aria-pressed', String(chosen.has(b.dataset.key!)));
+            done.disabled = !chosen.size;
+          }));
+          done.addEventListener('click', async () => { await setMoods(id, [...chosen]).catch(() => {}); location.href = next; });
+          $('[data-mood-skip]').addEventListener('click', () => { location.href = next; });
+          window.scrollTo({ top: 0 });
+        } else {
+          location.href = next;
+        }
+      } catch (x) {
+        err.textContent = x instanceof Error ? x.message : 'Could not save. Please try again.';
+        err.hidden = false;
+        save.disabled = false;
+      }
+    });
+  }
+  main();
+</script>
+
+<style>
+  .lv-step { margin: 0 0 10px; font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--on-green-accent); }
+  .lv-results { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+  .lv-results :global(button) { width: 100%; text-align: left; font: inherit; background: none; border: 0; border-bottom: 1px solid var(--rule); padding: 12px 2px; cursor: pointer; color: var(--green); display: flex; flex-direction: column; gap: 2px; }
+  .lv-results :global(button:hover) { background: var(--paper); }
+  .lv-results :global(b) { font-family: var(--display); font-weight: 400; font-size: 20px; }
+  .lv-results :global(small) { font-size: 13px; color: var(--ink-soft); }
+  .lv-venue { flex-direction: row; align-items: center; gap: 24px; flex-wrap: wrap; }
+  .lv-stamp { width: 150px; flex: none; transform: rotate(-4deg); }
+  .lv-stamp :global(svg) { width: 100%; height: auto; display: block; }
+  .lv-name { margin: 0; font-family: var(--display); font-size: 28px; line-height: 1.15; }
+  .lv-date { width: 220px; }
+  .lv-scores { display: flex; flex-direction: column; gap: 18px; }
+  .lv-score-head { margin: 0 0 8px; display: flex; justify-content: space-between; font-size: 15px; }
+  .lv-score-value { color: var(--ink-soft); }
+  .lv-meter { display: flex; flex-wrap: wrap; gap: 6px; }
+  .lv-meter :global(.lv-pill) { min-width: 40px; height: 40px; border-radius: 999px; border: 1px solid var(--rule); background: var(--ivory); color: var(--green); font: inherit; font-size: 14px; cursor: pointer; }
+  .lv-meter :global(.lv-pill[aria-pressed='true']) { background: var(--green); color: var(--ivory); border-color: var(--green); }
+  .lv-overall { margin: 4px 0 0; display: flex; justify-content: space-between; border-top: 1px solid var(--rule); padding-top: 14px; font-size: 15px; }
+  .lv-toggle { display: flex; gap: 16px; align-items: flex-start; cursor: pointer; }
+  .lv-toggle > span:last-child { display: flex; flex-direction: column; gap: 4px; }
+  .lv-toggle b { font-weight: 600; }
+  .lv-toggle small { font-size: 14px; color: var(--ink-soft); }
+  .lv-companions { display: flex; flex-direction: column; gap: 10px; border-top: 1px solid var(--rule); padding-top: 16px; }
+  .lv-sub { margin: 0; font-weight: 600; }
+  .lv-wine-form { display: flex; flex-direction: column; gap: 14px; }
+  .lv-wine-form[open] { border-top: 1px solid var(--rule); padding-top: 14px; }
+  .lv-wine-form summary { cursor: pointer; list-style: none; margin-bottom: 8px; }
+  .lv-wine-form > * + * { margin-top: 12px; }
+  .lv-thumbs { display: flex; flex-wrap: wrap; gap: 10px; }
+  .lv-thumbs :global(.lv-thumb) { position: relative; width: 96px; height: 96px; border-radius: 10px; overflow: hidden; }
+  .lv-thumbs :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .lv-thumbs :global(.lv-thumb-x) { position: absolute; top: 4px; right: 4px; width: 28px; height: 28px; border-radius: 50%; border: 0; background: rgba(14, 33, 28, 0.7); color: #fff; cursor: pointer; font-size: 16px; }
+  .lv-save { padding: 16px 40px; font-size: 16px; }
+</style>

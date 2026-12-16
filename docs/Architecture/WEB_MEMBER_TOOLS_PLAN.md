@@ -1,6 +1,6 @@
 # The member's account on the website
 
-Written 2026-12-16. Status: phase 1 (lists) built and merged the same day (live); phase 2 (profile and settings) built the same day on `claude/web-member-profile`, not merged yet; phases 3 to 6 not started.
+Written 2026-12-16. Status: phase 1 (lists) built and merged the same day (live); phase 2 (profile and settings) built and merged the same day (live); phase 3 (the Passport written from the website) built the same day on `claude/web-member-visits`, not merged yet; phases 4 to 6 not started.
 
 ## The request
 
@@ -110,6 +110,18 @@ in"), which in the app needs an iPhone too.
 - Edit and delete a visit, its photos, wines, mood and companions.
 - Confirm attendance of an event (details and photos). A stamp still
   comes only from confirmed attendance, as everywhere.
+
+*Built (2026-12-16):* `/account/log-visit` (where you went, by search or
+from your wishlist; date, scores, menu, Visible to friends, who you were
+with, notes, wines, photos, under the stamp preview; Press the stamp;
+the evening question after a new restaurant visit; `?edit=` for editing),
+owner actions on the visit page (Edit, Make private or visible, Delete,
+photos and wines in place), and `/account/attended` (Did you make it? for
+30 days after an event you were Going to, else Add to Passport; rating,
+would you recommend, notes, up to 6 photos, Remove from Passport). Log a
+visit is on the Passport and every restaurant page, Add to Passport on an
+ended event's page. Wine estates and undated visits stay in the app, as
+does editing a wine after adding it (remove and add it again).
 
 ### 4. Plans
 

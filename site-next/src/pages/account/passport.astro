@@ -2,8 +2,8 @@
 // The member's Passport, to look at, as the app's booklet
 // (lib/features/passport/widgets/): the leather cover, the data page, then
 // the stamp pages, three stamps a page and every year on a fresh page,
-// newest year first. No stamp is made here; recording a visit or
-// confirming you were at an event happens in the app.
+// newest year first. Visits are logged on /account/log-visit and events
+// confirmed on /account/attended (phase 3 of WEB_MEMBER_TOOLS_PLAN.md).
 import Base from '../../layouts/Base.astro';
 import Mark from '../../components/Mark.astro';
 import '../../styles/account.css';
@@ -16,6 +16,7 @@ import '../../styles/account.css';
       <p class="eyebrow kicker"><a href="/account">Your account</a></p>
       <h1 class="display">Passport</h1>
       <p class="sub">Every stamp you’ve earned. Every place you’ve been is in <a href="/account/visited">Visited</a>.</p>
+      <p class="log"><a class="log-button" href="/account/log-visit">Log a visit</a></p>
     </div>
 
     <p class="wrap status" data-loading>Opening your Passport…</p>
@@ -166,6 +167,9 @@ import '../../styles/account.css';
     .passport .booklet::-webkit-scrollbar { display: none; }
     .passport .page { scroll-snap-align: center; }
   }
+  .log { margin: 22px 0 0; }
+  .log-button { display: inline-block; background: var(--ivory); color: var(--green); border-radius: 999px; padding: 12px 24px; font-size: 15px; font-weight: 600; }
+  .log-button:hover { text-decoration: none; opacity: 0.9; }
 </style>
 
 <script>
