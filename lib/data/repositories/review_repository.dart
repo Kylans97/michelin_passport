@@ -176,5 +176,17 @@ class ReviewRepository {
 
   /// The event itself, in any status. Admins may read unpublished events
   /// (events_admin_read).
+  /// The event's moderation_status. A venue's new event is already
+  /// 'published' when it reaches the queue (20261102480000), so the review
+  /// screen offers to mark it checked rather than to publish it.
+  Future<String?> eventModerationStatus(String eventId) async {
+    final row = await _client
+        .from('events')
+        .select('moderation_status')
+        .eq('id', eventId)
+        .maybeSingle();
+    return row?['moderation_status'] as String?;
+  }
+
   Future<Event?> loadEvent(String eventId) => EventsRepository(_client).loadEventById(eventId);
 }

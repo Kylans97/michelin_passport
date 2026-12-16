@@ -33,8 +33,10 @@ import 'pick_event_location_screen.dart';
 /// What the form did, popped back to the Events screen.
 enum VenueEventFormResult { saved, cancelled }
 
-/// Pops a [VenueEventFormResult]. A new event waits for review; an edit
-/// to a live event goes live straight away. An existing event can also be
+/// Pops a [VenueEventFormResult]. A new event goes live straight away and
+/// is checked by an admin afterwards (20261102480000); an edit to a live
+/// event goes live straight away too. A rejected event, once edited, waits
+/// for review again. An existing event can also be
 /// cancelled from here (no review needed), after a confirmation.
 class VenueEventFormScreen extends StatefulWidget {
   final ManagedVenue venue;
@@ -445,7 +447,7 @@ class _VenueEventFormScreenState extends State<VenueEventFormScreen> {
               ),
             ),
         ] else if (!_isEditing)
-          _note("New events are reviewed by hand before they're shown."),
+          _note('New events go live straight away. We check each one and let you know if anything needs changing.'),
 
         _label('NAME'),
         _field(_name, hint: 'Four Hands Dinner with …', maxLength: 200),
@@ -611,7 +613,7 @@ class _VenueEventFormScreenState extends State<VenueEventFormScreen> {
           child: CsPrimaryButton(
             label: _isEditing
                 ? (status == VenueEventStatus.notApproved ? 'Save and resubmit' : 'Save changes')
-                : 'Submit for review',
+                : 'Publish event',
             surface: CsSurface.light,
             loading: _saving,
             onTap: () => _save(countries),

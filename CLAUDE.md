@@ -153,6 +153,17 @@ stop and say so rather than working around it.
   the dashboard with `service_role`"), decided by the product owner;
   introduced by `20261017120000_add_in_app_review.sql`. Plan:
   `docs/Architecture/VENUE_EVENTS_AND_ADMIN_REVIEW_PLAN.md`.*
+- **A venue's own event goes live on submission and is checked
+  afterwards**, unlike its about text, photos, team and claims, which
+  still wait for review. `submit_venue_event` publishes it with
+  `reviewed_at` null; the admin email still goes out and the event stays
+  in the review queue until an admin marks it checked
+  (`admin_approve_event`) or takes it offline with a note
+  (`admin_reject_event`). Once taken offline, the venue's edited version
+  waits for review again. *Decided by the product owner on 2026-12-16
+  (was: a new event waits for approval);
+  `20261102480000_publish_venue_events_on_submit.sql`, plan
+  `docs/Architecture/VENUE_EVENTS_INSTANT_PUBLISH_PLAN.md`.*
 
 ### Venue-supplied content
 - **Only factual, verified data originates from us**: MICHELIN stars,

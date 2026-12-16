@@ -50,6 +50,25 @@ class _ReviewEventScreenState extends State<ReviewEventScreen> {
   bool _busy = false;
   String? _error;
 
+  // A venue's new event goes live on submission (20261102480000) and sits
+  // in the queue until it is checked. Unknown counts as not live, so the
+  // older wording shows; the server decides what the button does either way.
+  bool _live = false;
+
+  @override
+  void initState() {
+    super.initState();
+    final id = _item.eventId;
+    if (!_isEdit && id != null) {
+      widget.repository
+          .eventModerationStatus(id)
+          .then((s) {
+            if (mounted && s == 'published') setState(() => _live = true);
+          })
+          .catchError((Object _) {});
+    }
+  }
+
   Future<void> _decide(Future<void> Function() action) async {
     if (_busy) return;
     setState(() {
@@ -72,7 +91,7 @@ class _ReviewEventScreenState extends State<ReviewEventScreen> {
   Future<void> _reject() async {
     final note = await showDialog<String>(
       context: context,
-      builder: (_) => RejectWithNoteDialog(title: _isEdit ? 'Take offline' : 'Reject'),
+      builder: (_) => RejectWithNoteDialog(title: _isEdit || _live ? 'Take offline' : 'Reject'),
     );
     if (note == null || note.trim().isEmpty) return;
     await _decide(() => widget.repository.rejectEvent(_item, note.trim()));
@@ -163,7 +182,7 @@ class _ReviewEventScreenState extends State<ReviewEventScreen> {
                 SizedBox(
                   width: double.infinity,
                   child: CsPrimaryButton(
-                    label: _isEdit ? 'Mark as seen' : 'Approve and publish',
+                    label: _isEdit ? 'Mark as seen' : (_live ? 'Mark as checked' : 'Approve and publish'),
                     surface: CsSurface.light,
                     loading: _busy,
                     onTap: _busy
@@ -180,7 +199,7 @@ class _ReviewEventScreenState extends State<ReviewEventScreen> {
                   child: TextButton(
                     onPressed: _busy ? null : _reject,
                     child: Text(
-                      _isEdit ? 'Take offline with a note' : 'Reject with a note',
+                      _isEdit || _live ? 'Take offline with a note' : 'Reject with a note',
                       style: CsTypography.metadata.copyWith(color: AppColors.error),
                     ),
                   ),

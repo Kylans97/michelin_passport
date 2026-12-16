@@ -273,7 +273,7 @@ void main() {
     testWidgets('a new event needs a name, description, type and date before it is sent', (tester) async {
       final repo = _FakeVenueEventsRepo();
       await _pumpTall(tester, VenueEventFormScreen(venue: _venue, repository: repo));
-      await tester.tap(find.text('Submit for review'));
+      await tester.tap(find.text('Publish event'));
       await tester.pumpAndSettle();
       expect(find.text('Give the event a name.'), findsOneWidget);
       expect(repo.submitted, isEmpty);
@@ -291,7 +291,7 @@ void main() {
       await tester.tap(find.text('OK'));
       await tester.pumpAndSettle();
       expect(find.text('Times are in Europe/Amsterdam.'), findsOneWidget);
-      await tester.tap(find.text('Submit for review'));
+      await tester.tap(find.text('Publish event'));
       await tester.pumpAndSettle();
       expect(repo.submitted, hasLength(1));
       final d = repo.submitted.single;

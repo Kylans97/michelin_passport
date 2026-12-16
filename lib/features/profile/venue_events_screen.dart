@@ -107,7 +107,7 @@ class _VenueEventsScreenState extends State<VenueEventsScreen> {
       SnackBar(
         content: Text(switch (result) {
           VenueEventFormResult.cancelled => 'Event cancelled.',
-          _ when existing == null => 'Submitted for review.',
+          _ when existing == null => 'Your event is live.',
           _ when existing.status == VenueEventStatus.notApproved => 'Resubmitted for review.',
           _ => 'Saved.',
         }),
@@ -167,7 +167,7 @@ class _VenueEventsScreenState extends State<VenueEventsScreen> {
                   )
                 else if (events.isEmpty)
                   Text(
-                    'No events yet. New events are reviewed by hand before they appear.',
+                    'No events yet. New events go live straight away; we check each one afterwards.',
                     style: CsTypography.body.copyWith(color: AppColors.taupe),
                   )
                 else
