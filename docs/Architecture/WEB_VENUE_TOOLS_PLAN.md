@@ -1,6 +1,6 @@
 # Venue tools on the website
 
-Written 2026-12-16. Status: phases 1 and 2 built and merged the same day (live on mantelier.app); phase 3 built the same day on `claude/web-venue-page`, not merged yet; phase 4 not started. No migration needed for any of them. Open questions answered the same day.
+Written 2026-12-16. Status: phases 1 to 3 built and merged the same day (live on mantelier.app); phase 4 built the same day on `claude/web-venue-photos`, not merged yet. No migration needed for any of them. Open questions answered the same day.
 
 ## The request
 
@@ -135,6 +135,30 @@ must do in the browser:
   be a separate decision.
 - Reorder, header framing and card photo through the three RPCs, with a
   drag to reorder and the same focus and zoom controls.
+
+*Built (2026-12-16):* `/account/venue-photos` (the published photos with
+Cover, Adjust framing and the arrows, the card photo, my photos awaiting
+review or not approved), `venue-photo-add` (the rules, choose, check,
+frame each one as the header, submit; at five photos, choose the one it
+replaces), `venue-photo-framing` and `venue-card-photo`; Photos is a
+section on the hub for every kind of venue. The Team page now takes a
+portrait as well. Reorder uses the app's arrows, not a drag: same steps as
+the app, as decided for every phase.
+
+The fingerprint port agrees with the Dart code bit for bit: nine photos
+(JPEG and PNG, 1080 to 4032 px) hashed by `computeVenuePhotoHash` and by
+the browser gave 0 differing bits, on the original file and after each
+side's own compression; the hash stored for a photo uploaded from the
+website equals what the Dart code computes from the uploaded file. The
+Edge Function fallback is not needed. Not covered by that set: photos
+with an EXIF rotation and wide-gamut (Display P3) iPhone photos, where
+the browser's and the app's decoders may differ slightly; the server
+flags anything within 10 bits, so a small difference still counts as a
+duplicate.
+
+The header frame on the website has the shape of a 393-point iPhone with
+a 59-point status bar; the app measures the phone it runs on, so the
+shaded strip can sit a few points differently there.
 
 ## Not in this plan
 

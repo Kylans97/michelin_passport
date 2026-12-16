@@ -140,3 +140,60 @@
 
 .ve-stack { display: flex; flex-direction: column; gap: 24px; }
 .ve-body [hidden] { display: none !important; }
+
+/* Photos: the list, the framing editor, the upload steps. */
+.ve-thumb { position: relative; flex: none; width: 72px; height: 72px; border-radius: 10px; overflow: hidden; background: var(--ivory); border: 1px solid var(--rule); }
+.ve-thumb.chef-card { height: 90px; }
+.ve-thumb img { width: 100%; height: 100%; display: block; object-fit: cover; }
+.ve-photos { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; }
+.ve-photos li { display: flex; align-items: center; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+.ve-photos li:last-child { border-bottom: 0; }
+.ve-photos .p-main { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.ve-photos .p-cover { font-weight: 600; color: var(--green); font-size: 15px; }
+.ve-photos .p-note { font-size: 14px; color: var(--ink-soft); }
+.ve-photos .p-note.why { font-style: italic; color: var(--claret); }
+.ve-move { display: flex; gap: 6px; }
+.ve-move button {
+  width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--rule); background: var(--ivory); color: var(--green);
+  font-size: 18px; line-height: 1; cursor: pointer; display: grid; place-items: center;
+}
+.ve-move button:disabled { opacity: 0.35; cursor: default; }
+.ve-move button:not(:disabled):hover { border-color: var(--green); }
+
+.ve-framer { display: flex; flex-direction: column; gap: 10px; }
+.ve-frame { position: relative; overflow: hidden; border-radius: 14px; background: #1b2a25; touch-action: none; user-select: none; cursor: grab; }
+.ve-frame:active { cursor: grabbing; }
+.ve-frame:focus-visible { outline: 2px solid var(--green); outline-offset: 3px; }
+.ve-frame img { position: absolute; inset: 0; width: 100%; height: 100%; display: block; pointer-events: none; }
+.ve-frame.header { width: min(100%, 393px); }
+.ve-frame.card { width: min(72%, 300px); aspect-ratio: 1; }
+.ve-frame.card.chef { aspect-ratio: 4 / 5; }
+.ve-frame.explore { width: 200px; aspect-ratio: 4 / 3; border-radius: 12px; cursor: default; touch-action: auto; }
+.ve-covered { position: absolute; top: 0; left: 0; right: 0; z-index: 1; pointer-events: none; background: rgba(0, 0, 0, 0.32); border-bottom: 1px solid rgba(246, 241, 231, 0.6); }
+.ve-zoom { display: flex; align-items: center; gap: 10px; width: min(100%, 393px); }
+.ve-zoom input { flex: 1; accent-color: var(--green); }
+.ve-zoom-icon { color: var(--ink-soft); font-size: 18px; width: 14px; text-align: center; }
+.ve-zoom .ve-link:disabled { opacity: 0.45; cursor: default; text-decoration: none; }
+
+.ve-guide p { margin: 0; font-size: 16px; line-height: 1.6; color: var(--green); white-space: pre-line; }
+.ve-guide p.strong { font-weight: 600; }
+.ve-rejected { border: 1px solid #8E2F1C; }
+.ve-rejected ul { margin: 0; padding-left: 18px; color: var(--green); font-size: 14px; line-height: 1.6; }
+.ve-choices { display: flex; flex-wrap: wrap; gap: 12px; }
+.ve-choices button { display: flex; flex-direction: column; align-items: center; gap: 4px; background: none; border: 0; padding: 0; cursor: pointer; font: inherit; }
+.ve-choices .ve-thumb { width: 72px; height: 72px; padding: 0; border: 1px solid var(--rule); }
+.ve-choices button[aria-pressed='true'] .ve-thumb { border: 2.5px solid var(--green); }
+.ve-choices .c-label { font-size: 12px; color: var(--ink-soft); min-height: 16px; }
+.ve-replace label { display: flex; align-items: center; gap: 14px; padding: 8px 0; cursor: pointer; font-size: 16px; }
+.ve-replace input { width: 18px; height: 18px; accent-color: var(--green); }
+.ve-replace .ve-thumb { width: 52px; height: 52px; }
+.ve-done { align-items: center; text-align: center; padding: 48px 32px; }
+.ve-done h2 { font-family: var(--display); font-weight: 400; font-size: 30px; color: var(--green); margin: 0; letter-spacing: normal; text-transform: none; }
+.ve-done p { margin: 0; color: var(--ink-soft); max-width: 44ch; line-height: 1.6; }
+.ve-portrait-actions { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; margin-top: 10px; }
+.ve-portrait-actions .ve-hint { max-width: 22ch; }
+@media (max-width: 760px) {
+  .ve-thumb { width: 60px; height: 60px; }
+  .ve-thumb.chef-card { height: 75px; }
+  .ve-frame.card { width: min(86%, 300px); }
+}

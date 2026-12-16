@@ -1,0 +1,178 @@
+---
+// Photos, as the app's VenuePhotosScreen: the venue's published photos in
+// order (the first is the cover, it leads the page), each with Adjust
+// framing and the arrows that reorder them through reorder_venue_photos;
+// the card photo; my own photos still awaiting review or not approved;
+// and Add a photo. Order, framing and the card photo go live at once,
+// a new photo is reviewed by hand first.
+import Base from '../../layouts/Base.astro';
+import VenueEditorHead from '../../components/account/VenueEditorHead.astro';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+---
+<Base title="Photos" description="Your venue's photos on Mantelier." noindex>
+  <VenueEditorHead title="Photos" />
+
+  <div class="wrap ve-body" data-ve-body>
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-load-error hidden>Could not load photos. Please reload the page.</p>
+
+    <section class="ve-card" data-published hidden>
+      <h2>Photos</h2>
+      <p class="ve-current" data-lead></p>
+      <p class="ve-current" data-chef-note hidden><strong>Your first photo should be a portrait of you, not a plate, the dining room or the kitchen.</strong></p>
+      <ul class="ve-photos" data-list></ul>
+      <p class="ve-error" data-order-error hidden>Could not reorder photos. Please try again.</p>
+    </section>
+
+    <section class="ve-card" data-card hidden>
+      <h2>Card photo</h2>
+      <p class="ve-current">The small photo on cards in Discover, search and Passport.</p>
+      <ul class="ve-photos">
+        <li>
+          <div data-card-slot></div>
+          <div class="p-main"><span class="p-note" data-card-line></span></div>
+          <a class="ve-link" data-card-change href="#">Change</a>
+        </li>
+      </ul>
+    </section>
+
+    <section class="ve-card" data-open hidden>
+      <h2>Awaiting or not approved</h2>
+      <ul class="ve-photos" data-open-list></ul>
+    </section>
+
+    <div class="ve-actions" data-add hidden>
+      <a class="ve-button" data-add-link href="#">Add a photo</a>
+    </div>
+  </div>
+</Base>
+
+<script>
+  import { setupEditor } from '../../lib/account/venue-page';
+  import {
+    applyFraming, currentCardPhoto, forChef, forChefCard, loadMyOpen, loadPublished, reorder, signedUrls, variantUrl,
+    type Framing, type Published,
+  } from '../../lib/account/venue-photos';
+
+  const $ = <T extends HTMLElement>(sel: string, root: ParentNode = document) => root.querySelector<T>(sel)!;
+  const make = <K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string) => {
+    const el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (text != null) el.textContent = text;
+    return el;
+  };
+
+  function thumb(url: string, framing: Framing | null, cls = 've-thumb', slot = 72): HTMLElement {
+    const box = make('div', cls);
+    const img = make('img');
+    img.src = framing ? variantUrl(url, slot, framing.zoom) : url;
+    img.alt = '';
+    img.loading = 'lazy';
+    if (framing) applyFraming(img, framing);
+    box.append(img);
+    return box;
+  }
+
+  async function main() {
+    const v = await setupEditor('photos');
+    if (!v) return;
+    const { type, id } = v;
+    const isChef = type === 'private_chef';
+    const q = `type=${type}&id=${id}`;
+    let busy = false;
+
+    async function render() {
+      const [published, open] = await Promise.all([loadPublished(type, id), loadMyOpen(type, id)]);
+      const urls = await signedUrls(open.map((s) => s.storagePath)).catch(() => ({} as Record<string, string>));
+
+      $('[data-published]').hidden = false;
+      $('[data-lead]').textContent = published.length ? 'Your cover is the first photo: it leads your page.' : 'No photos published yet.';
+      $('[data-chef-note]').hidden = !(isChef && published.length);
+      const list = $('[data-list]');
+      list.replaceChildren();
+      list.hidden = !published.length;
+      published.forEach((p, i) => list.append(row(published, p, i)));
+
+      $('[data-card]').hidden = !published.length;
+      const card = currentCardPhoto(published);
+      if (card) {
+        $('[data-card-slot]').replaceChildren(
+          thumb(card.imageUrl, isChef ? forChefCard(card.cardFraming) : card.cardFraming, isChef ? 've-thumb chef-card' : 've-thumb', 90));
+        $('[data-card-line]').textContent = published.some((p) => p.isCard) ? 'Your chosen photo' : 'Same as your cover';
+      }
+      $<HTMLAnchorElement>('[data-card-change]').href = `/account/venue-card-photo?${q}`;
+
+      const openList = $('[data-open-list]');
+      openList.replaceChildren();
+      $('[data-open]').hidden = !open.length;
+      for (const s of open) {
+        const li = make('li');
+        const url = urls[s.storagePath];
+        li.append(url ? thumb(url, null) : make('div', 've-thumb'));
+        const main = make('div', 'p-main');
+        main.append(make('span', 'p-cover', s.status === 'pending' ? 'Awaiting review' : 'Not approved'));
+        if (s.status === 'rejected' && s.reviewNote?.trim()) main.append(make('span', 'p-note why', s.reviewNote.trim()));
+        li.append(main);
+        openList.append(li);
+      }
+      $<HTMLAnchorElement>('[data-add-link]').href = `/account/venue-photo-add?${q}`;
+      $('[data-add]').hidden = false;
+    }
+
+    function row(all: Published[], p: Published, i: number): HTMLLIElement {
+      const li = make('li');
+      li.append(thumb(p.imageUrl, isChef ? forChef(p.framing) : p.framing));
+      const main = make('div', 'p-main');
+      if (i === 0) main.append(make('span', 'p-cover', 'Cover'));
+      const adjust = make('a', 've-link', 'Adjust framing');
+      adjust.href = `/account/venue-photo-framing?type=${type}&id=${id}&photo=${p.id}`;
+      main.append(adjust);
+      const move = make('div', 've-move');
+      const up = make('button', undefined, '↑');
+      up.type = 'button';
+      up.setAttribute('aria-label', 'Move earlier');
+      up.disabled = i === 0;
+      const down = make('button', undefined, '↓');
+      down.type = 'button';
+      down.setAttribute('aria-label', 'Move later');
+      down.disabled = i === all.length - 1;
+      up.addEventListener('click', () => moveTo(all, i, -1, up));
+      down.addEventListener('click', () => moveTo(all, i, 1, down));
+      move.append(up, down);
+      li.append(main, move);
+      return li;
+    }
+
+    async function moveTo(all: Published[], index: number, delta: number, button: HTMLButtonElement) {
+      const target = index + delta;
+      if (busy || target < 0 || target >= all.length) return;
+      const ids = all.map((p) => p.id);
+      const [moved] = ids.splice(index, 1);
+      ids.splice(target, 0, moved);
+      busy = true;
+      document.querySelectorAll<HTMLButtonElement>('.ve-move button').forEach((b) => { b.disabled = true; });
+      $('[data-order-error]').hidden = true;
+      try {
+        await reorder(type, id, ids);
+        await render();
+        // Keep the keyboard on the photo that moved.
+        const buttons = document.querySelectorAll<HTMLButtonElement>('[data-list] li')[target]?.querySelectorAll('button');
+        (buttons?.[delta < 0 ? 0 : 1]?.disabled ? buttons?.[delta < 0 ? 1 : 0] : buttons?.[delta < 0 ? 0 : 1])?.focus();
+      } catch {
+        $('[data-order-error]').hidden = false;
+        await render().catch(() => {});
+        button.blur();
+      }
+      busy = false;
+    }
+
+    try {
+      await render();
+    } catch {
+      $('[data-load-error]').hidden = false;
+    }
+    $('[data-loading]').hidden = true;
+  }
+  main();
+</script>

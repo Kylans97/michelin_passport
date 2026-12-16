@@ -2,9 +2,9 @@
 // Team, as the app's VenueTeamScreen: the chef, the manager and the
 // sommelier, each a name and a text, reviewed by hand before they show
 // (venue_team_submissions). Taking someone off the page needs no review.
-// Restaurants and hotels. A new portrait is still sent from the app: it
-// goes through the photo checks that come to the website with photos
-// (phase 4); a name or text sent here keeps the current portrait.
+// Restaurants and hotels. A portrait goes through the same checks and
+// re-encoding as a venue photo (venue-photos.ts) and travels with the
+// next submission; without one the role keeps its current portrait.
 import Base from '../../layouts/Base.astro';
 import VenueEditorHead from '../../components/account/VenueEditorHead.astro';
 import '../../styles/account.css';
@@ -34,6 +34,9 @@ import '../../styles/venue-editor.css';
     TEAM_BIO_MAX, TEAM_NAME_MAX, TEAM_ROLES, isOpen, loadTeam, removeTeam, roleLabel, setupEditor, submitTeam, toast,
     type TeamMember, type TeamRole, type TeamSubmission,
   } from '../../lib/account/venue-page';
+  import { checkPhoto, signedUrls, variantUrl } from '../../lib/account/venue-photos';
+
+  interface Picked { bitmap: ImageBitmap; isPng: boolean; url: string }
 
   const $ = <T extends HTMLElement>(sel: string, root: ParentNode = document) => root.querySelector<T>(sel)!;
   const make = <K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string) => {
@@ -49,6 +52,58 @@ import '../../styles/venue-editor.css';
     const { type, id } = v;
     const sections = new Map<TeamRole, HTMLElement>();
     let removing: TeamRole | null = null;
+    // A portrait picked but not sent yet, and a request to take the
+    // current one off, per role; the portrait as it will be is drawn from
+    // these, else the one waiting for review, else the one on the page.
+    const picked = new Map<TeamRole, Picked>();
+    const removePhoto = new Set<TeamRole>();
+    const state = new Map<TeamRole, { shownUrl: string | null; pendingUrl: string | null }>();
+    const fileInput = document.createElement('input');
+    fileInput.type = 'file';
+    fileInput.accept = 'image/jpeg,image/png';
+    fileInput.hidden = true;
+    document.body.append(fileInput);
+    let pickingFor: TeamRole | null = null;
+    fileInput.addEventListener('change', async () => {
+      const file = fileInput.files?.[0];
+      fileInput.value = '';
+      const role = pickingFor;
+      if (!file || !role) return;
+      const error = $('.ve-error', sections.get(role)!);
+      const c = await checkPhoto(file);
+      if (c.ok === false) { error.textContent = c.message; error.hidden = false; return; }
+      error.hidden = true;
+      const old = picked.get(role);
+      if (old) { old.bitmap.close(); URL.revokeObjectURL(old.url); }
+      picked.set(role, { bitmap: c.bitmap, isPng: c.isPng, url: URL.createObjectURL(file) });
+      removePhoto.delete(role);
+      drawPortrait(role);
+    });
+
+    function drawPortrait(role: TeamRole) {
+      const section = sections.get(role)!;
+      const s = state.get(role) ?? { shownUrl: null, pendingUrl: null };
+      const p = picked.get(role);
+      const removing = removePhoto.has(role);
+      const url = removing ? null : (s.pendingUrl ?? s.shownUrl);
+      const portrait = $('.ve-portrait', section);
+      portrait.replaceChildren();
+      const src = p?.url ?? url;
+      if (src) {
+        const img = make('img');
+        img.src = src;
+        img.alt = '';
+        portrait.append(img);
+      } else {
+        portrait.textContent = '·';
+      }
+      const hasPhoto = !!p || !!url;
+      $('[data-pick]', section).textContent = hasPhoto ? 'Change photo' : 'Add a photo (optional)';
+      const clear = $('[data-clear]', section);
+      clear.hidden = !hasPhoto;
+      clear.textContent = p ? 'Undo new photo' : 'Remove photo';
+      $('[data-sent-next]', section).hidden = !(p || removing);
+    }
 
     function card(role: TeamRole): HTMLElement {
       const section = make('section', 've-card');
@@ -78,7 +133,28 @@ import '../../styles/venue-editor.css';
       bio.setAttribute('aria-label', `${label}: a few words about them`);
       bioField.append(bio);
       fields.append(nameField, bioField);
-      person.append(portrait, fields);
+      const portraitCol = make('div');
+      const portraitActions = make('div', 've-portrait-actions');
+      const pick = make('button', 've-link', 'Add a photo (optional)');
+      pick.type = 'button';
+      pick.dataset.pick = '';
+      const clear = make('button', 've-link', 'Remove photo');
+      clear.type = 'button';
+      clear.dataset.clear = '';
+      clear.hidden = true;
+      const sentNext = make('p', 've-hint', 'Sent with your next submission.');
+      sentNext.dataset.sentNext = '';
+      sentNext.hidden = true;
+      portraitActions.append(pick, clear, sentNext);
+      portraitCol.append(portrait, portraitActions);
+      person.append(portraitCol, fields);
+      pick.addEventListener('click', () => { pickingFor = role; fileInput.click(); });
+      clear.addEventListener('click', () => {
+        const p = picked.get(role);
+        if (p) { p.bitmap.close(); URL.revokeObjectURL(p.url); picked.delete(role); }
+        else removePhoto.add(role);
+        drawPortrait(role);
+      });
       section.append(person);
 
       const error = make('p', 've-error');
@@ -98,7 +174,11 @@ import '../../styles/venue-editor.css';
         error.hidden = true;
         submit.disabled = true;
         try {
-          await submitTeam(type, id, role, name, bio.value);
+          const p = picked.get(role);
+          await submitTeam(type, id, role, name, bio.value, p ? { bitmap: p.bitmap, isPng: p.isPng } : null, removePhoto.has(role));
+          if (p) { p.bitmap.close(); URL.revokeObjectURL(p.url); }
+          picked.delete(role);
+          removePhoto.delete(role);
           toast('Submitted for review.');
           await refresh(false);
         } catch (x) {
@@ -130,16 +210,15 @@ import '../../styles/venue-editor.css';
         if (mine.status === 'rejected' && mine.reviewNote?.trim()) text.append(make('span', 'why', mine.reviewNote.trim()));
         status.append(text);
       }
-      const portrait = $('.ve-portrait', section);
-      portrait.replaceChildren();
-      if (shown?.photoUrl) {
-        const img = make('img');
-        img.src = shown.photoUrl;
-        img.alt = shown.name;
-        img.loading = 'lazy';
-        portrait.append(img);
-      } else {
-        portrait.textContent = '·';
+      state.set(role, { shownUrl: shown?.photoUrl ? variantUrl(shown.photoUrl, 110) : null, pendingUrl: null });
+      drawPortrait(role);
+      // A portrait waiting for review is in the private bucket: shown
+      // through a signed link, as in the app.
+      if (isOpen(mine) && mine?.photoPath) {
+        signedUrls([mine.photoPath]).then((u) => {
+          const url = u[mine.photoPath!];
+          if (url) { state.set(role, { shownUrl: shown?.photoUrl ? variantUrl(shown.photoUrl, 110) : null, pendingUrl: url }); drawPortrait(role); }
+        }).catch(() => {});
       }
       if (prefill) {
         // What is waiting wins over what is shown: it is the newer version.

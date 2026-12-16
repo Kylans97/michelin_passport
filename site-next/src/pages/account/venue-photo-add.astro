@@ -1,0 +1,287 @@
+---
+// Add photos, as the app's UploadVenuePhotoScreen: the rules first, then
+// choose photos (each checked in the browser, with the app's messages),
+// frame each one as the header, and submit them for review. At the
+// five-photo cap one photo may be chosen and must name the photo it
+// replaces. Each photo is sent on its own: one failing never undoes the
+// others. The original never leaves the browser (venue-photos.ts).
+import Base from '../../layouts/Base.astro';
+import VenueEditorHead from '../../components/account/VenueEditorHead.astro';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+---
+<Base title="Add photos" description="Add photos to your venue on Mantelier." noindex>
+  <VenueEditorHead title="Add photos" />
+
+  <div class="wrap ve-body" data-ve-body>
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-load-error hidden>Something went wrong. Please reload the page.</p>
+
+    <div class="ve-stack" data-flow hidden>
+      <section class="ve-card ve-guide">
+        <h2>Before you upload</h2>
+        <p data-rules></p>
+        <p class="strong" data-remaining hidden></p>
+        <p class="strong" data-chef hidden>Your first photo is a portrait of you, not a plate, the dining room or the kitchen.</p>
+      </section>
+
+      <section class="ve-card ve-rejected" data-rejected hidden>
+        <h2 data-rejected-title></h2>
+        <ul data-rejected-list></ul>
+      </section>
+
+      <div class="ve-actions" data-choose-row>
+        <button class="ve-button" type="button" data-choose></button>
+      </div>
+      <input type="file" accept="image/jpeg,image/png" data-file hidden />
+
+      <section class="ve-card" data-step hidden>
+        <h2 data-step-label hidden></h2>
+        <div data-editor></div>
+        <div class="ve-actions">
+          <button class="ve-link" type="button" data-rechoose></button>
+        </div>
+        <div class="ve-replace" data-replace hidden>
+          <p class="ve-label" data-replace-label></p>
+          <div data-replace-list></div>
+        </div>
+        <p class="ve-error" data-error hidden></p>
+        <div class="ve-actions">
+          <button class="ve-button quiet" type="button" data-back hidden>Back</button>
+          <button class="ve-button" type="button" data-next></button>
+        </div>
+      </section>
+    </div>
+
+    <section class="ve-card ve-done" data-done hidden>
+      <h2 data-done-title></h2>
+      <p data-done-text></p>
+      <div class="ve-actions"><a class="ve-button" data-done-link href="#">Done</a></div>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import { setupEditor } from '../../lib/account/venue-page';
+  import {
+    CENTER, CHEF_DEFAULT, MAX_BYTES, MAX_PHOTOS, MIN_SHORT_SIDE, applyFraming, checkPhoto, loadPublished, storedForChef, submitPhoto,
+    variantUrl, type Framing, type Published,
+  } from '../../lib/account/venue-photos';
+  import { framingEditor, type FramingEditor } from '../../lib/account/framing-editor';
+
+  const $ = <T extends HTMLElement>(sel: string, root: ParentNode = document) => root.querySelector<T>(sel)!;
+  const make = <K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string) => {
+    const el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (text != null) el.textContent = text;
+    return el;
+  };
+
+  interface Staged { bitmap: ImageBitmap; isPng: boolean; url: string; framing: Framing }
+
+  async function main() {
+    const v = await setupEditor('photos', { title: 'Add photos', backToSection: true });
+    if (!v) return;
+    const { type, id } = v;
+    const isChef = type === 'private_chef';
+    const defaultFraming = isChef ? CHEF_DEFAULT : CENTER;
+    const back = `/account/venue-photos?type=${type}&id=${id}`;
+
+    let published: Published[];
+    try {
+      published = await loadPublished(type, id);
+    } catch {
+      $('[data-loading]').hidden = true;
+      $('[data-load-error]').hidden = false;
+      return;
+    }
+    const atCap = published.length >= MAX_PHOTOS;
+    const maxSelectable = atCap ? 1 : MAX_PHOTOS - published.length;
+
+    let staged: Staged[] = [];
+    let current = 0;
+    let editor: FramingEditor | null = null;
+    let replacesId: string | null = null;
+    let submitting = false;
+
+    // ── The rules, as the app's guidance card ──
+    $('[data-rules]').textContent =
+      `Up to ${MAX_PHOTOS} photos per venue. JPEG or PNG, up to ${(MAX_BYTES / (1024 * 1024)).toFixed(0)} MB, ` +
+      `at least ${MIN_SHORT_SIDE} pixels on the shorter side, and shaped somewhere between a 3:4 portrait and a 16:9 landscape, ` +
+      'not a banner, not a square post.\n\n' +
+      'We review every photo by hand before it appears on the venue’s page. You’ll see the outcome here, either way.';
+    if (published.length && !atCap) {
+      const r = $('[data-remaining]');
+      r.textContent = `This venue already has ${published.length} of ${MAX_PHOTOS}. You can add up to ${maxSelectable} more right now.`;
+      r.hidden = false;
+    }
+    $('[data-chef]').hidden = !isChef;
+    $('[data-choose]').textContent = maxSelectable > 1 ? 'Choose photos' : 'Choose a photo';
+    const input = $<HTMLInputElement>('[data-file]');
+    input.multiple = maxSelectable > 1;
+
+    function showRejected(reasons: string[], count: number) {
+      const card = $('[data-rejected]');
+      card.hidden = !reasons.length;
+      $('[data-rejected-title]').textContent = count === 1 ? '1 photo couldn’t be used' : `${count} photos couldn’t be used`;
+      $('[data-rejected-list]').replaceChildren(...reasons.map((r) => make('li', undefined, r)));
+    }
+
+    function saveCurrentFraming() {
+      if (editor && staged[current]) staged[current].framing = editor.get();
+    }
+
+    function renderStep() {
+      const step = $('[data-step]');
+      step.hidden = !staged.length;
+      $('[data-choose-row]').hidden = !!staged.length;
+      if (!staged.length) return;
+      const total = staged.length;
+      const label = $('[data-step-label]');
+      label.hidden = total < 2;
+      label.textContent = `Photo ${current + 1} of ${total}`;
+      editor = framingEditor({
+        src: staged[current].url, target: 'header', isChef, initial: staged[current].framing, defaultFraming,
+      });
+      $('[data-editor]').replaceChildren(editor.el);
+      $('[data-rechoose]').textContent = total > 1 ? 'Choose different photos' : 'Choose a different photo';
+      $('[data-back]').hidden = current === 0;
+      const isLast = current === total - 1;
+      $('[data-next]').textContent = isLast ? (total === 1 ? 'Submit for review' : `Submit all ${total} photos`) : 'Next photo';
+      renderReplace();
+    }
+
+    function renderReplace() {
+      const box = $('[data-replace]');
+      box.hidden = !atCap;
+      if (!atCap) return;
+      $('[data-replace-label]').textContent = `This venue already has ${MAX_PHOTOS} photos. Choose which one this replaces`;
+      const list = $('[data-replace-list]');
+      list.replaceChildren();
+      for (const p of published) {
+        const label = make('label');
+        const radio = make('input');
+        radio.type = 'radio';
+        radio.name = 'replaces';
+        radio.checked = replacesId === p.id;
+        radio.addEventListener('change', () => { replacesId = p.id; });
+        const t = make('div', 've-thumb');
+        const img = make('img');
+        img.src = variantUrl(p.imageUrl, 52);
+        img.alt = '';
+        applyFraming(img, CENTER);
+        t.append(img);
+        label.append(radio, t, document.createTextNode(p.displayOrder === 0 ? 'Currently first' : `Photo ${p.displayOrder + 1}`));
+        list.append(label);
+      }
+    }
+
+    function clearStaged() {
+      for (const s of staged) { s.bitmap.close(); URL.revokeObjectURL(s.url); }
+      staged = [];
+    }
+
+    async function choose(files: File[]) {
+      if (!files.length) return;
+      const reasons: string[] = [];
+      let unused = 0;
+      // The app's picker stops at the number that still fits; a browser
+      // cannot, so the rest are named instead of silently dropped.
+      if (files.length > maxSelectable) {
+        reasons.push(maxSelectable === 1 ? 'Only 1 more photo fits, so the rest were left out.' : `Only ${maxSelectable} more photos fit, so the rest were left out.`);
+        unused += files.length - maxSelectable;
+        files = files.slice(0, maxSelectable);
+      }
+      const valid: Staged[] = [];
+      for (const f of files) {
+        const c = await checkPhoto(f);
+        if (c.ok === true) valid.push({ bitmap: c.bitmap, isPng: c.isPng, url: URL.createObjectURL(f), framing: defaultFraming });
+        else { reasons.push(c.message); unused++; }
+      }
+      clearStaged();
+      staged = valid;
+      current = 0;
+      replacesId = null;
+      $('[data-error]').hidden = true;
+      showRejected(reasons, unused);
+      renderStep();
+    }
+
+    function showError(text: string) {
+      const e = $('[data-error]');
+      e.textContent = text;
+      e.hidden = false;
+    }
+
+    async function submit() {
+      if (!staged.length || submitting) return;
+      saveCurrentFraming();
+      if (atCap && staged.length === 1 && !replacesId) { showError('Choose which existing photo this one replaces.'); return; }
+      submitting = true;
+      const next = $<HTMLButtonElement>('[data-next]');
+      next.disabled = true;
+      next.textContent = 'Submitting…';
+      $('[data-error]').hidden = true;
+      let ok = 0;
+      let failed = 0;
+      const permanent = new Set<string>();
+      for (const s of staged) {
+        try {
+          await submitPhoto(type, id, s.bitmap, s.isPng, isChef ? storedForChef(s.framing) : s.framing, staged.length === 1 ? replacesId : null);
+          ok++;
+        } catch (x) {
+          failed++;
+          if (x instanceof Error && (x as Error & { permanent?: boolean }).permanent) permanent.add(x.message);
+        }
+      }
+      const total = ok + failed;
+      const one = permanent.size === 1 ? [...permanent][0] : null;
+      let title: string;
+      let text: string;
+      if (failed === 0) {
+        title = total === 1 ? 'Submitted for review' : `Submitted ${total} photos for review`;
+        text = `We’ll review ${total === 1 ? 'photo' : 'photos'} submitted and let you know here once we’ve made a decision.`;
+      } else if (ok === 0) {
+        title = total === 1 ? 'Could not submit this photo' : 'Could not submit these photos';
+        text = one ?? 'Please try again.';
+      } else {
+        title = `Submitted ${ok} of ${total} photos`;
+        text = one ?? `${failed} could not be submitted. Please try again for those.`;
+      }
+      clearStaged();
+      $('[data-flow]').hidden = true;
+      $('[data-done-title]').textContent = title;
+      $('[data-done-text]').textContent = text;
+      $<HTMLAnchorElement>('[data-done-link]').href = back;
+      $('[data-done]').hidden = false;
+      window.scrollTo({ top: 0 });
+    }
+
+    $('[data-choose]').addEventListener('click', () => input.click());
+    $('[data-rechoose]').addEventListener('click', () => input.click());
+    input.addEventListener('change', async () => {
+      const files = [...(input.files ?? [])];
+      input.value = '';
+      await choose(files);
+    });
+    $('[data-back]').addEventListener('click', () => {
+      if (current === 0) return;
+      saveCurrentFraming();
+      current--;
+      renderStep();
+    });
+    $('[data-next]').addEventListener('click', () => {
+      if (current < staged.length - 1) {
+        saveCurrentFraming();
+        current++;
+        renderStep();
+      } else {
+        submit();
+      }
+    });
+
+    $('[data-loading]').hidden = true;
+    $('[data-flow]').hidden = false;
+  }
+  main();
+</script>

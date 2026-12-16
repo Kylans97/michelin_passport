@@ -12,6 +12,7 @@
 import { supabase } from './client';
 import { requireSession } from './client';
 import { managesVenue, rpcError, venuesByIds, type Venue, type VenueType } from './venues';
+import { discardUpload, uploadTeamPortrait } from './venue-photos';
 
 export type ReviewStatus = 'pending' | 'approved' | 'rejected';
 
@@ -24,7 +25,7 @@ async function userId(): Promise<string> {
 
 // ── Which sections a venue has (VenueManagementScreen._loadSummaries) ──
 
-export type SectionKey = 'profile' | 'contact' | 'hours' | 'booking' | 'team' | 'features' | 'dish';
+export type SectionKey = 'profile' | 'contact' | 'hours' | 'booking' | 'team' | 'photos' | 'features' | 'dish';
 
 export function sectionsFor(type: VenueType): SectionKey[] {
   return [
@@ -32,6 +33,7 @@ export function sectionsFor(type: VenueType): SectionKey[] {
     'contact',
     ...(type === 'restaurant' ? (['hours', 'booking'] as const) : []),
     ...(type === 'restaurant' || type === 'hotel' ? (['team'] as const) : []),
+    'photos',
     ...(type !== 'vineyard' ? (['features'] as const) : []),
     ...(type === 'restaurant' || type === 'hotel' ? (['dish'] as const) : []),
   ];
@@ -47,6 +49,7 @@ export function sectionTitle(key: SectionKey, type: VenueType): string {
     case 'hours': return 'Opening hours';
     case 'booking': return 'Booking window';
     case 'team': return 'Team';
+    case 'photos': return 'Photos';
     case 'features': return 'What guests can expect';
     case 'dish': return 'Signature dish';
   }
@@ -411,14 +414,14 @@ export function roleLabel(role: TeamRole, type: VenueType): string {
 }
 
 export interface TeamMember { role: TeamRole; name: string; bio: string | null; photoUrl: string | null }
-export interface TeamSubmission { role: TeamRole; name: string; bio: string | null; status: ReviewStatus; reviewNote: string | null; removed: boolean }
+export interface TeamSubmission { role: TeamRole; name: string; bio: string | null; status: ReviewStatus; reviewNote: string | null; removed: boolean; photoPath: string | null }
 export const isOpen = (s: { status: ReviewStatus; removed: boolean } | null | undefined) => !!s && s.status === 'pending' && !s.removed;
 
 export async function loadTeam(type: VenueType, id: string): Promise<{ current: TeamMember[]; mine: Partial<Record<TeamRole, TeamSubmission>> }> {
   const uid = await userId();
   const [cur, mine] = await Promise.all([
     db().from('venue_team_current').select('role, name, bio, photo_url').eq('venue_type', type).eq('venue_id', id),
-    db().from('venue_team_submissions').select('role, name, bio, status, review_note, removed_at').eq('user_id', uid).eq('venue_type', type).eq('venue_id', id)
+    db().from('venue_team_submissions').select('role, name, bio, status, review_note, removed_at, photo_path').eq('user_id', uid).eq('venue_type', type).eq('venue_id', id)
       .order('submitted_at', { ascending: false }),
   ]);
   if (cur.error) throw cur.error;
@@ -427,7 +430,7 @@ export async function loadTeam(type: VenueType, id: string): Promise<{ current: 
   for (const r of mine.data ?? []) {
     const role = r.role as TeamRole;
     if (!TEAM_ROLES.includes(role) || latest[role]) continue;
-    latest[role] = { role, name: r.name as string, bio: r.bio as string | null, status: r.status as ReviewStatus, reviewNote: r.review_note as string | null, removed: r.removed_at != null };
+    latest[role] = { role, name: r.name as string, bio: r.bio as string | null, status: r.status as ReviewStatus, reviewNote: r.review_note as string | null, removed: r.removed_at != null, photoPath: (r.photo_path as string | null) ?? null };
   }
   return {
     current: (cur.data ?? []).filter((r) => TEAM_ROLES.includes(r.role as TeamRole))
@@ -436,14 +439,27 @@ export async function loadTeam(type: VenueType, id: string): Promise<{ current: 
   };
 }
 
-/** Name and text for review. Without a photo the role keeps its current
- *  portrait; a new portrait is sent from the app for now. */
-export async function submitTeam(type: VenueType, id: string, role: TeamRole, name: string, bio: string): Promise<void> {
+/** Name, text and optionally a portrait, for review. Without a new
+ *  portrait the role keeps its current one, unless it asks to remove it.
+ *  A portrait is checked and re-encoded like a venue photo
+ *  (venue-photos.ts) and uploaded before the row; a failed insert tries
+ *  to take the upload away again, as the app does. */
+export async function submitTeam(
+  type: VenueType, id: string, role: TeamRole, name: string, bio: string,
+  photo: { bitmap: ImageBitmap; isPng: boolean } | null = null, removePhoto = false,
+): Promise<void> {
   const b = bio.trim();
-  const { error } = await db().from('venue_team_submissions').insert({
+  const photoPath = photo ? await uploadTeamPortrait(type, id, role, photo.bitmap, photo.isPng) : null;
+  const row: Record<string, unknown> = {
     user_id: await userId(), venue_type: type, venue_id: id, role, name: name.trim(), bio: b || null,
-  });
-  if (error) throw new Error('Could not submit. Please try again.');
+  };
+  if (photoPath) row.photo_path = photoPath;
+  else if (removePhoto) row.remove_photo = true;
+  const { error } = await db().from('venue_team_submissions').insert(row);
+  if (error) {
+    if (photoPath) await discardUpload(photoPath);
+    throw new Error('Could not submit. Please try again.');
+  }
 }
 
 export async function removeTeam(type: VenueType, id: string, role: TeamRole): Promise<void> {
@@ -579,18 +595,20 @@ export function venueFromUrl(allowed: (type: VenueType) => boolean): { type: Ven
 /** Every editor's start: signed in, the venue from the address, the back
  *  link named after it, and a refusal for a member who doesn't manage it.
  *  Returns null when the page should show nothing more. */
-export async function setupEditor(section: SectionKey): Promise<{ type: VenueType; id: string; venue: Venue | null } | null> {
+export async function setupEditor(section: SectionKey, opts: { title?: string; backToSection?: boolean } = {}): Promise<{ type: VenueType; id: string; venue: Venue | null } | null> {
   await requireSession();
   const v = venueFromUrl((t) => sectionsFor(t).includes(section));
   if (!v) return null;
   const back = document.querySelector<HTMLAnchorElement>('[data-ve-back]');
-  if (back) back.href = `/account/venue?type=${v.type}&id=${v.id}`;
+  // A step inside a section (adding a photo, framing one) goes back to
+  // that section, as the app's screens pop back to the one that opened them.
+  if (back) back.href = opts.backToSection ? sectionHref(section, v.type, v.id) : `/account/venue?type=${v.type}&id=${v.id}`;
   const [venue, manages] = await Promise.all([
     venuesByIds(v.type, [v.id]).then((r) => r[0] ?? null).catch(() => null),
     managesVenue(v.type, v.id).catch(() => true),
   ]);
-  if (venue && back) back.textContent = venue.name;
-  if (venue) document.title = `${sectionTitle(section, v.type)} · ${venue.name} · Mantelier`;
+  if (venue && back) back.textContent = opts.backToSection ? sectionTitle(section, v.type) : venue.name;
+  if (venue) document.title = `${opts.title ?? sectionTitle(section, v.type)} · ${venue.name} · Mantelier`;
   if (!manages) {
     const body = document.querySelector<HTMLElement>('[data-ve-body]');
     if (body) {

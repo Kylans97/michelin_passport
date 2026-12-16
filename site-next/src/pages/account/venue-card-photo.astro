@@ -1,0 +1,123 @@
+---
+// Card photo, as the app's CardPhotoScreen: which published photo the
+// small cards show, and how it sits in them, saved through
+// set_venue_card_photo and live at once. Follow my cover clears the
+// choice, so the cards show the first photo again. The header is not
+// affected.
+import Base from '../../layouts/Base.astro';
+import VenueEditorHead from '../../components/account/VenueEditorHead.astro';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+---
+<Base title="Card photo" description="Your venue's card photo on Mantelier." noindex>
+  <VenueEditorHead title="Card photo" intro="The small photo people see on cards in Discover, search and Passport. Choose any of your photos and how it sits. Your page's header is not affected." />
+
+  <div class="wrap ve-body" data-ve-body>
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-load-error hidden>Could not load photos. Please reload the page.</p>
+    <section class="ve-card" data-card hidden>
+      <div class="ve-choices" data-choices></div>
+      <div data-editor></div>
+      <p class="ve-error" data-error hidden>Could not save. Please try again.</p>
+      <div class="ve-actions">
+        <button class="ve-button" type="button" data-save>Save</button>
+        <button class="ve-link" type="button" data-follow hidden>Follow my cover</button>
+      </div>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import { setupEditor } from '../../lib/account/venue-page';
+  import {
+    CENTER, CHEF_CARD_DEFAULT, applyFraming, currentCardPhoto, forChefCard, loadPublished, sameFraming, setCardPhoto, storedForChefCard,
+    variantUrl, type Framing, type Published,
+  } from '../../lib/account/venue-photos';
+  import { framingEditor, type FramingEditor } from '../../lib/account/framing-editor';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+  const make = <K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string) => {
+    const el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (text != null) el.textContent = text;
+    return el;
+  };
+
+  async function main() {
+    const v = await setupEditor('photos', { title: 'Card photo', backToSection: true });
+    if (!v) return;
+    const { type, id } = v;
+    const isChef = type === 'private_chef';
+    const back = `/account/venue-photos?type=${type}&id=${id}`;
+    const def = isChef ? CHEF_CARD_DEFAULT : CENTER;
+    const shown = (p: Published) => (isChef ? forChefCard(p.cardFraming) : p.cardFraming);
+    const stored = (f: Framing) => (isChef ? storedForChefCard(f) : f);
+
+    const photos: Published[] | null = await loadPublished(type, id).catch(() => null);
+    $('[data-loading]').hidden = true;
+    if (!photos) { $('[data-load-error]').hidden = false; return; }
+    // No photo yet, no card to choose: back to Photos, as the app only
+    // offers Change once a photo is published.
+    if (!photos.length) { location.replace(back); return; }
+
+    const hasChoice = photos.some((p) => p.isCard);
+    const initial = currentCardPhoto(photos)!;
+    let selected = initial;
+    const framings = new Map<string, Framing>(photos.map((p): [string, Framing] => [p.id, shown(p)]));
+    let editor: FramingEditor | null = null;
+    const thumbs = new Map<string, HTMLImageElement>();
+    const save = $<HTMLButtonElement>('[data-save]');
+
+    const changed = () => !hasChoice || selected.id !== initial.id || !sameFraming(framings.get(selected.id)!, shown(selected));
+    const refreshSave = () => { save.disabled = !changed(); };
+
+    function renderChoices() {
+      const box = $('[data-choices]');
+      box.replaceChildren();
+      photos!.forEach((p, i) => {
+        const b = make('button');
+        b.type = 'button';
+        b.setAttribute('aria-pressed', String(p.id === selected.id));
+        b.setAttribute('aria-label', i === 0 ? 'Your cover' : `Photo ${i + 1}`);
+        const t = make('div', 've-thumb');
+        const img = make('img');
+        img.src = variantUrl(p.imageUrl, 72, 2);
+        img.alt = '';
+        applyFraming(img, framings.get(p.id)!);
+        thumbs.set(p.id, img);
+        t.append(img);
+        b.append(t, make('span', 'c-label', i === 0 ? 'Cover' : ''));
+        b.addEventListener('click', () => { selected = p; renderChoices(); renderEditor(); refreshSave(); });
+        box.append(b);
+      });
+    }
+    function renderEditor() {
+      editor = framingEditor({
+        src: variantUrl(selected.imageUrl, 300, 2), target: 'card', isChef, initial: framings.get(selected.id)!, defaultFraming: def,
+        onChange: (f) => { framings.set(selected.id, f); applyFraming(thumbs.get(selected.id)!, f); refreshSave(); },
+      });
+      $('[data-editor]').replaceChildren(editor.el);
+    }
+
+    async function doSave(followCover: boolean) {
+      save.disabled = true;
+      $('[data-error]').hidden = true;
+      try {
+        await setCardPhoto(type, id, followCover ? null : selected.id, followCover ? CENTER : stored(framings.get(selected.id) ?? def));
+        location.href = back;
+      } catch {
+        $('[data-error]').hidden = false;
+        refreshSave();
+      }
+    }
+
+    renderChoices();
+    renderEditor();
+    refreshSave();
+    $('[data-follow]').hidden = !hasChoice;
+    save.addEventListener('click', () => doSave(false));
+    $('[data-follow]').addEventListener('click', () => doSave(true));
+    $('[data-card]').hidden = false;
+  }
+  main();
+</script>

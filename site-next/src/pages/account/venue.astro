@@ -46,7 +46,7 @@ import '../../styles/venue-editor.css';
     <p class="empty" data-no-events hidden>Events for estates are not open yet.</p>
 
     <aside class="more" data-more>
-      <p>Photos, team portraits and your invite link are managed in the Mantelier app for now.</p>
+      <p>Your invite link is managed in the Mantelier app for now.</p>
     </aside>
   </div>
 </Base>
@@ -100,6 +100,7 @@ import '../../styles/venue-editor.css';
     aboutSummary, contactSummary, dishSummary, featuresSummary, hoursSummary, loadAbout, loadBookingWindow, loadContact, loadDish,
     loadFeatures, loadHours, loadTeam, sectionHref, sectionTitle, sectionsFor, teamSummary, windowSummary, type SectionKey,
   } from '../../lib/account/venue-page';
+  import { loadMyOpen, loadPublished, photosSummary } from '../../lib/account/venue-photos';
 
   const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
   const params = new URLSearchParams(location.search);
@@ -230,6 +231,7 @@ import '../../styles/venue-editor.css';
       hours: () => loadHours(id).then(hoursSummary),
       booking: () => loadBookingWindow(id).then(windowSummary),
       team: () => loadTeam(type, id).then((t) => teamSummary(t.current, t.mine)),
+      photos: () => Promise.all([loadPublished(type, id), loadMyOpen(type, id)]).then(([p, o]) => photosSummary(p, o)),
       features: () => loadFeatures(type, id).then(featuresSummary),
       dish: () => loadDish(type, id).then((d) => dishSummary(d.current, d.mine)),
     };

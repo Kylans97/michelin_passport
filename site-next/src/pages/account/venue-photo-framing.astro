@@ -1,0 +1,66 @@
+---
+// Adjust framing, as the app's AdjustPhotoFramingScreen: move and zoom a
+// published photo inside the header frame. Saved through
+// set_venue_photo_framing and live at once, with no new review: it is the
+// same verified photo, presented differently.
+import Base from '../../layouts/Base.astro';
+import VenueEditorHead from '../../components/account/VenueEditorHead.astro';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+---
+<Base title="Adjust framing" description="Frame your venue's photo on Mantelier." noindex>
+  <VenueEditorHead title="Adjust framing" intro="Changes go live as soon as you save, no new review needed." />
+
+  <div class="wrap ve-body" data-ve-body>
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-load-error hidden>Could not load this photo. Please reload the page.</p>
+    <section class="ve-card" data-card hidden>
+      <div data-editor></div>
+      <p class="ve-error" data-error hidden>Could not save. Please try again.</p>
+      <div class="ve-actions"><button class="ve-button" type="button" data-save>Save</button></div>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import { setupEditor } from '../../lib/account/venue-page';
+  import { CENTER, CHEF_DEFAULT, forChef, loadPublished, setFraming, storedForChef, variantUrl } from '../../lib/account/venue-photos';
+  import { framingEditor } from '../../lib/account/framing-editor';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+
+  async function main() {
+    const v = await setupEditor('photos', { title: 'Adjust framing', backToSection: true });
+    if (!v) return;
+    const { type, id } = v;
+    const isChef = type === 'private_chef';
+    const photoId = new URLSearchParams(location.search).get('photo');
+    const back = `/account/venue-photos?type=${type}&id=${id}`;
+    const photo = await loadPublished(type, id).then((all) => all.find((p) => p.id === photoId) ?? null).catch(() => null);
+    $('[data-loading]').hidden = true;
+    if (!photo) { $('[data-load-error]').hidden = false; return; }
+
+    // What visitors see now: an untouched chef photo sits high.
+    const editor = framingEditor({
+      src: variantUrl(photo.imageUrl, 393, 2), target: 'header', isChef,
+      initial: isChef ? forChef(photo.framing) : photo.framing, defaultFraming: isChef ? CHEF_DEFAULT : CENTER,
+    });
+    $('[data-editor]').append(editor.el);
+    $('[data-card]').hidden = false;
+
+    const save = $<HTMLButtonElement>('[data-save]');
+    save.addEventListener('click', async () => {
+      save.disabled = true;
+      $('[data-error]').hidden = true;
+      try {
+        const f = editor.get();
+        await setFraming(type, photo.id, isChef ? storedForChef(f) : f);
+        location.href = back;
+      } catch {
+        $('[data-error]').hidden = false;
+        save.disabled = false;
+      }
+    });
+  }
+  main();
+</script>
