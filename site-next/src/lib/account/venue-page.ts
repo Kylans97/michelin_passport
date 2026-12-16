@@ -25,7 +25,7 @@ async function userId(): Promise<string> {
 
 // ── Which sections a venue has (VenueManagementScreen._loadSummaries) ──
 
-export type SectionKey = 'profile' | 'contact' | 'hours' | 'booking' | 'team' | 'photos' | 'features' | 'dish';
+export type SectionKey = 'profile' | 'contact' | 'hours' | 'booking' | 'team' | 'photos' | 'features' | 'dish' | 'invite';
 
 export function sectionsFor(type: VenueType): SectionKey[] {
   return [
@@ -36,6 +36,9 @@ export function sectionsFor(type: VenueType): SectionKey[] {
     'photos',
     ...(type !== 'vineyard' ? (['features'] as const) : []),
     ...(type === 'restaurant' || type === 'hotel' ? (['dish'] as const) : []),
+    // Estates cannot be followed yet (invite_link_venue_exists), so the
+    // app's row would only fail for them; left out here.
+    ...(type !== 'vineyard' ? (['invite'] as const) : []),
   ];
 }
 
@@ -52,6 +55,7 @@ export function sectionTitle(key: SectionKey, type: VenueType): string {
     case 'photos': return 'Photos';
     case 'features': return 'What guests can expect';
     case 'dish': return 'Signature dish';
+    case 'invite': return 'Invite guests to follow';
   }
 }
 

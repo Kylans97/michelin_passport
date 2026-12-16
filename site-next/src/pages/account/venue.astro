@@ -45,9 +45,6 @@ import '../../styles/venue-editor.css';
 
     <p class="empty" data-no-events hidden>Events for estates are not open yet.</p>
 
-    <aside class="more" data-more>
-      <p>Your invite link is managed in the Mantelier app for now.</p>
-    </aside>
   </div>
 </Base>
 
@@ -82,8 +79,6 @@ import '../../styles/venue-editor.css';
   :global(.events .e-note) { grid-column: 1 / -1; font-size: 14px; font-style: italic; color: var(--claret); margin-top: 6px; }
   :global(.events .e-go) { grid-row: 1 / span 2; grid-column: 2; font-size: 14px; color: var(--forest); font-weight: 600; }
   :global(.events .past a), :global(.events .cancelled a) { background: transparent; border: 1px solid var(--rule); }
-  .more { margin-top: 72px; border-top: 1px solid var(--rule); padding-top: 28px; max-width: 60ch; color: var(--ink-soft); }
-  .more p { margin: 0; line-height: 1.6; }
   @media (max-width: 760px) {
     .inner { padding-top: 48px; padding-bottom: 44px; }
     :global(.events a) { padding: 18px 20px; }
@@ -101,6 +96,7 @@ import '../../styles/venue-editor.css';
     loadFeatures, loadHours, loadTeam, sectionHref, sectionTitle, sectionsFor, teamSummary, windowSummary, type SectionKey,
   } from '../../lib/account/venue-page';
   import { loadMyOpen, loadPublished, photosSummary } from '../../lib/account/venue-photos';
+  import { inviteSummary, loadVenueLink } from '../../lib/account/venue-invite';
 
   const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
   const params = new URLSearchParams(location.search);
@@ -148,7 +144,6 @@ import '../../styles/venue-editor.css';
     if (!manages) {
       $('[data-loading]').hidden = true;
       $('[data-denied]').hidden = false;
-      $('[data-more]').hidden = true;
       return;
     }
     renderSections(type, id);
@@ -178,7 +173,6 @@ import '../../styles/venue-editor.css';
       $('[data-loading]').hidden = true;
       const denied = e instanceof Object && 'message' in e && /manage this venue/i.test(String((e as { message: unknown }).message));
       $(denied ? '[data-denied]' : '[data-error]').hidden = false;
-      $('[data-more]').hidden = true;
       return;
     }
 
@@ -234,6 +228,7 @@ import '../../styles/venue-editor.css';
       photos: () => Promise.all([loadPublished(type, id), loadMyOpen(type, id)]).then(([p, o]) => photosSummary(p, o)),
       features: () => loadFeatures(type, id).then(featuresSummary),
       dish: () => loadDish(type, id).then((d) => dishSummary(d.current, d.mine)),
+      invite: () => loadVenueLink(type, id).then(inviteSummary),
     };
     const list = $('[data-sections]');
     for (const key of sectionsFor(type)) {

@@ -1,0 +1,207 @@
+---
+// Invite guests to follow, as the app's VenueInviteScreen: the venue's one
+// standing link (made the first time this page opens), its code, its QR
+// code, Share, Copy and the QR code as a print-ready PNG, how many
+// followed through it (under 5 not shown, never who) and Make a new link,
+// which stops the old link and its QR code. Restaurants, hotels and
+// private chefs; estates cannot be followed yet.
+import Base from '../../layouts/Base.astro';
+import VenueEditorHead from '../../components/account/VenueEditorHead.astro';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+---
+<Base title="Invite guests to follow" description="Invite guests to follow your venue on Mantelier." noindex>
+  <VenueEditorHead title="Invite guests to follow" />
+
+  <div class="wrap ve-body" data-ve-body>
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-load-error hidden>Could not load your link. <button class="ve-link" type="button" data-retry>Try again</button></p>
+
+    <div class="ve-stack" data-page hidden>
+      <p class="ve-lead" data-lead></p>
+
+      <section class="ve-card ve-invite">
+        <h2>Your link</h2>
+        <p class="ve-invite-url" data-url></p>
+        <p class="ve-hint" data-code></p>
+        <div class="ve-qr" data-qr></div>
+        <div class="ve-actions">
+          <button class="ve-button" type="button" data-share hidden>Share link</button>
+          <button class="ve-button" type="button" data-copy>Copy link</button>
+          <button class="ve-button quiet" type="button" data-qr-share></button>
+        </div>
+        <p class="ve-error" data-error hidden></p>
+      </section>
+
+      <section class="ve-card">
+        <h2>Followed</h2>
+        <p class="ve-current" data-count></p>
+        <p class="ve-hint" data-since></p>
+      </section>
+
+      <div class="ve-actions">
+        <button class="ve-link" type="button" data-replace>Make a new link</button>
+      </div>
+    </div>
+
+    <dialog class="ve-confirm" data-confirm>
+      <h2>Make a new link?</h2>
+      <p data-confirm-text></p>
+      <div class="ve-actions">
+        <button class="ve-button quiet" type="button" data-cancel>Cancel</button>
+        <button class="ve-button" type="button" data-do-replace>Make a new link</button>
+      </div>
+    </dialog>
+  </div>
+</Base>
+
+<script>
+  import { setupEditor, toast } from '../../lib/account/venue-page';
+  import {
+    createVenueLink, displayCode, inviteDate, linkUrl, loadVenueLink, qrPng, qrSvg, shareMessage, type VenueLink,
+  } from '../../lib/account/venue-invite';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+
+  async function main() {
+    const v = await setupEditor('invite');
+    if (!v) return;
+    const { type, id } = v;
+    const name = v.venue?.name ?? 'This venue';
+    let link: VenueLink | null = null;
+    let busy = false;
+
+    // The browser's own share sheet where there is one (phones, Safari);
+    // otherwise copying the link and saving the QR code do the same work.
+    const canShare = typeof navigator.share === 'function';
+    const canShareFiles = (() => {
+      try { return canShare && navigator.canShare?.({ files: [new File([''], 'x.png', { type: 'image/png' })] }) === true; } catch { return false; }
+    })();
+    $('[data-share]').hidden = !canShare;
+    $('[data-qr-share]').textContent = canShareFiles ? 'Share QR code' : 'Download QR code';
+
+    $('[data-lead]').textContent =
+      `Anyone who opens this link can follow ${name} on Mantelier with one tap, even if they still need the app. They hear first when you announce an event.`;
+    $('[data-confirm-text]').textContent =
+      `The current link and its QR code stop working. Everyone who already follows ${name} keeps following.`;
+
+    function showError(text: string) {
+      const e = $('[data-error]');
+      e.textContent = text;
+      e.hidden = false;
+    }
+
+    function render(l: VenueLink) {
+      const url = linkUrl(l.token!);
+      $('[data-url]').textContent = url.replace('https://', '');
+      const code = displayCode(l.code);
+      $('[data-code]').textContent = code ? `Or the code ${code}, entered in the app under Friends.` : '';
+      $('[data-code]').hidden = !code;
+      $('[data-qr]').replaceChildren(qrSvg(url));
+      $('[data-count]').textContent = l.followedCount == null ? 'Fewer than 5 followed so far' : `${l.followedCount} followed through your link`;
+      $('[data-since]').textContent = `Counted from ${inviteDate(l.followedSince ?? l.createdAt!)}. You see how many, never who.`;
+    }
+
+    async function load() {
+      $('[data-loading]').hidden = false;
+      $('[data-load-error]').hidden = true;
+      $('[data-page]').hidden = true;
+      try {
+        let l = await loadVenueLink(type, id);
+        if (!l.token) {
+          await createVenueLink(type, id);
+          l = await loadVenueLink(type, id);
+        }
+        if (!l.token) throw new Error('No link');
+        link = l;
+        render(l);
+        $('[data-page]').hidden = false;
+      } catch {
+        $('[data-load-error]').hidden = false;
+      }
+      $('[data-loading]').hidden = true;
+    }
+
+    $('[data-retry]').addEventListener('click', load);
+
+    $('[data-share]').addEventListener('click', async () => {
+      if (!link?.token) return;
+      const url = linkUrl(link.token);
+      try {
+        await navigator.share({ title: `Follow ${name} on Mantelier`, text: shareMessage(name, url) });
+      } catch { /* closed without sharing */ }
+    });
+
+    $('[data-copy]').addEventListener('click', async () => {
+      if (!link?.token) return;
+      const url = linkUrl(link.token);
+      $('[data-error]').hidden = true;
+      try {
+        await navigator.clipboard.writeText(url);
+        toast('Link copied');
+        return;
+      } catch { /* refused: try the older way below */ }
+      // Some browsers refuse the clipboard API (embedded views, older
+      // Safari); a selected field and the copy command still work there.
+      const field = document.createElement('textarea');
+      field.value = url;
+      field.setAttribute('readonly', '');
+      field.style.cssText = 'position:fixed;opacity:0;top:0;left:0';
+      document.body.append(field);
+      field.select();
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch { ok = false; }
+      field.remove();
+      if (ok) toast('Link copied');
+      else showError('Could not copy the link. Select it above and copy it yourself.');
+    });
+
+    $('[data-qr-share]').addEventListener('click', async () => {
+      if (!link?.token || busy) return;
+      busy = true;
+      $('[data-error]').hidden = true;
+      try {
+        const blob = await qrPng(linkUrl(link.token));
+        const file = new File([blob], `Follow ${name}.png`, { type: 'image/png' });
+        if (canShareFiles) {
+          try { await navigator.share({ files: [file] }); } catch { /* closed without sharing */ }
+        } else {
+          const a = document.createElement('a');
+          a.href = URL.createObjectURL(file);
+          a.download = file.name;
+          document.body.append(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+        }
+      } catch {
+        showError('Could not make the QR code. Try again.');
+      }
+      busy = false;
+    });
+
+    const dialog = $<HTMLDialogElement>('[data-confirm]');
+    $('[data-replace]').addEventListener('click', () => { if (!busy) dialog.showModal(); });
+    $('[data-cancel]').addEventListener('click', () => dialog.close());
+    $('[data-do-replace]').addEventListener('click', async () => {
+      dialog.close();
+      busy = true;
+      const button = $<HTMLButtonElement>('[data-replace]');
+      button.textContent = 'One moment…';
+      $('[data-error]').hidden = true;
+      try {
+        await createVenueLink(type, id, true);
+        link = await loadVenueLink(type, id);
+        render(link);
+      } catch (x) {
+        const m = (x as { message?: string })?.message;
+        showError(m && m.length < 200 && !/JWT|Failed to fetch/i.test(m) ? m : 'Could not make a new link. Try again.');
+      }
+      button.textContent = 'Make a new link';
+      busy = false;
+    });
+
+    await load();
+  }
+  main();
+</script>

@@ -1,6 +1,6 @@
 # Venue tools on the website
 
-Written 2026-12-16. Status: phases 1 to 3 built and merged the same day (live on mantelier.app); phase 4 built the same day on `claude/web-venue-photos`, not merged yet. No migration needed for any of them. Open questions answered the same day.
+Written 2026-12-16. Status: phases 1 to 4 built and merged the same day (live on mantelier.app); the invite link built the same day on `claude/web-venue-invite`, not merged yet. No migration needed for any of them. Open questions answered the same day.
 
 ## The request
 
@@ -159,6 +159,20 @@ duplicate.
 The header frame on the website has the shape of a 393-point iPhone with
 a 59-point status bar; the app measures the phone it runs on, so the
 shaded strip can sit a few points differently there.
+
+### The invite link (added 2026-12-16)
+
+Product owner: "Bouw de invite link ook op de website". *Built:*
+`/account/venue-invite`, as the app's VenueInviteScreen: the venue's one
+standing link (made the first time the page opens, through
+`create_venue_invite_link`), its code, the QR code, Copy link, the QR
+code as the app's print-ready PNG (1200 px, deep green on warm white,
+120 px quiet zone), the follow count from `get_venue_invite_link` (under
+5 not shown, never who) and Make a new link. A row on the hub with the
+app's summary. Two differences, on purpose: estates get no row, since
+`invite_link_venue_exists` refuses them and the app's row would only
+fail; and Share link appears only where the browser has a share sheet
+(phones, Safari), elsewhere Copy link and Download QR code do that work.
 
 ## Not in this plan
 

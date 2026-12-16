@@ -10,6 +10,12 @@ The format follows Keep a Changelog.
 
 ### Added
 
+- The venue's invite link on the website, `/account/venue-invite` (product owner, 2026-12-16: "Bouw de invite link ook op de website"). No migration: `get_venue_invite_link` and `create_venue_invite_link` (20261101750000), both checking `is_active_venue_manager()`.
+  - As the app's Invite guests to follow: the link (made the first time the page opens), "Or the code ABCD EFGH, entered in the app under Friends.", the QR code, Copy link, the QR code as a 1200 px PNG with the app's colours and quiet zone, the count ("Fewer than 5 followed so far", "6 followed through your link", "Counted from ... You see how many, never who.") and Make a new link with its confirmation. A hub row with the app's summary ("Not shared yet"). The "managed in the app for now" line on the hub is gone: nothing a manager does is app-only any more.
+  - New dependency: `qrcode-generator` 2.0.4 (MIT, no dependencies), error correction L like the app's qr_flutter.
+  - Differences, on purpose: estates get no row (`invite_link_venue_exists` refuses them, so the app's row only fails); Share link shows only where the browser has a share sheet, and the QR button reads Download QR code where files cannot be shared; Copy link falls back to the older copy command where the clipboard API is refused.
+  - Tested in the browser against a full local replay (231 migrations) as the manager of a test restaurant and a private chef: the link made on first open and read back from `invite_links`, the same link after a reload, Make a new link revoking the old row and showing the new one, both the on-page QR code and the PNG decoding to `https://mantelier.app/i/<token>`, Copy link putting the link on the system clipboard, the count with six follows, an estate address sent back to Your venues, a revoked manager refused by the page and by both functions, no overflow at 375 px. Not tested: production, and Share link (the test browser has no share sheet).
+
 - Venue photos on the website, phase 4 of `docs/Architecture/WEB_VENUE_TOOLS_PLAN.md` (product owner, 2026-12-16: "Bouw fase 4, de foto's"). No migration: the same bucket, table and RPCs as the app (`venue-photo-submissions`, `venue_photo_submissions`, `reorder_venue_photos`, `set_venue_photo_framing`, `set_venue_card_photo`, the team portrait columns of `venue_team_submissions`).
   - `/account/venue-photos`: the published photos in order with Cover, Adjust framing and arrows to reorder, the card photo with Change, and my own photos awaiting review or not approved (shown through signed links). A Photos row on the venue hub for every kind of venue, with the app's summary ("3 photos · 1 awaiting review").
   - `/account/venue-photo-add`: the app's rules, then choose photos, each checked in the browser with the app's messages (over 5 MB, not JPEG or PNG, unreadable, shorter side under 1200 px, outside 3:4 to 16:9), frame each as the header, submit. At five photos one photo may be chosen and must name the photo it replaces.
@@ -35,6 +41,10 @@ The format follows Keep a Changelog.
   - A Your venues tile on the account page.
   - Tested on a full local replay against the local stack in the browser: email code sign-up (code from Mailpit), the welcome and profile setup, a claim (row read back as pending), a manager grant by hand, then an event published (19:00 Amsterdam stored as 18:00 UTC, Four Hands tag), edited to date only (times null), cancelled, and a two-day date-only event elsewhere with a pin. A member who does not manage a venue gets the server's refusal. `npm run build` passes (3,965 pages). Not tested: Apple sign-in for a new account, and anything on production. TypeScript is not installed in `site-next`, so no type check ran.
   - Found while testing, fixed before commit: buttons and lists created by script did not get the page's scoped styles (Astro scopes styles to markup written in the page, so those rules need `:global`); two pages reused `data-name` and `data-save`, which the site header already uses, so the venue's name ended up in the header; and a one-day event, stored with `end_date` equal to `start_date`, could not be saved again until that end date is read as the same day.
+
+### Fixed
+
+- Found while testing the invite link, fixed before commit: Copy link failed where the browser refuses the clipboard API (the test browser did); it now falls back to selecting a hidden field and the copy command, and only shows "Could not copy the link" when both fail.
 
 ## v1.17.0 (62) — 2026-12-16
 

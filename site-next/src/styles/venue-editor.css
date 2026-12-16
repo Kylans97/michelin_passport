@@ -197,3 +197,9 @@
   .ve-thumb.chef-card { height: 75px; }
   .ve-frame.card { width: min(86%, 300px); }
 }
+
+/* Invite guests to follow. */
+.ve-lead { margin: 0; font-size: 17px; line-height: 1.6; color: var(--green); max-width: 60ch; }
+.ve-invite-url { margin: 0; font-size: 18px; color: var(--green); overflow-wrap: anywhere; user-select: all; }
+.ve-qr { width: 176px; height: 176px; margin: 6px 0; }
+.ve-qr svg { width: 100%; height: 100%; display: block; }
