@@ -1,0 +1,65 @@
+---
+// The app's EditMemberListSheet and note sheet, as two dialogs: making or
+// editing a list (name, description, who sees it) and the note on one
+// place. Opened by lib/account/list-form.ts.
+import { DESCRIPTION_MAX, NOTE_MAX, TITLE_MAX, VISIBILITY } from '../../lib/account/lists';
+---
+<dialog class="list-dialog" data-list-form>
+  <form method="dialog" class="list-form" novalidate>
+    <h2 data-list-form-title>New list</h2>
+    <label class="lf-field"><span>Name</span>
+      <input name="title" maxlength={TITLE_MAX} placeholder="Favourites in Antwerp" required />
+    </label>
+    <label class="lf-field"><span>Description (optional)</span>
+      <textarea name="description" rows="3" maxlength={DESCRIPTION_MAX}></textarea>
+    </label>
+    <fieldset class="lf-field">
+      <legend>Who sees it</legend>
+      {VISIBILITY.map((v) => (
+        <label class="lf-option">
+          <input type="radio" name="visibility" value={v.value} checked={v.value === 'private'} />
+          <span><b>{v.label}</b><small>{v.explanation}</small></span>
+        </label>
+      ))}
+    </fieldset>
+    <p class="lf-error" data-lf-error hidden></p>
+    <div class="lf-actions">
+      <button type="button" class="button quiet" data-lf-cancel>Cancel</button>
+      <button type="submit" class="pill solid" data-lf-submit>Make list</button>
+    </div>
+  </form>
+</dialog>
+
+<dialog class="list-dialog" data-note-form>
+  <form method="dialog" class="list-form" novalidate>
+    <h2>Your note</h2>
+    <label class="lf-field"><span>Note</span>
+      <textarea name="note" rows="4" maxlength={NOTE_MAX} placeholder="Order the langoustine"></textarea>
+    </label>
+    <p class="lf-error" data-nf-error hidden></p>
+    <div class="lf-actions">
+      <button type="button" class="button quiet" data-nf-cancel>Cancel</button>
+      <button type="submit" class="pill solid">Save note</button>
+    </div>
+  </form>
+</dialog>
+
+<style is:global>
+  .list-dialog { border: 0; border-radius: 24px; padding: 0; width: min(520px, calc(100vw - 32px)); background: var(--ivory); color: var(--green); }
+  .list-dialog::backdrop { background: rgba(14, 33, 28, 0.5); }
+  .list-form { display: flex; flex-direction: column; gap: 18px; padding: 30px; }
+  .list-form h2 { font-family: var(--display); font-weight: 400; font-size: 28px; margin: 0; }
+  .lf-field { display: flex; flex-direction: column; gap: 8px; border: 0; margin: 0; padding: 0; }
+  .lf-field > span, .lf-field legend { font-size: 14px; font-weight: 600; padding: 0; }
+  .lf-field input:not([type='radio']), .lf-field textarea { font: inherit; font-size: 16px; color: var(--green); background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 12px 14px; }
+  .lf-field textarea { resize: vertical; line-height: 1.5; }
+  .lf-field input:focus, .lf-field textarea:focus { outline: none; border-color: var(--green); }
+  .lf-field legend { margin-bottom: 8px; }
+  .lf-option { display: flex; gap: 12px; align-items: flex-start; padding: 10px 0; border-top: 1px solid var(--rule); cursor: pointer; }
+  .lf-option input { margin-top: 4px; width: 18px; height: 18px; accent-color: var(--green); }
+  .lf-option span { display: flex; flex-direction: column; gap: 2px; }
+  .lf-option b { font-weight: 600; font-size: 15px; }
+  .lf-option small { font-size: 13px; line-height: 1.45; color: var(--ink-soft); }
+  .lf-error { margin: 0; font-size: 14px; color: #8E2F1C; }
+  .lf-actions { display: flex; justify-content: flex-end; gap: 12px; align-items: center; }
+</style>

@@ -38,8 +38,29 @@ const { type, id, appLabel, variant = 'outline', event } = Astro.props;
     )}
     <button type="button" class="pill" data-wishlist aria-pressed="false">Add to wishlist</button>
     {type === 'restaurant' && <button type="button" class="pill" data-follow aria-pressed="false">Follow</button>}
+    {type === 'restaurant' && <button type="button" class="pill" data-add-list>Add to a list</button>}
     <span class="error" data-save-error hidden>That didn’t save. Please try again.</span>
+    <span class="added" data-added role="status" hidden></span>
   </div>
+  {type === 'restaurant' && (
+    <dialog class="picker" data-picker>
+      <div class="picker-body">
+        <h2>Add to a list</h2>
+        <p class="picker-note" data-picker-loading>Loading your lists…</p>
+        <ul class="picker-lists" data-picker-lists></ul>
+        <form class="picker-new" data-picker-new>
+          <label for={`new-list-${id}`}>New list</label>
+          <div class="picker-row">
+            <input id={`new-list-${id}`} name="title" maxlength="80" placeholder="Favourites in Antwerp" />
+            <button type="submit" class="pill">Make list</button>
+          </div>
+          <p class="picker-hint">Only you see a new list until you share it.</p>
+        </form>
+        <p class="error" data-picker-error hidden></p>
+        <div class="picker-actions"><button type="button" class="pill" data-picker-close>Done</button></div>
+      </div>
+    </dialog>
+  )}
 </div>
 
 <style>
@@ -61,6 +82,24 @@ const { type, id, appLabel, variant = 'outline', event } = Astro.props;
   .pill[aria-pressed='true'] { background: var(--green); color: var(--ivory); }
   .pill:disabled { opacity: 0.55; cursor: default; }
   .error { font-size: 12px; color: #6E2B1A; }
+  .added { font-size: 12px; color: var(--ink-soft); }
+  .added :global(a) { text-decoration: underline; text-underline-offset: 3px; }
+  .picker { border: 0; border-radius: 24px; padding: 0; width: min(460px, calc(100vw - 32px)); background: var(--ivory); color: var(--green); }
+  .picker::backdrop { background: rgba(14, 33, 28, 0.5); }
+  .picker-body { display: flex; flex-direction: column; gap: 16px; padding: 28px; }
+  .picker h2 { font-family: var(--display); font-weight: 400; font-size: 26px; margin: 0; }
+  .picker-note, .picker-hint { margin: 0; font-size: 13px; color: var(--ink-soft); }
+  .picker-lists { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); max-height: 320px; overflow: auto; }
+  .picker-lists :global(button) { width: 100%; text-align: left; font: inherit; background: none; border: 0; border-bottom: 1px solid var(--rule); padding: 12px 2px; cursor: pointer; color: var(--green); display: flex; flex-direction: column; gap: 2px; }
+  .picker-lists :global(button:hover) { background: var(--paper); }
+  .picker-lists :global(button:disabled) { cursor: default; opacity: 0.6; }
+  .picker-lists :global(b) { font-family: var(--display); font-weight: 400; font-size: 20px; }
+  .picker-lists :global(small) { font-size: 13px; color: var(--ink-soft); }
+  .picker-new { display: flex; flex-direction: column; gap: 8px; }
+  .picker-new label { font-size: 14px; font-weight: 600; }
+  .picker-row { display: flex; gap: 8px; }
+  .picker-row input { flex: 1; min-width: 0; font: inherit; font-size: 15px; color: var(--green); background: var(--card); border: 1px solid var(--rule); border-radius: 12px; padding: 10px 12px; }
+  .picker-actions { display: flex; justify-content: flex-end; }
 </style>
 
 <script>
@@ -134,6 +173,73 @@ const { type, id, appLabel, variant = 'outline', event } = Astro.props;
       else await social.follow(userId, 'restaurant', id);
       setFollowing(!on);
     }));
+
+    // Add to a list: the member's lists, or a new one made here (private,
+    // as the app's). Already on a list says so; nothing is added twice.
+    const addList = box.querySelector<HTMLButtonElement>('[data-add-list]');
+    const picker = box.querySelector<HTMLDialogElement>('[data-picker]');
+    if (addList && picker) {
+      const lists = await import('../lib/account/lists');
+      const added = box.querySelector<HTMLElement>('[data-added]')!;
+      const pickerError = picker.querySelector<HTMLElement>('[data-picker-error]')!;
+      const show = (msg: string, list?: { id: string; title: string }) => {
+        added.replaceChildren(msg);
+        if (list) { const a = document.createElement('a'); a.href = `/account/list?id=${list.id}`; a.textContent = list.title; added.append(' ', a); }
+        added.hidden = false;
+      };
+      const addTo = async (list: { id: string; title: string }) => {
+        pickerError.hidden = true;
+        try {
+          await lists.addItem(list.id, 'restaurant', id);
+          picker.close();
+          show('Added to', list);
+        } catch (x) {
+          pickerError.textContent = x instanceof Error ? x.message : 'Something went wrong. Please try again.';
+          pickerError.hidden = false;
+        }
+      };
+      const fill = async () => {
+        const ul = picker.querySelector<HTMLElement>('[data-picker-lists]')!;
+        const loading = picker.querySelector<HTMLElement>('[data-picker-loading]')!;
+        loading.hidden = false;
+        loading.textContent = 'Loading your lists…';
+        ul.replaceChildren();
+        try {
+          const mine = await lists.myLists();
+          loading.hidden = mine.length > 0;
+          if (!mine.length) loading.textContent = 'No lists yet. Make your first one below.';
+          for (const l of mine) {
+            const li = document.createElement('li');
+            const b = document.createElement('button');
+            b.type = 'button';
+            const t = document.createElement('b'); t.textContent = l.title;
+            const m = document.createElement('small'); m.textContent = [lists.places(l.itemCount), lists.visibilityLabel(l.visibility)].filter(Boolean).join(' · ');
+            b.append(t, m);
+            b.addEventListener('click', () => { b.disabled = true; addTo(l).finally(() => { b.disabled = false; }); });
+            li.append(b);
+            ul.append(li);
+          }
+        } catch {
+          loading.textContent = 'Your lists could not be loaded.';
+        }
+      };
+      addList.addEventListener('click', () => { pickerError.hidden = true; picker.showModal(); fill(); });
+      picker.querySelector('[data-picker-close]')!.addEventListener('click', () => picker.close());
+      picker.querySelector<HTMLFormElement>('[data-picker-new]')!.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const input = picker.querySelector<HTMLInputElement>('[data-picker-new] input')!;
+        const title = input.value.trim();
+        if (!title) { pickerError.textContent = 'Give the list a name.'; pickerError.hidden = false; return; }
+        try {
+          const newId = await lists.createList(title, '', 'private');
+          input.value = '';
+          await addTo({ id: newId, title });
+        } catch (x) {
+          pickerError.textContent = x instanceof Error ? x.message : 'The list could not be made. Please try again.';
+          pickerError.hidden = false;
+        }
+      });
+    }
 
     box.querySelectorAll<HTMLButtonElement>('[data-intent]').forEach((button) => {
       button.addEventListener('click', () => attempt(button, async () => {

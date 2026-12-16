@@ -107,3 +107,9 @@
   .saved-list li { padding: 18px 20px; border-radius: 18px; }
   .saved-name { font-size: 22px; }
 }
+
+/* Pill buttons outside the account home (lists, 2026-12-16). */
+button.pill, a.pill { font: inherit; font-size: 15px; font-weight: 600; padding: 12px 24px; border-radius: 999px; border: 1px solid var(--green); cursor: pointer; background: transparent; color: var(--green); }
+button.pill.solid, a.pill.solid { background: var(--green); color: var(--ivory); }
+button.pill.small { padding: 7px 16px; font-size: 13px; flex: none; }
+button.pill:disabled { opacity: 0.55; cursor: default; }

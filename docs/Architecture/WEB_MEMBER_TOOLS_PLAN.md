@@ -1,6 +1,6 @@
 # The member's account on the website
 
-Written 2026-12-16. Status: plan, nothing built yet.
+Written 2026-12-16. Status: phase 1 (lists) built the same day on `claude/web-member-lists`, not merged yet; phases 2 to 6 not started.
 
 ## The request
 
@@ -74,6 +74,15 @@ venue tools were.
 - On a shared list page (`/l/<token>`), for a signed-in member: Follow
   and Save a copy.
 - Restaurants now; hotels when hotels have pages on the website (phase 6).
+
+*Built (2026-12-16):* `/account/lists`, `/account/list?id=` (and
+`?token=` for a link holder), Add to a list beside Save and Follow on
+restaurant pages (a new list can be made there, private like the app's),
+and on `/l/<token>` a signed-in member is sent to Follow or Save a copy.
+Hotels can be added to a list through the list's own search already. Two
+steps differ from the app on purpose: reordering uses arrows (as the
+photos do), and Add to a list is on restaurant pages only, not yet on the
+Selection's list rows.
 
 ### 2. Profile and settings
 

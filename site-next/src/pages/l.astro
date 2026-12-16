@@ -10,7 +10,8 @@
 // profile (product owner, 2026-11-29). The list's notes are shown, since
 // the maker wrote them for whoever gets the link. A restaurant links to
 // its page on this site when this build has one; a hotel has no page yet.
-// Following and saving a copy happen in the app only.
+// Following and saving a copy: in the app, or for a member signed in on
+// the website on /account/list?token= (phase 1 of WEB_MEMBER_TOOLS_PLAN.md).
 import Base from '../layouts/Base.astro';
 import Mark from '../components/Mark.astro';
 import { APP_STORE_LINK, APP_STORE_URL } from '../config';
@@ -43,6 +44,11 @@ import '../styles/account.css';
           {APP_STORE_LINK && <a class="button" href={APP_STORE_LINK}>Get Mantelier on the App Store</a>}
           <a class="button quiet" href="#" data-open-app hidden>Open in the app</a>
           <p class="help small">Already have the app? Open the list there with the button above.</p>
+        </aside>
+        <aside class="cta" data-member-cta hidden>
+          <p class="cta-title">Keep this list</p>
+          <p class="help">Follow it to keep it under your lists, or save a copy of your own to change.</p>
+          <a class="button" href="#" data-member-open>Follow or save a copy</a>
         </aside>
       </article>
 
@@ -83,10 +89,25 @@ import '../styles/account.css';
   .list-page .cta-title { font-family: var(--display); font-size: 26px; margin: 0; color: var(--green); }
   .list-page .help { font-size: 16px; color: var(--ink-soft); margin: 0; max-width: 46ch; }
   .list-page .help.small { font-size: 14px; }
+  .list-page .cta[hidden] { display: none; }
   @media (max-width: 480px) { .list-page { padding-top: 36px; } .list-page .thumb { width: 60px; height: 60px; } .list-page .entry-name { font-size: 20px; } .list-page .cta { padding: 22px; } }
 </style>
 
 <script>
+  // A member signed in on the website follows or copies the list there.
+  import { peek } from '../lib/account/peek';
+  {
+    const t = location.pathname.split('/').filter(Boolean)[1] || '';
+    if (peek() === 'signed-in' && /^[A-Za-z0-9_-]{22}$/.test(t)) {
+      const member = document.querySelector<HTMLElement>('[data-member-cta]');
+      const link = document.querySelector<HTMLAnchorElement>('[data-member-open]');
+      if (member && link) {
+        link.href = `/account/list?token=${t}`;
+        member.hidden = false;
+        document.querySelector<HTMLElement>('.cta:not([data-member-cta])')?.setAttribute('hidden', '');
+      }
+    }
+  }
   import { SUPABASE_URL, SUPABASE_ANON_KEY } from '../lib/supabase';
   import { catalogue, el } from '../lib/account/catalogue';
 
