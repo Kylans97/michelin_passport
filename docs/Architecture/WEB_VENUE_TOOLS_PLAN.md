@@ -1,6 +1,6 @@
 # Venue tools on the website
 
-Written 2026-12-16. Status: plan only. Nothing built, no migration written.
+Written 2026-12-16. Status: plan only, open questions answered the same day. Nothing built, no migration written.
 
 ## The request
 
@@ -56,8 +56,9 @@ already claim and post events.
 ### 1. Sign-up on the site (1 to 2 days)
 
 - "Continue with email" may create an account: `shouldCreateUser: true`,
-  then the code, then a username step (`username_available`, then the
-  same profile write the app's setup screen makes).
+  then the code, then the app's welcome walkthrough and its profile setup
+  (username through `username_available`, then the same profile write),
+  see decision 3 below.
 - The same terms line the app shows on sign-up
   (`AuthTermsAgreement`): "By creating an account you agree to the Terms
   and the Privacy Policy", with links.
@@ -129,14 +130,24 @@ must do in the browser:
 - Nothing reaches production by any route other than the member's own
   session.
 
-## Open questions for the product owner
+## Decisions by the product owner
 
-1. Should a venue manager on the site also be asked for two-step sign-in,
-   or only admins as now?
-2. Claim evidence: the app's claim form asks for the fields it asks for
-   today; keep them identical on the site?
-3. Does a member who signs up on the site get the same welcome email or
-   screen as in the app, or a venue-specific welcome?
+Answered on 2026-12-16.
+
+1. **Sign-in for venue managers**: one step is enough. Two-step stays
+   required only for admins (`is_admin()` and `aal2`, unchanged).
+   ("venue managers mogen gewoon met 1 stap inloggen")
+2. **Claim form and the other venue screens**: the design may be better on
+   the website than in the app, but the amount of text and the number of
+   steps stay the same as in the app. ("als het design beter kan op de
+   website dan graag mooier of beter maken. Maar hoeveelheid tekst en
+   stappen wel gelijk houden.")
+3. **Welcome**: a member who signs up on the site gets the same welcome as
+   in the app: the walkthrough (`WelcomeFlow`) and then the profile setup
+   (`ProfileSetupScreen`), in that order, as `ProfileSetupGate` does.
+   Finishing it sets `profiles.has_seen_welcome`, so the app does not show
+   it a second time when that member later installs it. ("Ja laten we wel
+   dezelfde welkom doen als in de app.")
 
 ## Estimate
 
