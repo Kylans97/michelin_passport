@@ -6,6 +6,26 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-12-16 — Selection categories, and Peps, Wijnbar Paulus and Bar François added (QA-629)
+
+| | |
+|---|---|
+| Applied | 2026-12-16, to production, at the product owner's request ("maak de migratie klaar en ik wil dat je dus Peps toevoegd, Bar Francois ook in Amsterdam, dit is een wijnbar en ook wijnbar Paulus uit Amsterdam mag erin", the migration pushed by the product owner, then "bar francois wel toepassen"). Migration first (ledger 230/230), then three guarded transactions in order. Read back: Peps `rest_4411`, Wijnbar Paulus `rest_4412`, Bar François `rest_4413`, all current Selection members with `inclusion_reason = 'editorial_selection'`, `michelin_stars` NULL; `restaurant_selection_categories` 60 rows on 47 restaurants |
+| Migration | `20261102470000_add_selection_categories.sql` |
+| Data files | `supabase/data/enrichment/editorial_selection/`: `candidates_20261216_peps_francois_paulus.csv`, `candidates_20261216_peps_francois_paulus_evidence.csv`, `prepared_insert_20261216_peps_francois_paulus.sql`, `prepared_selection_categories_20261216.sql`, `prepared_insert_20261216_bar_francois.sql` |
+
+**Categories.** Proposed per restaurant from its own about text, cuisine and menu prices (`docs/Architecture/SELECTION_CATEGORIES_PLAN.md`). Only the 44 proposals not marked check were written, plus the three new places; the 21 check rows wait for the product owner. Keyed on `restaurant_code`, never on name.
+
+**Sources for the additions.** Peps and Wijnbar Paulus from their own sites, BAG pins from PDOK, Instagram only where their own site links it. Bar François has no site of its own (barfrancois.nl is a placeholder that cannot be confirmed as theirs), so it went in on the product owner's word with only the BAG address and pin and a two-sentence bio taken from Het Parool's headline; the article body sits behind a consent gate and was not read, so the chef's name, earlier restaurants, opening month and seat count are left out.
+
+**Left blank:** Peps hours (the page says from 16:00 until late, its hidden schema data says 16:00 to 01:00) and prices (à la carte only); Paulus phone (the site gives only email) and hours (no closing times except Sunday); Bar François website, phone, Instagram, cuisine, prices and hours.
+
+**Tested before the write** on a local replay of every migration: the migration, the Peps and Paulus addition and the backfill in that order, then Bar François; each data file refused a second run.
+
+**Found on the way:** Sinne (`rest_0099`, one star) sits 11 m from Wijnbar Paulus at Ceintuurbaan 342; a different venue, excluded from the 150 m guard by code.
+
+---
+
 # 2026-12-05 — France and Germany facts for the concierge: features, hours, arrival times, prices, booking links, opening dates, bios (QA-627, QA-628)
 
 | | |
