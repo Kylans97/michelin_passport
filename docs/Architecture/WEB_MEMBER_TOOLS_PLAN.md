@@ -1,0 +1,129 @@
+# The member's account on the website
+
+Written 2026-12-16. Status: plan, nothing built yet.
+
+## The request
+
+Product owner, 2026-12-16: "ik wil dat het persoonlijke account op de
+website beter wordt, meer functionaliteiten zoals in de app en ik wil dat
+je op de website ook eigen lijsten kan maken met restaurants. Maar ook
+andere dingen die in de app kunnen wil ik ook op de website kunnen".
+
+So: what a signed-in member can do in the app, they can do on
+mantelier.app, starting with their own lists. Venue management is done
+(WEB_VENUE_TOOLS_PLAN.md, phases 1 to 4 and the invite link, all live).
+Admin review stays in the app.
+
+## Where the website stands
+
+From an inventory of `lib/features/` against `site-next/src/pages/account/`
+on 2026-12-16, checked in the code:
+
+| Area | Website today |
+|---|---|
+| Passport booklet, visited places, visit detail | Read only. No visit can be logged, edited or deleted, no photos added |
+| Wishlist | View and remove; add from restaurant and event pages. No planned month |
+| Own lists | None in the account. Only the public `/l/<token>` page |
+| Friends, requests, search, block | Complete |
+| Friend profile | Identity, shared visits, events, wishlist. No about, travel plans, together |
+| Following venues | Complete for restaurants |
+| Events | Your events; Interested and Going on event pages. No confirmed attendance, no friends going |
+| Notifications | List, and 2 of the app's 4 settings |
+| Profile | Name, username and home at sign-up only. Nothing to edit afterwards |
+| Settings | None: privacy, password, two-step, delete account |
+| Trips, plans, journeys, groups, challenges, activity feed, rankings, wine atlas, My Map editing | None |
+| Hotel, private chef, estate and journey pages | None (public pages) |
+
+## The backend needs nothing new for the first phases
+
+As with the venue tools: every member action in the app is an RLS-checked
+table write or an RPC that checks `auth.uid()` itself, and the site uses
+the same anon key and the member's own session. Lists, for example, are
+`member_lists` / `member_list_items` / `member_list_follows` with
+`get_my_member_lists`, `get_member_list`, `reorder_member_list_items`,
+`reset_member_list_link`, `follow_member_list`, `copy_member_list`
+(20261102100000). Where a phase below might need a migration it says so;
+none is written as a side effect.
+
+## What the browser does differently
+
+- **Sharing**: the app's share sheet becomes the browser's own where there
+  is one (phones, Safari), else Copy link. As on the invite link page.
+- **Photos**: the same compression in the browser before upload as the
+  venue photos (`venue-photos.ts`): no original ever uploaded.
+- **Maps**: Leaflet, as on the event editor.
+- **Push notifications**: not on the website. The settings still apply to
+  the app.
+- **Location ("near me")**: the browser asks; never needed for a feature
+  to work.
+
+## Phases
+
+Each phase ends merged and live, tested on a local replay first, as the
+venue tools were.
+
+### 1. Lists (asked for first)
+
+- `/account/lists`: my lists and the lists I follow, with New list.
+- `/account/list?id=`: title, description, who sees it (private, friends,
+  anyone with the link), the places in order with a note each (280),
+  add a place by search, reorder, remove, share (link and Copy), reset
+  the link, delete the list.
+- **Add to a list** on every restaurant page and in the Selection lists,
+  next to Save and Follow; choose a list or make one there.
+- On a shared list page (`/l/<token>`), for a signed-in member: Follow
+  and Save a copy.
+- Restaurants now; hotels when hotels have pages on the website (phase 6).
+
+### 2. Profile and settings
+
+- Edit profile: everything the app's profile screen holds (name,
+  username, photo, home, nationality, occupation, interests, favourites,
+  cuisines, Instagram and the other links).
+- Privacy (share my Cellar), all four notification settings, blocked
+  members, change password, two-step sign-in, delete account (the
+  `delete-account` Edge Function, as the app).
+
+### 3. The Passport, written from the website
+
+- Log a visit or a stay: the app's flow (venue, date, ratings, menu,
+  price, notes, who sees it, photos), with the same stamp the app makes.
+- Edit and delete a visit, its photos, wines, mood and companions.
+- Confirm attendance of an event (details and photos). A stamp still
+  comes only from confirmed attendance, as everywhere.
+
+### 4. Plans
+
+- The month you would like to go, on a wishlist place.
+- Planned trips: destinations, dates, members, the places, the trip map,
+  show on profile, tips.
+- Plan a visit outside a trip.
+
+### 5. Together
+
+- Friends' activity, the friend profile's missing parts (about, travel
+  plans, their friends, together, suggest going together).
+- Groups (feed, lists, challenges), challenges and standings, invite
+  links for members.
+
+### 6. More to discover
+
+- Public pages for hotels, private chefs, estates and journeys (also
+  makes hotels possible in lists and the wishlist on the web).
+- For you, My Rankings, the wine atlas, adding places on My Map,
+  reporting content or a missing listing.
+
+## Open questions for the product owner
+
+1. **Order after lists.** Proposed: profile and settings, then logging
+   visits, then plans, together, discovery. Logging visits could come
+   second instead: it is the Passport's heart, and the biggest piece.
+2. **Phase 6's public pages** (hotels, chefs, estates, journeys) are new
+   public content as much as account work. Same magazine style as the
+   restaurant pages?
+
+## Not in this plan
+
+- Venue tools (done) and admin review (stays in the app).
+- Push notifications in the browser.
+- Android.
