@@ -1,6 +1,10 @@
 # Mantelier Selection in categories
 
-Status: plan, written 2026-12-16. Nothing built, no migration written.
+Status: plan, written 2026-12-16. Migration
+`20261102470000_add_selection_categories.sql` and the backfill
+`supabase/data/enrichment/editorial_selection/prepared_selection_categories_20261216.sql`
+are prepared and tested on a local replay, not applied. The bistro
+category is named plain "Bistro" to keep labels short.
 Decided by the product owner on 2026-12-16: the Selection should hold
 more kinds of places (bistros, wine bars and the like), grouped in
 categories, so that every good restaurant we choose has a home in the app.
@@ -64,7 +68,8 @@ In the guide a place with two categories appears in both chapters.
 
 ### Data
 
-1. New table `selection_categories`: `id uuid`, `slug text unique`,
+1. New table `selection_categories`: `id smallint` (identity, as
+   `cuisine_families`), `slug text unique`,
    `name text`, `intro text` (the short text above a chapter in the guide
    and on the website), `display_order int`, `created_at`. World-readable
    like the other catalogue tables, no client writes, RLS on.
@@ -191,6 +196,8 @@ product owner's call, not a guess.
 | rest_4241 | Familjen | Lisbon | Bistro | neighbourhood restaurant |
 | rest_4225 | Ofício | Lisbon | Small plates · Wine bar | shared plates and bottles |
 | rest_4240 | Skizzo | Lisbon | Bistro | **check**: cooks over fire |
+| rest_4411 | Peps | Amsterdam | Small plates · Wine bar | new 2026-12-16: "Spaanse Wijn- & Eetbar", tapas |
+| rest_4412 | Wijnbar Paulus | Amsterdam | Wine bar | new 2026-12-16: wine leads, snacks only |
 
 Proposed totals, counting each category a place has: Bistro 27,
 Gastronomic 20, Wine bar 10, Chef's counter 8, Small plates 5. 12 places
