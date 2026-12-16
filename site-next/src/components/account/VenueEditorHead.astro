@@ -1,0 +1,15 @@
+---
+// The green band at the top of each venue page editor: a link back to the
+// venue (its name filled in by script), the section's title, its one line
+// from the app, which already says whether changes go live at once or
+// are reviewed first.
+interface Props { title: string; intro?: string }
+const { title, intro } = Astro.props;
+---
+<header class="ve-head">
+  <div class="wrap ve-head-inner">
+    <p class="ve-back"><a data-ve-back href="/account/venues">Your venue</a></p>
+    <h1 class="ve-title">{title}</h1>
+    {intro && <p class="ve-intro">{intro}</p>}
+  </div>
+</header>

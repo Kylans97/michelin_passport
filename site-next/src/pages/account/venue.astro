@@ -1,11 +1,13 @@
 ---
-// One venue the member manages, with its events, as the app's
-// VenueManagementScreen and VenueEventsScreen. Events go live straight
+// One venue the member manages, as the app's VenueManagementScreen: the
+// sections of its page (each with the app's one-line summary, opening its
+// own editor, /account/venue-*) and its events (VenueEventsScreen). Events go live straight
 // away (20261102480000) and are checked afterwards. Whether the member may
 // see this at all is decided by get_venue_events itself
 // (is_active_venue_manager), not by this page.
 import Base from '../../layouts/Base.astro';
 import '../../styles/account.css';
+import '../../styles/venue-editor.css';
 ---
 <Base title="Your venue" description="Manage your venue on Mantelier." noindex>
   <header class="band">
@@ -14,16 +16,23 @@ import '../../styles/account.css';
       <h1 class="display" data-venue-name>Your venue</h1>
       <p class="intro" data-meta></p>
       <div class="actions" data-actions hidden>
-        <a class="pill solid" data-new href="#">Create an event</a>
+        <a class="pill solid" data-new href="#" hidden>Create an event</a>
+        <a class="pill line" data-public href="#" hidden>View your page</a>
       </div>
+      <p class="rebuild" data-rebuild hidden>Changes show in the app at once and on this website within three hours.</p>
     </div>
   </header>
 
   <div class="wrap account-body">
     <p class="notice ok" data-flash hidden></p>
-    <p class="empty" data-loading>Loading your events…</p>
+    <p class="empty" data-loading>Loading your venue…</p>
     <p class="notice error" data-error hidden>Could not load events. Please try again.</p>
     <p class="notice error" data-denied hidden>You don’t manage this venue. If it is yours, <a href="/account/claim">claim it</a>.</p>
+
+    <section class="page-sections" data-page hidden>
+      <h2 class="headline">Your page</h2>
+      <ul class="ve-sections" data-sections></ul>
+    </section>
 
     <div data-events hidden>
       <div class="events-head">
@@ -37,8 +46,7 @@ import '../../styles/account.css';
     <p class="empty" data-no-events hidden>Events for estates are not open yet.</p>
 
     <aside class="more" data-more>
-      <p class="label">Your page</p>
-      <p>Photos, your own description, opening hours, team and contact details are managed in the Mantelier app for now.</p>
+      <p>Photos, team portraits and your invite link are managed in the Mantelier app for now.</p>
     </aside>
   </div>
 </Base>
@@ -57,6 +65,9 @@ import '../../styles/account.css';
   .pill.line { border: 1px solid rgba(244, 240, 231, 0.4); font-weight: 500; }
   :global(.events-head) { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; margin-bottom: 36px; }
   .headline { font-size: clamp(34px, 4vw, 52px); margin: 0; }
+  .page-sections { margin-bottom: 80px; }
+  .page-sections .headline { margin-bottom: 28px; }
+  .rebuild { margin: 14px 0 0; font-size: 14px; color: var(--on-green-muted); }
   .summary { color: var(--ink-soft); margin: 0; }
   :global(.group + .group) { margin-top: 48px; }
   :global(.group h3) { font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-soft); font-weight: 600; margin: 0 0 14px; }
@@ -72,7 +83,6 @@ import '../../styles/account.css';
   :global(.events .e-go) { grid-row: 1 / span 2; grid-column: 2; font-size: 14px; color: var(--forest); font-weight: 600; }
   :global(.events .past a), :global(.events .cancelled a) { background: transparent; border: 1px solid var(--rule); }
   .more { margin-top: 72px; border-top: 1px solid var(--rule); padding-top: 28px; max-width: 60ch; color: var(--ink-soft); }
-  .more .label { font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 600; margin: 0 0 8px; color: var(--green); }
   .more p { margin: 0; line-height: 1.6; }
   @media (max-width: 760px) {
     .inner { padding-top: 48px; padding-bottom: 44px; }
@@ -82,10 +92,14 @@ import '../../styles/account.css';
 
 <script>
   import { requireSession } from '../../lib/account/client';
-  import { el } from '../../lib/account/catalogue';
+  import { catalogue, el } from '../../lib/account/catalogue';
   import {
-    HOSTS_EVENTS, eventStatus, formatWhen, todayIn, typeLabel, venueEvents, venuesByIds, type VenueEvent, type VenueType,
+    HOSTS_EVENTS, eventStatus, formatWhen, managesVenue, todayIn, typeLabel, venueEvents, venuesByIds, type VenueEvent, type VenueType,
   } from '../../lib/account/venues';
+  import {
+    aboutSummary, contactSummary, dishSummary, featuresSummary, hoursSummary, loadAbout, loadBookingWindow, loadContact, loadDish,
+    loadFeatures, loadHours, loadTeam, sectionHref, sectionTitle, sectionsFor, teamSummary, windowSummary, type SectionKey,
+  } from '../../lib/account/venue-page';
 
   const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
   const params = new URLSearchParams(location.search);
@@ -124,11 +138,30 @@ import '../../styles/account.css';
       }
     } catch { /* none */ }
 
-    const [venue] = await venuesByIds(type, [id]).catch(() => []);
+    const [[venue], manages] = await Promise.all([venuesByIds(type, [id]).catch(() => []), managesVenue(type, id).catch(() => true)]);
     if (venue) {
       $('[data-venue-name]').textContent = venue.name;
       document.title = `${venue.name} · Mantelier`;
       $('[data-meta]').textContent = [typeLabel(type), venue.city].filter(Boolean).join(' · ');
+    }
+    if (!manages) {
+      $('[data-loading]').hidden = true;
+      $('[data-denied]').hidden = false;
+      $('[data-more]').hidden = true;
+      return;
+    }
+    renderSections(type, id);
+    $('[data-actions]').hidden = false;
+    $('[data-rebuild]').hidden = false;
+    // Restaurants have a page on this website; the rest are in the app only.
+    if (type === 'restaurant') {
+      catalogue([id]).then((c) => {
+        const slug = c.r[id]?.[0];
+        if (!slug) return;
+        const a = $<HTMLAnchorElement>('[data-public]');
+        a.href = `/restaurants/${slug}`;
+        a.hidden = false;
+      }).catch(() => {});
     }
 
     if (!HOSTS_EVENTS.includes(type)) {
@@ -151,7 +184,7 @@ import '../../styles/account.css';
     $('[data-loading]').hidden = true;
     const newHref = `/account/event?type=${type}&id=${id}`;
     $<HTMLAnchorElement>('[data-new]').href = newHref;
-    $('[data-actions]').hidden = false;
+    $('[data-new]').hidden = false;
     $('[data-events]').hidden = false;
 
     const groups = new Map<GroupKey, VenueEvent[]>();
@@ -188,5 +221,31 @@ import '../../styles/account.css';
       $('[data-groups]').append(section);
     }
   }
+  /** The app's section rows, each summary loaded on its own: one that
+   *  fails only leaves its line empty, the row still opens. */
+  function renderSections(type: VenueType, id: string) {
+    const loaders: Record<SectionKey, () => Promise<string>> = {
+      profile: () => loadAbout(type, id).then(aboutSummary),
+      contact: () => loadContact(type, id).then((c) => contactSummary(c, type)),
+      hours: () => loadHours(id).then(hoursSummary),
+      booking: () => loadBookingWindow(id).then(windowSummary),
+      team: () => loadTeam(type, id).then((t) => teamSummary(t.current, t.mine)),
+      features: () => loadFeatures(type, id).then(featuresSummary),
+      dish: () => loadDish(type, id).then((d) => dishSummary(d.current, d.mine)),
+    };
+    const list = $('[data-sections]');
+    for (const key of sectionsFor(type)) {
+      const li = el('li');
+      const a = el('a');
+      a.href = sectionHref(key, type, id);
+      const summary = el('span', 's-summary', '');
+      a.append(el('span', 's-title', sectionTitle(key, type)), summary);
+      li.append(a);
+      list.append(li);
+      loaders[key]().then((s) => { summary.textContent = s; }).catch(() => {});
+    }
+    $('[data-page]').hidden = false;
+  }
+
   main();
 </script>

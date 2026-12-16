@@ -1,0 +1,231 @@
+---
+// Opening hours and closed days, as the app's VenueOpeningHoursScreen:
+// per day closed, or one or two times; dates it's closed whatever the week
+// says. Both go on the page at once, no review (decided 2026-11-02). Times
+// are the restaurant's own, never converted to the viewer's clock.
+// Restaurants only.
+import Base from '../../layouts/Base.astro';
+import VenueEditorHead from '../../components/account/VenueEditorHead.astro';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+---
+<Base title="Opening hours" description="Your restaurant's opening hours on Mantelier." noindex>
+  <VenueEditorHead title="Opening hours" intro="Set the times you are open, up to two a day, such as lunch and dinner. Changes show on your page as soon as you save." />
+
+  <div class="wrap ve-body" data-ve-body>
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-load-error hidden>Could not load your opening hours. Please reload the page.</p>
+
+    <section class="ve-card" data-week hidden>
+      <div class="ve-days" data-days></div>
+      <p class="ve-error" data-error hidden></p>
+      <div class="ve-actions">
+        <button class="ve-button" type="button" data-save>Save</button>
+        <button class="ve-link danger" type="button" data-clear hidden>Remove opening hours from page</button>
+      </div>
+    </section>
+
+    <section class="ve-card" data-closures hidden>
+      <h2>Closed days</h2>
+      <p class="ve-hint" style="font-size: 15px; line-height: 1.55">Days you are closed whatever your week says, such as Christmas or a holiday. They show on your page until they have passed.</p>
+      <ul class="ve-list" data-closure-list></ul>
+      <div class="ve-row">
+        <div class="ve-field"><label for="from">Closed from</label><input id="from" type="date"></div>
+        <div class="ve-field"><label for="to">To</label><input id="to" type="date"></div>
+      </div>
+      <p class="ve-error" data-closure-error hidden></p>
+      <div class="ve-actions"><button class="ve-button quiet" type="button" data-add-closure>Add closed days</button></div>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import {
+    WEEKDAYS, addClosure, closureLabel, loadClosures, loadHours, localToday, removeClosure, saveHours, setupEditor, suggestSecond, toast,
+    weekIsEmpty, weekProblem, type Closure, type Week,
+  } from '../../lib/account/venue-page';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+  const show = (sel: string, text: string | null) => { const el = $(sel); el.textContent = text ?? ''; el.hidden = !text; };
+  const DEFAULT = { opens: '12:00', closes: '22:00' };
+
+  async function main() {
+    const v = await setupEditor('hours');
+    if (!v) return;
+    const id = v.id;
+    let week: Week = {};
+    let closures: Closure[] = [];
+    let hadHours = false;
+    try {
+      [week, closures] = await Promise.all([loadHours(id), loadClosures(id)]);
+      hadHours = !weekIsEmpty(week);
+    } catch {
+      $('[data-loading]').hidden = true;
+      $('[data-load-error]').hidden = false;
+      return;
+    }
+    $('[data-loading]').hidden = true;
+
+    function timeInput(value: string, label: string, onChange: (v: string) => void) {
+      const input = document.createElement('input');
+      input.type = 'time';
+      input.className = 've-input';
+      input.value = value;
+      input.required = true;
+      input.setAttribute('aria-label', label);
+      input.addEventListener('change', () => { if (input.value) { onChange(input.value); show('[data-error]', null); } else input.value = value; });
+      return input;
+    }
+
+    function renderWeek() {
+      const box = $('[data-days]');
+      box.replaceChildren();
+      for (let day = 1; day <= 7; day++) {
+        const name = WEEKDAYS[day - 1];
+        const ranges = week[day] ?? [];
+        const open = ranges.length > 0;
+        const row = document.createElement('div');
+        row.className = 've-day';
+
+        const head = document.createElement('div');
+        head.className = 've-day-name';
+        const sw = document.createElement('label');
+        sw.className = 've-switch';
+        const cb = document.createElement('input');
+        cb.type = 'checkbox';
+        cb.checked = open;
+        cb.setAttribute('aria-label', `${name} open`);
+        cb.addEventListener('change', () => {
+          show('[data-error]', null);
+          if (!cb.checked) delete week[day];
+          else {
+            // Starts from the nearest earlier open day, so a week is mostly switching days on.
+            let from: Week[number] | undefined;
+            for (let d = day - 1; d >= 1 && !from; d--) if (week[d]?.length) from = week[d];
+            week[day] = from ? from.map((r) => ({ ...r })) : [{ ...DEFAULT }];
+          }
+          renderWeek();
+        });
+        sw.append(cb, document.createElement('span'));
+        head.append(sw, name);
+
+        const body = document.createElement('div');
+        body.className = 've-day-ranges';
+        if (!open) {
+          const closed = document.createElement('span');
+          closed.className = 've-closed';
+          closed.textContent = 'Closed';
+          body.append(closed);
+        }
+        ranges.forEach((r, i) => {
+          const line = document.createElement('div');
+          line.className = 've-range';
+          const dash = document.createElement('span');
+          dash.textContent = '–';
+          line.append(
+            timeInput(r.opens, `${name} opens`, (val) => { r.opens = val; }),
+            dash,
+            timeInput(r.closes, `${name} closes`, (val) => { r.closes = val; }),
+          );
+          if (i === 1) {
+            const x = document.createElement('button');
+            x.type = 'button';
+            x.className = 've-link';
+            x.textContent = 'Remove second time';
+            x.addEventListener('click', () => { ranges.pop(); show('[data-error]', null); renderWeek(); });
+            line.append(x);
+          }
+          body.append(line);
+        });
+        if (ranges.length === 1) {
+          const add = document.createElement('button');
+          add.type = 'button';
+          add.className = 've-link';
+          add.style.alignSelf = 'flex-start';
+          add.textContent = 'Add a second time';
+          add.addEventListener('click', () => { ranges.push(suggestSecond(ranges[0])); show('[data-error]', null); renderWeek(); });
+          body.append(add);
+        }
+        row.append(head, body);
+        box.append(row);
+      }
+      $('[data-clear]').hidden = !hadHours;
+    }
+
+    function renderClosures() {
+      const list = $('[data-closure-list]');
+      list.replaceChildren(...closures.map((c) => {
+        const li = document.createElement('li');
+        const label = closureLabel(c);
+        const x = document.createElement('button');
+        x.type = 'button';
+        x.className = 've-link';
+        x.textContent = 'Remove';
+        x.setAttribute('aria-label', `Remove ${label}`);
+        x.addEventListener('click', async () => {
+          x.disabled = true;
+          show('[data-closure-error]', null);
+          try {
+            await removeClosure(c.id);
+            closures = closures.filter((k) => k.id !== c.id);
+            renderClosures();
+          } catch (e) {
+            show('[data-closure-error]', e instanceof Error ? e.message : 'Could not remove those days. Please try again.');
+            x.disabled = false;
+          }
+        });
+        li.append(label, x);
+        return li;
+      }));
+      list.hidden = closures.length === 0;
+    }
+
+    renderWeek();
+    renderClosures();
+    $('[data-week]').hidden = false;
+    $('[data-closures]').hidden = false;
+
+    async function save(clear: boolean) {
+      const next: Week = clear ? {} : Object.fromEntries(Object.entries(week).filter(([, r]) => r.length));
+      const problem = weekProblem(next);
+      if (problem) return show('[data-error]', problem);
+      show('[data-error]', null);
+      const buttons = [$<HTMLButtonElement>('[data-save]'), $<HTMLButtonElement>('[data-clear]')];
+      buttons.forEach((b) => (b.disabled = true));
+      try {
+        await saveHours(id, next);
+        hadHours = !weekIsEmpty(next);
+        if (clear) week = {};
+        renderWeek();
+        toast(clear ? 'Opening hours removed from your page.' : 'Saved. Your page shows them now.');
+      } catch (e) {
+        show('[data-error]', e instanceof Error ? e.message : 'Could not save. Please try again.');
+      }
+      buttons.forEach((b) => (b.disabled = false));
+    }
+    $('[data-save]').addEventListener('click', () => save(false));
+    $('[data-clear]').addEventListener('click', () => save(true));
+
+    const from = $<HTMLInputElement>('#from');
+    const to = $<HTMLInputElement>('#to');
+    from.min = to.min = localToday();
+    from.addEventListener('change', () => { to.min = from.value || localToday(); if (!to.value || to.value < from.value) to.value = from.value; });
+    $('[data-add-closure]').addEventListener('click', async (e) => {
+      const button = e.currentTarget as HTMLButtonElement;
+      if (!from.value) return show('[data-closure-error]', 'Choose the first day you are closed.');
+      const end = to.value || from.value;
+      show('[data-closure-error]', null);
+      button.disabled = true;
+      try {
+        await addClosure(id, from.value, end);
+        closures = await loadClosures(id);
+        renderClosures();
+        from.value = to.value = '';
+      } catch (x) {
+        show('[data-closure-error]', x instanceof Error ? x.message : 'Could not add those days. Please try again.');
+      }
+      button.disabled = false;
+    });
+  }
+  main();
+</script>

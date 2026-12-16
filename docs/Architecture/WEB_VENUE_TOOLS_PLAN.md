@@ -1,6 +1,6 @@
 # Venue tools on the website
 
-Written 2026-12-16. Status: phases 1 and 2 built the same day on `claude/web-venue-tools` (no migration needed, nothing merged yet); phases 3 and 4 not started. Open questions answered the same day.
+Written 2026-12-16. Status: phases 1 and 2 built and merged the same day (live on mantelier.app); phase 3 built the same day on `claude/web-venue-page`, not merged yet; phase 4 not started. No migration needed for any of them. Open questions answered the same day.
 
 ## The request
 
@@ -98,8 +98,21 @@ About text, Instagram, signature dish, team, contact, opening hours and
 closures, booking window, features. Each screen mirrors the app's: what
 goes to review says so, what goes live at once says so.
 
+*Built (2026-12-16):* `/account/venue` is now the venue's hub, with the
+app's section rows and their one-line summaries above the events, and
+one page per section: `/account/venue-profile` (about text and
+Instagram), `venue-contact`, `venue-hours` (with closed days),
+`venue-booking`, `venue-team`, `venue-features` and `venue-dish`. Which
+sections a venue has follows the app: hours and booking window for
+restaurants, team and signature dish for restaurants and hotels, no
+features for an estate. Two things stay in the app for now: a new team
+portrait (it needs the photo checks of phase 4; a name or text sent from
+the website keeps the current portrait) and the venue's invite link with
+its QR code (not in this phase's list).
+
 A "View your page" link opens the live page in the app's style on the
-site. The public restaurant pages are static and rebuilt every three hours
+site (restaurants only: hotels, private chefs and estates have no page
+on the website yet). The public restaurant pages are static and rebuilt every three hours
 (`.github/workflows/site-next.yml`, cron `17 */3 * * *`), so an edit shows
 in the app at once and on the website within three hours. The tools say
 that plainly.

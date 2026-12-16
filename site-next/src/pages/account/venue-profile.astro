@@ -1,0 +1,176 @@
+---
+// Profile: the venue's about text and its Instagram, as the app's
+// VenueProfileScreen and VenueInstagramEditor. Both are reviewed by hand
+// before they show (venue_about_submissions, venue_instagram_submissions);
+// taking the Instagram off needs no review.
+import Base from '../../layouts/Base.astro';
+import VenueEditorHead from '../../components/account/VenueEditorHead.astro';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+---
+<Base title="Profile" description="Your venue's profile on Mantelier." noindex>
+  <VenueEditorHead title="Profile" />
+
+  <div class="wrap ve-body" data-ve-body>
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-load-error hidden>Something went wrong. Please reload the page.</p>
+
+    <section class="ve-card" data-about hidden>
+      <h2>Current text</h2>
+      <p class="ve-current" data-current></p>
+      <p class="ve-status" data-about-status hidden></p>
+      <div class="ve-note">
+        <p class="ve-label">Before you submit</p>
+        <p style="margin: 6px 0 0">Your text does not appear on the venue’s page right away. We review every change by hand first, and you’ll see the outcome here, either way.</p>
+      </div>
+      <div class="ve-field">
+        <label for="about">Write a new version</label>
+        <textarea id="about" rows="9" maxlength="900" placeholder="What should someone know about this place?"></textarea>
+        <span class="ve-count" data-about-count></span>
+      </div>
+      <p class="ve-error" data-about-error hidden></p>
+      <div class="ve-actions"><button class="ve-button" type="button" data-about-submit>Submit for review</button></div>
+    </section>
+
+    <section class="ve-card" data-ig hidden>
+      <h2>Instagram</h2>
+      <p class="ve-current" data-ig-current></p>
+      <p class="ve-status" data-ig-status hidden></p>
+      <div class="ve-field">
+        <input id="ig" aria-label="Instagram" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="@yourvenue">
+      </div>
+      <p class="ve-error" data-ig-error hidden></p>
+      <div class="ve-actions">
+        <button class="ve-button" type="button" data-ig-submit>Submit for review</button>
+        <button class="ve-link danger" type="button" data-ig-remove hidden>Remove from page</button>
+      </div>
+    </section>
+
+    <dialog class="ve-confirm" data-ig-confirm>
+      <h2>Remove your Instagram?</h2>
+      <p>It comes off your page now, and anything still waiting for review is withdrawn.</p>
+      <div class="ve-actions">
+        <button class="ve-button quiet" type="button" data-keep>Keep</button>
+        <button class="ve-button" type="button" data-do-remove>Remove</button>
+      </div>
+    </dialog>
+  </div>
+</Base>
+
+<script>
+  import {
+    ABOUT_MAX, loadAbout, loadInstagram, normalizeInstagram, removeInstagram, setupEditor, submitAbout, submitInstagram, toast,
+  } from '../../lib/account/venue-page';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+  const show = (sel: string, text: string | null) => { const el = $(sel); el.textContent = text ?? ''; el.hidden = !text; };
+
+  async function main() {
+    const v = await setupEditor('profile');
+    if (!v) return;
+    const { type, id } = v;
+    const about = $<HTMLTextAreaElement>('#about');
+    const count = () => { $('[data-about-count]').textContent = `${about.value.length} / ${ABOUT_MAX}`; };
+    about.addEventListener('input', count);
+
+    async function renderAbout(prefill: boolean) {
+      const s = await loadAbout(type, id);
+      const cur = $('[data-current]');
+      cur.textContent = s.current?.trim() ? s.current : 'Nothing published yet.';
+      cur.classList.toggle('empty', !s.current?.trim());
+      const st = $('[data-about-status]');
+      st.classList.toggle('rejected', s.latest?.status === 'rejected');
+      st.hidden = !s.latest || s.latest.status === 'approved';
+      st.replaceChildren();
+      if (s.latest?.status === 'pending') st.append('Your latest submission is awaiting review.');
+      if (s.latest?.status === 'rejected') {
+        const text = document.createElement('span');
+        text.textContent = 'Your latest submission wasn’t approved. The text below is your last submitted version: feel free to revise it.';
+        st.append(text);
+        if (s.latest.reviewNote?.trim()) {
+          const why = document.createElement('span');
+          why.className = 'why';
+          why.textContent = s.latest.reviewNote.trim();
+          text.append(why);
+        }
+      }
+      // Filled once, never over what the manager is typing. After a
+      // refusal it holds their own last version, as the status line says.
+      if (prefill) about.value = (s.latest?.status === 'rejected' ? s.latest.text : s.current) ?? '';
+      count();
+      $('[data-about]').hidden = false;
+    }
+
+    async function renderInstagram() {
+      const s = await loadInstagram(type, id);
+      $('[data-ig-current]').textContent = s.current ? `On your page: @${s.current}` : 'Not on your page yet.';
+      const m = s.latest;
+      const showStatus = !!m && !m.removed && m.status !== 'approved';
+      const st = $('[data-ig-status]');
+      st.classList.toggle('rejected', m?.status === 'rejected');
+      st.hidden = !showStatus;
+      if (showStatus && m) {
+        st.textContent = m.status === 'rejected'
+          ? `@${m.handle} wasn’t approved.${m.reviewNote?.trim() ? ` ${m.reviewNote.trim()}` : ''}`
+          : `@${m.handle} is awaiting review.`;
+      }
+      $('[data-ig-remove]').hidden = !(s.current || (m && m.status === 'pending' && !m.removed));
+      $('[data-ig]').hidden = false;
+    }
+
+    try {
+      await Promise.all([renderAbout(true), renderInstagram()]);
+    } catch {
+      $('[data-load-error]').hidden = false;
+    }
+    $('[data-loading]').hidden = true;
+
+    $('[data-about-submit]').addEventListener('click', async (e) => {
+      const button = e.currentTarget as HTMLButtonElement;
+      const text = about.value.trim();
+      if (!text) return show('[data-about-error]', 'Write something before submitting.');
+      show('[data-about-error]', null);
+      button.disabled = true;
+      try {
+        await submitAbout(type, id, text);
+        toast('Submitted for review.');
+        await renderAbout(false);
+      } catch (x) {
+        show('[data-about-error]', x instanceof Error ? x.message : 'Could not submit. Please try again.');
+      }
+      button.disabled = false;
+    });
+
+    const ig = $<HTMLInputElement>('#ig');
+    $('[data-ig-submit]').addEventListener('click', async (e) => {
+      const button = e.currentTarget as HTMLButtonElement;
+      const handle = normalizeInstagram(ig.value);
+      if (!handle) return show('[data-ig-error]', 'Enter your Instagram name, like @yourvenue, or a link to your profile.');
+      show('[data-ig-error]', null);
+      button.disabled = true;
+      try {
+        await submitInstagram(type, id, handle);
+        ig.value = '';
+        toast('Submitted for review.');
+        await renderInstagram();
+      } catch (x) {
+        show('[data-ig-error]', x instanceof Error ? x.message : 'Could not submit. Please try again.');
+      }
+      button.disabled = false;
+    });
+
+    const dialog = $<HTMLDialogElement>('[data-ig-confirm]');
+    $('[data-ig-remove]').addEventListener('click', () => dialog.showModal());
+    $('[data-keep]').addEventListener('click', () => dialog.close());
+    $('[data-do-remove]').addEventListener('click', async () => {
+      dialog.close();
+      try {
+        await removeInstagram(type, id);
+        await renderInstagram();
+      } catch (x) {
+        show('[data-ig-error]', x instanceof Error ? x.message : 'Could not remove. Please try again.');
+      }
+    });
+  }
+  main();
+</script>

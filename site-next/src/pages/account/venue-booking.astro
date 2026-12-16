@@ -1,0 +1,236 @@
+---
+// When bookings open, as the app's VenueBookingWindowScreen. Members who
+// plan a month at the restaurant get a reminder the day before that month
+// opens, so this is the restaurant's real practice in its own local time.
+// Live at once, no review (decided 2026-11-16). A time that isn't fixed
+// stays empty, never made up. Restaurants only.
+import Base from '../../layouts/Base.astro';
+import VenueEditorHead from '../../components/account/VenueEditorHead.astro';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+---
+<Base title="Booking window" description="When bookings open at your restaurant." noindex>
+  <VenueEditorHead title="Booking window" intro="When do your bookings open? Members who plan a month at your restaurant get a reminder the day before that month opens. Changes apply as soon as you save." />
+
+  <div class="wrap ve-body" data-ve-body>
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-load-error hidden>Could not load your booking window. Please reload the page.</p>
+
+    <section class="ve-card" data-form hidden>
+      <h2>How bookings open</h2>
+      <div class="ve-kinds" role="radiogroup">
+        <label><input type="radio" name="kind" value="rolling"><b>A set time ahead</b><span>Every day a new day opens, such as 60 days ahead.</span></label>
+        <label><input type="radio" name="kind" value="monthly"><b>Once a month</b><span>On one day each month, a whole month opens.</span></label>
+        <label><input type="radio" name="kind" value="seasonal"><b>By season</b><span>On set dates, a season or period opens.</span></label>
+      </div>
+
+      <div data-kind="rolling" hidden>
+        <div class="ve-inline">
+          <input class="ve-input" id="amount" type="number" inputmode="numeric" min="1" max="730" placeholder="60" style="width: 96px" aria-label="How many">
+          <select class="ve-input" id="unit" aria-label="Days or months">
+            <option value="day">days ahead</option>
+            <option value="month">months ahead</option>
+          </select>
+        </div>
+      </div>
+
+      <div data-kind="monthly" hidden>
+        <div class="ve-inline">
+          <span>On the</span>
+          <select class="ve-input" id="release-day" aria-label="Day of the month"></select>
+          <span>of each month</span>
+        </div>
+        <div class="ve-inline" style="margin-top: 10px">
+          <span>the month</span>
+          <select class="ve-input" id="months-ahead" aria-label="Months later"></select>
+          <span data-months-word>months later opens</span>
+        </div>
+        <p class="ve-hint" data-short-month hidden style="margin-top: 8px">In a shorter month, its last day.</p>
+      </div>
+
+      <div class="ve-inline" data-time-row hidden>
+        <span>Opens at</span>
+        <input class="ve-input" id="release-time" type="time" aria-label="Opens at">
+        <label class="ve-check"><input type="checkbox" id="no-time"> No fixed time</label>
+      </div>
+
+      <div data-kind="seasonal" hidden>
+        <ul class="ve-list" data-releases></ul>
+        <div class="ve-row" style="margin-top: 14px">
+          <div class="ve-field"><label for="r-on">Bookings open on</label><input id="r-on" type="date"></div>
+          <div class="ve-field"><label for="r-time">At (optional)</label><input id="r-time" type="time"></div>
+          <div class="ve-field"><label for="r-from">Dates that open, from</label><input id="r-from" type="date"></div>
+          <div class="ve-field"><label for="r-to">To</label><input id="r-to" type="date"></div>
+        </div>
+        <div class="ve-actions" style="margin-top: 14px"><button class="ve-button quiet" type="button" data-add-release>Add a release</button></div>
+      </div>
+
+      <div class="ve-field" data-tz-field hidden>
+        <label for="tz">Your timezone</label>
+        <select id="tz"><option value="">Choose</option></select>
+      </div>
+
+      <div class="ve-field">
+        <label for="platform">Where guests book (optional)</label>
+        <select id="platform"><option value="">—</option></select>
+      </div>
+
+      <p class="ve-error" data-error hidden></p>
+      <div class="ve-actions">
+        <button class="ve-button" type="button" data-save>Save</button>
+        <button class="ve-link danger" type="button" data-remove hidden>Remove booking window</button>
+      </div>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import {
+    PLATFORMS, loadBookingWindow, localToday, ordinal, saveBookingWindow, setupEditor, shortDate, toast, windowProblem,
+    type BookingWindow, type Release, type WindowKind,
+  } from '../../lib/account/venue-page';
+  import { countries } from '../../lib/account/venues';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+  const show = (sel: string, text: string | null) => { const el = $(sel); el.textContent = text ?? ''; el.hidden = !text; };
+
+  async function main() {
+    const v = await setupEditor('booking');
+    if (!v) return;
+    const id = v.id;
+    let saved: BookingWindow | null;
+    let zones: string[] = [];
+    try {
+      const [w, all] = await Promise.all([loadBookingWindow(id), countries()]);
+      saved = w;
+      zones = all.find((c) => c.code === v.venue?.countryCode)?.timezones ?? [];
+    } catch {
+      $('[data-loading]').hidden = true;
+      $('[data-load-error]').hidden = false;
+      return;
+    }
+    $('[data-loading]').hidden = true;
+
+    let hadWindow = !!saved;
+    let kind: WindowKind = saved && saved.kind !== 'unknown' ? saved.kind : 'rolling';
+    let releases: Release[] = saved ? [...saved.releases] : [];
+
+    const amount = $<HTMLInputElement>('#amount');
+    const unit = $<HTMLSelectElement>('#unit');
+    const releaseDay = $<HTMLSelectElement>('#release-day');
+    const monthsAhead = $<HTMLSelectElement>('#months-ahead');
+    const time = $<HTMLInputElement>('#release-time');
+    const noTime = $<HTMLInputElement>('#no-time');
+    const tz = $<HTMLSelectElement>('#tz');
+    const platform = $<HTMLSelectElement>('#platform');
+
+    for (let d = 1; d <= 31; d++) releaseDay.append(new Option(ordinal(d), String(d)));
+    for (let m = 1; m <= 24; m++) monthsAhead.append(new Option(String(m), String(m)));
+    platform.append(...PLATFORMS.map((p) => new Option(p.label, p.value)));
+    tz.append(...zones.map((z) => new Option(z.replace(/_/g, ' '), z)));
+
+    if (saved && saved.kind !== 'unknown') {
+      if (saved.rollingAmount != null) amount.value = String(saved.rollingAmount);
+      unit.value = saved.rollingUnit;
+      releaseDay.value = String(saved.releaseDay);
+      monthsAhead.value = String(saved.monthsAhead);
+    } else {
+      releaseDay.value = '1';
+      monthsAhead.value = '2';
+    }
+    // A new window opens at 10:00 until the manager says otherwise; a
+    // saved window without a time keeps "No fixed time".
+    const savedTime = saved && saved.kind !== 'unknown' ? saved.releaseTime : '10:00';
+    time.value = savedTime ?? '10:00';
+    noTime.checked = savedTime == null;
+    time.disabled = noTime.checked;
+    platform.value = saved?.platform ?? '';
+    tz.value = saved?.timezone ?? (zones.length === 1 ? zones[0] : '');
+    $('[data-tz-field]').hidden = zones.length <= 1;
+    $<HTMLInputElement>(`input[name="kind"][value="${kind}"]`).checked = true;
+
+    function renderKind() {
+      document.querySelectorAll<HTMLElement>('[data-kind]').forEach((el) => (el.hidden = el.dataset.kind !== kind));
+      $('[data-time-row]').hidden = kind === 'seasonal';
+      $('[data-months-word]').textContent = monthsAhead.value === '1' ? 'month later opens' : 'months later opens';
+      $('[data-short-month]').hidden = Number(releaseDay.value) <= 28;
+      amount.max = unit.value === 'month' ? '24' : '730';
+      $('[data-remove]').hidden = !hadWindow;
+    }
+    function renderReleases() {
+      $('[data-releases]').replaceChildren(...releases.map((r, i) => {
+        const li = document.createElement('li');
+        const text = `On ${shortDate(r.releaseOn)}${r.releaseTime ? ` at ${r.releaseTime}` : ''}: ${shortDate(r.coversFrom)} – ${shortDate(r.coversTo)}`;
+        const x = document.createElement('button');
+        x.type = 'button';
+        x.className = 've-link';
+        x.textContent = 'Remove';
+        x.setAttribute('aria-label', 'Remove this release');
+        x.addEventListener('click', () => { releases.splice(i, 1); renderReleases(); });
+        li.append(text, x);
+        return li;
+      }));
+    }
+    document.querySelectorAll<HTMLInputElement>('input[name="kind"]').forEach((r) => r.addEventListener('change', () => {
+      kind = r.value as WindowKind;
+      show('[data-error]', null);
+      renderKind();
+    }));
+    [unit, releaseDay, monthsAhead].forEach((s) => s.addEventListener('change', renderKind));
+    noTime.addEventListener('change', () => { time.disabled = noTime.checked; });
+    renderKind();
+    renderReleases();
+    $('[data-form]').hidden = false;
+
+    const rOn = $<HTMLInputElement>('#r-on');
+    const rTime = $<HTMLInputElement>('#r-time');
+    const rFrom = $<HTMLInputElement>('#r-from');
+    const rTo = $<HTMLInputElement>('#r-to');
+    rOn.min = localToday();
+    rOn.addEventListener('change', () => { rFrom.min = rOn.value; rTo.min = rOn.value; });
+    rFrom.addEventListener('change', () => { rTo.min = rFrom.value; if (!rTo.value || rTo.value < rFrom.value) rTo.value = rFrom.value; });
+    $('[data-add-release]').addEventListener('click', () => {
+      if (!rOn.value || !rFrom.value || !rTo.value) return show('[data-error]', 'Choose when bookings open and the dates that open.');
+      show('[data-error]', null);
+      releases = [...releases, { releaseOn: rOn.value, releaseTime: rTime.value || null, coversFrom: rFrom.value, coversTo: rTo.value }]
+        .sort((a, b) => a.releaseOn.localeCompare(b.releaseOn));
+      rOn.value = rTime.value = rFrom.value = rTo.value = '';
+      renderReleases();
+    });
+
+    async function save(remove: boolean) {
+      let next: BookingWindow | null = null;
+      if (!remove) {
+        if (!tz.value) return show('[data-error]', 'Choose your timezone.');
+        next = {
+          kind,
+          timezone: tz.value,
+          rollingAmount: amount.value.trim() ? Number.parseInt(amount.value, 10) : null,
+          rollingUnit: unit.value as 'day' | 'month',
+          releaseDay: Number(releaseDay.value),
+          monthsAhead: Number(monthsAhead.value),
+          releaseTime: noTime.checked ? null : time.value || null,
+          platform: platform.value || null,
+          releases,
+        };
+        const problem = windowProblem(next);
+        if (problem) return show('[data-error]', problem);
+      }
+      show('[data-error]', null);
+      const buttons = [$<HTMLButtonElement>('[data-save]'), $<HTMLButtonElement>('[data-remove]')];
+      buttons.forEach((b) => (b.disabled = true));
+      try {
+        await saveBookingWindow(id, next);
+        hadWindow = !remove;
+        renderKind();
+        toast(remove ? 'Booking window removed. No reminders will be sent.' : 'Saved. Members planning a month here will be reminded.');
+      } catch (x) {
+        show('[data-error]', x instanceof Error ? x.message : 'Could not save. Please try again.');
+      }
+      buttons.forEach((b) => (b.disabled = false));
+    }
+    $('[data-save]').addEventListener('click', () => save(false));
+    $('[data-remove]').addEventListener('click', () => save(true));
+  }
+  main();
+</script>

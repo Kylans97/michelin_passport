@@ -1,0 +1,110 @@
+---
+// What guests can expect, as the app's VenueFeaturesScreen: yes, no or not
+// sure to a short list of facts that feed the concierge. The venue's own
+// answer replaces what we found on its site and goes live at once
+// (set_venue_features); every change is logged. Not for estates.
+import Base from '../../layouts/Base.astro';
+import VenueEditorHead from '../../components/account/VenueEditorHead.astro';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+---
+<Base title="What guests can expect" description="What guests can expect at your venue." noindex>
+  <VenueEditorHead title="What guests can expect" intro='Members ask our concierge for a date night, a cosy evening or a wine dinner. Your answers decide when we suggest you. Answer what you know; "Not sure" leaves it out. Where we found something on your website, it is filled in for you to check.' />
+
+  <div class="wrap ve-body" data-ve-body>
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-load-error hidden>Could not load this. Please reload the page.</p>
+    <div class="ve-stack" data-groups hidden></div>
+    <div class="ve-save-bar" data-bar hidden>
+      <p class="ve-error" data-error hidden></p>
+      <button class="ve-button" type="button" data-save>Save</button>
+    </div>
+  </div>
+</Base>
+
+<script>
+  import { FEATURE_GROUPS, loadFeatures, saveFeatures, setupEditor, type Features } from '../../lib/account/venue-page';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+
+  async function main() {
+    const v = await setupEditor('features');
+    if (!v) return;
+    const { type, id } = v;
+    let stored: Features;
+    try {
+      stored = await loadFeatures(type, id);
+    } catch {
+      $('[data-loading]').hidden = true;
+      $('[data-load-error]').hidden = false;
+      return;
+    }
+    $('[data-loading]').hidden = true;
+    const answers: Record<string, string | null> = Object.fromEntries(Object.entries(stored).map(([k, x]) => [k, x.value]));
+
+    for (const [title, questions] of FEATURE_GROUPS) {
+      const card = document.createElement('section');
+      card.className = 've-card';
+      const h = document.createElement('h2');
+      h.textContent = title;
+      card.append(h);
+      for (const q of questions) {
+        const row = document.createElement('div');
+        row.className = 've-question';
+        const label = document.createElement('p');
+        label.textContent = q.label;
+        row.append(label);
+        if (stored[q.feature] && stored[q.feature].source !== 'venue') {
+          const note = document.createElement('p');
+          note.className = 'from-site';
+          note.textContent = 'From your website. Please check.';
+          row.append(note);
+        }
+        const chips = document.createElement('div');
+        chips.className = 've-chips';
+        chips.setAttribute('role', 'group');
+        chips.setAttribute('aria-label', q.label);
+        const options: [string | null, string][] = [...(q.choices ?? [['yes', 'Yes'], ['no', 'No']]), [null, 'Not sure']];
+        const render = () => chips.replaceChildren(...options.map(([value, text]) => {
+          const b = document.createElement('button');
+          b.type = 'button';
+          b.textContent = text;
+          b.setAttribute('aria-pressed', String((answers[q.feature] ?? null) === value));
+          b.addEventListener('click', () => { answers[q.feature] = value; render(); });
+          return b;
+        }));
+        render();
+        row.append(chips);
+        card.append(row);
+      }
+      $('[data-groups]').append(card);
+    }
+    $('[data-groups]').hidden = false;
+    $('[data-bar]').hidden = false;
+
+    const back = `/account/venue?type=${type}&id=${id}`;
+    $('[data-save]').addEventListener('click', async (e) => {
+      // Only what changed, and every answer the venue confirms for the
+      // first time (a value found on its site becomes its own).
+      const changes: Record<string, string | null> = {};
+      for (const [, qs] of FEATURE_GROUPS) for (const q of qs) {
+        const a = answers[q.feature] ?? null;
+        const s = stored[q.feature];
+        if (a !== (s?.value ?? null) || (a !== null && s?.source !== 'venue')) changes[q.feature] = a;
+      }
+      if (!Object.keys(changes).length) { location.href = back; return; }
+      const button = e.currentTarget as HTMLButtonElement;
+      button.disabled = true;
+      try {
+        await saveFeatures(type, id, changes);
+        location.href = back;
+      } catch (x) {
+        const err = $('[data-error]');
+        err.textContent = x instanceof Error ? x.message : 'Could not save. Please try again.';
+        err.hidden = false;
+        button.disabled = false;
+      }
+    });
+  }
+  main();
+</script>

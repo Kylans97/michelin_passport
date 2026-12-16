@@ -155,6 +155,18 @@ export async function myVenues(userId: string): Promise<Venue[]> {
   return venues.sort((a, b) => a.name.localeCompare(b.name, undefined, { sensitivity: 'base' }));
 }
 
+/** Whether the signed-in member manages this venue now (revoked_at is
+ *  null): only to choose what the page shows. Every write is checked again
+ *  by the database (is_active_venue_manager). */
+export async function managesVenue(type: VenueType, id: string): Promise<boolean> {
+  const db = supabase();
+  const { data: auth } = await db.auth.getUser();
+  if (!auth.user) return false;
+  const { data, error } = await db.from(MANAGER_TABLE[type]).select(ID_COLUMN[type]).eq('user_id', auth.user.id).eq(ID_COLUMN[type], id).is('revoked_at', null).limit(1);
+  if (error) throw error;
+  return (data ?? []).length > 0;
+}
+
 /** Names and places of venues by id, for lists and the event form. */
 export async function venuesByIds(type: VenueType, ids: string[]): Promise<Venue[]> {
   if (!ids.length) return [];
@@ -336,7 +348,7 @@ function params(d: EventDraft) {
 
 /** The server's own message where it gave one (its checks are the real
  *  rules), else a plain one. */
-function rpcError(error: { message?: string } | null, fallback: string): Error {
+export function rpcError(error: { message?: string } | null, fallback: string): Error {
   const m = error?.message ?? '';
   return new Error(m && !/^(JWT|permission denied|Failed to fetch)/i.test(m) && m.length < 200 ? m : fallback);
 }

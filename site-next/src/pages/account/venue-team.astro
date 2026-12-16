@@ -1,0 +1,191 @@
+---
+// Team, as the app's VenueTeamScreen: the chef, the manager and the
+// sommelier, each a name and a text, reviewed by hand before they show
+// (venue_team_submissions). Taking someone off the page needs no review.
+// Restaurants and hotels. A new portrait is still sent from the app: it
+// goes through the photo checks that come to the website with photos
+// (phase 4); a name or text sent here keeps the current portrait.
+import Base from '../../layouts/Base.astro';
+import VenueEditorHead from '../../components/account/VenueEditorHead.astro';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+---
+<Base title="Team" description="Your venue's team on Mantelier." noindex>
+  <VenueEditorHead title="Team" intro="Show who runs the kitchen, the room and the cellar. Each name, text and photo is reviewed by hand before it appears on your page, and you'll see the outcome here. Please write in English." />
+
+  <div class="wrap ve-body" data-ve-body>
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-load-error hidden>Something went wrong. Please reload the page.</p>
+    <div class="ve-stack" data-roles></div>
+
+    <dialog class="ve-confirm" data-confirm>
+      <h2 data-confirm-title>Remove?</h2>
+      <p>They come off your page now, and anything still waiting for review for this role is withdrawn. You can add someone again any time.</p>
+      <div class="ve-actions">
+        <button class="ve-button quiet" type="button" data-keep>Keep</button>
+        <button class="ve-button" type="button" data-do-remove>Remove</button>
+      </div>
+    </dialog>
+  </div>
+</Base>
+
+<script>
+  import {
+    TEAM_BIO_MAX, TEAM_NAME_MAX, TEAM_ROLES, isOpen, loadTeam, removeTeam, roleLabel, setupEditor, submitTeam, toast,
+    type TeamMember, type TeamRole, type TeamSubmission,
+  } from '../../lib/account/venue-page';
+
+  const $ = <T extends HTMLElement>(sel: string, root: ParentNode = document) => root.querySelector<T>(sel)!;
+  const make = <K extends keyof HTMLElementTagNameMap>(tag: K, cls?: string, text?: string) => {
+    const el = document.createElement(tag);
+    if (cls) el.className = cls;
+    if (text != null) el.textContent = text;
+    return el;
+  };
+
+  async function main() {
+    const v = await setupEditor('team');
+    if (!v) return;
+    const { type, id } = v;
+    const sections = new Map<TeamRole, HTMLElement>();
+    let removing: TeamRole | null = null;
+
+    function card(role: TeamRole): HTMLElement {
+      const section = make('section', 've-card');
+      const label = roleLabel(role, type);
+      section.append(make('h2', undefined, label));
+      section.append(make('p', 've-current', ''));
+      const status = make('p', 've-status');
+      status.hidden = true;
+      section.append(status);
+
+      const person = make('div', 've-person');
+      const portrait = make('div', 've-portrait');
+      const fields = make('div');
+      fields.style.cssText = 'display:flex;flex-direction:column;gap:14px;min-width:0';
+      const nameField = make('div', 've-field');
+      const nameInput = make('input');
+      nameInput.maxLength = TEAM_NAME_MAX;
+      nameInput.placeholder = 'Name';
+      nameInput.setAttribute('aria-label', `${label}: name`);
+      nameInput.autocapitalize = 'words';
+      nameField.append(nameInput);
+      const bioField = make('div', 've-field');
+      const bio = make('textarea');
+      bio.rows = 4;
+      bio.maxLength = TEAM_BIO_MAX;
+      bio.placeholder = 'A few words about them (optional)';
+      bio.setAttribute('aria-label', `${label}: a few words about them`);
+      bioField.append(bio);
+      fields.append(nameField, bioField);
+      person.append(portrait, fields);
+      section.append(person);
+
+      const error = make('p', 've-error');
+      error.hidden = true;
+      const actions = make('div', 've-actions');
+      const submit = make('button', 've-button', 'Submit for review');
+      submit.type = 'button';
+      const remove = make('button', 've-link danger', 'Remove from page');
+      remove.type = 'button';
+      remove.hidden = true;
+      actions.append(submit, remove);
+      section.append(error, actions);
+
+      submit.addEventListener('click', async () => {
+        const name = nameInput.value.trim();
+        if (!name) { error.textContent = 'Add a name before submitting.'; error.hidden = false; return; }
+        error.hidden = true;
+        submit.disabled = true;
+        try {
+          await submitTeam(type, id, role, name, bio.value);
+          toast('Submitted for review.');
+          await refresh(false);
+        } catch (x) {
+          error.textContent = x instanceof Error ? x.message : 'Could not submit. Please try again.';
+          error.hidden = false;
+        }
+        submit.disabled = false;
+      });
+      remove.addEventListener('click', () => {
+        removing = role;
+        $('[data-confirm-title]').textContent = `Remove the ${label.toLowerCase()}?`;
+        $<HTMLDialogElement>('[data-confirm]').showModal();
+      });
+      return section;
+    }
+
+    function fill(role: TeamRole, shown: TeamMember | undefined, mine: TeamSubmission | undefined, prefill: boolean) {
+      const section = sections.get(role)!;
+      $('.ve-current', section).textContent = shown ? `On your page: ${shown.name}` : 'Not on your page yet.';
+      const status = $('.ve-status', section);
+      const visible = !!mine && !mine.removed && mine.status !== 'approved';
+      status.hidden = !visible;
+      status.classList.toggle('rejected', mine?.status === 'rejected');
+      status.replaceChildren();
+      if (visible && mine) {
+        const text = make('span', undefined, mine.status === 'rejected'
+          ? `Your latest version (${mine.name}) wasn’t approved.`
+          : `Your latest version (${mine.name}) is awaiting review.`);
+        if (mine.status === 'rejected' && mine.reviewNote?.trim()) text.append(make('span', 'why', mine.reviewNote.trim()));
+        status.append(text);
+      }
+      const portrait = $('.ve-portrait', section);
+      portrait.replaceChildren();
+      if (shown?.photoUrl) {
+        const img = make('img');
+        img.src = shown.photoUrl;
+        img.alt = shown.name;
+        img.loading = 'lazy';
+        portrait.append(img);
+      } else {
+        portrait.textContent = '·';
+      }
+      if (prefill) {
+        // What is waiting wins over what is shown: it is the newer version.
+        const src = isOpen(mine) ? mine : shown;
+        $<HTMLInputElement>('input', section).value = src?.name ?? '';
+        $<HTMLTextAreaElement>('textarea', section).value = src?.bio ?? '';
+      }
+      $('.ve-link.danger', section).hidden = !(shown || isOpen(mine));
+    }
+
+    async function refresh(prefill: boolean) {
+      const { current, mine } = await loadTeam(type, id);
+      for (const role of TEAM_ROLES) fill(role, current.find((m) => m.role === role), mine[role], prefill);
+    }
+
+    for (const role of TEAM_ROLES) {
+      const s = card(role);
+      sections.set(role, s);
+      $('[data-roles]').append(s);
+    }
+    try {
+      await refresh(true);
+    } catch {
+      $('[data-roles]').hidden = true;
+      $('[data-load-error]').hidden = false;
+    }
+    $('[data-loading]').hidden = true;
+
+    const dialog = $<HTMLDialogElement>('[data-confirm]');
+    $('[data-keep]').addEventListener('click', () => dialog.close());
+    $('[data-do-remove]').addEventListener('click', async () => {
+      dialog.close();
+      const role = removing;
+      if (!role) return;
+      const section = sections.get(role)!;
+      const error = $('.ve-error', section);
+      try {
+        await removeTeam(type, id, role);
+        $<HTMLInputElement>('input', section).value = '';
+        $<HTMLTextAreaElement>('textarea', section).value = '';
+        await refresh(false);
+      } catch (x) {
+        error.textContent = x instanceof Error ? x.message : 'Could not remove. Please try again.';
+        error.hidden = false;
+      }
+    });
+  }
+  main();
+</script>

@@ -1,0 +1,86 @@
+---
+// Website and phone, as the app's VenueContactScreen: live on the page as
+// soon as they're saved, no review (decided 2026-11-02); admins see each
+// change in their queue. A private chef and an estate have a website only.
+import Base from '../../layouts/Base.astro';
+import VenueEditorHead from '../../components/account/VenueEditorHead.astro';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+---
+<Base title="Website and phone" description="Your venue's website and phone on Mantelier." noindex>
+  <VenueEditorHead title="Website and phone" intro="Keep these up to date yourself. Changes show on your page as soon as you save. Leave a field empty to take it off." />
+
+  <div class="wrap ve-body" data-ve-body>
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-load-error hidden>Could not load your details. Please reload the page.</p>
+
+    <form class="ve-card" data-form novalidate hidden>
+      <div class="ve-field">
+        <label for="website">Website</label>
+        <input id="website" type="url" inputmode="url" autocomplete="url" maxlength="500" placeholder="https://www.yourvenue.com">
+        <p class="ve-error" data-website-error hidden></p>
+      </div>
+      <div class="ve-field" data-phone-field hidden>
+        <label for="phone">Phone</label>
+        <input id="phone" type="tel" autocomplete="tel" maxlength="30" placeholder="+31 20 123 4567">
+        <p class="ve-error" data-phone-error hidden></p>
+      </div>
+      <p class="ve-error" data-error hidden></p>
+      <div class="ve-actions"><button class="ve-button" type="submit">Save</button></div>
+    </form>
+  </div>
+</Base>
+
+<script>
+  import { hasPhone, loadContact, phoneProblem, saveContact, setupEditor, toast, websiteProblem } from '../../lib/account/venue-page';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+  const show = (sel: string, text: string | null) => { const el = $(sel); el.textContent = text ?? ''; el.hidden = !text; };
+
+  async function main() {
+    const v = await setupEditor('contact');
+    if (!v) return;
+    const { type, id } = v;
+    const phoneToo = hasPhone(type);
+    if (!phoneToo) {
+      document.querySelector('.ve-title')!.textContent = 'Website';
+      document.title = document.title.replace('Website and phone', 'Website');
+    }
+    const website = $<HTMLInputElement>('#website');
+    const phone = $<HTMLInputElement>('#phone');
+    try {
+      const c = await loadContact(type, id);
+      website.value = c.website ?? '';
+      phone.value = c.phone ?? '';
+      $('[data-phone-field]').hidden = !phoneToo;
+      $('[data-form]').hidden = false;
+    } catch {
+      $('[data-load-error]').hidden = false;
+    }
+    $('[data-loading]').hidden = true;
+
+    let saving = false;
+    $('[data-form]').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (saving) return;
+      const w = websiteProblem(website.value);
+      const p = phoneToo ? phoneProblem(phone.value) : null;
+      show('[data-website-error]', w);
+      show('[data-phone-error]', p);
+      show('[data-error]', null);
+      if (w || p) return;
+      saving = true;
+      const button = $<HTMLButtonElement>('[data-form] button[type="submit"]');
+      button.disabled = true;
+      try {
+        await saveContact(type, id, website.value, phone.value);
+        toast('Saved. Your page shows it now.');
+      } catch (x) {
+        show('[data-error]', x instanceof Error ? x.message : 'Could not save. Please try again.');
+      }
+      saving = false;
+      button.disabled = false;
+    });
+  }
+  main();
+</script>
