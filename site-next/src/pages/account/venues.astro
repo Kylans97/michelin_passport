@@ -1,0 +1,116 @@
+---
+// The venues the member manages, and the claims they sent, as the app's
+// My venues and Claim your venue rows in Profile. A venue opens its own
+// page (/account/venue) with its events.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import '../../styles/account.css';
+---
+<Base title="Your venues" description="The venues you run on Mantelier." noindex>
+  <PageHeader eyebrow='<a href="/account">Your account</a>' title="Your venues" />
+
+  <div class="wrap account-body">
+    <p class="empty" data-loading>Loading your venues…</p>
+    <p class="notice error" data-error hidden>Your venues couldn’t be loaded. Please try again.</p>
+
+    <section class="saved-group" data-managed hidden>
+      <h2 class="eyebrow">My venues</h2>
+      <ul class="venue-cards" data-managed-list></ul>
+    </section>
+
+    <section class="saved-group" data-claims hidden>
+      <h2 class="eyebrow">Your claims</h2>
+      <ul class="saved-list" data-claims-list></ul>
+    </section>
+
+    <section class="claim-band" data-claim-band hidden>
+      <div>
+        <h2 class="claim-title" data-claim-title>Your venue, in your own words</h2>
+        <p class="claim-text">Claim your restaurant, hotel or vineyard and look after its page yourself: your photos, your own description, your events.</p>
+      </div>
+      <a class="claim-button" href="/account/claim">Claim your venue</a>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .venue-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; }
+  .venue-cards :global(a) {
+    display: flex; flex-direction: column; gap: 8px; min-height: 200px; padding: 28px; border-radius: 24px; background: var(--green); color: var(--ivory);
+  }
+  .venue-cards :global(a:hover) { text-decoration: none; }
+  .venue-cards :global(a:hover .v-name) { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+  .venue-cards :global(.v-type) { font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--on-green-accent); }
+  .venue-cards :global(.v-name) { font-family: var(--display); font-size: 30px; line-height: 1.1; }
+  .venue-cards :global(.v-meta) { margin-top: auto; font-size: 15px; color: var(--on-green-muted); }
+  :global(.status-pill) { font-size: 12px; font-weight: 600; padding: 4px 12px; border-radius: 999px; border: 1px solid var(--rule); color: var(--ink-soft); flex: none; }
+  :global(.status-pill.approved) { background: var(--green); color: var(--ivory); border-color: var(--green); }
+  .claim-band {
+    margin-top: 64px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 28px;
+    background: var(--card); border-radius: 28px; padding: 40px;
+  }
+  .claim-band > div { flex: 1 1 380px; }
+  .claim-title { font-family: var(--display); font-weight: 300; font-size: clamp(28px, 3vw, 40px); line-height: 1.1; margin: 0; }
+  .claim-text { margin: 12px 0 0; color: var(--ink-soft); max-width: 52ch; line-height: 1.6; }
+  .claim-button { font-size: 15px; font-weight: 600; padding: 14px 28px; border-radius: 999px; background: var(--green); color: var(--ivory); }
+  .claim-button:hover { text-decoration: none; opacity: 0.9; }
+  .saved-group:first-of-type { margin-top: 0; }
+  @media (max-width: 760px) { .claim-band { padding: 28px 22px; border-radius: 22px; } }
+</style>
+
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { el } from '../../lib/account/catalogue';
+  import { claimStatusLabel, myClaims, myVenues, typeLabel, venuesByIds, type VenueType } from '../../lib/account/venues';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+
+  async function main() {
+    const session = await requireSession();
+    try {
+      const [venues, claims] = await Promise.all([myVenues(session.user.id), myClaims(session.user.id)]);
+      const managed = new Set(venues.map((v) => `${v.type}:${v.id}`));
+
+      if (venues.length) {
+        $('[data-managed]').hidden = false;
+        for (const v of venues) {
+          const li = el('li');
+          const a = el('a');
+          a.href = `/account/venue?type=${v.type}&id=${v.id}`;
+          a.append(el('span', 'v-type', typeLabel(v.type)), el('span', 'v-name', v.name), el('span', 'v-meta', v.city ?? ''));
+          li.append(a);
+          $('[data-managed-list]').append(li);
+        }
+      }
+
+      // Claims still open or not granted; an approved one is a venue above.
+      const open = claims.filter((c) => !managed.has(`${c.type}:${c.venueId}`));
+      if (open.length) {
+        const byType = new Map<VenueType, string[]>();
+        for (const c of open) byType.set(c.type, [...(byType.get(c.type) ?? []), c.venueId]);
+        const names = new Map<string, { name: string; city: string | null }>();
+        for (const [type, ids] of byType) {
+          for (const v of await venuesByIds(type, ids)) names.set(`${type}:${v.id}`, { name: v.name, city: v.city });
+        }
+        $('[data-claims]').hidden = false;
+        for (const c of open) {
+          const v = names.get(`${c.type}:${c.venueId}`);
+          const li = el('li');
+          const text = el('div');
+          text.append(
+            el('p', 'saved-name', v?.name ?? typeLabel(c.type)),
+            el('p', 'saved-meta', [typeLabel(c.type), v?.city, `Sent ${new Date(c.requestedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })}`].filter(Boolean).join(' · ')),
+          );
+          li.append(text, el('span', `status-pill ${c.status}`, claimStatusLabel(c.status)));
+          $('[data-claims-list]').append(li);
+        }
+      }
+
+      $('[data-claim-band]').hidden = false;
+    } catch {
+      $('[data-error]').hidden = false;
+    }
+    $('[data-loading]').hidden = true;
+  }
+  main();
+</script>

@@ -1,6 +1,6 @@
 # Venue tools on the website
 
-Written 2026-12-16. Status: plan only, open questions answered the same day. Nothing built, no migration written.
+Written 2026-12-16. Status: phases 1 and 2 built the same day on `claude/web-venue-tools` (no migration needed, nothing merged yet); phases 3 and 4 not started. Open questions answered the same day.
 
 ## The request
 
@@ -70,10 +70,15 @@ already claim and post events.
 
 ### 2. Claim and events (4 to 5 days)
 
-- `/account/venues`: the venues you manage, your open claims and their
-  status, and pending team invites to accept or decline.
-- Claim: search the catalogue (the site already ships it as
-  `account/catalogue/[shard].json`), pick a venue, fill in the same fields
+- `/account/venues`: the venues you manage and your open claims with
+  their status. *Correction while building (2026-12-16): no team invites.
+  `venue_invites` and its RPCs are a venue's invite link for guests
+  (whoever opens it follows the venue), not an invitation to co-manage,
+  so they don't belong here.*
+- Claim: search the live views (`restaurants_full`, `hotels_full`,
+  `private_chefs_full`, `search_vineyards`) the way the app does, one
+  word per filter; on production a search over all restaurants takes
+  19 ms (read only, 2026-12-16). Pick a venue, fill in the same fields
   as the app's claim form. Public claim copy names restaurant, hotel or
   vineyard only; private chefs are onboarded by the owner.
 - Events: list, create, edit, cancel. The form keeps every event rule:
@@ -81,6 +86,11 @@ already claim and post events.
   date-only; times are never filled in for the venue; the time zone comes
   from the venue's country; types and tags stay two separate fields. Copy
   as in the app: "Publish event", "Your event is live."
+- *Built (2026-12-16):* `/account/welcome`, `/account/venues`,
+  `/account/claim`, `/account/venue` and `/account/event`, plus a Your
+  venues tile on the account page. The event map is Leaflet with
+  OpenStreetMap tiles, loaded only when an event is held elsewhere, and
+  opens on the venue's own pin.
 
 ### 3. The venue page (3 to 4 days)
 

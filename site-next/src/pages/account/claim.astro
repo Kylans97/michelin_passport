@@ -1,0 +1,296 @@
+---
+// Claim your venue, as the app's ClaimVenueScreen and
+// ClaimVenueDetailsScreen: the same steps (kind and search, then role and
+// business details, then "Request sent") and the same words, laid out for
+// a wider screen (product owner, 2026-12-16: "als het design beter kan op
+// de website dan graag mooier of beter maken. Maar hoeveelheid tekst en
+// stappen wel gelijk houden"). The insert is the app's; RLS on the claims
+// table is the only check it needs, and the notify-venue-claim email fires
+// from its trigger.
+import Base from '../../layouts/Base.astro';
+import '../../styles/account.css';
+import { CONTACT_EMAIL } from '../../config';
+---
+<Base title="Claim your venue" description="Claim your venue on Mantelier." noindex>
+  <section class="stage">
+    <div class="wrap grid">
+      <aside class="side">
+        <p class="kicker-k"><a href="/account/venues">Your venues</a></p>
+        <h1 class="title">Claim your venue</h1>
+        <ol class="how">
+          <li data-how="0" class="on"><b>Find your venue</b><span>Search by name and tell us your role there.</span></li>
+          <li data-how="1"><b>Add your business details</b><span>A business email address and a phone number.</span></li>
+          <li data-how="2"><b>We review it by hand</b><span>We may get in touch to confirm. You hear back in your notifications, and your venue appears under My venues.</span></li>
+        </ol>
+      </aside>
+
+      <div class="card">
+        <!-- 1. Find it -->
+        <div class="form" data-step="find">
+          <p class="label">What kind of venue is it?</p>
+          <div class="kinds" data-kinds role="radiogroup"></div>
+          <div class="field">
+            <label for="q">Search by name</label>
+            <input id="q" type="search" autocomplete="off" placeholder="Name or city">
+          </div>
+          <p class="help" data-searching hidden>Searching…</p>
+          <ul class="results" data-results></ul>
+          <div data-none hidden>
+            <p class="none">We couldn’t find that.</p>
+            <button class="text-button" type="button" data-report-open>Report it as missing</button>
+          </div>
+          <form class="form report" data-report novalidate hidden>
+            <p class="label">Report it as missing</p>
+            <div class="field" data-report-kind-field>
+              <label for="r-kind">Kind</label>
+              <select id="r-kind">
+                <option value="restaurant">Restaurant</option>
+                <option value="hotel">Hotel</option>
+                <option value="private_chef">Private chef</option>
+              </select>
+            </div>
+            <div class="field"><label for="r-name">Name</label><input id="r-name" maxlength="200"></div>
+            <div class="field"><label for="r-city">City</label><input id="r-city" maxlength="100"></div>
+            <div class="field"><label for="r-message">Anything that helps us find it</label><textarea id="r-message" rows="3" maxlength="1000"></textarea></div>
+            <p class="notice error" data-error hidden></p>
+            <p class="notice ok" data-ok hidden>Thank you. We’ll look into it.</p>
+            <button class="button" type="submit">Send report</button>
+          </form>
+          <p class="notice error" data-find-error hidden>The search didn’t work. Please try again.</p>
+        </div>
+
+        <!-- 2. Your details -->
+        <form class="form" data-step="details" novalidate hidden>
+          <button class="text-button back" type="button" data-back>Back</button>
+          <div class="chosen"><span class="chosen-name" data-chosen-name></span><span class="chosen-meta" data-chosen-meta></span></div>
+          <p class="label">Your role</p>
+          <div class="kinds" data-roles role="radiogroup"></div>
+          <div class="field">
+            <label for="email">Business email</label>
+            <input id="email" type="email" autocomplete="email" maxlength="200">
+            <p class="help">Preferably on the venue’s own domain: it helps us verify faster.</p>
+          </div>
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input id="phone" type="tel" autocomplete="tel" maxlength="40">
+          </div>
+          <div class="field">
+            <label for="notes">Anything else? (optional)</label>
+            <textarea id="notes" rows="3" maxlength="1000" placeholder="Anything that helps us verify your connection to this venue."></textarea>
+          </div>
+          <div class="next-box">
+            <p class="label">What happens next</p>
+            <p>We review every request by hand. We may reach out to verify your connection to this venue before deciding. You’ll be notified either way. We can’t promise a specific timeline.</p>
+          </div>
+          <p class="notice error" data-error hidden></p>
+          <button class="button" type="submit">Submit request</button>
+        </form>
+
+        <!-- 3. Sent -->
+        <div class="form sent" data-step="sent" hidden>
+          <span class="sent-mark" aria-hidden="true">✓</span>
+          <h2 class="lead">Request sent</h2>
+          <p class="help" data-sent-text></p>
+          <a class="button" href="/account/venues">Done</a>
+          <p class="help">Questions? Write to <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .stage { background: var(--green); color: var(--ivory); padding: 80px 0 112px; min-height: calc(100vh - 80px); }
+  .grid { max-width: 1100px; display: flex; flex-wrap: wrap; gap: 64px; align-items: flex-start; justify-content: center; }
+  .side { flex: 1 1 340px; max-width: 440px; position: sticky; top: 40px; }
+  .side .kicker-k a { color: var(--on-green-accent); text-decoration: underline; text-underline-offset: 3px; }
+  .title { font-family: var(--display); font-weight: 300; font-size: clamp(42px, 5vw, 72px); line-height: 1; letter-spacing: -0.02em; margin: 0; }
+  .how { list-style: none; counter-reset: how; margin: 40px 0 0; padding: 0; display: flex; flex-direction: column; gap: 22px; }
+  .how li { counter-increment: how; display: grid; grid-template-columns: 34px 1fr; column-gap: 14px; color: var(--on-green-muted); transition: color 0.3s; }
+  .how li::before {
+    content: counter(how); grid-row: span 2; width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--on-green-rule);
+    display: grid; place-items: center; font-size: 13px;
+  }
+  .how li.on { color: var(--ivory); }
+  .how li.on::before { background: var(--ivory); color: var(--green); border-color: var(--ivory); }
+  .how b { font-weight: 600; font-size: 16px; }
+  .how span { font-size: 14px; line-height: 1.5; margin-top: 2px; }
+  .card { flex: 0 1 520px; background: var(--ivory); color: var(--green); border-radius: 28px; padding: 40px; box-shadow: 0 50px 90px -40px rgba(0, 0, 0, 0.6); }
+  .label { font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft); margin: 0; font-weight: 600; }
+  .kinds { display: flex; flex-wrap: wrap; gap: 8px; margin-top: -6px; }
+  .kinds :global(button) {
+    font: inherit; font-size: 15px; padding: 9px 18px; border-radius: 999px; border: 1px solid var(--rule); background: var(--card); color: var(--green); cursor: pointer;
+  }
+  .kinds :global(button)[aria-checked='true'] { background: var(--green); color: var(--ivory); border-color: var(--green); }
+  .field textarea, .field select {
+    font: inherit; font-size: 16px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--rule); background: var(--card); color: var(--green); resize: vertical;
+  }
+  .field textarea:focus, .field select:focus { outline: none; border-color: var(--green); }
+  .results { list-style: none; margin: -4px 0 0; padding: 0; }
+  .results :global(button) {
+    width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 4px; background: none; border: 0;
+    border-bottom: 1px solid var(--rule); font: inherit; color: var(--green); text-align: left; cursor: pointer;
+  }
+  .results :global(button:hover .r-name) { text-decoration: underline; text-underline-offset: 3px; }
+  .results :global(.r-name) { font-family: var(--display); font-size: 20px; }
+  .results :global(.r-city) { font-size: 14px; color: var(--ink-soft); }
+  .results :global(.r-go) { color: var(--ink-soft); }
+  .none { margin: 0; }
+  .report { border-top: 1px solid var(--rule); padding-top: 20px; }
+  .back { align-self: flex-start; }
+  .chosen { display: flex; flex-direction: column; gap: 2px; padding-bottom: 18px; border-bottom: 1px solid var(--rule); }
+  .chosen-name { font-family: var(--display); font-size: 30px; line-height: 1.15; }
+  .chosen-meta { font-size: 14px; color: var(--ink-soft); }
+  .next-box { background: var(--card); border-radius: 16px; padding: 18px 20px; }
+  .next-box p:last-child { margin: 8px 0 0; font-size: 15px; line-height: 1.55; }
+  .sent { align-items: center; text-align: center; }
+  .sent-mark { width: 56px; height: 56px; border-radius: 50%; background: var(--green); color: var(--ivory); display: grid; place-items: center; font-size: 26px; }
+  .sent .button { align-self: stretch; text-align: center; }
+  .sent .button:hover { text-decoration: none; }
+  @media (max-width: 860px) {
+    .stage { padding: 40px 0 64px; }
+    .grid { gap: 32px; }
+    .side { position: static; }
+    .how { margin-top: 24px; }
+    .card { padding: 28px 22px; border-radius: 24px; }
+  }
+</style>
+
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import {
+    CLAIM_ROLES, REPORTABLE, VENUE_TYPES, reportMissing, searchVenues, submitClaim, typeLabel,
+    type ClaimRole, type Venue, type VenueType,
+  } from '../../lib/account/venues';
+
+  const $ = <T extends HTMLElement>(sel: string, root: ParentNode = document) => root.querySelector<T>(sel)!;
+  let type: VenueType = 'restaurant';
+  let role: ClaimRole | null = null;
+  let chosen: Venue | null = null;
+
+  function show(step: 'find' | 'details' | 'sent') {
+    for (const s of ['find', 'details', 'sent']) $(`[data-step="${s}"]`).hidden = s !== step;
+    const at = step === 'find' ? 0 : step === 'details' ? 1 : 2;
+    document.querySelectorAll('[data-how]').forEach((li, i) => li.classList.toggle('on', i === at));
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function chips(box: HTMLElement, items: { key: string; label: string }[], current: () => string | null, pick: (key: string) => void) {
+    const render = () => box.replaceChildren(...items.map((it) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.setAttribute('role', 'radio');
+      b.setAttribute('aria-checked', String(current() === it.key));
+      b.textContent = it.label;
+      b.addEventListener('click', () => { pick(it.key); render(); });
+      return b;
+    }));
+    render();
+  }
+
+  // 1. Kind and search, as the app: two letters at least, 300 ms after typing.
+  const q = $<HTMLInputElement>('#q');
+  let timer = 0;
+  let asked = '';
+  chips($('[data-kinds]'), VENUE_TYPES.map((v) => ({ key: v.type, label: v.label })), () => type, (k) => { type = k as VenueType; search(); });
+
+  async function search() {
+    clearTimeout(timer);
+    const query = q.value.trim();
+    $('[data-none]').hidden = true;
+    $('[data-report]').hidden = true;
+    $('[data-find-error]').hidden = true;
+    if (query.length < 2) { $('[data-results]').replaceChildren(); return; }
+    timer = window.setTimeout(async () => {
+      asked = `${type}:${query}`;
+      $('[data-searching]').hidden = false;
+      try {
+        const results = await searchVenues(type, query);
+        if (asked !== `${type}:${query}`) return;
+        $('[data-results]').replaceChildren(...results.map((v) => {
+          const li = document.createElement('li');
+          const b = document.createElement('button');
+          b.type = 'button';
+          const text = document.createElement('span');
+          const nm = document.createElement('span'); nm.className = 'r-name'; nm.textContent = v.name;
+          const city = document.createElement('span'); city.className = 'r-city'; city.textContent = v.city ? ` · ${v.city}` : '';
+          text.append(nm, city);
+          const go = document.createElement('span'); go.className = 'r-go'; go.textContent = '→';
+          b.append(text, go);
+          b.addEventListener('click', () => choose(v));
+          li.append(b);
+          return li;
+        }));
+        $('[data-none]').hidden = results.length > 0;
+      } catch {
+        $('[data-find-error]').hidden = false;
+      }
+      $('[data-searching]').hidden = true;
+    }, 300);
+  }
+  q.addEventListener('input', search);
+
+  // Report it as missing: the kind as chosen, where a report may name it.
+  $('[data-report-open]').addEventListener('click', () => {
+    const form = $('[data-report]');
+    form.hidden = false;
+    $<HTMLSelectElement>('#r-kind').value = REPORTABLE.includes(type) ? type : 'restaurant';
+    $<HTMLInputElement>('#r-name').value = q.value.trim();
+    $<HTMLInputElement>('#r-name').focus();
+  });
+  $('[data-report]').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const form = $<HTMLFormElement>('[data-report]');
+    const err = $('[data-error]', form);
+    const name = $<HTMLInputElement>('#r-name').value.trim();
+    const city = $<HTMLInputElement>('#r-city').value.trim();
+    err.hidden = true;
+    if (!name || !city) { err.textContent = 'Give the name and the city.'; err.hidden = false; return; }
+    const button = $<HTMLButtonElement>('button[type="submit"]', form);
+    button.disabled = true;
+    try {
+      await reportMissing({ type: $<HTMLSelectElement>('#r-kind').value as VenueType, name, city, message: $<HTMLTextAreaElement>('#r-message').value });
+      $('[data-ok]', form).hidden = false;
+      button.hidden = true;
+    } catch (x) {
+      err.textContent = x instanceof Error ? x.message : 'Could not send this report. Please try again.';
+      err.hidden = false;
+      button.disabled = false;
+    }
+  });
+
+  // 2. Role and business details.
+  function choose(v: Venue) {
+    chosen = v;
+    $('[data-chosen-name]').textContent = v.name;
+    $('[data-chosen-meta]').textContent = [typeLabel(v.type), v.city].filter(Boolean).join(' · ');
+    show('details');
+  }
+  chips($('[data-roles]'), CLAIM_ROLES.map((r) => ({ key: r.role, label: r.label })), () => role, (k) => { role = k as ClaimRole; });
+  $('[data-back]').addEventListener('click', () => show('find'));
+
+  const details = $<HTMLFormElement>('[data-step="details"]');
+  details.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const err = $('[data-error]', details);
+    const fail = (m: string) => { err.textContent = m; err.hidden = false; };
+    err.hidden = true;
+    const email = $<HTMLInputElement>('#email').value.trim();
+    const phone = $<HTMLInputElement>('#phone').value.trim();
+    if (!role) return fail('Choose your role');
+    if (!email || !email.includes('@')) return fail('Enter a business email address');
+    if (!phone) return fail('Enter a phone number');
+    const button = $<HTMLButtonElement>('button[type="submit"]', details);
+    button.disabled = true;
+    try {
+      await submitClaim({ type: chosen!.type, venueId: chosen!.id, role, businessEmail: email, phone, notes: $<HTMLTextAreaElement>('#notes').value });
+      $('[data-sent-text]').textContent = `We’ll review your claim for ${chosen!.name} and let you know once we’ve made a decision.`;
+      show('sent');
+    } catch (x) {
+      fail(x instanceof Error ? x.message : 'Could not send this request. Please try again.');
+    }
+    button.disabled = false;
+  });
+
+  requireSession().then(() => q.focus());
+</script>

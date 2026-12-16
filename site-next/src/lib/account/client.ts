@@ -9,11 +9,14 @@
 // for it, so the site points to the app's own "Forgot password?".
 //
 // Since 2026-11-22 also Continue with Apple and Continue with email (a six
-// digit code), the two ways the app now makes accounts, so those members
-// can sign in here too. Still no sign-up: a code goes only to an address
-// that already has an account (shouldCreateUser false), and an Apple
-// account without a username (never set up in the app) is signed out
-// again with a pointer to the app.
+// digit code), the two ways the app now makes accounts.
+//
+// Since 2026-12-16 those two also make an account here, as in the app
+// (product owner: a venue without an iPhone must be able to claim it on
+// the website; docs/Architecture/WEB_VENUE_TOOLS_PLAN.md). A new account
+// goes through /account/welcome, the app's walkthrough and profile setup,
+// before any other page. Email and password still only sign in: that way
+// of making an account needs a confirmation link and is left to the app.
 import { createClient, type Session, type SupabaseClient } from '@supabase/supabase-js';
 import { SUPABASE_ANON_KEY, SUPABASE_URL } from '../supabase';
 import { NAME_KEY, SESSION_KEY, sessionNeedsTwoStep } from './peek';
@@ -62,11 +65,11 @@ export async function startAppleSignIn(next: string): Promise<void> {
   if (error) throw new Error('Signing in with Apple didn’t work. Please try again.');
 }
 
-export type AppleReturn = { result: SignInResult | 'not-set-up'; next: string | null } | null;
+export type AppleReturn = { result: SignInResult; next: string | null } | null;
 
 /** On the way back from Apple: exchanges the ?code= for a session. Null
- *  when this page wasn't opened by Apple. An account never set up in the
- *  app (no username) is signed out again: accounts are made in the app. */
+ *  when this page wasn't opened by Apple. A new account, or one never set
+ *  up, goes on to the welcome like any other (see needsSetup). */
 export async function completeAppleSignIn(): Promise<AppleReturn> {
   const params = new URLSearchParams(location.search);
   const code = params.get('code');
@@ -78,22 +81,14 @@ export async function completeAppleSignIn(): Promise<AppleReturn> {
   if (!code) throw new Error('Signing in with Apple didn’t work. Please try again.');
   const { data, error } = await supabase().auth.exchangeCodeForSession(code);
   if (error || !data.session) throw new Error('Signing in with Apple didn’t work. Please try again.');
-  const { data: profile } = await supabase()
-    .from('profiles').select('username').eq('id', data.session.user.id).maybeSingle();
-  if (!profile?.username) {
-    await signOut();
-    return { result: 'not-set-up', next };
-  }
   return { result: sessionNeedsTwoStep(data.session) ? 'needs-two-step' : 'signed-in', next };
 }
 
-/** Sends a sign-in code, only to an address that has an account. Whether
- *  it has one is never said: the same answer either way, as in the app. */
+/** Sends a six digit code. New or returning, it is the same step: an
+ *  address without an account gets one, as the app's EmailCodeScreen. */
 export async function sendEmailCode(email: string): Promise<void> {
-  const { error } = await supabase().auth.signInWithOtp({ email, options: { shouldCreateUser: false } });
+  const { error } = await supabase().auth.signInWithOtp({ email, options: { shouldCreateUser: true } });
   if (!error) return;
-  // Supabase refuses an unknown address; say nothing different for it.
-  if (error.code === 'otp_disabled' || /signups? not allowed/i.test(error.message)) return;
   if (error.status === 429 || error.code === 'over_email_send_rate_limit') {
     throw new Error('A code was sent a moment ago. Wait a minute, then ask for a new one.');
   }
@@ -165,12 +160,32 @@ export async function loadName(userId: string): Promise<string | null> {
   return name;
 }
 
-/** For a signed-in page: the full session, or off to sign in and back. */
+/** An account still to be set up has no username, as the app's
+ *  ProfileRepository.needsProfileSetup. */
+export async function needsSetup(userId: string): Promise<boolean> {
+  const { data, error } = await supabase().from('profiles').select('username').eq('id', userId).maybeSingle();
+  if (error) return false; // unknown: let the page load rather than loop
+  return !data?.username;
+}
+
+/** Where a page sends a member who isn't set up yet. */
+export const welcomeHref = (next: string) => `/account/welcome?next=${encodeURIComponent(next)}`;
+
+/** For a signed-in page: the full session, or off to sign in and back.
+ *  A member without a stored name may not be set up yet; that is checked
+ *  once, and such a member goes to the welcome first. */
 export async function requireSession(): Promise<Session> {
+  const here = location.pathname + location.search;
   const session = await fullSession();
   if (!session) {
-    location.replace(`/account/sign-in?next=${encodeURIComponent(location.pathname)}`);
+    location.replace(`/account/sign-in?next=${encodeURIComponent(here)}`);
     return new Promise(() => {}); // the page is leaving
+  }
+  let named = false;
+  try { named = !!localStorage.getItem(NAME_KEY); } catch { /* check */ }
+  if (!named && (await needsSetup(session.user.id))) {
+    location.replace(welcomeHref(here));
+    return new Promise(() => {});
   }
   return session;
 }

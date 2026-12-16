@@ -1,0 +1,472 @@
+---
+// Create or edit one of the venue's own events, as the app's
+// VenueEventFormScreen: the same fields, the same checks and the same
+// words. The server checks everything again (submit_venue_event /
+// update_venue_event): the one-year window in the event's own timezone,
+// the V1 types and tags, and the time model. A time the venue doesn't give
+// stays empty and is shown as not given, never guessed.
+import Base from '../../layouts/Base.astro';
+import '../../styles/account.css';
+---
+<Base title="New event" description="An event for your venue." noindex>
+  <section class="head">
+    <div class="wrap head-inner">
+      <p class="kicker-k"><a data-back-link href="/account/venues">Your venue</a></p>
+      <h1 class="title" data-title>New event</h1>
+    </div>
+  </section>
+
+  <div class="wrap body">
+    <p class="empty" data-loading>Loading the form…</p>
+    <p class="notice error" data-load-error hidden>Could not load the form. Please try again.</p>
+
+    <form class="event-form" data-form novalidate hidden>
+      <p class="note" data-note hidden></p>
+      <p class="review-note" data-review-note hidden></p>
+
+      <section class="block">
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" maxlength="200" placeholder="Four Hands Dinner with …">
+        </div>
+        <div class="field">
+          <label for="description">Description</label>
+          <textarea id="description" rows="7" maxlength="5000" placeholder="What makes this evening special?"></textarea>
+        </div>
+        <div class="field">
+          <span class="label">Type</span>
+          <div class="chips" data-types role="radiogroup"></div>
+        </div>
+        <div class="field">
+          <span class="label">Tags (optional)</span>
+          <div class="chips" data-tags></div>
+        </div>
+      </section>
+
+      <section class="block">
+        <h2 class="block-title">When</h2>
+        <div class="row">
+          <div class="field"><label for="start-date">Date</label><input id="start-date" type="date"></div>
+          <div class="field"><label for="end-date">End date</label><input id="end-date" type="date"><span class="hint">Leave empty for the same day.</span></div>
+        </div>
+        <div class="row">
+          <div class="field"><label for="start-time">Start time</label><input id="start-time" type="time"><span class="hint">Not given when empty.</span></div>
+          <div class="field"><label for="end-time">End time</label><input id="end-time" type="time"><span class="hint">Not given when empty.</span></div>
+        </div>
+        <p class="help">Leave a time out if it isn’t set yet; it’s shown as not given, never guessed.</p>
+      </section>
+
+      <section class="block">
+        <h2 class="block-title">Where</h2>
+        <label class="switch" data-at-venue-row hidden>
+          <input type="checkbox" id="at-venue">
+          <span class="switch-text"><span data-at-venue-label>At the venue</span><span class="hint" data-at-venue-address></span></span>
+        </label>
+        <div data-elsewhere hidden>
+          <div class="field"><label for="place">The place’s name</label><input id="place" maxlength="200"></div>
+          <div class="field"><label for="address">Address (optional)</label><input id="address" maxlength="300"></div>
+          <div class="row">
+            <div class="field"><label for="city">City</label><input id="city" maxlength="100"></div>
+            <div class="field"><label for="country">Country</label><select id="country"><option value="">Choose</option></select></div>
+          </div>
+          <div class="field">
+            <span class="label">Map pin</span>
+            <div class="map" data-map></div>
+            <span class="hint" data-pin-state>Click the map to set the pin.</span>
+          </div>
+        </div>
+        <div class="field" data-tz-field hidden>
+          <label for="tz" data-tz-label>Timezone</label>
+          <select id="tz"><option value="">Choose</option></select>
+        </div>
+        <p class="help" data-tz-only hidden></p>
+      </section>
+
+      <section class="block">
+        <h2 class="block-title">Tickets (optional)</h2>
+        <div class="field"><label for="ticket">Ticket link</label><input id="ticket" type="url" inputmode="url" maxlength="2000" placeholder="https://…"></div>
+        <div class="row">
+          <div class="field"><label for="admission">Admission</label><select id="admission"></select></div>
+          <div class="field"><label for="admission-note">Admission note (optional)</label><input id="admission-note" maxlength="500"></div>
+        </div>
+      </section>
+
+      <div class="foot">
+        <p class="notice error" data-error hidden></p>
+        <button class="button" type="submit" data-save-event>Publish event</button>
+        <button class="text-button danger" type="button" data-cancel hidden>Cancel this event</button>
+      </div>
+    </form>
+
+    <dialog class="confirm" data-confirm>
+      <h2 class="lead">Cancel this event?</h2>
+      <p class="help">It stays listed as cancelled, so anyone planning to go can see it. This can’t be undone.</p>
+      <div class="confirm-actions">
+        <button class="button quiet" type="button" data-keep>Keep it</button>
+        <button class="button danger-fill" type="button" data-do-cancel>Cancel event</button>
+      </div>
+    </dialog>
+  </div>
+</Base>
+
+<style>
+  .head { background: var(--green); color: var(--ivory); }
+  .head-inner { padding-top: 72px; padding-bottom: 56px; max-width: 860px; }
+  .head .kicker-k a { color: var(--on-green-accent); text-decoration: underline; text-underline-offset: 3px; }
+  .title { font-family: var(--display); font-weight: 300; font-size: clamp(40px, 5vw, 68px); line-height: 1.02; letter-spacing: -0.02em; margin: 0; }
+  .body { max-width: 860px; padding-top: 48px; padding-bottom: 120px; }
+  .event-form { display: flex; flex-direction: column; gap: 28px; }
+  .note { margin: 0; background: #E3EBE4; color: var(--green); border-radius: 14px; padding: 14px 18px; font-size: 15px; line-height: 1.5; }
+  .review-note { margin: -16px 0 0; font-style: italic; color: var(--claret); }
+  .block { background: var(--card); border-radius: 24px; padding: 32px; display: flex; flex-direction: column; gap: 20px; }
+  .block-title { font-size: 12px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-soft); font-weight: 600; margin: 0; }
+  .label { font-size: 14px; font-weight: 600; color: var(--green); }
+  .field textarea, .field select {
+    font: inherit; font-size: 16px; padding: 12px 14px; border-radius: 12px; border: 1px solid var(--rule); background: var(--card); color: var(--green);
+  }
+  .field textarea { resize: vertical; line-height: 1.55; }
+  .field textarea:focus, .field select:focus { outline: none; border-color: var(--green); }
+  .field input[type='date'], .field input[type='time'] { font-family: var(--body); }
+  .hint { font-size: 13px; color: var(--ink-soft); }
+  .row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+  .chips :global(button) { font: inherit; font-size: 15px; padding: 8px 18px; border-radius: 999px; border: 1px solid var(--rule); background: var(--card); color: var(--green); cursor: pointer; }
+  .chips :global(button)[aria-checked='true'], .chips :global(button)[aria-pressed='true'] { background: var(--green); color: var(--ivory); border-color: var(--green); }
+  .switch { display: flex; align-items: center; gap: 14px; cursor: pointer; }
+  .switch input { width: 20px; height: 20px; accent-color: var(--green); }
+  .switch-text { display: flex; flex-direction: column; gap: 2px; font-size: 16px; }
+  [data-elsewhere] { display: flex; flex-direction: column; gap: 20px; }
+  .map { height: 320px; border-radius: 16px; overflow: hidden; border: 1px solid var(--rule); background: var(--placeholder); }
+  .foot { display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+  .foot .button { min-width: 240px; }
+  .danger { color: #8E2F1C; }
+  .confirm { border: 0; border-radius: 24px; padding: 32px; max-width: 420px; background: var(--ivory); color: var(--green); }
+  .confirm::backdrop { background: rgba(14, 33, 28, 0.5); }
+  .confirm-actions { display: flex; gap: 12px; justify-content: flex-end; margin-top: 24px; }
+  .danger-fill { background: #8E2F1C; border-color: #8E2F1C; }
+  form[data-readonly] input, form[data-readonly] textarea, form[data-readonly] select, form[data-readonly] .chips :global(button) { pointer-events: none; opacity: 0.7; }
+  @media (max-width: 760px) {
+    .head-inner { padding-top: 44px; padding-bottom: 36px; }
+    .block { padding: 22px 18px; border-radius: 20px; }
+    .row { grid-template-columns: minmax(0, 1fr); }
+    .foot .button { align-self: stretch; }
+  }
+</style>
+
+<script>
+  import 'leaflet/dist/leaflet.css';
+  import { requireSession } from '../../lib/account/client';
+  import {
+    ADMISSION_TYPES, EVENT_TYPES, HOSTS_EVENTS, cancelEvent, countries as loadCountries, eventStatus, eventTags, oneYearAhead,
+    submitEvent, todayIn, updateEvent, venueEvents, venuesByIds, type Country, type EventDraft, type EventStatus, type Venue,
+    type VenueEvent, type VenueType,
+  } from '../../lib/account/venues';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+  const val = (sel: string) => $<HTMLInputElement>(sel).value;
+  const params = new URLSearchParams(location.search);
+  const type = params.get('type') as VenueType;
+  const venueId = params.get('id')!;
+  const eventId = params.get('event');
+  const venueHref = `/account/venue?type=${type}&id=${venueId}`;
+
+  let venue: Venue | null = null;
+  let existing: VenueEvent | null = null;
+  let status: EventStatus | null = null;
+  let all: Country[] = [];
+  let eventType: string | null = null;
+  const tags = new Set<string>();
+  let pin: { lat: number; lng: number } | null = null;
+
+  const venueHasLocation = () => type !== 'private_chef';
+  const atVenue = () => venueHasLocation() && $<HTMLInputElement>('#at-venue').checked;
+  const countryCode = () => (atVenue() ? venue?.countryCode ?? null : val('#country') || null);
+  const country = () => all.find((c) => c.code === countryCode()) ?? null;
+  function timezone(): string | null {
+    const c = country();
+    if (!c) return null;
+    const chosen = val('#tz');
+    if (chosen && c.timezones.includes(chosen)) return chosen;
+    return c.timezones.length === 1 ? c.timezones[0] : null;
+  }
+
+  function chips(box: HTMLElement, items: { key: string; label: string }[], multi: boolean) {
+    const render = () => box.replaceChildren(...items.map((it) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      const on = multi ? tags.has(it.key) : eventType === it.key;
+      b.setAttribute(multi ? 'aria-pressed' : 'aria-checked', String(on));
+      if (!multi) b.setAttribute('role', 'radio');
+      b.textContent = it.label;
+      b.addEventListener('click', () => {
+        if (multi) tags.has(it.key) ? tags.delete(it.key) : tags.add(it.key);
+        else eventType = it.key;
+        render();
+      });
+      return b;
+    }));
+    render();
+  }
+
+  // The timezone the rules are measured in, and the pickers' bounds.
+  function refreshWhere() {
+    const elsewhere = !atVenue();
+    $('[data-elsewhere]').hidden = !elsewhere;
+    if (elsewhere) ensureMap();
+    const c = country();
+    const tzField = $('[data-tz-field]');
+    const only = $('[data-tz-only]');
+    if (c && c.timezones.length > 1) {
+      tzField.hidden = false;
+      only.hidden = true;
+      $('[data-tz-label]').textContent = `Timezone (${c.name} has several)`;
+      const sel = $<HTMLSelectElement>('#tz');
+      const keep = sel.value;
+      sel.replaceChildren(new Option('Choose', ''), ...c.timezones.map((z) => new Option(z.replace(/_/g, ' '), z)));
+      sel.value = c.timezones.includes(keep) ? keep : (existing && c.timezones.includes(existing.timezone) ? existing.timezone : '');
+    } else {
+      tzField.hidden = true;
+      only.hidden = !c;
+      if (c) only.textContent = `Times are in ${c.timezones[0]?.replace(/_/g, ' ') ?? 'the local time'}.`;
+    }
+    const tz = timezone();
+    const today = tz ? todayIn(tz) : new Date().toISOString().slice(0, 10);
+    const start = $<HTMLInputElement>('#start-date');
+    start.min = existing && existing.start_date < today ? existing.start_date : today;
+    start.max = oneYearAhead(today);
+    const end = $<HTMLInputElement>('#end-date');
+    end.max = oneYearAhead(today);
+    end.min = start.value ? nextDay(start.value) : today;
+  }
+  const nextDay = (d: string) => new Date(Date.parse(`${d}T00:00:00Z`) + 86400000).toISOString().slice(0, 10);
+
+  // The map pin: Leaflet with OpenStreetMap tiles, loaded only when needed.
+  let mapReady = false;
+  async function ensureMap() {
+    if (mapReady) return;
+    mapReady = true;
+    const L = (await import('leaflet')).default;
+    // Opens on the pin, else on the venue's own pin, else over the Benelux.
+    const home = venue?.latitude != null && venue?.longitude != null ? { lat: venue.latitude, lng: venue.longitude } : null;
+    const start = pin ?? home ?? { lat: 50.5, lng: 5.5 };
+    const map = L.map($('[data-map]'), { scrollWheelZoom: false }).setView([start.lat, start.lng], pin ? 15 : home ? 12 : 6);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 19,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+    }).addTo(map);
+    const marker = L.circleMarker([start.lat, start.lng], { radius: 9, color: '#16302A', weight: 3, fillColor: '#F4F0E7', fillOpacity: 1 });
+    if (pin) marker.addTo(map);
+    map.on('click', (e: { latlng: { lat: number; lng: number } }) => {
+      if (status === 'cancelled') return;
+      pin = { lat: Number(e.latlng.lat.toFixed(6)), lng: Number(e.latlng.lng.toFixed(6)) };
+      marker.setLatLng([pin.lat, pin.lng]).addTo(map);
+      $('[data-pin-state]').textContent = 'Pin set. Click again to move it.';
+    });
+    if (pin) $('[data-pin-state]').textContent = 'Pin set. Click again to move it.';
+  }
+
+  /** The form's own check, before the server's (VenueEventFormScreen._validate). */
+  function problem(): string | null {
+    if (!val('#name').trim()) return 'Give the event a name.';
+    if (!val('#description').trim()) return 'Describe the event.';
+    if (!eventType) return 'Choose a type.';
+    const startDate = val('#start-date');
+    if (!startDate) return 'Choose a date.';
+    if (!atVenue()) {
+      if (!val('#place').trim()) return 'Give the place’s name.';
+      if (!val('#city').trim()) return 'Give the city.';
+      if (!country()) return 'Choose the country.';
+      if (!pin) return 'Set the location on the map.';
+    } else if (!country()) {
+      return 'This venue has no country. Set the location by hand.';
+    }
+    const tz = timezone();
+    if (!tz) return 'Choose the timezone.';
+    const today = todayIn(tz);
+    const end = val('#end-date') || startDate;
+    const keepsPastStart = !!existing && startDate === existing.start_date;
+    if (startDate < today && !keepsPastStart) return 'The event can’t start in the past.';
+    if (end < today) return 'The event can’t end in the past.';
+    if (end > oneYearAhead(today)) return 'Events can be added at most one year ahead.';
+    if (val('#end-date') && val('#end-date') <= startDate) return 'The end date must be after the date.';
+    const st = val('#start-time');
+    const et = val('#end-time');
+    if (et && !st) return 'Add a start time first.';
+    if (!val('#end-date') && st && et && et !== '00:00' && et <= st) {
+      return 'The end time must be after the start time. For an event that runs past midnight, add an end date.';
+    }
+    const url = val('#ticket').trim();
+    if (url && (!url.startsWith('https://') || url.includes(' '))) return 'The ticket link must be a full https:// address.';
+    return null;
+  }
+
+  function draft(): EventDraft {
+    return {
+      name: val('#name'),
+      description: val('#description'),
+      eventType: eventType!,
+      tagSlugs: [...tags],
+      startDate: val('#start-date'),
+      endDate: val('#end-date') || null,
+      startTime: val('#start-time') || null,
+      endTime: val('#start-time') ? val('#end-time') || null : null,
+      timezone: timezone()!,
+      atVenue: atVenue(),
+      venueName: val('#place'),
+      address: val('#address'),
+      city: val('#city'),
+      countryCode: atVenue() ? null : countryCode(),
+      latitude: pin?.lat ?? null,
+      longitude: pin?.lng ?? null,
+      ticketUrl: val('#ticket'),
+      admissionType: val('#admission'),
+      admissionNote: val('#admission-note'),
+    };
+  }
+
+  function leave(message: string) {
+    try { sessionStorage.setItem('venue-flash', message); } catch { /* fine */ }
+    location.href = venueHref;
+  }
+
+  async function main() {
+    await requireSession();
+    if (!HOSTS_EVENTS.includes(type) || !venueId) return location.replace('/account/venues');
+    $<HTMLAnchorElement>('[data-back-link]').href = venueHref;
+    try {
+      const [venues, countryList, tagList, events] = await Promise.all([
+        venuesByIds(type, [venueId]), loadCountries(), eventTags(), eventId ? venueEvents(type, venueId) : Promise.resolve([]),
+      ]);
+      venue = venues[0] ?? null;
+      all = countryList;
+      if (eventId) {
+        existing = events.find((e) => e.id === eventId) ?? null;
+        if (!existing) throw new Error('not found');
+        status = eventStatus(existing);
+      }
+      if (venue) $<HTMLAnchorElement>('[data-back-link]').textContent = venue.name;
+      $('[data-title]').textContent = existing ? 'Edit event' : 'New event';
+      document.title = `${existing ? 'Edit event' : 'New event'} · Mantelier`;
+
+      $<HTMLSelectElement>('#country').append(...all.map((c) => new Option(`${c.flag} ${c.name}`, c.code)));
+      $<HTMLSelectElement>('#admission').append(...ADMISSION_TYPES.map((a) => new Option(a.label, a.value)));
+      $<HTMLSelectElement>('#admission').value = 'unknown';
+
+      if (venueHasLocation() && venue) {
+        $('[data-at-venue-row]').hidden = false;
+        $('[data-at-venue-label]').textContent = `At ${venue.name}`;
+        $('[data-at-venue-address]').textContent = venue.address ?? '';
+        $<HTMLInputElement>('#at-venue').checked = true;
+      }
+
+      if (existing) {
+        const e = existing;
+        $<HTMLInputElement>('#name').value = e.name;
+        $<HTMLTextAreaElement>('#description').value = e.description ?? '';
+        eventType = EVENT_TYPES.some((t) => t.value === e.event_type) ? e.event_type : null;
+        e.tags.forEach((t) => tags.add(t));
+        $<HTMLInputElement>('#start-date').value = e.start_date;
+        // A one-day event is stored with end_date = start_date; here that is "same day".
+        $<HTMLInputElement>('#end-date').value = e.end_date && e.end_date !== e.start_date ? e.end_date : '';
+        $<HTMLInputElement>('#start-time').value = e.start_time?.slice(0, 5) ?? '';
+        $<HTMLInputElement>('#end-time').value = e.end_time?.slice(0, 5) ?? '';
+        const here = venueHasLocation() && !!venue && e.venue_name === venue.name && e.address === venue.address;
+        if (venueHasLocation()) $<HTMLInputElement>('#at-venue').checked = here;
+        if (!here) {
+          $<HTMLInputElement>('#place').value = e.venue_name ?? '';
+          $<HTMLInputElement>('#address').value = e.address ?? '';
+          $<HTMLInputElement>('#city').value = e.city ?? '';
+          $<HTMLSelectElement>('#country').value = e.country_code?.trim() ?? '';
+          if (e.latitude != null && e.longitude != null) pin = { lat: e.latitude, lng: e.longitude };
+        }
+        $<HTMLInputElement>('#ticket').value = e.ticket_url ?? '';
+        $<HTMLSelectElement>('#admission').value = e.admission_type ?? 'unknown';
+        $<HTMLInputElement>('#admission-note').value = e.admission_note ?? '';
+      }
+      chips($('[data-tags]'), tagList.map((t) => ({ key: t.slug, label: t.name })), true);
+      chips($('[data-types]'), EVENT_TYPES.map((t) => ({ key: t.value, label: t.label })), false);
+
+      const note = $('[data-note]');
+      if (status === 'live') note.textContent = 'This event is live: changes go live straight away.';
+      else if (status === 'notApproved') {
+        note.textContent = 'Not approved. Saving your changes sends it back for review.';
+        if (existing?.review_note?.trim()) {
+          $('[data-review-note]').textContent = `“${existing.review_note.trim()}”`;
+          $('[data-review-note]').hidden = false;
+        }
+      } else if (status === 'cancelled') note.textContent = 'This event is cancelled.';
+      else if (!existing) note.textContent = 'New events go live straight away. We check each one and let you know if anything needs changing.';
+      note.hidden = !note.textContent;
+
+      const save = $<HTMLButtonElement>('[data-save-event]');
+      save.textContent = existing ? (status === 'notApproved' ? 'Save and resubmit' : 'Save changes') : 'Publish event';
+      if (status === 'cancelled') {
+        save.hidden = true;
+        $('[data-form]').setAttribute('data-readonly', '');
+      } else if (existing) {
+        $('[data-cancel]').hidden = false;
+      }
+
+      $<HTMLInputElement>('#at-venue').addEventListener('change', () => {
+        if (!atVenue() && !val('#country') && venue?.countryCode) $<HTMLSelectElement>('#country').value = venue.countryCode;
+        refreshWhere();
+      });
+      $<HTMLSelectElement>('#country').addEventListener('change', refreshWhere);
+      $<HTMLInputElement>('#start-date').addEventListener('change', () => {
+        if (val('#end-date') && val('#end-date') <= val('#start-date')) $<HTMLInputElement>('#end-date').value = '';
+        refreshWhere();
+      });
+      $('[data-loading]').hidden = true;
+      $('[data-form]').hidden = false;
+      refreshWhere();
+    } catch {
+      $('[data-loading]').hidden = true;
+      $('[data-load-error]').hidden = false;
+    }
+  }
+
+  let saving = false;
+  $('[data-form]').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (saving || status === 'cancelled') return;
+    const err = $('[data-error]');
+    const p = problem();
+    if (p) { err.textContent = p; err.hidden = false; return; }
+    err.hidden = true;
+    saving = true;
+    $<HTMLButtonElement>('[data-save-event]').disabled = true;
+    try {
+      if (existing) {
+        await updateEvent(existing.id, draft());
+        leave(status === 'notApproved' ? 'Resubmitted for review.' : 'Saved.');
+      } else {
+        await submitEvent(type, venueId, draft());
+        leave('Your event is live.');
+      }
+    } catch (x) {
+      err.textContent = x instanceof Error ? x.message : 'Could not save this event. Please try again.';
+      err.hidden = false;
+      saving = false;
+      $<HTMLButtonElement>('[data-save-event]').disabled = false;
+    }
+  });
+
+  const dialog = $<HTMLDialogElement>('[data-confirm]');
+  $('[data-cancel]').addEventListener('click', () => dialog.showModal());
+  $('[data-keep]').addEventListener('click', () => dialog.close());
+  $('[data-do-cancel]').addEventListener('click', async () => {
+    const b = $<HTMLButtonElement>('[data-do-cancel]');
+    b.disabled = true;
+    try {
+      await cancelEvent(existing!.id);
+      leave('Event cancelled.');
+    } catch (x) {
+      dialog.close();
+      $('[data-error]').textContent = x instanceof Error ? x.message : 'Could not cancel this event. Please try again.';
+      $('[data-error]').hidden = false;
+      b.disabled = false;
+    }
+  });
+
+  main();
+</script>

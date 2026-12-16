@@ -1,20 +1,21 @@
 ---
-// Sign in with a Mantelier app account: with Apple, with a six digit code
-// by email, or with email and password; then the code from the
-// authenticator app for an account with two-step sign-in on, as the app's
-// entrance and TwoStepSignInScreen. The page itself is static; everything
+// Sign in, or make an account: with Apple or with a six digit code by
+// email, as the app's entrance (new or returning, the same step), or sign
+// in with email and password; then the code from the authenticator app for
+// an account with two-step sign-in on (TwoStepSignInScreen). A new account
+// goes on to /account/welcome. The page itself is static; everything
 // happens in the browser.
 import Base from '../../layouts/Base.astro';
 import { CONTACT_EMAIL } from '../../config';
 import '../../styles/account.css';
 ---
-<Base title="Sign in" description="Sign in with your Mantelier account." noindex>
+<Base title="Sign in" description="Sign in to Mantelier, or make your account." noindex>
   <section class="stage flush-end">
     <div class="wrap stage-grid">
       <div class="intro">
         <p class="kicker-k">Sign in</p>
         <h1 class="title">Your Passport, on the web.</h1>
-        <p class="sub">Sign in with the account you use in the Mantelier app.</p>
+        <p class="sub">Sign in with your Mantelier account, or make one. It is the same account as in the app.</p>
       </div>
       <div class="card">
       <form class="form" data-step="password" novalidate>
@@ -23,6 +24,7 @@ import '../../styles/account.css';
           Continue with Apple
         </button>
         <button class="outline-button" type="button" data-email-code>Continue with email</button>
+        <p class="help terms">New or returning, it is the same step. By continuing you agree to the <a href="/terms">Terms</a> and the <a href="/privacy">Privacy Policy</a>.</p>
         <p class="divider"><span>or with your password</span></p>
         <div class="field">
           <label for="email">Email</label>
@@ -37,12 +39,11 @@ import '../../styles/account.css';
         <button class="text-button" type="button" data-resend hidden>Send a new confirmation link</button>
         <button class="button" type="submit">Sign in</button>
         <p class="help">Forgot your password? Reset it in the Mantelier app: on its sign-in screen, tap “Forgot password?”.</p>
-        <p class="help">No account yet? Accounts are made in the Mantelier app.</p>
       </form>
 
       <form class="form" data-step="email" novalidate hidden>
         <p class="lead" data-email-title>Your email</p>
-        <p class="help" data-email-help>We send a six digit code to the address of your Mantelier account.</p>
+        <p class="help" data-email-help>We send you a six digit code. New to Mantelier? The same code opens your account.</p>
         <div class="field" data-address>
           <label for="code-email">Email</label>
           <input id="code-email" name="email" type="email" autocomplete="username" required>
@@ -94,6 +95,7 @@ import '../../styles/account.css';
   .apple-button { background: #000; color: #fff; border: 0; }
   .outline-button { background: transparent; color: var(--green); border: 1px solid currentColor; }
   .apple-button:disabled, .outline-button:disabled { opacity: 0.5; cursor: default; }
+  .terms { margin-top: -6px; }
   .divider { display: flex; align-items: center; gap: 12px; margin: 6px 0 0; font-size: 13px; opacity: 0.7; }
   .divider::before, .divider::after { content: ''; flex: 1; height: 1px; background: currentColor; opacity: 0.3; }
   @media (max-width: 760px) {
@@ -105,8 +107,8 @@ import '../../styles/account.css';
 
 <script>
   import {
-    completeAppleSignIn, loadName, recordWebsiteSignIn, resendConfirmation, sendEmailCode, signIn, signOut, startAppleSignIn,
-    supabase, verifyEmailCode, verifyTwoStep,
+    completeAppleSignIn, loadName, needsSetup, recordWebsiteSignIn, resendConfirmation, sendEmailCode, signIn, signOut, startAppleSignIn,
+    supabase, verifyEmailCode, verifyTwoStep, welcomeHref,
   } from '../../lib/account/client';
   import { peek, safeNext } from '../../lib/account/peek';
 
@@ -126,9 +128,13 @@ import '../../styles/account.css';
     form.querySelector<HTMLButtonElement>('button[type="submit"]')!.disabled = on;
   };
 
+  // A new account, or one never set up, goes through the welcome first.
   async function finish() {
     const { data } = await supabase().auth.getUser();
-    if (data.user) await Promise.all([loadName(data.user.id), recordWebsiteSignIn(data.user.id)]);
+    if (data.user) {
+      const [, , setup] = await Promise.all([loadName(data.user.id), recordWebsiteSignIn(data.user.id), needsSetup(data.user.id)]);
+      if (setup) return location.replace(welcomeHref(next));
+    }
     location.replace(next);
   }
 
@@ -144,9 +150,7 @@ import '../../styles/account.css';
       const back = await completeAppleSignIn();
       if (back) {
         if (back.next) next = safeNext(back.next);
-        if (back.result === 'not-set-up') {
-          showError(passwordForm, 'This Apple account has no Mantelier account yet. Make yours in the Mantelier app first, then sign in here.');
-        } else if (back.result === 'needs-two-step') showCodeStep();
+        if (back.result === 'needs-two-step') showCodeStep();
         else await finish();
         return;
       }
@@ -155,7 +159,11 @@ import '../../styles/account.css';
       return;
     }
     const state = peek();
-    if (state === 'signed-in') location.replace(next);
+    if (state === 'signed-in') {
+      // Already signed in: not a new sign-in, so nothing is recorded.
+      const { data } = await supabase().auth.getUser();
+      location.replace(data.user && (await needsSetup(data.user.id)) ? welcomeHref(next) : next);
+    }
     else if (state === 'needs-two-step') showCodeStep();
   })();
 
@@ -182,7 +190,7 @@ import '../../styles/account.css';
   function showAddressStep() {
     sentTo = null;
     emailForm.querySelector<HTMLElement>('[data-email-title]')!.textContent = 'Your email';
-    emailForm.querySelector<HTMLElement>('[data-email-help]')!.textContent = 'We send a six digit code to the address of your Mantelier account.';
+    emailForm.querySelector<HTMLElement>('[data-email-help]')!.textContent = 'We send you a six digit code. New to Mantelier? The same code opens your account.';
     emailForm.querySelector<HTMLElement>('[data-address]')!.hidden = false;
     emailForm.querySelector<HTMLElement>('[data-code]')!.hidden = true;
     sendButton.hidden = false;
@@ -214,7 +222,7 @@ import '../../styles/account.css';
       sentTo = email;
       emailForm.querySelector<HTMLElement>('[data-email-title]')!.textContent = 'Check your mail';
       emailForm.querySelector<HTMLElement>('[data-email-help]')!.textContent =
-        `If ${email} has a Mantelier account, a six digit code is on its way.`;
+        `A six digit code is on its way to ${email}.`;
       emailForm.querySelector<HTMLElement>('[data-address]')!.hidden = true;
       emailForm.querySelector<HTMLElement>('[data-code]')!.hidden = false;
       sendButton.hidden = true;

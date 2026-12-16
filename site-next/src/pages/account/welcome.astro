@@ -1,0 +1,546 @@
+---
+// The welcome for an account made on the website (product owner,
+// 2026-12-16: "laten we wel dezelfde welkom doen als in de app"). The
+// app's ProfileSetupGate, in the same order and with the same words: the
+// walkthrough (WelcomeFlow) for a member who hasn't seen it, then the
+// profile setup (ProfileSetupScreen): name, username, home, and the
+// Passport issued. Finishing the walkthrough sets profiles.has_seen_welcome,
+// so the app never shows it a second time.
+import Base from '../../layouts/Base.astro';
+import '../../styles/account.css';
+
+const SLIDES = [
+  {
+    eyebrow: 'Passport',
+    title: 'A stamp for every table',
+    body: 'Every restaurant, stay and evening you record becomes a stamp in your own Passport. Countries fill in and the years add up. Private unless you choose to share.',
+  },
+  {
+    eyebrow: 'Mantelier Selection',
+    title: 'Chosen by us, one by one',
+    body: 'Beside MICHELIN, The World’s 50 Best and Gault&Millau, our own Selection: restaurants we choose one at a time, for the cooking, the welcome and the evening they give you.',
+  },
+  {
+    eyebrow: 'Events',
+    title: 'Some evenings only happen once',
+    body: 'Four hands dinners, guest chefs, winemaker nights and galas across Europe. Mark Interested or Going, and see which friends will be there.',
+  },
+];
+---
+<Base title="Welcome" description="Welcome to Mantelier." noindex>
+  <section class="stage">
+    <p class="loading" data-loading>One moment…</p>
+
+    <!-- The walkthrough -->
+    <div class="wrap walk" data-walk hidden>
+      <div class="walk-top">
+        <span class="counter" data-counter>1 / 3</span>
+        <button class="quiet-link" type="button" data-skip>Skip</button>
+      </div>
+      <div class="slides">
+        {SLIDES.map((s, i) => (
+          <article class="slide" data-slide={i} hidden={i > 0}>
+            <div class="visual" aria-hidden="true">
+              {i === 0 && (
+                <div class="v-page">
+                  <span class="v-head"><span>Entries · Visas</span><span>p. 01</span></span>
+                  <span class="stamp round"><span class="s-city">Amsterdam</span><span class="s-star">★</span><span class="s-date">14 FEB 2026</span></span>
+                  <span class="stamp square"><span class="s-city">Antwerpen</span><span class="s-date">2 MAY 2026</span></span>
+                  <span class="stamp oval"><span class="s-city">Paris</span><span class="s-date">19 SEP 2026</span></span>
+                  <span class="v-year"><b>2026</b> Year of entry</span>
+                </div>
+              )}
+              {i === 1 && (
+                <div class="v-selection">
+                  <span class="sel-mark">M</span>
+                  <span class="sel-kicker">Mantelier Selection</span>
+                  <span class="sel-rule"></span>
+                  <span class="sel-lines"><span>The cooking</span><span>The welcome</span><span>The evening</span></span>
+                </div>
+              )}
+              {i === 2 && (
+                <div class="v-event">
+                  <span class="ev-type">Dinner · Four hands</span>
+                  <span class="ev-title">Two chefs, one evening</span>
+                  <span class="ev-going"><span class="ev-faces"><i>A</i><i>J</i><i>M</i></span>Friends going</span>
+                </div>
+              )}
+            </div>
+            <div class="copy">
+              <p class="eyebrow-k">{s.eyebrow}</p>
+              <h1 class="walk-title">{s.title}</h1>
+              <p class="walk-body">{s.body}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+      <div class="walk-foot">
+        <span class="dots" data-dots>{SLIDES.map((_, i) => <i class={i === 0 ? 'on' : ''}></i>)}</span>
+        <button class="pill solid" type="button" data-next>Next</button>
+      </div>
+      <p class="venue-line" data-venue-line hidden>Own a venue? You can claim it any time in your account.</p>
+    </div>
+
+    <!-- The profile setup -->
+    <div class="wrap setup" data-setup hidden>
+      <div class="preview">
+        <div class="booklet" data-booklet>
+          <span class="b-head"><span>Passeport gastronomique</span><span class="b-m">M</span></span>
+          <span class="b-holder">
+            <span class="b-photo" data-initials>·</span>
+            <span class="b-fields">
+              <span class="b-label">Holder</span>
+              <span class="b-name" data-p-name>Your name</span>
+              <span class="b-user" data-p-user></span>
+            </span>
+          </span>
+          <span class="b-rows">
+            <span><span class="b-label">Home</span><span class="b-val" data-p-home>·</span></span>
+            <span><span class="b-label">Issued</span><span class="b-val" data-p-issued>·</span></span>
+            <span><span class="b-label">No.</span><span class="b-val" data-p-number>·</span></span>
+          </span>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-top">
+          <button class="quiet-link" type="button" data-back hidden>Back</button>
+          <span class="progress" data-progress></span>
+          <button class="quiet-link" type="button" data-sign-out>Sign out</button>
+          <button class="quiet-link" type="button" data-skip-home hidden>Skip</button>
+        </div>
+
+        <form class="form step" data-step="0" novalidate>
+          <h2 class="lead">What should we call you?</h2>
+          <p class="help">This is the name on your Passport, and what friends see.</p>
+          <div class="field">
+            <label for="name">Name</label>
+            <input id="name" name="name" autocomplete="name" placeholder="Your name" maxlength="80">
+          </div>
+          <p class="help" data-from-apple hidden>From your Apple Account. Change it if you like.</p>
+          <p class="notice error" data-error hidden></p>
+          <button class="button" type="submit">Continue</button>
+        </form>
+
+        <form class="form step" data-step="1" novalidate hidden>
+          <h2 class="lead">Pick a username</h2>
+          <p class="help">How friends find you. We made one from your name.</p>
+          <div class="field">
+            <label for="username">Username</label>
+            <input id="username" name="username" autocomplete="username" autocapitalize="off" spellcheck="false" placeholder="your.name" maxlength="30">
+          </div>
+          <p class="avail" data-avail hidden></p>
+          <div class="alts" data-alts hidden></div>
+          <p class="notice error" data-error hidden></p>
+          <button class="button" type="submit">Continue</button>
+        </form>
+
+        <form class="form step" data-step="2" novalidate hidden>
+          <h2 class="lead">Where is home?</h2>
+          <p class="help">So we can show what is happening near you first. You can change it later.</p>
+          <ul class="countries" data-countries></ul>
+          <div class="field" data-search-field hidden>
+            <label for="country-search">Search all countries</label>
+            <input id="country-search" autocomplete="off" placeholder="Country">
+          </div>
+          <ul class="countries results" data-results hidden></ul>
+          <button class="text-button" type="button" data-search-all>Search all countries</button>
+          <p class="notice error" data-error hidden></p>
+          <button class="button" type="submit">Issue my Passport</button>
+        </form>
+
+        <div class="form step" data-step="3" hidden>
+          <h2 class="lead" data-ready>Your Passport is ready</h2>
+          <p class="help">Every table, stay and evening you record from now on is kept here.</p>
+          <button class="button" type="button" data-done>Continue</button>
+          <a class="venue-link" href="/account/claim">Run a restaurant, hotel or vineyard?<br><b>Link your venue</b></a>
+        </div>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<style>
+  .stage { background: var(--green); color: var(--ivory); min-height: calc(100vh - 80px); padding: 72px 0 96px; }
+  .loading { text-align: center; color: var(--on-green-muted); }
+  .quiet-link { background: none; border: 0; color: var(--on-green-muted); font: inherit; font-size: 15px; cursor: pointer; padding: 8px 0; }
+  .quiet-link:hover { color: var(--ivory); }
+
+  /* Walkthrough */
+  .walk { max-width: 1100px; }
+  .walk-top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 28px; }
+  .counter { font-size: 13px; letter-spacing: 0.16em; color: var(--on-green-muted); }
+  .slide { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 72px; align-items: center; min-height: 440px; }
+  .slide:not([hidden]) { animation: rise 0.5s ease both; }
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .slide:not([hidden]) { animation: none; } }
+  .visual { display: grid; place-items: center; }
+  .eyebrow-k { font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--on-green-accent); margin: 0 0 18px; }
+  .walk-title { font-family: var(--display); font-weight: 300; font-size: clamp(40px, 5vw, 68px); line-height: 1.02; letter-spacing: -0.02em; margin: 0; }
+  .walk-body { margin: 22px 0 0; font-size: 19px; line-height: 1.6; color: var(--on-green-muted); max-width: 42ch; }
+  .walk-foot { display: flex; justify-content: space-between; align-items: center; margin-top: 40px; }
+  .dots { display: flex; gap: 8px; }
+  .dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--on-green-rule); transition: background 0.3s, width 0.3s; }
+  .dots i.on { background: var(--ivory); width: 22px; border-radius: 4px; }
+  .pill { font: inherit; font-size: 15px; font-weight: 600; padding: 13px 28px; border-radius: 999px; border: 0; cursor: pointer; }
+  .pill.solid { background: var(--ivory); color: var(--green); }
+  .venue-line { text-align: right; font-size: 14px; color: var(--on-green-muted); margin: 14px 0 0; }
+
+  /* The three pictures, drawn in the app's materials: paper, ink, one star. */
+  .v-page {
+    position: relative; width: 340px; height: 420px; background: #F7F2E9; color: var(--green); border-radius: 8px 18px 18px 8px;
+    box-shadow: 0 50px 90px -40px rgba(0, 0, 0, 0.6); transform: rotate(-2deg);
+  }
+  .v-head { position: absolute; top: 22px; left: 24px; right: 24px; display: flex; justify-content: space-between; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink-soft); }
+  .stamp { position: absolute; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: var(--forest); border: 1.5px solid currentColor; text-align: center; }
+  .stamp.round { width: 120px; height: 120px; border-radius: 50%; top: 64px; left: 30px; transform: rotate(-8deg); }
+  .stamp.square { width: 128px; height: 96px; top: 96px; right: 28px; transform: rotate(6deg); color: var(--claret); }
+  .stamp.oval { width: 150px; height: 92px; border-radius: 50%; bottom: 84px; left: 92px; transform: rotate(-3deg); }
+  .s-city { font-family: var(--display); font-size: 18px; }
+  .s-date { font-size: 9px; letter-spacing: 0.16em; }
+  .s-star { color: var(--gold); font-size: 12px; }
+  .v-year { position: absolute; bottom: 22px; left: 24px; font-size: 10px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft); }
+  .v-year b { display: block; font-family: var(--display); font-weight: 400; font-size: 28px; letter-spacing: 0; color: var(--green); }
+  .v-selection {
+    width: 340px; height: 420px; border: 1px solid var(--on-green-rule); border-radius: 18px; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 18px; background: var(--green-lift);
+  }
+  .sel-mark { font-family: var(--display); font-size: 88px; font-weight: 300; line-height: 1; }
+  .sel-kicker { font-size: 12px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--on-green-accent); }
+  .sel-rule { width: 40px; height: 1px; background: var(--on-green-rule); }
+  .sel-lines { display: flex; flex-direction: column; align-items: center; gap: 8px; font-family: var(--display); font-size: 20px; color: var(--on-green-muted); }
+  .v-event {
+    width: 340px; min-height: 300px; background: var(--ivory); color: var(--green); border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 14px;
+    box-shadow: 0 50px 90px -40px rgba(0, 0, 0, 0.6); transform: rotate(2deg);
+  }
+  .ev-type { font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--claret); font-weight: 600; }
+  .ev-title { font-family: var(--display); font-size: 30px; line-height: 1.1; }
+  .ev-going { margin-top: auto; display: flex; align-items: center; gap: 12px; font-size: 14px; color: var(--ink-soft); }
+  .ev-faces { display: flex; }
+  .ev-faces i { font-style: normal; width: 30px; height: 30px; border-radius: 50%; background: var(--forest); color: var(--ivory); display: grid; place-items: center; font-size: 12px; border: 2px solid var(--ivory); margin-left: -8px; }
+  .ev-faces i:first-child { margin-left: 0; }
+
+  /* Setup */
+  .setup { max-width: 1100px; display: flex; flex-wrap: wrap; gap: 72px; align-items: center; justify-content: center; }
+  .preview { flex: 1 1 340px; display: flex; justify-content: center; }
+  .booklet {
+    width: 360px; max-width: 100%; display: flex; flex-direction: column; gap: 22px; background: #F7F2E9; color: var(--green);
+    border-radius: 10px 22px 22px 10px; padding: 32px; box-shadow: 0 50px 90px -40px rgba(0, 0, 0, 0.6); transform: rotate(-2deg);
+  }
+  .b-head { display: flex; justify-content: space-between; align-items: center; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-soft); }
+  .b-m { font-family: var(--display); font-size: 16px; letter-spacing: 0; }
+  .b-holder { display: flex; gap: 16px; align-items: center; }
+  .b-photo { flex: none; width: 72px; height: 88px; background: var(--forest); color: var(--ivory); display: grid; place-items: center; font-family: var(--display); font-size: 28px; }
+  .b-fields { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .b-label { font-size: 10px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft); }
+  .b-name { font-family: var(--display); font-size: 24px; line-height: 1.15; overflow-wrap: anywhere; }
+  .b-user { font-size: 14px; color: var(--ink-soft); min-height: 1.2em; }
+  .b-rows { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid #E7DFCE; padding-top: 16px; gap: 8px; }
+  .b-rows > span { display: flex; flex-direction: column; gap: 6px; }
+  .b-val { font-family: var(--display); font-size: 17px; }
+  .card { flex: 0 1 440px; background: var(--ivory); color: var(--green); border-radius: 28px; padding: 36px 40px 40px; box-shadow: 0 50px 90px -40px rgba(0, 0, 0, 0.6); }
+  .card .quiet-link { color: var(--ink-soft); }
+  .card .quiet-link:hover { color: var(--green); }
+  .card-top { display: flex; justify-content: space-between; align-items: center; min-height: 40px; margin-bottom: 8px; }
+  .progress { font-size: 12px; letter-spacing: 0.16em; color: var(--ink-soft); }
+  .card .lead { font-size: 30px; margin: 0; }
+  .card .help { font-size: 15px; line-height: 1.55; margin-top: -8px; }
+  .card .button { align-self: stretch; }
+  .avail { font-size: 14px; margin: -8px 0 0; }
+  .avail.taken { color: #6E2B1A; }
+  .alts { display: flex; flex-wrap: wrap; gap: 8px; }
+  .alts :global(button) { font: inherit; font-size: 14px; background: var(--card); border: 1px solid var(--rule); color: var(--green); border-radius: 999px; padding: 6px 14px; cursor: pointer; }
+  .alts :global(button):hover { border-color: var(--green); }
+  .countries { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--rule); }
+  .countries.results { max-height: 260px; overflow-y: auto; }
+  .countries :global(button) {
+    width: 100%; display: flex; align-items: center; gap: 12px; padding: 13px 4px; background: none; border: 0; border-bottom: 1px solid var(--rule);
+    font: inherit; font-size: 16px; color: var(--green); text-align: left; cursor: pointer;
+  }
+  .countries :global(button:hover) { background: rgba(22, 48, 42, 0.04); }
+  .countries :global(.flag) { font-size: 18px; }
+  .countries :global(.c-name) { flex: 1; }
+  .countries :global(.c-hint) { font-size: 12px; color: var(--ink-soft); }
+  .countries :global(.tick) { width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid var(--rule); flex: none; }
+  .countries :global([aria-pressed='true'] .tick) { border: 5px solid var(--green); }
+  .venue-link { text-align: center; font-size: 14px; line-height: 1.5; color: var(--ink-soft); }
+  .venue-link b { color: var(--green); }
+
+  @media (max-width: 860px) {
+    .stage { padding: 40px 0 64px; }
+    .slide { grid-template-columns: minmax(0, 1fr); gap: 36px; min-height: 0; }
+    .v-page, .v-selection { width: 280px; height: 340px; }
+    .stamp.round { width: 100px; height: 100px; }
+    .stamp.square { width: 110px; height: 84px; }
+    .stamp.oval { width: 130px; height: 80px; left: 70px; }
+    .v-event { width: 280px; min-height: 240px; }
+    .venue-line { text-align: left; }
+    .setup { gap: 36px; }
+    .booklet { transform: none; padding: 24px; }
+    .card { padding: 28px 22px 32px; border-radius: 24px; }
+  }
+</style>
+
+<script>
+  import { fullSession, loadName, signOut, supabase } from '../../lib/account/client';
+  import { safeNext } from '../../lib/account/peek';
+  import { countries as loadCountries, type Country } from '../../lib/account/venues';
+  import { normalizeUsername, usernameProblem, usernameSuggestions } from '../../lib/account/username';
+
+  const $ = <T extends HTMLElement>(sel: string, root: ParentNode = document) => root.querySelector<T>(sel)!;
+  const next = safeNext(new URLSearchParams(location.search).get('next'));
+  const SHORTLIST = ['NL', 'BE', 'LU', 'FR', 'DE'];
+  const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+
+  let userId = '';
+  let step = 0;
+  let name = '';
+  let username = '';
+  let country: Country | null = null;
+  let all: Country[] = [];
+  const browserCountry = (navigator.language.split('-')[1] ?? '').toUpperCase() || null;
+
+  async function main() {
+    const session = await fullSession();
+    if (!session) return location.replace(`/account/sign-in?next=${encodeURIComponent(location.pathname + location.search)}`);
+    userId = session.user.id;
+    const { data: profile } = await supabase()
+      .from('profiles').select('username, display_name, has_seen_welcome').eq('id', userId).maybeSingle();
+    if (profile?.username) return location.replace(next);
+    const meta = session.user.user_metadata ?? {};
+    const suggested = String(profile?.display_name ?? meta.full_name ?? meta.name ?? '').trim();
+    if (suggested) {
+      ($<HTMLInputElement>('#name')).value = suggested;
+      if (session.user.app_metadata?.provider === 'apple') $('[data-from-apple]').hidden = false;
+      setPreview();
+    }
+    $('[data-loading]').hidden = true;
+    if (profile && !profile.has_seen_welcome) startWalk();
+    else showSetup();
+  }
+
+  // ---------------------------------------------------------- walkthrough
+  let slide = 0;
+  const slides = [...document.querySelectorAll<HTMLElement>('[data-slide]')];
+  function showSlide(i: number) {
+    slide = i;
+    slides.forEach((s, j) => (s.hidden = j !== i));
+    document.querySelectorAll('[data-dots] i').forEach((d, j) => d.classList.toggle('on', j === i));
+    $('[data-counter]').textContent = `${i + 1} / ${slides.length}`;
+    const last = i === slides.length - 1;
+    $('[data-next]').textContent = last ? 'Create my Passport' : 'Next';
+    $('[data-skip]').style.visibility = last ? 'hidden' : 'visible';
+    $('[data-venue-line]').hidden = !last;
+  }
+  function startWalk() {
+    $('[data-walk]').hidden = false;
+    showSlide(0);
+  }
+  // Written as the walkthrough ends, so it is not shown again; best
+  // effort, never blocking (ProfileSetupGate._walkthroughDone).
+  function walkDone() {
+    supabase().from('profiles').update({ has_seen_welcome: true }).eq('id', userId).then(() => undefined, () => undefined);
+    $('[data-walk]').hidden = true;
+    showSetup();
+  }
+  $('[data-next]').addEventListener('click', () => (slide === slides.length - 1 ? walkDone() : showSlide(slide + 1)));
+  $('[data-skip]').addEventListener('click', walkDone);
+  document.addEventListener('keydown', (e) => {
+    if ($('[data-walk]').hidden) return;
+    if (e.key === 'ArrowRight' && slide < slides.length - 1) showSlide(slide + 1);
+    if (e.key === 'ArrowLeft' && slide > 0) showSlide(slide - 1);
+  });
+
+  // ---------------------------------------------------------- setup
+  const forms = [...document.querySelectorAll<HTMLElement>('.step')];
+  const showError = (message: string | null) => {
+    const el = forms[step].querySelector<HTMLElement>('[data-error]');
+    if (!el) return;
+    el.textContent = message ?? '';
+    el.hidden = !message;
+  };
+
+  function setPreview() {
+    const n = ($<HTMLInputElement>('#name')).value.trim();
+    $('[data-p-name]').textContent = n || 'Your name';
+    $('[data-initials]').textContent = n ? n.split(/\s+/).slice(0, 2).map((w) => w[0]!.toUpperCase()).join('') : '·';
+    $('[data-p-user]').textContent = step >= 1 && username ? `@${username}` : '';
+    $('[data-p-home]').textContent = step >= 2 && country ? country.name : '·';
+  }
+
+  function showSetup() {
+    $('[data-setup]').hidden = false;
+    go(0);
+    ($<HTMLInputElement>('#name')).focus();
+  }
+
+  function go(to: number) {
+    step = to;
+    forms.forEach((f, i) => (f.hidden = i !== to));
+    $('[data-progress]').textContent = to < 3 ? `${to + 1} OF 3` : '';
+    $('[data-back]').hidden = to === 0 || to === 3;
+    $('[data-sign-out]').hidden = to !== 0;
+    $('[data-skip-home]').hidden = to !== 2;
+    setPreview();
+  }
+
+  $('[data-back]').addEventListener('click', () => go(step - 1));
+  $('[data-sign-out]').addEventListener('click', async () => {
+    await signOut();
+    location.replace('/account/sign-in');
+  });
+  ($<HTMLInputElement>('#name')).addEventListener('input', setPreview);
+
+  // Name, then a username made from it and up to three free alternatives.
+  const available = async (candidate: string) => {
+    const { data, error } = await supabase().rpc('username_available', { candidate });
+    if (error) throw error;
+    return data === true;
+  };
+  let checked: string | null = null;
+  let isFree: boolean | null = null;
+  const usernameInput = $<HTMLInputElement>('#username');
+
+  forms[0].addEventListener('submit', async (e) => {
+    e.preventDefault();
+    name = ($<HTMLInputElement>('#name')).value.trim();
+    if (!name) return showError('Enter your name');
+    const suggestions = usernameSuggestions(name);
+    if (!usernameInput.value && suggestions.length) usernameInput.value = suggestions[0];
+    username = normalizeUsername(usernameInput.value);
+    go(1);
+    check(username);
+    const alts: string[] = [];
+    for (const s of suggestions.filter((s) => s !== username)) {
+      try { if (await available(s)) alts.push(s); } catch { /* a courtesy; none is fine */ }
+    }
+    const box = $('[data-alts]');
+    box.replaceChildren(...alts.slice(0, 3).map((a) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = a;
+      b.addEventListener('click', () => { usernameInput.value = a; onUsername(); });
+      return b;
+    }));
+    box.hidden = alts.length === 0;
+  });
+
+  let debounce = 0;
+  function onUsername() {
+    username = normalizeUsername(usernameInput.value);
+    isFree = null;
+    setPreview();
+    const avail = $('[data-avail]');
+    avail.hidden = true;
+    clearTimeout(debounce);
+    if (usernameProblem(username)) return;
+    debounce = window.setTimeout(() => check(username), 400);
+  }
+  usernameInput.addEventListener('input', onUsername);
+
+  async function check(candidate: string) {
+    if (usernameProblem(candidate)) return;
+    try {
+      const free = await available(candidate);
+      if (candidate !== username) return;
+      checked = candidate;
+      isFree = free;
+      const avail = $('[data-avail]');
+      avail.textContent = free ? 'Available' : 'That username is already taken';
+      avail.classList.toggle('taken', !free);
+      avail.hidden = false;
+    } catch { /* a hint only; the database decides at save time */ }
+  }
+
+  forms[1].addEventListener('submit', (e) => {
+    e.preventDefault();
+    username = normalizeUsername(usernameInput.value);
+    const problem = usernameProblem(username);
+    if (problem) return showError(problem);
+    if (isFree === false && checked === username) return showError('That username is already taken');
+    showError(null);
+    go(2);
+    renderCountries();
+  });
+
+  // Home: the shortlist, the browser's own country, or any country.
+  function countryRow(c: Country) {
+    const li = document.createElement('li');
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.setAttribute('aria-pressed', String(country?.code === c.code));
+    const flag = document.createElement('span'); flag.className = 'flag'; flag.textContent = c.flag;
+    const nm = document.createElement('span'); nm.className = 'c-name'; nm.textContent = c.name;
+    b.append(flag, nm);
+    if (c.code === browserCountry) {
+      const hint = document.createElement('span'); hint.className = 'c-hint'; hint.textContent = 'From your browser settings';
+      b.append(hint);
+    }
+    const tick = document.createElement('span'); tick.className = 'tick';
+    b.append(tick);
+    b.addEventListener('click', () => { country = c; renderCountries(); setPreview(); });
+    li.append(b);
+    return li;
+  }
+  function renderCountries() {
+    const rows: Country[] = [];
+    const add = (c: Country | undefined | null) => { if (c && !rows.some((r) => r.code === c.code)) rows.push(c); };
+    add(country);
+    for (const code of [...(browserCountry ? [browserCountry] : []), ...SHORTLIST]) add(all.find((c) => c.code === code));
+    $('[data-countries]').replaceChildren(...rows.slice(0, 6).map(countryRow));
+    if (!$('[data-results]').hidden) filterCountries();
+  }
+  function filterCountries() {
+    const q = ($<HTMLInputElement>('#country-search')).value.trim().toLowerCase();
+    const hits = all.filter((c) => !q || c.name.toLowerCase().includes(q));
+    $('[data-results]').replaceChildren(...hits.slice(0, 60).map(countryRow));
+  }
+  $('[data-search-all]').addEventListener('click', () => {
+    $('[data-search-field]').hidden = false;
+    $('[data-results]').hidden = false;
+    $('[data-search-all]').hidden = true;
+    filterCountries();
+    ($<HTMLInputElement>('#country-search')).focus();
+  });
+  ($<HTMLInputElement>('#country-search')).addEventListener('input', filterCountries);
+
+  // The same writes and the same refusals as ProfileSetupScreen._defaultSave.
+  async function issue(withHome: boolean) {
+    const button = forms[2].querySelector<HTMLButtonElement>('button[type="submit"]')!;
+    button.disabled = true;
+    showError(null);
+    const db = supabase();
+    const { error } = await db.from('profiles').update({ display_name: name, username }).eq('id', userId);
+    if (error) {
+      button.disabled = false;
+      const message = error.code === '23505' ? 'That username is already taken.'
+        : error.code === '23514' ? 'Usernames are 3 to 30 characters: lowercase letters, numbers, "_" or "." only.'
+        : error.code === 'MT001' ? 'That username is not allowed.'
+        : null;
+      if (!message) return showError('Something went wrong. Please try again.');
+      go(1);
+      return showError(message);
+    }
+    if (withHome && country) await db.from('profiles').update({ home_country_code: country.code }).eq('id', userId);
+    if (!withHome) country = null;
+    const { data } = await db.from('profiles').select('member_number').eq('id', userId).maybeSingle();
+    const now = new Date();
+    $('[data-p-issued]').textContent = `${now.getDate()} ${MONTHS[now.getMonth()]} ${now.getFullYear()}`;
+    $('[data-p-number]').textContent = data?.member_number ? String(data.member_number) : '·';
+    $('[data-ready]').textContent = `Your Passport is ready, ${name.split(/\s+/)[0]}`;
+    button.disabled = false;
+    go(3);
+  }
+  forms[2].addEventListener('submit', (e) => { e.preventDefault(); issue(true); });
+  $('[data-skip-home]').addEventListener('click', () => issue(false));
+
+  $('[data-done]').addEventListener('click', async () => {
+    await loadName(userId);
+    location.replace(next);
+  });
+  // "Link your venue" leaves the setup done; the name is kept for the header.
+  $('.venue-link').addEventListener('click', () => { loadName(userId); });
+
+  loadCountries().then((c) => { all = c; if (step === 2) renderCountries(); }, () => { /* optional */ });
+  main();
+</script>

@@ -12,6 +12,7 @@ const TILES = [
   { href: '/account/following', kicker: 'Following', title: 'Venues you follow.', text: 'Restaurants, hotels and private chefs.' },
   { href: '/account/globe', kicker: 'Your globe', title: 'Everywhere you have been.', text: 'On the map, place by place.', tone: 'forest' },
   { href: '/account/passport', kicker: 'Passport', title: 'Every stamp you earned.', text: 'And the visit, stay or event behind it.', tone: 'green' },
+  { href: '/account/venues', kicker: 'Your venues', title: 'Run a restaurant, hotel or vineyard?', text: 'Claim it, then post its events here.', tone: 'wide' },
 ];
 ---
 <Base title="Your account" description="Your Mantelier account." noindex>
@@ -146,6 +147,7 @@ const TILES = [
   .tile-title { font-family: var(--display); font-size: 28px; line-height: 1.15; }
   .tile-text { margin-top: auto; font-size: 15px; color: var(--ink-soft); }
   .tile.forest { background: var(--forest); color: var(--ivory); }
+  .tile.wide { grid-column: 1 / -1; min-height: 0; border: 1px solid var(--rule); background: transparent; }
   .tile.green { background: var(--green); color: var(--ivory); }
   .tile.forest .tile-kicker, .tile.green .tile-kicker { color: var(--on-green-accent); }
   .tile.forest .tile-text, .tile.green .tile-text { color: var(--on-green-muted); }
