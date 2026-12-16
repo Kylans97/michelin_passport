@@ -1,0 +1,144 @@
+# Venue tools on the website
+
+Written 2026-12-16. Status: plan only. Nothing built, no migration written.
+
+## The request
+
+Product owner, 2026-12-16: "Als een venue houder geen iphone heeft kan hij
+of zij geen pagina claimen en geen events aanmaken en niks aanpassen. Dat
+wil ik eigenlijk ook allemaal mogelijk maken op de website", and on being
+asked what to plan first: "Venue tools on web".
+
+So: on mantelier.app someone can make an account, claim a venue, and do
+everything a venue manager can do in the app.
+
+## A decision this revises
+
+`site-next/src/lib/account/client.ts` records a decision of 2026-11-16: no
+sign-up on the site, accounts are made in the app. A venue without an
+iPhone cannot make one, so this plan reverses it for sign-up. The reason
+given then for leaving out password reset (a reset link only works on the
+device that asked for it) still holds and is unaffected: sign-up here uses
+the six digit email code, which has no link.
+
+## What already exists
+
+**The backend needs nothing new.** Every venue action in the app is
+already an RLS-protected insert or a `SECURITY DEFINER` RPC that checks
+`is_active_venue_manager()` itself. The site uses the same anon key and the
+member's own session, so it can call exactly what the app calls and can do
+nothing the app cannot. No policy, grant or function changes; no
+`service_role` anywhere near the site.
+
+| Area | What the app calls |
+|---|---|
+| Claim | insert into `claims_restaurants` / `claims_hotels` / `claims_private_chefs` / `claims_vineyards`; the `notify-venue-claim` email fires from the insert trigger |
+| My venues | `venue_managers_*` joined to `*_full` |
+| Team invites | `accept_venue_invite`, `decline_venue_invite`, `send_venue_invite`, `create_venue_invite_link`, `get_venue_invite_link` |
+| Events | `get_venue_events`, `submit_venue_event` (live at once since 20261102480000), `update_venue_event`, `cancel_venue_event`, `event_tags`, `event_tag_assignments`, `countries` for time zones |
+| About, Instagram, signature dish, team | insert into `venue_about_submissions`, `venue_instagram_submissions`, `venue_signature_dish_submissions`, `venue_team_submissions` (reviewed in the app) |
+| Contact | `set_venue_contact` (website, phone) |
+| Hours | `set_restaurant_opening_hours`, `add_restaurant_closure`, `remove_restaurant_closure`, `set_restaurant_booking_window` |
+| Features | `set_venue_features` |
+| Photos | upload to the private pending bucket plus insert into `venue_photo_submissions`; `reorder_venue_photos`, `set_venue_photo_framing`, `set_venue_card_photo` |
+
+**The site** (`site-next/`, Astro, static output) already has sign-in
+(Apple, email code, email and password, two-step) and twelve member pages
+under `/account` that render in the browser from the member's session.
+The venue tools follow that same pattern: static shells, filled in the
+browser, `noindex`.
+
+## What to build, in order
+
+Each phase ships on its own; after phase 2 a venue without an iPhone can
+already claim and post events.
+
+### 1. Sign-up on the site (1 to 2 days)
+
+- "Continue with email" may create an account: `shouldCreateUser: true`,
+  then the code, then a username step (`username_available`, then the
+  same profile write the app's setup screen makes).
+- The same terms line the app shows on sign-up
+  (`AuthTermsAgreement`): "By creating an account you agree to the Terms
+  and the Privacy Policy", with links.
+- Continue with Apple: an Apple account without a username is today signed
+  out again with a pointer to the app; it gets the username step instead.
+  The site's Apple sign-in depends on the OAuth secret that expires every
+  six months (`scripts/apple-oauth-secret.mjs`).
+- Email and password sign-up stays app only (it needs a confirmation link).
+
+### 2. Claim and events (4 to 5 days)
+
+- `/account/venues`: the venues you manage, your open claims and their
+  status, and pending team invites to accept or decline.
+- Claim: search the catalogue (the site already ships it as
+  `account/catalogue/[shard].json`), pick a venue, fill in the same fields
+  as the app's claim form. Public claim copy names restaurant, hotel or
+  vineyard only; private chefs are onboarded by the owner.
+- Events: list, create, edit, cancel. The form keeps every event rule:
+  date only, known start with unknown end, fully timed, and multi-day
+  date-only; times are never filled in for the venue; the time zone comes
+  from the venue's country; types and tags stay two separate fields. Copy
+  as in the app: "Publish event", "Your event is live."
+
+### 3. The venue page (3 to 4 days)
+
+About text, Instagram, signature dish, team, contact, opening hours and
+closures, booking window, features. Each screen mirrors the app's: what
+goes to review says so, what goes live at once says so.
+
+A "View your page" link opens the live page in the app's style on the
+site. The public restaurant pages are static and rebuilt every three hours
+(`.github/workflows/site-next.yml`, cron `17 */3 * * *`), so an edit shows
+in the app at once and on the website within three hours. The tools say
+that plainly.
+
+### 4. Photos (3 to 4 days)
+
+The hardest part, because the app does work on the phone that the site
+must do in the browser:
+
+- **Compression**: same longest edge and JPEG quality as
+  `lib/data/services/venue_photo_pipeline.dart`, done with a canvas, never
+  uploading an original. Photo egress is the main cost risk.
+- **Near-duplicate fingerprint**: the app computes a DCT perceptual hash
+  (`computeVenuePhotoHash`, 32×32 DCT, 8×8 block) and the server compares
+  it against the venue's other photos. The site needs a TypeScript port
+  that gives the same hash for the same image. Test it on a fixed set of
+  photos hashed by the Dart code; a port that drifts makes duplicates slip
+  through or flags good photos. If the two cannot be made to agree, the
+  fallback is one shared implementation in an Edge Function, which would
+  be a separate decision.
+- Reorder, header framing and card photo through the three RPCs, with a
+  drag to reorder and the same focus and zoom controls.
+
+## Not in this plan
+
+- Admin review on the website. Review stays in the app (two-step admins).
+- Prices: managers cannot edit menu prices in the app either.
+- Android. Planned separately.
+
+## Checks before each phase merges
+
+- Run against a local replay of every migration
+  (`PUBLIC_AUTH_SUPABASE_URL` / `PUBLIC_AUTH_SUPABASE_ANON_KEY` in
+  `site-next/.env`), as a manager and as a non-manager; the non-manager
+  must be refused by the database, not only hidden by the page.
+- The same action done in the app and on the site leaves the same rows.
+- Looked at in the browser on a laptop and on a phone width.
+- Nothing reaches production by any route other than the member's own
+  session.
+
+## Open questions for the product owner
+
+1. Should a venue manager on the site also be asked for two-step sign-in,
+   or only admins as now?
+2. Claim evidence: the app's claim form asks for the fields it asks for
+   today; keep them identical on the site?
+3. Does a member who signs up on the site get the same welcome email or
+   screen as in the app, or a venue-specific welcome?
+
+## Estimate
+
+About two to three weeks in all. Phases 1 and 2, sign-up, claiming and
+events, take about one week and solve the problem that started this.
