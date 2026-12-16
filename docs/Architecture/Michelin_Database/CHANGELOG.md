@@ -6,6 +6,18 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-12-16 — MOS Instagram starting handle (QA-630)
+
+| | |
+|---|---|
+| Applied | 2026-12-16, to production, at the product owner's request ("ja doe maar", after asking how to tag MOS in an Instagram post). One guarded transaction. Read back: `rest_0069` MOS has starting handle `mosamsterdam` |
+| Migration | none |
+| Data files | `supabase/data/enrichment/instagram/prepared_instagram_mos_20261216.sql` |
+
+**Source.** The venue's own contact page, https://mosamsterdam.nl/contact, links https://www.instagram.com/mosamsterdam/ (read 2026-12-16). The homepage links no Instagram account. A starting value: the venue's own handle takes over once it submits one.
+
+---
+
 # 2026-12-16 — Selection categories, and Peps, Wijnbar Paulus and Bar François added (QA-629)
 
 | | |
