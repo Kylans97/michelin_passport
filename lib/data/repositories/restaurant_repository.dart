@@ -65,6 +65,8 @@ import 'search_query.dart';
 // cuisine_names, cuisine_family_slugs (20261101150000_add_restaurant_
 // cuisines.sql, applied 2026-11-02) — same rule: live before a build
 // carrying this list ships.
+// selection_category_slugs, selection_category_names (20261102470000_add_
+// selection_categories.sql, applied 2026-12-16) — same rule.
 const restaurantFullColumns =
     'id, restaurant_code, name, michelin_stars, inclusion_reason, '
     'city_id, city_name, region, country_code, country_name, flag_emoji, address, '
@@ -75,7 +77,8 @@ const restaurantFullColumns =
     'status_note, created_at, missing_listing_report_id, cover_photo_url, '
     'cover_focus_x, cover_focus_y, cover_zoom, card_photo_url, card_focus_x, '
     'card_focus_y, card_zoom, worlds_50_best_url, cuisine_names, '
-    'cuisine_family_slugs';
+    'cuisine_family_slugs, selection_category_slugs, '
+    'selection_category_names';
 
 class RestaurantRepository {
   RestaurantRepository(this._client);
@@ -226,6 +229,7 @@ class RestaurantRepository {
     bool hallOfFameOnly = false,
     String? countryCode,
     Set<String> cuisineFamilies = const {},
+    Set<String> selectionCategories = const {},
     List<String>? onlyIds,
   }) async {
     // The Price filter narrows to restaurants in the chosen categories
@@ -264,6 +268,14 @@ class RestaurantRepository {
         builder = builder.overlaps(
           'cuisine_family_slugs',
           cuisineFamilies.toList()..sort(),
+        );
+      }
+      // Any of the chosen Selection kinds. The view fills the slugs only
+      // for current Selection members, so this is also "in the Selection".
+      if (selectionCategories.isNotEmpty) {
+        builder = builder.overlaps(
+          'selection_category_slugs',
+          selectionCategories.toList()..sort(),
         );
       }
       if (stars != null) {

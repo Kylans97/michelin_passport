@@ -1,5 +1,6 @@
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../models/restaurant.dart';
+import '../../models/selection_category.dart';
 import 'restaurant_repository.dart' show restaurantFullColumns;
 
 /// One restaurant currently in the Selection, with the day it was chosen.
@@ -58,5 +59,25 @@ class EditorialSelectionRepository {
         if (byId[id] case final restaurant?)
           (restaurant: restaurant, selectedOn: selectedOn[id]!),
     ];
+  }
+
+  /// The Selection's categories in display order. A server without the
+  /// table (before 20261102470000) answers an empty list, so the guide
+  /// shows one plain list and Filters leaves the option out.
+  Future<List<SelectionCategory>> loadCategories() async {
+    try {
+      final rows = await _client
+          .from('selection_categories')
+          .select('slug, name, intro, display_order')
+          // supabase-dart orders descending unless told otherwise.
+          .order('display_order', ascending: true);
+      return [
+        for (final row in rows as List)
+          SelectionCategory.fromJson(row as Map<String, dynamic>),
+      ];
+    } on PostgrestException catch (e) {
+      if (e.code == 'PGRST205' || e.code == '42P01') return const [];
+      rethrow;
+    }
   }
 }

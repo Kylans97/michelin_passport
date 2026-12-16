@@ -10,6 +10,13 @@ The format follows Keep a Changelog.
 
 ### Added
 
+- The Selection's kinds of place in the app, step 3 of `docs/Architecture/SELECTION_CATEGORIES_PLAN.md` (product owner, 2026-12-17: "yes show it on the cards and build them in the app"). No migration: it reads `restaurants_full.selection_category_slugs`/`_names` and `selection_categories`, live since 2026-12-16 (`20261102470000`).
+  - The Selection guide is set in chapters (Gastronomic, Chef's counter, Bistro, Wine bar, Small plates, in `display_order`), each with its intro once one is written (none are yet). A place with two kinds appears in both chapters; a chapter with nothing left after search, country or cuisine is skipped; the 21 places without a kind yet close the list under "Also in the Selection". The count says how many places, each once. Without categories it is one plain list as before.
+  - Cards: "Mantelier Selection · Wine bar · Bistro" (main kind first) on search results and New at Mantelier, where the Selection label already showed (unstarred places); the restaurant page shows the same line in green under the cuisine. Never gold.
+  - Filters: a MANTELIER SELECTION group with the five kinds, right under Award, applied before the Step 8A ranking like every filter (`overlaps` on `selection_category_slugs`, which the view fills only for current members). No search signal is sent for it: the signals table accepts a fixed set of dimensions and this is not one of them; adding it would be a migration.
+  - `restaurantFullColumns` now selects the two view columns; the migration is already in production, so the deployment-ordering rule is met.
+  - Tested: 9 new widget and unit tests (chapter order, a place in two chapters, the rest last, empty chapters skipped, the plain list without categories, the filter sheet's slugs and pill count, the array parsing), the full suite (3,461 passing) and `flutter analyze` (only the three known infos). In the simulator against production: the guide's chapters and their order, Hatsune's page reading "Mantelier Selection · Chef's counter · Gastronomic", and Amsterdam narrowed to 10 wine bars, the same count production gives for that query.
+
 - The Passport written from the website, phase 3 of `docs/Architecture/WEB_MEMBER_TOOLS_PLAN.md` (product owner, 2026-12-16: "Build phase 3"). No migration: the app's tables, triggers and calls; the database still computes the overall score, freezes the award at the visit, refuses a future date and decides whether a visit earns a stamp (`earns_stamp`).
   - `/account/log-visit`: the app's two steps and words ("Where did you go?", restaurant or hotel by search or from your wishlist; then date, the scores for that kind of place on 1 to 10 with the overall shown, menu, Visible to friends, who you were with, notes, What we drank, photos, under the stamp preview), Press the stamp, "You already logged a visit here on this date.", the evening question after a new restaurant visit, and `?edit=` (Edit your visit / stay, Save changes).
   - The visit page gains the app's owner actions: Edit, Make private / Make visible to friends, Delete (the app's dialog; photo objects and rows first, then the visit), photos added and deleted, wines added and removed, and who you were with.
@@ -74,6 +81,8 @@ The format follows Keep a Changelog.
   - Found while testing, fixed before commit: buttons and lists created by script did not get the page's scoped styles (Astro scopes styles to markup written in the page, so those rules need `:global`); two pages reused `data-name` and `data-save`, which the site header already uses, so the venue's name ended up in the header; and a one-day event, stored with `end_date` equal to `start_date`, could not be saved again until that end date is read as the same day.
 
 ### Fixed
+
+- Near-miss: the first simulator run showed the chapters in reverse (Small plates first). supabase-dart's `order()` sorts descending unless `ascending: true` is passed; the widget tests use a fake loader and could not see it. Fixed in `loadCategories`.
 
 - Found while testing the invite link, fixed before commit: Copy link failed where the browser refuses the clipboard API (the test browser did); it now falls back to selecting a hidden field and the copy command, and only shows "Could not copy the link" when both fail.
 

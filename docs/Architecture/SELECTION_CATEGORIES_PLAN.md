@@ -109,6 +109,13 @@ anon` in the same migration.
 - **Venue managers:** a manager cannot choose or change the category; it
   is our editorial call, like the Selection itself.
 
+*Built (2026-12-17), branch `claude/app-selection-categories`:* the guide
+in chapters (places without a kind close it under "Also in the
+Selection"), the Filters group under Award, and the label on cards and on
+the restaurant page. The product owner decided the label shows on cards
+too ("yes show it on the cards"). Chapter intros are still empty in the
+database; a chapter shows its name alone until one is written.
+
 ## On the website
 
 `/selection` becomes an index of the categories, each with its own page

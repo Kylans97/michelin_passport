@@ -1,4 +1,6 @@
 import '../visits/widgets/visit_mood_sheet.dart';
+import '../explore/widgets/explore_discovery_cards.dart'
+    show mantelierSelectionLine;
 import '../../core/widgets/detail_section_heading.dart';
 import '../../core/widgets/venue_address_lines.dart';
 import '../../core/widgets/venue_location_map.dart';
@@ -1016,6 +1018,20 @@ class _RestaurantDetailScreenState extends State<RestaurantDetailScreen> {
                       cuisine,
                       style: CsTypography.metadata.copyWith(
                         color: AppColors.taupe,
+                      ),
+                    ),
+                  ],
+                  // The Selection and its kinds of place, "Mantelier
+                  // Selection · Wine bar · Bistro" (2026-12-16). Our
+                  // editorial call, not an award: green, never gold, and
+                  // only while the view says it is a current member.
+                  if (restaurant.selectionCategoryNames.isNotEmpty) ...[
+                    const SizedBox(height: CsSpacing.xs),
+                    Text(
+                      mantelierSelectionLine(restaurant.selectionCategoryNames),
+                      style: CsTypography.metadata.copyWith(
+                        color: AppColors.forestGreen,
+                        fontWeight: FontWeight.w600,
                       ),
                     ),
                   ],

@@ -9,7 +9,7 @@ import '../friends/friends_together_data.dart' show venueKey;
 import 'discovery_selectors.dart'
     show FreshFindItem, FreshFindRestaurant, FreshFindHotel, FreshFindEvent;
 import 'social_selectors.dart';
-import 'widgets/explore_discovery_cards.dart' show mantelierSelectionLabel;
+import 'widgets/explore_discovery_cards.dart' show mantelierSelectionLine;
 
 // Explore's feed in five rows (product owner, 2026-12-02: "the explore
 // feels like a very long list of the same items", then "Yes, cut to
@@ -172,7 +172,9 @@ ExploreFeed composeExploreFeed({
       ExploreFeedItem.venue(
         RestaurantVenue(r),
         source: ExploreFeedSource.selection,
-        note: r.hasMichelinStar ? null : mantelierSelectionLabel,
+        note: r.hasMichelinStar
+            ? null
+            : mantelierSelectionLine(r.selectionCategoryNames),
       ),
     for (final f in freshFinds) ExploreFeedItem.fresh(f),
   ], exploreRowMaximum);

@@ -26,6 +26,7 @@ import '../../data/repositories/hotel_repository.dart';
 import '../../data/repositories/journey_repository.dart';
 import '../../data/repositories/vineyard_repository.dart';
 import '../../data/repositories/restaurant_repository.dart';
+import '../../models/selection_category.dart';
 import '../../models/cuisine_family.dart';
 import '../../models/event.dart';
 import '../../models/hotel.dart';
@@ -131,6 +132,10 @@ class _ExploreScreenState extends State<ExploreScreen> {
   // Cuisine family slugs; empty means all cuisines. Restaurants only, like
   // the award filter.
   Set<String> _cuisineFamilies = const {};
+  // Selection category slugs; empty means no Selection narrowing.
+  // Restaurants only. No search signal is sent for it: the signals table
+  // accepts a fixed set of dimensions, and this is not one of them yet.
+  Set<String> _selectionCategories = const {};
   // Price categories (1-4); empty means any price. Restaurants only.
   Set<int> _priceBands = const {};
 
@@ -319,11 +324,19 @@ class _ExploreScreenState extends State<ExploreScreen> {
         (Object _) => const <CuisineFamily>[],
       );
 
+  // The Selection's kinds of place for the Filters sheet. A failure
+  // leaves the group out rather than failing the sheet.
+  late final Future<List<SelectionCategory>> _selectionCategoriesFuture =
+      _selectionRepo.loadCategories().catchError(
+        (Object _) => const <SelectionCategory>[],
+      );
+
   /// A filter that narrows the search on its own, without typed text.
   bool get _hasSearchFilter =>
       _searchType != ExploreSearchType.all ||
       _country != null ||
       _cuisineFamilies.isNotEmpty ||
+      _selectionCategories.isNotEmpty ||
       _priceBands.isNotEmpty ||
       _restaurantAward != RestaurantAwardFilter.all ||
       _hotelKeys != HotelKeysFilter.all;
@@ -387,6 +400,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
       _searchType = ExploreSearchType.all;
       _country = null;
       _cuisineFamilies = const {};
+      _selectionCategories = const {};
       _priceBands = const {};
       _restaurantAward = RestaurantAwardFilter.all;
       _hotelKeys = HotelKeysFilter.all;
@@ -623,6 +637,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
           hallOfFameOnly: _restaurantAward.isHallOfFame,
           countryCode: _country?.code,
           cuisineFamilies: _cuisineFamilies,
+          selectionCategories: _selectionCategories,
         );
         return ExploreSearchResults(
           restaurants: restaurants,
@@ -709,6 +724,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
       award: _restaurantAward,
       priceBands: _priceBands,
       cuisineFamilies: _cuisineFamilies,
+      selectionCategories: _selectionCategories,
     ).activeCount,
     ExploreSearchType.hotels => _hotelKeys == HotelKeysFilter.all ? 0 : 1,
     _ => 0,
@@ -721,6 +737,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
       return;
     }
     final families = await _cuisineFamiliesFuture;
+    final kinds = await _selectionCategoriesFuture;
     if (!mounted) return;
     final choice = await showRestaurantFilterSheet(
       context,
@@ -728,8 +745,10 @@ class _ExploreScreenState extends State<ExploreScreen> {
         award: _restaurantAward,
         priceBands: _priceBands,
         cuisineFamilies: _cuisineFamilies,
+        selectionCategories: _selectionCategories,
       ),
       families: families,
+      selectionCategories: kinds,
     );
     if (choice == null) return;
     _usage.track(AnalyticsEvent.exploreFilterApplied);
@@ -744,6 +763,7 @@ class _ExploreScreenState extends State<ExploreScreen> {
       _restaurantAward = choice.award;
       _priceBands = choice.priceBands;
       _cuisineFamilies = choice.cuisineFamilies;
+      _selectionCategories = choice.selectionCategories;
     });
     if (_canSearch) _runSearch();
   }

@@ -82,6 +82,13 @@ class Restaurant {
   // list is searched on the device (the Selection guide); null elsewhere.
   final String? cuisineSearch;
 
+  // The restaurant's Selection categories, main one first
+  // (restaurants_full.selection_category_slugs/_names, 20261102470000).
+  // Filled only while it is a current Selection member, so an empty list
+  // also means "not in the Selection, or not categorised yet".
+  final List<String> selectionCategorySlugs;
+  final List<String> selectionCategoryNames;
+
   // Non-null only for a restaurant inside a non-Key hotel.
   final String? propertyName;
 
@@ -206,6 +213,8 @@ class Restaurant {
     this.cuisineNames,
     this.cuisineFamilySlugs = const [],
     this.cuisineSearch,
+    this.selectionCategorySlugs = const [],
+    this.selectionCategoryNames = const [],
     this.propertyName,
     this.isInHotel = false,
     this.hotelId,
@@ -277,6 +286,10 @@ class Restaurant {
     cuisineFamilySlugs:
         (json['cuisine_family_slugs'] as List?)?.cast<String>() ?? const [],
     cuisineSearch: json['cuisine_search'] as String?,
+    selectionCategorySlugs:
+        (json['selection_category_slugs'] as List?)?.cast<String>() ?? const [],
+    selectionCategoryNames:
+        (json['selection_category_names'] as List?)?.cast<String>() ?? const [],
     propertyName: json['property_name'] as String?,
     isInHotel: (json['is_in_hotel'] as bool?) ?? false,
     hotelId: json['hotel_id'] as String?,

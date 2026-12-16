@@ -6,6 +6,7 @@ import '../../../core/theme/cs_surface_context.dart';
 import '../../../core/widgets/cs_primary_button.dart';
 import '../../../models/cuisine_family.dart';
 import '../../../models/restaurant_price.dart';
+import '../../../models/selection_category.dart';
 import '../models/explore_filters.dart';
 
 // Explore's one Filters affordance (2026-12-02, product owner: "het zijn er
@@ -16,7 +17,8 @@ import '../models/explore_filters.dart';
 // pill counts what is set, so the active filters stay in view without a
 // row of chips (CLAUDE.md, UI principle).
 //
-// Restaurants: Award (one choice), Price and Cuisine (any number).
+// Restaurants: Award (one choice), Price, Cuisine and the Selection's
+// kinds of place (any number of each).
 // Hotels: Keys (one choice). Stars and Keys are words here, never gold
 // and never emoji: the glyphs belong to the places themselves.
 
@@ -26,17 +28,23 @@ class RestaurantFilterChoice {
   final Set<int> priceBands;
   final Set<String> cuisineFamilies;
 
+  /// Selection category slugs: only Selection restaurants of any chosen
+  /// kind (2026-12-16).
+  final Set<String> selectionCategories;
+
   const RestaurantFilterChoice({
     required this.award,
     required this.priceBands,
     required this.cuisineFamilies,
+    this.selectionCategories = const {},
   });
 
   /// How many dimensions narrow the search: the number on the pill.
   int get activeCount =>
       (award == RestaurantAwardFilter.all ? 0 : 1) +
       (priceBands.isEmpty ? 0 : 1) +
-      (cuisineFamilies.isEmpty ? 0 : 1);
+      (cuisineFamilies.isEmpty ? 0 : 1) +
+      (selectionCategories.isEmpty ? 0 : 1);
 }
 
 String restaurantAwardWords(RestaurantAwardFilter f) => switch (f) {
@@ -60,12 +68,16 @@ Future<RestaurantFilterChoice?> showRestaurantFilterSheet(
   BuildContext context, {
   required RestaurantFilterChoice committed,
   required List<CuisineFamily> families,
+  List<SelectionCategory> selectionCategories = const [],
 }) => showModalBottomSheet<RestaurantFilterChoice>(
   context: context,
   isScrollControlled: true,
   backgroundColor: Colors.transparent,
-  builder: (_) =>
-      _RestaurantFilterSheet(committed: committed, families: families),
+  builder: (_) => _RestaurantFilterSheet(
+    committed: committed,
+    families: families,
+    selectionCategories: selectionCategories,
+  ),
 );
 
 Future<HotelKeysFilter?> showHotelFilterSheet(
@@ -81,9 +93,11 @@ Future<HotelKeysFilter?> showHotelFilterSheet(
 class _RestaurantFilterSheet extends StatefulWidget {
   final RestaurantFilterChoice committed;
   final List<CuisineFamily> families;
+  final List<SelectionCategory> selectionCategories;
   const _RestaurantFilterSheet({
     required this.committed,
     required this.families,
+    required this.selectionCategories,
   });
 
   @override
@@ -94,6 +108,7 @@ class _RestaurantFilterSheetState extends State<_RestaurantFilterSheet> {
   late RestaurantAwardFilter _award = widget.committed.award;
   late final Set<int> _bands = {...widget.committed.priceBands};
   late final Set<String> _cuisines = {...widget.committed.cuisineFamilies};
+  late final Set<String> _kinds = {...widget.committed.selectionCategories};
 
   @override
   Widget build(BuildContext context) => _SheetFrame(
@@ -101,6 +116,7 @@ class _RestaurantFilterSheetState extends State<_RestaurantFilterSheet> {
       _award = RestaurantAwardFilter.all;
       _bands.clear();
       _cuisines.clear();
+      _kinds.clear();
     }),
     onApply: () => Navigator.pop(
       context,
@@ -108,6 +124,7 @@ class _RestaurantFilterSheetState extends State<_RestaurantFilterSheet> {
         award: _award,
         priceBands: {..._bands},
         cuisineFamilies: {..._cuisines},
+        selectionCategories: {..._kinds},
       ),
     ),
     groups: [
@@ -124,6 +141,23 @@ class _RestaurantFilterSheetState extends State<_RestaurantFilterSheet> {
           ],
         ),
       ),
+      // Right under Award: short, and our own (2026-12-16).
+      if (widget.selectionCategories.isNotEmpty)
+        _Group(
+          title: 'MANTELIER SELECTION',
+          child: _Options(
+            options: [
+              for (final c in widget.selectionCategories)
+                _Option(
+                  label: c.name,
+                  selected: _kinds.contains(c.slug),
+                  onTap: () => setState(
+                    () => _kinds.remove(c.slug) || _kinds.add(c.slug),
+                  ),
+                ),
+            ],
+          ),
+        ),
       _Group(
         title: 'PRICE',
         note:

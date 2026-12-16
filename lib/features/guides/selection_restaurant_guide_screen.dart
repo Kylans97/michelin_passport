@@ -10,10 +10,11 @@ import '../../core/widgets/cs_search_field.dart';
 import '../../core/widgets/star_row.dart';
 import '../../data/repositories/editorial_selection_repository.dart';
 import '../../models/cuisine_family.dart';
+import '../../models/selection_category.dart';
 import '../../models/venue_country.dart';
 import '../../data/repositories/missing_listing_repository.dart';
 import '../explore/widgets/explore_discovery_cards.dart'
-    show mantelierSelectionLabel;
+    show mantelierSelectionLabel, mantelierSelectionLine;
 import '../reports/widgets/report_missing_listing_sheet.dart';
 import '../restaurants/restaurant_detail_screen.dart';
 import 'widgets/guide_catalogue_layout.dart';
@@ -34,6 +35,14 @@ import '../../core/analytics/impressions.dart';
 /// restaurants have, with counts (see guide_cuisine_filter.dart). Search
 /// matches cuisine too, on the same cuisine_search text Explore uses.
 ///
+/// Chapters (2026-12-16, SELECTION_CATEGORIES_PLAN.md "In the app"): the
+/// list is set in the Selection's kinds of place, in display order, each
+/// with its intro when one is written. A place with two kinds appears in
+/// both chapters; a chapter with no place after search and filters is
+/// skipped; places without a kind yet close the list under "Also in the
+/// Selection". The count says how many places, each counted once. Without
+/// categories (an older server, or a failed lookup) it is one plain list.
+///
 /// The list ends with one quiet line inviting a suggestion, which opens
 /// the existing missing-listing sheet with "restaurant" chosen: the same
 /// report and review path as Explore's empty search, nothing new.
@@ -44,10 +53,14 @@ class SelectionRestaurantGuideScreen extends StatefulWidget {
   /// Overridable for tests; production reads the cuisine families.
   final Future<List<CuisineFamily>> Function()? loadCuisineFamilies;
 
+  /// Overridable for tests; production reads selection_categories.
+  final Future<List<SelectionCategory>> Function()? loadCategories;
+
   const SelectionRestaurantGuideScreen({
     super.key,
     this.load,
     this.loadCuisineFamilies,
+    this.loadCategories,
   });
 
   @override
@@ -64,6 +77,7 @@ class _SelectionRestaurantGuideScreenState
   VenueCountry? _country;
   Set<String> _cuisines = const {};
   List<SelectionEntry>? _all;
+  List<SelectionCategory> _categories = const [];
   late final Future<List<CuisineFamily>> _cuisineCatalogue =
       (widget.loadCuisineFamilies ?? loadGuideCuisineCatalogue)();
   bool _error = false;
@@ -83,9 +97,19 @@ class _SelectionRestaurantGuideScreenState
   Future<void> _load() async {
     setState(() => _error = false);
     try {
-      final entries = await (widget.load ?? _repo.loadCurrent)();
+      final (entries, categories) = await (
+        (widget.load ?? _repo.loadCurrent)(),
+        // The chapters are a way of reading the list, not the list itself:
+        // without them the guide is one plain list.
+        Future(
+          () => (widget.loadCategories ?? _repo.loadCategories)(),
+        ).catchError((Object _) => const <SelectionCategory>[]),
+      ).wait;
       if (!mounted) return;
-      setState(() => _all = entries);
+      setState(() {
+        _all = entries;
+        _categories = categories;
+      });
     } catch (_) {
       if (!mounted) return;
       setState(() => _error = true);
@@ -140,6 +164,79 @@ class _SelectionRestaurantGuideScreenState
     ),
   );
 
+  /// The list as chapters, or one plain list without categories.
+  List<_Row> _rows(List<SelectionEntry> results) {
+    final rows = <_Row>[];
+    void chapter(String? title, String? intro, List<SelectionEntry> list) {
+      if (list.isEmpty) return;
+      if (title != null) {
+        rows.add(_ChapterRow(title, intro, first: rows.isEmpty));
+      }
+      for (var i = 0; i < list.length; i++) {
+        rows.add(_CardRow(list[i], divider: i > 0));
+      }
+    }
+
+    if (_categories.isEmpty) {
+      chapter(null, null, results);
+    } else {
+      for (final c in _categories) {
+        chapter(c.name, c.intro, [
+          for (final e in results)
+            if (e.restaurant.selectionCategorySlugs.contains(c.slug)) e,
+        ]);
+      }
+      final known = {for (final c in _categories) c.slug};
+      final rest = [
+        for (final e in results)
+          if (!e.restaurant.selectionCategorySlugs.any(known.contains)) e,
+      ];
+      // A heading only when chapters came before it; alone, the rest is
+      // simply the list.
+      chapter(rows.isEmpty ? null : 'Also in the Selection', null, rest);
+    }
+    rows.add(const _SuggestRow());
+    return rows;
+  }
+
+  Widget _card(SelectionEntry entry) {
+    final r = entry.restaurant;
+    // A star is still a star: gold StarRow, the only gold here. Never an
+    // empty star row.
+    trackImpression(
+      AnalyticsEntityType.restaurant,
+      r.id,
+      ImpressionSurface.guides,
+    );
+    return GuideVenueCard(
+      title: r.name,
+      imageUrl: r.cardImageUrl,
+      drawing: HeaderDrawing.restaurant(r.id),
+      imageFraming: r.cardFraming,
+      inlineRecognition: r.hasMichelinStar
+          ? StarRow(count: r.michelinStars!, size: 12)
+          : null,
+      // The cuisine, not "Mantelier Selection" again on every row of the
+      // Selection's own page (2026-12-02); the chapter says the kind.
+      metadataLine: switch (r.cuisineLabel) {
+        final c? => Text(
+          c,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+          style: CsTypography.metadata.copyWith(color: AppColors.taupe),
+        ),
+        null => null,
+      },
+      cityName: r.cityName,
+      countryName: r.countryName,
+      flagEmoji: r.flagEmoji,
+      recognitionSemanticLabel: mantelierSelectionLine(
+        r.selectionCategoryNames,
+      ),
+      onTap: () => _open(entry),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final all = _all;
@@ -148,6 +245,7 @@ class _SelectionRestaurantGuideScreenState
       for (final e in searched)
         if (matchesGuideCuisines(e.restaurant, _cuisines)) e,
     ];
+    final rows = _rows(results);
     return GuideCatalogueLayout(
       source: mantelierSelectionLabel,
       title: 'Restaurants',
@@ -203,51 +301,28 @@ class _SelectionRestaurantGuideScreenState
                           _country != null ||
                           _cuisines.isNotEmpty,
                     )
-                  : ListView.separated(
+                  : ListView.builder(
                       padding: const EdgeInsets.only(bottom: CsSpacing.xxl),
-                      itemCount: results.length + 1,
-                      separatorBuilder: (_, _) => const GuideVenueCardDivider(),
-                      itemBuilder: (context, index) {
-                        if (index == results.length) {
-                          return const _SuggestRestaurantLine();
-                        }
-                        final entry = results[index];
-                        final r = entry.restaurant;
-                        // A star is still a star: gold StarRow, the only
-                        // gold here. Never an empty star row.
-                        trackImpression(
-                          AnalyticsEntityType.restaurant,
-                          r.id,
-                          ImpressionSurface.guides,
-                        );
-                        return GuideVenueCard(
-                          title: r.name,
-                          imageUrl: r.cardImageUrl,
-                          drawing: HeaderDrawing.restaurant(r.id),
-                          imageFraming: r.cardFraming,
-                          inlineRecognition: r.hasMichelinStar
-                              ? StarRow(count: r.michelinStars!, size: 12)
-                              : null,
-                          // The cuisine, not "Mantelier Selection" again on
-                          // every row of the Selection's own page
-                          // (2026-12-02).
-                          metadataLine: switch (r.cuisineLabel) {
-                            final c? => Text(
-                              c,
-                              maxLines: 1,
-                              overflow: TextOverflow.ellipsis,
-                              style: CsTypography.metadata.copyWith(
-                                color: AppColors.taupe,
-                              ),
-                            ),
-                            null => null,
-                          },
-                          cityName: r.cityName,
-                          countryName: r.countryName,
-                          flagEmoji: r.flagEmoji,
-                          recognitionSemanticLabel: mantelierSelectionLabel,
-                          onTap: () => _open(entry),
-                        );
+                      itemCount: rows.length,
+                      itemBuilder: (context, index) => switch (rows[index]) {
+                        _ChapterRow(:final title, :final intro, :final first) =>
+                          _ChapterHeading(
+                            title: title,
+                            intro: intro,
+                            first: first,
+                          ),
+                        _CardRow(:final entry, :final divider) => Column(
+                          children: [
+                            if (divider) const GuideVenueCardDivider(),
+                            _card(entry),
+                          ],
+                        ),
+                        _SuggestRow() => const Column(
+                          children: [
+                            GuideVenueCardDivider(),
+                            _SuggestRestaurantLine(),
+                          ],
+                        ),
                       },
                     ),
             ),
@@ -279,6 +354,65 @@ class _SuggestRestaurantLine extends StatelessWidget {
           textAlign: TextAlign.center,
           style: CsTypography.metadata.copyWith(color: AppColors.forestGreen),
         ),
+      ),
+    ),
+  );
+}
+
+/// One line of the guide's list.
+sealed class _Row {
+  const _Row();
+}
+
+class _ChapterRow extends _Row {
+  final String title;
+  final String? intro;
+  final bool first;
+  const _ChapterRow(this.title, this.intro, {required this.first});
+}
+
+class _CardRow extends _Row {
+  final SelectionEntry entry;
+  final bool divider;
+  const _CardRow(this.entry, {required this.divider});
+}
+
+class _SuggestRow extends _Row {
+  const _SuggestRow();
+}
+
+/// A chapter's name in the serif, its intro under it when written. Space
+/// above it, so the chapters read as sections of one page.
+class _ChapterHeading extends StatelessWidget {
+  final String title;
+  final String? intro;
+  final bool first;
+  const _ChapterHeading({
+    required this.title,
+    required this.intro,
+    required this.first,
+  });
+
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: EdgeInsets.only(
+      top: first ? CsSpacing.sm : CsSpacing.xl,
+      bottom: CsSpacing.sm,
+    ),
+    child: Semantics(
+      header: true,
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(title, style: CsTypography.sectionTitle),
+          if (intro case final text?) ...[
+            const SizedBox(height: CsSpacing.xs),
+            Text(
+              text,
+              style: CsTypography.body.copyWith(color: AppColors.taupe),
+            ),
+          ],
+        ],
       ),
     ),
   );

@@ -259,6 +259,13 @@ class _DiscoveryImage extends StatelessWidget {
 /// or the database.
 const mantelierSelectionLabel = 'Mantelier Selection';
 
+/// The Selection label with the restaurant's categories, main one first:
+/// "Mantelier Selection · Wine bar · Bistro" (product owner, 2026-12-16:
+/// "show it on the cards"). Just the label when it has none yet. Never
+/// gold: it is our editorial judgement, not an award.
+String mantelierSelectionLine(List<String> categoryNames) =>
+    [mantelierSelectionLabel, ...categoryNames].join(' · ');
+
 /// Explore's one card (DESIGN.md "Editorial image card", 2026-12-02,
 /// product owner: "Start with Explore" on the proposal for one shape
 /// across the feed): the venue's card photo, or its line drawing, filling
