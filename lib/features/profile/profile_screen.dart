@@ -1,3 +1,4 @@
+import '../concierge/concierge_screen.dart';
 import '../../core/analytics/analytics_event.dart';
 import '../../core/analytics/screen_usage.dart';
 import 'package:flutter/material.dart';
@@ -452,6 +453,18 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   icon: Icons.lock_outline_rounded,
                   label: 'Privacy',
                   onTap: _openPrivacySettings,
+                ),
+                // The only way into the concierge for now (product owner,
+                // 2026-12-16): off Discover until it works well enough.
+                _SettingsRow(
+                  icon: Icons.room_service_outlined,
+                  label: 'Concierge preview',
+                  onTap: () => Navigator.of(context).push(
+                    MaterialPageRoute<void>(
+                      fullscreenDialog: true,
+                      builder: (_) => const ConciergeScreen(),
+                    ),
+                  ),
                 ),
                 _SettingsRow(
                   icon: Icons.storefront_outlined,

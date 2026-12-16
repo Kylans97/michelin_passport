@@ -1,5 +1,3 @@
-import '../concierge/concierge_entry_card.dart';
-import '../concierge/concierge_screen.dart';
 import '../reports/widgets/report_missing_listing_sheet.dart';
 import 'dart:async';
 
@@ -846,13 +844,6 @@ class _ExploreScreenState extends State<ExploreScreen> {
     MaterialPageRoute(builder: (_) => const JourneysScreen()),
   );
 
-  void _openConcierge() => Navigator.of(context).push(
-    MaterialPageRoute<void>(
-      fullscreenDialog: true,
-      builder: (_) => const ConciergeScreen(),
-    ),
-  );
-
   @override
   Widget build(BuildContext context) {
     return ColoredBox(
@@ -903,19 +894,10 @@ class _ExploreScreenState extends State<ExploreScreen> {
   }
 
   List<Widget> _discoverySlivers() => [
-    // The concierge's way in (2026-12-04): one quiet card above
-    // everything else, the first question a host would ask.
-    SliverToBoxAdapter(
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(
-          CsSpacing.pageHorizontal,
-          CsSpacing.lg,
-          CsSpacing.pageHorizontal,
-          0,
-        ),
-        child: ConciergeEntryCard(onTap: _openConcierge),
-      ),
-    ),
+    // The concierge card that sat here (2026-12-04) is gone for now: the
+    // product owner, 2026-12-16, "in de volgende build de concierge alleen
+    // terugvinden bij settings. Deze werkt nog niet goed genoeg." It is
+    // reached from Settings > Concierge preview until it is ready.
     // A compact, permanent navigation row into Guides — sits above the
     // heavier editorial sections (What's On/Worth the Journey/Stay a
     // Little Longer) so it reads as quick access to a reference catalogue,
