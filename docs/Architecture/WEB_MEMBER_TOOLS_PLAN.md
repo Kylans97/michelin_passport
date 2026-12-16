@@ -1,6 +1,6 @@
 # The member's account on the website
 
-Written 2026-12-16. Status: phase 1 (lists) built the same day on `claude/web-member-lists`, not merged yet; phases 2 to 6 not started.
+Written 2026-12-16. Status: phase 1 (lists) built and merged the same day (live); phase 2 (profile and settings) built the same day on `claude/web-member-profile`, not merged yet; phases 3 to 6 not started.
 
 ## The request
 
@@ -92,6 +92,16 @@ Selection's list rows.
 - Privacy (share my Cellar), all four notification settings, blocked
   members, change password, two-step sign-in, delete account (the
   `delete-account` Edge Function, as the app).
+
+*Built (2026-12-16):* `/account/profile` (photo, name and username,
+about you, where you're from, birthday, cuisines you love, favourites,
+channels; each card saves on its own, as the app's sheets) and
+`/account/settings` (privacy, change password, two-step sign-in with
+authenticators and a backup, delete account), all four notification
+settings on `/account/notifications`, and Profile and Settings tiles on
+the account home. Blocked members stay on the Friends page's Blocked tab.
+Not on the website: linking Apple to an email account ("Ways to sign
+in"), which in the app needs an iPhone too.
 
 ### 3. The Passport, written from the website
 

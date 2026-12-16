@@ -1,0 +1,351 @@
+---
+// Edit profile, as the app's profile screen: the photo, name and
+// username, about you, where you live, birthday, the cuisines you love,
+// favourites and channels. Each card saves on its own, as the app's
+// sheets do. Members who can see the profile see what is filled in; the
+// birthday is the member's own (profile_private).
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import { CHANNELS, HERE_FOR, INTERESTS, LIMITS } from '../../lib/account/profile';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+---
+<Base title="Edit profile" description="Your Mantelier profile." noindex>
+  <PageHeader eyebrow='<a href="/account">Your account</a>' title="Edit profile" intro="All optional. Members who can see your profile see these." />
+  <div class="wrap ve-body" data-ve-body>
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-load-error hidden>Could not load profile. Please reload the page.</p>
+
+    <div class="ve-stack" data-page hidden>
+      <section class="ve-card" data-card="photo">
+        <h2>Profile photo</h2>
+        <div class="pf-photo">
+          <div class="pf-avatar" data-avatar><span data-initial></span></div>
+          <div class="ve-actions">
+            <button type="button" class="ve-button" data-photo-pick>Choose a photo</button>
+            <button type="button" class="ve-link danger" data-photo-remove hidden>Remove photo</button>
+          </div>
+          <input type="file" accept="image/*" data-photo-file hidden />
+        </div>
+        <p class="ve-error" data-error hidden></p>
+      </section>
+
+      <section class="ve-card" data-card="name">
+        <h2>Name</h2>
+        <div class="ve-row">
+          <label class="ve-field"><span class="ve-flabel">Name</span><input name="display_name" maxlength="60" autocomplete="name" /></label>
+          <label class="ve-field"><span class="ve-flabel">Username</span><input name="username" maxlength="30" autocapitalize="none" spellcheck="false" /></label>
+        </div>
+        <p class="ve-hint">Usernames are 3 to 30 characters: lowercase letters, numbers, dots and underscores.</p>
+        <p class="ve-error" data-error hidden></p>
+        <div class="ve-actions"><button type="button" class="ve-button" data-save>Save changes</button></div>
+      </section>
+
+      <section class="ve-card" data-card="about">
+        <h2>About you</h2>
+        <label class="ve-field"><span class="ve-flabel">Occupation</span><input name="occupation" maxlength={LIMITS.occupation} placeholder="Sommelier, architect, chef…" /></label>
+        <label class="ve-field"><span class="ve-flabel">Bio</span><textarea name="bio" rows="3" maxlength={LIMITS.bio} placeholder="A few words about you."></textarea></label>
+        <div class="ve-field"><span class="ve-flabel">I’m here for</span>
+          <div class="ve-chips" data-chips="here_for">{HERE_FOR.map(([k, l]) => <button type="button" aria-pressed="false" data-key={k}>{l}</button>)}</div>
+        </div>
+        <div class="ve-field"><span class="ve-flabel">Interests</span>
+          <div class="ve-chips" data-chips="interests">{INTERESTS.map(([k, l]) => <button type="button" aria-pressed="false" data-key={k}>{l}</button>)}</div>
+        </div>
+        <p class="ve-error" data-error hidden></p>
+        <div class="ve-actions"><button type="button" class="ve-button" data-save>Save changes</button></div>
+      </section>
+
+      <section class="ve-card" data-card="origin">
+        <h2>Where you’re from</h2>
+        <div class="ve-row">
+          <label class="ve-field"><span class="ve-flabel">Lives in</span><input name="lives_in" maxlength={LIMITS.livesIn} placeholder="Amsterdam" /></label>
+          <label class="ve-field"><span class="ve-flabel">Nationality</span><input name="nationality" maxlength={LIMITS.nationality} placeholder="Dutch" /></label>
+        </div>
+        <label class="ve-field"><span class="ve-flabel">Country</span><select name="home_country_code" data-countries><option value="">Not set</option></select></label>
+        <p class="ve-error" data-error hidden></p>
+        <div class="ve-actions"><button type="button" class="ve-button" data-save>Save changes</button></div>
+      </section>
+
+      <section class="ve-card" data-card="birthday">
+        <h2>Birthday</h2>
+        <p class="ve-hint">Only you see this. We use it to wish you a happy birthday, and in anonymous age statistics.</p>
+        <label class="ve-field"><span class="ve-flabel">Birthday</span><input type="date" name="birth_date" min="1900-01-01" /></label>
+        <label class="ve-check"><input type="checkbox" name="birthday_greeting" /> Birthday greeting: a note from Mantelier on the day</label>
+        <p class="ve-error" data-error hidden></p>
+        <div class="ve-actions"><button type="button" class="ve-button" data-save>Save changes</button></div>
+      </section>
+
+      <section class="ve-card" data-card="cuisines">
+        <h2>Cuisines you love</h2>
+        <p class="ve-hint">Places in these cuisines come first in For you.</p>
+        <div class="ve-chips" data-chips="cuisine_families" data-cuisines></div>
+        <p class="ve-error" data-error hidden></p>
+        <div class="ve-actions"><button type="button" class="ve-button" data-save>Save changes</button></div>
+      </section>
+
+      <section class="ve-card" data-card="favourites">
+        <h2>Favourites</h2>
+        <div class="ve-field pf-fav" data-fav="restaurant">
+          <span class="ve-flabel">Favourite restaurant</span>
+          <p class="pf-chosen"><span data-fav-name>Not set</span> <button type="button" class="ve-link" data-fav-clear hidden>Remove</button></p>
+          <input type="search" data-fav-q placeholder="Search for the restaurant you love most." autocomplete="off" />
+          <ul class="pf-results" data-fav-results></ul>
+        </div>
+        <div class="ve-field pf-fav" data-fav="hotel">
+          <span class="ve-flabel">Favourite hotel</span>
+          <p class="pf-chosen"><span data-fav-name>Not set</span> <button type="button" class="ve-link" data-fav-clear hidden>Remove</button></p>
+          <input type="search" data-fav-q placeholder="Search for the hotel you love most." autocomplete="off" />
+          <ul class="pf-results" data-fav-results></ul>
+        </div>
+        <label class="ve-field"><span class="ve-flabel">Favourite wine</span><input name="favourite_wine" maxlength={LIMITS.wine} placeholder="Domaine Leflaive, Puligny-Montrachet 2017" /></label>
+        <p class="ve-error" data-error hidden></p>
+        <div class="ve-actions"><button type="button" class="ve-button" data-save>Save changes</button></div>
+      </section>
+
+      <section class="ve-card" data-card="channels">
+        <h2>Channels</h2>
+        <p class="ve-hint">Optional. Members who can see your profile can open these.</p>
+        <div class="ve-row">
+          {(Object.keys(CHANNELS) as (keyof typeof CHANNELS)[]).map((k) => (
+            <label class="ve-field"><span class="ve-flabel">{CHANNELS[k].label}</span><input name={k} autocapitalize="none" spellcheck="false" placeholder="@" /></label>
+          ))}
+        </div>
+        <p class="ve-error" data-error hidden></p>
+        <div class="ve-actions"><button type="button" class="ve-button" data-save>Save changes</button></div>
+      </section>
+    </div>
+  </div>
+</Base>
+
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { normalizeUsername, usernameProblem } from '../../lib/account/username';
+  import { searchVenues } from '../../lib/account/venues';
+  import { toast } from '../../lib/account/venue-page';
+  import {
+    CHANNELS, avatarUrl, channelValue, countries, cuisineFamilies, loadProfile, removeAvatar, replaceAvatar, saveBirthday, saveProfile, venueName,
+    type Channel, type Profile,
+  } from '../../lib/account/profile';
+
+  const $ = <T extends HTMLElement>(s: string, root: ParentNode = document) => root.querySelector<T>(s)!;
+  const card = (name: string) => $(`[data-card="${name}"]`);
+  const field = <T extends HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>(c: HTMLElement, name: string) => $<T>(`[name="${name}"]`, c);
+  const chips = (c: HTMLElement, name: string) => [...c.querySelectorAll<HTMLButtonElement>(`[data-chips="${name}"] button`)];
+  const picked = (c: HTMLElement, name: string) => chips(c, name).filter((b) => b.getAttribute('aria-pressed') === 'true').map((b) => b.dataset.key!);
+  const setPicked = (c: HTMLElement, name: string, keys: string[]) => chips(c, name).forEach((b) => b.setAttribute('aria-pressed', String(keys.includes(b.dataset.key!))));
+
+  function wireChips(root: ParentNode) {
+    root.querySelectorAll<HTMLButtonElement>('.ve-chips button').forEach((b) => b.addEventListener('click', () => {
+      b.setAttribute('aria-pressed', String(b.getAttribute('aria-pressed') !== 'true'));
+    }));
+  }
+
+  /** Each card's Save: a check first (a message in the card), then the write. */
+  function onSave(name: string, run: (c: HTMLElement) => Promise<string | void>) {
+    const c = card(name);
+    const button = $<HTMLButtonElement>('[data-save]', c);
+    const error = $('[data-error]', c);
+    button.addEventListener('click', async () => {
+      error.hidden = true;
+      button.disabled = true;
+      try {
+        const problem = await run(c);
+        if (problem) { error.textContent = problem; error.hidden = false; } else toast('Saved.');
+      } catch (x) {
+        error.textContent = x instanceof Error ? x.message : 'Could not save changes. Please try again.';
+        error.hidden = false;
+      }
+      button.disabled = false;
+    });
+  }
+
+  async function main() {
+    await requireSession();
+    let p: Profile;
+    let cuisines: { slug: string; name: string }[];
+    let lands: { code: string; name: string }[];
+    try {
+      [p, cuisines, lands] = await Promise.all([loadProfile(), cuisineFamilies(), countries()]);
+    } catch {
+      $('[data-loading]').hidden = true;
+      $('[data-load-error]').hidden = false;
+      return;
+    }
+
+    // ── Fill ──
+    const showAvatar = async () => {
+      const box = $('[data-avatar]');
+      const url = await avatarUrl(p.avatarPath);
+      box.querySelector('img')?.remove();
+      $('[data-initial]', box).textContent = (p.displayName || p.username || '·').trim().charAt(0).toUpperCase();
+      if (url) { const img = document.createElement('img'); img.src = url; img.alt = ''; box.append(img); }
+      $('[data-photo-remove]').hidden = !p.avatarPath;
+      $('[data-photo-pick]').textContent = p.avatarPath ? 'Replace photo' : 'Choose a photo';
+    };
+    await showAvatar();
+
+    const name = card('name');
+    field<HTMLInputElement>(name, 'display_name').value = p.displayName;
+    field<HTMLInputElement>(name, 'username').value = p.username;
+
+    const about = card('about');
+    field<HTMLInputElement>(about, 'occupation').value = p.occupation;
+    field<HTMLTextAreaElement>(about, 'bio').value = p.bio;
+    setPicked(about, 'here_for', p.hereFor);
+    setPicked(about, 'interests', p.interests);
+
+    const origin = card('origin');
+    field<HTMLInputElement>(origin, 'lives_in').value = p.livesIn;
+    field<HTMLInputElement>(origin, 'nationality').value = p.nationality;
+    const select = $<HTMLSelectElement>('[data-countries]');
+    for (const c of lands) { const o = document.createElement('option'); o.value = c.code; o.textContent = c.name; select.append(o); }
+    select.value = p.homeCountry ?? '';
+
+    const birthday = card('birthday');
+    field<HTMLInputElement>(birthday, 'birth_date').value = p.birthDate ?? '';
+    field<HTMLInputElement>(birthday, 'birth_date').max = new Date().toISOString().slice(0, 10);
+    field<HTMLInputElement>(birthday, 'birthday_greeting').checked = p.birthdayGreeting;
+
+    const cuisineBox = $('[data-cuisines]');
+    for (const c of cuisines) {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.dataset.key = c.slug;
+      b.textContent = c.name;
+      b.setAttribute('aria-pressed', String(p.cuisines.includes(c.slug)));
+      cuisineBox.append(b);
+    }
+
+    const fav = { restaurant: p.favouriteRestaurantId, hotel: p.favouriteHotelId };
+    const showFav = async (kind: 'restaurant' | 'hotel') => {
+      const box = $(`[data-fav="${kind}"]`);
+      const label = await venueName(kind === 'restaurant' ? 'restaurants_full' : 'hotels_full', fav[kind]);
+      $('[data-fav-name]', box).textContent = label ?? 'Not set';
+      $('[data-fav-clear]', box).hidden = !fav[kind];
+    };
+    await Promise.all([showFav('restaurant'), showFav('hotel')]);
+    field<HTMLInputElement>(card('favourites'), 'favourite_wine').value = p.favouriteWine;
+
+    const channels = card('channels');
+    (Object.keys(CHANNELS) as Channel[]).forEach((k) => { field<HTMLInputElement>(channels, k).value = p[k] ? `@${p[k]}` : ''; });
+
+    wireChips(document);
+    $('[data-loading]').hidden = true;
+    $('[data-page]').hidden = false;
+
+    // ── Photo ──
+    const file = $<HTMLInputElement>('[data-photo-file]');
+    const photoError = $('[data-error]', card('photo'));
+    $('[data-photo-pick]').addEventListener('click', () => file.click());
+    file.addEventListener('change', async () => {
+      const f = file.files?.[0];
+      file.value = '';
+      if (!f) return;
+      photoError.hidden = true;
+      try { p.avatarPath = await replaceAvatar(f, p.avatarPath); await showAvatar(); toast('Saved.'); }
+      catch (x) { photoError.textContent = x instanceof Error ? x.message : 'Could not update your photo. Please try again.'; photoError.hidden = false; }
+    });
+    $('[data-photo-remove]').addEventListener('click', async () => {
+      if (!p.avatarPath) return;
+      photoError.hidden = true;
+      try { await removeAvatar(p.avatarPath); p.avatarPath = null; await showAvatar(); }
+      catch (x) { photoError.textContent = x instanceof Error ? x.message : 'Could not remove your photo. Please try again.'; photoError.hidden = false; }
+    });
+
+    // ── Cards ──
+    onSave('name', async (c) => {
+      const display = field<HTMLInputElement>(c, 'display_name').value.trim();
+      if (!display) return 'Enter a name';
+      const username = normalizeUsername(field<HTMLInputElement>(c, 'username').value);
+      const problem = usernameProblem(username);
+      if (problem) return problem;
+      await saveProfile({ display_name: display, username });
+      field<HTMLInputElement>(c, 'username').value = username;
+    });
+    onSave('about', async (c) => {
+      await saveProfile({
+        occupation: field<HTMLInputElement>(c, 'occupation').value.trim() || null,
+        bio: field<HTMLTextAreaElement>(c, 'bio').value.trim() || null,
+        here_for: picked(c, 'here_for'),
+        interests: picked(c, 'interests'),
+      });
+    });
+    onSave('origin', async (c) => {
+      await saveProfile({
+        lives_in: field<HTMLInputElement>(c, 'lives_in').value.trim() || null,
+        nationality: field<HTMLInputElement>(c, 'nationality').value.trim() || null,
+        home_country_code: select.value || null,
+      });
+    });
+    onSave('birthday', async (c) => {
+      const d = field<HTMLInputElement>(c, 'birth_date').value || null;
+      if (d && (d < '1900-01-01' || d > new Date().toISOString().slice(0, 10))) return 'Choose a date in the past.';
+      await saveBirthday(d, field<HTMLInputElement>(c, 'birthday_greeting').checked);
+    });
+    onSave('cuisines', async (c) => { await saveProfile({ cuisine_families: picked(c, 'cuisine_families') }); });
+    onSave('favourites', async (c) => {
+      await saveProfile({
+        favourite_restaurant_id: fav.restaurant,
+        favourite_hotel_id: fav.hotel,
+        favourite_wine: field<HTMLInputElement>(c, 'favourite_wine').value.trim() || null,
+      });
+    });
+    onSave('channels', async (c) => {
+      const row: Record<string, string | null> = {};
+      for (const k of Object.keys(CHANNELS) as Channel[]) {
+        const r = channelValue(k, field<HTMLInputElement>(c, k).value);
+        if ('problem' in r) return r.problem;
+        row[`${k}_handle`] = r.value;
+      }
+      await saveProfile(row);
+      (Object.keys(CHANNELS) as Channel[]).forEach((k) => { const v = row[`${k}_handle`]; field<HTMLInputElement>(c, k).value = v ? `@${v}` : ''; });
+    });
+
+    // Favourite restaurant and hotel: chosen by search, saved with the card.
+    (['restaurant', 'hotel'] as const).forEach((kind) => {
+      const box = $(`[data-fav="${kind}"]`);
+      const q = $<HTMLInputElement>('[data-fav-q]', box);
+      const results = $('[data-fav-results]', box);
+      let timer: number | undefined;
+      q.addEventListener('input', () => {
+        clearTimeout(timer);
+        timer = window.setTimeout(async () => {
+          const text = q.value.trim();
+          if (text.length < 2) { results.replaceChildren(); return; }
+          const found = await searchVenues(kind, text).catch(() => []);
+          results.replaceChildren(...found.slice(0, 6).map((v) => {
+            const li = document.createElement('li');
+            const b = document.createElement('button');
+            b.type = 'button';
+            b.textContent = [v.name, v.city].filter(Boolean).join(', ');
+            b.addEventListener('click', () => {
+              fav[kind] = v.id;
+              $('[data-fav-name]', box).textContent = b.textContent;
+              $('[data-fav-clear]', box).hidden = false;
+              results.replaceChildren();
+              q.value = '';
+            });
+            li.append(b);
+            return li;
+          }));
+        }, 250);
+      });
+      $('[data-fav-clear]', box).addEventListener('click', () => {
+        fav[kind] = null;
+        $('[data-fav-name]', box).textContent = 'Not set';
+        $('[data-fav-clear]', box).hidden = true;
+      });
+    });
+  }
+  main();
+</script>
+
+<style>
+  .pf-photo { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+  .pf-avatar { position: relative; width: 96px; height: 96px; border-radius: 50%; overflow: hidden; background: var(--green); color: var(--ivory); display: grid; place-items: center; font-family: var(--display); font-size: 38px; flex: none; }
+  .pf-avatar :global(img) { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .pf-chosen { margin: 0; font-size: 16px; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+  .pf-results { list-style: none; margin: 0; padding: 0; }
+  .pf-results :global(button) { width: 100%; text-align: left; font: inherit; font-size: 15px; background: none; border: 0; border-bottom: 1px solid var(--rule); padding: 10px 2px; color: var(--green); cursor: pointer; }
+  .pf-results :global(button:hover) { background: var(--paper); }
+</style>

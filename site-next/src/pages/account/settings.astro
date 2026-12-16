@@ -1,0 +1,270 @@
+---
+// Settings, as the app's: privacy (found in Find Friends, the Cellar
+// shared with friends), notifications, password, two-step sign-in,
+// blocked members and deleting the account. Every text is the app's.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+---
+<Base title="Settings" description="Your Mantelier settings." noindex>
+  <PageHeader eyebrow='<a href="/account">Your account</a>' title="Settings" />
+  <div class="wrap ve-body" data-ve-body>
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-load-error hidden>Could not load your settings. Please reload the page.</p>
+
+    <div class="ve-stack" data-page hidden>
+      <section class="ve-card">
+        <h2>Privacy</h2>
+        <label class="st-toggle">
+          <span class="ve-switch"><input type="checkbox" data-pref="is_discoverable" /><span></span></span>
+          <span><b>Allow members to find me</b><small>Let other Mantelier members find your name and username in Find Friends. Your visits, wishlist and trips keep their existing privacy settings.</small></span>
+        </label>
+        <label class="st-toggle">
+          <span class="ve-switch"><input type="checkbox" data-pref="cellar_shared" /><span></span></span>
+          <span><b>Share my Cellar with friends</b><small>Friends see your wines, verdicts and notes in the Cellar tab on your profile. Wines on a visit follow that visit.</small></span>
+        </label>
+        <p class="ve-error" data-privacy-error hidden>Could not update. Please try again.</p>
+        <p class="st-links"><a href="/account/notifications">Notification settings</a> · <a href="/account/friends">Blocked users</a></p>
+      </section>
+
+      <section class="ve-card" data-password-card>
+        <h2>Change password</h2>
+        <p class="ve-hint">Confirm your current password, then choose a new one. You’ll stay signed in here, but any other devices signed in to your account will be signed out.</p>
+        <form class="st-form" data-password-form novalidate>
+          <label class="ve-field"><span class="ve-flabel">Current password</span><input type="password" name="current" autocomplete="current-password" /></label>
+          <div class="ve-row">
+            <label class="ve-field"><span class="ve-flabel">New password</span><input type="password" name="next" autocomplete="new-password" /></label>
+            <label class="ve-field"><span class="ve-flabel">Confirm new password</span><input type="password" name="again" autocomplete="new-password" /></label>
+          </div>
+          <p class="ve-error" data-password-error hidden></p>
+          <p class="notice ok" data-password-done hidden>Your password has been updated, and any other devices signed in to your account have been signed out. You’re still signed in here.</p>
+          <div class="ve-actions"><button type="submit" class="ve-button">Change password</button></div>
+        </form>
+      </section>
+      <section class="ve-card" data-no-password hidden>
+        <h2>Change password</h2>
+        <p class="ve-hint">Your account signs in with Apple or a six-digit code by email, without a password.</p>
+      </section>
+
+      <section class="ve-card" data-twostep>
+        <h2>Two-step sign-in</h2>
+        <p class="ve-hint">After your password, Mantelier also asks for a six-digit code from an authenticator app on your phone. Someone who learns your password still can’t sign in. On iPhone, the Passwords app works as your authenticator and fills the code in for you. Google Authenticator and 1Password work too.</p>
+        <p class="ve-current" data-twostep-state></p>
+        <ul class="ve-list" data-factors></ul>
+        <p class="ve-hint" data-backup-hint hidden>Add a second authenticator as a backup, on another device or in another app, so losing your phone doesn’t lock you out.</p>
+        <div class="ve-actions"><button type="button" class="ve-button" data-twostep-start>Turn on</button></div>
+
+        <div class="st-enrol" data-enrol hidden>
+          <p class="ve-label">Add Mantelier to your authenticator app</p>
+          <div class="st-qr" data-qr></div>
+          <p class="ve-hint">Or enter this key by hand:</p>
+          <p class="st-key"><code data-secret></code> <button type="button" class="ve-link" data-copy-secret>Copy</button></p>
+          <label class="ve-field"><span class="ve-flabel">Enter the code it shows</span><input inputmode="numeric" autocomplete="one-time-code" placeholder="123 456" data-enrol-code /></label>
+          <p class="ve-error" data-enrol-error hidden></p>
+          <div class="ve-actions">
+            <button type="button" class="ve-button" data-enrol-confirm>Confirm</button>
+            <button type="button" class="ve-link" data-enrol-cancel>Cancel</button>
+          </div>
+        </div>
+        <p class="ve-error" data-twostep-error hidden></p>
+      </section>
+
+      <section class="ve-card">
+        <h2>Delete your account</h2>
+        <p class="ve-hint">This permanently deletes your Mantelier account and all associated personal data: visits, ratings, wishlist, trips and photos. This can’t be undone.</p>
+        <p class="ve-error" data-delete-error hidden></p>
+        <div class="ve-actions"><button type="button" class="ve-link danger" data-delete>Delete my account</button></div>
+      </section>
+    </div>
+
+    <dialog class="ve-confirm" data-remove-dialog>
+      <h2 data-remove-title>Remove this authenticator?</h2>
+      <p data-remove-text>Enter a code from any of your authenticator apps to confirm.</p>
+      <label class="ve-field st-dialog-field"><span class="ve-flabel">Code</span><input inputmode="numeric" autocomplete="one-time-code" placeholder="123 456" data-remove-code /></label>
+      <p class="ve-error" data-remove-error hidden></p>
+      <div class="ve-actions">
+        <button class="ve-button quiet" type="button" data-remove-cancel>Cancel</button>
+        <button class="ve-button" type="button" data-remove-yes>Remove</button>
+      </div>
+    </dialog>
+
+    <dialog class="ve-confirm" data-delete-dialog>
+      <h2>Delete your account?</h2>
+      <p>This permanently removes your Mantelier account and your personal data. This can’t be undone.</p>
+      <div class="ve-actions">
+        <button class="ve-button quiet" type="button" data-delete-cancel>Cancel</button>
+        <button class="ve-button st-danger" type="button" data-delete-yes>Delete</button>
+      </div>
+    </dialog>
+  </div>
+</Base>
+
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { toast } from '../../lib/account/venue-page';
+  import {
+    changePassword, confirmFactor, deleteAccount, factors, hasPassword, loadProfile, removeFactor, saveProfile, startFactor, type Factor,
+  } from '../../lib/account/profile';
+
+  const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
+  const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const added = (iso: string) => { const d = new Date(iso); return `Added ${d.getDate()} ${MONTHS[d.getMonth()]} ${d.getFullYear()}`; };
+  const show = (sel: string, text: string) => { const e = $(sel); e.textContent = text; e.hidden = false; };
+
+  async function main() {
+    await requireSession();
+    let p;
+    try { p = await loadProfile(); } catch { $('[data-loading]').hidden = true; $('[data-load-error]').hidden = false; return; }
+
+    // ── Privacy ──
+    const prefs = document.querySelectorAll<HTMLInputElement>('[data-pref]');
+    $<HTMLInputElement>('[data-pref="is_discoverable"]').checked = p.discoverable;
+    $<HTMLInputElement>('[data-pref="cellar_shared"]').checked = p.cellarShared;
+    prefs.forEach((box) => box.addEventListener('change', async () => {
+      $('[data-privacy-error]').hidden = true;
+      box.disabled = true;
+      try { await saveProfile({ [box.dataset.pref!]: box.checked }); } catch { box.checked = !box.checked; $('[data-privacy-error]').hidden = false; }
+      box.disabled = false;
+    }));
+
+    // ── Password ──
+    const withPassword = await hasPassword().catch(() => true);
+    $('[data-password-card]').hidden = !withPassword;
+    $('[data-no-password]').hidden = withPassword;
+    const form = $<HTMLFormElement>('[data-password-form]');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      $('[data-password-error]').hidden = true;
+      $('[data-password-done]').hidden = true;
+      const current = (form.elements.namedItem('current') as HTMLInputElement).value;
+      const next = (form.elements.namedItem('next') as HTMLInputElement).value;
+      const again = (form.elements.namedItem('again') as HTMLInputElement).value;
+      if (!current) return show('[data-password-error]', 'Enter your current password');
+      if (next.length < 6) return show('[data-password-error]', 'Minimum 6 characters');
+      if (next !== again) return show('[data-password-error]', 'Passwords don’t match');
+      const button = form.querySelector<HTMLButtonElement>('button')!;
+      button.disabled = true;
+      try {
+        await changePassword(current, next);
+        form.reset();
+        $('[data-password-done]').hidden = false;
+      } catch (x) { show('[data-password-error]', x instanceof Error ? x.message : 'Something went wrong. Please try again.'); }
+      button.disabled = false;
+    });
+
+    // ── Two-step sign-in ──
+    let pending: string | null = null;
+    let removing: Factor | null = null;
+    let linked: Factor[] = [];
+    async function renderFactors() {
+      linked = await factors();
+      $('[data-twostep-state]').textContent = linked.length
+        ? 'When you sign in, Mantelier asks for a code from one of these authenticator apps.'
+        : '';
+      $('[data-twostep-state]').hidden = !linked.length;
+      const ul = $('[data-factors]');
+      ul.replaceChildren(...linked.map((f) => {
+        const li = document.createElement('li');
+        const label = document.createElement('span');
+        label.textContent = `${f.name} · ${added(f.addedAt)}`;
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = 've-link danger';
+        b.textContent = 'Remove';
+        b.addEventListener('click', () => {
+          removing = f;
+          const last = linked.length === 1;
+          $('[data-remove-title]').textContent = last ? 'Turn off two-step sign-in?' : 'Remove this authenticator?';
+          $('[data-remove-text]').textContent = last
+            ? 'Your password alone will sign you in again. Enter a code from your authenticator app to confirm.'
+            : 'Enter a code from any of your authenticator apps to confirm.';
+          $<HTMLInputElement>('[data-remove-code]').value = '';
+          $('[data-remove-error]').hidden = true;
+          $<HTMLDialogElement>('[data-remove-dialog]').showModal();
+        });
+        li.append(label, b);
+        return li;
+      }));
+      $('[data-twostep-start]').textContent = linked.length ? 'Add a backup authenticator' : 'Turn on';
+      $('[data-backup-hint]').hidden = linked.length !== 1;
+    }
+    try { await renderFactors(); } catch { $('[data-twostep]').hidden = true; }
+
+    $('[data-twostep-start]').addEventListener('click', async () => {
+      $('[data-twostep-error]').hidden = true;
+      try {
+        const f = await startFactor();
+        pending = f.id;
+        const img = document.createElement('img');
+        img.src = f.qr;
+        img.alt = 'QR code to add Mantelier to your authenticator app';
+        $('[data-qr]').replaceChildren(img);
+        $('[data-secret]').textContent = f.secret;
+        $<HTMLInputElement>('[data-enrol-code]').value = '';
+        $('[data-enrol-error]').hidden = true;
+        $('[data-enrol]').hidden = false;
+        $('[data-twostep-start]').hidden = true;
+      } catch (x) { show('[data-twostep-error]', x instanceof Error ? x.message : 'Something went wrong. Please try again.'); }
+    });
+    $('[data-copy-secret]').addEventListener('click', async () => {
+      try { await navigator.clipboard.writeText($('[data-secret]').textContent ?? ''); toast('Key copied.'); } catch { /* select by hand */ }
+    });
+    $('[data-enrol-cancel]').addEventListener('click', () => { $('[data-enrol]').hidden = true; $('[data-twostep-start]').hidden = false; pending = null; });
+    $('[data-enrol-confirm]').addEventListener('click', async () => {
+      const code = $<HTMLInputElement>('[data-enrol-code]').value;
+      if (code.replace(/\D/g, '').length !== 6) return show('[data-enrol-error]', 'Enter the six-digit code.');
+      try {
+        const first = linked.length === 0;
+        await confirmFactor(pending!, code);
+        $('[data-enrol]').hidden = true;
+        $('[data-twostep-start]').hidden = false;
+        await renderFactors();
+        toast(first ? 'Two-step sign-in is on.' : 'Backup authenticator added.');
+      } catch (x) { show('[data-enrol-error]', x instanceof Error ? x.message : 'That code didn’t match. Try the newest one.'); }
+    });
+    $('[data-remove-cancel]').addEventListener('click', () => $<HTMLDialogElement>('[data-remove-dialog]').close());
+    $('[data-remove-yes]').addEventListener('click', async () => {
+      const code = $<HTMLInputElement>('[data-remove-code]').value;
+      if (code.replace(/\D/g, '').length !== 6) return show('[data-remove-error]', 'Enter the six-digit code.');
+      try {
+        const last = linked.length === 1;
+        await removeFactor(removing!.id, code);
+        $<HTMLDialogElement>('[data-remove-dialog]').close();
+        await renderFactors();
+        toast(last ? 'Two-step sign-in is off.' : 'Authenticator removed.');
+      } catch (x) { show('[data-remove-error]', x instanceof Error ? x.message : 'That code didn’t match. Try the newest one.'); }
+    });
+
+    // ── Delete ──
+    const del = $<HTMLDialogElement>('[data-delete-dialog]');
+    $('[data-delete]').addEventListener('click', () => del.showModal());
+    $('[data-delete-cancel]').addEventListener('click', () => del.close());
+    $('[data-delete-yes]').addEventListener('click', async () => {
+      $<HTMLButtonElement>('[data-delete-yes]').disabled = true;
+      try { await deleteAccount(); location.href = '/'; }
+      catch (x) { del.close(); show('[data-delete-error]', x instanceof Error ? x.message : 'Could not delete your account. Please try again.'); $<HTMLButtonElement>('[data-delete-yes]').disabled = false; }
+    });
+
+    $('[data-loading]').hidden = true;
+    $('[data-page]').hidden = false;
+  }
+  main();
+</script>
+
+<style>
+  .st-toggle { display: flex; gap: 16px; align-items: flex-start; padding: 14px 0; border-top: 1px solid var(--rule); cursor: pointer; }
+  .st-toggle > span:last-child { display: flex; flex-direction: column; gap: 4px; }
+  .st-toggle b { font-weight: 600; font-size: 16px; }
+  .st-toggle small { font-size: 14px; line-height: 1.5; color: var(--ink-soft); }
+  .st-links { margin: 0; font-size: 14px; }
+  .st-links a { text-decoration: underline; text-underline-offset: 3px; }
+  .st-form { display: flex; flex-direction: column; gap: 16px; }
+  .st-enrol { display: flex; flex-direction: column; gap: 12px; border-top: 1px solid var(--rule); padding-top: 18px; }
+  .st-qr :global(img) { width: 180px; height: 180px; background: #fff; padding: 8px; border-radius: 12px; }
+  .st-key { margin: 0; display: flex; gap: 12px; align-items: baseline; flex-wrap: wrap; }
+  .st-key code { font-size: 15px; letter-spacing: 0.06em; word-break: break-all; }
+  .st-dialog-field { margin-top: 16px; }
+  .st-danger { background: #8E2F1C; border-color: #8E2F1C; }
+  :global(.ve-list li) { display: flex; justify-content: space-between; gap: 16px; }
+</style>

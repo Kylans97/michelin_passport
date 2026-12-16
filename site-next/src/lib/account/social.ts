@@ -215,13 +215,13 @@ export async function markRead(id?: string): Promise<void> {
   if (error) throw error;
 }
 
-export interface PushPrefs { push_friend_requests: boolean; push_followed_venue_events: boolean }
+export interface PushPrefs { push_friend_requests: boolean; push_followed_venue_events: boolean; push_booking_reminders: boolean; push_hottest_places: boolean }
 
 /** The phone-push preferences; a member without a row has both on. */
 export async function loadPushPrefs(userId: string): Promise<PushPrefs> {
-  const { data, error } = await supabase().from('notification_preferences').select('push_friend_requests, push_followed_venue_events').eq('user_id', userId).maybeSingle();
+  const { data, error } = await supabase().from('notification_preferences').select('push_friend_requests, push_followed_venue_events, push_booking_reminders, push_hottest_places').eq('user_id', userId).maybeSingle();
   if (error) throw error;
-  return (data as PushPrefs | null) ?? { push_friend_requests: true, push_followed_venue_events: true };
+  return (data as PushPrefs | null) ?? { push_friend_requests: true, push_followed_venue_events: true, push_booking_reminders: true, push_hottest_places: true };
 }
 
 export async function savePushPrefs(userId: string, prefs: PushPrefs): Promise<void> {
