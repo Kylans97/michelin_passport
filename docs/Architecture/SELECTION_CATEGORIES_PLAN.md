@@ -43,20 +43,24 @@ other.
 | `gastronomic` | Gastronomic | Chef-led, a set or tasting menu is the main offer, the ambition of a starred kitchen without the star |
 | `bistro` | Bistro and neighbourhood | Relaxed, à la carte or a short menu, a place you return to |
 | `wine_bar` | Wine bar | Wine leads, the kitchen follows |
-| `counter` | Counter | You sit at the counter and the chef cooks in front of you: omakase, kappo, teppanyaki, a chef's bar |
+| `chefs_counter` | Chef's counter | You sit at the counter and the chef cooks in front of you: omakase, kappo, teppanyaki, a chef's bar |
 | `small_plates` | Small plates | Sharing plates, tapas, a gastrobar |
 
-Five is enough for the 65 we have. Categories with no places yet (bakery,
+Five is enough for the 65 we have. "Chef's counter" was "Counter" in the first draft; renamed 2026-12-16 at the product owner's request. Categories with no places yet (bakery,
 coffee, breakfast) are added when the first such place is chosen, not
 before, so the guide never shows an empty chapter.
 
-### One category per place
+### One or two categories per place
 
-Each Selection restaurant has exactly one main category. Many places fit
-two (John Dory has a wine bar downstairs; Petit Péché is a counter and
-gastronomic); the main category is where a reader would look first. A
-second category can be added later if the guide really needs it; starting
-with one keeps the guide calm and the data simple.
+Decided by the product owner on 2026-12-16: categories combine. Many
+places are two things at once, a wine bar with a bistro kitchen, or a
+chef's counter with a tasting menu, and forcing one choice would hide
+that. A place has at least one and at most two categories. The first is
+its main one: it sets the order of the label and nothing else. Two is the
+limit so a card label stays short ("Wine bar · Bistro") and the guide does
+not repeat the same place in every chapter.
+
+In the guide a place with two categories appears in both chapters.
 
 ### Data
 
@@ -64,21 +68,25 @@ with one keeps the guide calm and the data simple.
    `name text`, `intro text` (the short text above a chapter in the guide
    and on the website), `display_order int`, `created_at`. World-readable
    like the other catalogue tables, no client writes, RLS on.
-2. New column `editorial_selections.category_id uuid references
-   selection_categories(id)`, nullable at first.
-3. Backfill the 65 current rows from the reviewed table below, as a data
-   file, after the product owner has checked it.
-4. A second migration makes `category_id` NOT NULL once every current row
-   has one. From then on a Selection addition without a category fails.
-5. `restaurants_full` gains `selection_category_slug` and
-   `selection_category_name` at the end of its column list (`create or
-   replace view` can only append), so cards, search and the guide read it
-   without an extra query.
+2. New join table `restaurant_selection_categories`: `restaurant_id`,
+   `category_id`, `position smallint check (position in (1, 2))`, primary
+   key `(restaurant_id, category_id)`, unique `(restaurant_id,
+   position)`. Same shape as `restaurant_cuisines`, which already holds an
+   ordered list per restaurant. World-readable, no client writes, RLS on.
+3. Backfill the 65 current restaurants from the reviewed table below, as
+   a data file, after the product owner has checked it.
+4. "At least one category" cannot be a foreign key. It is enforced in the
+   Selection addition workflow and checked by a read-only query at each
+   release (every current Selection restaurant has a position-1 row).
+5. `restaurants_full` gains `selection_category_slugs` and
+   `selection_category_names` (ordered by position) at the end of its
+   column list (`create or replace view` can only append), so cards,
+   search and the guide read them without an extra query.
 
-Changing a place's category is an update in place on its current
-`editorial_selections` row; membership history (`selected_on`,
-`removed_on`) is untouched. Nothing a shipped build reads is removed, so
-no three-step change is needed. No new `SECURITY DEFINER` function is
+Categories belong to the restaurant, not to an `editorial_selections`
+row, so a place that leaves and comes back keeps them, and membership
+history (`selected_on`, `removed_on`) is untouched. Nothing a shipped
+build reads is removed, so no three-step change is needed. No new `SECURITY DEFINER` function is
 planned; if one turns out to be needed it gets its revoke from `public,
 anon` in the same migration.
 
@@ -92,7 +100,7 @@ anon` in the same migration.
   Filters sheet, applied before the Step 8A ranking as every filter is.
   No permanent chips.
 - **Cards and detail:** the Selection label reads "Mantelier Selection ·
-  Bistro" (category name). Not gold, terracotta at most.
+  Wine bar · Bistro" (both category names, main one first). Not gold, terracotta at most.
 - **Venue managers:** a manager cannot choose or change the category; it
   is our editorial call, like the Selection itself.
 
@@ -106,7 +114,7 @@ of place a page that search engines can find.
 ## Workflow
 
 The `mantelier-selection-addition` skill gets one more required field:
-the category, chosen with the rest of the complete import (bio, prices,
+one or two categories, chosen with the rest of the complete import (bio, prices,
 opening hours, cuisine, Instagram).
 
 ## Proposed category per current restaurant
@@ -116,11 +124,11 @@ prices as stored in production on 2026-12-16. **Check** marks a proposal
 the text does not settle, or a place with no about text; these need the
 product owner's call, not a guess.
 
-| Code | Restaurant | City | Proposed | Note |
+| Code | Restaurant | City | Proposed (main first) | Note |
 |---|---|---|---|---|
 | rest_4260 | Album | Antwerp | Bistro | calls itself a gastro bistro |
-| rest_4261 | Bar Bordell | Antwerp | Wine bar | wine bar and bottle shop |
-| rest_4237 | InVINcible | Antwerp | Counter | **check**: bar seats facing the chefs, could be Bistro |
+| rest_4261 | Bar Bordell | Antwerp | Wine bar | wine bar and bottle shop, no kitchen named |
+| rest_4237 | InVINcible | Antwerp | Chef's counter | **check**: bar seats facing the chefs, second category unclear |
 | rest_4262 | Veranda | Antwerp | Gastronomic | one seasonal menu |
 | rest_4249 | La Perla | Benalmádena | Bistro | **check**: traditional, 35 years |
 | rest_4248 | La Bulla Gastrobar | Estepona | Small plates | gastrobar |
@@ -136,35 +144,35 @@ product owner's call, not a guess.
 | rest_4254 | Xanglot | València | Gastronomic | lunch and dinner menus |
 | rest_4226 | Chez Hugo | Seillans | Bistro | **check**: village French restaurant |
 | rest_4238 | Boon & de Koot | Amsterdam | Bistro | **check** |
-| rest_4286 | Bottleshop | Amsterdam | Wine bar | wine bar and neighbourhood restaurant |
-| rest_4288 | Cafe Binnenvisser | Amsterdam | Wine bar | natural wine and comfort food |
-| rest_4232 | Café de Klepel | Amsterdam | Wine bar | wine café, 300 French bottles |
+| rest_4286 | Bottleshop | Amsterdam | Wine bar · Bistro | wine bar and neighbourhood restaurant |
+| rest_4288 | Cafe Binnenvisser | Amsterdam | Wine bar · Bistro | natural wine and comfort food |
+| rest_4232 | Café de Klepel | Amsterdam | Wine bar · Bistro | wine café with a French bistro kitchen |
 | rest_4211 | Camarat | Amsterdam | Bistro | **check** |
-| rest_4210 | Dame aan de Kade | Amsterdam | Wine bar | wine bar and restaurant |
+| rest_4210 | Dame aan de Kade | Amsterdam | Wine bar · Bistro | wine bar and restaurant |
 | rest_4234 | Élan | Amsterdam | Bistro | neighbourhood restaurant |
-| rest_4236 | Enoteca Capri | Amsterdam | Wine bar | wine bar with a kitchen |
+| rest_4236 | Enoteca Capri | Amsterdam | Wine bar · Bistro | wine bar with a kitchen |
 | rest_4255 | Fyr | Amsterdam | Gastronomic | menus 60 to 80 |
-| rest_4222 | Hatsune | Amsterdam | Counter | **check**: kappo and kaiseki, could be Gastronomic |
-| rest_4218 | John Dory | Amsterdam | Gastronomic | **check**: also a wine bar downstairs |
+| rest_4222 | Hatsune | Amsterdam | Chef's counter · Gastronomic | kappo and kaiseki |
+| rest_4218 | John Dory | Amsterdam | Gastronomic · Wine bar | walk-in wine bar downstairs |
 | rest_4231 | Kaagman & Kortekaas | Amsterdam | Gastronomic | dinner menus |
-| rest_4229 | Kai | Amsterdam | Counter | teppanyaki in front of the guest |
+| rest_4229 | Kai | Amsterdam | Chef's counter | teppanyaki in front of the guest |
 | rest_4287 | KID | Amsterdam | Bistro | **check** |
 | rest_4208 | Mont Blanc | Amsterdam | Gastronomic | fine dining menu |
-| rest_4219 | Oocker | Amsterdam | Wine bar | 350 wines |
+| rest_4219 | Oocker | Amsterdam | Wine bar · Bistro | wine bar and restaurant, 350 wines |
 | rest_4228 | Parea | Amsterdam | Small plates | **check**: about text cut short |
-| rest_1841 | Petit Péché | Amsterdam | Counter | **check**: most seats at the bar, menus 68 to 92 |
+| rest_1841 | Petit Péché | Amsterdam | Chef's counter · Gastronomic | most seats at the bar, menus 68 to 92 |
 | rest_4289 | R21 | Amsterdam | Gastronomic | menus with pairing |
 | rest_4221 | Remouillage | Amsterdam | **check** | no about text |
 | rest_4233 | Restobar Massalia | Amsterdam | Bistro | |
 | rest_4235 | Roux | Amsterdam | Bistro | |
-| rest_4256 | Sushi Misaki | Amsterdam | Counter | eight-seat omakase counter |
-| rest_4227 | Sushi Oodo | Amsterdam | Counter | **check**: no about text, cuisine omakase |
+| rest_4256 | Sushi Misaki | Amsterdam | Chef's counter | eight-seat omakase counter |
+| rest_4227 | Sushi Oodo | Amsterdam | Chef's counter | **check**: no about text, cuisine omakase |
 | rest_1840 | Tacite | Amsterdam | Gastronomic | lunch and dinner menus |
-| rest_4257 | Tewatashi Sushi | Amsterdam | Counter | Edo-mae sushi |
+| rest_4257 | Tewatashi Sushi | Amsterdam | Chef's counter | Edo-mae sushi |
 | rest_4291 | Toet | Amsterdam | Bistro | calls itself a bistro |
 | rest_4230 | Toscanini | Amsterdam | Bistro | |
 | rest_4209 | Troef | Amsterdam | **check** | no about text |
-| rest_4223 | Umeno | Amsterdam | Counter | **check**: omakase menu, could be Gastronomic |
+| rest_4223 | Umeno | Amsterdam | Chef's counter · Gastronomic | omakase menu of 115 |
 | rest_4290 | Vis aan de Schelde | Amsterdam | Gastronomic | menus with pairing |
 | rest_4220 | Wils Bakery Café | Amsterdam | Bistro | calls itself a bistro |
 | rest_4239 | Wolf Atelier | Amsterdam | Gastronomic | menus up to 145 |
@@ -175,17 +183,19 @@ product owner's call, not a guess.
 | rest_4258 | Bar Berta | Rotterdam | Small plates | tapas bar |
 | rest_4224 | Héroine | Rotterdam | Gastronomic | **check**: restaurant and bar |
 | rest_4259 | Louise Petit | Rotterdam | Bistro | bistro classics |
-| rest_4409 | Bar Bet | Utrecht | Small plates | wine and small dishes |
+| rest_4409 | Bar Bet | Utrecht | Small plates · Wine bar | wine and small dishes |
 | rest_4408 | Jus & Pepper | Utrecht | Bistro | calls itself a bistro |
 | rest_4265 | Roze Gastro | Oslo | Bistro | neighbourhood restaurant |
 | rest_4243 | Bono Lisboa | Lisbon | Gastronomic | **check**: one menu of 58.50 |
 | rest_4242 | Da Noi | Lisbon | Bistro | neighbourhood restaurant |
 | rest_4241 | Familjen | Lisbon | Bistro | neighbourhood restaurant |
-| rest_4225 | Ofício | Lisbon | Small plates | **check**: shared plates and bottles, could be Wine bar |
+| rest_4225 | Ofício | Lisbon | Small plates · Wine bar | shared plates and bottles |
 | rest_4240 | Skizzo | Lisbon | Bistro | **check**: cooks over fire |
 
-Proposed totals: Bistro 23, Gastronomic 19, Wine bar 8, Counter 8,
-Small plates 5; 8 with no proposal at all. 27 rows are marked check.
+Proposed totals, counting each category a place has: Bistro 27,
+Gastronomic 20, Wine bar 10, Chef's counter 8, Small plates 5. 12 places
+have two categories. 7 have no proposal at all (no about text, or a text
+that does not say the format), and 21 rows are marked check in total.
 
 ## Order of work
 
@@ -202,6 +212,5 @@ Small plates 5; 8 with no proposal at all. 27 rows are marked check.
 
 - The category names, in English as in the app, and whether five is the
   right start.
-- One category per place (recommended) or more.
 - The **check** rows above.
 - Whether the label on cards shows the category, or only the guide does.
