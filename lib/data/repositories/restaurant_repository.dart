@@ -136,6 +136,9 @@ class RestaurantRepository {
     final rows = await fetchLeaderCandidates(
       select: () =>
           _client.from('restaurants_full').select(restaurantFullColumns),
+      selectKeys: () => _client
+          .from('restaurants_full')
+          .select('id, michelin_stars, worlds_50_best_rank'),
       primaryKey: 'michelin_stars',
       secondaryKey: 'worlds_50_best_rank',
       limit: limit,

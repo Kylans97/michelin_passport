@@ -100,6 +100,9 @@ class HotelRepository {
   Future<List<Hotel>> getDiscoveryCandidates({int limit = 8}) async {
     final rows = await fetchLeaderCandidates(
       select: () => _client.from('hotels_full').select(hotelFullColumns),
+      selectKeys: () => _client
+          .from('hotels_full')
+          .select('id, michelin_keys, worlds_50_best_rank'),
       primaryKey: 'michelin_keys',
       secondaryKey: 'worlds_50_best_rank',
       limit: limit,

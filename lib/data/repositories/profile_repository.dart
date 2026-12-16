@@ -81,6 +81,7 @@ class ProfileRepository {
     if (displayName != null) payload['display_name'] = displayName;
     if (username != null) payload['username'] = username;
     if (payload.isEmpty) return;
+    _forgetGateFlags(userId);
     await _client.from('profiles').update(payload).eq('id', userId);
   }
 
@@ -88,14 +89,46 @@ class ProfileRepository {
   /// by signing in with Apple or an email code, before ProfileSetupScreen.
   /// Accounts made with the password form always have one.
   Future<bool> needsProfileSetup({required String userId}) async {
-    final rows = await _client
-        .from('profiles')
-        .select('username')
-        .eq('id', userId)
-        .limit(1);
-    if ((rows as List).isEmpty) return false;
-    return rows.first['username'] == null;
+    final row = await _gateFlags(userId);
+    if (row == null) return false;
+    return row['username'] == null;
   }
+
+  // The two gates before the tabs (ProfileSetupGate, then OnboardingGate)
+  // each asked the same profiles row a question, one round trip after the
+  // other, behind a splash. They now share one read (2026-12-16, the app
+  // was slow to load). Kept for a few seconds only, and dropped as soon
+  // as either value is written, so a later check never sees a stale one.
+  static final Map<String, (DateTime, Future<Map<String, dynamic>?>)>
+  _gateFlagsCache = {};
+  static const _gateFlagsTtl = Duration(seconds: 20);
+
+  Future<Map<String, dynamic>?> _gateFlags(String userId) {
+    final hit = _gateFlagsCache[userId];
+    if (hit != null && DateTime.now().difference(hit.$1) < _gateFlagsTtl) {
+      return hit.$2;
+    }
+    final future = _client
+        .from('profiles')
+        .select('username, has_seen_welcome')
+        .eq('id', userId)
+        .limit(1)
+        .then<Map<String, dynamic>?>(
+          (rows) => (rows as List).isEmpty
+              ? null
+              : rows.first,
+        );
+    _gateFlagsCache[userId] = (DateTime.now(), future);
+    // A failed read is not kept: the next check asks again.
+    future.catchError((_) {
+      _gateFlagsCache.remove(userId);
+      return null;
+    });
+    return future;
+  }
+
+  static void _forgetGateFlags(String userId) =>
+      _gateFlagsCache.remove(userId);
 
   // ── Welcome flow ──────────────────────────────────────────────────────
   //
@@ -104,13 +137,9 @@ class ProfileRepository {
   // flag.
 
   Future<bool> hasSeenWelcome({required String userId}) async {
-    final rows = await _client
-        .from('profiles')
-        .select('has_seen_welcome')
-        .eq('id', userId)
-        .limit(1);
-    if ((rows as List).isEmpty) return false;
-    return rows.first['has_seen_welcome'] as bool? ?? false;
+    final row = await _gateFlags(userId);
+    if (row == null) return false;
+    return row['has_seen_welcome'] as bool? ?? false;
   }
 
   /// The first name and member number the welcome flow's last page puts
@@ -134,6 +163,7 @@ class ProfileRepository {
   }
 
   Future<void> markWelcomeSeen({required String userId}) async {
+    _forgetGateFlags(userId);
     await _client
         .from('profiles')
         .update({'has_seen_welcome': true})

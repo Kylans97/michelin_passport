@@ -17,7 +17,44 @@ import 'fetch_all_rows.dart';
 ///
 /// [select] builds `client.from(view).select(columns)` fresh for each
 /// request; its columns must include both keys and `id`.
+///
+/// [selectKeys], when given, builds the same view with only `id` and the
+/// two keys. The ranking is then found on those three columns and the full
+/// rows fetched by id afterwards. Sorting the full `restaurants_full` view
+/// made Postgres build every row's photos and cuisines before the sort:
+/// about 1 s on production (2026-12-16), against about 25 ms for the
+/// three-column sort.
 Future<List<Map<String, dynamic>>> fetchLeaderCandidates({
+  required PostgrestFilterBuilder<PostgrestList> Function() select,
+  required String primaryKey,
+  required String secondaryKey,
+  required int limit,
+  PostgrestFilterBuilder<PostgrestList> Function()? selectKeys,
+}) async {
+  if (selectKeys != null) {
+    final keys = await _leaderRows(
+      select: selectKeys,
+      primaryKey: primaryKey,
+      secondaryKey: secondaryKey,
+      limit: limit,
+    );
+    if (keys.isEmpty) return keys;
+    final order = {for (final (i, row) in keys.indexed) row['id']: i};
+    final full = await fetchAllRows(
+      () => select().inFilter('id', order.keys.toList()).order('id'),
+    );
+    full.sort((a, b) => order[a['id']]!.compareTo(order[b['id']]!));
+    return full;
+  }
+  return _leaderRows(
+    select: select,
+    primaryKey: primaryKey,
+    secondaryKey: secondaryKey,
+    limit: limit,
+  );
+}
+
+Future<List<Map<String, dynamic>>> _leaderRows({
   required PostgrestFilterBuilder<PostgrestList> Function() select,
   required String primaryKey,
   required String secondaryKey,

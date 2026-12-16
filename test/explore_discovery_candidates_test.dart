@@ -63,6 +63,13 @@ void main() {
           } else if (value.startsWith('eq.')) {
             final want = value.substring(3);
             rows = rows.where((r) => '${r[key]}' == want).toList();
+          } else if (value.startsWith('in.(') && value.endsWith(')')) {
+            final want = value
+                .substring(4, value.length - 1)
+                .split(',')
+                .map((s) => s.replaceAll('"', ''))
+                .toSet();
+            rows = rows.where((r) => want.contains('${r[key]}')).toList();
           } else {
             fail('unexpected filter $key=$value');
           }
@@ -82,7 +89,11 @@ void main() {
             .skip(offset)
             .take(limit < catalogueRowCap ? limit : catalogueRowCap)
             .toList();
-        rowsServed += page.length;
+        // Only full rows count: the three-column key lookups that rank the
+        // leaders first (fetch_leaders.dart, selectKeys) are a few bytes
+        // a row, and are what keeps the big view from being sorted whole.
+        final narrow = (q['select'] ?? '').split(',').length <= 3;
+        if (!narrow) rowsServed += page.length;
         return http.Response(jsonEncode(page), 200, request: request);
       }),
     );
@@ -125,8 +136,9 @@ void main() {
         ids(selectDiscoveryRestaurants(candidates)),
         ids(selectDiscoveryRestaurants(all)),
       );
-      expect(requests, hasLength(1));
-      expect(rowsServed, 9);
+      // Keys first, then the eight full rows by id.
+      expect(requests, hasLength(2));
+      expect(rowsServed, 8);
     });
 
     test(
@@ -152,9 +164,10 @@ void main() {
         final picked = ids(selectDiscoveryRestaurants(candidates));
         expect(picked, ids(selectDiscoveryRestaurants(all)));
         expect(picked, contains('r00202')); // 'Alpha', last by id
-        expect(requests, hasLength(2));
-        expect(requests.last.queryParameters['michelin_stars'], 'eq.3');
-        expect(requests.last.queryParameters['worlds_50_best_rank'], 'is.null');
+        // Keys for the head, keys for the tie group, then full rows by id.
+        expect(requests, hasLength(3));
+        expect(requests[1].queryParameters['michelin_stars'], 'eq.3');
+        expect(requests[1].queryParameters['worlds_50_best_rank'], 'is.null');
       },
     );
 
@@ -182,7 +195,7 @@ void main() {
           clientWith({'restaurants_full': rows}),
         );
         expect(await repo.getDiscoveryCandidates(), hasLength(5));
-        expect(requests, hasLength(1));
+        expect(requests, hasLength(2));
       },
     );
   });
@@ -204,8 +217,9 @@ void main() {
       final all = rows.map(Hotel.fromJson).toList();
 
       // Only three ranked three-Key hotels, so the unranked three-Key tie
-      // group (113 rows) comes back too — still a fraction of 1,830.
-      expect(rowsServed, 9 + 113);
+      // group (113 rows) comes back too: 116 full rows, still a fraction
+      // of 1,830.
+      expect(rowsServed, 3 + 113);
       expect(
         ids(selectDiscoveryHotels(candidates)),
         ids(selectDiscoveryHotels(all)),

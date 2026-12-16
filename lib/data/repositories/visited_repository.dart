@@ -562,10 +562,12 @@ class VisitedRepository {
   Future<(Map<String, Restaurant>, Map<String, Hotel>)> loadVenuesByIds({
     Iterable<String> restaurantIds = const [],
     Iterable<String> hotelIds = const [],
-  }) async => (
-    await _resolveRestaurantsByIds(restaurantIds),
-    await _resolveHotelsByIds(hotelIds),
-  );
+  }) =>
+      // Both queries at once (they were awaited one after the other).
+      (
+        _resolveRestaurantsByIds(restaurantIds),
+        _resolveHotelsByIds(hotelIds),
+      ).wait;
 
   Future<Map<String, Hotel>> _resolveHotelsByIds(Iterable<String> ids) async {
     final idList = ids.toSet().toList();

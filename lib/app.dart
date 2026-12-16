@@ -53,6 +53,13 @@ class _MainNavigation extends StatefulWidget {
 class _MainNavigationState extends State<_MainNavigation> {
   int _index = 0;
 
+  // Tabs are built the first time they are opened, not all at launch
+  // (2026-12-16, the app was slow to load: every tab's requests started
+  // together on the first frame and competed with Discover's). Once
+  // opened, a tab stays alive in the IndexedStack as before, so its
+  // scroll position and loaded data are kept.
+  final Set<int> _opened = {0};
+
   static const _tabScreens = [
     AnalyticsScreen.explore,
     AnalyticsScreen.community,
@@ -71,7 +78,10 @@ class _MainNavigationState extends State<_MainNavigation> {
 
   void _selectTab(int i) {
     if (i != _index) trackScreenOpened(_tabScreens[i]);
-    setState(() => _index = i);
+    setState(() {
+      _index = i;
+      _opened.add(i);
+    });
   }
 
   // Navigation & Information Architecture V2 — the long-term product
@@ -153,7 +163,13 @@ class _MainNavigationState extends State<_MainNavigation> {
       // pill can float over.
       body: Stack(
         children: [
-          IndexedStack(index: _index, children: _screens),
+          IndexedStack(
+            index: _index,
+            children: [
+              for (var i = 0; i < _screens.length; i++)
+                _opened.contains(i) ? _screens[i] : const SizedBox.shrink(),
+            ],
+          ),
           Align(
             alignment: Alignment.bottomCenter,
             child: FloatingNavBar(
