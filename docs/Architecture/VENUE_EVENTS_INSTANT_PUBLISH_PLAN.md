@@ -1,7 +1,7 @@
 # Venue events: live on submission, checked afterwards
 
 Written 2026-12-16. Status: migration `20261102480000_publish_venue_events_on_submit.sql`
-written and tested on a local replay; **not applied**. App changes on the
+written and tested on a local replay; applied to production on 2026-12-16 by the product owner, read back and the ledger in agreement (231). App changes on the
 same branch, not in a build.
 
 ## The request
