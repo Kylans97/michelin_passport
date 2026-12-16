@@ -1,0 +1,48 @@
+---
+// The Mantelier Selection: every city, the largest first, each with its
+// kinds of evening counted. Editorial judgement, never an award: no gold,
+// and nobody pays to be in it.
+import Base from '../../layouts/Base.astro';
+import { loadSelection } from '../../lib/selection';
+import '../../styles/magazine.css';
+
+const { cities, kinds, entries } = await loadSelection();
+const n = entries.length;
+---
+<Base title="The Mantelier Selection" description={`${n} restaurants across ${cities.length} cities, chosen one by one for the Mantelier Selection.`} current="selection">
+  <section class="wrap top">
+    <p class="mg-kicker">The Mantelier Selection</p>
+    <h1 class="mg-display title">Where we would send a friend.</h1>
+    <p class="lede">{n} restaurants in {cities.length} cities, chosen one by one. Not an award and not for sale: our own judgement, next to what the guides say.</p>
+  </section>
+  <section class="wrap list">
+    <ul>
+      {cities.map((c) => {
+        const mix = kinds.map((k) => ({ name: k.name, n: c.entries.filter((e) => e.kinds.some((x) => x.slug === k.slug)).length })).filter((k) => k.n > 0);
+        return (
+          <li>
+            <a href={`/selection/${c.slug}`}>
+              <span class="city">{c.name}</span>
+              <span class="mix">{mix.map((k) => `${k.name} ${k.n}`).join(' · ')}</span>
+              <span class="count">{c.entries.length}</span>
+            </a>
+          </li>
+        );
+      })}
+    </ul>
+  </section>
+</Base>
+
+<style>
+  .top { padding-top: 72px; padding-bottom: 48px; display: flex; flex-direction: column; gap: 20px; }
+  .title { font-size: clamp(48px, 7vw, 96px); line-height: 1; max-width: 14ch; text-wrap: balance; }
+  .lede { margin: 0; font-family: var(--display); font-style: italic; font-size: 22px; line-height: 1.5; color: var(--ink-soft); max-width: 44ch; }
+  .list { padding-bottom: 120px; }
+  ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--green); }
+  a { display: grid; grid-template-columns: minmax(0, 1fr) auto; grid-template-areas: 'city count' 'mix mix'; gap: 4px 24px; padding: 24px 0; border-bottom: 1px solid var(--rule); }
+  a:hover { text-decoration: none; }
+  a:hover .city { text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 1px; }
+  .city { grid-area: city; font-family: var(--display); font-size: clamp(30px, 3.6vw, 44px); line-height: 1.1; }
+  .count { grid-area: count; font-family: var(--display); font-size: 28px; color: #9E4F35; align-self: center; }
+  .mix { grid-area: mix; font-size: 14px; color: var(--ink-soft); }
+</style>

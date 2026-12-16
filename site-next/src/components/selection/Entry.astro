@@ -1,0 +1,30 @@
+---
+// One Selection restaurant in a city list: the kind of evening and the
+// street, the name, the first sentence of its text, and the price and
+// days it opens. Data attributes carry what the city page filters on.
+import { closedDays, firstSentence, lowestPrice, photoAt, priceLine, type Hours, type Kind, type Menu, type SelectionEntry } from '../../lib/selection';
+
+interface Props { e: SelectionEntry }
+const { e } = Astro.props;
+const kicker = [...e.kinds.map((k: Kind) => k.name), e.street].filter(Boolean).join(' · ');
+const facts = [priceLine(e), closedDays(e.hours)].filter(Boolean).join(' · ');
+const days = e.hours.length ? [...new Set(e.hours.map((h: Hours) => h.weekday))].join(',') : '';
+const lunch = e.hours.some((h: Hours) => h.opens.slice(0, 2) < '15') || e.menus.some((m: Menu) => m.kind === 'lunch_menu');
+---
+<li
+  class:list={['mg-entry', { 'has-photo': !!e.photo }]}
+  data-entry
+  data-kinds={e.kinds.map((k: Kind) => k.slug).join(',')}
+  data-days={days}
+  data-lunch={lunch ? '1' : ''}
+  data-price={lowestPrice(e) ?? ''}
+  data-search={[e.r.name, e.street, ...e.kinds.map((k: Kind) => k.name), e.r.cuisine, e.text].filter(Boolean).join(' ').toLowerCase()}
+>
+  {e.photo && <img class="photo" src={photoAt(e.photo.url, 512)} alt="" loading="lazy" style={`object-position:${e.photo.focusX * 100}% ${e.photo.focusY * 100}%`} />}
+  <div class="body">
+    {kicker && <p class="mg-kicker">{kicker}</p>}
+    <h3><a href={`/restaurants/${e.r.slug}`}>{e.r.name}</a></h3>
+    {firstSentence(e.text) && <p class="line">{firstSentence(e.text)}</p>}
+    {facts && <p class="facts">{facts}</p>}
+  </div>
+</li>

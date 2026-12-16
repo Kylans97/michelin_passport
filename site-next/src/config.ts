@@ -30,6 +30,8 @@ export const CONTACT_EMAIL = 'hello@mantelier.app';
  *  but leaves it out of the header until it has content (Trends, review
  *  of 2026-11-21). */
 export const SECTIONS = [
+  // The Selection leads since the home became its magazine (2026-12-16).
+  { slug: 'selection', label: 'The Selection', nav: true },
   { slug: 'events', label: 'Events', nav: true },
   { slug: 'guides', label: 'Guides', nav: true },
   { slug: 'news', label: 'News', nav: true },

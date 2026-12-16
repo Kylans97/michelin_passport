@@ -2,7 +2,9 @@
 // with the rules the app uses (lib/data/repositories/award_history_
 // repository.dart, gault_millau_ranking.dart, editorial_selection_
 // repository.dart). Only verified, factual data: no descriptive text of
-// our own, and no guide we don't hold the data for.
+// our own, and no guide we don't hold the data for. (The Selection
+// magazine adds the app's texts for Selection restaurants, decided
+// 2026-12-16: see selection.ts.)
 import { selectAll } from './supabase';
 import { slugify } from './news';
 

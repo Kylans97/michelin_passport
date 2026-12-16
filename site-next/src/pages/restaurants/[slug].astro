@@ -7,6 +7,8 @@ import { gaultMillauText, loadCatalogue, place, type Restaurant } from '../../li
 import EventRow from '../../components/EventRow.astro';
 import HideEnded from '../../components/HideEnded.astro';
 import { loadEvents } from '../../lib/events';
+import { closedDays, hoursLines, loadSelection, menuLine, priceLine } from '../../lib/selection';
+import '../../styles/magazine.css';
 
 export async function getStaticPaths() {
   const { restaurants } = await loadCatalogue();
@@ -17,6 +19,20 @@ interface Props { restaurant: Restaurant; }
 const { restaurant: r } = Astro.props;
 const [{ w50bYear }, mentions, allEvents] = await Promise.all([loadCatalogue(), loadRestaurantMentions(), loadEvents()]);
 const events = allEvents.filter((e) => e.venues.some((v) => v.href === `/restaurants/${r.slug}`));
+// A Selection restaurant reads like a magazine page: its own text (or our
+// starting text, said so), its menus and hours, and the Selection nearby.
+const { entries: selection } = await loadSelection();
+const sel = selection.find((e) => e.r.id === r.id) ?? null;
+const textParts = sel?.text ? (sel.text.match(/^.+?[.!?](\s|$)/s)?.[0] ?? sel.text).trim() : null;
+const lead = textParts;
+const rest = sel?.text && lead ? sel.text.slice(sel.text.indexOf(lead) + lead.length).trim() : null;
+const km = (a: { latitude: number | null; longitude: number | null }, b: typeof a) =>
+  a.latitude === null || a.longitude === null || b.latitude === null || b.longitude === null
+    ? Infinity
+    : Math.hypot((a.latitude - b.latitude) * 111, (a.longitude - b.longitude) * 111 * Math.cos((a.latitude * Math.PI) / 180));
+const nearby = sel
+  ? selection.filter((e) => e !== sel && e.r.city === r.city).map((e) => ({ e, d: km(r, e.r) })).filter((x) => x.d < Infinity).sort((a, b) => a.d - b.d).slice(0, 3).map((x) => x.e)
+  : [];
 const news = mentions.get(r.id) ?? [];
 
 const where = place(r);
@@ -43,11 +59,13 @@ const figure = r.stars !== null && r.stars > 0
         ? { kind: 'text' as const, big: 'Selected', label: 'Mantelier Selection' }
         : null;
 ---
-<Base title={r.name} description={description} current="guides">
+<Base title={r.name} description={description} current={sel ? "selection" : "guides"}>
   <header class="band">
     <div class="wrap inner">
       <div class="title-block">
-        <nav class="crumbs" aria-label="Breadcrumb"><a href="/guides">Guides</a></nav>
+        <nav class="crumbs" aria-label="Breadcrumb">{sel
+          ? <><a href="/selection">The Selection</a> · <a href={`/selection/${sel.citySlug}`}>{r.city}</a>{sel.kinds.length > 0 && <> · {sel.kinds.map((k) => k.name).join(' · ')}</>}</>
+          : <a href="/guides">Guides</a>}</nav>
         <h1>{r.name}</h1>
         {[r.cuisine, where].some(Boolean) && <p class="byline">{[r.cuisine, where].filter(Boolean).join(' · ')}</p>}
         {(r.hotelName || r.propertyName) && <p class="at">At {r.hotelName ?? r.propertyName}</p>}
@@ -64,6 +82,13 @@ const figure = r.stars !== null && r.stars > 0
 
   <div class="wrap layout">
     <article class="main">
+      {sel?.text && (
+        <section class="about" aria-label={`About ${r.name}`}>
+          {lead && <p class="about-lead">{lead}</p>}
+          {rest && <p class="about-rest">{rest}</p>}
+          <p class="about-by">{sel.venueAuthored ? `Written by ${r.name}.` : 'Our starting text, until the restaurant writes its own.'}</p>
+        </section>
+      )}
       <section aria-labelledby="every-guide">
         <h2 id="every-guide">Every guide</h2>
         <GuideScores restaurant={r} w50bYear={w50bYear} />
@@ -142,12 +167,43 @@ const figure = r.stars !== null && r.stars > 0
           <p class="address">{r.address}</p>
         </div>
       )}
+      {sel && sel.menus.length > 0 && (
+        <div class="detail">
+          <p class="detail-label">Menus</p>
+          <ul class="menus">{sel.menus.map((m) => { const l = menuLine(m); return <li><span>{l.name}</span><span>{l.price}</span></li>; })}</ul>
+        </div>
+      )}
+      {sel && sel.hours.length > 0 && (
+        <div class="detail">
+          <p class="detail-label">Hours</p>
+          {hoursLines(sel.hours).map((h) => <p class="hours">{h}</p>)}
+          {closedDays(sel.hours) && <p class="hours muted">{closedDays(sel.hours)}</p>}
+        </div>
+      )}
       {links.length > 0 && (
         <ul class="links">{links.map((l) => <li><a href={l.href} rel="noopener">{l.label} →</a></li>)}</ul>
       )}
       {!r.closed && <div class="cta"><SaveControls type="restaurant" id={r.id} appLabel="Add to wishlist in the app" variant="solid" /></div>}
     </aside>
   </div>
+  {nearby.length > 0 && (
+    <section class="nearby" aria-labelledby="nearby">
+      <div class="wrap nearby-inner">
+        <h2 id="nearby" class="mg-display nearby-title">Close by in the Selection</h2>
+        <ul>
+          {nearby.map((e) => (
+            <li>
+              <a href={`/restaurants/${e.r.slug}`}>
+                <span class="mg-kicker">{e.kinds.map((k) => k.name).join(' · ') || 'Mantelier Selection'}</span>
+                <span class="near-name">{e.r.name}</span>
+                <span class="near-where">{[e.street, priceLine(e)].filter(Boolean).join(' · ')}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
   {events.length > 0 && <HideEnded />}
 </Base>
 
@@ -203,6 +259,24 @@ const figure = r.stars !== null && r.stars > 0
   .muted { color: var(--ink-soft); }
 
   .event-list { border-top: 1px solid var(--green); }
+
+  .about { display: flex; flex-direction: column; gap: 22px; }
+  .about-lead { margin: 0; font-family: var(--display); font-style: italic; font-weight: 300; font-size: clamp(24px, 2.4vw, 30px); line-height: 1.4; }
+  .about-rest { margin: 0; font-size: 18px; line-height: 1.75; color: #2B3A35; max-width: 62ch; }
+  .about-by { margin: 0; font-size: 13px; color: var(--taupe); }
+  .menus li { display: flex; justify-content: space-between; gap: 16px; padding: 8px 0; border-bottom: 1px solid var(--rule); font-size: 15px; }
+  .menus li span:last-child { white-space: nowrap; }
+  .hours { margin: 4px 0 0; font-size: 15px; line-height: 1.5; }
+  .nearby { background: var(--paper); border-top: 1px solid var(--rule); }
+  .nearby-inner { max-width: 1200px; padding-top: 64px; padding-bottom: 88px; }
+  .nearby-title { font-size: 40px; margin-bottom: 28px; }
+  .nearby ul { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
+  .nearby a { display: flex; flex-direction: column; gap: 8px; border-top: 1px solid var(--green); padding-top: 18px; }
+  .nearby a:hover { text-decoration: none; }
+  .nearby a:hover .near-name { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+  .near-name { font-family: var(--display); font-size: 28px; line-height: 1.15; }
+  .near-where { font-size: 14px; color: var(--ink-soft); }
+  @media (max-width: 860px) { .nearby ul { grid-template-columns: minmax(0, 1fr); } }
 
   .news { border-top: 1px solid var(--green); }
   .news-row { display: flex; flex-direction: column; gap: 2px; padding: 18px 0; border-bottom: 1px solid var(--rule); }

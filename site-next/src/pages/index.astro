@@ -1,386 +1,248 @@
 ---
+// The home as a magazine of the Mantelier Selection (product owner,
+// 2026-12-16: "Build it" on the mockups; the magazine becomes the home,
+// the app's pitch stays at /app and as a quiet block here). One city leads,
+// the one with the most places; every number is counted from the
+// Selection at build time, never written by hand.
+//
+// Photos: a restaurant shows only a photo it gave us. The one stock photo
+// on this page is atmosphere for the cover, credited, and never placed
+// beside a restaurant's name.
 import Base from '../layouts/Base.astro';
 import AppCta from '../components/AppCta.astro';
-import ArticleCard from '../components/ArticleCard.astro';
-import GuideScores from '../components/GuideScores.astro';
 import HideEnded from '../components/HideEnded.astro';
-import { blocks, loadArticles, readingMinutes, sectionLabel } from '../lib/news';
-import { guideCount, loadCatalogue, place } from '../lib/restaurants';
 import { formatWhen, loadEvents, place as eventPlace } from '../lib/events';
+import { firstSentence, inWords, loadSelection, photoAt, priceLine } from '../lib/selection';
+import '../styles/magazine.css';
 
-// Direction B, "Keynote" (product owner, 2026-11-21): Mantelier crossed
-// with an art gallery and Apple's product pages. One idea per section,
-// large light headlines, the app shown on real screenshots. A block with
-// nothing to show is left out, never shown as a placeholder.
-
-const articles = await loadArticles();
-const lead = articles.find((a) => a.section === 'interview') ?? articles[0];
-const latest = articles.filter((a) => a !== lead).slice(0, 3);
-// The interview tile opens with the story's own first lines.
-const opening = lead ? blocks(lead.body).find((b) => b.kind === 'text')?.text ?? '' : '';
-const leadTeaser = opening.length > 150 ? `${opening.slice(0, 147).trimEnd()}…` : opening;
-
-// The next events that aren't cancelled. Spare cards ride along so that,
-// after HideEnded removes ended ones, a stale build still shows eight.
-const upcoming = (await loadEvents()).filter((e) => !e.cancelled).slice(0, 14);
-const TONES = ['green', 'card', 'claret', 'card', 'forest'] as const;
-
-// "One restaurant, every guide": the open restaurant the most guides
-// recognise, best World's 50 Best rank breaking a tie. Chosen by rule, so
-// the block changes when the guides do.
-const catalogue = await loadCatalogue();
-const featured = catalogue.restaurants
-  .filter((r) => !r.closed)
-  .sort((a, b) =>
-    guideCount(b) - guideCount(a)
-    || (a.w50bRank ?? 999) - (b.w50bRank ?? 999)
-    || (b.stars ?? 0) - (a.stars ?? 0)
-    || a.code.localeCompare(b.code))[0];
-
-// The phones show the public lookbook screenshots: demo content, never a
-// member's own data.
-const phone = (file: string, alt: string) => ({ src: `/lookbook/${file}`, alt });
-const heroPhones = [
-  phone('03_venue_top.jpg', 'A restaurant page in the Mantelier app'),
-  phone('10_passport_page.jpg', 'The Passport in the Mantelier app'),
-  phone('06_event_top.jpg', 'An event page in the Mantelier app'),
-];
+const { cities, kinds } = await loadSelection();
+const lead = cities[0];
+const others = cities.slice(1);
+const n = lead.entries.length;
+const SEASONS = ['Winter', 'Winter', 'Spring', 'Spring', 'Spring', 'Summer', 'Summer', 'Summer', 'Autumn', 'Autumn', 'Autumn', 'Winter'];
+const now = new Date();
+const issue = `The ${lead.name} issue · ${SEASONS[now.getMonth()]} ${now.getMonth() === 0 || now.getMonth() === 1 ? now.getFullYear() - 1 : now.getFullYear()}`;
+const headline = lead.name === 'Amsterdam'
+  ? `${inWords(n)} tables worth crossing the canals for.`
+  : `${inWords(n)} tables in ${lead.name} worth the trip.`;
+const kindCounts = kinds
+  .map((k) => ({ ...k, n: lead.entries.filter((e) => e.kinds.some((x) => x.slug === k.slug)).length }))
+  .filter((k) => k.n > 0);
+// The newest in the Selection, then by name: chosen by rule, so the block
+// moves when the Selection does.
+const newest = [...lead.entries].sort((a, b) => b.selectedOn.localeCompare(a.selectedOn) || a.r.name.localeCompare(b.r.name)).slice(0, 3);
+const counter = lead.entries.filter((e) => e.kinds.some((k) => k.slug === 'chefs_counter'));
+const events = (await loadEvents()).filter((e) => !e.cancelled).slice(0, 10);
+const kicker = (e: (typeof newest)[number]) => [...e.kinds.map((k) => k.name), e.street].filter(Boolean).join(' · ');
 ---
-<Base description="The best restaurants from every guide, the dinners that happen only once, and a Passport that keeps every evening you attend.">
-  <section class="hero">
-    <p class="kicker-k accent rise">Mantelier for iPhone</p>
-    <h1 class="hero-title rise d1">Discover. Plan. Attend. <em>Keep&nbsp;it.</em></h1>
-    <p class="hero-intro rise d2">The best restaurants from every guide, the dinners that happen only once, and a Passport that keeps every evening you attend.</p>
-    <div class="hero-actions rise d2">
-      <AppCta label="Download on the App Store" variant="ivory" size="large" />
-      <a class="soft-link" href="#story">See how it works</a>
+<Base description={`The Mantelier Selection: ${n} restaurants in ${lead.name}, and more across Europe, chosen one by one. With the dinners that happen only once.`}>
+  <section class="wrap hero">
+    <div class="hero-text">
+      <p class="mg-kicker">{issue}</p>
+      <h1 class="mg-display hero-title">{headline}</h1>
+      <p class="lede">Chosen one by one and kept short: places we would send a friend to. Nobody pays to be in the Selection.</p>
+      <form class="search" action={`/selection/${lead.slug}`} method="get" role="search">
+        <label for="q" class="visually-hidden">Search the Selection in {lead.name}</label>
+        <input id="q" name="q" type="search" placeholder="A restaurant, a street, a kind of evening" />
+        <a class="mg-more" href={`/selection/${lead.slug}`}>Browse all {n} →</a>
+      </form>
     </div>
-    <div class="phones rise d2" aria-hidden="false">
-      {heroPhones.map((p, i) => (
-        <div class:list={['phone', { side: i !== 1, left: i === 0, right: i === 2 }]}>
-          <img src={p.src} alt={p.alt} width="720" height="1565" loading={i === 1 ? 'eager' : 'lazy'} />
+    <figure class="cover">
+      <picture>
+        <source media="(max-width: 860px)" srcset="/magazine/cover-plate-900.jpg" />
+        <img src="/magazine/cover-plate-1600.jpg" alt="A plated dish on a dark table" width="1066" height="1600" fetchpriority="high" />
+      </picture>
+      <figcaption>Photo: Madeline Liu, Unsplash</figcaption>
+    </figure>
+  </section>
+
+  {kindCounts.length > 0 && (
+    <nav class="kinds" aria-label="The kind of evening">
+      <div class="wrap kinds-inner">
+        <span class="mg-label">The kind of evening</span>
+        <div class="mg-chips">
+          {kindCounts.map((k) => <a class="mg-chip" href={`/selection/${lead.slug}?kind=${k.slug}`}>{k.name} <span class="n">{k.n}</span></a>)}
         </div>
+      </div>
+    </nav>
+  )}
+
+  <section class="wrap block">
+    <div class="block-head">
+      <h2 class="mg-display h2">New in the Selection</h2>
+      <a class="mg-more" href={`/selection/${lead.slug}`}>The whole Selection →</a>
+    </div>
+    <div class="mg-picks">
+      {newest.map((e) => (
+        <article class="mg-pick">
+          {e.photo && <img src={photoAt(e.photo.url, 1024)} alt="" loading="lazy" style={`object-position:${e.photo.focusX * 100}% ${e.photo.focusY * 100}%`} />}
+          {kicker(e) && <p class="mg-kicker">{kicker(e)}</p>}
+          <h3><a href={`/restaurants/${e.r.slug}`}>{e.r.name}</a></h3>
+          {firstSentence(e.text, 200) && <p class="line">{firstSentence(e.text, 200)}</p>}
+          {priceLine(e) && <p class="facts">{priceLine(e)}</p>}
+        </article>
       ))}
     </div>
   </section>
 
-  {upcoming.length > 0 && (
-    <section class="coming" data-events-scope aria-labelledby="coming-up">
-      <div class="wrap k-wrap head">
-        <div>
-          <p class="kicker-k claret">Coming up</p>
-          <h2 class="headline" id="coming-up">Dinners that happen only once.</h2>
-        </div>
-        <a class="more" href="/events">All events</a>
+  {counter.length >= 3 && (
+    <section class="wrap block split">
+      <div>
+        <p class="mg-label">The short list</p>
+        <h2 class="mg-display h2 tight">Where to sit at the counter</h2>
+        <p class="sub">{inWords(counter.length)} places in {lead.name} where the chef hands it to you.</p>
       </div>
-      <ul class="cards" data-home-events>
-        {upcoming.map((e, i) => {
+      <ol class="short">
+        {counter.slice(0, 6).map((e, i) => (
+          <li>
+            <span class="no">{String(i + 1).padStart(2, '0')}</span>
+            <span class="what">
+              <a href={`/restaurants/${e.r.slug}`} class="name">{e.r.name}</a>
+              {firstSentence(e.text, 150) && <span class="why">{firstSentence(e.text, 150)}</span>}
+            </span>
+            <span class="where">{[e.street, priceLine(e)].filter(Boolean).join(' · ')}</span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  )}
+
+  {events.length > 0 && (
+    <section class="events" data-events-scope aria-labelledby="coming-up">
+      <div class="wrap block-head">
+        <div>
+          <p class="mg-kicker">Coming up</p>
+          <h2 class="mg-display h2" id="coming-up">Dinners that happen only once</h2>
+        </div>
+        <a class="mg-more" href="/events">All events →</a>
+      </div>
+      <ul class="wrap ev-list" data-home-events>
+        {events.map((e) => {
           const host = e.venues.find((v) => v.roles.includes('host'));
           const where = [host?.name ?? e.venueName, eventPlace(e)].filter(Boolean).join(', ');
           return (
-            <li class={`ev ${TONES[i % TONES.length]}`} data-end-date={e.endDate} data-tz={e.timezone ?? 'Europe/Amsterdam'}>
+            <li data-end-date={e.endDate} data-tz={e.timezone ?? 'Europe/Amsterdam'}>
               <a href={`/events/${e.slug}`}>
-                <span class="ev-type">{e.type}</span>
-                <span class="ev-name">{e.name}</span>
                 <span class="ev-when">{formatWhen(e)}</span>
-                {where && <span class="ev-where">{where}</span>}
+                <span class="ev-name">{e.name}</span>
+                <span class="ev-where">{[e.type, where].filter(Boolean).join(' · ')}</span>
               </a>
             </li>
           );
         })}
       </ul>
-      <p class="wrap k-wrap note" data-events-empty hidden>We add new events every week.</p>
-      <p class="wrap k-wrap note">Times are local to each event. We add new events every week.</p>
+      <p class="wrap ev-note">Times are local to each event.</p>
     </section>
   )}
 
-  <section class="concierge" aria-labelledby="concierge">
-    <div class="wrap k-wrap">
-      <div class="concierge-card">
-        <p class="kicker-k forest">Concierge</p>
-        <h2 class="headline" id="concierge">Where shall we go?</h2>
-        <p class="lede">Tell us the occasion, the day and how many guests you are with. We suggest five places, with that day’s hours and the menu price, and you book on their own page.</p>
-        <a class="ask-button" href="/concierge">Ask the concierge</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="story" id="story" aria-label="How the app works">
-    <div class="wrap k-wrap story-grid">
-      <div class="story-phone">
-        <div class="phone big">
-          <img src="/lookbook/15_stamps.jpg" alt="A Passport page with three stamps" width="720" height="1565" loading="lazy" />
+  {others.length > 0 && (
+    <section class="cities">
+      <div class="wrap cities-inner">
+        <div>
+          <p class="mg-kicker on-green">Other cities</p>
+          <h2 class="mg-display h2">The Selection travels with you.</h2>
         </div>
-      </div>
-      <div class="steps">
-        <div class="step">
-          <p class="kicker-k accent">Follow</p>
-          <h2 class="headline">Follow the venues you love.</h2>
-          <p>Hear the moment they announce a four hands dinner, a guest chef or an evening with a winemaker.</p>
-        </div>
-        <div class="step">
-          <p class="kicker-k accent">Plan</p>
-          <h2 class="headline">Plan it together.</h2>
-          <p>See which friends are going, invite them along, and plan the whole trip on one shared map.</p>
-        </div>
-        <div class="step">
-          <p class="kicker-k accent">Passport</p>
-          <h2 class="headline">Keep every evening.</h2>
-          <p>Every starred or World’s 50 Best restaurant, every stay, journey and estate visit becomes a stamp in your Passport, with your scores, notes, photos and the wines you drank. Every other table is kept in Visited. A stamp from an event only appears once you have actually been there.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  {featured && (
-    <section class="guides" aria-labelledby="every-guide">
-      <div class="wrap k-wrap centre">
-        <p class="kicker-k forest">Guides</p>
-        <h2 class="headline" id="every-guide">See what every guide says.</h2>
-        <p class="lede">MICHELIN, The World’s 50 Best, Gault&amp;Millau and our own Selection each judge in their own way. On every restaurant page you see them together.</p>
-        <div class="compare">
-          <p class="compare-name"><a href={`/restaurants/${featured.slug}`}>{featured.name}</a></p>
-          <p class="compare-place">{place(featured)}</p>
-          <GuideScores restaurant={featured} w50bYear={catalogue.w50bYear} />
-          <a class="more" href="/guides">Compare every guide</a>
-        </div>
+        <ul>{others.map((c) => <li><a href={`/selection/${c.slug}`}>{c.name}</a><span>{c.entries.length}</span></li>)}</ul>
       </div>
     </section>
   )}
 
-  <section class="wine" aria-labelledby="wine">
-    <div class="wrap k-wrap wine-grid">
-      <div class="wine-text">
-        <p class="kicker-k blush">Wine</p>
-        <h2 class="headline" id="wine">Know what is in your glass.</h2>
-        <p>Tap a region on the globe to see its grapes and what they become there. Handed a wine list? Search a region, an appellation or a grape and find out where it comes from.</p>
-        <p>Keep what you drank in your Cellar, next to the evening it belonged to, and see on My wines every region your glass has come from.</p>
-        <AppCta label="Open the globe in the app" variant="on-green" />
-      </div>
-      <svg class="globe" viewBox="0 0 440 440" role="img" aria-label="A globe with wine regions marked across Europe">
-        <defs>
-          <radialGradient id="globe-fill" cx="38%" cy="32%" r="75%">
-            <stop offset="0%" stop-color="#8A4049" />
-            <stop offset="100%" stop-color="#4A1F26" />
-          </radialGradient>
-        </defs>
-        <circle cx="220" cy="220" r="200" fill="url(#globe-fill)" />
-        <g fill="none" stroke="rgba(244,240,231,0.16)">
-          <ellipse cx="220" cy="220" rx="70" ry="200" />
-          <ellipse cx="220" cy="220" rx="135" ry="200" />
-          <ellipse cx="220" cy="220" rx="200" ry="66" />
-          <ellipse cx="220" cy="140" rx="176" ry="48" />
-          <ellipse cx="220" cy="300" rx="176" ry="48" />
-        </g>
-        <g fill="#F4F0E7" font-family="Hanken Grotesk, sans-serif" font-size="12">
-          <circle cx="206" cy="140" r="6" /><text x="216" y="128">Champagne</text>
-          <circle cx="238" cy="128" r="5" /><text x="248" y="118">Mosel</text>
-          <circle cx="214" cy="164" r="5" /><text x="140" y="176">Bourgogne</text>
-          <circle cx="250" cy="182" r="5" /><text x="262" y="186">Piemonte</text>
-          <circle cx="176" cy="200" r="5" /><text x="112" y="214">Bordeaux</text>
-          <circle cx="168" cy="228" r="5" /><text x="128" y="250">Rioja</text>
-        </g>
-        <circle cx="206" cy="140" r="16" fill="none" stroke="#F4F0E7" />
-      </svg>
+  <section class="wrap close">
+    <div class="close-text">
+      <h2 class="mg-display h2">Keep the ones you loved.</h2>
+      <p class="sub">With a free Mantelier account you save places, follow the venues you love, hear first about their dinners and keep every evening in your Passport. On the web and in the app.</p>
+    </div>
+    <div class="close-actions">
+      <a class="solid" href="/account/sign-in" data-close-account>Make an account</a>
+      <a class="soft" href="/concierge">Or ask the concierge</a>
     </div>
   </section>
 
-  <section class="more-section" aria-labelledby="and-more">
-    <div class="wrap k-wrap">
-      <h2 class="headline centre-text" id="and-more">Also in the app.</h2>
-      <div class="bento">
-        <div class="tile forest-tile">
-          <p class="kicker-k accent">Plan</p>
-          <p class="tile-title">Save places for later.</p>
-          <p class="tile-text">Choose the month you would like to go, and get a reminder the day before bookings open.</p>
-        </div>
-        <div class="tile card-tile">
-          <p class="kicker-k forest">Friends</p>
-          <p class="tile-title">Friends, groups and lists.</p>
-          <p class="tile-text">See where friends have been, share places and wines in a small group, and send a list of favourites to anyone by link. You decide what they see.</p>
-        </div>
-        {lead && (
-          <a class="tile green-tile" href={`/news/${lead.slug}`}>
-            <p class="kicker-k accent">{lead.section === 'interview' ? 'Behind the pass' : sectionLabel(lead.section)} · {readingMinutes(lead.body)} min read</p>
-            <p class="tile-title">{lead.shortTitle}</p>
-            {leadTeaser && <p class="tile-text">{leadTeaser}</p>}
-            <span class="tile-go">Read {lead.section === 'interview' ? 'the interview' : 'the story'}</span>
-          </a>
-        )}
-      </div>
+  <section class="app">
+    <div class="wrap app-inner">
+      <p><strong>Mantelier for iPhone.</strong> The Selection, every guide and your Passport in your pocket.</p>
+      <AppCta label="Get the app" variant="outline" />
     </div>
   </section>
-
-  {latest.length > 0 && (
-    <section class="latest" aria-labelledby="latest">
-      <div class="wrap k-wrap">
-        <div class="head">
-          <h2 class="headline small" id="latest">Latest</h2>
-          <a class="more" href="/news">All stories</a>
-        </div>
-        <div class="grid3">{latest.map((a) => <ArticleCard article={a} />)}</div>
-      </div>
-    </section>
-  )}
-
-  <section class="close flush-end">
-    <h2 class="close-title">Start your own journey.</h2>
-    <AppCta label="Download on the App Store" variant="ivory" size="large" />
-    <p class="close-note">Free · For iPhone</p>
-  </section>
-
-  <HideEnded />
-  <script is:inline>
-    // Eight cards at most, counted after ended ones are hidden.
-    document.querySelectorAll('[data-home-events] > li:not([hidden])').forEach((li, i) => { if (i >= 8) li.hidden = true; });
-  </script>
+  {events.length > 0 && <HideEnded />}
 </Base>
 
+<script>
+  // A signed-in member doesn't need asking to make an account.
+  import { peek } from '../lib/account/peek';
+  const link = document.querySelector<HTMLAnchorElement>('[data-close-account]');
+  if (link && peek() === 'signed-in') { link.textContent = 'Your Mantelier'; link.href = '/account'; }
+</script>
+
 <style>
-  .k-wrap { max-width: 1200px; }
-  .centre { text-align: center; }
-  .centre-text { text-align: center; }
-  .accent { color: var(--on-green-accent); }
-  .claret { color: var(--claret); }
-  .forest { color: var(--forest); }
-  .blush { color: var(--on-claret-accent); }
-  .more { font-size: 17px; color: var(--forest); }
-  .note { font-size: 14px; color: var(--ink-soft); margin-top: 20px; margin-bottom: 0; }
+  .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .hero { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 56px; padding-top: 64px; padding-bottom: 64px; align-items: center; }
+  .hero-text { display: flex; flex-direction: column; gap: 26px; min-width: 0; }
+  .hero-title { font-size: clamp(52px, 7.4vw, 108px); line-height: 0.98; letter-spacing: -0.025em; text-wrap: balance; }
+  .lede { margin: 0; font-family: var(--display); font-style: italic; font-size: 22px; line-height: 1.5; color: var(--ink-soft); max-width: 36ch; }
+  .search { display: flex; align-items: center; gap: 16px; max-width: 580px; border-bottom: 1.5px solid var(--green); padding-bottom: 10px; flex-wrap: wrap; }
+  .search input { flex: 1 1 240px; border: 0; background: transparent; font: inherit; font-size: 18px; color: var(--green); outline: none; padding: 6px 0; min-width: 0; }
+  .search input::placeholder { color: var(--taupe); }
+  .cover { margin: 0; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+  .cover img { width: 100%; aspect-ratio: 4 / 5; max-height: calc(100vh - 190px); min-height: 420px; object-fit: cover; border-radius: 4px; }
+  .cover figcaption { font-size: 12px; color: var(--taupe); }
 
-  /* Hero */
-  .hero { background: var(--green); color: var(--ivory); text-align: center; padding: 112px var(--gutter) 0; overflow: hidden; }
-  .hero-title {
-    font-family: var(--display); font-weight: 300; margin: 0 auto; max-width: 15ch;
-    font-size: clamp(48px, 7.6vw, 116px); line-height: 0.98; letter-spacing: -0.025em;
-  }
-  .hero-title em { color: var(--on-green-accent); }
-  .hero-intro { margin: 28px auto 0; max-width: 40ch; font-size: 21px; line-height: 1.5; color: var(--on-green-muted); }
-  .hero-actions { display: flex; justify-content: center; align-items: center; gap: 24px; flex-wrap: wrap; margin-top: 36px; }
-  .soft-link { font-size: 16px; color: var(--on-green-accent); }
-  .phones { display: flex; justify-content: center; align-items: flex-end; gap: 28px; margin-top: 88px; }
-  .phone { width: 300px; border-radius: 46px; padding: 10px; background: #0B1A16; box-shadow: 0 60px 120px -40px rgba(0, 0, 0, 0.6); position: relative; z-index: 1; }
-  .phone img { width: 100%; height: auto; border-radius: 37px; }
-  .phone.side { width: 250px; border-radius: 40px; padding: 9px; z-index: 0; }
-  .phone.side img { border-radius: 32px; }
-  .phone.left { transform: translateY(70px) rotate(-3deg); }
-  .phone.right { transform: translateY(70px) rotate(3deg); }
+  .kinds { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); background: var(--paper); }
+  .kinds-inner { display: flex; align-items: center; gap: 20px; padding-top: 18px; padding-bottom: 18px; flex-wrap: wrap; }
 
-  @keyframes rise { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: none; } }
-  .rise { animation: rise 1.1s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
-  .d1 { animation-delay: 0.15s; }
-  .d2 { animation-delay: 0.3s; }
-  @media (prefers-reduced-motion: reduce) { .rise { animation: none; } }
+  .block { padding-top: 88px; padding-bottom: 24px; }
+  .block-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-bottom: 36px; }
+  .h2 { font-size: clamp(36px, 4.4vw, 54px); line-height: 1.05; }
+  .tight { margin-top: 12px; }
+  .sub { margin: 16px 0 0; font-size: 17px; line-height: 1.6; color: var(--ink-soft); max-width: 46ch; }
 
-  /* Coming up */
-  .coming { background: var(--ivory); padding: 128px 0 112px; }
-  .head { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; }
-  .coming .headline { max-width: 14ch; }
-  .cards {
-    --edge: max(var(--gutter), calc((100vw - 1200px) / 2 + var(--gutter)));
-    list-style: none; margin: 48px auto 0; padding: 8px var(--edge) 24px; scroll-padding-inline: var(--edge);
-    display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin;
-  }
-  .ev { flex: 0 0 300px; scroll-snap-align: start; border-radius: 26px; }
-  .ev a { display: flex; flex-direction: column; gap: 10px; min-height: 380px; padding: 30px; box-sizing: border-box; height: 100%; }
-  .ev a:hover { text-decoration: none; }
-  .ev a:hover .ev-name { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
-  .ev-type { font-size: 13px; font-weight: 600; }
-  .ev-name { font-family: var(--display); font-size: 30px; line-height: 1.1; }
-  .ev-when { margin-top: auto; font-size: 15px; }
-  .ev-where { font-size: 14px; opacity: 0.75; }
-  .ev.green { background: var(--green); color: var(--ivory); }
-  .ev.forest { background: var(--forest); color: var(--ivory); }
-  .ev.claret { background: var(--claret); color: var(--ivory); }
-  .ev.card { background: var(--card); color: var(--green); }
-  .ev.green .ev-type, .ev.forest .ev-type { color: var(--on-green-accent); }
-  .ev.claret .ev-type { color: var(--on-claret-accent); }
-  .ev.card .ev-type { color: var(--claret); }
-  .ev.card .ev-where { color: var(--ink-soft); opacity: 1; }
+  .split { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 48px; align-items: start; padding-bottom: 32px; }
+  .short { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--green); }
+  .short li { display: grid; grid-template-columns: 52px minmax(0, 1fr) auto; gap: 16px; align-items: baseline; padding: 20px 0; border-bottom: 1px solid var(--rule); }
+  .no { font-family: var(--display); font-size: 22px; color: #9E4F35; }
+  .what { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  .name { font-family: var(--display); font-size: 28px; line-height: 1.15; }
+  .why { font-size: 14px; color: var(--ink-soft); line-height: 1.5; }
+  .where { font-size: 14px; color: var(--taupe); text-align: right; }
 
-  /* The Passport story: the phone holds still while the steps scroll by. */
-  .story { background: var(--deep); color: var(--ivory); padding: 140px 0; }
-  .story-grid { display: flex; gap: 80px; align-items: flex-start; max-width: 1100px; }
-  .story-phone { position: sticky; top: 96px; flex: 0 0 320px; }
-  .phone.big { background: #050D0B; }
-  .steps { flex: 1 1 400px; display: flex; flex-direction: column; gap: 200px; padding: 80px 0; }
-  .step { max-width: 460px; }
-  .step .headline { font-size: clamp(36px, 4vw, 56px); }
-  .step p:not(.kicker-k) { margin: 16px 0 0; font-size: 19px; line-height: 1.55; color: var(--on-green-muted); }
+  .events { padding-top: 88px; padding-bottom: 40px; }
+  .events .block-head { margin-bottom: 20px; }
+  .ev-list { list-style: none; margin: 0 auto; padding-top: 0; padding-bottom: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; }
+  .ev-list li { border-top: 1px solid var(--rule); }
+  .ev-list a { display: grid; gap: 4px; padding: 18px 0; }
+  .ev-list a:hover { text-decoration: none; }
+  .ev-list a:hover .ev-name { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+  .ev-when { font-size: 13px; color: #9E4F35; font-weight: 600; letter-spacing: 0.02em; }
+  .ev-name { font-family: var(--display); font-size: 24px; line-height: 1.2; }
+  .ev-where { font-size: 14px; color: var(--ink-soft); }
+  .ev-note { font-size: 13px; color: var(--taupe); margin-top: 16px; }
 
-  /* Guides */
-  .concierge { background: var(--ivory); padding: 0 0 128px; }
-  .hero + .concierge { padding-top: 112px; }
-  .concierge-card { background: var(--card); border-radius: 32px; padding: 88px 40px; text-align: center; }
-  .concierge-card .headline { max-width: 20ch; margin: 0 auto; }
-  .ask-button { display: inline-block; margin-top: 36px; background: var(--green); color: var(--ivory); border-radius: 999px; padding: 16px 30px; font-size: 16px; font-weight: 600; }
-  .ask-button:hover { text-decoration: none; background: var(--forest); }
-  .guides { background: var(--ivory); padding: 140px 0; }
-  .guides .headline { max-width: 16ch; margin: 0 auto; }
-  .lede { margin: 22px auto 0; max-width: 44ch; font-size: 19px; line-height: 1.55; color: var(--ink-soft); }
-  .compare { max-width: 1000px; margin: 64px auto 0; background: var(--card); border-radius: 28px; padding: 48px 32px 36px; display: flex; flex-direction: column; gap: 0; }
-  .compare-name { margin: 0; font-family: var(--display); font-size: clamp(34px, 3.6vw, 48px); line-height: 1.1; }
-  .compare-place { margin: 6px 0 32px; font-size: 15px; color: var(--ink-soft); }
-  .compare .more { margin-top: 28px; }
+  .cities { background: var(--green); color: var(--ivory); margin-top: 72px; }
+  .cities-inner { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 48px; padding-top: 80px; padding-bottom: 80px; }
+  .on-green { color: #D9967C; margin-bottom: 14px; }
+  .cities ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 32px; align-content: start; }
+  .cities li { display: flex; justify-content: space-between; align-items: baseline; padding: 14px 0; border-bottom: 1px solid var(--on-green-rule); font-family: var(--display); font-size: 26px; }
+  .cities li span { font-family: var(--body); font-size: 14px; color: var(--on-green-muted); }
 
-  /* Wine */
-  .wine { background: var(--claret); color: var(--ivory); padding: 140px 0; }
-  .wine-grid { display: flex; flex-wrap: wrap; gap: 64px; align-items: center; justify-content: center; }
-  .wine-text { flex: 1 1 380px; max-width: 480px; display: flex; flex-direction: column; gap: 20px; align-items: flex-start; }
-  .wine-text p:not(.kicker-k) { margin: 0; font-size: 19px; line-height: 1.55; color: rgba(244, 240, 231, 0.8); }
-  .globe { width: min(480px, 100%); height: auto; }
+  .close { display: flex; justify-content: space-between; align-items: flex-end; gap: 40px; flex-wrap: wrap; padding-top: 88px; padding-bottom: 88px; }
+  .close-text { max-width: 640px; }
+  .close-actions { display: flex; align-items: center; gap: 24px; flex-wrap: wrap; }
+  .solid { background: var(--green); color: var(--ivory); border-radius: 999px; padding: 15px 30px; font-size: 15px; font-weight: 600; }
+  .solid:hover { text-decoration: none; background: var(--forest); }
+  .soft { font-size: 15px; text-decoration: underline; text-underline-offset: 3px; }
 
-  /* And there is more */
-  .more-section { background: var(--ivory); padding: 140px 0 72px; }
-  .bento { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 40px; }
-  .tile { border-radius: 28px; padding: 40px; min-height: 300px; display: flex; flex-direction: column; gap: 12px; box-sizing: border-box; }
-  .tile p { margin: 0; }
-  .tile-title { font-family: var(--display); font-size: 34px; line-height: 1.1; }
-  .tile-title + .tile-text { margin-top: 4px; }
-  .tile-text { font-size: 16px; line-height: 1.55; }
-  .tile-go { margin-top: auto; padding-top: 12px; font-size: 14px; color: var(--on-green-accent); }
-  a.tile:hover { text-decoration: none; }
-  a.tile:hover .tile-title { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
-  .forest-tile { background: var(--forest); color: var(--ivory); }
-  .forest-tile .tile-text, .green-tile .tile-text { color: var(--on-green-muted); }
-  .card-tile { background: var(--card); }
-  .card-tile .tile-text { color: var(--ink-soft); }
-  .green-tile { background: var(--green); color: var(--ivory); }
+  .app { border-top: 1px solid var(--rule); }
+  .app-inner { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; padding-top: 28px; padding-bottom: 28px; }
+  .app p { margin: 0; font-size: 16px; color: var(--ink-soft); }
+  .app strong { color: var(--green); font-weight: 600; }
 
-  /* Latest */
-  .latest { background: var(--ivory); padding: 72px 0 140px; }
-  .latest .head { padding-bottom: 14px; border-bottom: 1px solid var(--rule); margin-bottom: 24px; }
-  .headline.small { font-size: clamp(32px, 3.6vw, 48px); }
-  .grid3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-
-  /* Close */
-  .close { background: var(--green); color: var(--ivory); text-align: center; padding: 160px var(--gutter); display: flex; flex-direction: column; align-items: center; gap: 36px; }
-  .close-title { font-family: var(--display); font-weight: 300; font-size: clamp(44px, 6.4vw, 96px); line-height: 1; letter-spacing: -0.02em; margin: 0; max-width: 14ch; }
-  .close-note { margin: -18px 0 0; font-size: 14px; color: var(--on-green-muted); }
-
-  @media (max-width: 900px) {
-    .story-grid { flex-direction: column; align-items: center; gap: 40px; }
-    .story-phone { position: static; flex: 0 0 auto; }
-    .steps { gap: 64px; padding: 0; }
-    .bento, .grid3 { grid-template-columns: minmax(0, 1fr); }
-  }
-  @media (max-width: 760px) {
-    .hero { padding-top: 64px; }
-    .hero-intro { font-size: 17px; }
-    .phones { margin-top: 48px; margin-bottom: -120px; }
-    .phone.side { display: none; }
-    .phone { width: 240px; border-radius: 38px; padding: 8px; }
-    .phone img { border-radius: 31px; }
-    .coming { padding: 160px 0 64px; }
-    .ev { flex-basis: 260px; }
-    .ev a { min-height: 300px; padding: 24px; }
-    .ev-name { font-size: 26px; }
-    .story, .guides, .wine, .more-section { padding: 72px 0; }
-    .concierge { padding: 0 0 72px; }
-    .concierge-card { padding: 56px 24px; border-radius: 24px; }
-    .story-phone .phone { width: 220px; }
-    .compare { padding: 28px 16px; border-radius: 24px; }
-    .tile { min-height: 0; padding: 28px; }
-    .latest { padding: 32px 0 72px; }
-    .close { padding: 80px var(--gutter); }
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: minmax(0, 1fr); gap: 32px; padding-top: 44px; }
+    .cover img { aspect-ratio: 4 / 3; }
+    .split, .cities-inner { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+    .ev-list { grid-template-columns: minmax(0, 1fr); }
+    .short li { grid-template-columns: 40px minmax(0, 1fr); }
+    .where { grid-column: 2; text-align: left; }
+    .cities ul { grid-template-columns: minmax(0, 1fr); }
   }
 </style>
