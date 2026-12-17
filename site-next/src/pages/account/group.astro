@@ -1,0 +1,435 @@
+---
+// One group, as the app's group_screen.dart: what members shared (thirty
+// at a time), the group's lists, the challenges reached together, and
+// who is in it; Invite friends, Mute, Edit, Leave and Delete. Someone
+// invited sees what the group is and answers first. Every call is one of
+// the app's SECURITY DEFINER RPCs (20261102130000, 20261102320000).
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import Confirm from '../../components/account/Confirm.astro';
+import '../../styles/account.css';
+import '../../styles/plans.css';
+import '../../styles/together.css';
+---
+<Base title="Group" description="A group on Mantelier." noindex>
+  <PageHeader eyebrow='<a href="/account/groups">Groups</a>' title="Group" />
+
+  <div class="wrap account-body">
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-error hidden>This group could not be loaded. Please try again.</p>
+    <p class="notice ok" data-done hidden></p>
+
+    <div data-invited hidden>
+      <p class="help" data-invited-by></p>
+      <h2 class="eyebrow">In the group</h2>
+      <ul class="saved-list people" data-invited-members></ul>
+      <p class="help explainer">Members see what is shared in the group: places, events, evenings and wines, and the group's lists. Nothing of yours enters it unless you share it.</p>
+      <div class="actions">
+        <button type="button" class="button" data-join>Join the group</button>
+        <button type="button" class="button quiet" data-decline>Decline</button>
+      </div>
+    </div>
+
+    <div data-member hidden>
+      <p class="description" data-description hidden></p>
+      <div class="actions" data-menu></div>
+      <div class="tg-tabs" role="tablist">
+        <button type="button" role="tab" aria-selected="true" data-tab="shared">Shared</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="lists">Lists</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="challenges">Challenges</button>
+        <button type="button" role="tab" aria-selected="false" data-tab="members">Members</button>
+      </div>
+
+      <section data-panel="shared">
+        <ul class="tg-posts" data-posts></ul>
+        <p class="empty" data-posts-empty hidden>Nothing shared yet. Open a restaurant, an event or one of your visits and choose Share to a group.</p>
+        <button type="button" class="button quiet more" data-posts-more hidden>Show older</button>
+      </section>
+
+      <section data-panel="lists" hidden>
+        <div class="pl-head">
+          <p class="help">Lists everyone in the group can add to.</p>
+          <button type="button" class="button" data-new-list>New list</button>
+        </div>
+        <ul class="pl-rows" data-lists></ul>
+      </section>
+
+      <section data-panel="challenges" hidden>
+        <p class="help">Reached together. Every visit shared here counts, by its date.</p>
+        <ul class="tg-challenges" data-challenges></ul>
+        <p class="empty" data-challenges-empty hidden>Group challenges will appear here.</p>
+      </section>
+
+      <section data-panel="members" hidden>
+        <ul class="pl-rows" data-members></ul>
+        <button type="button" class="button quiet more" data-invite-open-2>Invite friends</button>
+      </section>
+    </div>
+  </div>
+
+  <dialog class="pl-dialog" data-edit>
+    <form class="pl-dialog-body" method="dialog" data-edit-form>
+      <h2 data-edit-title>Edit group</h2>
+      <div class="field">
+        <label for="e-name">Name</label>
+        <input id="e-name" required data-edit-name>
+      </div>
+      <div class="field">
+        <label for="e-desc">Description (optional)</label>
+        <textarea id="e-desc" rows="3" data-edit-desc></textarea>
+      </div>
+      <p class="notice error" data-edit-error hidden></p>
+      <div class="confirm-actions">
+        <button type="button" class="button quiet" data-edit-cancel>Cancel</button>
+        <button type="submit" class="button" data-edit-save>Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="pl-dialog" data-invite>
+    <form class="pl-dialog-body" method="dialog" data-invite-form>
+      <h2>Invite friends</h2>
+      <p>They join once they accept.</p>
+      <div class="pl-pick" data-invite-list></div>
+      <p class="help" data-invite-empty hidden></p>
+      <p class="notice error" data-invite-error hidden></p>
+      <div class="confirm-actions">
+        <button type="button" class="button quiet" data-invite-cancel>Cancel</button>
+        <button type="submit" class="button" data-invite-send disabled>Invite</button>
+      </div>
+    </form>
+  </dialog>
+  <Confirm />
+</Base>
+
+<style>
+  .description { font-size: 18px; line-height: 1.5; color: var(--green); max-width: 62ch; margin: 0 0 8px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 18px; }
+  .explainer { max-width: 62ch; margin-top: 18px; }
+  .people { max-width: 1200px; margin-top: 8px; }
+  .more { margin-top: 18px; }
+  [data-done] { max-width: 620px; margin-bottom: 16px; }
+  .confirm-actions { display: flex; justify-content: flex-end; gap: 12px; }
+</style>
+
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { catalogue, el } from '../../lib/account/catalogue';
+  import { confirmDialog } from '../../lib/account/confirm';
+  import { button, memberRow } from '../../lib/account/people';
+  import { avatarUrls, loadFriends } from '../../lib/account/social';
+  import {
+    GROUP_DESCRIPTION_MAX, GROUP_NAME_MAX, createGroupList, deleteGroup, deleteGroupPost, doneTogether, groupChallenges, groupFeed, groupLists,
+    inviteToGroup, leaveGroup, loadGroup, periodLabel, postPhotos, removeGroupMember, respondToGroup, ring, serverText, setGroupMuted,
+    shortDate, updateGroup, POSTS_PER_PAGE, type Group, type Post,
+  } from '../../lib/account/together';
+  import { formatDateRange } from '../../lib/event-dates';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+  const id = new URLSearchParams(location.search).get('id') ?? '';
+  let group: Group;
+  let me = '';
+  let oldest: string | null = null;
+
+  const done = (text: string) => { $('[data-done]').textContent = text; $('[data-done]').hidden = false; };
+  const fail = (err: unknown) => { done(serverText(err, 'That did not work. Please try again.')); };
+
+  // ── Shared ──
+
+  const stars = (n: number | null | undefined) => (n && n > 0 ? '★'.repeat(n) : null);
+  const keys = (n: number | null | undefined) => (n && n > 0 ? `${n} MICHELIN Key${n > 1 ? 's' : ''}` : null);
+
+  async function postCard(p: Post, photos: Map<string, string>, cat: Awaited<ReturnType<typeof catalogue>>): Promise<HTMLLIElement> {
+    const li = el('li', 'tg-post');
+    const head = el('div', 'tg-post-head');
+    head.append(el('span', undefined, `${p.authorName ?? 'A member'} · ${shortDate(p.createdAt.slice(0, 10))}`));
+    if (p.canDelete) {
+      const x = el('button', 'pl-x', '×');
+      x.type = 'button';
+      x.title = 'Remove from the group';
+      x.setAttribute('aria-label', 'Remove from the group');
+      x.addEventListener('click', async () => {
+        if (!(await confirmDialog('Remove this from the group?', 'It disappears for everyone in the group.', 'Remove'))) return;
+        try { await deleteGroupPost(p.id); li.remove(); } catch (err) { fail(err); }
+      });
+      head.append(x);
+    }
+    li.append(head);
+    const s = p.subject;
+    const title = el('p', 'tg-post-title');
+    const sub = el('p', 'tg-post-sub');
+    const titled = (name: string, href: string | null) => { if (href) { const a = el('a', undefined, name); a.href = href; title.append(a); } else title.textContent = name; };
+    let kind = '';
+    if (p.kind === 'restaurant' || p.kind === 'hotel') {
+      kind = p.kind === 'hotel' ? 'Hotel' : 'Restaurant';
+      const slug = p.kind === 'restaurant' && s.entity_id ? cat.r[s.entity_id]?.[0] : null;
+      titled(s.name ?? 'A place', slug ? `/restaurants/${slug}` : null);
+      const award = p.kind === 'hotel' ? keys(s.michelin_keys) : stars(s.michelin_stars);
+      if (award) sub.append(el('span', 'gold', award), ' ');
+      sub.append(s.city ?? '');
+    } else if (p.kind === 'event') {
+      kind = 'Event';
+      const ev = s.event_id ? cat.e[s.event_id] : null;
+      titled(s.name ?? 'An event', ev ? `/events/${ev[0]}` : null);
+      sub.append([s.cancelled ? 'Cancelled' : null, s.start_date ? formatDateRange({ startDate: s.start_date, endDate: s.end_date ?? s.start_date }) : null, s.venue_name, s.city].filter(Boolean).join(' · '));
+    } else if (p.kind === 'visit') {
+      kind = s.entity_type === 'hotel' ? 'A stay' : 'A visit';
+      const slug = s.entity_type === 'restaurant' && s.entity_id ? cat.r[s.entity_id]?.[0] : null;
+      titled(s.venue_name ?? 'A visit', slug ? `/restaurants/${slug}` : null);
+      sub.append([s.visited_on ? shortDate(s.visited_on) : null, typeof s.rating === 'number' ? `${Number(s.rating.toFixed(1))}/10` : null].filter(Boolean).join(' · '));
+    } else if (p.kind === 'wine') {
+      kind = 'A wine';
+      titled([s.producer, s.wine_name].filter(Boolean).join(', ') || 'A wine', null);
+      sub.append([s.non_vintage ? 'NV' : s.vintage, s.venue_name ?? s.place, s.drunk_on ? shortDate(s.drunk_on) : null].filter(Boolean).join(' · '));
+    }
+    li.append(el('p', 'tg-post-kind', kind), title, sub);
+    if (p.kind === 'visit' && s.visit_note) li.append(el('p', 'tg-post-note', s.visit_note));
+    if (p.kind === 'wine' && s.tasting_note) li.append(el('p', 'tg-post-note', s.tasting_note));
+    if (p.note) li.append(el('p', 'tg-post-note', p.note));
+    const urls = p.photoPaths.map((x) => photos.get(x)).filter((x): x is string => !!x);
+    if (urls.length) {
+      const grid = el('div', 'tg-post-photos');
+      grid.append(...urls.map((u) => { const img = el('img'); img.src = u; img.alt = ''; img.loading = 'lazy'; return img; }));
+      li.append(grid);
+    }
+    return li;
+  }
+
+  async function morePosts() {
+    const posts = await groupFeed(id, oldest);
+    const [photos, cat] = await Promise.all([
+      postPhotos(posts.flatMap((p) => p.photoPaths)),
+      catalogue(posts.flatMap((p) => [p.subject.entity_id, p.subject.event_id].filter(Boolean) as string[])).catch(() => ({ r: {}, h: {}, e: {} }) as Awaited<ReturnType<typeof catalogue>>),
+    ]);
+    for (const p of posts) $('[data-posts]').append(await postCard(p, photos, cat));
+    if (posts.length) oldest = posts[posts.length - 1].createdAt;
+    $('[data-posts-more]').hidden = posts.length < POSTS_PER_PAGE;
+    $('[data-posts-empty]').hidden = $('[data-posts]').children.length > 0;
+  }
+
+  // ── Lists, challenges, members ──
+
+  async function lists() {
+    const all = await groupLists(id);
+    $('[data-lists]').replaceChildren(...all.map((l) => {
+      const li = el('li');
+      const t = el('div');
+      const a = el('a', undefined, l.title);
+      a.href = `/account/group-list?id=${l.id}`;
+      const n = el('p', 'pl-name');
+      n.append(a);
+      t.append(n, el('p', 'pl-sub', [l.itemCount === 1 ? '1 place' : `${l.itemCount} places`, l.ownerName ? `started by ${l.ownerName}` : null].filter(Boolean).join(' · ')));
+      li.append(t);
+      return li;
+    }));
+  }
+
+  async function challenges() {
+    const all = await groupChallenges(id);
+    $('[data-challenges]').replaceChildren(...all.map((c) => {
+      const li = el('li', 'tg-challenge');
+      li.append(ring(c.progress ?? 0, c.target ?? 1));
+      const t = el('div');
+      t.append(el('h3', undefined, c.title), el('p', undefined, c.description));
+      t.append(c.completedOn ? el('p', 'tg-done', doneTogether(c.completedOn)) : el('p', undefined, periodLabel(c)));
+      li.append(t);
+      return li;
+    }));
+    $('[data-challenges-empty]').hidden = all.length > 0;
+  }
+
+  async function members() {
+    const urls = await avatarUrls(group.members.map((m) => m.userId));
+    $('[data-members]').replaceChildren(...group.members.map((m) => {
+      const row = memberRow({ id: m.userId, displayName: m.name, username: m.username, avatarUrl: urls.get(m.userId) ?? null }, [], m.userId !== me);
+      const meta = m.isOwner ? 'Runs the group' : m.status === 'invited' ? 'Invited' : null;
+      if (meta) row.querySelector('.who > div')?.append(el('p', 'saved-meta', meta));
+      if (group.isOwner && m.userId !== me) {
+        const invited = m.status === 'invited';
+        const name = m.name ?? (m.username ? `@${m.username}` : 'this member');
+        row.querySelector('.row-actions')?.append(button(invited ? 'Withdraw invitation' : 'Remove', async () => {
+          const ok = invited
+            ? await confirmDialog(`Withdraw the invitation to ${name}?`, 'They can be invited again later.', 'Withdraw')
+            : await confirmDialog(`Remove ${name}?`, 'What they shared here leaves with them.', 'Remove');
+          if (!ok) return;
+          try { await removeGroupMember(id, m.userId); group = (await loadGroup(id))!; await members(); } catch (err) { fail(err); }
+        }));
+      }
+      return row;
+    }));
+  }
+
+  // ── The menu ──
+
+  function menu() {
+    const box = $('[data-menu]');
+    box.replaceChildren(
+      button('Invite friends', () => openInvite()),
+      button(group.muted ? 'Unmute' : 'Mute notifications', async () => {
+        await setGroupMuted(id, !group.muted);
+        group.muted = !group.muted;
+        done(group.muted ? 'Muted. Nothing from this group reaches your notifications.' : 'You will hear about this group again.');
+        menu();
+      }),
+    );
+    if (group.isOwner) box.append(button('Edit group', () => openEdit('group')));
+    box.append(button('Leave group', async () => {
+      const text = group.isOwner ? 'What you shared here leaves with you. The member who has been here longest takes over the group.' : 'What you shared here leaves with you.';
+      if (!(await confirmDialog(`Leave ${group.name}?`, text, 'Leave'))) return;
+      try { await leaveGroup(id); location.href = '/account/groups'; } catch (err) { fail(err); }
+    }));
+    if (group.isOwner) box.append(button('Delete group', async () => {
+      if (!(await confirmDialog(`Delete ${group.name}?`, 'Everything shared here and every list in it goes, for everyone. This cannot be undone.', 'Delete'))) return;
+      try { await deleteGroup(id); location.href = '/account/groups'; } catch (err) { fail(err); }
+    }));
+  }
+
+  // ── Edit group / New list ──
+
+  const edit = $<HTMLDialogElement>('[data-edit]');
+  let editing: 'group' | 'list' = 'group';
+  function openEdit(what: 'group' | 'list') {
+    editing = what;
+    const name = $<HTMLInputElement>('[data-edit-name]');
+    const desc = $<HTMLTextAreaElement>('[data-edit-desc]');
+    $('[data-edit-title]').textContent = what === 'group' ? 'Edit group' : 'New list for the group';
+    $('[data-edit-save]').textContent = what === 'group' ? 'Save' : 'Start list';
+    name.maxLength = what === 'group' ? GROUP_NAME_MAX : 80;
+    desc.maxLength = what === 'group' ? GROUP_DESCRIPTION_MAX : 500;
+    name.placeholder = what === 'group' ? 'Thursday supper club' : 'Lisbon in May';
+    name.value = what === 'group' ? group.name : '';
+    desc.value = what === 'group' ? group.description ?? '' : '';
+    $('[data-edit-error]').hidden = true;
+    edit.showModal();
+  }
+  $('[data-edit-cancel]').addEventListener('click', () => edit.close());
+  $('[data-new-list]').addEventListener('click', () => openEdit('list'));
+  $('[data-edit-form]').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const name = $<HTMLInputElement>('[data-edit-name]').value.trim();
+    const desc = $<HTMLTextAreaElement>('[data-edit-desc]').value;
+    if (!name) return;
+    try {
+      if (editing === 'group') {
+        await updateGroup(id, name, desc);
+        edit.close();
+        await start();
+      } else {
+        const listId = await createGroupList(id, name, desc);
+        location.href = `/account/group-list?id=${listId}`;
+      }
+    } catch (err) {
+      $('[data-edit-error]').textContent = serverText(err, 'That did not work. Please try again.');
+      $('[data-edit-error]').hidden = false;
+    }
+  });
+
+  // ── Invite friends ──
+
+  const invite = $<HTMLDialogElement>('[data-invite]');
+  const chosen = new Set<string>();
+  function inviteLabel() {
+    const n = chosen.size;
+    const send = $<HTMLButtonElement>('[data-invite-send]');
+    send.textContent = n <= 1 ? 'Invite' : `Invite ${n} friends`;
+    send.disabled = n === 0;
+  }
+  async function openInvite() {
+    chosen.clear();
+    inviteLabel();
+    $('[data-invite-error]').hidden = true;
+    const box = $('[data-invite-list]');
+    box.replaceChildren();
+    invite.showModal();
+    try {
+      const friends = await loadFriends();
+      const inGroup = new Set(group.members.map((m) => m.userId));
+      const open = friends.filter((f) => !inGroup.has(f.id));
+      $('[data-invite-empty]').textContent = friends.length ? 'All your friends are in this group or invited already.' : 'Groups are for friends. Add friends first, then invite them here.';
+      $('[data-invite-empty]').hidden = open.length > 0;
+      box.append(...open.map((f) => {
+        const label = el('label', 'tg-check');
+        const input = el('input');
+        input.type = 'checkbox';
+        input.addEventListener('change', () => { if (input.checked) chosen.add(f.id); else chosen.delete(f.id); inviteLabel(); });
+        label.append(input, el('span', undefined, f.displayName?.trim() || (f.username ? `@${f.username}` : 'Member')));
+        return label;
+      }));
+    } catch {
+      $('[data-invite-empty]').textContent = 'Your friends could not be loaded.';
+      $('[data-invite-empty]').hidden = false;
+    }
+  }
+  $('[data-invite-cancel]').addEventListener('click', () => invite.close());
+  $('[data-invite-open-2]').addEventListener('click', () => openInvite());
+  $('[data-invite-form]').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    try {
+      const n = await inviteToGroup(id, [...chosen]);
+      invite.close();
+      done(n === 0 ? 'Nobody new was invited.' : n === 1 ? 'Invitation sent.' : `${n} invitations sent.`);
+      group = (await loadGroup(id))!;
+      await members();
+    } catch (err) {
+      $('[data-invite-error]').textContent = serverText(err, 'That did not work. Please try again.');
+      $('[data-invite-error]').hidden = false;
+    }
+  });
+
+  // ── Tabs ──
+
+  const loaded = new Set<string>();
+  async function show(tab: string) {
+    document.querySelectorAll<HTMLButtonElement>('[data-tab]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.tab === tab)));
+    document.querySelectorAll<HTMLElement>('[data-panel]').forEach((p) => { p.hidden = p.dataset.panel !== tab; });
+    history.replaceState(null, '', tab === 'shared' ? `${location.pathname}${location.search}` : `${location.search}#${tab}`);
+    if (loaded.has(tab)) return;
+    loaded.add(tab);
+    try {
+      if (tab === 'lists') await lists();
+      if (tab === 'challenges') await challenges();
+      if (tab === 'members') await members();
+    } catch { loaded.delete(tab); $('[data-error]').hidden = false; }
+  }
+  document.querySelectorAll<HTMLButtonElement>('[data-tab]').forEach((b) => b.addEventListener('click', () => show(b.dataset.tab!)));
+  $('[data-posts-more]').addEventListener('click', () => morePosts().catch(() => { $('[data-error]').hidden = false; }));
+
+  async function start() {
+    const g = await loadGroup(id);
+    if (!g) {
+      $('[data-error]').textContent = 'This group is no longer available.';
+      $('[data-error]').hidden = false;
+      return;
+    }
+    group = g;
+    document.title = `${g.name} | Mantelier`;
+    $('.band h1').textContent = g.name;
+    if (g.status === 'invited') {
+      $('[data-invited-by]').textContent = `${g.invitedByName ?? 'A friend'} invited you to`;
+      const urls = await avatarUrls(g.members.map((m) => m.userId));
+      $('[data-invited-members]').replaceChildren(...g.members.filter((m) => m.status === 'member').map((m) => memberRow({ id: m.userId, displayName: m.name, username: m.username, avatarUrl: urls.get(m.userId) ?? null }, [], false)));
+      $('[data-invited]').hidden = false;
+      return;
+    }
+    $('[data-invited]').hidden = true;
+    $('[data-description]').textContent = g.description ?? '';
+    $('[data-description]').hidden = !g.description;
+    menu();
+    $('[data-member]').hidden = false;
+    if (!loaded.has('shared')) { loaded.add('shared'); await morePosts(); }
+    loaded.delete('members');
+    const tab = location.hash.slice(1);
+    if (['lists', 'challenges', 'members'].includes(tab)) await show(tab);
+  }
+
+  $('[data-join]').addEventListener('click', async () => { try { await respondToGroup(id, true); await start(); } catch (err) { fail(err); } });
+  $('[data-decline]').addEventListener('click', async () => { try { await respondToGroup(id, false); location.href = '/account/groups'; } catch (err) { fail(err); } });
+
+  async function main() {
+    const session = await requireSession();
+    me = session.user.id;
+    try { await start(); } catch { $('[data-error]').hidden = false; }
+    $('[data-loading]').hidden = true;
+  }
+  main();
+</script>

@@ -13,7 +13,7 @@ import '../../styles/venue-editor.css';
   <header class="ve-head">
     <div class="wrap ve-head-inner">
       <p class="ve-back"><a href="/account/events">Your events</a></p>
-      <h1 class="ve-title" data-name>Your evening</h1>
+      <h1 class="ve-title" data-event-name>Your evening</h1>
       <p class="ve-intro" data-when></p>
     </div>
   </header>
@@ -100,7 +100,7 @@ import '../../styles/venue-editor.css';
     const e = (await publishedEvents([eventId]).catch(() => []))[0] as { id: string; name: string; start_date: string; end_date: string; end_at: string | null; timezone: string | null; cancelled_at: string | null; city: string | null } | undefined;
     $('[data-loading]').hidden = true;
     if (!e) { $('[data-error]').hidden = false; return; }
-    $('[data-name]').textContent = e.name;
+    $('[data-event-name]').textContent = e.name;
     document.title = `${e.name} · Mantelier`;
     $('[data-when]').textContent = [formatDateRange({ startDate: e.start_date, endDate: e.end_date }), e.city].filter(Boolean).join(' · ');
 

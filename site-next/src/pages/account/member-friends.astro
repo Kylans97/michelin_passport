@@ -1,0 +1,92 @@
+---
+// A member's friends, as the app's member_friends_screen.dart: for a
+// friend, everyone they're friends with, the ones you have in common
+// first; for anyone else, only the friends you have in common. The RPCs
+// decide what may be shown.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import '../../styles/account.css';
+---
+<Base title="Friends" description="A member's friends on Mantelier." noindex>
+  <PageHeader eyebrow='<a href="/account/friends">Friends</a>' title="Friends" />
+
+  <div class="wrap account-body">
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-error hidden>Could not load this list.</p>
+    <div data-body hidden>
+      <p class="help" data-count></p>
+      <form class="form search" data-search>
+        <div class="field"><input type="search" autocomplete="off" placeholder="Search by name or username…" aria-label="Search by name or username" data-q></div>
+      </form>
+      <section data-group="common" hidden>
+        <h2 class="eyebrow">In common</h2>
+        <ul class="saved-list people" data-list="common"></ul>
+      </section>
+      <section data-group="other" hidden>
+        <h2 class="eyebrow">Other friends</h2>
+        <ul class="saved-list people" data-list="other"></ul>
+      </section>
+      <p class="empty" data-empty hidden>No friends to show yet.</p>
+    </div>
+  </div>
+</Base>
+
+<style>
+  .people { max-width: 1200px; }
+  .search { max-width: 440px; margin: 16px 0 24px; }
+  section + section { margin-top: 36px; }
+  h2 { margin-bottom: 12px; }
+</style>
+
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { memberRow } from '../../lib/account/people';
+  import { memberIdentity, memberName, type Member } from '../../lib/account/social';
+  import { firstName, memberFriends, mutualFriends } from '../../lib/account/together';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+  const id = new URLSearchParams(location.search).get('id') ?? '';
+  let common: Member[] = [];
+  let other: Member[] = [];
+
+  function render() {
+    const q = $<HTMLInputElement>('[data-q]').value.trim().toLowerCase();
+    const match = (m: Member) => !q || memberName(m).toLowerCase().includes(q) || (m.username ?? '').toLowerCase().includes(q);
+    const show = (key: string, list: Member[]) => {
+      const shown = list.filter(match);
+      $(`[data-list="${key}"]`).replaceChildren(...shown.map((m) => memberRow(m)));
+      $(`[data-group="${key}"]`).hidden = shown.length === 0;
+      return shown.length;
+    };
+    const n = show('common', common) + show('other', other);
+    $('[data-empty]').textContent = q ? 'No members found.' : 'No friends to show yet.';
+    $('[data-empty]').hidden = n > 0;
+  }
+
+  async function main() {
+    const session = await requireSession();
+    try {
+      const m = /^[0-9a-f-]{36}$/i.test(id) && id !== session.user.id ? await memberIdentity(id) : null;
+      if (!m) throw new Error('not visible');
+      const isFriend = m.relationship === 'accepted';
+      const title = isFriend ? `${firstName(m)}’s friends` : 'Friends in common';
+      document.title = `${title} | Mantelier`;
+      $('.band h1').textContent = title;
+      const back = document.querySelector<HTMLAnchorElement>('.band .eyebrow a');
+      if (back) { back.href = `/account/friend?id=${id}`; back.textContent = memberName(m); }
+      common = await mutualFriends(id);
+      const ids = new Set(common.map((x) => x.id));
+      other = isFriend ? (await memberFriends(id)).filter((x) => !ids.has(x.id)) : [];
+      const total = common.length + other.length;
+      $('[data-count]').textContent = total === 1 ? '1 member' : `${total} members`;
+      $('[data-body]').hidden = false;
+      render();
+    } catch {
+      $('[data-error]').hidden = false;
+    }
+    $('[data-loading]').hidden = true;
+  }
+  $('[data-q]').addEventListener('input', render);
+  $('[data-search]').addEventListener('submit', (e) => e.preventDefault());
+  main();
+</script>

@@ -5,7 +5,10 @@
 // asked.
 import Base from '../../layouts/Base.astro';
 import PageHeader from '../../components/PageHeader.astro';
+import Confirm from '../../components/account/Confirm.astro';
 import '../../styles/account.css';
+import '../../styles/plans.css';
+import '../../styles/together.css';
 ---
 <Base title="Friends" description="Your friends on Mantelier." noindex>
   <PageHeader eyebrow='<a href="/account">Your account</a>' title="Friends" intro="See where friends have been and what they are planning. You decide what they see." />
@@ -20,6 +23,13 @@ import '../../styles/account.css';
     <p class="notice error" data-error hidden>Something went wrong. Please try again.</p>
 
     <section data-panel="friends">
+      <div class="activity" data-activity hidden>
+        <h2 class="eyebrow">Friends’ activity</h2>
+        <ul class="tg-feed" data-feed></ul>
+        <p class="empty" data-feed-empty hidden>Activity from your friends will appear here.</p>
+        <a class="tg-more" href="/account/activity" data-feed-more hidden>All activity</a>
+      </div>
+      <h2 class="eyebrow your-friends">Your friends</h2>
       <p class="empty" data-loading>Loading…</p>
       <ul class="saved-list people" data-list="friends"></ul>
       <p class="empty" data-empty="friends" hidden>No friends yet. Find members to add, or accept a request.</p>
@@ -43,7 +53,60 @@ import '../../styles/account.css';
       </form>
       <ul class="saved-list people" data-list="results"></ul>
       <p class="empty" data-empty="results" hidden>No members found. Only members who can be found, or who share a request with you, show up.</p>
+
+      <div class="invite-tools">
+        <div class="pl-invite">
+          <div>
+            <p class="pl-name">Share a link</p>
+            <p class="pl-sub">When they sign up, you are friends right away.</p>
+          </div>
+          <button type="button" class="button" data-share-open>Share a link</button>
+        </div>
+        <div class="pl-invite">
+          <div>
+            <p class="pl-name">Enter a code</p>
+            <p class="pl-sub">The eight characters on an invitation page.</p>
+          </div>
+          <form class="code-form" data-code-form>
+            <input name="code" maxlength="10" autocomplete="off" spellcheck="false" aria-label="Invitation code" placeholder="ABCD2345">
+            <button type="submit" class="button quiet">Open</button>
+          </form>
+        </div>
+        <p class="notice error" data-code-error hidden></p>
+        <section class="open-links" data-links hidden>
+          <h2 class="eyebrow">Open links</h2>
+          <p class="help">Links you shared that can still be used.</p>
+          <ul class="pl-rows" data-link-list></ul>
+          <p class="empty" data-link-none hidden>None open now.</p>
+        </section>
+      </div>
     </section>
+
+    <dialog class="pl-dialog" data-share>
+      <form class="pl-dialog-body" method="dialog" data-share-form>
+        <h2>Who is this link for?</h2>
+        <label class="tg-check"><input type="radio" name="who" value="one" checked> <span>One person<small>Works once. For a direct message.</small></span></label>
+        <label class="tg-check"><input type="radio" name="who" value="group"> <span>A group<small>Up to 12 people.</small></span></label>
+        <div class="tg-stepper" data-size hidden>
+          <span>Up to</span>
+          <button type="button" data-less aria-label="Fewer people">−</button>
+          <b data-size-value>6</b>
+          <button type="button" data-more aria-label="More people">+</button>
+          <span>people</span>
+        </div>
+        <div data-made hidden>
+          <p class="help">The link is open for 14 days.</p>
+          <p class="tg-link-code" data-made-code></p>
+          <p class="help" data-made-url></p>
+        </div>
+        <p class="notice error" data-share-error hidden></p>
+        <div class="confirm-actions">
+          <button type="button" class="button quiet" data-share-close>Close</button>
+          <button type="submit" class="button" data-share-make>Share link</button>
+        </div>
+      </form>
+    </dialog>
+    <Confirm />
 
     <section data-panel="blocked" hidden>
       <ul class="saved-list people" data-list="blocked"></ul>
@@ -57,6 +120,14 @@ import '../../styles/account.css';
   .sent { margin-top: 40px; }
   h2 { margin-bottom: 12px; }
   .search { max-width: 440px; margin-bottom: 20px; }
+  .activity { margin-bottom: 48px; }
+  .your-friends { margin-bottom: 8px; }
+  .invite-tools { margin-top: 48px; max-width: 880px; display: flex; flex-direction: column; gap: 12px; }
+  .code-form { display: flex; gap: 8px; }
+  .code-form input { font: inherit; font-size: 16px; letter-spacing: 0.1em; text-transform: uppercase; width: 150px; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--rule); background: var(--card); color: var(--green); }
+  .open-links { margin-top: 28px; }
+  .open-links .help { margin: 4px 0 12px; }
+  .confirm-actions { display: flex; justify-content: flex-end; gap: 12px; }
 </style>
 
 <script>
@@ -67,6 +138,13 @@ import '../../styles/account.css';
     acceptRequest, declineRequest, loadBlocked, loadFriends, loadIncoming, loadOutgoing,
     removeFriendship, searchMembers, sendRequest, unblockMember, type Member,
   } from '../../lib/account/social';
+  import { loadName } from '../../lib/account/client';
+  import { confirmDialog } from '../../lib/account/confirm';
+  import { activityRow } from '../../lib/account/together-ui';
+  import {
+    createFriendLink, friendLinkMessage, friendsActivity, inviteUrl, isOpen, linkStatus, linkTitle, myInviteLinks,
+    previewByCode, revokeLink, serverText,
+  } from '../../lib/account/together';
 
   const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
   const error = $('[data-error]');
@@ -84,6 +162,7 @@ import '../../styles/account.css';
       const [friends, inc, out, blocked] = await Promise.all([loadFriends(), loadIncoming(), loadOutgoing(), loadBlocked()]);
       incoming = inc;
       fill('friends', friends, () => []);
+      activity(friends).catch(() => {});
       fill('incoming', inc, (m) => [
         button('Decline', async () => { await declineRequest(m.friendshipId!); await refresh(); }),
         button('Accept', async () => { await acceptRequest(m.friendshipId!); await refresh(); }, false),
@@ -144,8 +223,108 @@ import '../../styles/account.css';
   }
   document.querySelectorAll<HTMLButtonElement>('[data-tab]').forEach((b) => b.addEventListener('click', () => show(b.dataset.tab!)));
 
+  let me = '';
+  let myName = 'A friend';
+
+  /** The first five, as the app's FRIENDS tab; the rest on its own page. */
+  async function activity(friends: Member[]) {
+    const feed = await friendsActivity(friends);
+    $('[data-feed]').replaceChildren(...feed.items.slice(0, 5).map((i) => activityRow(i, feed, me)));
+    $('[data-feed-empty]').hidden = feed.items.length > 0;
+    $('[data-feed-more]').hidden = feed.items.length <= 5;
+    $('[data-activity]').hidden = false;
+  }
+
+  // ── Invite links (invite_links_section.dart) ──
+
+  async function links() {
+    try {
+      const open = (await myInviteLinks()).filter((l) => isOpen(l));
+      $('[data-link-list]').replaceChildren(...open.map((l) => {
+        const li = el('li');
+        const t = el('div');
+        t.append(el('p', 'pl-name', linkTitle(l)), el('p', 'pl-sub', `${linkStatus(l)} · Code ${l.code}`));
+        const acts = el('div', 'pl-acts');
+        acts.append(
+          button('Copy link', async (b) => { await navigator.clipboard.writeText(inviteUrl(l.token)); b.textContent = 'Copied'; }),
+          button('Cancel link', async () => {
+            if (!(await confirmDialog('Cancel this link?', 'Nobody can use it after this.', 'Cancel link'))) return;
+            await revokeLink(l.id); await links();
+          }),
+        );
+        li.append(t, acts);
+        return li;
+      }));
+      $('[data-link-none]').hidden = open.length > 0;
+      $('[data-links]').hidden = false;
+    } catch { /* the section stays away */ }
+  }
+
+  const share = $<HTMLDialogElement>('[data-share]');
+  let size = 6;
+  const setSize = (n: number) => {
+    size = Math.max(2, Math.min(12, n));
+    $('[data-size-value]').textContent = String(size);
+    $<HTMLButtonElement>('[data-less]').disabled = size <= 2;
+    $<HTMLButtonElement>('[data-more]').disabled = size >= 12;
+  };
+  $('[data-share-open]').addEventListener('click', () => {
+    $('[data-made]').hidden = true;
+    $('[data-share-error]').hidden = true;
+    $<HTMLButtonElement>('[data-share-make]').hidden = false;
+    setSize(6);
+    share.showModal();
+  });
+  $('[data-share-close]').addEventListener('click', () => share.close());
+  $('[data-less]').addEventListener('click', () => setSize(size - 1));
+  $('[data-more]').addEventListener('click', () => setSize(size + 1));
+  share.querySelectorAll<HTMLInputElement>('input[name="who"]').forEach((r) => r.addEventListener('change', () => {
+    $('[data-size]').hidden = r.value !== 'group' || !r.checked;
+  }));
+  $('[data-share-form]').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const make = $<HTMLButtonElement>('[data-share-make]');
+    const group = share.querySelector<HTMLInputElement>('input[value="group"]')!.checked;
+    make.disabled = true;
+    $('[data-share-error]').hidden = true;
+    try {
+      const link = await createFriendLink(group ? size : 1);
+      const url = inviteUrl(link.token);
+      const text = friendLinkMessage(myName, url);
+      $('[data-made-code]').textContent = link.code;
+      $('[data-made-url]').textContent = url;
+      $('[data-made]').hidden = false;
+      make.hidden = true;
+      if (navigator.share) await navigator.share({ title: 'An invitation to Mantelier', text }).catch(() => {});
+      else await navigator.clipboard.writeText(text).catch(() => {});
+      await links();
+    } catch (err) {
+      $('[data-share-error]').textContent = serverText(err, 'The link could not be made. Please try again.');
+      $('[data-share-error]').hidden = false;
+    }
+    make.disabled = false;
+  });
+
+  $('[data-code-form]').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const input = (e.currentTarget as HTMLFormElement).elements.namedItem('code') as HTMLInputElement;
+    const err = $('[data-code-error]');
+    err.hidden = true;
+    try {
+      const found = await previewByCode(input.value);
+      if (found?.token) { location.href = `/i/${found.token}`; return; }
+      err.textContent = 'No invitation has this code. Check the eight characters and try again.';
+    } catch (x) {
+      err.textContent = serverText(x, 'No invitation has this code. Check the eight characters and try again.');
+    }
+    err.hidden = false;
+  });
+
   async function main() {
-    await requireSession();
+    const session = await requireSession();
+    me = session.user.id;
+    loadName(me).then((n) => { if (n) myName = n; }).catch(() => {});
+    links();
     const start = location.hash.slice(1);
     if (['requests', 'find', 'blocked'].includes(start)) show(start);
     await refresh();

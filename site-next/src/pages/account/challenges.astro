@@ -1,0 +1,129 @@
+---
+// Challenges, as the app's challenges_screen.dart: set by Mantelier, the
+// same for everyone. Your own progress on each, where you stand among
+// your friends (the top three, then the full ranking), and the all-time
+// standings. Progress is counted on the server from visits shared with
+// friends (20261101870000); nothing here writes.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import '../../styles/account.css';
+import '../../styles/plans.css';
+import '../../styles/together.css';
+---
+<Base title="Challenges" description="Challenges on Mantelier." noindex>
+  <PageHeader eyebrow='<a href="/account">Your account</a>' title="Challenges" intro="Set by Mantelier, the same for everyone. You and your friends take part; only visits you share with friends count." />
+
+  <div class="wrap account-body">
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-error hidden>Challenges couldn’t be loaded. Please try again.</p>
+
+    <section class="pl-section">
+      <h2 class="eyebrow">Personal</h2>
+      <ul class="tg-challenges" data-personal></ul>
+      <p class="empty" data-personal-empty hidden>New challenges will appear here.</p>
+    </section>
+
+    <section class="pl-section" data-friends-section hidden>
+      <h2 class="eyebrow">Friends</h2>
+      <p class="help">Where you stand among your friends.</p>
+      <div data-friends></div>
+    </section>
+
+    <section class="pl-section">
+      <h2 class="eyebrow">All time</h2>
+      <div class="tg-tabs" role="tablist" data-kinds></div>
+      <ul class="tg-ranking" data-standings></ul>
+      <p class="empty" data-standings-empty hidden>Add friends to see where you stand.</p>
+    </section>
+  </div>
+</Base>
+
+<style>
+  .board { margin-top: 26px; max-width: 760px; }
+  .board h3 { font-family: var(--display); font-weight: 400; font-size: 22px; margin: 0 0 4px; }
+  .board .button { margin-top: 10px; }
+</style>
+
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { el } from '../../lib/account/catalogue';
+  import { avatar } from '../../lib/account/people';
+  import {
+    STANDINGS, challengeRanking, challenges, periodLabel, progressMeta, ring, standings, type Challenge, type Place,
+  } from '../../lib/account/together';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+
+  function rankRow(p: Place, meta: string): HTMLLIElement {
+    const li = el('li');
+    if (p.isMe) li.classList.add('me');
+    li.append(el('span', 'tg-rank', String(p.rank)), avatar({ avatarUrl: p.avatarUrl, displayName: p.realName, username: null }, 34), el('span', 'tg-who', p.name), el('span', 'tg-value', meta));
+    return li;
+  }
+
+  function personal(c: Challenge, places: Place[]): HTMLLIElement {
+    const mine = places.find((p) => p.isMe);
+    const target = mine?.target ?? places[0]?.target ?? 1;
+    const li = el('li', 'tg-challenge');
+    li.append(ring(mine?.value ?? 0, target));
+    const t = el('div');
+    t.append(el('h3', undefined, c.title), el('p', undefined, c.description));
+    t.append(mine?.completedOn ? el('p', 'tg-done', progressMeta(mine)) : el('p', undefined, periodLabel(c)));
+    li.append(t);
+    return li;
+  }
+
+  function board(c: Challenge, places: Place[]): HTMLElement {
+    const box = el('div', 'board');
+    box.append(el('h3', undefined, c.title));
+    const ul = el('ul', 'tg-ranking');
+    const draw = (all: boolean) => ul.replaceChildren(...(all ? places : places.slice(0, 3)).map((p) => rankRow(p, progressMeta(p))));
+    draw(false);
+    box.append(ul);
+    if (places.length > 3) {
+      const more = el('button', 'button quiet', 'Full ranking');
+      more.type = 'button';
+      more.addEventListener('click', () => { draw(true); more.remove(); });
+      box.append(more);
+    }
+    return box;
+  }
+
+  async function loadStandings(kind: string) {
+    document.querySelectorAll<HTMLButtonElement>('[data-kind]').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.kind === kind)));
+    const s = STANDINGS.find((x) => x.kind === kind)!;
+    try {
+      const places = await standings(kind);
+      $('[data-standings]').replaceChildren(...(places.length < 2 ? [] : places.map((p) => rankRow(p, `${p.value} ${p.value === 1 ? s.one : s.many}`))));
+      $('[data-standings-empty]').hidden = places.length >= 2;
+    } catch {
+      $('[data-error]').hidden = false;
+    }
+  }
+
+  async function main() {
+    await requireSession();
+    $('[data-kinds]').append(...STANDINGS.map((s) => {
+      const b = el('button', undefined, s.label);
+      b.type = 'button';
+      b.dataset.kind = s.kind;
+      b.setAttribute('role', 'tab');
+      b.addEventListener('click', () => loadStandings(s.kind));
+      return b;
+    }));
+    loadStandings('stars');
+    try {
+      const list = await challenges();
+      const rankings = await Promise.all(list.map((c) => challengeRanking(c.id).catch(() => [] as Place[])));
+      $('[data-personal]').replaceChildren(...list.map((c, i) => personal(c, rankings[i])));
+      $('[data-personal-empty]').hidden = list.length > 0;
+      const ranked = list.map((c, i) => [c, rankings[i]] as const).filter(([, r]) => r.length > 1);
+      $('[data-friends]').replaceChildren(...ranked.map(([c, r]) => board(c, r)));
+      $('[data-friends-section]').hidden = ranked.length === 0;
+    } catch {
+      $('[data-error]').hidden = false;
+    }
+    $('[data-loading]').hidden = true;
+  }
+  main();
+</script>

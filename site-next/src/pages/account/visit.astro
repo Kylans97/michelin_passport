@@ -21,6 +21,7 @@ import '../../styles/account.css';
     <article class="visit" data-visit hidden>
       <div class="owner" data-owner>
         <a class="pill-link" data-edit href="#">Edit visit</a>
+        <a class="pill-link" data-share-group href="#">Share to a group</a>
         <button type="button" class="text-link" data-visibility-toggle></button>
         <button type="button" class="text-link danger" data-delete></button>
       </div>
@@ -246,6 +247,7 @@ import '../../styles/account.css';
       // Owner actions (RLS returned this visit only because it is theirs).
       $<HTMLAnchorElement>('[data-edit]').href = `/account/log-visit?edit=${v.id}`;
       $('[data-edit]').textContent = `Edit ${noun}`;
+      $<HTMLAnchorElement>('[data-share-group]').href = `/account/share?kind=visit&id=${v.id}`;
       let visibility = v.visibility;
       const showVisibility = () => {
         $('[data-visibility-toggle]').textContent = visibility === 'friends' ? 'Make private' : 'Make visible to friends';

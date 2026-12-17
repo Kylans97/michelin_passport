@@ -1,0 +1,181 @@
+---
+// Share to a group, as the app's share_to_group_sheet.dart: a restaurant,
+// an event or one of your own visits, with a note, into one of your
+// groups. For a visit, the photos to include (up to six) and whether your
+// note on the visit goes along; members see the visit as it is now, and
+// the visit itself stays as private as it is. share_to_group checks that
+// the visit is yours and that you are in the group.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import '../../styles/account.css';
+import '../../styles/plans.css';
+import '../../styles/together.css';
+---
+<Base title="Share to a group" description="Share to one of your Mantelier groups." noindex>
+  <PageHeader eyebrow='<a href="/account/groups">Groups</a>' title="Share to a group" />
+
+  <div class="wrap account-body">
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-error hidden>Your groups could not be loaded. Please try again.</p>
+
+    <div data-none hidden>
+      <p class="help">You are not in a group yet. Start one and invite your friends, then share here.</p>
+      <p><a class="button" href="/account/groups">Go to Groups</a></p>
+    </div>
+
+    <div data-done hidden>
+      <p class="notice ok" data-done-text></p>
+      <p><a class="button quiet" data-done-link href="/account/groups">Open the group</a></p>
+    </div>
+
+    <form class="form share" data-form hidden>
+      <div class="pl-invite">
+        <div><p class="pl-sub" data-what-kind></p><p class="pl-name" data-what></p></div>
+      </div>
+
+      <fieldset class="field">
+        <legend>Group</legend>
+        <div class="groups" data-groups></div>
+      </fieldset>
+
+      <div class="field">
+        <label for="note">A note (optional)</label>
+        <textarea id="note" maxlength="280" rows="3" placeholder="We have to go here" data-note></textarea>
+      </div>
+
+      <div data-visit hidden>
+        <label class="tg-check" data-include-wrap hidden><input type="checkbox" checked data-include> <span>Include my note on the visit</span></label>
+        <div class="field" data-photos-wrap hidden>
+          <p class="label">Photos to include (up to 6)</p>
+          <div class="tg-photo-pick" data-photos></div>
+        </div>
+        <p class="help">Members see the visit as it is now: the place, the date, your rating, and what you include here. Your visit itself stays as private as it is.</p>
+      </div>
+
+      <p class="notice error" data-form-error hidden></p>
+      <div><button type="submit" class="button" data-send>Share</button></div>
+    </form>
+  </div>
+</Base>
+
+<style>
+  .share { max-width: 620px; display: flex; flex-direction: column; gap: 22px; }
+  .groups { display: flex; flex-direction: column; gap: 10px; margin-top: 8px; }
+  fieldset { border: 0; padding: 0; margin: 0; }
+  legend, .label { font-size: 14px; font-weight: 600; margin: 0 0 8px; }
+  [data-visit] { display: flex; flex-direction: column; gap: 16px; }
+  [data-visit][hidden] { display: none; }
+</style>
+
+<script>
+  import { requireSession, supabase } from '../../lib/account/client';
+  import { catalogue, el } from '../../lib/account/catalogue';
+  import { placeInfo } from '../../lib/account/plans';
+  import { MAX_SHARED_PHOTOS, myGroups, serverText, shareToGroup, shortDate, type ShareKind } from '../../lib/account/together';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+  const params = new URLSearchParams(location.search);
+  const kind = params.get('kind') as ShareKind | null;
+  const id = params.get('id') ?? '';
+  const chosenPhotos = new Set<string>();
+
+  /** What is being shared: its name and a line above it. */
+  async function subject(me: string): Promise<{ label: string; name: string } | null> {
+    if (kind === 'restaurant' || kind === 'hotel') {
+      const p = (await placeInfo([{ type: kind, id }])).get(id);
+      return p ? { label: kind === 'hotel' ? 'Hotel' : 'Restaurant', name: p.name } : null;
+    }
+    if (kind === 'event') {
+      const cat = await catalogue([id]).catch(() => null);
+      if (cat?.e[id]) return { label: 'Event', name: cat.e[id][1] };
+      const { data } = await supabase().from('events').select('name').eq('id', id).maybeSingle();
+      return data ? { label: 'Event', name: data.name as string } : null;
+    }
+    if (kind === 'visit') {
+      const db = supabase();
+      const { data: v } = await db.from('visits').select('id, entity_type, entity_id, visited_on, notes').eq('id', id).eq('user_id', me).maybeSingle();
+      if (!v) return null;
+      const place = (await placeInfo([{ type: v.entity_type, id: v.entity_id }])).get(v.entity_id);
+      $('[data-visit]').hidden = false;
+      $('[data-include-wrap]').hidden = !(v.notes as string | null)?.trim();
+      const { data: photos } = await db.from('photos').select('id, storage_path').eq('visit_id', id).order('taken_at');
+      const list = (photos ?? []) as { id: string; storage_path: string }[];
+      if (list.length) {
+        const signed = await db.storage.from('visit-photos').createSignedUrls(list.map((p) => p.storage_path), 3600);
+        const urls = new Map((signed.data ?? []).map((s) => [s.path, s.signedUrl]));
+        $('[data-photos]').replaceChildren(...list.filter((p) => urls.get(p.storage_path)).map((p, i) => {
+          const label = el('label');
+          const box = el('input');
+          box.type = 'checkbox';
+          box.checked = i < MAX_SHARED_PHOTOS;
+          box.setAttribute('aria-label', 'Photo included');
+          if (box.checked) chosenPhotos.add(p.id);
+          box.addEventListener('change', () => {
+            if (box.checked && chosenPhotos.size >= MAX_SHARED_PHOTOS) { box.checked = false; return; }
+            if (box.checked) chosenPhotos.add(p.id); else chosenPhotos.delete(p.id);
+            box.setAttribute('aria-label', box.checked ? 'Photo included' : 'Photo left out');
+          });
+          const img = el('img');
+          img.src = urls.get(p.storage_path)!;
+          img.alt = '';
+          label.append(box, img);
+          return label;
+        }));
+        $('[data-photos-wrap]').hidden = false;
+      }
+      return { label: `${v.entity_type === 'hotel' ? 'Your stay' : 'Your visit'} · ${shortDate(v.visited_on as string)}`, name: place?.name ?? 'Your visit' };
+    }
+    return null;
+  }
+
+  async function main() {
+    const session = await requireSession();
+    try {
+      if (!kind || !['restaurant', 'hotel', 'event', 'visit'].includes(kind) || !/^[0-9a-f-]{36}$/i.test(id)) throw new Error('bad link');
+      const [groups, what] = await Promise.all([myGroups(), subject(session.user.id)]);
+      if (!what) throw new Error('not found');
+      const mine = groups.filter((g) => g.status === 'member');
+      if (!mine.length) { $('[data-none]').hidden = false; $('[data-loading]').hidden = true; return; }
+      $('[data-what-kind]').textContent = what.label;
+      $('[data-what]').textContent = what.name;
+      $('[data-groups]').replaceChildren(...mine.map((g, i) => {
+        const label = el('label', 'tg-check');
+        const input = el('input');
+        input.type = 'radio';
+        input.name = 'group';
+        input.value = g.id;
+        input.checked = i === 0;
+        label.append(input, el('span', undefined, g.name));
+        return label;
+      }));
+      $('[data-form]').hidden = false;
+
+      $('[data-form]').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        const picked = document.querySelector<HTMLInputElement>('input[name="group"]:checked');
+        if (!picked) return;
+        const send = $<HTMLButtonElement>('[data-send]');
+        send.disabled = true;
+        $('[data-form-error]').hidden = true;
+        try {
+          await shareToGroup(picked.value, kind, id, $<HTMLTextAreaElement>('[data-note]').value,
+            kind === 'visit' ? [...chosenPhotos] : null,
+            kind === 'visit' ? $<HTMLInputElement>('[data-include]').checked : true);
+          const group = mine.find((g) => g.id === picked.value)!;
+          $('[data-form]').hidden = true;
+          $('[data-done-text]').textContent = `Shared with ${group.name}.`;
+          $<HTMLAnchorElement>('[data-done-link]').href = `/account/group?id=${group.id}`;
+          $('[data-done]').hidden = false;
+        } catch (err) {
+          $('[data-form-error]').textContent = serverText(err, 'That did not work. Please try again.');
+          $('[data-form-error]').hidden = false;
+        }
+        send.disabled = false;
+      });
+    } catch {
+      $('[data-error]').hidden = false;
+    }
+    $('[data-loading]').hidden = true;
+  }
+  main();
+</script>

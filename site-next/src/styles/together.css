@@ -1,0 +1,80 @@
+/* Together (friends' activity, the friend profile, groups, challenges,
+   invite links): global, since most of it is drawn by script and Astro's
+   scoped styles never reach it. Builds on plans.css. */
+.tg-feed { list-style: none; padding: 0; margin: 0; max-width: 760px; }
+.tg-feed > li { display: flex; gap: 14px; align-items: flex-start; padding: 16px 0; border-top: 1px solid var(--rule); }
+.tg-feed > li:last-child { border-bottom: 1px solid var(--rule); }
+.tg-feed .avatar { flex: none; }
+.tg-feed-text { flex: 1; min-width: 0; }
+.tg-feed-line { margin: 0; font-size: 16px; line-height: 1.45; color: var(--green); }
+.tg-feed-line b { font-weight: 600; }
+.tg-feed-line a { color: inherit; }
+.tg-feed-meta { margin: 3px 0 0; font-size: 14px; color: var(--ink-soft); }
+.tg-feed-meta .gold { color: var(--gold); }
+.tg-more { display: inline-block; margin-top: 14px; font-size: 15px; }
+
+.tg-sections { display: flex; flex-direction: column; gap: 34px; max-width: 760px; margin-top: 36px; }
+.tg-section > h2 { margin: 0 0 10px; }
+.tg-section p { margin: 0; }
+.tg-fact { font-size: 17px; line-height: 1.5; color: var(--green); }
+.tg-quote { font-family: var(--display); font-size: 22px; line-height: 1.4; margin-top: 14px !important; color: var(--green); }
+.tg-chips { display: flex; flex-wrap: wrap; gap: 8px; list-style: none; padding: 0; margin: 0; }
+.tg-chips li { border: 1px solid var(--rule); border-radius: 999px; padding: 6px 14px; font-size: 14px; color: var(--green); }
+.tg-friends-line { font-size: 15px; color: var(--ink-soft); margin: 8px 0 0; }
+.tg-friends-line a { color: inherit; }
+
+.tg-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 24px; }
+.tg-tabs button { font: inherit; font-size: 15px; padding: 9px 16px; border-radius: 999px; border: 1px solid var(--rule); background: transparent; color: var(--green); cursor: pointer; }
+.tg-tabs button[aria-selected="true"] { background: var(--forest); border-color: var(--forest); color: var(--ivory); }
+
+.tg-posts { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 16px; max-width: 760px; }
+.tg-post { background: var(--card); border-radius: 22px; padding: 22px 24px; }
+.tg-post-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; font-size: 14px; color: var(--ink-soft); }
+.tg-post-kind { font-size: 12px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--forest); margin: 12px 0 4px; }
+.tg-post-title { font-family: var(--display); font-size: 24px; line-height: 1.2; margin: 0; }
+.tg-post-title a { color: inherit; }
+.tg-post-sub { font-size: 14px; color: var(--ink-soft); margin: 4px 0 0; }
+.tg-post-sub .gold { color: var(--gold); }
+.tg-post-note { font-size: 16px; line-height: 1.5; margin: 12px 0 0; color: var(--green); white-space: pre-line; }
+.tg-post-photos { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; margin-top: 14px; }
+.tg-post-photos img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 10px; display: block; }
+
+.tg-ring { flex: none; }
+.tg-ring circle { fill: none; stroke-width: 3.5; transform: rotate(-90deg); transform-origin: 22px 22px; }
+.tg-ring .tg-ring-track { stroke: var(--rule); }
+.tg-ring .tg-ring-fill { stroke: var(--terracotta, #9E4F35); stroke-linecap: round; }
+.tg-ring text { font-size: 9.5px; font-weight: 600; fill: var(--green); font-family: inherit; }
+.tg-challenges { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 14px; max-width: 760px; }
+.tg-challenge { display: flex; gap: 18px; align-items: center; border: 1px solid var(--rule); border-radius: 20px; padding: 18px 20px; }
+.tg-challenge h3 { font-family: var(--display); font-weight: 400; font-size: 22px; margin: 0; }
+.tg-challenge p { margin: 3px 0 0; font-size: 14px; color: var(--ink-soft); }
+.tg-challenge .tg-done { color: var(--terracotta, #9E4F35); }
+.tg-ranking { list-style: none; padding: 0; margin: 8px 0 0; max-width: 760px; }
+.tg-ranking li { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid var(--rule); }
+.tg-ranking li.me { color: var(--terracotta, #9E4F35); }
+.tg-rank { width: 24px; text-align: right; font-weight: 600; font-size: 15px; }
+.tg-ranking .tg-who { flex: 1; min-width: 0; font-size: 16px; }
+.tg-ranking .tg-value { font-size: 14px; color: var(--ink-soft); }
+
+.tg-photo-pick { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.tg-photo-pick label { position: relative; cursor: pointer; }
+.tg-photo-pick img { width: 100%; aspect-ratio: 1; object-fit: cover; border-radius: 10px; display: block; opacity: 0.45; }
+.tg-photo-pick input { position: absolute; top: 8px; left: 8px; width: 18px; height: 18px; accent-color: var(--green); }
+.tg-photo-pick input:checked + img { opacity: 1; }
+
+.tg-links { display: flex; flex-direction: column; gap: 12px; max-width: 760px; }
+.tg-link-code { font-family: var(--display); font-size: 26px; letter-spacing: 0.12em; margin: 0; }
+.tg-stepper { display: flex; align-items: center; gap: 12px; }
+.tg-stepper button { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--rule); background: transparent; color: var(--green); font-size: 18px; cursor: pointer; }
+.tg-stepper button:disabled { opacity: 0.4; cursor: default; }
+.tg-check { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; color: var(--green); cursor: pointer; }
+.tg-check input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--green); }
+.tg-check small { display: block; color: var(--ink-soft); font-size: 14px; }
+
+@media (max-width: 760px) {
+  .tg-post { padding: 18px; }
+  .tg-challenge { padding: 14px; gap: 14px; }
+}
+.tg-sub { margin: 28px 0 8px; }
+.tg-sub:first-child { margin-top: 8px; }
+.together .pl-head { margin-bottom: 0; }

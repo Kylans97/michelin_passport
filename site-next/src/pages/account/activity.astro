@@ -1,0 +1,42 @@
+---
+// Friends' activity in full, as the app's Friends' Activity screen
+// (friends_activity_screen.dart): visits friends shared with friends, the
+// events they're going to or interested in, and the evenings they
+// collected a stamp at, newest first. RLS decides what is visible.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import '../../styles/account.css';
+import '../../styles/together.css';
+---
+<Base title="Friends’ activity" description="What your friends shared on Mantelier." noindex>
+  <PageHeader eyebrow='<a href="/account/friends">Friends</a>' title="Friends’ activity" />
+
+  <div class="wrap account-body">
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-error hidden>Friends’ activity couldn’t be loaded. Please try again.</p>
+    <ul class="tg-feed" data-feed></ul>
+    <p class="empty" data-empty hidden>Activity from your friends will appear here.</p>
+  </div>
+</Base>
+
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { loadFriends } from '../../lib/account/social';
+  import { friendsActivity } from '../../lib/account/together';
+  import { activityRow } from '../../lib/account/together-ui';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+
+  async function main() {
+    const session = await requireSession();
+    try {
+      const feed = await friendsActivity(await loadFriends());
+      $('[data-feed]').replaceChildren(...feed.items.map((i) => activityRow(i, feed, session.user.id)));
+      $('[data-empty]').hidden = feed.items.length > 0;
+    } catch {
+      $('[data-error]').hidden = false;
+    }
+    $('[data-loading]').hidden = true;
+  }
+  main();
+</script>

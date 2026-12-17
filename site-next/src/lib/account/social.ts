@@ -185,12 +185,46 @@ export interface Notice {
   tip_venue_city?: string | null;
   tip_trip_id?: string | null;
   tip_trip_title?: string | null;
+  // From get_notifications_v13 (20261102320000): every kind the app shows.
+  subject_type?: string | null;
+  booking_restaurant_id?: string | null;
+  booking_restaurant_name?: string | null;
+  booking_planned_month?: string | null;
+  booking_opens_on?: string | null;
+  booking_opens_time?: string | null;
+  booking_timezone?: string | null;
+  link_kind?: string | null;
+  link_venue_name?: string | null;
+  link_trip_title?: string | null;
+  link_redemption_status?: string | null;
+  link_became_friends?: boolean | null;
+  link_visit_id?: string | null;
+  tag_status?: string | null;
+  tag_entity_type?: string | null;
+  tag_venue_name?: string | null;
+  tag_visited_on?: string | null;
+  tag_copy_visit_id?: string | null;
+  chapeau_count?: number | null;
+  chapeau_subject_name?: string | null;
+  chapeau_entity_type?: string | null;
+  group_id?: string | null;
+  group_name?: string | null;
+  group_member_status?: string | null;
+  group_post_kind?: string | null;
+  group_subject_name?: string | null;
+  group_list_title?: string | null;
+  hottest_restaurant_id?: string | null;
+  hottest_restaurant_name?: string | null;
+  hottest_restaurant_city?: string | null;
+  challenge_title?: string | null;
+  challenge_friend_count?: number | null;
 }
 
 export const NOTICES_PER_PAGE = 50;
 
-/** The newest notification functions this server has, as the app: _v5,
- *  else _v4, … each step down on "function not found" (PGRST202). */
+/** The newest notification functions this server has, as the app: _v13,
+ *  else _v12, … each step down on "function not found" (PGRST202). Each
+ *  version leaves out the kinds its own build didn't know. */
 async function withFallback<T>(names: string[], run: (name: string) => PromiseLike<{ data: T | null; error: { code?: string } | null }>): Promise<T> {
   for (const [i, name] of names.entries()) {
     const { data, error } = await run(name);
@@ -202,14 +236,14 @@ async function withFallback<T>(names: string[], run: (name: string) => PromiseLi
 
 export async function loadNotices(offset = 0): Promise<{ notices: Notice[]; hasMore: boolean }> {
   const rows = await withFallback<Notice[]>(
-    ['get_notifications_v5', 'get_notifications_v4', 'get_notifications_v3', 'get_notifications_v2', 'get_notifications'],
+    ['get_notifications_v13', 'get_notifications_v12', 'get_notifications_v11', 'get_notifications_v10', 'get_notifications_v9', 'get_notifications_v8', 'get_notifications_v7', 'get_notifications_v6', 'get_notifications_v5', 'get_notifications_v4', 'get_notifications_v3', 'get_notifications_v2', 'get_notifications'],
     (name) => supabase().rpc(name).order('created_at', { ascending: false }).order('id', { ascending: false }).range(offset, offset + NOTICES_PER_PAGE - 1),
   );
   return { notices: rows ?? [], hasMore: (rows ?? []).length === NOTICES_PER_PAGE };
 }
 
 export const unreadCount = () => withFallback<number>(
-  ['get_unread_notification_count_v5', 'get_unread_notification_count_v4', 'get_unread_notification_count_v3', 'get_unread_notification_count_v2', 'get_unread_notification_count'],
+  ['get_unread_notification_count_v13', 'get_unread_notification_count_v12', 'get_unread_notification_count_v11', 'get_unread_notification_count_v10', 'get_unread_notification_count_v9', 'get_unread_notification_count_v8', 'get_unread_notification_count_v7', 'get_unread_notification_count_v6', 'get_unread_notification_count_v5', 'get_unread_notification_count_v4', 'get_unread_notification_count_v3', 'get_unread_notification_count_v2', 'get_unread_notification_count'],
   (name) => supabase().rpc(name),
 );
 

@@ -1,0 +1,215 @@
+---
+// A group's list, as the app's group_list_screen.dart: everyone in the
+// group adds places and notes; whoever started it, or the group's
+// creator, renames or deletes it. Entries are plain table writes the
+// group policies allow (member_list_items_group_*); the list itself comes
+// from get_group_list.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import Confirm from '../../components/account/Confirm.astro';
+import '../../styles/account.css';
+import '../../styles/plans.css';
+import '../../styles/together.css';
+---
+<Base title="Group list" description="A list in a Mantelier group." noindex>
+  <PageHeader eyebrow='<a href="/account/groups">Groups</a>' title="List" />
+
+  <div class="wrap account-body">
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-error hidden>This list is no longer available.</p>
+    <p class="notice ok" data-done hidden></p>
+
+    <div data-body hidden>
+      <p class="description" data-description hidden></p>
+      <p class="help" data-owner></p>
+      <div class="actions">
+        <button type="button" class="button" data-add>Add a place</button>
+        <span data-manage></span>
+      </div>
+      <ul class="pl-rows items" data-items></ul>
+      <p class="empty" data-empty hidden>No places yet. Add one with Add a place.</p>
+    </div>
+  </div>
+
+  <dialog class="pl-dialog" data-pick>
+    <form class="pl-dialog-body" method="dialog" data-pick-form>
+      <h2>Add a place</h2>
+      <div class="field"><input type="search" autocomplete="off" placeholder="Search restaurants, hotels…" aria-label="Search restaurants, hotels" data-q></div>
+      <ul class="pl-pick" data-results></ul>
+      <p class="notice error" data-pick-error hidden></p>
+      <div class="confirm-actions"><button type="button" class="button quiet" data-pick-close>Close</button></div>
+    </form>
+  </dialog>
+
+  <dialog class="pl-dialog" data-note>
+    <form class="pl-dialog-body" method="dialog" data-note-form>
+      <h2 data-note-title>Add a note</h2>
+      <div class="field"><textarea maxlength="280" rows="4" data-note-text aria-label="Note"></textarea></div>
+      <p class="notice error" data-note-error hidden></p>
+      <div class="confirm-actions">
+        <button type="button" class="button quiet" data-note-cancel>Cancel</button>
+        <button type="submit" class="button">Save</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="pl-dialog" data-edit>
+    <form class="pl-dialog-body" method="dialog" data-edit-form>
+      <h2>Edit list</h2>
+      <div class="field"><label for="l-title">Name</label><input id="l-title" maxlength="80" required data-edit-title></div>
+      <div class="field"><label for="l-desc">Description (optional)</label><textarea id="l-desc" maxlength="500" rows="3" data-edit-desc></textarea></div>
+      <p class="notice error" data-edit-error hidden></p>
+      <div class="confirm-actions">
+        <button type="button" class="button quiet" data-edit-cancel>Cancel</button>
+        <button type="submit" class="button">Save</button>
+      </div>
+    </form>
+  </dialog>
+  <Confirm />
+</Base>
+
+<style>
+  .description { font-size: 18px; line-height: 1.5; color: var(--green); max-width: 62ch; margin: 0 0 6px; }
+  .actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 18px 0 24px; }
+  [data-manage] { display: contents; }
+  .items { max-width: 880px; }
+  [data-done] { max-width: 620px; margin-bottom: 16px; }
+  .confirm-actions { display: flex; justify-content: flex-end; gap: 12px; }
+</style>
+
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { el } from '../../lib/account/catalogue';
+  import { confirmDialog } from '../../lib/account/confirm';
+  import { addItem, deleteList, removeItem, setNote, updateList } from '../../lib/account/lists';
+  import { button } from '../../lib/account/people';
+  import { placeInfo, type PlaceInfo } from '../../lib/account/plans';
+  import { loadGroupList, searchPlaces, type GroupListDetail, type GroupListItem } from '../../lib/account/together';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+  const id = new URLSearchParams(location.search).get('id') ?? '';
+  let list: GroupListDetail;
+  const msg = (e: unknown) => (e as Error)?.message || 'Something went wrong. Please try again.';
+  const done = (text: string) => { $('[data-done]').textContent = text; $('[data-done]').hidden = false; };
+
+  async function render() {
+    const l = await loadGroupList(id);
+    if (!l) { $('[data-body]').hidden = true; $('[data-error]').hidden = false; return; }
+    list = l;
+    document.title = `${l.title} | Mantelier`;
+    $('.band h1').textContent = l.title;
+    const back = document.querySelector<HTMLAnchorElement>('.band .eyebrow a');
+    if (back) { back.href = `/account/group?id=${l.groupId}#lists`; back.textContent = 'The group'; }
+    $('[data-description]').textContent = l.description ?? '';
+    $('[data-description]').hidden = !l.description;
+    $('[data-owner]').textContent = l.ownerName ? `started by ${l.ownerName}` : '';
+    const manage = $('[data-manage]');
+    manage.replaceChildren();
+    if (l.canManage) manage.append(
+      button('Edit list', () => openEdit()),
+      button('Delete list', async () => {
+        if (!(await confirmDialog(`Delete ${l.title}?`, 'The list goes for everyone in the group. This cannot be undone.', 'Delete'))) return;
+        try { await deleteList(id); location.href = `/account/group?id=${l.groupId}#lists`; } catch (e) { done(msg(e)); }
+      }),
+    );
+    const info = await placeInfo(l.items.map((i) => ({ type: i.type, id: i.entityId })));
+    $('[data-items]').replaceChildren(...l.items.map((i) => row(i, info.get(i.entityId))));
+    $('[data-empty]').hidden = l.items.length > 0;
+    $('[data-body]').hidden = false;
+  }
+
+  function row(i: GroupListItem, p: PlaceInfo | undefined): HTMLLIElement {
+    const li = el('li');
+    const t = el('div');
+    const n = el('p', 'pl-name');
+    if (p?.href) { const a = el('a', undefined, p.name); a.href = p.href; n.append(a); } else n.textContent = p?.name ?? 'A place';
+    const sub = el('p', 'pl-sub');
+    if (p?.award) sub.append(el('span', 'gold', p.award), ' ');
+    sub.append([p?.place, i.addedByName ? `added by ${i.addedByName}` : null].filter(Boolean).join(' · '));
+    t.append(n, sub);
+    if (i.note) t.append(el('p', 'tg-post-note', i.note));
+    const acts = el('div', 'pl-acts');
+    if (i.canEditNote) acts.append(button(i.note ? 'Edit note' : 'Add a note', () => openNote(i)));
+    acts.append(button('Remove from list', async () => {
+      try { await removeItem(i.id); await render(); } catch (e) { done(msg(e)); }
+    }));
+    li.append(t, acts);
+    return li;
+  }
+
+  // ── Add a place ──
+  const pick = $<HTMLDialogElement>('[data-pick]');
+  let seq = 0;
+  $('[data-add]').addEventListener('click', () => {
+    $<HTMLInputElement>('[data-q]').value = '';
+    $('[data-results]').replaceChildren();
+    $('[data-pick-error]').hidden = true;
+    pick.showModal();
+  });
+  $('[data-pick-close]').addEventListener('click', () => pick.close());
+  $<HTMLInputElement>('[data-q]').addEventListener('input', async (e) => {
+    const q = (e.target as HTMLInputElement).value;
+    const mine = ++seq;
+    try {
+      const found = await searchPlaces(q);
+      if (mine !== seq) return;
+      $('[data-results]').replaceChildren(...found.map((p) => {
+        const li = el('li');
+        const t = el('div');
+        t.append(el('p', 'pl-name', p.name));
+        const sub = el('p', 'pl-sub');
+        if (p.award) sub.append(el('span', 'gold', p.award), ' ');
+        sub.append(p.place);
+        t.append(sub);
+        li.append(t, button('Add', async (b) => {
+          $('[data-pick-error]').hidden = true;
+          try { await addItem(id, p.type, p.id); b.replaceWith(el('span', 'status-label', 'Added')); await render(); }
+          catch (err) { $('[data-pick-error]').textContent = msg(err); $('[data-pick-error]').hidden = false; }
+        }, false));
+        return li;
+      }));
+    } catch { /* keep typing */ }
+  });
+
+  // ── Notes ──
+  const note = $<HTMLDialogElement>('[data-note]');
+  let noting: GroupListItem | null = null;
+  function openNote(i: GroupListItem) {
+    noting = i;
+    $('[data-note-title]').textContent = i.note ? 'Edit note' : 'Add a note';
+    $<HTMLTextAreaElement>('[data-note-text]').value = i.note ?? '';
+    $('[data-note-error]').hidden = true;
+    note.showModal();
+  }
+  $('[data-note-cancel]').addEventListener('click', () => note.close());
+  $('[data-note-form]').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!noting) return;
+    try { await setNote(noting.id, $<HTMLTextAreaElement>('[data-note-text]').value); note.close(); await render(); }
+    catch (err) { $('[data-note-error]').textContent = msg(err); $('[data-note-error]').hidden = false; }
+  });
+
+  // ── Edit list ──
+  const edit = $<HTMLDialogElement>('[data-edit]');
+  function openEdit() {
+    $<HTMLInputElement>('[data-edit-title]').value = list.title;
+    $<HTMLTextAreaElement>('[data-edit-desc]').value = list.description ?? '';
+    $('[data-edit-error]').hidden = true;
+    edit.showModal();
+  }
+  $('[data-edit-cancel]').addEventListener('click', () => edit.close());
+  $('[data-edit-form]').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const title = $<HTMLInputElement>('[data-edit-title]').value.trim();
+    if (!title) return;
+    try { await updateList(id, { title, description: $<HTMLTextAreaElement>('[data-edit-desc]').value }); edit.close(); await render(); }
+    catch (err) { $('[data-edit-error]').textContent = msg(err); $('[data-edit-error]').hidden = false; }
+  });
+
+  async function main() {
+    await requireSession();
+    try { await render(); } catch { $('[data-error]').hidden = false; }
+    $('[data-loading]').hidden = true;
+  }
+  main();
+</script>

@@ -2,7 +2,8 @@
 // Notifications, as the app's list (notifications_screen.dart): newest
 // first, fifty at a time, the same wording, a friend request answered in
 // place, all marked read on opening. A trip invitation is answered in place
-// too, and opens the trip. Invitations to a venue, and anything about
+// too, and opens the trip; so are group invitations, requests to join a
+// trip through a group link, and a friend saying you were together. Invitations to a venue, and anything about
 // managing a venue, are answered in the app. Below, the phone-push settings the app
 // keeps in notification_preferences.
 import Base from '../../layouts/Base.astro';
@@ -51,6 +52,7 @@ import '../../styles/account.css';
   import { catalogue, el } from '../../lib/account/catalogue';
   import { avatar, button } from '../../lib/account/people';
   import { respondToInvite } from '../../lib/account/plans';
+  import { decideJoin, respondToGroup, respondToVisitTag, shareDescription } from '../../lib/account/together';
   import { acceptRequest, avatarUrls, declineRequest, loadNotices, loadPushPrefs, markRead, savePushPrefs, type Notice, type PushPrefs } from '../../lib/account/social';
 
   const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
@@ -86,8 +88,66 @@ import '../../styles/account.css';
         return { title: other(n), text: n.tip_trip_title ? `Suggested ${where} for ${n.tip_trip_title}` : `Suggested ${where} for your trip` };
       }
       case 'birthday': return { title: 'Happy birthday', text: 'Happy birthday from all of us at Mantelier.' };
+      case 'booking_window_opening': return { title: n.booking_restaurant_name ?? 'Booking reminder', text: bookingText(n) };
+      case 'hottest_place_added': {
+        const name = n.hottest_restaurant_name ?? 'A restaurant';
+        return { title: 'A new hottest place', text: n.hottest_restaurant_city ? `${name}, ${n.hottest_restaurant_city}, is our latest Editor's pick.` : `${name} is our latest Editor's pick.` };
+      }
+      case 'invite_link_accepted': case 'invite_link_join_request': case 'invite_link_join_approved': case 'invite_link_join_declined': {
+        const trip = n.link_trip_title ?? 'the trip';
+        const friends = n.link_became_friends === false ? '' : ' You are friends now.';
+        if (n.type === 'invite_link_join_request') return { title: other(n), text: `Wants to join ${trip} through your group link.` };
+        if (n.type === 'invite_link_join_approved') return { title: other(n), text: `Let you in on ${trip}.` };
+        if (n.type === 'invite_link_join_declined') return { title: other(n), text: `Your request to join ${trip} was not accepted.` };
+        if (n.link_kind === 'visit' && n.link_visit_id) return { title: other(n), text: `Accepted your invitation.${friends} ${n.link_venue_name ?? 'Your visit'} is in their Passport too.` };
+        if (n.link_kind === 'trip') return { title: other(n), text: `Accepted your invitation and is coming on ${trip}.` };
+        return { title: other(n), text: `Accepted your invitation.${friends}` };
+      }
+      case 'visit_tag_received': case 'visit_tag_accepted': {
+        const verb = n.tag_entity_type === 'hotel' ? 'stayed' : 'dined';
+        const venue = n.tag_venue_name ?? 'a place';
+        if (n.type === 'visit_tag_accepted') return { title: other(n), text: `Confirmed you ${verb} together at ${venue}.` };
+        const on = n.tag_visited_on ? ` on ${Number(n.tag_visited_on.slice(8, 10))} ${MONTHS[Number(n.tag_visited_on.slice(5, 7)) - 1]}` : '';
+        return { title: other(n), text: `Says you ${verb} together at ${venue}${on}.` };
+      }
+      case 'chapeau_received': {
+        const name = n.chapeau_subject_name;
+        const what = n.subject_type === 'event_stamp' ? (name ? `your evening at ${name}` : 'your evening')
+          : n.chapeau_entity_type === 'hotel' ? (name ? `your stay at ${name}` : 'your stay') : (name ? `your evening at ${name}` : 'your visit');
+        return { title: other(n), text: andOthers(n.chapeau_count, `Chapeau for ${what}.`) };
+      }
+      case 'group_invite_received': return { title: other(n), text: `Invited you to ${n.group_name ?? 'a group'}.` };
+      case 'group_post_added': return { title: other(n), text: `Shared ${shareDescription(n.group_post_kind ?? null, n.group_subject_name ?? null)} in ${n.group_name ?? 'a group'}.` };
+      case 'group_list_added': return { title: other(n), text: n.group_list_title ? `Started the list "${n.group_list_title}" in ${n.group_name ?? 'a group'}.` : `Started a list in ${n.group_name ?? 'a group'}.` };
+      case 'group_post_chapeau': {
+        const group = n.group_name ?? 'a group';
+        const what = n.group_subject_name ? `${n.group_subject_name}, shared in ${group}` : `what you shared in ${group}`;
+        return { title: other(n), text: andOthers(n.chapeau_count, `Chapeau for ${what}.`) };
+      }
+      case 'friend_challenge_completed': {
+        const more = (n.challenge_friend_count ?? 1) - 1;
+        return { title: more > 0 ? `${other(n)} and ${more} ${more === 1 ? 'other' : 'others'}` : other(n), text: `Completed ${n.challenge_title ?? 'a challenge'}` };
+      }
+      case 'group_challenge_completed': return { title: n.group_name ?? 'Your group', text: `Together you completed ${n.challenge_title ?? 'a challenge'}` };
       default: return null;
     }
+  }
+
+  const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const andOthers = (count: number | null | undefined, text: string) => {
+    const others = (count ?? 1) - 1;
+    return others <= 0 ? text : `And ${others} ${others === 1 ? 'other' : 'others'}: ${text}`;
+  };
+  /** notification.bookingReminderDescription. */
+  function bookingText(n: Notice): string {
+    const name = n.booking_restaurant_name ?? 'a restaurant on your wishlist';
+    const m = n.booking_planned_month;
+    const month = m ? `${MONTHS[Number(m.slice(5, 7)) - 1]} ${m.slice(0, 4)}` : 'your month';
+    const on = n.booking_opens_on;
+    if (!on) return `Bookings for ${month} at ${name} open soon.`;
+    const city = (n.booking_timezone ?? '').split('/').pop()?.replace(/_/g, ' ');
+    const time = n.booking_opens_time ? ` at ${n.booking_opens_time.slice(0, 5)}${city ? ` (${city} time)` : ''}` : '';
+    return `Bookings for ${month} at ${name} open on ${Number(on.slice(8, 10))} ${MONTHS[Number(on.slice(5, 7)) - 1]} ${on.slice(0, 4)}${time}.`;
   }
 
   const when = (iso: string) => new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }).format(new Date(iso));
@@ -95,7 +155,8 @@ import '../../styles/account.css';
   async function render(notices: Notice[]) {
     const urls = await avatarUrls(notices.map((n) => n.other_user_id).filter((x): x is string => !!x));
     const eventIds = notices.filter((n) => n.type === 'followed_venue_event' || n.type === 'event_approved').map((n) => n.subject_id).filter((x): x is string => !!x);
-    const cat = eventIds.length ? await catalogue(eventIds) : { r: {}, h: {}, e: {} };
+    const restaurantIds = notices.map((n) => n.booking_restaurant_id ?? n.hottest_restaurant_id).filter((x): x is string => !!x);
+    const cat = eventIds.length || restaurantIds.length ? await catalogue([...eventIds, ...restaurantIds]) : { r: {}, h: {}, e: {} };
     for (const n of notices) {
       const w = words(n);
       if (!w) continue;
@@ -110,6 +171,10 @@ import '../../styles/account.css';
       if (n.other_user_id && n.type.startsWith('friend_request')) { const a = el('a', undefined, w.title); a.href = `/account/friend?id=${n.other_user_id}`; title.append(a); }
       else if (event) { const a = el('a', undefined, w.title); a.href = `/events/${event[0]}`; title.append(a); }
       else if (n.type.startsWith('trip_') && (n.trip_id || n.tip_trip_id)) { const a = el('a', undefined, w.title); a.href = `/account/trip?id=${n.trip_id ?? n.tip_trip_id}`; title.append(a); }
+      else if ((n.booking_restaurant_id || n.hottest_restaurant_id) && cat.r[(n.booking_restaurant_id ?? n.hottest_restaurant_id)!]) { const a = el('a', undefined, w.title); a.href = `/restaurants/${cat.r[(n.booking_restaurant_id ?? n.hottest_restaurant_id)!][0]}`; title.append(a); }
+      else if (n.type.startsWith('group_') && n.group_id) { const a = el('a', undefined, w.title); a.href = `/account/group?id=${n.group_id}`; title.append(a); }
+      else if (n.type === 'friend_challenge_completed') { const a = el('a', undefined, w.title); a.href = '/account/challenges'; title.append(a); }
+      else if (n.other_user_id && (n.type.startsWith('invite_link') || n.type.startsWith('visit_tag') || n.type === 'chapeau_received')) { const a = el('a', undefined, w.title); a.href = `/account/friend?id=${n.other_user_id}`; title.append(a); }
       else title.textContent = w.title;
       text.append(title);
       if (w.text) text.append(el('p', 'saved-meta', w.text));
@@ -133,6 +198,26 @@ import '../../styles/account.css';
         );
       } else if (n.type === 'trip_invite_received' && n.trip_member_status === 'accepted') {
         actions.append(status('You joined'));
+      } else if (n.type === 'group_invite_received' && n.group_id) {
+        if (n.group_member_status === 'invited') actions.append(
+          button('Decline', async () => { await respondToGroup(n.group_id!, false); actions.replaceChildren(status('You declined')); }),
+          button('Join', async () => { await respondToGroup(n.group_id!, true); location.href = `/account/group?id=${n.group_id}`; }, false),
+        );
+        else actions.append(status(n.group_member_status === 'member' ? 'You joined' : n.group_member_status === 'declined' ? 'You declined' : 'No longer open'));
+      } else if (n.type === 'invite_link_join_request' && n.subject_id) {
+        if (n.link_redemption_status === 'awaiting_approval') actions.append(
+          button('Decline', async () => { await decideJoin(n.subject_id!, false); actions.replaceChildren(status('Not let in')); }),
+          button('Let in', async () => { await decideJoin(n.subject_id!, true); actions.replaceChildren(status('Let in')); }, false),
+        );
+        else actions.append(status(n.link_redemption_status === 'approved' ? 'Let in' : n.link_redemption_status === 'declined' ? 'Not let in' : 'No longer open'));
+      } else if (n.type === 'visit_tag_received' && n.subject_id) {
+        if (n.tag_status === 'pending') actions.append(
+          button('That wasn’t me', async () => { await respondToVisitTag(n.subject_id!, false); actions.replaceChildren(status('Not you')); }),
+          button('Yes, but not in my Passport', async () => { await respondToVisitTag(n.subject_id!, true, false); actions.replaceChildren(status('You confirmed')); }),
+          button('Add to my Passport', async () => { await respondToVisitTag(n.subject_id!, true, true); actions.replaceChildren(status('In your Passport')); }, false),
+        );
+        else if (n.tag_status === 'accepted') actions.append(status(n.tag_copy_visit_id ? 'In your Passport' : 'You confirmed'));
+        else if (n.tag_status === 'declined') actions.append(status('Not you'));
       } else if (n.type === 'venue_invite_received' && n.invite_status === 'pending') {
         actions.append(status('Answer in the app'));
       }

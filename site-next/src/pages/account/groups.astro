@@ -1,0 +1,131 @@
+---
+// Groups, as the app's groups_screen.dart: invitations first, then your
+// groups, and New group. Every read and write is one of the app's
+// SECURITY DEFINER RPCs (20261102130000), which hold the rules.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import '../../styles/account.css';
+import '../../styles/plans.css';
+import '../../styles/together.css';
+---
+<Base title="Groups" description="Your groups on Mantelier." noindex>
+  <PageHeader eyebrow='<a href="/account">Your account</a>' title="Groups" intro="Small circles of friends. Share places, evenings and wines, and keep lists together. Only members see what is shared." />
+
+  <div class="wrap account-body">
+    <div class="pl-head">
+      <span></span>
+      <button type="button" class="button" data-new>New group</button>
+    </div>
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-error hidden>Your groups could not be loaded. Please try again.</p>
+
+    <section class="pl-section" data-invites-section hidden>
+      <h2 class="eyebrow">Invitations</h2>
+      <div data-invites></div>
+    </section>
+    <section class="pl-section" data-groups-section hidden>
+      <h2 class="eyebrow">Your groups</h2>
+      <ul class="pl-rows" data-groups></ul>
+    </section>
+    <p class="empty" data-empty hidden>No groups yet. Start one, then invite your friends.</p>
+  </div>
+
+  <dialog class="pl-dialog" data-dialog>
+    <form class="pl-dialog-body" method="dialog" data-form>
+      <h2>New group</h2>
+      <p>A small circle of friends to share places, evenings and wines with. Only its members see what is shared there.</p>
+      <div class="field">
+        <label for="g-name">Name</label>
+        <input id="g-name" maxlength="60" placeholder="Thursday supper club" required data-group-name>
+      </div>
+      <div class="field">
+        <label for="g-desc">Description (optional)</label>
+        <textarea id="g-desc" maxlength="200" rows="3" data-desc></textarea>
+      </div>
+      <p class="notice error" data-form-error hidden></p>
+      <div class="confirm-actions">
+        <button type="button" class="button quiet" data-cancel>Cancel</button>
+        <button type="submit" class="button">Start group</button>
+      </div>
+    </form>
+  </dialog>
+</Base>
+
+<style>
+  .confirm-actions { display: flex; justify-content: flex-end; gap: 12px; }
+</style>
+
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { el } from '../../lib/account/catalogue';
+  import { button } from '../../lib/account/people';
+  import { createGroup, myGroups, respondToGroup, serverText, type GroupSummary } from '../../lib/account/together';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+
+  const groupLink = (g: GroupSummary) => {
+    const a = el('a', undefined, g.name);
+    a.href = `/account/group?id=${g.id}`;
+    const p = el('p', 'pl-name');
+    p.append(a);
+    return p;
+  };
+
+  async function load() {
+    $('[data-error]').hidden = true;
+    try {
+      const groups = await myGroups();
+      const invites = groups.filter((g) => g.status === 'invited');
+      const mine = groups.filter((g) => g.status === 'member');
+      $('[data-invites]').replaceChildren(...invites.map((g) => {
+        const box = el('div', 'pl-invite');
+        const t = el('div');
+        t.append(el('p', 'pl-sub', `${g.invitedByName ?? 'A friend'} invited you`), groupLink(g));
+        const acts = el('div', 'pl-acts');
+        acts.append(
+          button('Decline', async () => { await respondToGroup(g.id, false); await load(); }),
+          button('Join', async () => { await respondToGroup(g.id, true); location.href = `/account/group?id=${g.id}`; }, false),
+        );
+        box.append(t, acts);
+        return box;
+      }));
+      $('[data-groups]').replaceChildren(...mine.map((g) => {
+        const li = el('li');
+        const t = el('div');
+        t.append(groupLink(g), el('p', 'pl-sub', [g.memberCount === 1 ? '1 member' : `${g.memberCount} members`, g.muted ? 'Muted' : null].filter(Boolean).join(' · ')));
+        if (g.description) t.append(el('p', 'pl-sub', g.description));
+        li.append(t);
+        return li;
+      }));
+      $('[data-invites-section]').hidden = invites.length === 0;
+      $('[data-groups-section]').hidden = mine.length === 0;
+      $('[data-empty]').hidden = groups.length > 0;
+    } catch {
+      $('[data-error]').hidden = false;
+    }
+    $('[data-loading]').hidden = true;
+  }
+
+  const dialog = $<HTMLDialogElement>('[data-dialog]');
+  $('[data-new]').addEventListener('click', () => {
+    $<HTMLInputElement>('[data-group-name]').value = '';
+    $<HTMLTextAreaElement>('[data-desc]').value = '';
+    $('[data-form-error]').hidden = true;
+    dialog.showModal();
+  });
+  $('[data-cancel]').addEventListener('click', () => dialog.close());
+  $('[data-form]').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const name = $<HTMLInputElement>('[data-group-name]').value.trim();
+    if (!name) return;
+    try {
+      const id = await createGroup(name, $<HTMLTextAreaElement>('[data-desc]').value);
+      location.href = `/account/group?id=${id}`;
+    } catch (err) {
+      $('[data-form-error]').textContent = serverText(err, 'That did not work. Please try again.');
+      $('[data-form-error]').hidden = false;
+    }
+  });
+
+  requireSession().then(load);
+</script>

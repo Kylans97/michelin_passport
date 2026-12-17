@@ -1,20 +1,26 @@
 ---
 // Another member, as the app's friend profile: who they are and where the
-// two of you stand, and, once you're friends, what they share with you:
-// the visits they made visible to friends, the events they're going to
-// and their wishlist. RLS returns only what they share; a friendship that
-// ends or a block shows nothing. Suggesting a visit together stays in the
-// app.
+// two of you stand, what they wrote about themselves (Here for, About,
+// Favourites, Interests, Cuisines, Online), their friends and the friends
+// you have in common, and, once you're friends, what they share with you:
+// the trips they show on their profile (suggest a place for one), the
+// visits they made visible to friends, the events they're going to, their
+// wishlist, and what the two of you have in common, with Suggest going
+// together. RLS and the RPCs return only what they share; a friendship
+// that ends or a block shows nothing.
 import Base from '../../layouts/Base.astro';
 import PageHeader from '../../components/PageHeader.astro';
+import Confirm from '../../components/account/Confirm.astro';
 import '../../styles/account.css';
+import '../../styles/plans.css';
+import '../../styles/together.css';
 ---
 <Base title="Member" description="A member of Mantelier." noindex>
   <PageHeader eyebrow='<a href="/account/friends">Friends</a>' title="Member" />
 
   <div class="wrap account-body">
     <p class="empty" data-loading>Loading…</p>
-    <p class="notice error" data-error hidden>This member can’t be shown.</p>
+    <p class="notice error" data-error hidden>Could not load this profile.</p>
 
     <div data-profile hidden>
       <div class="identity">
@@ -22,10 +28,13 @@ import '../../styles/account.css';
         <div>
           <p class="handle" data-handle></p>
           <p class="saved-meta" data-member-no></p>
+          <p class="tg-friends-line" data-friends-line hidden></p>
         </div>
       </div>
       <div class="actions" data-actions></div>
       <p class="notice ok" data-done hidden></p>
+
+      <div class="tg-sections" data-sections hidden></div>
 
       <div data-shared hidden>
         <div class="stats">
@@ -34,6 +43,14 @@ import '../../styles/account.css';
           <div><p class="count" data-stars></p><p class="eyebrow">Stars</p></div>
           <div><p class="count" data-score></p><p class="eyebrow">Average score</p></div>
         </div>
+
+        <section class="saved-group together" data-together>
+          <div class="pl-head">
+            <h2 class="eyebrow">Together</h2>
+            <button type="button" class="button" data-go-open>Suggest going together</button>
+          </div>
+          <div data-together-body></div>
+        </section>
 
         <section class="saved-group">
           <h2 class="eyebrow">Visits</h2>
@@ -53,6 +70,60 @@ import '../../styles/account.css';
       </div>
     </div>
   </div>
+
+  <dialog class="pl-dialog" data-tip>
+    <form class="pl-dialog-body" method="dialog" data-tip-form>
+      <h2 data-tip-title></h2>
+      <p data-tip-sub></p>
+      <div data-tip-search>
+        <div class="field"><input type="search" autocomplete="off" data-tip-q aria-label="Search restaurants and hotels there" placeholder="Search restaurants and hotels there"></div>
+        <p class="help" data-tip-hint></p>
+        <ul class="pl-pick" data-tip-results></ul>
+      </div>
+      <div data-tip-chosen hidden>
+        <div class="pl-invite">
+          <div><p class="pl-name" data-tip-name></p><p class="pl-sub" data-tip-place></p></div>
+          <button type="button" class="button quiet" data-tip-change>Change</button>
+        </div>
+        <div class="field">
+          <label for="tip-note">Add a note (optional), like what to order</label>
+          <textarea id="tip-note" maxlength="280" rows="3" data-tip-note></textarea>
+        </div>
+      </div>
+      <p class="notice error" data-tip-error hidden></p>
+      <div class="confirm-actions">
+        <button type="button" class="button quiet" data-tip-cancel>Cancel</button>
+        <button type="submit" class="button" data-tip-send hidden></button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog class="pl-dialog" data-go>
+    <form class="pl-dialog-body" method="dialog" data-go-form>
+      <p class="eyebrow">Go together</p>
+      <h2 data-go-title></h2>
+      <div data-go-pick>
+        <div class="field"><input type="search" autocomplete="off" data-go-q aria-label="Search restaurants, hotels…" placeholder="Search restaurants, hotels…"></div>
+        <div data-go-lists></div>
+      </div>
+      <div data-go-chosen hidden>
+        <div class="pl-invite">
+          <div><p class="pl-name" data-go-name></p><p class="pl-sub" data-go-place></p></div>
+          <button type="button" class="button quiet" data-go-change>Change place</button>
+        </div>
+        <div class="field">
+          <label for="go-note">Add a note… (optional)</label>
+          <textarea id="go-note" maxlength="280" rows="3" data-go-note></textarea>
+        </div>
+      </div>
+      <p class="notice error" data-go-error hidden></p>
+      <div class="confirm-actions">
+        <button type="button" class="button quiet" data-go-cancel>Cancel</button>
+        <button type="submit" class="button" data-go-send hidden>Send</button>
+      </div>
+    </form>
+  </dialog>
+  <Confirm />
 </Base>
 
 <style>
@@ -63,22 +134,33 @@ import '../../styles/account.css';
   .stats { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; max-width: 760px; margin: 36px 0 8px; padding: 18px 0; border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
   .count { font-family: var(--display); font-size: 36px; line-height: 1; margin: 0 0 6px; }
   .saved-group { margin-top: 40px; max-width: 880px; }
+  .confirm-actions { display: flex; justify-content: flex-end; gap: 12px; }
   @media (max-width: 760px) { .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 </style>
 
 <script>
   import { requireSession, supabase } from '../../lib/account/client';
   import { catalogue, el, starLabel } from '../../lib/account/catalogue';
-  import { eventHasEnded, venuesById } from '../../lib/account/data';
+  import { confirmDialog } from '../../lib/account/confirm';
+  import { addToWishlist, eventHasEnded, loadWishlist, myIntents, venuesById } from '../../lib/account/data';
   import { avatar, button } from '../../lib/account/people';
+  import { placeInfo, todayIso, tripsOverview, tripPlaces, rangeLabel, type PlaceInfo, type PlanType } from '../../lib/account/plans';
+  import { CHANNELS, HERE_FOR, INTERESTS, cuisineFamilies } from '../../lib/account/profile';
   import {
     acceptRequest, blockMember, declineRequest, loadFriends, loadIncoming, loadOutgoing, memberIdentity, memberName,
     removeFriendship, sendRequest, type Member,
   } from '../../lib/account/social';
+  import {
+    firstName, friendsLine, memberAbout, memberFriends, mutualFriends, planDates, planPlaces, searchForTrip, searchPlaces,
+    sendVenueInvite, serverText, suggestTip, tipProblem, travelPlans, type About, type TravelPlan,
+  } from '../../lib/account/together';
   import { formatDateRange } from '../../lib/event-dates';
 
   const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
   const id = new URLSearchParams(location.search).get('id') ?? '';
+  let me = '';
+  let myName = 'You';
+  let friend: Member;
 
   function item(name: string, href: string | null, meta: string, gold?: string | null): HTMLLIElement {
     const li = el('li');
@@ -106,7 +188,7 @@ import '../../styles/account.css';
     if (m.relationship === 'accepted') {
       const f = (await loadFriends()).find((x) => x.id === m.id);
       if (f) box.append(button('Remove friend', async () => {
-        if (!confirm(`Remove ${name} as a friend? You will no longer be friends. Either of you can send a new request later.`)) return;
+        if (!(await confirmDialog('Remove friend?', 'You will no longer be friends. Either of you can send a new request later.', 'Remove'))) return;
         await removeFriendship(f.friendshipId!); done(`You and ${name} are no longer friends.`); reload();
       }));
     } else if (m.relationship === 'pending_received') {
@@ -125,31 +207,251 @@ import '../../styles/account.css';
       box.append(button('Add friend', async (b) => { await sendRequest(m.id); b.replaceWith(el('span', 'status-label', 'Request sent')); }, false));
     }
     box.append(button('Block', async () => {
-      if (!confirm(`Block ${name}? You'll no longer see each other's content, and any existing friendship will end.`)) return;
-      await blockMember(m.id); done(`Blocked ${name}. You can unblock them under Friends → Blocked.`); box.replaceChildren();
+      if (!(await confirmDialog(`Block ${name}?`, "You'll no longer see each other's content, and any existing friendship will end.", 'Block'))) return;
+      await blockMember(m.id); done(`Blocked ${name}.`); box.replaceChildren();
     }));
   }
 
-  /** What a friend shares: visits marked for friends, upcoming Going and
-   *  their wishlist. Plain reads; RLS returns only the shared rows. */
+  // ── Friends and friends in common ──
+
+  async function friendsSection(isFriend: boolean) {
+    const [theirs, mutual] = await Promise.all([
+      isFriend ? memberFriends(id).catch(() => null) : Promise.resolve(null),
+      mutualFriends(id).catch(() => []),
+    ]);
+    // On a friend's profile the count adds back the viewer (the list leaves them out).
+    const text = friendsLine(theirs ? theirs.length + 1 : null, mutual, isFriend);
+    const line = $('[data-friends-line]');
+    if (!text) return;
+    if (isFriend || mutual.length) {
+      const a = el('a', undefined, text);
+      a.href = `/account/member-friends?id=${id}`;
+      line.replaceChildren(a);
+    } else line.textContent = text;
+    line.hidden = false;
+  }
+
+  // ── About, travel plans, favourites, interests, cuisines, online ──
+
+  function section(label: string, ...content: (HTMLElement | string)[]): HTMLElement {
+    const s = el('section', 'tg-section');
+    s.append(el('h2', 'eyebrow', label), ...content);
+    return s;
+  }
+  const chips = (xs: string[]) => { const ul = el('ul', 'tg-chips'); ul.append(...xs.map((x) => el('li', undefined, x))); return ul; };
+  const labelled = (keys: string[], map: [string, string][]) => keys.map((k) => map.find(([key]) => key === k)?.[1]).filter((x): x is string => !!x);
+
+  async function sections(about: About, plans: TravelPlan[], isFriend: boolean) {
+    const out: HTMLElement[] = [];
+    if (about.hereFor.length) out.push(section('Here for', el('p', 'tg-fact', labelled(about.hereFor, HERE_FOR).join(', '))));
+    if (about.occupation || about.bio || about.livesIn || about.nationality) {
+      const facts = [about.occupation, about.livesIn ? `Lives in ${about.livesIn}` : null, about.nationality].filter((x): x is string => !!x).map((x) => el('p', 'tg-fact', x));
+      out.push(section('About', ...facts, ...(about.bio ? [el('p', 'tg-quote', about.bio)] : [])));
+    }
+    if (isFriend && plans.length) out.push(section('Travel plans', planList(plans)));
+    const favourites: HTMLElement[] = [];
+    const favIds = [about.favouriteRestaurant && { type: 'restaurant' as const, id: about.favouriteRestaurant }, about.favouriteHotel && { type: 'hotel' as const, id: about.favouriteHotel }].filter(Boolean) as { type: PlanType; id: string }[];
+    const favInfo = await placeInfo(favIds).catch(() => new Map<string, PlaceInfo>());
+    for (const [label, fid] of [['Restaurant', about.favouriteRestaurant], ['Hotel', about.favouriteHotel]] as const) {
+      const p = fid ? favInfo.get(fid) : null;
+      if (!p) continue;
+      const row = el('p', 'tg-fact');
+      row.append(el('span', 'saved-meta', `${label} · `));
+      if (p.href) { const a = el('a', undefined, p.name); a.href = p.href; row.append(a); } else row.append(p.name);
+      favourites.push(row);
+    }
+    if (about.favouriteWine) { const row = el('p', 'tg-fact'); row.append(el('span', 'saved-meta', 'Wine · '), about.favouriteWine); favourites.push(row); }
+    if (favourites.length) out.push(section('Favourites', ...favourites));
+    if (about.interests.length) out.push(section('Interests', chips(labelled(about.interests, INTERESTS))));
+    if (about.cuisines.length) {
+      const names = new Map((await cuisineFamilies().catch(() => [])).map((c) => [c.slug, c.name]));
+      const shown = about.cuisines.map((s) => names.get(s)).filter((x): x is string => !!x);
+      if (shown.length) out.push(section('Cuisines', chips(shown)));
+    }
+    const online: HTMLElement[] = [];
+    const channel = (label: string, handle: string, href: string) => { const a = el('a', undefined, `${label} · @${handle}`); a.href = href; a.rel = 'noopener'; a.target = '_blank'; const p = el('p', 'tg-fact'); p.append(a); online.push(p); };
+    if (about.instagram && CHANNELS.instagram.re.test(about.instagram)) channel('Instagram', about.instagram, `https://www.instagram.com/${about.instagram}/`);
+    if (about.youtube && CHANNELS.youtube.re.test(about.youtube)) channel('YouTube', about.youtube, `https://www.youtube.com/@${about.youtube}`);
+    if (about.tiktok && CHANNELS.tiktok.re.test(about.tiktok)) channel('TikTok', about.tiktok, `https://www.tiktok.com/@${about.tiktok}`);
+    if (online.length) out.push(section('Online', ...online));
+    $('[data-sections]').replaceChildren(...out);
+    $('[data-sections]').hidden = out.length === 0;
+  }
+
+  function planList(plans: TravelPlan[]): HTMLElement {
+    const ul = el('ul', 'pl-rows');
+    for (const p of plans) {
+      const li = el('li');
+      const t = el('div');
+      t.append(el('p', 'pl-name', planPlaces(p)), el('p', 'pl-sub', [planDates(p), p.tipsFromMe ? (p.tipsFromMe === 1 ? 'You suggested 1 place' : `You suggested ${p.tipsFromMe} places`) : null].filter(Boolean).join(' · ')));
+      const acts = el('div', 'pl-acts');
+      acts.append(button(p.tipsFromMe ? 'Suggest more' : 'Suggest a place', () => openTip(p)));
+      li.append(t, acts);
+      ul.append(li);
+    }
+    return ul;
+  }
+
+  // ── A tip for a friend's trip (suggest_trip_tip) ──
+
+  const tip = $<HTMLDialogElement>('[data-tip]');
+  let tipPlan: TravelPlan | null = null;
+  let tipPlace: PlaceInfo | null = null;
+  let tipSeq = 0;
+  function tipStep(chosen: PlaceInfo | null) {
+    tipPlace = chosen;
+    $('[data-tip-search]').hidden = !!chosen;
+    $('[data-tip-chosen]').hidden = !chosen;
+    $('[data-tip-send]').hidden = !chosen;
+    if (chosen) { $('[data-tip-name]').textContent = chosen.name; $('[data-tip-place]').textContent = [chosen.award, chosen.place].filter(Boolean).join(' · '); }
+  }
+  function openTip(p: TravelPlan) {
+    tipPlan = p;
+    const first = firstName(friend);
+    $('[data-tip-title]').textContent = `A tip for ${first}`;
+    $('[data-tip-sub]').textContent = `${planPlaces(p)} · ${planDates(p)}`;
+    $('[data-tip-send]').textContent = `Send to ${first}`;
+    $<HTMLInputElement>('[data-tip-q]').value = '';
+    $<HTMLTextAreaElement>('[data-tip-note]').value = '';
+    $('[data-tip-results]').replaceChildren();
+    $('[data-tip-hint]').textContent = `Search for a restaurant or hotel in ${planPlaces(p)}.`;
+    $('[data-tip-error]').hidden = true;
+    tipStep(null);
+    tip.showModal();
+  }
+  $<HTMLInputElement>('[data-tip-q]').addEventListener('input', async (e) => {
+    const q = (e.target as HTMLInputElement).value;
+    const seq = ++tipSeq;
+    if (!tipPlan) return;
+    try {
+      const found = await searchForTrip(tipPlan, q);
+      if (seq !== tipSeq) return;
+      $('[data-tip-hint]').textContent = q.trim().length < 2 ? `Search for a restaurant or hotel in ${planPlaces(tipPlan)}.` : found.length ? '' : `No places there match "${q.trim()}".`;
+      $('[data-tip-results]').replaceChildren(...found.map((p) => pickRow(p, () => tipStep(p))));
+    } catch { /* keep typing */ }
+  });
+  $('[data-tip-change]').addEventListener('click', () => tipStep(null));
+  $('[data-tip-cancel]').addEventListener('click', () => tip.close());
+  $('[data-tip-form]').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!tipPlan || !tipPlace) return;
+    const send = $<HTMLButtonElement>('[data-tip-send]');
+    send.disabled = true;
+    try {
+      await suggestTip(tipPlan.tripId, id, tipPlace.type, tipPlace.id, $<HTMLTextAreaElement>('[data-tip-note]').value);
+      tip.close();
+      done(`Sent to ${firstName(friend)}.`);
+      const plans = await travelPlans(id).catch(() => [] as TravelPlan[]);
+      await sections(await memberAbout(id), plans, true);
+    } catch (err) {
+      $('[data-tip-error]').textContent = tipProblem(err);
+      $('[data-tip-error]').hidden = false;
+    }
+    send.disabled = false;
+  });
+
+  function pickRow(p: PlaceInfo, onPick: () => void, extra?: HTMLElement): HTMLLIElement {
+    const li = el('li');
+    const t = el('div');
+    t.append(el('p', 'pl-name', p.name));
+    const sub = el('p', 'pl-sub');
+    if (p.award) sub.append(el('span', 'gold', p.award), ' ');
+    sub.append(p.place);
+    t.append(sub);
+    const acts = el('div', 'pl-acts');
+    if (extra) acts.append(extra);
+    acts.append(button('Choose', onPick, false));
+    li.append(t, acts);
+    return li;
+  }
+
+  // ── Suggest going together (send_venue_invite) ──
+
+  const go = $<HTMLDialogElement>('[data-go]');
+  let goPlace: PlaceInfo | null = null;
+  let both: PlaceInfo[] = [];
+  let mine: PlaceInfo[] = [];
+  let goSeq = 0;
+  function goStep(chosen: PlaceInfo | null) {
+    goPlace = chosen;
+    $('[data-go-pick]').hidden = !!chosen;
+    $('[data-go-chosen]').hidden = !chosen;
+    $('[data-go-send]').hidden = !chosen;
+    if (chosen) { $('[data-go-name]').textContent = chosen.name; $('[data-go-place]').textContent = [chosen.award, chosen.place].filter(Boolean).join(' · '); }
+  }
+  function goLists(found: PlaceInfo[] | null) {
+    const box = $('[data-go-lists]');
+    const group = (label: string, list: PlaceInfo[]) => {
+      if (!list.length) return [];
+      const ul = el('ul', 'pl-pick');
+      ul.append(...list.map((p) => pickRow(p, () => goStep(p))));
+      return [el('p', 'eyebrow', label), ul];
+    };
+    box.replaceChildren(...(found ? group('Results', found) : [...group('On both your wishlists', both), ...group('Your wishlist', mine.filter((m) => !both.some((b) => b.id === m.id)))]));
+  }
+  function openGo(place: PlaceInfo | null = null) {
+    $('[data-go-title]').textContent = `${myName} wants to go with ${memberName(friend)} to`;
+    $<HTMLInputElement>('[data-go-q]').value = '';
+    $<HTMLTextAreaElement>('[data-go-note]').value = '';
+    $('[data-go-error]').hidden = true;
+    goLists(null);
+    goStep(place);
+    go.showModal();
+  }
+  $('[data-go-open]').addEventListener('click', () => openGo());
+  $<HTMLInputElement>('[data-go-q]').addEventListener('input', async (e) => {
+    const q = (e.target as HTMLInputElement).value;
+    const seq = ++goSeq;
+    if (q.trim().length < 2) { goLists(null); return; }
+    try {
+      const found = await searchPlaces(q);
+      if (seq === goSeq) goLists(found);
+    } catch { /* keep typing */ }
+  });
+  $('[data-go-change]').addEventListener('click', () => goStep(null));
+  $('[data-go-cancel]').addEventListener('click', () => go.close());
+  $('[data-go-form]').addEventListener('submit', async (e) => {
+    e.preventDefault();
+    if (!goPlace) return;
+    const send = $<HTMLButtonElement>('[data-go-send]');
+    send.disabled = true;
+    try {
+      await sendVenueInvite(id, goPlace.type, goPlace.id, $<HTMLTextAreaElement>('[data-go-note]').value);
+      go.close();
+      done(`Sent to ${memberName(friend)}.`);
+    } catch (err) {
+      $('[data-go-error]').textContent = serverText(err, 'Could not send. Please try again.');
+      $('[data-go-error]').hidden = false;
+    }
+    send.disabled = false;
+  });
+
+  /** What a friend shares: visits marked for friends, upcoming events,
+   *  their wishlist, and what the two of you have in common. Plain reads;
+   *  RLS returns only the shared rows. */
   async function shared(friendId: string) {
     const db = supabase();
-    const [visits, going, wishlist] = await Promise.all([
+    const [visits, intents, wishlist, myList, myEvents, overview] = await Promise.all([
       db.from('visits').select('id, entity_type, entity_id, visited_on, stars_at_visit, keys_at_visit, rating, earns_stamp').eq('user_id', friendId).order('visited_on', { ascending: false }),
-      db.from('event_attendance').select('event_id').eq('user_id', friendId).eq('status', 'going'),
+      db.from('event_attendance').select('event_id, status').eq('user_id', friendId),
       db.from('wishlist').select('entity_type, entity_id').eq('user_id', friendId).order('added_at', { ascending: false }),
+      loadWishlist(me).catch(() => []),
+      myIntents(me).catch(() => []),
+      tripsOverview(me).catch(() => null),
     ]);
-    for (const r of [visits, going, wishlist]) if (r.error) throw r.error;
+    for (const r of [visits, intents, wishlist]) if (r.error) throw r.error;
     const v = (visits.data ?? []) as { id: string; entity_type: string; entity_id: string; visited_on: string; stars_at_visit: number | null; keys_at_visit: number | null; rating: number | null; earns_stamp: boolean | null }[];
     const w = (wishlist.data ?? []) as { entity_type: string; entity_id: string }[];
-    const goingIds = ((going.data ?? []) as { event_id: string }[]).map((g) => g.event_id);
-    const cat = await catalogue([...v.map((x) => x.entity_id), ...w.map((x) => x.entity_id), ...goingIds]);
+    const theirIntents = (intents.data ?? []) as { event_id: string; status: string }[];
+    const goingIds = theirIntents.filter((g) => g.status === 'going').map((g) => g.event_id);
+    const intentIds = theirIntents.map((g) => g.event_id);
+    const cat = await catalogue([...v.map((x) => x.entity_id), ...w.map((x) => x.entity_id), ...intentIds]);
     const missing = (type: string) => [...new Set([...v, ...w].filter((x) => x.entity_type === type && !(type === 'hotel' ? cat.h : cat.r)[x.entity_id]).map((x) => x.entity_id))];
     const [liveR, liveH, events] = await Promise.all([
       venuesById('restaurants_full', missing('restaurant')),
       venuesById('hotels_full', missing('hotel')),
-      goingIds.length
-        ? db.from('events').select('id, name, start_date, end_date, end_at, timezone, city, cancelled_at').eq('moderation_status', 'published').in('id', goingIds)
+      intentIds.length
+        ? db.from('events').select('id, name, start_date, end_date, end_at, timezone, city, cancelled_at').eq('moderation_status', 'published').in('id', intentIds)
         : Promise.resolve({ data: [], error: null }),
     ]);
     if (events.error) throw events.error;
@@ -184,25 +486,99 @@ import '../../styles/account.css';
       const meta = [formatDateRange({ startDate: x.visited_on, endDate: x.visited_on }), ven.place, x.rating !== null ? `${Number(x.rating.toFixed(1))}/10` : null].filter(Boolean).join(' · ');
       return [item(ven.name, ven.href, meta, award)];
     }));
-    const upcoming = ((events.data ?? []) as { id: string; name: string; start_date: string; end_date: string; end_at: string | null; timezone: string | null; city: string | null; cancelled_at: string | null }[])
+    type Ev = { id: string; name: string; start_date: string; end_date: string; end_at: string | null; timezone: string | null; city: string | null; cancelled_at: string | null };
+    const upcomingAll = ((events.data ?? []) as Ev[])
       .filter((e) => !eventHasEnded({ endAt: e.end_at, endDate: e.end_date, timezone: e.timezone }))
       .sort((a, b) => a.start_date.localeCompare(b.start_date));
-    fill('going', upcoming.map((e) => item(e.name, cat.e[e.id] ? `/events/${cat.e[e.id][0]}` : null,
-      [e.cancelled_at ? 'Cancelled' : null, cat.e[e.id]?.[2] ?? formatDateRange({ startDate: e.start_date, endDate: e.end_date }), e.city].filter(Boolean).join(' · '))));
+    const eventRow = (e: Ev) => item(e.name, cat.e[e.id] ? `/events/${cat.e[e.id][0]}` : null,
+      [e.cancelled_at ? 'Cancelled' : null, cat.e[e.id]?.[2] ?? formatDateRange({ startDate: e.start_date, endDate: e.end_date }), e.city].filter(Boolean).join(' · '));
+    fill('going', upcomingAll.filter((e) => goingIds.includes(e.id)).map(eventRow));
     fill('wishlist', w.flatMap((x) => {
       if (x.entity_type === 'event') return cat.e[x.entity_id] ? [item(cat.e[x.entity_id][1], `/events/${cat.e[x.entity_id][0]}`, cat.e[x.entity_id][2])] : [];
       const ven = venue(x.entity_type, x.entity_id);
       return ven ? [item(ven.name, ven.href, ven.place)] : [];
     }));
     $('[data-shared]').hidden = false;
+
+    // ── Together (friend_profile_together_tab.dart) ──
+    const mineIds = new Set((myEvents as { event_id: string }[]).map((x) => x.event_id));
+    const eventsTogether = upcomingAll.filter((e) => !e.cancelled_at && mineIds.has(e.id));
+    const today = todayIso();
+    let tripsTogether = (overview?.trips ?? []).filter((t) => t.endDate >= today);
+    if (tripsTogether.length) {
+      const { data } = await db.from('planned_trip_members').select('trip_id').eq('user_id', friendId).eq('status', 'accepted').in('trip_id', tripsTogether.map((t) => t.id));
+      const theirs = new Set(((data ?? []) as { trip_id: string }[]).map((x) => x.trip_id));
+      tripsTogether = tripsTogether.filter((t) => t.userId === friendId || theirs.has(t.id));
+    }
+    const venueKey = (x: { entity_type: string; entity_id: string }) => `${x.entity_type}:${x.entity_id}`;
+    const myVenues = (myList as { entity_type: string; entity_id: string }[]).filter((x) => x.entity_type !== 'event');
+    const theirVenues = w.filter((x) => x.entity_type !== 'event');
+    const myKeys = new Set(myVenues.map(venueKey));
+    const infos = await placeInfo([...myVenues, ...theirVenues].map((x) => ({ type: x.entity_type as PlanType, id: x.entity_id })));
+    both = theirVenues.filter((x) => myKeys.has(venueKey(x))).map((x) => infos.get(x.entity_id)).filter((x): x is PlaceInfo => !!x);
+    mine = myVenues.map((x) => infos.get(x.entity_id)).filter((x): x is PlaceInfo => !!x);
+    const onlyTheirs = theirVenues.filter((x) => !myKeys.has(venueKey(x))).map((x) => infos.get(x.entity_id)).filter((x): x is PlaceInfo => !!x);
+
+    const body = $('[data-together-body]');
+    const parts: HTMLElement[] = [];
+    const heading = (t: string) => el('p', 'eyebrow tg-sub', t);
+    if (eventsTogether.length) {
+      const ul = el('ul', 'saved-list');
+      ul.append(...eventsTogether.map(eventRow));
+      parts.push(heading('Events you could go to together'), ul);
+    }
+    if (tripsTogether.length) {
+      const ul = el('ul', 'pl-rows');
+      ul.append(...tripsTogether.map((t) => {
+        const li = el('li');
+        const d = el('div');
+        const a = el('a', undefined, t.title);
+        a.href = `/account/trip?id=${t.id}`;
+        const n = el('p', 'pl-name');
+        n.append(a);
+        d.append(n, el('p', 'pl-sub', `${tripPlaces(t)} · ${rangeLabel(t.startDate, t.endDate)}`));
+        li.append(d);
+        return li;
+      }));
+      parts.push(heading('Trips together'), ul);
+    }
+    const placeRow = (p: PlaceInfo, extra?: HTMLElement) => {
+      const li = el('li');
+      const d = el('div');
+      const n = el('p', 'pl-name');
+      if (p.href) { const a = el('a', undefined, p.name); a.href = p.href; n.append(a); } else n.textContent = p.name;
+      const sub = el('p', 'pl-sub');
+      if (p.award) sub.append(el('span', 'gold', p.award), ' ');
+      sub.append(p.place);
+      d.append(n, sub);
+      const acts = el('div', 'pl-acts');
+      if (extra) acts.append(extra);
+      acts.append(button('Suggest', () => openGo(p)));
+      li.append(d, acts);
+      return li;
+    };
+    parts.push(heading('Where you’d both go'));
+    if (!both.length && !onlyTheirs.length && !eventsTogether.length && !tripsTogether.length) parts.push(el('p', 'pl-none', 'Nothing in common yet'));
+    if (both.length) { const ul = el('ul', 'pl-rows'); ul.append(...both.map((p) => placeRow(p))); parts.push(ul); }
+    if (onlyTheirs.length) {
+      const ul = el('ul', 'pl-rows');
+      ul.append(...onlyTheirs.map((p) => placeRow(p, button('Add to my wishlist', async (b) => {
+        try { await addToWishlist(me, p.type, p.id); b.replaceWith(el('span', 'status-label', 'On your wishlist')); }
+        catch { b.textContent = 'Could not save. Please try again.'; }
+      }))));
+      parts.push(heading(`Only on ${firstName(friend)}’s list`), ul);
+    }
+    body.replaceChildren(...parts);
   }
 
   async function main() {
     const session = await requireSession();
-    if (id === session.user.id) { location.replace('/account'); return; }
+    me = session.user.id;
+    if (id === me) { location.replace('/account'); return; }
     try {
       const m = /^[0-9a-f-]{36}$/i.test(id) ? await memberIdentity(id) : null;
       if (!m) throw new Error('not visible');
+      friend = m;
       const name = memberName(m);
       document.title = `${name} | Mantelier`;
       $('.band h1').textContent = name;
@@ -210,8 +586,14 @@ import '../../styles/account.css';
       $('[data-handle]').textContent = m.username ? `@${m.username}` : '';
       $('[data-member-no]').textContent = m.memberNumber ? `Member no. ${m.memberNumber}` : '';
       $('[data-profile]').hidden = false;
+      const isFriend = m.relationship === 'accepted';
+      const { loadName } = await import('../../lib/account/client');
+      loadName(me).then((n) => { if (n) myName = n; }).catch(() => {});
       await actions(m);
-      if (m.relationship === 'accepted') await shared(m.id);
+      friendsSection(isFriend).catch(() => {});
+      const [about, plans] = await Promise.all([memberAbout(id), isFriend ? travelPlans(id).catch(() => [] as TravelPlan[]) : Promise.resolve([] as TravelPlan[])]);
+      await sections(about, plans, isFriend);
+      if (isFriend) await shared(m.id);
     } catch {
       $('[data-error]').hidden = false;
     }

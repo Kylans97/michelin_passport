@@ -5,14 +5,17 @@
 import Base from '../../layouts/Base.astro';
 import '../../styles/account.css';
 
-// Ten tiles in three columns: Trips and the Passport take two each, so
-// every row is full (2026-12-17, when Trips arrived).
+// Twelve tiles in three columns: Trips, Groups and the Passport take two
+// each, so every row is full (2026-12-17, when Trips, then Groups and
+// Challenges arrived).
 const TILES = [
   { href: '/account/notifications', kicker: 'Notifications', title: 'Friend requests and new events.', text: 'From the people and venues you follow.', unread: true },
   { href: '/account/wishlist', kicker: 'Wishlist', title: 'Places you want to go.', text: 'Restaurants, hotels and events you saved, and when you would like to go.' },
   { href: '/account/lists', kicker: 'Lists', title: 'Your own lists.', text: 'Favourites to keep, or to share with a link.' },
   { href: '/account/trips', kicker: 'Trips', title: 'Trips and planned visits.', text: 'Destinations, dates, who you travel with and where you will eat and stay.', tone: 'span2' },
-  { href: '/account/friends', kicker: 'Friends', title: 'Your friends and requests.', text: 'And what they share with you.' },
+  { href: '/account/friends', kicker: 'Friends', title: 'Your friends and what they are up to.', text: 'Requests, invite links and their activity.' },
+  { href: '/account/groups', kicker: 'Groups', title: 'Small circles of friends.', text: 'Share places, evenings and wines, and keep lists together.', tone: 'span2' },
+  { href: '/account/challenges', kicker: 'Challenges', title: 'Set by Mantelier.', text: 'Your progress, and where you stand among your friends.' },
   { href: '/account/following', kicker: 'Following', title: 'Venues you follow.', text: 'Restaurants, hotels and private chefs.' },
   { href: '/account/passport', kicker: 'Passport', title: 'Every stamp you earned.', text: 'And the visit, stay or event behind it.', tone: 'green span2' },
   { href: '/account/globe', kicker: 'Your globe', title: 'Everywhere you have been.', text: 'On the map, place by place.', tone: 'forest' },

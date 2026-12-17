@@ -1,6 +1,6 @@
 # The member's account on the website
 
-Written 2026-12-16. Status: phase 1 (lists) built and merged the same day (live); phase 2 (profile and settings) built and merged the same day (live); phase 3 (the Passport written from the website) built and merged the same day (live); phase 4 (plans) built 2026-12-17 on `claude/web-member-plans`, not merged yet; phases 5 and 6 not started.
+Written 2026-12-16. Status: phase 1 (lists) built and merged the same day (live); phase 2 (profile and settings) built and merged the same day (live); phase 3 (the Passport written from the website) built and merged the same day (live); phase 4 (plans) built and merged 2026-12-17 (live); phase 5 (together) built 2026-12-17 on `claude/web-member-together`, not merged yet; phase 6 not started.
 
 ## The request
 
@@ -150,6 +150,18 @@ suggesting a place for a friend's trip (phase 5, with the friend profile).
   plans, their friends, together, suggest going together).
 - Groups (feed, lists, challenges), challenges and standings, invite
   links for members.
+
+*Built (2026-12-17):* the friend profile's about sections, friends and
+friends in common (`/account/member-friends`), travel plans with Suggest a
+place, Together and Suggest going together; friends' activity (on Friends
+and `/account/activity`); invite links (share, open links, enter a code,
+and accepting on `/i/` when signed in); groups (`/account/groups`,
+`/account/group`, `/account/group-list`, and `/account/share` from a
+restaurant, an event or a visit); `/account/challenges`; notifications on
+`get_notifications_v13` with every kind the app shows. The app has no
+group invite links: members join a group only by a friend's invitation.
+Not on the website yet: Chapeau, activity milestones, sharing a wine, and
+trip or visit invite links.
 
 ### 6. More to discover
 

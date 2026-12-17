@@ -10,8 +10,10 @@
 // (20261101750000) shows the venue, its place, awards and card photo, and
 // never who shared it. Falls back to v1 while v2 isn't on the server. The App Store button copies the
 // link on that tap, so the app can offer to paste it after installing;
-// nothing is read or written without a tap. Accepting happens in the app
-// only: a first sign-in can't happen on the website yet.
+// nothing is read or written without a tap. A member already signed in on
+// the website can accept here too (redeem_invite_link, the app's own
+// call): friends, the visit in their Passport, the trip, or following the
+// venue. Signing up for the first time still happens in the app.
 import Base from '../layouts/Base.astro';
 import Mark from '../components/Mark.astro';
 import { APP_STORE_LINK } from '../config';
@@ -39,6 +41,15 @@ import '../styles/account.css';
             </div>
           </div>
           <p class="sub" data-sub></p>
+          <div class="member" data-member hidden>
+            <label class="choice" data-choose-visit hidden><input type="checkbox" checked data-add-visit> <span data-add-visit-label></span></label>
+            <button type="button" class="button" data-accept>Accept</button>
+            <p class="notice error" data-accept-error hidden></p>
+          </div>
+          <div class="member" data-accepted hidden>
+            <p class="sub" data-accepted-text></p>
+            <a class="button" data-accepted-link href="/account/friends">Open</a>
+          </div>
           {APP_STORE_LINK && (
             <div class="cta">
               <a class="button" href={APP_STORE_LINK} data-store>Get Mantelier on the App Store</a>
@@ -84,6 +95,11 @@ import '../styles/account.css';
   .code-box { display: flex; flex-direction: column; gap: 4px; padding-top: 8px; }
   .kicker { font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; font-weight: 600; color: var(--ink-soft); margin: 0; }
   .code { font-family: var(--util); font-size: 22px; letter-spacing: 0.2em; color: var(--green); margin: 0; }
+  .member { display: flex; flex-direction: column; gap: 12px; width: 100%; }
+  .member[hidden] { display: none; }
+  .member .button { display: block; text-align: center; }
+  .choice { display: flex; gap: 10px; align-items: flex-start; text-align: left; font-size: 15px; color: var(--green); cursor: pointer; }
+  .choice input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--green); }
   @media (max-width: 480px) { .card { padding: 32px 20px; } .invite { padding-top: 40px; } }
 </style>
 
@@ -226,4 +242,69 @@ import '../styles/account.css';
   }
 
   load();
+</script>
+
+<script>
+  import { peek } from '../lib/account/peek';
+
+  // A member signed in on the website accepts here, as the app's
+  // invite_confirm_screen.dart. Waits for the preview above to open.
+  async function member() {
+    if (peek() !== 'signed-in') return;
+    const { fullSession, supabase } = await import('../lib/account/client');
+    const session = await fullSession();
+    if (!session) return;
+    const token = location.pathname.split('/').filter(Boolean)[1] || '';
+    const { data } = await supabase().rpc('get_invite_link_preview_v2', { p_token: token });
+    const p = ((data ?? []) as Record<string, any>[])[0];
+    if (!p || p.state === 'unavailable' || p.state === 'expired') return;
+    const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
+    const first = String(p.sender_name || 'them').split(/\s+/)[0];
+    const accept = $<HTMLButtonElement>('[data-accept]');
+    if (p.kind === 'visit') {
+      $('[data-add-visit-label]').textContent = `Add ${p.venue_name || 'this visit'} to my Passport. Only if you were there. Your score and notes stay your own.`;
+      $('[data-choose-visit]').hidden = false;
+    }
+    accept.textContent = p.kind === 'trip' ? 'Join the trip' : p.kind === 'venue' ? 'Follow' : 'Accept';
+    $('[data-member]').hidden = false;
+    accept.addEventListener('click', async () => {
+      accept.disabled = true;
+      $('[data-accept-error]').hidden = true;
+      try {
+        const addVisit = p.kind === 'visit' ? $<HTMLInputElement>('[data-add-visit]').checked : true;
+        const { data: r, error } = await supabase().rpc('redeem_invite_link', { p_token: token, p_add_visit: addVisit });
+        if (error) throw error;
+        const res = (r ?? {}) as Record<string, any>;
+        const link = $<HTMLAnchorElement>('[data-accepted-link]');
+        let message = `You and ${first} are friends now.`;
+        link.href = '/account/friends';
+        link.textContent = 'Go to Friends';
+        if (res.kind === 'visit' && res.visit_id) {
+          message = `You and ${first} are friends now, and the visit is in your Passport.`;
+          link.href = `/account/visit?id=${res.visit_id}`;
+          link.textContent = 'Open the visit';
+        } else if (res.kind === 'trip' && res.trip_id) {
+          message = res.trip_state === 'awaiting_approval' ? `You and ${first} are friends now. ${first} lets you in on the trip.`
+            : res.trip_state === 'sender_left' ? `You and ${first} are friends now. ${first} is no longer on this trip.`
+            : `You and ${first} are friends now, and you are on the trip.`;
+          if (res.trip_state === 'joined' || res.trip_state === 'already_on_trip') { link.href = `/account/trip?id=${res.trip_id}`; link.textContent = 'Open the trip'; }
+        } else if (res.kind === 'venue') {
+          message = `You follow ${p.venue_name || 'them'} now.`;
+          link.href = '/account/following';
+          link.textContent = 'Places you follow';
+        } else if (res.became_friends === false) {
+          message = 'You accepted the invitation.';
+        }
+        $('[data-accepted-text]').textContent = message;
+        $('[data-member]').hidden = true;
+        $('[data-accepted]').hidden = false;
+      } catch (err) {
+        const m = (err as { message?: string })?.message ?? '';
+        $('[data-accept-error]').textContent = /\.$/.test(m.trim()) && m.length < 160 ? m : 'That did not work. Please try again.';
+        $('[data-accept-error]').hidden = false;
+      }
+      accept.disabled = false;
+    });
+  }
+  member().catch(() => {});
 </script>
