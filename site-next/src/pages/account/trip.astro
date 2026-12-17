@@ -1,0 +1,587 @@
+---
+// One trip, as the app's Trip Detail (trip_detail_screen.dart): who is
+// travelling, each destination's stay and dining, places planned
+// elsewhere, friends' tips, notes, the map, and the owner's and members'
+// actions. Everyone on the trip sees everyone's plans (RLS); each person
+// removes only their own.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import Confirm from '../../components/account/Confirm.astro';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+import '../../styles/plans.css';
+---
+<Base title="Your trip" description="A trip on Mantelier." noindex>
+  <PageHeader eyebrow='<a href="/account/trips">Your trips</a>' title="Your trip" intro=" " />
+
+  <div class="wrap account-body">
+    <p class="empty" data-loading>Loading your trip…</p>
+    <p class="notice error" data-error hidden>This trip couldn’t be loaded. It may have been deleted, or you are no longer on it.</p>
+    <p class="notice ok" data-saved hidden>Trip saved</p>
+
+    <section class="pl-invite" data-invite hidden>
+      <div>
+        <p class="pl-kicker" data-invite-by></p>
+        <p class="pl-meta">Join to see the plans and add your own.</p>
+      </div>
+      <div class="ve-actions">
+        <button type="button" class="button quiet" data-decline>Decline</button>
+        <button type="button" class="pill solid" data-join>Join trip</button>
+      </div>
+    </section>
+
+    <div data-body hidden>
+      <div class="pl-head">
+        <div>
+          <p class="pl-kicker" data-kicker>Your trip</p>
+          <p class="pl-meta" data-companions></p>
+        </div>
+        <div class="ve-actions">
+          <button type="button" class="button quiet" data-members>Travelling with</button>
+          <a class="button quiet" data-edit hidden>Edit trip</a>
+          <button type="button" class="button quiet" data-delete hidden>Delete trip</button>
+          <button type="button" class="button quiet" data-leave hidden>Leave trip</button>
+        </div>
+      </div>
+
+      <label class="pl-toggle pl-section" data-share hidden>
+        <span class="ve-switch"><input type="checkbox" data-share-input /><span></span></span>
+        <span><b>Show on my profile</b><small data-share-note>Friends see where and when, and can suggest places.</small></span>
+      </label>
+
+      <section class="pl-section" data-tips hidden>
+        <h2 class="eyebrow">Tips from friends</h2>
+        <p class="pl-meta">Places your friends suggest for this trip.</p>
+        <ul class="pl-rows" data-tip-list></ul>
+      </section>
+
+      <div data-legs></div>
+
+      <section class="pl-section" data-elsewhere hidden>
+        <h2 class="eyebrow">Elsewhere</h2>
+        <p class="pl-meta">Planned outside this trip's destinations.</p>
+        <ul class="pl-rows" data-elsewhere-list></ul>
+      </section>
+
+      <section class="pl-section" data-notes hidden>
+        <h2 class="eyebrow">Notes</h2>
+        <p class="pl-meta" data-notes-text style="white-space: pre-line"></p>
+      </section>
+
+      <section class="pl-section">
+        <h2 class="eyebrow">Map</h2>
+        <div class="pl-map-tabs" data-map-tabs></div>
+        <p data-map-open-row><button type="button" class="pill line" data-map-open>Show the map</button></p>
+        <p class="pl-meta" data-map-note hidden></p>
+        <div class="pl-map" data-map hidden></div>
+      </section>
+    </div>
+  </div>
+
+  <dialog class="pl-dialog" data-picker>
+    <div class="pl-dialog-body">
+      <h2 data-picker-title>Add a restaurant</h2>
+      <p data-picker-sub></p>
+      <input class="ve-input" type="search" data-picker-q />
+      <p class="pl-sub" data-picker-note hidden></p>
+      <ul class="pl-pick" data-picker-list></ul>
+      <div class="ve-actions"><button type="button" class="button quiet" data-picker-close>Done</button></div>
+    </div>
+  </dialog>
+
+  <dialog class="pl-dialog" data-people>
+    <div class="pl-dialog-body">
+      <h2>Travelling with</h2>
+      <p>Everyone on the trip sees its plans. Invite your own friends; they join once they accept.</p>
+      <div data-people-list></div>
+      <p class="ve-error" data-people-error hidden></p>
+      <div data-friends hidden>
+        <h3 class="pl-kicker">Invite a friend</h3>
+        <div data-friend-list></div>
+      </div>
+      <div class="ve-actions">
+        <button type="button" class="pill line" data-invite-open>Invite a friend</button>
+        <button type="button" class="button quiet" data-people-close>Done</button>
+      </div>
+    </div>
+  </dialog>
+  <Confirm />
+</Base>
+
+<script>
+  import 'leaflet/dist/leaflet.css';
+  import { requireSession } from '../../lib/account/client';
+  import { el } from '../../lib/account/catalogue';
+  import { confirmDialog } from '../../lib/account/confirm';
+  import { loadFriends, memberName } from '../../lib/account/social';
+  import { toast } from '../../lib/account/venue-page';
+  import {
+    addPlan, companionsLine, deletePlan, deleteTrip, errorText, inviteToTrip, isOnProfile, leaveTrip, legName, loadTrip, myPlanCount,
+    placeInfo, placesOnMap, rangeLabel, removeTip, removeTripMember, respondToInvite, searchInLeg, setOnProfile, startsLabel, todayIso,
+    travelPlansOn, tripMembers, tripPlaces, tripPlans, tripTips,
+    type Leg, type PlaceInfo, type Plan, type PlanType, type Trip, type TripMember,
+  } from '../../lib/account/plans';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+  const tripId = new URLSearchParams(location.search).get('id') ?? '';
+  let me = '';
+  let trip: Trip;
+  let members: TripMember[] = [];
+  let plans: Plan[] = [];
+  let info = new Map<string, PlaceInfo>();
+  const planned = () => new Set(plans.filter((p) => p.status !== 'cancelled').map((p) => `${p.type}:${p.entityId}`));
+
+  const nameOf = (userId: string) => members.find((m) => m.userId === userId)?.name ?? 'a fellow traveller';
+
+  /** The leg a plan belongs to: same country, same city where the leg has
+   *  one, the leg whose dates hold the plan's date first. */
+  function legFor(p: Plan): Leg | null {
+    const place = info.get(p.entityId);
+    if (!place) return trip.legs[0] ?? null;
+    const city = place.place.split(', ')[0];
+    const fits = trip.legs.filter((l) => l.countryCode === place.countryCode && (!l.cityName || l.cityName === city));
+    return fits.find((l) => l.startDate && l.endDate && p.startDate >= l.startDate && p.startDate <= l.endDate) ?? fits[0] ?? null;
+  }
+
+  function planRow(p: Plan): HTMLLIElement {
+    const place = info.get(p.entityId);
+    const li = el('li', p.status === 'cancelled' ? 'cancelled' : undefined);
+    const text = el('div');
+    const name = el('p', 'pl-name');
+    if (place?.href) { const a = el('a', undefined, place.name); a.href = place.href; name.append(a); }
+    else name.textContent = place?.name ?? (p.type === 'hotel' ? 'A hotel' : 'A restaurant');
+    const sub = el('p', 'pl-sub');
+    if (place?.award) sub.append(el('span', 'gold', place.award), ' · ');
+    sub.append([
+      p.type === 'hotel' ? rangeLabel(p.startDate, p.endDate) : rangeLabel(p.startDate, null),
+      place?.place,
+      p.userId !== me ? `Added by ${nameOf(p.userId)}` : null,
+      p.status === 'cancelled' ? 'Cancelled' : null,
+    ].filter(Boolean).join(' · '));
+    text.append(name, sub);
+    if (p.notes) text.append(el('p', 'pl-sub', p.notes));
+    li.append(text);
+    if (p.userId === me) {
+      const acts = el('div', 'pl-acts');
+      const edit = el('a', 'button quiet', 'Edit');
+      edit.href = `/account/plan?plan=${p.id}`;
+      const x = el('button', 'pl-x', '×');
+      x.type = 'button';
+      x.setAttribute('aria-label', 'Remove from trip');
+      x.addEventListener('click', async () => {
+        const ok = await confirmDialog(p.type === 'hotel' ? 'Remove this stay?' : 'Remove this restaurant?',
+          'This only removes it from the trip. Nothing is deleted from the catalogue.', 'Remove');
+        if (!ok) return;
+        try { await deletePlan(me, p.id); plans = plans.filter((q) => q.id !== p.id); renderPlans(); }
+        catch { toast('Could not remove. Please try again.'); }
+      });
+      acts.append(edit, x);
+      li.append(acts);
+    }
+    return li;
+  }
+
+  function group(title: string, lead: string, rows: Plan[], none: string, add: string, onAdd: () => void): HTMLElement {
+    const box = el('div', 'pl-group');
+    const head = el('div', 'pl-group-head');
+    const left = el('div');
+    const noun = title === 'Stay' ? ['stay', 'stays'] : ['restaurant', 'restaurants'];
+    left.append(el('p', 'pl-kicker', title), el('p', 'pl-meta', rows.length ? `${rows.length} ${rows.length === 1 ? noun[0] : noun[1]}` : lead));
+    const b = el('button', 'button quiet', add);
+    b.type = 'button';
+    b.addEventListener('click', onAdd);
+    head.append(left, b);
+    box.append(head);
+    if (rows.length) {
+      const ul = el('ul', 'pl-rows');
+      ul.append(...rows.map(planRow));
+      box.append(ul);
+    } else {
+      box.append(el('p', 'pl-none', none));
+    }
+    return box;
+  }
+
+  function renderPlans() {
+    const byLeg = new Map<number, Plan[]>();
+    const elsewhere: Plan[] = [];
+    for (const p of plans) {
+      const leg = legFor(p);
+      if (leg) byLeg.set(leg.position, [...(byLeg.get(leg.position) ?? []), p]);
+      else elsewhere.push(p);
+    }
+    const box = $('[data-legs]');
+    box.replaceChildren();
+    for (const leg of trip.legs) {
+      const mine = byLeg.get(leg.position) ?? [];
+      const sec = el('section', 'pl-leg');
+      const head = el('div', 'pl-leg-head');
+      head.append(el('h3', undefined, legName(leg)));
+      head.append(el('p', 'pl-meta', [leg.cityName ? leg.countryName : null, rangeLabel(leg.startDate ?? trip.startDate, leg.endDate ?? trip.endDate)].filter(Boolean).join(' · ')));
+      sec.append(head,
+        group('Stay', 'Where you’ll rest.', mine.filter((p) => p.type === 'hotel'), 'No hotel planned here yet.', 'Add stay', () => openPicker('hotel', leg)),
+        group('Dining', 'Tables worth the journey.', mine.filter((p) => p.type === 'restaurant'), 'No restaurants planned here yet.', 'Add', () => openPicker('restaurant', leg)),
+      );
+      box.append(sec);
+    }
+    $('[data-elsewhere-list]').replaceChildren(...elsewhere.map(planRow));
+    $('[data-elsewhere]').hidden = elsewhere.length === 0;
+    refreshMarkers?.();
+  }
+
+  // ─── Adding a place ───────────────────────────────────────────────
+
+  let pickType: PlanType = 'restaurant';
+  let pickLeg: Leg;
+
+  async function add(type: PlanType, leg: Leg, place: PlaceInfo): Promise<boolean> {
+    const start = leg.startDate ?? trip.startDate;
+    const end = leg.endDate ?? trip.endDate;
+    try {
+      const id = await addPlan(me, type, place.id, { tripId: trip.id, startDate: start, endDate: type === 'hotel' ? end : null, notes: '' });
+      info.set(place.id, place);
+      plans.push({ id, userId: me, type, entityId: place.id, tripId: trip.id, startDate: start, endDate: type === 'hotel' ? end : null, notes: null, status: 'planned' });
+      plans.sort((a, b) => a.startDate.localeCompare(b.startDate));
+      renderPlans();
+      return true;
+    } catch {
+      toast(type === 'hotel' ? 'Could not add that hotel. Please try again.' : 'Could not add that restaurant. Please try again.');
+      return false;
+    }
+  }
+
+  async function searchPicker() {
+    const q = $<HTMLInputElement>('[data-picker-q]').value;
+    const list = $('[data-picker-list]');
+    const note = $('[data-picker-note]');
+    const where = legName(pickLeg);
+    try {
+      const found = (await searchInLeg(pickType, pickLeg, q)).filter((v) => !planned().has(`${pickType}:${v.id}`));
+      list.replaceChildren();
+      note.hidden = found.length > 0;
+      note.textContent = q.trim() ? `Nothing found for “${q.trim()}”.` : `No ${pickType === 'hotel' ? 'hotels' : 'restaurants'} in ${where} in the catalogue yet.`;
+      for (const v of found) {
+        const li = el('li');
+        const text = el('div');
+        const sub = el('p', 'pl-sub');
+        if (v.award) sub.append(el('span', 'gold', v.award), ' · ');
+        sub.append(v.place);
+        text.append(el('p', 'pl-name', v.name), sub);
+        const b = el('button', 'button quiet', 'Add');
+        b.type = 'button';
+        b.addEventListener('click', async () => {
+          b.disabled = true;
+          if (await add(pickType, pickLeg, v)) li.remove();
+          else b.disabled = false;
+        });
+        li.append(text, b);
+        list.append(li);
+      }
+    } catch {
+      note.textContent = 'Could not load the catalogue. Please try again.';
+      note.hidden = false;
+    }
+  }
+
+  function openPicker(type: PlanType, leg: Leg) {
+    pickType = type;
+    pickLeg = leg;
+    const where = legName(leg);
+    $('[data-picker-title]').textContent = type === 'hotel' ? 'Add a stay' : 'Add a restaurant';
+    $('[data-picker-sub]').textContent = `${type === 'hotel' ? 'Hotels' : 'Restaurants'} in ${where}`;
+    const q = $<HTMLInputElement>('[data-picker-q]');
+    q.value = '';
+    q.placeholder = type === 'hotel' ? 'Search hotels, cities…' : 'Search restaurants, cities…';
+    $<HTMLDialogElement>('[data-picker]').showModal();
+    searchPicker();
+  }
+
+  // ─── People ───────────────────────────────────────────────────────
+
+  function renderPeople() {
+    const box = $('[data-people-list]');
+    box.replaceChildren();
+    const owner = trip.userId === me;
+    for (const m of members) {
+      const row = el('div', 'pl-person');
+      const left = el('div');
+      left.append(el('b', undefined, m.userId === me ? `${m.name} (you)` : m.name));
+      const label = m.status === 'owner' ? 'Planner' : m.status === 'pending' ? 'Invited' : null;
+      if (label) left.append(' ', el('small', undefined, label));
+      row.append(left);
+      const canRemove = m.memberId && m.userId !== me && (owner || (m.status === 'pending' && m.invitedBy === me));
+      if (canRemove) {
+        const pending = m.status === 'pending';
+        const x = el('button', 'pl-x', '×');
+        x.type = 'button';
+        x.setAttribute('aria-label', pending ? 'Withdraw invitation' : 'Remove from trip');
+        x.addEventListener('click', async () => {
+          const ok = await confirmDialog(
+            pending ? 'Withdraw the invitation?' : 'Remove from the trip?',
+            pending ? `${m.name} won't be able to join unless invited again.` : `${m.name} leaves this trip. Their own plans stay theirs, no longer part of the trip.`,
+            pending ? 'Withdraw' : 'Remove');
+          if (!ok) return;
+          try { await removeTripMember(m.memberId!); members = members.filter((q) => q !== m); renderPeople(); renderHead(); }
+          catch { toast('Could not update the trip. Please try again.'); }
+        });
+        row.append(x);
+      }
+      box.append(row);
+    }
+  }
+
+  async function openFriends() {
+    const box = $('[data-friend-list]');
+    const err = $('[data-people-error]');
+    err.hidden = true;
+    box.replaceChildren(el('p', 'pl-sub', 'Loading…'));
+    $('[data-friends]').hidden = false;
+    try {
+      const on = new Set(members.map((m) => m.userId));
+      const friends = (await loadFriends()).filter((f) => !on.has(f.id));
+      box.replaceChildren();
+      if (!friends.length) box.append(el('p', 'pl-sub', 'Every friend of yours is already on this trip, or add friends first.'));
+      for (const f of friends) {
+        const row = el('div', 'pl-person');
+        row.append(el('b', undefined, memberName(f)));
+        const b = el('button', 'button quiet', 'Invite');
+        b.type = 'button';
+        b.addEventListener('click', async () => {
+          b.disabled = true;
+          try {
+            await inviteToTrip(trip.id, f.id);
+            members = await tripMembers(trip.id);
+            renderPeople(); renderHead();
+            row.remove();
+          } catch (e) {
+            b.disabled = false;
+            err.textContent = errorText(e) || 'Could not send the invitation. Please try again.';
+            err.hidden = false;
+          }
+        });
+        row.append(b);
+        box.append(row);
+      }
+    } catch {
+      box.replaceChildren(el('p', 'pl-sub', 'Could not load your friends.'));
+    }
+  }
+
+  // ─── Head, tips, sharing ──────────────────────────────────────────
+
+  function renderHead() {
+    $('[data-companions]').textContent = companionsLine(members, me);
+    $('[data-members]').textContent = members.length > 1 ? 'Travelling with' : 'Invite friends';
+  }
+
+  async function renderTips() {
+    const tips = await tripTips(trip.id).catch(() => []);
+    const more = await placeInfo(tips.map((t) => ({ type: t.type, id: t.entityId })));
+    const list = $('[data-tip-list]');
+    list.replaceChildren();
+    for (const t of tips) {
+      const place = more.get(t.entityId);
+      const li = el('li');
+      const text = el('div');
+      const name = el('p', 'pl-name');
+      if (place?.href) { const a = el('a', undefined, place.name); a.href = place.href; name.append(a); }
+      else name.textContent = place?.name ?? 'A place';
+      text.append(name, el('p', 'pl-sub', [place?.place, `From ${t.author}`].filter(Boolean).join(' · ')));
+      if (t.note) text.append(el('p', 'pl-sub', `“${t.note}”`));
+      const x = el('button', 'pl-x', '×');
+      x.type = 'button';
+      x.setAttribute('aria-label', 'Remove tip');
+      x.addEventListener('click', async () => {
+        try { await removeTip(t.id); li.remove(); $('[data-tips]').hidden = !list.children.length; }
+        catch { toast('Could not remove the tip. Please try again.'); }
+      });
+      li.append(text, x);
+      list.append(li);
+    }
+    $('[data-tips]').hidden = tips.length === 0;
+  }
+
+  async function renderShare() {
+    if (trip.endDate < todayIso()) return;
+    const [on, master] = await Promise.all([isOnProfile(me, trip.id).catch(() => false), travelPlansOn(me)]);
+    const input = $<HTMLInputElement>('[data-share-input]');
+    input.checked = on;
+    $('[data-share-note]').textContent = master
+      ? 'Friends see where and when, and can suggest places.'
+      : 'Travel plans are off in Edit profile, so friends see nothing yet.';
+    $('[data-share]').hidden = false;
+    input.addEventListener('change', async () => {
+      const want = input.checked;
+      try { await setOnProfile(trip.id, want); }
+      catch { input.checked = !want; toast('Could not change this. Please try again.'); }
+    });
+  }
+
+  // ─── The map ──────────────────────────────────────────────────────
+
+  let refreshMarkers: (() => void) | null = null;
+
+  async function openMap(leg: Leg) {
+    const box = $('[data-map]');
+    const note = $('[data-map-note]');
+    note.hidden = true;
+    box.hidden = false;
+    const L = (await import('leaflet')).default;
+    box.replaceChildren();
+    const fresh = el('div');
+    fresh.style.height = '100%';
+    box.append(fresh);
+    let places: PlaceInfo[];
+    try { places = await placesOnMap(leg); }
+    catch { box.hidden = true; note.textContent = 'Could not load the map. Please try again.'; note.hidden = false; return; }
+    if (!places.length) { box.hidden = true; note.textContent = `No Mantelier places in ${legName(leg)} yet.`; note.hidden = false; return; }
+    const map = L.map(fresh, { scrollWheelZoom: false });
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 18, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+    }).addTo(map);
+    const layer = L.layerGroup().addTo(map);
+    const draw = () => {
+      layer.clearLayers();
+      const on = planned();
+      for (const v of places) {
+        const mine = on.has(`${v.type}:${v.id}`);
+        const marker = L.circleMarker([v.lat!, v.lng!], {
+          radius: mine ? 9 : 6, color: '#16302A', weight: mine ? 3 : 1.5,
+          fillColor: mine ? '#F4F0E7' : v.type === 'hotel' ? '#3F6B5A' : '#16302A', fillOpacity: 1,
+        });
+        const pop = el('div', 'pl-pop');
+        pop.append(el('b', undefined, v.name), el('small', undefined, [v.award, v.type === 'hotel' ? 'Hotel' : 'Restaurant', v.place].filter(Boolean).join(' · ')));
+        const b = el('button', undefined, mine ? 'On your trip' : 'Add to trip');
+        b.type = 'button';
+        b.disabled = mine;
+        b.addEventListener('click', async () => {
+          b.disabled = true;
+          if (await add(v.type, leg, v)) { b.textContent = 'On your trip'; }
+          else { b.disabled = false; toast('Could not add that to your trip. Please try again.'); }
+        });
+        pop.append(b);
+        marker.bindPopup(pop);
+        layer.addLayer(marker);
+      }
+    };
+    draw();
+    refreshMarkers = draw;
+    map.fitBounds(L.latLngBounds(places.map((v) => [v.lat!, v.lng!] as [number, number])), { padding: [24, 24], maxZoom: 14 });
+  }
+
+  function mapTabs() {
+    const tabs = $('[data-map-tabs]');
+    tabs.replaceChildren();
+    let current = trip.legs[0];
+    if (trip.legs.length > 1) {
+      const chips = el('div', 've-chips');
+      for (const leg of trip.legs) {
+        const b = el('button', undefined, legName(leg));
+        b.type = 'button';
+        b.setAttribute('aria-pressed', String(leg === current));
+        b.addEventListener('click', () => {
+          current = leg;
+          chips.querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+          if (!$('[data-map]').hidden) openMap(leg);
+        });
+        chips.append(b);
+      }
+      tabs.append(chips);
+    }
+    $('[data-map-open]').addEventListener('click', () => { $('[data-map-open-row]').hidden = true; openMap(current); });
+  }
+
+  // ─── Page ─────────────────────────────────────────────────────────
+
+  async function main() {
+    const session = await requireSession();
+    me = session.user.id;
+    try {
+      const t = await loadTrip(tripId);
+      if (!t) throw new Error('missing');
+      trip = t;
+      members = await tripMembers(trip.id).catch(() => []);
+    } catch {
+      $('[data-loading]').hidden = true;
+      $('[data-error]').hidden = false;
+      return;
+    }
+    document.title = `${trip.title} | Mantelier`;
+    document.querySelector('header.band h1')!.textContent = trip.title;
+    document.querySelector('header.band .intro')!.textContent = `${rangeLabel(trip.startDate, trip.endDate)} · ${tripPlaces(trip)}`;
+    if (new URLSearchParams(location.search).get('saved')) $('[data-saved]').hidden = false;
+
+    const myRow = members.find((m) => m.userId === me);
+    if (myRow?.status === 'pending') {
+      const by = members.find((m) => m.userId === myRow.invitedBy) ?? members.find((m) => m.status === 'owner');
+      $('[data-invite-by]').textContent = `${by?.name ?? 'A friend'} invited you`;
+      $('[data-invite]').hidden = false;
+      for (const [sel, accept] of [['[data-join]', true], ['[data-decline]', false]] as const) {
+        $(sel).addEventListener('click', async () => {
+          try {
+            await respondToInvite(myRow.memberId!, accept);
+            if (accept) location.reload();
+            else location.href = '/account/trips';
+          } catch { toast('Could not answer the invitation. Please try again.'); }
+        });
+      }
+      $('[data-loading]').hidden = true;
+      return;
+    }
+
+    const owner = trip.userId === me;
+    const ended = trip.endDate < todayIso();
+    $('[data-kicker]').textContent = startsLabel(trip.startDate, trip.endDate) ?? (ended ? 'Ended' : 'Your trip');
+    if (owner) {
+      const edit = $<HTMLAnchorElement>('[data-edit]');
+      edit.href = `/account/trip-edit?id=${trip.id}`;
+      edit.hidden = false;
+      $('[data-delete]').hidden = false;
+    } else {
+      $('[data-leave]').hidden = false;
+    }
+    if (trip.notes) { $('[data-notes-text]').textContent = trip.notes; $('[data-notes]').hidden = false; }
+
+    try {
+      plans = await tripPlans(trip.id);
+      info = await placeInfo(plans.map((p) => ({ type: p.type, id: p.entityId })));
+    } catch { plans = []; }
+    renderHead();
+    renderPlans();
+    renderTips();
+    renderShare();
+    mapTabs();
+    $('[data-loading]').hidden = true;
+    $('[data-body]').hidden = false;
+
+    $('[data-members]').addEventListener('click', () => {
+      renderPeople();
+      $('[data-friends]').hidden = true;
+      $<HTMLDialogElement>('[data-people]').showModal();
+    });
+    $('[data-invite-open]').addEventListener('click', openFriends);
+    $('[data-people-close]').addEventListener('click', () => $<HTMLDialogElement>('[data-people]').close());
+    $('[data-picker-close]').addEventListener('click', () => $<HTMLDialogElement>('[data-picker]').close());
+    let timer = 0;
+    $('[data-picker-q]').addEventListener('input', () => { clearTimeout(timer); timer = window.setTimeout(searchPicker, 250); });
+
+    $('[data-delete]').addEventListener('click', async () => {
+      const n = await myPlanCount(me, trip.id).catch(() => 0);
+      const others = members.some((m) => m.status === 'accepted');
+      const text = [
+        `This will permanently remove the trip${others ? ' for everyone on it' : ''}${n ? `, and your ${n} planned visit${n === 1 ? '' : 's'}` : ''}.`,
+        "The places themselves and your Passport aren't affected.",
+        others ? 'Plans made by others stay with them.' : '',
+      ].filter(Boolean).join(' ');
+      if (!(await confirmDialog('Delete this trip?', text, 'Delete trip'))) return;
+      try { await deleteTrip(me, trip.id); location.href = '/account/trips'; }
+      catch { toast('Could not delete trip. Please try again.'); }
+    });
+    $('[data-leave]').addEventListener('click', async () => {
+      if (!(await confirmDialog('Leave this trip?', "You'll no longer see it or its plans. Your own plans stay yours, no longer part of the trip.", 'Leave trip'))) return;
+      try { await leaveTrip(trip.id); location.href = '/account/trips'; }
+      catch { toast('Could not leave the trip. Please try again.'); }
+    });
+  }
+  main();
+</script>

@@ -1,8 +1,9 @@
 ---
 // Notifications, as the app's list (notifications_screen.dart): newest
 // first, fifty at a time, the same wording, a friend request answered in
-// place, all marked read on opening. Invitations to a venue or a trip, and anything about managing a
-// venue, are answered in the app. Below, the phone-push settings the app
+// place, all marked read on opening. A trip invitation is answered in place
+// too, and opens the trip. Invitations to a venue, and anything about
+// managing a venue, are answered in the app. Below, the phone-push settings the app
 // keeps in notification_preferences.
 import Base from '../../layouts/Base.astro';
 import PageHeader from '../../components/PageHeader.astro';
@@ -49,6 +50,7 @@ import '../../styles/account.css';
   import { requireSession } from '../../lib/account/client';
   import { catalogue, el } from '../../lib/account/catalogue';
   import { avatar, button } from '../../lib/account/people';
+  import { respondToInvite } from '../../lib/account/plans';
   import { acceptRequest, avatarUrls, declineRequest, loadNotices, loadPushPrefs, markRead, savePushPrefs, type Notice, type PushPrefs } from '../../lib/account/social';
 
   const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
@@ -79,6 +81,10 @@ import '../../styles/account.css';
       case 'followed_venue_event': return { title: n.event_venue_name ?? 'A venue you follow', text: `${n.event_venue_name ?? 'A venue you follow'} announced "${n.event_name}".` };
       case 'trip_invite_received': return { title: other(n), text: `Invited you to ${n.trip_title ?? 'a trip'}` };
       case 'trip_invite_accepted': return { title: other(n), text: `Is coming on ${n.trip_title ?? 'your trip'}` };
+      case 'trip_tip_received': {
+        const where = [n.tip_venue_name ?? 'a place', n.tip_venue_city].filter(Boolean).join(', ');
+        return { title: other(n), text: n.tip_trip_title ? `Suggested ${where} for ${n.tip_trip_title}` : `Suggested ${where} for your trip` };
+      }
       case 'birthday': return { title: 'Happy birthday', text: 'Happy birthday from all of us at Mantelier.' };
       default: return null;
     }
@@ -103,6 +109,7 @@ import '../../styles/account.css';
       const event = n.subject_id ? cat.e[n.subject_id] : undefined;
       if (n.other_user_id && n.type.startsWith('friend_request')) { const a = el('a', undefined, w.title); a.href = `/account/friend?id=${n.other_user_id}`; title.append(a); }
       else if (event) { const a = el('a', undefined, w.title); a.href = `/events/${event[0]}`; title.append(a); }
+      else if (n.type.startsWith('trip_') && (n.trip_id || n.tip_trip_id)) { const a = el('a', undefined, w.title); a.href = `/account/trip?id=${n.trip_id ?? n.tip_trip_id}`; title.append(a); }
       else title.textContent = w.title;
       text.append(title);
       if (w.text) text.append(el('p', 'saved-meta', w.text));
@@ -119,7 +126,14 @@ import '../../styles/account.css';
           );
         } else if (n.friendship_status === 'accepted') actions.append(status('You accepted'));
         else if (n.friendship_status === 'declined') actions.append(status('You declined'));
-      } else if ((n.type === 'venue_invite_received' && n.invite_status === 'pending') || (n.type === 'trip_invite_received' && n.trip_member_status === 'pending')) {
+      } else if (n.type === 'trip_invite_received' && n.trip_member_status === 'pending' && n.subject_id) {
+        actions.append(
+          button('Decline', async () => { await respondToInvite(n.subject_id!, false); actions.replaceChildren(status('You declined')); }),
+          button('Join trip', async () => { await respondToInvite(n.subject_id!, true); location.href = `/account/trip?id=${n.trip_id}`; }, false),
+        );
+      } else if (n.type === 'trip_invite_received' && n.trip_member_status === 'accepted') {
+        actions.append(status('You joined'));
+      } else if (n.type === 'venue_invite_received' && n.invite_status === 'pending') {
         actions.append(status('Answer in the app'));
       }
       li.append(who, actions);

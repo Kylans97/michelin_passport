@@ -1,0 +1,150 @@
+---
+// The app's plan sheet (plan_venue_sheet.dart): plan a visit to a
+// restaurant or a stay at a hotel, on a trip in that country or on its
+// own. ?type=restaurant|hotel&id= plans one; ?plan= edits your plan.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+import '../../styles/plans.css';
+---
+<Base title="Plan a visit" description="Plan a visit on Mantelier." noindex>
+  <PageHeader eyebrow='<a href="/account/trips">Your trips</a>' title="Plan a visit" intro=" " />
+
+  <div class="wrap account-body">
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-missing hidden>This place or plan couldn’t be found.</p>
+    <form class="ve-card" data-form hidden novalidate>
+      <div class="ve-row">
+        <div class="ve-field"><label for="start" data-start-label>Visit date</label><input id="start" type="date" /></div>
+        <div class="ve-field" data-end-field hidden><label for="end">Check-out</label><input id="end" type="date" /></div>
+      </div>
+      <fieldset class="ve-field" style="border:0;margin:0;padding:0">
+        <legend class="ve-flabel">Trip (optional)</legend>
+        <div data-trips></div>
+        <p class="pl-sub" data-trips-note hidden></p>
+      </fieldset>
+      <div class="ve-field">
+        <label for="notes">Notes</label>
+        <textarea id="notes" rows="3" maxlength="1000" placeholder="Anything to remember for this plan…"></textarea>
+      </div>
+      <p class="ve-error" data-error hidden></p>
+      <div class="ve-actions">
+        <button type="submit" class="pill solid" data-save>Save plan</button>
+        <a class="button quiet" href="/account/trips">Cancel</a>
+      </div>
+    </form>
+  </div>
+</Base>
+
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { el } from '../../lib/account/catalogue';
+  import { toast } from '../../lib/account/venue-page';
+  import { addDays, addPlan, errorText, loadPlan, placeInfo, rangeLabel, todayIso, tripsForPlanning, updatePlan, type Plan, type PlanType } from '../../lib/account/plans';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+  const params = new URLSearchParams(location.search);
+
+  async function main() {
+    const session = await requireSession();
+    const me = session.user.id;
+    let plan: Plan | null = null;
+    let type = params.get('type') as PlanType | null;
+    let entityId = params.get('id');
+    if (params.get('plan')) {
+      plan = await loadPlan(params.get('plan')!).catch(() => null);
+      if (plan && plan.userId === me) { type = plan.type; entityId = plan.entityId; }
+      else plan = null;
+    }
+    const place = type && entityId && (type === 'restaurant' || type === 'hotel')
+      ? (await placeInfo([{ type, id: entityId }]).catch(() => new Map())).get(entityId)
+      : null;
+    if (!type || !entityId || !place) {
+      $('[data-loading]').hidden = true;
+      $('[data-missing]').hidden = false;
+      return;
+    }
+    const hotel = type === 'hotel';
+    const title = plan ? (hotel ? 'Edit planned stay' : 'Edit planned visit') : (hotel ? 'Plan stay' : 'Plan visit');
+    document.title = `${title} | Mantelier`;
+    document.querySelector('header.band h1')!.textContent = place.name;
+    document.querySelector('header.band .intro')!.textContent = `${title}. ${place.place}`;
+    if (place.href) { const back = document.querySelector<HTMLAnchorElement>('header.band .kicker a')!; back.href = place.href; back.textContent = place.name; }
+
+    const start = $<HTMLInputElement>('#start');
+    const end = $<HTMLInputElement>('#end');
+    const today = todayIso();
+    const y = new Date().getFullYear();
+    start.min = plan ? `${y - 1}-01-01` : today;
+    start.max = end.max = `${y + 5}-12-31`;
+    start.value = plan?.startDate ?? today;
+    if (hotel) {
+      $('[data-start-label]').textContent = 'Check-in';
+      $('[data-end-field]').hidden = false;
+      end.value = plan?.endDate ?? addDays(start.value, 1);
+      end.min = start.value;
+      start.addEventListener('change', () => { end.min = start.value; if (!end.value || end.value < start.value) end.value = addDays(start.value, 1); });
+    }
+    $<HTMLTextAreaElement>('#notes').value = plan?.notes ?? '';
+    $('[data-save]').textContent = plan ? 'Save changes' : 'Save plan';
+
+    const trips = await tripsForPlanning(me, place.countryCode).catch(() => []);
+    // A plan already on a trip keeps it as a choice, even if that trip
+    // would not be offered now.
+    const box = $('[data-trips]');
+    let chosen: string | null = plan?.tripId ?? params.get('trip') ?? null;
+    const option = (value: string | null, label: string, sub: string) => {
+      const row = el('label', 'lf-option');
+      const input = el('input');
+      input.type = 'radio';
+      input.name = 'trip';
+      input.checked = value === chosen;
+      input.addEventListener('change', () => { chosen = value; });
+      const text = el('span');
+      text.append(el('b', undefined, label), el('small', undefined, sub));
+      row.append(input, text);
+      box.append(row);
+    };
+    option(null, 'No trip', 'Standalone plan');
+    for (const { trip, ended } of trips) option(trip.id, trip.title, `${rangeLabel(trip.startDate, trip.endDate)}${ended ? ' · Ended' : ''}`);
+    if (chosen && !trips.some((t) => t.trip.id === chosen)) chosen = plan?.tripId ?? null;
+    if (!trips.length) {
+      const note = $('[data-trips-note]');
+      note.textContent = 'No upcoming trip in this country. This will be a standalone plan.';
+      note.hidden = false;
+    }
+    $('[data-loading]').hidden = true;
+    $('[data-form]').hidden = false;
+
+    $('[data-form]').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const err = $('[data-error]');
+      if (!start.value) { err.textContent = 'Choose a date.'; err.hidden = false; return; }
+      if (hotel && end.value && end.value < start.value) { err.textContent = 'Check-out must be on or after check-in.'; err.hidden = false; return; }
+      err.hidden = true;
+      const save = $<HTMLButtonElement>('[data-save]');
+      save.disabled = true;
+      const fields = { tripId: chosen, startDate: start.value, endDate: hotel ? end.value || null : null, notes: $<HTMLTextAreaElement>('#notes').value };
+      try {
+        if (plan) await updatePlan(me, plan, fields);
+        else await addPlan(me, type!, entityId!, fields);
+        toast(hotel ? 'Stay planned' : 'Visit planned');
+        location.href = chosen ? `/account/trip?id=${chosen}` : '/account/trips';
+      } catch (e2) {
+        const m = errorText(e2);
+        err.textContent = m ? `Could not save plan: ${m}` : 'Could not save plan. Please try again.';
+        err.hidden = false;
+        save.disabled = false;
+      }
+    });
+  }
+  main();
+</script>
+
+<style is:global>
+  .lf-option { display: flex; gap: 12px; align-items: flex-start; padding: 10px 0; border-top: 1px solid var(--rule); cursor: pointer; }
+  .lf-option input { margin-top: 4px; width: 18px; height: 18px; accent-color: var(--green); }
+  .lf-option span { display: flex; flex-direction: column; gap: 2px; }
+  .lf-option small { color: var(--ink-soft); font-size: 14px; }
+</style>

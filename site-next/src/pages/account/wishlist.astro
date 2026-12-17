@@ -1,12 +1,16 @@
 ---
 // The member's Wishlist, newest first, as the app's: restaurants, hotels
-// and events, each removable. Read and written in the browser only.
+// and events, each removable, and the month you would like to go on a
+// restaurant (set_wishlist_planned_month, as planned_month_sheet.dart).
+// Read and written in the browser only.
 import Base from '../../layouts/Base.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+import '../../styles/plans.css';
 ---
 <Base title="Wishlist" description="Your Mantelier wishlist." noindex>
-  <PageHeader eyebrow='<a href="/account">Your account</a>' title="Wishlist" intro="The places and evenings you want to go to. Plan the month and the trip in the app." />
+  <PageHeader eyebrow='<a href="/account">Your account</a>' title="Wishlist" intro="The places and evenings you want to go to, and when you would like to go." />
 
   <div class="wrap account-body">
     <p class="empty" data-loading>Loading your wishlist…</p>
@@ -25,6 +29,20 @@ import '../../styles/account.css';
       <ul class="saved-list"></ul>
     </section>
   </div>
+
+  <dialog class="pl-dialog" data-month>
+    <div class="pl-dialog-body">
+      <p class="pl-kicker">When would you like to go?</p>
+      <h2 data-month-name></h2>
+      <p>Optional. If we know when its bookings open, we’ll tell you the day before.</p>
+      <div class="pl-years" data-years></div>
+      <div class="pl-months" data-months></div>
+      <div class="ve-actions">
+        <button type="button" class="pill solid" data-month-save disabled>Choose a month</button>
+        <button type="button" class="button quiet" data-month-clear>Not sure yet</button>
+      </div>
+    </div>
+  </dialog>
 </Base>
 
 <script>
@@ -32,6 +50,97 @@ import '../../styles/account.css';
   import { catalogue, el, starLabel } from '../../lib/account/catalogue';
   import { loadWishlist, publishedEvents, removeFromWishlist, venuesById, type WishlistEntity } from '../../lib/account/data';
   import { formatDateRange } from '../../lib/event-dates';
+  import { toast } from '../../lib/account/venue-page';
+  import { monthLines, monthName, SHORT_MONTHS, setWishlistMonth, wishlistMonths, type MonthPlan } from '../../lib/account/plans';
+
+  let months = new Map<string, MonthPlan>();
+
+  /** The month sheet; resolves when it closes. */
+  function askMonth(name: string, current: string | null): Promise<void | 'saved'> {
+    const d = document.querySelector<HTMLDialogElement>('[data-month]')!;
+    const now = new Date();
+    const first = now.getFullYear() * 12 + now.getMonth();
+    const last = first + 36;
+    let year = current ? Number(current.slice(0, 4)) : now.getFullYear();
+    let pick: number | null = current ? Number(current.slice(5, 7)) - 1 : null;
+    let pickYear = year;
+    d.querySelector('[data-month-name]')!.textContent = name;
+    const save = d.querySelector<HTMLButtonElement>('[data-month-save]')!;
+    const clear = d.querySelector<HTMLButtonElement>('[data-month-clear]')!;
+    clear.textContent = current ? 'Clear the month' : 'Not sure yet';
+    const draw = () => {
+      const years = d.querySelector('[data-years]')!;
+      years.replaceChildren();
+      for (let y = now.getFullYear(); y <= now.getFullYear() + 3; y++) {
+        const b = el('button', undefined, String(y));
+        b.type = 'button';
+        b.setAttribute('aria-pressed', String(y === year));
+        b.addEventListener('click', () => { year = y; draw(); });
+        years.append(b);
+      }
+      const grid = d.querySelector('[data-months]')!;
+      grid.replaceChildren();
+      SHORT_MONTHS.forEach((label, m) => {
+        const b = el('button', undefined, label);
+        b.type = 'button';
+        const n = year * 12 + m;
+        b.disabled = n < first || n > last;
+        b.setAttribute('aria-pressed', String(pick === m && pickYear === year));
+        b.setAttribute('aria-label', `${monthName(m)} ${year}`);
+        b.addEventListener('click', () => { pick = m; pickYear = year; draw(); });
+        grid.append(b);
+      });
+      save.disabled = pick === null;
+      save.textContent = pick === null ? 'Choose a month' : `Save ${monthName(pick)} ${pickYear}`;
+    };
+    draw();
+    return new Promise((resolve) => {
+      let result: void | 'saved';
+      const id = d.dataset.id ?? '';
+      const write = async (month: string | null) => {
+        save.disabled = clear.disabled = true;
+        try {
+          await setWishlistMonth(id, month);
+          toast(month ? `Saved for ${monthName(Number(month.slice(5, 7)) - 1)} ${month.slice(0, 4)}` : 'Month cleared');
+          result = 'saved';
+          d.close();
+        } catch {
+          toast('Could not save the month. Please try again.');
+        }
+        save.disabled = pick === null;
+        clear.disabled = false;
+      };
+      const onSave = () => { if (pick !== null) write(`${pickYear}-${String(pick + 1).padStart(2, '0')}-01`); };
+      // "Not sure yet" on a new month just closes; on a set one it clears.
+      const onClear = () => (current ? write(null) : d.close());
+      save.addEventListener('click', onSave);
+      clear.addEventListener('click', onClear);
+      d.addEventListener('close', () => {
+        save.removeEventListener('click', onSave);
+        clear.removeEventListener('click', onClear);
+        resolve(result);
+      }, { once: true });
+      d.showModal();
+    });
+  }
+
+  function monthBlock(id: string, name: string, city: string | null): HTMLElement {
+    const box = el('div');
+    const plan = months.get(id);
+    if (plan) for (const line of monthLines(plan, city)) box.append(el('p', 'pl-month-line', line));
+    const ask = el('button', 'pl-month-ask', plan ? 'Change the month' : 'When would you like to go?');
+    ask.type = 'button';
+    ask.addEventListener('click', async () => {
+      const d = document.querySelector<HTMLDialogElement>('[data-month]')!;
+      d.dataset.id = id;
+      if ((await askMonth(name, plan?.month ?? null)) === 'saved') {
+        months = await wishlistMonths().catch(() => months);
+        box.replaceWith(monthBlock(id, name, city));
+      }
+    });
+    box.append(ask);
+    return box;
+  }
 
   interface Item { type: WishlistEntity; id: string; name: string; href: string | null; meta: string; stars?: string | null }
 
@@ -57,6 +166,7 @@ import '../../styles/account.css';
         if (item.stars) meta.append(el('span', 'gold', item.stars), ' ');
         meta.append(item.meta);
         text.append(name, meta);
+        if (item.type === 'restaurant') text.append(monthBlock(item.id, item.name, item.meta.split(', ')[0] || null));
         const remove = el('button', 'button quiet', 'Remove');
         remove.type = 'button';
         remove.addEventListener('click', async () => {
@@ -85,6 +195,7 @@ import '../../styles/account.css';
     const userId = session.user.id;
     try {
       const rows = await loadWishlist(userId);
+      months = await wishlistMonths().catch(() => new Map());
       const cat = await catalogue(rows.map((r) => r.entity_id));
       // What this build doesn't know (newer than the build, or an event
       // that has ended) is looked up live; what can't be found any more

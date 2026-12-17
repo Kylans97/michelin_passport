@@ -9,6 +9,7 @@ import PageHeader from '../../components/PageHeader.astro';
 import { CHANNELS, HERE_FOR, INTERESTS, LIMITS } from '../../lib/account/profile';
 import '../../styles/account.css';
 import '../../styles/venue-editor.css';
+import '../../styles/plans.css';
 ---
 <Base title="Edit profile" description="Your Mantelier profile." noindex>
   <PageHeader eyebrow='<a href="/account">Your account</a>' title="Edit profile" intro="All optional. Members who can see your profile see these." />
@@ -113,6 +114,14 @@ import '../../styles/venue-editor.css';
         <p class="ve-error" data-error hidden></p>
         <div class="ve-actions"><button type="button" class="ve-button" data-save>Save changes</button></div>
       </section>
+
+      <section class="ve-card" data-card="travel">
+        <h2>Travel plans</h2>
+        <label class="pl-toggle">
+          <span class="ve-switch"><input type="checkbox" data-travel /><span></span></span>
+          <span><b>Show travel plans</b><small>Friends see the trips you choose to show, so they can suggest places. Choose them on each trip.</small></span>
+        </label>
+      </section>
     </div>
   </div>
 </Base>
@@ -122,6 +131,7 @@ import '../../styles/venue-editor.css';
   import { normalizeUsername, usernameProblem } from '../../lib/account/username';
   import { searchVenues } from '../../lib/account/venues';
   import { toast } from '../../lib/account/venue-page';
+  import { setTravelPlans, travelPlansOn } from '../../lib/account/plans';
   import {
     CHANNELS, avatarUrl, channelValue, countries, cuisineFamilies, loadProfile, removeAvatar, replaceAvatar, saveBirthday, saveProfile, venueName,
     type Channel, type Profile,
@@ -159,8 +169,19 @@ import '../../styles/venue-editor.css';
     });
   }
 
+  async function travelPlans(me: string) {
+    const input = $<HTMLInputElement>('[data-travel]');
+    input.checked = await travelPlansOn(me).catch(() => true);
+    input.addEventListener('change', async () => {
+      const want = input.checked;
+      try { await setTravelPlans(me, want); toast(want ? 'Travel plans on' : 'Travel plans off'); }
+      catch { input.checked = !want; toast('Could not save. Please try again.'); }
+    });
+  }
+
   async function main() {
-    await requireSession();
+    const session = await requireSession();
+    travelPlans(session.user.id);
     let p: Profile;
     let cuisines: { slug: string; name: string }[];
     let lands: { code: string; name: string }[];

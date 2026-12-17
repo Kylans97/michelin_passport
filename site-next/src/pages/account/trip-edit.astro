@@ -1,0 +1,215 @@
+---
+// The app's create/edit trip sheet (create_trip_sheet.dart): a name, the
+// dates and one or more destinations (a country, a city if you like, and
+// its own dates when there is more than one), and notes. Places are added
+// on the trip itself afterwards. ?id= edits, owner only.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+import '../../styles/plans.css';
+---
+<Base title="Plan a trip" description="Plan a trip on Mantelier." noindex>
+  <PageHeader eyebrow='<a href="/account/trips" data-back>Your trips</a>' title="Plan a trip" intro="A destination and dates. The rest can follow." />
+
+  <div class="wrap account-body">
+    <p class="empty" data-loading>Loading…</p>
+    <form class="ve-card" data-form hidden novalidate>
+      <div class="ve-field">
+        <label for="title">Name</label>
+        <input id="title" name="title" maxlength="80" placeholder="Trip name, e.g. Autumn in Burgundy" />
+      </div>
+      <div class="ve-row">
+        <div class="ve-field"><label for="from">From</label><input id="from" type="date" /></div>
+        <div class="ve-field"><label for="to">To</label><input id="to" type="date" /></div>
+      </div>
+      <div class="ve-field">
+        <span class="ve-flabel" data-legs-label>Destination</span>
+        <p class="pl-sub" data-legs-note hidden>Say when you'll be in each one.</p>
+        <div class="pl-legs" data-legs></div>
+        <p><button type="button" class="button quiet" data-add-leg>Add another destination</button></p>
+      </div>
+      <div class="ve-field">
+        <label for="notes">Notes</label>
+        <textarea id="notes" rows="4" maxlength="2000" placeholder="Anything to remember for this trip…"></textarea>
+      </div>
+      <p class="ve-error" data-error hidden></p>
+      <div class="ve-actions">
+        <button type="submit" class="pill solid" data-save>Create trip</button>
+        <a class="button quiet" href="/account/trips" data-cancel>Cancel</a>
+      </div>
+    </form>
+  </div>
+</Base>
+
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { el } from '../../lib/account/catalogue';
+  import {
+    countries, createTrip, errorText, loadTrip, searchCities, todayIso, tripProblem, updateTrip,
+    type Country, type LegInput,
+  } from '../../lib/account/plans';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+  const tripId = new URLSearchParams(location.search).get('id');
+  let legs: LegInput[] = [{ countryCode: '', cityId: null, cityName: null, startDate: null, endDate: null }];
+  let list: Country[] = [];
+  const maxDate = `${new Date().getFullYear() + 6}-12-31`;
+
+  function dateInput(value: string | null, onChange: (v: string | null) => void): HTMLInputElement {
+    const input = el('input');
+    input.type = 'date';
+    input.value = value ?? '';
+    input.min = $<HTMLInputElement>('#from').value || todayIso();
+    input.max = $<HTMLInputElement>('#to').value || maxDate;
+    input.addEventListener('change', () => onChange(input.value || null));
+    return input;
+  }
+
+  function cityField(leg: LegInput, country: string): HTMLElement {
+    const box = el('div', 've-field pl-city');
+    box.append(el('span', 've-flabel', `Where in ${country}?`));
+    const chosen = el('p', 'pl-sub');
+    const input = el('input');
+    input.type = 'search';
+    input.placeholder = 'Search cities…';
+    input.setAttribute('aria-label', `City in ${country}`);
+    const results = el('ul', 'pl-city-list');
+    results.hidden = true;
+    const showChosen = () => {
+      chosen.replaceChildren(leg.cityName ? `${leg.cityName}. ` : 'The whole country. ');
+      if (leg.cityName) {
+        const whole = el('button', 'pl-month-ask', 'The whole country');
+        whole.type = 'button';
+        whole.addEventListener('click', () => { leg.cityId = null; leg.cityName = null; showChosen(); });
+        chosen.append(whole);
+      } else {
+        chosen.append('A city narrows the hotels and restaurants to that city.');
+      }
+    };
+    let timer = 0;
+    input.addEventListener('input', () => {
+      clearTimeout(timer);
+      const q = input.value;
+      if (!q.trim()) { results.hidden = true; return; }
+      timer = window.setTimeout(async () => {
+        const found = await searchCities(leg.countryCode, q).catch(() => []);
+        results.replaceChildren();
+        if (!found.length) results.append(el('li', 'pl-sub', `No city called “${q.trim()}” in the catalogue.`));
+        for (const c of found) {
+          const li = el('li');
+          const b = el('button', undefined, c.name);
+          b.type = 'button';
+          b.addEventListener('click', () => {
+            leg.cityId = c.id; leg.cityName = c.name;
+            input.value = ''; results.hidden = true; showChosen();
+          });
+          li.append(b);
+          results.append(li);
+        }
+        results.hidden = false;
+      }, 250);
+    });
+    showChosen();
+    box.append(chosen, input, results);
+    return box;
+  }
+
+  function render() {
+    const box = $('[data-legs]');
+    box.replaceChildren();
+    const many = legs.length > 1;
+    $('[data-legs-label]').textContent = many ? 'Destinations' : 'Destination';
+    $('[data-legs-note]').hidden = !many;
+    legs.forEach((leg, i) => {
+      const card = el('div', 'pl-leg-edit');
+      const head = el('div', 'pl-leg-edit-head');
+      head.append(el('span', undefined, many ? `Destination ${i + 1}` : ''));
+      if (many) {
+        const x = el('button', 'pl-x', '×');
+        x.type = 'button';
+        x.setAttribute('aria-label', 'Remove destination');
+        x.addEventListener('click', () => { legs.splice(i, 1); render(); });
+        head.append(x);
+      }
+      if (many) card.append(head);
+      const select = el('select', 've-input');
+      select.setAttribute('aria-label', 'Country');
+      select.append(new Option(list.length ? 'Choose a country' : 'Loading countries…', ''));
+      for (const c of list) select.append(new Option(c.name, c.code, false, c.code === leg.countryCode));
+      select.addEventListener('change', () => {
+        leg.countryCode = select.value; leg.cityId = null; leg.cityName = null; render();
+      });
+      card.append(select);
+      if (leg.countryCode) card.append(cityField(leg, list.find((c) => c.code === leg.countryCode)?.name ?? leg.countryCode));
+      if (many) {
+        const row = el('div', 've-row');
+        const a = el('div', 've-field'); a.append(el('span', 've-flabel', 'Arrive'), dateInput(leg.startDate, (v) => { leg.startDate = v; }));
+        const b = el('div', 've-field'); b.append(el('span', 've-flabel', 'Leave'), dateInput(leg.endDate, (v) => { leg.endDate = v; }));
+        row.append(a, b);
+        card.append(row);
+      }
+      box.append(card);
+    });
+  }
+
+  async function main() {
+    const session = await requireSession();
+    const me = session.user.id;
+    const from = $<HTMLInputElement>('#from');
+    const to = $<HTMLInputElement>('#to');
+    from.min = todayIso();
+    from.max = to.max = maxDate;
+    list = await countries().catch(() => []);
+
+    if (tripId) {
+      const trip = await loadTrip(tripId).catch(() => null);
+      if (!trip || trip.userId !== me) { location.replace(tripId ? `/account/trip?id=${tripId}` : '/account/trips'); return; }
+      document.title = 'Edit trip | Mantelier';
+      document.querySelector('header.band h1')!.textContent = 'Edit trip';
+      const intro = document.querySelector('header.band .intro');
+      if (intro) intro.textContent = 'Change the name, dates or destinations.';
+      $<HTMLAnchorElement>('[data-back]').href = `/account/trip?id=${trip.id}`;
+      $<HTMLAnchorElement>('[data-back]').textContent = trip.title;
+      $<HTMLAnchorElement>('[data-cancel]').href = `/account/trip?id=${trip.id}`;
+      $('[data-save]').textContent = 'Save changes';
+      $<HTMLInputElement>('#title').value = trip.title;
+      from.value = trip.startDate;
+      to.value = trip.endDate;
+      // An earlier start than today stays allowed on a trip already made.
+      from.min = trip.startDate < todayIso() ? trip.startDate : todayIso();
+      $<HTMLTextAreaElement>('#notes').value = trip.notes ?? '';
+      legs = trip.legs.map((l) => ({ countryCode: l.countryCode, cityId: l.cityId, cityName: l.cityName, startDate: l.startDate, endDate: l.endDate }));
+    }
+    from.addEventListener('change', () => { to.min = from.value; if (to.value && to.value < from.value) to.value = from.value; render(); });
+    to.addEventListener('change', render);
+    $('[data-add-leg]').addEventListener('click', () => {
+      legs.push({ countryCode: legs[legs.length - 1]?.countryCode ?? '', cityId: null, cityName: null, startDate: null, endDate: null });
+      render();
+    });
+    render();
+    $('[data-loading]').hidden = true;
+    $('[data-form]').hidden = false;
+
+    $('[data-form]').addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const err = $('[data-error]');
+      const fields = { title: $<HTMLInputElement>('#title').value, startDate: from.value, endDate: to.value, notes: $<HTMLTextAreaElement>('#notes').value };
+      const problem = tripProblem(fields, legs, new Map(list.map((c) => [c.code, c.name])));
+      if (problem) { err.textContent = problem; err.hidden = false; return; }
+      err.hidden = true;
+      const save = $<HTMLButtonElement>('[data-save]');
+      save.disabled = true;
+      try {
+        const id = tripId ? (await updateTrip(me, tripId, fields, legs), tripId) : await createTrip(me, fields, legs);
+        location.href = `/account/trip?id=${id}&saved=1`;
+      } catch (e2) {
+        const m = errorText(e2);
+        err.textContent = m ? `Could not save trip: ${m}` : 'Could not save trip. Please try again.';
+        err.hidden = false;
+        save.disabled = false;
+      }
+    });
+  }
+  main();
+</script>

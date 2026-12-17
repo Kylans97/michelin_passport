@@ -39,6 +39,7 @@ const { type, id, appLabel, variant = 'outline', event } = Astro.props;
     <button type="button" class="pill" data-wishlist aria-pressed="false">Add to wishlist</button>
     {type === 'restaurant' && <button type="button" class="pill" data-follow aria-pressed="false">Follow</button>}
     {type === 'restaurant' && <button type="button" class="pill" data-add-list>Add to a list</button>}
+    {type === 'restaurant' && <a class="pill" href={`/account/plan?type=restaurant&id=${id}`}>Plan</a>}
     {type === 'restaurant' && <a class="pill" href={`/account/log-visit?type=restaurant&id=${id}`}>Log a visit</a>}
     {type === 'event' && <a class="pill" data-passport hidden href={`/account/attended?event=${id}`}>Add to Passport</a>}
     <span class="error" data-save-error hidden>That didn’t save. Please try again.</span>

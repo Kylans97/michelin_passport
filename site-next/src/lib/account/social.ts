@@ -178,8 +178,13 @@ export interface Notice {
   submission_venue_type: string | null;
   event_name: string | null;
   event_venue_name: string | null;
+  trip_id?: string | null;
   trip_title: string | null;
   trip_member_status: string | null;
+  tip_venue_name?: string | null;
+  tip_venue_city?: string | null;
+  tip_trip_id?: string | null;
+  tip_trip_title?: string | null;
 }
 
 export const NOTICES_PER_PAGE = 50;

@@ -1,0 +1,189 @@
+---
+// The app's Trips tab (planned_trips_screen.dart): open invitations,
+// upcoming trips, and the visits planned outside a trip. Read and written
+// in the browser with the member's own session (lib/account/plans.ts).
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import Confirm from '../../components/account/Confirm.astro';
+import '../../styles/account.css';
+import '../../styles/venue-editor.css';
+import '../../styles/plans.css';
+---
+<Base title="Your trips" description="Your Mantelier trips." noindex>
+  <PageHeader eyebrow='<a href="/account">Your account</a>' title="Your trips" intro="Journeys planned around the table." />
+
+  <div class="wrap account-body">
+    <div class="pl-head">
+      <span></span>
+      <a class="pill solid" href="/account/trip-edit" data-new hidden>New trip</a>
+    </div>
+    <p class="empty" data-loading>Loading your trips…</p>
+    <div class="pl-invite-empty" data-error hidden>
+      <p class="notice error">Could not load your trips</p>
+      <p><button type="button" class="button quiet" data-retry>Retry</button></p>
+    </div>
+
+    <section class="pl-section" data-invitations hidden>
+      <h2 class="eyebrow">Invitations</h2>
+      <div data-invitation-list></div>
+    </section>
+
+    <section class="pl-section" data-upcoming hidden>
+      <h2 class="eyebrow">Upcoming</h2>
+      <ul class="pl-cards" data-trip-list></ul>
+    </section>
+
+    <section class="pl-section" data-empty hidden>
+      <div class="ve-card">
+        <h2>No trips planned yet</h2>
+        <p class="pl-meta">Start with a destination, then collect the places worth travelling for.</p>
+        <p><a class="pill solid" href="/account/trip-edit">Plan a trip</a></p>
+      </div>
+    </section>
+
+    <section class="pl-section" data-plans hidden>
+      <h2 class="eyebrow">Planned visits</h2>
+      <p class="empty" data-plans-empty hidden>Nothing planned yet.</p>
+      <ul class="pl-rows" data-plan-list></ul>
+    </section>
+  </div>
+  <Confirm />
+</Base>
+
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { el } from '../../lib/account/catalogue';
+  import { confirmDialog } from '../../lib/account/confirm';
+  import { toast } from '../../lib/account/venue-page';
+  import {
+    cancelPlan, deletePlan, placeInfo, rangeLabel, respondToInvite, standalonePlans, startsLabel, todayIso, tripPlaces, tripsOverview,
+    type Plan, type PlaceInfo, type Trip,
+  } from '../../lib/account/plans';
+
+  const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
+  let me = '';
+
+  const plural = (n: number, one: string, many: string) => `${n} ${n === 1 ? one : many}`;
+
+  function tripCard(t: Trip, counts: [number, number] | undefined, first: boolean): HTMLLIElement {
+    const li = el('li');
+    const a = el('a', `pl-trip${first ? ' first' : ''}`);
+    a.href = `/account/trip?id=${t.id}`;
+    a.append(
+      el('p', 'pl-kicker', startsLabel(t.startDate, t.endDate) ?? 'Upcoming'),
+      el('p', 'pl-trip-title', t.title),
+      el('p', 'pl-meta', `${rangeLabel(t.startDate, t.endDate)} · ${tripPlaces(t)}`),
+      el('p', 'pl-meta', counts && (counts[0] || counts[1])
+        ? [counts[0] ? plural(counts[0], 'restaurant', 'restaurants') : null, counts[1] ? plural(counts[1], 'hotel', 'hotels') : null].filter(Boolean).join(' · ')
+        : 'No venues planned yet'),
+    );
+    li.append(a);
+    return li;
+  }
+
+  function planRow(p: Plan, info: PlaceInfo | undefined, onGone: () => void): HTMLLIElement {
+    const li = el('li', p.status === 'cancelled' ? 'cancelled' : undefined);
+    const text = el('div');
+    const name = el('p', 'pl-name');
+    if (info?.href) { const a = el('a', undefined, info.name); a.href = info.href; name.append(a); }
+    else name.textContent = info?.name ?? (p.type === 'hotel' ? 'A hotel' : 'A restaurant');
+    const sub = el('p', 'pl-sub');
+    if (info?.award) sub.append(el('span', 'gold', info.award), ' · ');
+    const when = p.type === 'hotel' ? `Stay ${rangeLabel(p.startDate, p.endDate)}` : `Visit ${rangeLabel(p.startDate, null)}`;
+    sub.append([when, info?.place, p.status === 'cancelled' ? 'Cancelled' : p.status === 'completed' ? 'Completed' : null].filter(Boolean).join(' · '));
+    text.append(name, sub);
+    if (p.notes) text.append(el('p', 'pl-sub', p.notes));
+    const acts = el('div', 'pl-acts');
+    const edit = el('a', 'button quiet', 'Edit plan');
+    edit.href = `/account/plan?plan=${p.id}`;
+    acts.append(edit);
+    if (p.status === 'planned') {
+      const cancel = el('button', 'button quiet', 'Cancel plan');
+      cancel.type = 'button';
+      cancel.addEventListener('click', async () => {
+        cancel.disabled = true;
+        try { await cancelPlan(me, p); p.status = 'cancelled'; li.classList.add('cancelled'); cancel.remove(); sub.append(' · Cancelled'); }
+        catch { cancel.disabled = false; toast('Could not change this. Please try again.'); }
+      });
+      acts.append(cancel);
+    }
+    const del = el('button', 'button quiet', 'Delete');
+    del.type = 'button';
+    del.addEventListener('click', async () => {
+      const noun = p.type === 'hotel' ? 'stay' : 'visit';
+      if (!(await confirmDialog('Delete this plan?', `This removes the planned ${noun} only. The venue itself is never affected.`, 'Delete'))) return;
+      del.disabled = true;
+      try { await deletePlan(me, p.id); li.remove(); onGone(); }
+      catch { del.disabled = false; toast('Could not remove. Please try again.'); }
+    });
+    acts.append(del);
+    li.append(text, acts);
+    return li;
+  }
+
+  async function main() {
+    const session = await requireSession();
+    me = session.user.id;
+    $('[data-loading]').hidden = false;
+    $('[data-error]').hidden = true;
+    try {
+      const [overview, plans] = await Promise.all([tripsOverview(me), standalonePlans(me)]);
+      const today = todayIso();
+      const upcoming = overview.trips.filter((t) => t.endDate >= today);
+      const invitations = overview.invitations.filter((i) => i.trip.endDate >= today);
+
+      const invList = $('[data-invitation-list]');
+      invList.replaceChildren();
+      for (const inv of invitations) {
+        const box = el('div', 'pl-invite');
+        const text = el('div');
+        text.append(
+          el('p', 'pl-kicker', `${inv.inviter} invited you`),
+          el('p', 'pl-trip-title', inv.trip.title),
+          el('p', 'pl-meta', `${rangeLabel(inv.trip.startDate, inv.trip.endDate)} · ${tripPlaces(inv.trip)}`),
+        );
+        const acts = el('div', 've-actions');
+        const no = el('button', 'button quiet', 'Decline');
+        const yes = el('button', 'pill solid', 'Join trip');
+        for (const [b, accept] of [[no, false], [yes, true]] as const) {
+          b.type = 'button';
+          b.addEventListener('click', async () => {
+            no.disabled = yes.disabled = true;
+            try {
+              await respondToInvite(inv.memberId, accept);
+              toast(accept ? `You're on ${inv.trip.title}.` : 'Invitation declined.');
+              if (accept) location.href = `/account/trip?id=${inv.trip.id}`;
+              else { box.remove(); $('[data-invitations]').hidden = !invList.children.length; }
+            } catch {
+              no.disabled = yes.disabled = false;
+              toast('Could not answer the invitation. Please try again.');
+            }
+          });
+        }
+        acts.append(no, yes);
+        box.append(text, acts);
+        invList.append(box);
+      }
+      $('[data-invitations]').hidden = invitations.length === 0;
+
+      const list = $('[data-trip-list]');
+      list.replaceChildren(...upcoming.map((t, i) => tripCard(t, overview.counts.get(t.id), i === 0)));
+      $('[data-upcoming]').hidden = upcoming.length === 0;
+      $('[data-empty]').hidden = upcoming.length > 0 || invitations.length > 0;
+      $('[data-new]').hidden = upcoming.length === 0 && invitations.length === 0;
+
+      const info = await placeInfo(plans.map((p) => ({ type: p.type, id: p.entityId })));
+      const planList = $('[data-plan-list]');
+      const refreshEmpty = () => { $('[data-plans-empty]').hidden = planList.children.length > 0; };
+      planList.replaceChildren(...plans.map((p) => planRow(p, info.get(p.entityId), refreshEmpty)));
+      refreshEmpty();
+      $('[data-plans]').hidden = false;
+    } catch {
+      $('[data-error]').hidden = false;
+    }
+    $('[data-loading]').hidden = true;
+  }
+
+  $('[data-retry]').addEventListener('click', main);
+  main();
+</script>

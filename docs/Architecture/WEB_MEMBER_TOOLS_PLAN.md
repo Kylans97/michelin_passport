@@ -1,6 +1,6 @@
 # The member's account on the website
 
-Written 2026-12-16. Status: phase 1 (lists) built and merged the same day (live); phase 2 (profile and settings) built and merged the same day (live); phase 3 (the Passport written from the website) built the same day on `claude/web-member-visits`, not merged yet; phases 4 to 6 not started.
+Written 2026-12-16. Status: phase 1 (lists) built and merged the same day (live); phase 2 (profile and settings) built and merged the same day (live); phase 3 (the Passport written from the website) built and merged the same day (live); phase 4 (plans) built 2026-12-17 on `claude/web-member-plans`, not merged yet; phases 5 and 6 not started.
 
 ## The request
 
@@ -129,6 +129,20 @@ does editing a wine after adding it (remove and add it again).
 - Planned trips: destinations, dates, members, the places, the trip map,
   show on profile, tips.
 - Plan a visit outside a trip.
+
+*Built (2026-12-17):* `/account/trips` (invitations, upcoming trips, planned
+visits with edit, cancel and delete), `/account/trip-edit` (name, dates,
+destinations with an optional city and their own dates, notes),
+`/account/trip` (who is travelling with invite, remove and leave; stay and
+dining per destination with the app's pickers; elsewhere; tips from
+friends; notes; Show on my profile; a Leaflet map per destination with Add
+to trip; edit and delete), `/account/plan` (a visit or stay, on a trip in
+that country or on its own), the month on a wishlist restaurant, the
+Travel plans switch in Edit profile, trip invitations answered in
+Notifications, and Plan on every restaurant page. Not on the website yet:
+inviting with a link, What's on during a trip, adding a hotel or
+restaurants while creating a trip (added on the trip right after), and
+suggesting a place for a friend's trip (phase 5, with the friend profile).
 
 ### 5. Together
 

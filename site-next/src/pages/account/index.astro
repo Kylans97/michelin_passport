@@ -5,14 +5,17 @@
 import Base from '../../layouts/Base.astro';
 import '../../styles/account.css';
 
+// Ten tiles in three columns: Trips and the Passport take two each, so
+// every row is full (2026-12-17, when Trips arrived).
 const TILES = [
   { href: '/account/notifications', kicker: 'Notifications', title: 'Friend requests and new events.', text: 'From the people and venues you follow.', unread: true },
-  { href: '/account/wishlist', kicker: 'Wishlist', title: 'Places you want to go.', text: 'Restaurants, hotels and events you saved.' },
+  { href: '/account/wishlist', kicker: 'Wishlist', title: 'Places you want to go.', text: 'Restaurants, hotels and events you saved, and when you would like to go.' },
   { href: '/account/lists', kicker: 'Lists', title: 'Your own lists.', text: 'Favourites to keep, or to share with a link.' },
+  { href: '/account/trips', kicker: 'Trips', title: 'Trips and planned visits.', text: 'Destinations, dates, who you travel with and where you will eat and stay.', tone: 'span2' },
   { href: '/account/friends', kicker: 'Friends', title: 'Your friends and requests.', text: 'And what they share with you.' },
   { href: '/account/following', kicker: 'Following', title: 'Venues you follow.', text: 'Restaurants, hotels and private chefs.' },
+  { href: '/account/passport', kicker: 'Passport', title: 'Every stamp you earned.', text: 'And the visit, stay or event behind it.', tone: 'green span2' },
   { href: '/account/globe', kicker: 'Your globe', title: 'Everywhere you have been.', text: 'On the map, place by place.', tone: 'forest' },
-  { href: '/account/passport', kicker: 'Passport', title: 'Every stamp you earned.', text: 'And the visit, stay or event behind it.', tone: 'green' },
   { href: '/account/profile', kicker: 'Profile', title: 'How friends see you.', text: 'Photo, about you, favourites and channels.' },
   { href: '/account/settings', kicker: 'Settings', title: 'Privacy and sign-in.', text: 'Password, two-step sign-in and your account.' },
   { href: '/account/venues', kicker: 'Your venues', title: 'Run a restaurant, hotel or vineyard?', text: 'Claim it, then post its events here.', tone: 'wide' },
@@ -24,7 +27,7 @@ const TILES = [
       <div class="hello">
         <p class="kicker-k accent">Your account</p>
         <h1 class="title" data-title>Welcome back.</h1>
-        <p class="sub">Your Passport, your plans and your friends, in one place. Trips are planned in the app.</p>
+        <p class="sub">Your Passport, your plans and your friends, in one place.</p>
         <div class="actions">
           <a class="pill solid" href="/account/passport">Open your Passport</a>
           <a class="pill line" href="/account/visited">Every place you visited</a>
@@ -65,7 +68,7 @@ const TILES = [
       <h2 class="headline">Everything you keep.</h2>
       <div class="tiles">
         {TILES.map((t) => (
-          <a class:list={['tile', t.tone]} href={t.href}>
+          <a class:list={['tile', ...(t.tone ?? '').split(' ')]} href={t.href}>
             <span class="tile-top">
               <span class="tile-kicker">{t.kicker}</span>
               {t.unread && <span class="badge" data-unread hidden></span>}
@@ -152,6 +155,7 @@ const TILES = [
   .tile.forest { background: var(--forest); color: var(--ivory); }
   .tile.wide { grid-column: 1 / -1; min-height: 0; border: 1px solid var(--rule); background: transparent; }
   .tile.green { background: var(--green); color: var(--ivory); }
+  .tile.span2 { grid-column: span 2; }
   .tile.forest .tile-kicker, .tile.green .tile-kicker { color: var(--on-green-accent); }
   .tile.forest .tile-text, .tile.green .tile-text { color: var(--on-green-muted); }
   .badge { background: var(--claret); color: var(--ivory); font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 999px; }
@@ -161,6 +165,7 @@ const TILES = [
 
   @media (max-width: 900px) {
     .tiles { grid-template-columns: minmax(0, 1fr); }
+    .tile.span2 { grid-column: auto; }
   }
   @media (max-width: 760px) {
     .welcome { padding: 48px 0 56px; }
