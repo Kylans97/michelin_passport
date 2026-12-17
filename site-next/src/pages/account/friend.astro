@@ -14,6 +14,7 @@ import Confirm from '../../components/account/Confirm.astro';
 import '../../styles/account.css';
 import '../../styles/plans.css';
 import '../../styles/together.css';
+import '../../styles/discover.css';
 ---
 <Base title="Member" description="A member of Mantelier." noindex>
   <PageHeader eyebrow='<a href="/account/friends">Friends</a>' title="Member" />
@@ -155,6 +156,7 @@ import '../../styles/together.css';
     sendVenueInvite, serverText, suggestTip, tipProblem, travelPlans, type About, type TravelPlan,
   } from '../../lib/account/together';
   import { formatDateRange } from '../../lib/event-dates';
+  import { reportButton } from '../../lib/account/report-ui';
 
   const $ = <T extends HTMLElement>(sel: string) => document.querySelector<T>(sel)!;
   const id = new URLSearchParams(location.search).get('id') ?? '';
@@ -210,6 +212,8 @@ import '../../styles/together.css';
       if (!(await confirmDialog(`Block ${name}?`, "You'll no longer see each other's content, and any existing friendship will end.", 'Block'))) return;
       await blockMember(m.id); done(`Blocked ${name}.`); box.replaceChildren();
     }));
+    // Report this profile, as the app's friend profile menu.
+    box.append(reportButton(me, 'profile', m.id, 'Report profile'));
   }
 
   // ── Friends and friends in common ──
@@ -457,8 +461,11 @@ import '../../styles/together.css';
     if (events.error) throw events.error;
     const live = new Map([...liveR, ...liveH].map((x) => [x.id, x]));
     const venue = (type: string, vid: string) => {
-      if (type === 'hotel' && cat.h[vid]) { const h = cat.h[vid]; return { name: h[0], href: null, place: h[1], country: h[3] }; }
+      if (type === 'hotel' && cat.h[vid]) { const h = cat.h[vid]; return { name: h[0], href: h[7] ? `/hotels/${h[7]}` : null, place: h[1], country: h[3] }; }
       if (type === 'restaurant' && cat.r[vid]) { const r = cat.r[vid]; return { name: r[1], href: `/restaurants/${r[0]}`, place: r[2], country: r[4] }; }
+      if (type === 'vineyard' && cat.v[vid]) { const e = cat.v[vid]; return { name: e[1], href: `/estates/${e[0]}`, place: e[2], country: '' }; }
+      if (type === 'journey' && cat.j[vid]) { const j = cat.j[vid]; return { name: j[1], href: `/journeys/${j[0]}`, place: j[2], country: '' }; }
+      if (type !== 'restaurant' && type !== 'hotel') return null;
       const x = live.get(vid);
       return x ? { name: x.name as string, href: null, place: [x.city_name, x.country_name].filter(Boolean).join(', '), country: '' } : null;
     };
@@ -484,7 +491,10 @@ import '../../styles/together.css';
       if (!ven) return [];
       const award = x.entity_type === 'hotel' ? (x.keys_at_visit ? `${x.keys_at_visit} Key${x.keys_at_visit > 1 ? 's' : ''}` : null) : starLabel(x.stars_at_visit);
       const meta = [formatDateRange({ startDate: x.visited_on, endDate: x.visited_on }), ven.place, x.rating !== null ? `${Number(x.rating.toFixed(1))}/10` : null].filter(Boolean).join(' · ');
-      return [item(ven.name, ven.href, meta, award)];
+      const li = item(ven.name, ven.href, meta, award);
+      // A rated visit can be reported, as the app's friend visit tile.
+      if (x.rating !== null) li.append(reportButton(me, 'rating', x.id));
+      return [li];
     }));
     type Ev = { id: string; name: string; start_date: string; end_date: string; end_at: string | null; timezone: string | null; city: string | null; cancelled_at: string | null };
     const upcomingAll = ((events.data ?? []) as Ev[])
@@ -511,8 +521,9 @@ import '../../styles/together.css';
       tripsTogether = tripsTogether.filter((t) => t.userId === friendId || theirs.has(t.id));
     }
     const venueKey = (x: { entity_type: string; entity_id: string }) => `${x.entity_type}:${x.entity_id}`;
-    const myVenues = (myList as { entity_type: string; entity_id: string }[]).filter((x) => x.entity_type !== 'event');
-    const theirVenues = w.filter((x) => x.entity_type !== 'event');
+    const isPlace = (x: { entity_type: string }) => x.entity_type === 'restaurant' || x.entity_type === 'hotel';
+    const myVenues = (myList as { entity_type: string; entity_id: string }[]).filter(isPlace);
+    const theirVenues = w.filter(isPlace);
     const myKeys = new Set(myVenues.map(venueKey));
     const infos = await placeInfo([...myVenues, ...theirVenues].map((x) => ({ type: x.entity_type as PlanType, id: x.entity_id })));
     both = theirVenues.filter((x) => myKeys.has(venueKey(x))).map((x) => infos.get(x.entity_id)).filter((x): x is PlaceInfo => !!x);

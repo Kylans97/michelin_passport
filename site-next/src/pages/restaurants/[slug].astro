@@ -7,6 +7,7 @@ import { gaultMillauText, loadCatalogue, place, type Restaurant } from '../../li
 import EventRow from '../../components/EventRow.astro';
 import HideEnded from '../../components/HideEnded.astro';
 import { loadEvents } from '../../lib/events';
+import { loadHotels } from '../../lib/venues';
 import { closedDays, hoursLines, loadSelection, menuLine, priceLine } from '../../lib/selection';
 import '../../styles/magazine.css';
 
@@ -34,6 +35,8 @@ const nearby = sel
   ? selection.filter((e) => e !== sel && e.r.city === r.city).map((e) => ({ e, d: km(r, e.r) })).filter((x) => x.d < Infinity).sort((a, b) => a.d - b.d).slice(0, 3).map((x) => x.e)
   : [];
 const news = mentions.get(r.id) ?? [];
+// The hotel it sits in, linked once hotels have pages (phase 6).
+const hotel = r.hotelName ? (await loadHotels()).hotels.find((h) => h.restaurantIds.includes(r.id)) ?? null : null;
 
 const where = place(r);
 const description = `${r.name}${where ? `, ${where}` : ''}: MICHELIN stars, World’s 50 Best ranking and Gault&Millau score.`;
@@ -68,7 +71,8 @@ const figure = r.stars !== null && r.stars > 0
           : <a href="/guides">Guides</a>}</nav>
         <h1>{r.name}</h1>
         {[r.cuisine, where].some(Boolean) && <p class="byline">{[r.cuisine, where].filter(Boolean).join(' · ')}</p>}
-        {(r.hotelName || r.propertyName) && <p class="at">At {r.hotelName ?? r.propertyName}</p>}
+        {hotel ? <p class="at">At <a href={`/hotels/${hotel.slug}`}>{hotel.name}</a></p>
+          : (r.hotelName || r.propertyName) && <p class="at">At {r.hotelName ?? r.propertyName}</p>}
         {r.closed && <p class="closed">Permanently closed</p>}
       </div>
       {figure && (
@@ -225,6 +229,7 @@ const figure = r.stars !== null && r.stars > 0
   }
   .byline { margin: 20px 0 0; font-size: 18px; color: var(--on-green-muted); }
   .at { font-family: var(--display); font-style: italic; font-size: 22px; margin: 8px 0 0; color: var(--ivory); }
+  .at a { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; text-decoration-color: var(--on-green-rule); }
   .closed { display: inline-block; margin: 18px 0 0; font-size: 13px; font-weight: 500; border: 1px solid var(--on-green-rule); padding: 4px 12px; border-radius: 999px; }
 
   .figure { margin: 0; text-align: right; display: flex; flex-direction: column; gap: 8px; }

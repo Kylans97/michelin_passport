@@ -1,0 +1,112 @@
+/* The detail page frame the restaurant and event pages use, shared by the
+   hotel, wine estate, private chef and journey pages: a green band with the
+   name and the strongest current recognition set large, then a reading
+   column with the details card beside it. Global, under .vp, so the four
+   pages share one copy. */
+.vp .band { background: var(--green); color: var(--ivory); }
+.vp .inner {
+  max-width: 1200px; padding-top: 72px; padding-bottom: 72px;
+  display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 48px; align-items: end;
+}
+.vp .crumbs { font-size: 15px; color: var(--on-green-muted); margin-bottom: 18px; }
+.vp .crumbs a { text-decoration: underline; text-underline-offset: 3px; text-decoration-color: var(--on-green-rule); }
+.vp .crumbs a:hover { color: var(--ivory); text-decoration-color: currentColor; }
+.vp h1 {
+  font-family: var(--display); font-weight: 300; margin: 0; max-width: 18ch; text-wrap: balance;
+  font-size: clamp(44px, 6.4vw, 92px); line-height: 1; letter-spacing: -0.02em;
+}
+.vp .byline { margin: 20px 0 0; font-size: 18px; color: var(--on-green-muted); }
+.vp .at { font-family: var(--display); font-style: italic; font-size: 22px; margin: 8px 0 0; color: var(--ivory); }
+.vp .closed { display: inline-block; margin: 18px 0 0; font-size: 13px; font-weight: 500; border: 1px solid var(--on-green-rule); padding: 4px 12px; border-radius: 999px; }
+
+.vp .figure { margin: 0; text-align: right; display: flex; flex-direction: column; gap: 8px; }
+.vp .figure-big { font-family: var(--display); font-weight: 300; font-size: clamp(56px, 6vw, 96px); line-height: 0.95; letter-spacing: -0.02em; white-space: nowrap; }
+.vp .figure-big.keys { color: var(--gold); font-size: clamp(40px, 4.2vw, 64px); letter-spacing: 0.04em; }
+.vp .figure-label { font-size: 15px; color: var(--on-green-muted); }
+
+.vp .layout {
+  max-width: 1200px; padding-top: 56px; padding-bottom: 104px;
+  display: grid; grid-template-columns: minmax(0, 1fr) 340px; column-gap: 72px; align-items: start;
+}
+.vp .main { min-width: 0; display: grid; gap: 56px; }
+.vp .main h2 { font-family: var(--display); font-weight: 300; font-size: 34px; line-height: 1.1; margin: 0 0 16px; }
+
+.vp .details-card {
+  position: sticky; top: 84px; display: grid; gap: 20px;
+  background: var(--paper); border: 1px solid var(--rule); border-radius: 18px; padding: 28px;
+}
+.vp .detail-label { margin: 0; font-size: 13px; font-weight: 600; color: var(--ink-soft); }
+.vp .detail-value { margin: 4px 0 0; font-size: 15px; line-height: 1.5; }
+.vp .address { margin: 4px 0 0; font-family: var(--display); font-size: 20px; line-height: 1.35; }
+.vp .links { list-style: none; margin: 0; padding: 0; display: grid; font-size: 15px; }
+.vp .links a { display: inline-block; padding: 8px 0; text-decoration: underline; text-underline-offset: 3px; }
+.vp .cta { padding-top: 20px; border-top: 1px solid var(--rule); }
+.vp .cta .sign-in { font-size: 14px; padding: 12px 4px; }
+
+.vp ul { list-style: none; margin: 0; padding: 0; }
+.vp .columns { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 28px; }
+.vp .col-title { font-family: var(--display); font-weight: 500; font-size: 20px; margin: 0 0 8px; }
+.vp .columns li { display: flex; gap: 14px; padding: 6px 0; border-bottom: 1px solid var(--rule); font-size: 14px; }
+.vp .year { font-size: 13px; color: var(--ink-soft); width: 3.4em; padding-top: 1px; font-variant-numeric: tabular-nums; flex: none; }
+.vp .gold { color: var(--gold); }
+.vp .muted { color: var(--ink-soft); }
+
+.vp .about { display: flex; flex-direction: column; gap: 22px; }
+.vp .about-lead { margin: 0; font-family: var(--display); font-style: italic; font-weight: 300; font-size: clamp(24px, 2.4vw, 30px); line-height: 1.4; }
+.vp .about-rest { margin: 0; font-size: 18px; line-height: 1.75; color: #2B3A35; max-width: 62ch; white-space: pre-line; }
+.vp .about-by { margin: 0; font-size: 13px; color: var(--taupe); }
+
+/* Rows of facts or linked venues, as the restaurant page's news rows. */
+.vp .rows { border-top: 1px solid var(--green); }
+.vp .row { display: flex; justify-content: space-between; align-items: baseline; gap: 20px; padding: 16px 0; border-bottom: 1px solid var(--rule); }
+.vp a.row:hover { text-decoration: none; }
+.vp a.row:hover .row-title { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.vp .row-title { font-family: var(--display); font-size: 24px; line-height: 1.2; }
+.vp .row-meta { font-size: 14px; color: var(--ink-soft); text-align: right; }
+.vp .row-meta.stars { color: var(--gold); letter-spacing: 0.06em; }
+.vp .facts { display: grid; grid-template-columns: 9em minmax(0, 1fr); }
+.vp .facts dt, .vp .facts dd { margin: 0; padding: 12px 0; border-bottom: 1px solid var(--rule); font-size: 16px; line-height: 1.5; }
+.vp .facts dt { color: var(--ink-soft); font-size: 14px; padding-top: 14px; }
+.vp .event-list { border-top: 1px solid var(--green); }
+
+@media (max-width: 960px) {
+  .vp .inner { grid-template-columns: minmax(0, 1fr); gap: 28px; align-items: start; padding-top: 44px; padding-bottom: 48px; }
+  .vp .figure { text-align: left; }
+  .vp .layout { grid-template-columns: minmax(0, 1fr); row-gap: 48px; padding-top: 40px; padding-bottom: 72px; }
+  .vp .details-card { position: static; padding: 22px; }
+}
+@media (max-width: 560px) {
+  .vp .facts { grid-template-columns: minmax(0, 1fr); }
+  .vp .facts dt { border-bottom: 0; padding-bottom: 0; }
+  .vp .row { flex-direction: column; gap: 4px; }
+  .vp .row-meta { text-align: left; }
+}
+
+/* The index pages: a country's venues under its name. */
+.vp-index .country { margin-top: 48px; }
+.vp-index .country h2 { font-family: var(--display); font-weight: 300; font-size: 32px; margin: 0 0 8px; }
+.vp-index ul { list-style: none; margin: 0; padding: 0; }
+.vp-index .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 48px; border-top: 1px solid var(--green); }
+.vp-index .grid a { display: flex; justify-content: space-between; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--rule); }
+.vp-index .grid a:hover { text-decoration: none; }
+.vp-index .grid a:hover .n { text-decoration: underline; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+.vp-index .n { font-family: var(--display); font-size: 21px; line-height: 1.25; }
+.vp-index .m { font-size: 14px; color: var(--ink-soft); white-space: nowrap; text-align: right; }
+.vp-index .m.gold { color: var(--gold); letter-spacing: 0.04em; }
+.vp-index .jump { display: flex; flex-wrap: wrap; gap: 6px 14px; margin-top: 28px; font-size: 14px; }
+.vp-index .jump a { text-decoration: underline; text-underline-offset: 3px; color: var(--ink-soft); }
+.vp-index .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
+.vp-index .filters a { border: 1px solid var(--rule); border-radius: 999px; padding: 6px 14px; font-size: 14px; }
+.vp-index .filters a[aria-current='page'] { background: var(--green); color: var(--ivory); border-color: var(--green); }
+.vp-index .filters a:hover { text-decoration: none; border-color: var(--ink-soft); }
+@media (max-width: 760px) { .vp-index .grid { grid-template-columns: minmax(0, 1fr); } }
+.vp-index .gold { color: var(--gold); }
+.vp-index .muted { color: var(--ink-soft); }
+.vp-index .muted a { text-decoration: underline; text-underline-offset: 3px; }
+.vp-index .lede { max-width: 62ch; font-size: 17px; line-height: 1.6; margin: 32px 0 0; }
+.vp .request { display: block; text-align: center; font-size: 15px; font-weight: 600; padding: 14px 24px; border-radius: 999px; background: var(--green); color: var(--ivory); }
+.vp .request:hover { text-decoration: none; opacity: 0.92; }
+.vp .itinerary { font-size: 15px; line-height: 1.6; color: var(--ink-soft); margin: 4px 0 0; }
+/* A row whose note is a sentence: the note under the name, left. */
+.vp .row.stack { flex-direction: column; align-items: stretch; gap: 4px; }
+.vp .row.stack .row-meta { text-align: left; max-width: 62ch; line-height: 1.5; }

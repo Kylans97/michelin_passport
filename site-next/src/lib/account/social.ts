@@ -9,11 +9,12 @@ import { supabase } from './client';
 
 // ── Following ────────────────────────────────────────────────────────────
 
-export type FollowKind = 'restaurant' | 'hotel' | 'private_chef';
+export type FollowKind = 'restaurant' | 'hotel' | 'private_chef' | 'vineyard';
 const FOLLOW_TABLE: Record<FollowKind, [string, string]> = {
   restaurant: ['follows_restaurants', 'restaurant_id'],
   hotel: ['follows_hotels', 'hotel_id'],
   private_chef: ['follows_private_chefs', 'private_chef_id'],
+  vineyard: ['follows_vineyards', 'vineyard_id'],
 };
 
 export async function isFollowing(userId: string, kind: FollowKind, id: string): Promise<boolean> {

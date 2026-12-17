@@ -1,5 +1,5 @@
 ---
-// "Add to wishlist", on a restaurant "Follow", and on an event Interested /
+// "Add to wishlist", on a venue "Follow", and on an event Interested /
 // Going: the app's own controls for a signed-in reader, the app's call to
 // action for everyone else. The static page always carries the call to
 // action; a stored session swaps it for the real controls in the browser,
@@ -8,7 +8,7 @@ import AppCta from './AppCta.astro';
 import type { SiteEvent } from '../lib/events';
 
 interface Props {
-  type: 'restaurant' | 'event';
+  type: 'restaurant' | 'hotel' | 'vineyard' | 'journey' | 'private_chef' | 'event';
   id: string;
   /** The label for a reader who isn't signed in. */
   appLabel: string;
@@ -17,6 +17,14 @@ interface Props {
   event?: Pick<SiteEvent, 'endDate' | 'endAt' | 'timezone'>;
 }
 const { type, id, appLabel, variant = 'outline', event } = Astro.props;
+// What each kind offers, as the app: a private chef has no wishlist
+// (the wishlist table holds no chefs), only restaurants and hotels go on
+// lists, plans, visits and the Passport from here, and journeys aren't
+// followed.
+const place = type === 'restaurant' || type === 'hotel';
+const wish = type !== 'private_chef';
+const follows = type === 'restaurant' || type === 'hotel' || type === 'vineyard' || type === 'private_chef';
+const shares = place || type === 'event';
 ---
 <div
   class="save"
@@ -36,17 +44,17 @@ const { type, id, appLabel, variant = 'outline', event } = Astro.props;
         <button type="button" class="pill" data-intent="going" aria-pressed="false">Going</button>
       </div>
     )}
-    <button type="button" class="pill" data-wishlist aria-pressed="false">Add to wishlist</button>
-    {type === 'restaurant' && <button type="button" class="pill" data-follow aria-pressed="false">Follow</button>}
-    {type === 'restaurant' && <button type="button" class="pill" data-add-list>Add to a list</button>}
-    {type === 'restaurant' && <a class="pill" href={`/account/plan?type=restaurant&id=${id}`}>Plan</a>}
-    {type === 'restaurant' && <a class="pill" href={`/account/log-visit?type=restaurant&id=${id}`}>Log a visit</a>}
+    {wish && <button type="button" class="pill" data-wishlist aria-pressed="false">Add to wishlist</button>}
+    {follows && <button type="button" class="pill" data-follow aria-pressed="false">Follow</button>}
+    {place && <button type="button" class="pill" data-add-list>Add to a list</button>}
+    {place && <a class="pill" href={`/account/plan?type=${type}&id=${id}`}>Plan</a>}
+    {place && <a class="pill" href={`/account/log-visit?type=${type}&id=${id}`}>{type === 'hotel' ? 'Log a stay' : 'Log a visit'}</a>}
     {type === 'event' && <a class="pill" data-passport hidden href={`/account/attended?event=${id}`}>Add to Passport</a>}
-    <a class="pill" href={`/account/share?kind=${type}&id=${id}`}>Share to a group</a>
+    {shares && <a class="pill" href={`/account/share?kind=${type}&id=${id}`}>Share to a group</a>}
     <span class="error" data-save-error hidden>That didn’t save. Please try again.</span>
     <span class="added" data-added role="status" hidden></span>
   </div>
-  {type === 'restaurant' && (
+  {place && (
     <dialog class="picker" data-picker>
       <div class="picker-body">
         <h2>Add to a list</h2>
@@ -109,6 +117,7 @@ const { type, id, appLabel, variant = 'outline', event } = Astro.props;
 
 <script>
   import { peek, signInHref } from '../lib/account/peek';
+  import type { WishlistEntity } from '../lib/account/data';
 
   // The sign-in link returns here.
   document.querySelectorAll<HTMLAnchorElement>('[data-sign-in]').forEach((a) => { a.href = signInHref(); });
@@ -120,15 +129,16 @@ const { type, id, appLabel, variant = 'outline', event } = Astro.props;
     const session = await fullSession();
     if (!session) return;
     const userId = session.user.id;
-    const type = box.dataset.type as 'restaurant' | 'event';
+    const type = box.dataset.type as 'restaurant' | 'hotel' | 'vineyard' | 'journey' | 'private_chef' | 'event';
     const id = box.dataset.id!;
-    const wishlist = box.querySelector<HTMLButtonElement>('[data-wishlist]')!;
+    const wishlist = box.querySelector<HTMLButtonElement>('[data-wishlist]');
     const errorNote = box.querySelector<HTMLElement>('[data-save-error]')!;
     const intents = box.querySelector<HTMLElement>('[data-intents]');
     const ends = box.dataset.ends ? JSON.parse(box.dataset.ends) : null;
     const canAttend = ends && !data.eventHasEnded(ends);
 
     const setWishlisted = (on: boolean) => {
+      if (!wishlist) return;
       wishlist.setAttribute('aria-pressed', String(on));
       wishlist.textContent = on ? 'On your wishlist' : 'Add to wishlist';
     };
@@ -144,10 +154,11 @@ const { type, id, appLabel, variant = 'outline', event } = Astro.props;
       followButton.textContent = on ? 'Following' : 'Follow';
     };
 
+    const followKind = type as 'restaurant' | 'hotel' | 'vineyard' | 'private_chef';
     const [wishlisted, current, following] = await Promise.all([
-      data.isWishlisted(userId, type, id),
+      wishlist ? data.isWishlisted(userId, type as WishlistEntity, id) : Promise.resolve(false),
       canAttend ? data.myIntent(userId, id) : Promise.resolve(null),
-      followButton ? social.isFollowing(userId, 'restaurant', id) : Promise.resolve(false),
+      followButton ? social.isFollowing(userId, followKind, id) : Promise.resolve(false),
     ]);
     setFollowing(following);
     setWishlisted(wishlisted);
@@ -173,17 +184,17 @@ const { type, id, appLabel, variant = 'outline', event } = Astro.props;
       button.disabled = false;
     }
 
-    wishlist.addEventListener('click', () => attempt(wishlist, async () => {
+    wishlist?.addEventListener('click', () => attempt(wishlist, async () => {
       const on = wishlist.getAttribute('aria-pressed') === 'true';
-      if (on) await data.removeFromWishlist(userId, type, id);
-      else await data.addToWishlist(userId, type, id);
+      if (on) await data.removeFromWishlist(userId, type as WishlistEntity, id);
+      else await data.addToWishlist(userId, type as WishlistEntity, id);
       setWishlisted(!on);
     }));
 
     followButton?.addEventListener('click', () => attempt(followButton, async () => {
       const on = followButton.getAttribute('aria-pressed') === 'true';
-      if (on) await social.unfollow(userId, 'restaurant', id);
-      else await social.follow(userId, 'restaurant', id);
+      if (on) await social.unfollow(userId, followKind, id);
+      else await social.follow(userId, followKind, id);
       setFollowing(!on);
     }));
 
@@ -203,7 +214,7 @@ const { type, id, appLabel, variant = 'outline', event } = Astro.props;
       const addTo = async (list: { id: string; title: string }) => {
         pickerError.hidden = true;
         try {
-          await lists.addItem(list.id, 'restaurant', id);
+          await lists.addItem(list.id, type as 'restaurant' | 'hotel', id);
           picker.close();
           show('Added to', list);
         } catch (x) {

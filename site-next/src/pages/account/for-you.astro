@@ -1,0 +1,48 @@
+---
+// For you, as the app's Explore rail: restaurants and hotels picked for
+// this member (get_explore_for_you_restaurants / _hotels), each with the
+// one quiet line saying why. Read in the browser only.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import '../../styles/account.css';
+import '../../styles/discover.css';
+---
+<Base title="For you" description="Restaurants and hotels picked for you." noindex>
+  <PageHeader eyebrow='<a href="/account">Your account</a>' title="For you" intro="Restaurants and hotels worth the journey, from your trips, the places you loved and what you often choose." />
+  <div class="wrap account-body">
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-error hidden>Your picks couldn’t be loaded. Please try again.</p>
+    <p class="empty" data-empty hidden>Nothing picked yet. Log a few visits, plan a trip or add your favourite cuisines to your profile, and your picks will follow.</p>
+    <ul class="saved-list" data-list></ul>
+  </div>
+</Base>
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { el } from '../../lib/account/catalogue';
+  import { forYou } from '../../lib/account/discover';
+  const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
+  async function main() {
+    await requireSession();
+    try {
+      const picks = await forYou(12);
+      for (const p of picks) {
+        const li = el('li');
+        const box = el('div');
+        const name = el('p', 'saved-name');
+        if (p.href) { const a = el('a', undefined, p.name); a.href = p.href; name.append(a); } else name.textContent = p.name;
+        const meta = el('p', 'saved-meta');
+        if (p.award) meta.append(el('span', 'gold', p.award), ' · ');
+        meta.append(p.place);
+        box.append(name, meta);
+        if (p.reason) box.append(el('p', 'dc-reason', p.reason));
+        li.append(box, el('span', 'status-label', p.type === 'hotel' ? 'Hotel' : 'Restaurant'));
+        $('[data-list]').append(li);
+      }
+      $('[data-empty]').hidden = picks.length > 0;
+    } catch {
+      $('[data-error]').hidden = false;
+    }
+    $('[data-loading]').hidden = true;
+  }
+  main();
+</script>

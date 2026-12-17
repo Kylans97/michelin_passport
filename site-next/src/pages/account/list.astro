@@ -111,8 +111,12 @@ import '../../styles/account.css';
     async function load() {
       list = await loadList(listId ? { id: listId } : { token: token ?? '' });
       if (!list) return;
-      const cat = await catalogue(list.items.filter((i) => i.entityType === 'restaurant').map((i) => i.entityId)).catch(() => ({ r: {} } as never));
-      slugs = Object.fromEntries(Object.entries((cat as { r: Record<string, [string]> }).r ?? {}).map(([id, v]) => [id, v[0]]));
+      const cat = await catalogue(list.items.map((i) => i.entityId)).catch(() => null);
+      // A page path per place this build made: restaurants and, since phase 6, hotels.
+      if (cat) slugs = Object.fromEntries([
+        ...Object.entries(cat.r).map(([id, v]) => [id, `/restaurants/${v[0]}`]),
+        ...Object.entries(cat.h).filter(([, v]) => v[7]).map(([id, v]) => [id, `/hotels/${v[7]}`]),
+      ]);
     }
 
     function renderHead(l: ListDetail) {
@@ -150,8 +154,8 @@ import '../../styles/account.css';
         const li = el('li', 'lp-entry');
         const body = el('div', 'lp-entry-body');
         const name = el('p', 'lp-name');
-        const slug = item.entityType === 'restaurant' ? slugs[item.entityId] : undefined;
-        if (slug) { const a = el('a', undefined, item.name); a.href = `/restaurants/${slug}`; name.append(a); } else name.textContent = item.name;
+        const path = slugs[item.entityId];
+        if (path) { const a = el('a', undefined, item.name); a.href = path; name.append(a); } else name.textContent = item.name;
         const meta = el('p', 'lp-place');
         const mark = item.stars ? starLabel(item.stars) : item.keys ? `${item.keys} MICHELIN Key${item.keys > 1 ? 's' : ''} ·` : null;
         if (mark) meta.append(el('span', 'gold', mark), ' ');

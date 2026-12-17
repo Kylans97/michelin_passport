@@ -10,13 +10,19 @@
 import type { APIRoute, GetStaticPaths } from 'astro';
 import { loadCatalogue, place } from '../../../lib/restaurants';
 import { formatWhen, loadEvents, place as eventPlace } from '../../../lib/events';
-import { selectAll } from '../../../lib/supabase';
+import { estatePlace, hotelPlace, loadChefs, loadEstates, loadHotels, loadJourneys } from '../../../lib/venues';
 
 export interface AccountCatalogue {
   /** id → [page slug, name, place, current MICHELIN stars or null, country code, latitude, longitude, city] */
   r: Record<string, [string, string, string, number | null, string, number | null, number | null, string]>;
-  /** id → [name, place, MICHELIN Keys or null, country code, latitude, longitude, city]. Hotels have no pages yet. */
-  h: Record<string, [string, string, number | null, string, number | null, number | null, string]>;
+  /** id → [name, place, MICHELIN Keys or null, country code, latitude, longitude, city, page slug]. The slug came last (phase 6) so older indexes stay. */
+  h: Record<string, [string, string, number | null, string, number | null, number | null, string, string]>;
+  /** Wine estates: id → [page slug, name, place]. */
+  v: Record<string, [string, string, string]>;
+  /** Journeys: id → [page slug, name, "Train" or "Ship"]. */
+  j: Record<string, [string, string, string]>;
+  /** Private chefs: id → [page slug, name, home city]. */
+  c: Record<string, [string, string, string]>;
   /** id → [page slug, name, when, place, cancelled] */
   e: Record<string, [string, string, string, string, boolean]>;
 }
@@ -27,15 +33,15 @@ let all: Promise<AccountCatalogue> | null = null;
 
 function loadAll(): Promise<AccountCatalogue> {
   all ??= (async () => {
-    const [{ restaurants }, events, hotels] = await Promise.all([
-      loadCatalogue(),
-      loadEvents(),
-      selectAll<{ id: string; name: string; city_name: string | null; country_name: string | null; country_code: string; michelin_keys: number | null; latitude: number | null; longitude: number | null }>(
-        'hotels_full', 'select=id,name,city_name,country_name,country_code,michelin_keys,latitude,longitude&order=id'),
+    const [{ restaurants }, events, { hotels }, { estates }, { journeys }, { chefs }] = await Promise.all([
+      loadCatalogue(), loadEvents(), loadHotels(), loadEstates(), loadJourneys(), loadChefs(),
     ]);
-    const out: AccountCatalogue = { r: {}, h: {}, e: {} };
+    const out: AccountCatalogue = { r: {}, h: {}, e: {}, v: {}, j: {}, c: {} };
     for (const r of restaurants) out.r[r.id] = [r.slug, r.name, place(r), r.stars, r.countryCode ?? '', r.latitude, r.longitude, r.city ?? ''];
-    for (const h of hotels) out.h[h.id] = [h.name, [h.city_name, h.country_name].filter(Boolean).join(', '), h.michelin_keys, h.country_code, h.latitude, h.longitude, h.city_name ?? ''];
+    for (const h of hotels) out.h[h.id] = [h.name, hotelPlace(h), h.keys, h.countryCode ?? '', h.latitude, h.longitude, h.city ?? '', h.slug];
+    for (const v of estates) out.v[v.id] = [v.slug, v.name, estatePlace(v)];
+    for (const j of journeys) out.j[j.id] = [j.slug, j.name, j.kind === 'ship' ? 'Ship' : 'Train'];
+    for (const c of chefs) out.c[c.id] = [c.slug, c.name, c.homeCity ?? ''];
     for (const e of events) out.e[e.id] = [e.slug, e.name, formatWhen(e), eventPlace(e), e.cancelled];
     return out;
   })();
@@ -48,6 +54,6 @@ export const GET: APIRoute = async ({ params }) => {
   const full = await loadAll();
   const pick = <T>(map: Record<string, T>) =>
     Object.fromEntries(Object.entries(map).filter(([id]) => id[0] === params.shard));
-  const out: AccountCatalogue = { r: pick(full.r), h: pick(full.h), e: pick(full.e) };
+  const out: AccountCatalogue = { r: pick(full.r), h: pick(full.h), e: pick(full.e), v: pick(full.v), j: pick(full.j), c: pick(full.c) };
   return new Response(JSON.stringify(out), { headers: { 'Content-Type': 'application/json' } });
 };

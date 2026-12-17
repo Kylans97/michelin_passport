@@ -5,7 +5,7 @@
 // goes through this file, so a later per-plan check has one place to sit.
 import { supabase } from './client';
 
-export type WishlistEntity = 'restaurant' | 'hotel' | 'event';
+export type WishlistEntity = 'restaurant' | 'hotel' | 'event' | 'vineyard' | 'journey';
 export type Intent = 'interested' | 'going';
 
 export interface WishlistRow { entity_type: WishlistEntity; entity_id: string }

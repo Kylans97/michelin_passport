@@ -4,6 +4,7 @@
 // times in the event's own timezone, and a time that isn't known is never
 // shown, guessed or labelled as missing.
 import { inList, selectAll } from './supabase';
+import { loadChefs, loadEstates, loadHotels } from './venues';
 import { slugify } from './news';
 import { loadCatalogue } from './restaurants';
 import { formatDateRange, MONTHS_LONG, TYPE_LABELS } from './event-dates';
@@ -18,9 +19,9 @@ export type LinkRole = 'host' | 'venue' | 'participant';
 
 export interface EventVenueLink {
   name: string;
-  /** The restaurant's page on this site; hotels have none yet. */
+  /** The venue's page on this site. */
   href: string | null;
-  kind: 'Restaurant' | 'Hotel';
+  kind: 'Restaurant' | 'Hotel' | 'Wine estate' | 'Private chef';
   roles: LinkRole[];
   /** A restaurant's current MICHELIN stars, for the gold on its row. */
   stars: number | null;
@@ -105,19 +106,18 @@ export function loadEvents(): Promise<SiteEvent[]> {
     const byChunks = async <T>(table: string, cols: string) =>
       (await Promise.all(chunks.map((c) => selectAll<T>(table, `select=${cols}&event_id=${inList(c)}&order=id`)))).flat();
 
-    const [restaurantLinks, hotelLinks, tagLinks, tags, catalogue] = await Promise.all([
+    const [restaurantLinks, hotelLinks, estateLinks, chefLinks, tagLinks, tags, catalogue] = await Promise.all([
       byChunks<{ event_id: string; restaurant_id: string; is_host: boolean; is_venue: boolean }>('event_restaurants', 'id,event_id,restaurant_id,is_host,is_venue'),
       byChunks<{ event_id: string; hotel_id: string; is_host: boolean; is_venue: boolean }>('event_hotels', 'id,event_id,hotel_id,is_host,is_venue'),
+      byChunks<{ event_id: string; vineyard_id: string; is_host: boolean; is_venue: boolean }>('event_vineyards', 'id,event_id,vineyard_id,is_host,is_venue'),
+      byChunks<{ event_id: string; chef_id: string; is_host: boolean; is_venue: boolean }>('event_chefs', 'id,event_id,chef_id,is_host,is_venue'),
       byChunks<{ event_id: string; tag_id: string }>('event_tag_assignments', 'id,event_id,tag_id'),
       selectAll<{ id: string; name: string }>('event_tags', 'select=id,name&order=name'),
       loadCatalogue(),
     ]);
 
-    const hotelIds = [...new Set(hotelLinks.map((l) => l.hotel_id))];
-    const hotels = hotelIds.length
-      ? await selectAll<{ id: string; name: string }>('hotels_full', `select=id,name&id=${inList(hotelIds)}&order=id`)
-      : [];
-    const hotelName = new Map(hotels.map((h) => [h.id, h.name]));
+    // Hotels have their own pages since phase 6 (venues.ts).
+    const [{ byId: hotelById }, { byId: estateById }, { byId: chefById }] = await Promise.all([loadHotels(), loadEstates(), loadChefs()]);
     const restaurantById = new Map(catalogue.restaurants.map((r) => [r.id, r]));
     const tagName = new Map(tags.map((t) => [t.id, t.name]));
 
@@ -133,8 +133,16 @@ export function loadEvents(): Promise<SiteEvent[]> {
         if (rest) venues.push({ name: rest.name, href: `/restaurants/${rest.slug}`, kind: 'Restaurant', roles: roles(l), stars: rest.stars });
       }
       for (const l of hotelLinks.filter((x) => x.event_id === r.id)) {
-        const name = hotelName.get(l.hotel_id);
-        if (name) venues.push({ name, href: null, kind: 'Hotel', roles: roles(l), stars: null });
+        const hotel = hotelById.get(l.hotel_id);
+        if (hotel) venues.push({ name: hotel.name, href: `/hotels/${hotel.slug}`, kind: 'Hotel', roles: roles(l), stars: null });
+      }
+      for (const l of estateLinks.filter((x) => x.event_id === r.id)) {
+        const estate = estateById.get(l.vineyard_id);
+        if (estate) venues.push({ name: estate.name, href: `/estates/${estate.slug}`, kind: 'Wine estate', roles: roles(l), stars: null });
+      }
+      for (const l of chefLinks.filter((x) => x.event_id === r.id)) {
+        const chef = chefById.get(l.chef_id);
+        if (chef) venues.push({ name: chef.name, href: `/chefs/${chef.slug}`, kind: 'Private chef', roles: roles(l), stars: null });
       }
       return {
         id: r.id,

@@ -448,15 +448,18 @@ const keys = (n: number | null) => (n && n > 0 ? `${n} MICHELIN Key${n > 1 ? 's'
 export async function placeInfo(items: { type: PlanType; id: string }[]): Promise<Map<string, PlaceInfo>> {
   const out = new Map<string, PlaceInfo>();
   if (!items.length) return out;
-  const cat = await catalogue(items.map((i) => i.id)).catch(() => ({ r: {}, h: {}, e: {} }) as Awaited<ReturnType<typeof catalogue>>);
+  const cat = await catalogue(items.map((i) => i.id)).catch(() => ({ r: {}, h: {}, e: {}, v: {}, j: {}, c: {} }) as Awaited<ReturnType<typeof catalogue>>);
   const missing: Record<PlanType, string[]> = { restaurant: [], hotel: [] };
   for (const i of items) {
+    // A wishlist also holds events, wine estates and journeys (the app
+    // allows them); only restaurants and hotels are places here.
+    if (i.type !== 'restaurant' && i.type !== 'hotel') continue;
     if (i.type === 'restaurant' && cat.r[i.id]) {
       const [slug, name, place, s, cc, lat, lng] = cat.r[i.id];
       out.set(i.id, { type: 'restaurant', id: i.id, name, place, href: `/restaurants/${slug}`, award: stars(s), countryCode: cc, lat, lng });
     } else if (i.type === 'hotel' && cat.h[i.id]) {
-      const [name, place, k, cc, lat, lng] = cat.h[i.id];
-      out.set(i.id, { type: 'hotel', id: i.id, name, place, href: null, award: keys(k), countryCode: cc, lat, lng });
+      const [name, place, k, cc, lat, lng, , slug] = cat.h[i.id];
+      out.set(i.id, { type: 'hotel', id: i.id, name, place, href: slug ? `/hotels/${slug}` : null, award: keys(k), countryCode: cc, lat, lng });
     } else {
       missing[i.type].push(i.id);
     }

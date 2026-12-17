@@ -1,0 +1,55 @@
+---
+// Wine estates, as vineyards_screen.dart: The World's 50 Best Vineyards
+// in rank order, then the classifications we hold, then every estate by
+// country.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import { estatePlace, loadEstates, RECOGNITION_SCHEMES, type Estate } from '../../lib/venues';
+import '../../styles/venue-page.css';
+
+const { estates } = await loadEstates();
+const open = estates.filter((e) => !e.closed);
+const ranked = open.filter((e) => e.w50bRank !== null).sort((a, b) => a.w50bRank! - b.w50bRank!);
+const year = ranked.map((e) => e.w50bYear ?? 0).reduce((a, b) => Math.max(a, b), 0) || null;
+const schemes = Object.entries(RECOGNITION_SCHEMES).map(([scheme, label]) => ({
+  scheme, label,
+  rows: open.flatMap((e) => e.recognitions.filter((r) => r.scheme === scheme).map((r) => ({ e, r })))
+    .sort((a, b) => a.r.order - b.r.order || a.e.name.localeCompare(b.e.name)),
+})).filter((s) => s.rows.length > 0);
+const byCountry = new Map<string, Estate[]>();
+for (const e of open) (byCountry.get(e.country ?? 'Elsewhere') ?? byCountry.set(e.country ?? 'Elsewhere', []).get(e.country ?? 'Elsewhere')!).push(e);
+const countries = [...byCountry.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+const anchor = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+---
+<Base title="Wine estates" description={`The World’s 50 Best Vineyards${year ? ` ${year}` : ''} and the classified estates of Bordeaux.`} current="guides">
+  <PageHeader eyebrow={`${open.length} estates`} title="Wine estates" intro={`The World’s 50 Best Vineyards${year ? ` ${year}` : ''}, and the classifications of Bordeaux.`} />
+  <div class="wrap vp-index">
+    <nav class="jump" aria-label="Lists">
+      {ranked.length > 0 && <a href="#w50b">The World’s 50 Best Vineyards</a>}
+      {schemes.map((s) => <a href={`#${s.scheme}`}>{s.label}</a>)}
+      <a href="#by-country">By country</a>
+      <a href="/wine">The wine atlas</a>
+    </nav>
+    {ranked.length > 0 && (
+      <section class="country" id="w50b">
+        <h2>The World’s 50 Best Vineyards{year ? ` ${year}` : ''}</h2>
+        <ul class="grid">{ranked.map((e) => <li><a href={`/estates/${e.slug}`}><span class="n">{e.w50bRank}. {e.name}</span><span class="m">{estatePlace(e)}</span></a></li>)}</ul>
+      </section>
+    )}
+    {schemes.map((s) => (
+      <section class="country" id={s.scheme}>
+        <h2>{s.label}</h2>
+        <ul class="grid">{s.rows.map(({ e, r }) => <li><a href={`/estates/${e.slug}`}><span class="n">{e.name}</span><span class="m">{r.class}</span></a></li>)}</ul>
+      </section>
+    ))}
+    <section id="by-country">
+      {countries.map(([c, list]) => (
+        <section class="country" id={`c-${anchor(c)}`}>
+          <h2>{c}</h2>
+          <ul class="grid">{list.sort((a, b) => a.name.localeCompare(b.name)).map((e) => <li><a href={`/estates/${e.slug}`}><span class="n">{e.name}</span><span class="m">{e.region ?? ''}</span></a></li>)}</ul>
+        </section>
+      ))}
+    </section>
+    <div style="height: 96px;"></div>
+  </div>
+</Base>

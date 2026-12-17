@@ -1,0 +1,129 @@
+---
+// A wine estate's page, as vineyard_detail_screen.dart: its World's 50
+// Best Vineyards rank and classifications, the estate's own text, the wine
+// region it sits in, what it takes part in, and the details card.
+import Base from '../../layouts/Base.astro';
+import SaveControls from '../../components/SaveControls.astro';
+import EventRow from '../../components/EventRow.astro';
+import HideEnded from '../../components/HideEnded.astro';
+import { loadEvents } from '../../lib/events';
+import { estatePlace, loadEstates, type Estate } from '../../lib/venues';
+import { loadAtlas } from '../../lib/wine';
+import '../../styles/magazine.css';
+import '../../styles/venue-page.css';
+
+export async function getStaticPaths() {
+  const { estates } = await loadEstates();
+  return estates.map((estate) => ({ params: { slug: estate.slug }, props: { estate } }));
+}
+
+interface Props { estate: Estate; }
+const { estate: e } = Astro.props;
+const [allEvents, atlas] = await Promise.all([loadEvents(), loadAtlas()]);
+const events = allEvents.filter((ev) => ev.venues.some((v) => v.href === `/estates/${e.slug}`));
+const region = e.wineRegionId ? atlas.regionById.get(e.wineRegionId) ?? null : null;
+
+const where = [e.city, estatePlace(e)].filter(Boolean).join(', ');
+const description = `${e.name}${where ? `, ${where}` : ''}: wine estate${e.w50bRank !== null ? `, No. ${e.w50bRank} on The World’s 50 Best Vineyards` : ''}.`;
+const lead = e.about ? (e.about.match(/^.+?[.!?](\s|$)/s)?.[0] ?? e.about).trim() : null;
+const rest = e.about && lead ? e.about.slice(e.about.indexOf(lead) + lead.length).trim() : null;
+const recognitions = [...e.recognitions].sort((a, b) => a.order - b.order);
+const links = [
+  e.websiteUrl && { href: e.websiteUrl, label: 'Estate website' },
+  e.w50bUrl && { href: e.w50bUrl, label: 'At The World’s 50 Best Vineyards' },
+].filter(Boolean) as { href: string; label: string }[];
+const figure = e.w50bRank !== null
+  ? { big: `No. ${e.w50bRank}`, label: `The World’s 50 Best Vineyards${e.w50bYear ? ` ${e.w50bYear}` : ''}` }
+  : recognitions[0]
+    ? { big: recognitions[0].class, label: recognitions[0].label }
+    : null;
+---
+<Base title={e.name} description={description} current="guides">
+  <div class="vp">
+    <header class="band">
+      <div class="wrap inner">
+        <div class="title-block">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/estates">Wine estates</a>{region && <> · <a href={`/wine/${region.slug}`}>{region.name}</a></>}</nav>
+          <h1>{e.name}</h1>
+          {where && <p class="byline">Wine estate · {where}</p>}
+          {e.closed && <p class="closed">Permanently closed</p>}
+        </div>
+        {figure && (
+          <p class="figure">
+            <span class="figure-big">{figure.big}</span>
+            <span class="figure-label">{figure.label}</span>
+          </p>
+        )}
+      </div>
+    </header>
+
+    <div class="wrap layout">
+      <article class="main">
+        {e.about && (
+          <section class="about" aria-labelledby="the-estate">
+            <h2 id="the-estate" class="sr-only">The estate</h2>
+            {lead && <p class="about-lead">{lead}</p>}
+            {rest && <p class="about-rest">{rest}</p>}
+            <p class="about-by">Written by {e.name}.</p>
+          </section>
+        )}
+
+        {recognitions.length > 0 && (
+          <section aria-labelledby="classified">
+            <h2 id="classified">Classified</h2>
+            <dl class="facts">
+              {recognitions.map((r) => <><dt>{r.label}</dt><dd>{r.class}{r.edition ? `, ${r.edition}` : ''}</dd></>)}
+            </dl>
+          </section>
+        )}
+
+        {e.w50bHistory.length > 0 && (
+          <section aria-labelledby="history">
+            <h2 id="history">Over the years</h2>
+            <div class="columns">
+              <div>
+                <h3 class="col-title">The World’s 50 Best Vineyards</h3>
+                <ul>{e.w50bHistory.map((w) => <li><span class="year">{w.year}</span><span>{w.rank !== null ? `No. ${w.rank}` : 'Listed'}</span></li>)}</ul>
+              </div>
+            </div>
+          </section>
+        )}
+
+        {region && (
+          <section aria-labelledby="region">
+            <h2 id="region">The region</h2>
+            <ul class="rows">
+              <li>
+                <a class="row" href={`/wine/${region.slug}`}>
+                  <span class="row-title">{region.name}</span>
+                  <span class="row-meta">{[region.country, region.grapes.slice(0, 3).map((g) => g.name).join(', ')].filter(Boolean).join(' · ')}</span>
+                </a>
+              </li>
+            </ul>
+          </section>
+        )}
+
+        {events.length > 0 && (
+          <section aria-labelledby="events" data-events-scope>
+            <div data-event-group>
+              <h2 id="events">Coming up</h2>
+              <ul class="event-list">{events.map((ev) => <EventRow event={ev} />)}</ul>
+            </div>
+          </section>
+        )}
+      </article>
+
+      <aside class="details-card" aria-label="Details">
+        {e.address && (
+          <div class="detail">
+            <p class="detail-label">Address</p>
+            <p class="address">{e.address}</p>
+          </div>
+        )}
+        {links.length > 0 && <ul class="links">{links.map((l) => <li><a href={l.href} rel="noopener">{l.label} →</a></li>)}</ul>}
+        {!e.closed && <div class="cta"><SaveControls type="vineyard" id={e.id} appLabel="Add to wishlist in the app" variant="solid" /></div>}
+      </aside>
+    </div>
+    {events.length > 0 && <HideEnded />}
+  </div>
+</Base>

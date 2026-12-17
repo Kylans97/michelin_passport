@@ -1,0 +1,27 @@
+---
+// Trains and ships, as journeys_screen.dart: journeys worth planning a
+// trip around, trains first, then ships.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import { loadJourneys } from '../../lib/venues';
+import '../../styles/venue-page.css';
+
+const { journeys } = await loadJourneys();
+const groups = [
+  { id: 'trains', title: 'Trains', list: journeys.filter((j) => j.kind !== 'ship') },
+  { id: 'ships', title: 'Ships', list: journeys.filter((j) => j.kind === 'ship') },
+].filter((g) => g.list.length > 0);
+---
+<Base title="Trains and ships" description="Journeys worth planning a trip around." current="guides">
+  <PageHeader eyebrow={`${journeys.length} journeys`} title="Trains and ships" intro="Journeys worth planning a trip around." />
+  <div class="wrap vp-index">
+    <nav class="jump" aria-label="Kinds">{groups.map((g) => <a href={`#${g.id}`}>{g.title}</a>)}</nav>
+    {groups.map((g) => (
+      <section class="country" id={g.id}>
+        <h2>{g.title}</h2>
+        <ul class="grid">{g.list.sort((a, b) => a.name.localeCompare(b.name)).map((j) => <li><a href={`/journeys/${j.slug}`}><span class="n">{j.name}</span><span class="m">{[j.operator, j.regions].filter(Boolean).join(' · ')}</span></a></li>)}</ul>
+      </section>
+    ))}
+    <div style="height: 96px;"></div>
+  </div>
+</Base>

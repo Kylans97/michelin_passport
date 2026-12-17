@@ -21,11 +21,14 @@ function shard(key: string): Promise<AccountCatalogue> {
 export async function catalogue(ids: string[]): Promise<AccountCatalogue> {
   const keys = [...new Set(ids.map((id) => id[0]?.toLowerCase()).filter((k) => k && /[0-9a-f]/.test(k)))];
   const parts = await Promise.all(keys.map(shard));
-  const out: AccountCatalogue = { r: {}, h: {}, e: {} };
+  const out: AccountCatalogue = { r: {}, h: {}, e: {}, v: {}, j: {}, c: {} };
   for (const p of parts) {
     Object.assign(out.r, p.r);
     Object.assign(out.h, p.h);
     Object.assign(out.e, p.e);
+    Object.assign(out.v, p.v ?? {});
+    Object.assign(out.j, p.j ?? {});
+    Object.assign(out.c, p.c ?? {});
   }
   return out;
 }

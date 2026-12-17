@@ -1,0 +1,104 @@
+---
+// A private chef's page, as private_chef_detail_screen.dart: Request an
+// experience, the chef's own text, background, the experience, and what
+// they host. Published chefs only.
+import Base from '../../layouts/Base.astro';
+import SaveControls from '../../components/SaveControls.astro';
+import EventRow from '../../components/EventRow.astro';
+import HideEnded from '../../components/HideEnded.astro';
+import { loadEvents } from '../../lib/events';
+import { loadCatalogue } from '../../lib/restaurants';
+import { loadChefs, type Chef } from '../../lib/venues';
+import '../../styles/magazine.css';
+import '../../styles/venue-page.css';
+
+export async function getStaticPaths() {
+  const { chefs } = await loadChefs();
+  return chefs.map((chef) => ({ params: { slug: chef.slug }, props: { chef } }));
+}
+interface Props { chef: Chef; }
+const { chef: c } = Astro.props;
+const [{ restaurants }, allEvents] = await Promise.all([loadCatalogue(), loadEvents()]);
+const restaurantById = new Map(restaurants.map((r) => [r.id, r]));
+const events = allEvents.filter((e) => e.venues.some((v) => v.href === `/chefs/${c.slug}`));
+const where = [c.homeCity, c.country].filter(Boolean).join(', ');
+const lead = c.about ? (c.about.match(/^.+?[.!?](\s|$)/s)?.[0] ?? c.about).trim() : null;
+const rest = c.about && lead ? c.about.slice(c.about.indexOf(lead) + lead.length).trim() : null;
+const request = c.websiteUrl ?? c.instagramUrl;
+const money = (n: number, cur: string | null) => {
+  try { return new Intl.NumberFormat('en-GB', { style: 'currency', currency: cur ?? 'EUR', maximumFractionDigits: 0 }).format(n); } catch { return `${cur ?? ''} ${n}`; }
+};
+const guests = c.minGuests && c.maxGuests ? `${c.minGuests} to ${c.maxGuests}` : c.minGuests ? `From ${c.minGuests}` : c.maxGuests ? `Up to ${c.maxGuests}` : null;
+const facts = [
+  { k: 'Travels', v: c.travels ? (c.serviceArea ?? 'Yes') : c.serviceArea },
+  { k: 'Guests', v: guests },
+  { k: 'Wine', v: c.winePairing ? 'Pairing available' : null },
+  { k: 'Price', v: c.priceOnRequest ? 'On request' : c.priceFrom !== null ? `From ${money(c.priceFrom, c.priceCurrency)}${c.priceUnit ? ` ${c.priceUnit.replace(/_/g, ' ')}` : ''}` : null },
+  { k: 'Languages', v: c.languages.length ? c.languages.join(', ') : null },
+].filter((f) => f.v);
+---
+<Base title={c.name} description={`${c.name}, private chef${where ? `, ${where}` : ''}.`} current="guides">
+  <div class="vp">
+    <header class="band">
+      <div class="wrap inner">
+        <div class="title-block">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/chefs">Private chefs</a></nav>
+          <h1>{c.name}</h1>
+          <p class="byline">Private chef{where && ` · ${where}`}</p>
+          {c.businessName && <p class="at">{c.businessName}</p>}
+        </div>
+      </div>
+    </header>
+    <div class="wrap layout">
+      <article class="main">
+        {c.about && (
+          <section class="about" aria-label="About">
+            {lead && <p class="about-lead">{lead}</p>}
+            {rest && <p class="about-rest">{rest}</p>}
+            {c.personalNote && <p class="about-rest">{c.personalNote}</p>}
+          </section>
+        )}
+        {(c.history.length > 0 || c.education.length > 0) && (
+          <section aria-labelledby="background">
+            <h2 id="background">Background</h2>
+            <ul class="rows">
+              {c.history.map((h) => {
+                const r = h.restaurantId ? restaurantById.get(h.restaurantId) : null;
+                const name = r?.name ?? h.name ?? '';
+                const meta = [h.role, h.period].filter(Boolean).join(' · ');
+                return <li>{r
+                  ? <a class="row" href={`/restaurants/${r.slug}`}><span class="row-title">{name}</span><span class="row-meta">{meta}</span></a>
+                  : <div class="row"><span class="row-title">{name}</span><span class="row-meta">{meta}</span></div>}</li>;
+              })}
+              {c.education.map((e) => <li><div class="row"><span class="row-title">{e.institution}</span><span class="row-meta">{[e.program, e.period].filter(Boolean).join(' · ')}</span></div></li>)}
+            </ul>
+          </section>
+        )}
+        {facts.length > 0 && (
+          <section aria-labelledby="experience">
+            <h2 id="experience">The experience</h2>
+            <dl class="facts">{facts.map((f) => <><dt>{f.k}</dt><dd>{f.v}</dd></>)}</dl>
+            {c.wineNote && <p class="about-rest" style="margin-top: 20px;">{c.wineNote}</p>}
+          </section>
+        )}
+        {events.length > 0 && (
+          <section aria-labelledby="events" data-events-scope>
+            <div data-event-group>
+              <h2 id="events">Coming up</h2>
+              <ul class="event-list">{events.map((e) => <EventRow event={e} />)}</ul>
+            </div>
+          </section>
+        )}
+      </article>
+      <aside class="details-card" aria-label="Details">
+        {request && <a class="request" href={request} rel="noopener">Request an experience</a>}
+        <ul class="links">
+          {c.instagramUrl && <li><a href={c.instagramUrl} rel="noopener">Instagram →</a></li>}
+          {c.websiteUrl && <li><a href={c.websiteUrl} rel="noopener">Website →</a></li>}
+        </ul>
+        <div class="cta"><SaveControls type="private_chef" id={c.id} appLabel="Follow in the app" variant="solid" /></div>
+      </aside>
+    </div>
+    {events.length > 0 && <HideEnded />}
+  </div>
+</Base>

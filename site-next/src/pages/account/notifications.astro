@@ -156,7 +156,7 @@ import '../../styles/account.css';
     const urls = await avatarUrls(notices.map((n) => n.other_user_id).filter((x): x is string => !!x));
     const eventIds = notices.filter((n) => n.type === 'followed_venue_event' || n.type === 'event_approved').map((n) => n.subject_id).filter((x): x is string => !!x);
     const restaurantIds = notices.map((n) => n.booking_restaurant_id ?? n.hottest_restaurant_id).filter((x): x is string => !!x);
-    const cat = eventIds.length || restaurantIds.length ? await catalogue([...eventIds, ...restaurantIds]) : { r: {}, h: {}, e: {} };
+    const cat = eventIds.length || restaurantIds.length ? await catalogue([...eventIds, ...restaurantIds]) : { r: {}, h: {}, e: {}, v: {}, j: {}, c: {} };
     for (const n of notices) {
       const w = words(n);
       if (!w) continue;

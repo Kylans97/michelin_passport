@@ -5,9 +5,9 @@
 import Base from '../../layouts/Base.astro';
 import '../../styles/account.css';
 
-// Twelve tiles in three columns: Trips, Groups and the Passport take two
-// each, so every row is full (2026-12-17, when Trips, then Groups and
-// Challenges arrived).
+// Fourteen tiles in three columns: Trips, Groups, For you and the
+// Passport take two each, so every row is full (2026-12-17, when Trips,
+// Groups and Challenges, then For you and My Rankings arrived).
 const TILES = [
   { href: '/account/notifications', kicker: 'Notifications', title: 'Friend requests and new events.', text: 'From the people and venues you follow.', unread: true },
   { href: '/account/wishlist', kicker: 'Wishlist', title: 'Places you want to go.', text: 'Restaurants, hotels and events you saved, and when you would like to go.' },
@@ -16,9 +16,11 @@ const TILES = [
   { href: '/account/friends', kicker: 'Friends', title: 'Your friends and what they are up to.', text: 'Requests, invite links and their activity.' },
   { href: '/account/groups', kicker: 'Groups', title: 'Small circles of friends.', text: 'Share places, evenings and wines, and keep lists together.', tone: 'span2' },
   { href: '/account/challenges', kicker: 'Challenges', title: 'Set by Mantelier.', text: 'Your progress, and where you stand among your friends.' },
-  { href: '/account/following', kicker: 'Following', title: 'Venues you follow.', text: 'Restaurants, hotels and private chefs.' },
+  { href: '/account/for-you', kicker: 'For you', title: 'Restaurants and hotels worth the journey.', text: 'Picked from your trips, the places you loved and what you often choose.', tone: 'span2' },
+  { href: '/account/rankings', kicker: 'My Rankings', title: 'Your places, ranked.', text: 'By your own scores, overall or by food, service, wine and more.' },
+  { href: '/account/following', kicker: 'Following', title: 'Venues you follow.', text: 'Restaurants, hotels, wine estates and private chefs.' },
   { href: '/account/passport', kicker: 'Passport', title: 'Every stamp you earned.', text: 'And the visit, stay or event behind it.', tone: 'green span2' },
-  { href: '/account/globe', kicker: 'Your globe', title: 'Everywhere you have been.', text: 'On the map, place by place.', tone: 'forest' },
+  { href: '/account/globe', kicker: 'Your globe', title: 'Everywhere you have been.', text: 'On the map, place by place. Add the places you remember.', tone: 'forest' },
   { href: '/account/profile', kicker: 'Profile', title: 'How friends see you.', text: 'Photo, about you, favourites and channels.' },
   { href: '/account/settings', kicker: 'Settings', title: 'Privacy and sign-in.', text: 'Password, two-step sign-in and your account.' },
   { href: '/account/venues', kicker: 'Your venues', title: 'Run a restaurant, hotel or vineyard?', text: 'Claim it, then post its events here.', tone: 'wide' },
@@ -82,7 +84,7 @@ const TILES = [
         ))}
       </div>
       <div class="signed">
-        <span class="help">Signed in as <span data-email></span></span>
+        <span class="help">Signed in as <span data-email></span> · Missing a place? <a href="/account/missing">Tell us</a></span>
         <button class="button quiet" type="button" data-sign-out>Sign out</button>
       </div>
     </section>

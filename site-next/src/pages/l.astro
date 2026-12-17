@@ -161,11 +161,14 @@ import '../styles/account.css';
     }
     $('[data-count]').textContent = items.length === 1 ? '1 place' : `${items.length} places`;
 
-    // Restaurant pages this build made; without them the names stay text.
+    // Restaurant and hotel pages this build made; without them the names stay text.
     let slugs: Record<string, string> = {};
     try {
-      const known = await catalogue(items.filter((e) => e.entity_type === 'restaurant').map((e) => e.entity_id));
-      slugs = Object.fromEntries(Object.entries(known.r).map(([id, row]) => [id, row[0]]));
+      const known = await catalogue(items.map((e) => e.entity_id));
+      slugs = Object.fromEntries([
+        ...Object.entries(known.r).map(([id, row]) => [id, `/restaurants/${row[0]}`]),
+        ...Object.entries(known.h).filter(([, row]) => row[7]).map(([id, row]) => [id, `/hotels/${row[7]}`]),
+      ]);
     } catch (_) { /* names without links */ }
 
     const ol = $('[data-entries]');
@@ -184,10 +187,10 @@ import '../styles/account.css';
       }
       const text = el('div', 'entry-text');
       const name = el('h2', 'entry-name');
-      const slug = e.entity_type === 'restaurant' ? slugs[e.entity_id] : undefined;
-      if (slug) {
+      const path = slugs[e.entity_id];
+      if (path) {
         const a = el('a', undefined, e.name);
-        a.href = `/restaurants/${slug}`;
+        a.href = path;
         name.append(a);
       } else {
         name.textContent = e.name;

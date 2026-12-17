@@ -1,0 +1,93 @@
+---
+// A wine region, as the app's region sheet (wine_region_sheet.dart): what
+// it is, the grapes, a red from here in the glass, what it goes with, the
+// names you'll see on a wine list, and the estates we hold there.
+import Base from '../../layouts/Base.astro';
+import TasteScale from '../../components/TasteScale.astro';
+import { acidityWord, bodyWord, loadAtlas, tanninWord, type WineRegion } from '../../lib/wine';
+import { loadEstates } from '../../lib/venues';
+import '../../styles/magazine.css';
+import '../../styles/venue-page.css';
+
+export async function getStaticPaths() {
+  const { regions } = await loadAtlas();
+  return regions.map((region) => ({ params: { slug: region.slug }, props: { region } }));
+}
+interface Props { region: WineRegion; }
+const { region: r } = Astro.props;
+const { estates } = await loadEstates();
+const here = estates.filter((e) => e.wineRegionId === r.id && !e.closed)
+  .sort((a, b) => (a.w50bRank ?? 999) - (b.w50bRank ?? 999) || a.name.localeCompare(b.name));
+const description = r.summary ?? `${r.name}${r.country ? `, ${r.country}` : ''}: its grapes and wines.`;
+---
+<Base title={`${r.name} wine`} description={description} current="guides">
+  <div class="vp">
+    <header class="band">
+      <div class="wrap inner">
+        <div class="title-block">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/wine">The wine atlas</a>{r.country && <> · {r.country}</>}</nav>
+          <h1>{r.name}</h1>
+          {r.aliases.length > 0 && <p class="byline">Also: {r.aliases.join(', ')}</p>}
+        </div>
+      </div>
+    </header>
+
+    <div class="wrap layout">
+      <article class="main">
+        {r.summary && <section class="about" aria-label="The region"><p class="about-lead">{r.summary}</p></section>}
+
+        {r.grapes.length > 0 && (
+          <section aria-labelledby="grapes">
+            <h2 id="grapes">The grapes</h2>
+            <ul class="rows">
+              {r.grapes.map((g) => (
+                <li>
+                  <a class="row stack" href={`/wine/grapes/${g.slug}`}>
+                    <span class="row-title">{g.name}</span>
+                    {(g.lead || g.detail) && <span class="row-meta">{[g.lead, g.detail].filter(Boolean).join(' ')}</span>}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {r.red && (
+          <section aria-labelledby="red">
+            <h2 id="red">A red from here, in the glass</h2>
+            <TasteScale label="Body" value={r.red.body} word={bodyWord(r.red.body)} />
+            {r.red.acidity !== null && <TasteScale label="Acidity" value={r.red.acidity} word={acidityWord(r.red.acidity)} />}
+            {r.red.tannin !== null && <TasteScale label="Tannin" value={r.red.tannin} word={tanninWord(r.red.tannin)} />}
+            {r.pairing && <p class="about-rest" style="margin-top: 20px;">Goes with: {r.pairing}</p>}
+          </section>
+        )}
+        {!r.red && r.pairing && <section aria-label="Goes with"><p class="about-rest">Goes with: {r.pairing}</p></section>}
+
+        {(r.appellations.length > 0 || r.labelNote) && (
+          <section aria-labelledby="names">
+            <h2 id="names">On a wine list you’ll see</h2>
+            {r.appellations.length > 0 && (
+              <dl class="facts">{r.appellations.map((a) => <><dt>{a.name}</dt><dd>{a.note ?? ''}</dd></>)}</dl>
+            )}
+            {r.labelNote && <p class="about-rest" style="margin-top: 20px;">{r.labelNote}</p>}
+          </section>
+        )}
+
+        {here.length > 0 && (
+          <section aria-labelledby="estates">
+            <h2 id="estates">Estates here</h2>
+            <ul class="rows">
+              {here.map((e) => (
+                <li><a class="row" href={`/estates/${e.slug}`}><span class="row-title">{e.name}</span><span class="row-meta">{e.w50bRank !== null ? `No. ${e.w50bRank}, World’s 50 Best Vineyards` : e.city ?? ''}</span></a></li>
+              ))}
+            </ul>
+          </section>
+        )}
+      </article>
+      <aside class="details-card" aria-label="In the app">
+        <p class="detail-value">In the app, this region sits on your globe, beside the wines in your Cellar that come from here.</p>
+        <p class="detail-value"><a href="/wine">Every region and grape →</a></p>
+      </aside>
+    </div>
+  </div>
+</Base>

@@ -1,0 +1,196 @@
+---
+// Where have you been? As the app's add_places_screen.dart and
+// country_tick_screen.dart: choose a country, tick the restaurants and
+// hotels you remember, and they go on your globe without a date
+// (undated_visits). Below, the places still without one: add the date (the
+// stamp, date_undated_visit) or remove them.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import { loadCatalogue } from '../../lib/restaurants';
+import { loadHotels } from '../../lib/venues';
+import '../../styles/account.css';
+import '../../styles/discover.css';
+
+// Every country with at least one restaurant or hotel, from this build.
+const [{ restaurants }, { hotels }] = await Promise.all([loadCatalogue(), loadHotels()]);
+const names = new Map<string, string>();
+for (const v of [...restaurants, ...hotels]) if (v.countryCode && v.country) names.set(v.countryCode, v.country);
+const countries = [...names.entries()].map(([code, name]) => ({ code, name })).sort((a, b) => a.name.localeCompare(b.name));
+---
+<Base title="Where have you been?" description="Add the places you remember to your globe." noindex>
+  <PageHeader eyebrow='<a href="/account/passport">Passport</a>' title="Where have you been?" intro="Choose a country and tick the venues you remember. Dates can follow later." />
+  <div class="wrap account-body">
+    <input class="dc-search" type="search" placeholder="Search a country" aria-label="Search a country" data-country-search />
+    <div class="dc-countries" data-countries>
+      {countries.map((c) => <button type="button" data-code={c.code}>{c.name}</button>)}
+    </div>
+
+    <section data-picker hidden>
+      <h2 class="display" style="font-size: 34px; font-weight: 300; margin: 0 0 6px;" data-picker-title></h2>
+      <p class="saved-meta" style="margin: 0 0 18px;">Starred first, then by city. Tick every one you remember; the dates can wait.</p>
+      <input class="dc-search" type="search" data-venue-search />
+      <p class="empty" data-picker-loading hidden>Loading…</p>
+      <p class="notice error" data-picker-error hidden>Could not load the venues. Try again</p>
+      <ul class="dc-ticks" data-ticks style="margin-top: 18px;"></ul>
+      <div class="dc-bar">
+        <label><input type="checkbox" data-friends checked /> Friends can see these</label>
+        <button type="button" class="pill solid" data-add disabled>Tick the venues you remember</button>
+      </div>
+      <p class="notice error" data-add-error hidden>Could not add them. Please try again.</p>
+    </section>
+
+    <section class="dc-section" data-undated-section hidden>
+      <h2>On your globe, without a date</h2>
+      <p class="saved-meta" style="margin: 0 0 14px;">Add the date and it becomes a visit with its stamp in your Passport.</p>
+      <ul class="saved-list" data-undated></ul>
+    </section>
+  </div>
+</Base>
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { el, starLabel } from '../../lib/account/catalogue';
+  import { addUndated, countryChoices, dateUndated, myUndated, myVisitedIds, removeUndated, venueInfo, type Choice } from '../../lib/account/discover';
+  import { toast } from '../../lib/account/venue-page';
+  const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
+
+  async function main() {
+    const session = await requireSession();
+    const userId = session.user.id;
+    let visited = new Set<string>();
+    let undated = await myUndated(userId).catch(() => []);
+    visited = await myVisitedIds(userId).catch(() => new Set());
+    const onGlobe = () => new Set([...visited, ...undated.map((u) => u.entityId)]);
+
+    // Countries: a search over the chips.
+    const search = $<HTMLInputElement>('[data-country-search]');
+    search.addEventListener('input', () => {
+      const q = search.value.trim().toLowerCase();
+      document.querySelectorAll<HTMLButtonElement>('[data-countries] button').forEach((b) => { b.hidden = !!q && !b.textContent!.toLowerCase().includes(q); });
+    });
+
+    let choices: Choice[] = [];
+    const ticked = new Set<string>();
+    const addButton = $<HTMLButtonElement>('[data-add]');
+    const updateButton = () => {
+      addButton.disabled = ticked.size === 0;
+      addButton.textContent = ticked.size === 0 ? 'Tick the venues you remember' : `Add ${ticked.size} to your globe`;
+    };
+    const drawTicks = () => {
+      const q = $<HTMLInputElement>('[data-venue-search]').value.trim().toLowerCase();
+      const have = onGlobe();
+      const ul = $('[data-ticks]');
+      ul.replaceChildren(...choices.filter((c) => !q || c.name.toLowerCase().includes(q) || c.city.toLowerCase().includes(q)).slice(0, 400).map((c) => {
+        const li = el('li');
+        const done = have.has(c.id);
+        if (done) li.classList.add('done');
+        const label = el('label');
+        const box = el('input');
+        box.type = 'checkbox';
+        box.checked = done || ticked.has(c.id);
+        box.disabled = done;
+        box.addEventListener('change', () => { if (box.checked) ticked.add(c.id); else ticked.delete(c.id); updateButton(); });
+        const meta = el('span', 't-meta');
+        const award = c.stars && c.stars > 0 ? starLabel(c.stars) : c.keys && c.keys > 0 ? `${c.keys} Key${c.keys > 1 ? 's' : ''}` : null;
+        if (award) meta.append(el('span', 'gold', award), ' · ');
+        meta.append(done ? 'On your globe' : [c.city, c.type === 'hotel' ? 'Hotel' : null].filter(Boolean).join(' · '));
+        label.append(box, el('span', 't-name', c.name), meta);
+        li.append(label);
+        return li;
+      }));
+    };
+    $('[data-venue-search]').addEventListener('input', drawTicks);
+
+    document.querySelectorAll<HTMLButtonElement>('[data-countries] button').forEach((b) => b.addEventListener('click', async () => {
+      const name = b.textContent!;
+      $('[data-picker]').hidden = false;
+      $('[data-picker-title]').textContent = `Where in ${name} have you been?`;
+      $<HTMLInputElement>('[data-venue-search]').placeholder = `Search ${name}`;
+      $<HTMLInputElement>('[data-venue-search]').value = '';
+      $('[data-picker-error]').hidden = true;
+      $('[data-picker-loading]').hidden = false;
+      $('[data-ticks]').replaceChildren();
+      ticked.clear();
+      updateButton();
+      $('[data-picker]').scrollIntoView({ behavior: 'smooth', block: 'start' });
+      try {
+        choices = await countryChoices(b.dataset.code!);
+        drawTicks();
+      } catch {
+        $('[data-picker-error]').hidden = false;
+      }
+      $('[data-picker-loading]').hidden = true;
+    }));
+
+    addButton.addEventListener('click', async () => {
+      addButton.disabled = true;
+      $('[data-add-error]').hidden = true;
+      try {
+        const picked = choices.filter((c) => ticked.has(c.id));
+        await addUndated(userId, picked, $<HTMLInputElement>('[data-friends]').checked ? 'friends' : 'private');
+        toast(picked.length === 1 ? 'Added to your globe' : `${picked.length} added to your globe`);
+        ticked.clear();
+        undated = await myUndated(userId);
+        drawTicks();
+        await drawUndated();
+      } catch {
+        $('[data-add-error]').hidden = false;
+      }
+      updateButton();
+    });
+
+    async function drawUndated() {
+      const info = await venueInfo(undated.map((u) => ({ type: u.type, id: u.entityId })));
+      const ul = $('[data-undated]');
+      ul.replaceChildren(...undated.filter((u) => info.has(u.entityId)).map((u) => {
+        const v = info.get(u.entityId)!;
+        const li = el('li');
+        const box = el('div');
+        const name = el('p', 'saved-name');
+        if (v.href) { const a = el('a', undefined, v.name); a.href = v.href; name.append(a); } else name.textContent = v.name;
+        const meta = el('p', 'saved-meta');
+        if (v.award) meta.append(el('span', 'gold', v.award), ' · ');
+        meta.append([v.place, u.visibility === 'friends' ? 'Friends can see this' : 'Only you'].filter(Boolean).join(' · '));
+        box.append(name, meta);
+        const actions = el('div', 'row-actions');
+        const date = el('input');
+        date.type = 'date';
+        date.max = new Date().toISOString().slice(0, 10);
+        date.setAttribute('aria-label', `When you went to ${v.name}`);
+        const add = el('button', 'pill small', 'Add the date');
+        add.type = 'button';
+        add.addEventListener('click', async () => {
+          if (!date.value) { date.focus(); return; }
+          add.disabled = true;
+          try {
+            const visitId = await dateUndated(u.id, date.value);
+            location.href = `/account/visit?id=${visitId}`;
+          } catch {
+            toast('Could not add the date. Please try again.');
+            add.disabled = false;
+          }
+        });
+        const remove = el('button', 'button quiet', 'Remove');
+        remove.type = 'button';
+        remove.addEventListener('click', async () => {
+          remove.disabled = true;
+          try {
+            await removeUndated(u.id);
+            undated = undated.filter((x) => x.id !== u.id);
+            li.remove();
+            $('[data-undated-section]').hidden = undated.length === 0;
+            drawTicks();
+          } catch {
+            remove.disabled = false;
+            remove.textContent = 'Try again';
+          }
+        });
+        actions.append(date, add, remove);
+        li.append(box, actions);
+        return li;
+      }));
+      $('[data-undated-section]').hidden = ul.children.length === 0;
+    }
+    await drawUndated().catch(() => {});
+  }
+  main();
+</script>

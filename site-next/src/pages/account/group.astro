@@ -199,7 +199,7 @@ import '../../styles/together.css';
     const posts = await groupFeed(id, oldest);
     const [photos, cat] = await Promise.all([
       postPhotos(posts.flatMap((p) => p.photoPaths)),
-      catalogue(posts.flatMap((p) => [p.subject.entity_id, p.subject.event_id].filter(Boolean) as string[])).catch(() => ({ r: {}, h: {}, e: {} }) as Awaited<ReturnType<typeof catalogue>>),
+      catalogue(posts.flatMap((p) => [p.subject.entity_id, p.subject.event_id].filter(Boolean) as string[])).catch(() => ({ r: {}, h: {}, e: {}, v: {}, j: {}, c: {} }) as Awaited<ReturnType<typeof catalogue>>),
     ]);
     for (const p of posts) $('[data-posts]').append(await postCard(p, photos, cat));
     if (posts.length) oldest = posts[posts.length - 1].createdAt;

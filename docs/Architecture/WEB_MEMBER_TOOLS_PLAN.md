@@ -1,6 +1,6 @@
 # The member's account on the website
 
-Written 2026-12-16. Status: phase 1 (lists) built and merged the same day (live); phase 2 (profile and settings) built and merged the same day (live); phase 3 (the Passport written from the website) built and merged the same day (live); phase 4 (plans) built and merged 2026-12-17 (live); phase 5 (together) built 2026-12-17 on `claude/web-member-together`, not merged yet; phase 6 not started.
+Written 2026-12-16. Status: phase 1 (lists) built and merged the same day (live); phase 2 (profile and settings) built and merged the same day (live); phase 3 (the Passport written from the website) built and merged the same day (live); phase 4 (plans) built and merged 2026-12-17 (live); phase 5 (together) built and merged 2026-12-17 (live); phase 6 (more to discover) built 2026-12-17 on `claude/web-member-discover`, not merged yet.
 
 ## The request
 
@@ -169,6 +169,19 @@ trip or visit invite links.
   makes hotels possible in lists and the wishlist on the web).
 - For you, My Rankings, the wine atlas, adding places on My Map,
   reporting content or a missing listing.
+
+*Built (2026-12-17):* public pages in the restaurant page's frame (open
+question 2 taken as yes): `/hotels` and every hotel, `/estates` and every
+wine estate, `/chefs`, `/journeys`, and the wine atlas (`/wine`, a page per
+region and per grape), with a Beyond restaurants row on Guides and links
+from events and from a restaurant to its hotel. The save controls per kind
+as the app (hotels also on lists, plans and Log a stay); estates and
+journeys on Wishlist and Following. `/account/for-you`,
+`/account/rankings`, `/account/add-places` (places without a date, then
+Add the date), `/account/missing`, and Report on a member's profile and a
+friend's rated visit. Not on the website: the community rankings, the
+journey "I travelled on this", logging a visit to a wine estate, and the
+wine atlas on the member's globe (the atlas is public pages instead).
 
 ## Open questions for the product owner
 

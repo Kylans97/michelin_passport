@@ -212,7 +212,7 @@ export async function friendsActivity(friends: Member[]): Promise<ActivityFeed> 
     const { data, error } = await db().from('events').select('id, name, start_date, end_date, end_at, cancelled_at').eq('moderation_status', 'published').in('id', eventIds);
     if (error) throw error;
     const { catalogue } = await import('./catalogue');
-    const cat = await catalogue(eventIds).catch(() => ({ r: {}, h: {}, e: {} }) as Awaited<ReturnType<typeof catalogue>>);
+    const cat = await catalogue(eventIds).catch(() => ({ r: {}, h: {}, e: {}, v: {}, j: {}, c: {} }) as Awaited<ReturnType<typeof catalogue>>);
     const today = todayIso();
     for (const e of (data ?? []) as { id: string; name: string; start_date: string; end_date: string | null; cancelled_at: string | null }[]) {
       // An intent counts only while the event is still ahead and on.

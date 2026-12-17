@@ -1,0 +1,45 @@
+---
+// Every hotel we hold, by country: MICHELIN Key hotels and The World's 50
+// Best Hotels (CLAUDE.md, hotel scope). A hotel that lost its Key stays,
+// listed without one, as in the app's search.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import { loadHotels, type Hotel } from '../../lib/venues';
+import '../../styles/venue-page.css';
+
+const { hotels } = await loadHotels();
+const open = hotels.filter((h) => !h.closed);
+const byCountry = new Map<string, { code: string; name: string; hotels: Hotel[] }>();
+for (const h of open) {
+  const key = h.countryCode ?? 'zz';
+  if (!byCountry.has(key)) byCountry.set(key, { code: key.toLowerCase(), name: h.country ?? 'Elsewhere', hotels: [] });
+  byCountry.get(key)!.hotels.push(h);
+}
+const countries = [...byCountry.values()].sort((a, b) => a.name.localeCompare(b.name));
+for (const c of countries) c.hotels.sort((a, b) => (b.keys ?? 0) - (a.keys ?? 0) || (a.w50bRank ?? 999) - (b.w50bRank ?? 999) || a.name.localeCompare(b.name));
+const meta = (h: Hotel) => [h.city, h.w50bRank !== null ? `#${h.w50bRank} 50 Best` : null].filter(Boolean).join(' · ');
+const keyText = (n: number | null) => (n && n > 0 ? `${n} Key${n === 1 ? '' : 's'}` : null);
+const three = open.filter((h) => h.keys === 3).length;
+---
+<Base title="Hotels" description="Every MICHELIN Key hotel and every hotel on The World’s 50 Best Hotels, by country." current="guides">
+  <PageHeader eyebrow={`${open.length} hotels`} title="Hotels" intro={`MICHELIN Key hotels and The World’s 50 Best Hotels, by country. ${three} hold three Keys.`} />
+  <div class="wrap vp-index">
+    <nav class="jump" aria-label="Countries">{countries.map((c) => <a href={`#${c.code}`}>{c.name}</a>)}</nav>
+    {countries.map((c) => (
+      <section class="country" id={c.code} aria-labelledby={`h-${c.code}`}>
+        <h2 id={`h-${c.code}`}>{c.name}</h2>
+        <ul class="grid">
+          {c.hotels.map((h) => (
+            <li>
+              <a href={`/hotels/${h.slug}`}>
+                <span class="n">{h.name}</span>
+                <span class="m">{keyText(h.keys) && <span class="gold">{keyText(h.keys)}</span>}{keyText(h.keys) && meta(h) ? ' · ' : ''}{meta(h)}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <p class="muted" style="margin: 56px 0 96px; font-size: 14px;">Missing a hotel? <a href="/account/missing">Tell us</a>.</p>
+  </div>
+</Base>

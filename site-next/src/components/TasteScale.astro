@@ -1,0 +1,18 @@
+---
+// One line of the app's TasteScale: the label, five marks, the word.
+interface Props { label: string; value: number; word: string; }
+const { label, value, word } = Astro.props;
+---
+<div class="ts" role="img" aria-label={`${label}: ${word}, ${value} of 5`}>
+  <span class="ts-label">{label}</span>
+  <span class="ts-marks" aria-hidden="true">{[1, 2, 3, 4, 5].map((i) => <span class:list={['ts-mark', { on: i <= value }]} />)}</span>
+  <span class="ts-word">{word}</span>
+</div>
+<style>
+  .ts { display: grid; grid-template-columns: 6.5em auto 1fr; align-items: center; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .ts-label { font-size: 14px; color: var(--ink-soft); }
+  .ts-marks { display: flex; gap: 5px; }
+  .ts-mark { width: 26px; height: 6px; border-radius: 3px; background: var(--rule); }
+  .ts-mark.on { background: var(--terracotta, #9E4F35); }
+  .ts-word { font-family: var(--display); font-size: 19px; }
+</style>

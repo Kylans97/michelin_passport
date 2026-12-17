@@ -1,0 +1,25 @@
+---
+// Private chefs, as private_chefs_screen.dart: grouped by home country,
+// countries A to Z, each by name.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import { loadChefs, type Chef } from '../../lib/venues';
+import '../../styles/venue-page.css';
+
+const { chefs } = await loadChefs();
+const by = new Map<string, Chef[]>();
+for (const c of chefs) (by.get(c.country ?? 'Elsewhere') ?? by.set(c.country ?? 'Elsewhere', []).get(c.country ?? 'Elsewhere')!).push(c);
+const countries = [...by.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+---
+<Base title="Private chefs" description="Exceptional private dining, personally selected." current="guides">
+  <PageHeader title="Private chefs" intro="Exceptional private dining, personally selected." />
+  <div class="wrap vp-index">
+    {countries.map(([country, list]) => (
+      <section class="country">
+        <h2>{country}</h2>
+        <ul class="grid">{list.map((c) => <li><a href={`/chefs/${c.slug}`}><span class="n">{c.name}</span><span class="m">{c.homeCity ?? ''}</span></a></li>)}</ul>
+      </section>
+    ))}
+    <div style="height: 96px;"></div>
+  </div>
+</Base>

@@ -1,0 +1,153 @@
+---
+// A hotel's page, as hotel_detail_screen.dart: its Keys and World's 50 Best
+// Hotels ranking set large, the hotel's own about text, its restaurants
+// (the verified hotel_restaurants link only), the awards over the years,
+// what it hosts, and the details card. Phase 6 of WEB_MEMBER_TOOLS_PLAN.md.
+import Base from '../../layouts/Base.astro';
+import SaveControls from '../../components/SaveControls.astro';
+import EventRow from '../../components/EventRow.astro';
+import HideEnded from '../../components/HideEnded.astro';
+import { loadEvents } from '../../lib/events';
+import { loadCatalogue, place } from '../../lib/restaurants';
+import { hotelPlace, keysLabel, loadHotels, type Hotel } from '../../lib/venues';
+import '../../styles/magazine.css';
+import '../../styles/venue-page.css';
+
+export async function getStaticPaths() {
+  const { hotels } = await loadHotels();
+  return hotels.map((hotel) => ({ params: { slug: hotel.slug }, props: { hotel } }));
+}
+
+interface Props { hotel: Hotel; }
+const { hotel: h } = Astro.props;
+const [{ restaurants }, allEvents] = await Promise.all([loadCatalogue(), loadEvents()]);
+const byId = new Map(restaurants.map((r) => [r.id, r]));
+const dining = h.restaurantIds.map((id) => byId.get(id)).filter((r) => !!r)
+  .sort((a, b) => (b.stars ?? -1) - (a.stars ?? -1) || a.name.localeCompare(b.name));
+const events = allEvents.filter((e) => e.venues.some((v) => v.href === `/hotels/${h.slug}`));
+
+const where = hotelPlace(h);
+const description = `${h.name}${where ? `, ${where}` : ''}: MICHELIN Keys, The World’s 50 Best Hotels and its restaurants.`;
+const lead = h.about ? (h.about.match(/^.+?[.!?](\s|$)/s)?.[0] ?? h.about).trim() : null;
+const rest = h.about && lead ? h.about.slice(h.about.indexOf(lead) + lead.length).trim() : null;
+const listLabel = (l: Hotel['w50bHistory'][number]) =>
+  l.list === 'hall_of_fame' ? 'Hall of Fame' : l.rank !== null ? `#${l.rank}` : 'Listed';
+const links = [
+  h.bookingUrl && { href: h.bookingUrl, label: 'Book a stay' },
+  h.websiteUrl && { href: h.websiteUrl, label: 'Hotel website' },
+  h.michelinUrl && { href: h.michelinUrl, label: 'In the MICHELIN Guide' },
+  h.w50bUrl && { href: h.w50bUrl, label: 'At The World’s 50 Best Hotels' },
+].filter(Boolean) as { href: string; label: string }[];
+
+// The figure: Keys in gold, else the 50 Best Hotels rank, else nothing.
+const figure = h.keys !== null && h.keys > 0
+  ? { gold: true, big: h.keys === 1 ? 'One Key' : h.keys === 2 ? 'Two Keys' : 'Three Keys', label: 'MICHELIN Guide' }
+  : h.w50bRank !== null
+    ? { gold: false, big: `#${h.w50bRank}`, label: `The World’s 50 Best Hotels${h.w50bYear ? ` ${h.w50bYear}` : ''}` }
+    : null;
+const second = figure?.gold && h.w50bRank !== null ? `#${h.w50bRank} The World’s 50 Best Hotels${h.w50bYear ? ` ${h.w50bYear}` : ''}` : null;
+---
+<Base title={h.name} description={description} current="guides">
+  <div class="vp">
+    <header class="band">
+      <div class="wrap inner">
+        <div class="title-block">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/hotels">Hotels</a>{h.country && <> · <a href={`/hotels#${h.countryCode?.toLowerCase()}`}>{h.country}</a></>}</nav>
+          <h1>{h.name}</h1>
+          {where && <p class="byline">{where}</p>}
+          {h.closed && <p class="closed">Permanently closed</p>}
+        </div>
+        {figure && (
+          <p class="figure">
+            <span class:list={['figure-big', { keys: figure.gold }]}>{figure.big}</span>
+            <span class="figure-label">{figure.label}</span>
+            {second && <span class="figure-label">{second}</span>}
+          </p>
+        )}
+      </div>
+    </header>
+
+    <div class="wrap layout">
+      <article class="main">
+        {h.about && (
+          <section class="about" aria-label={`About ${h.name}`}>
+            {lead && <p class="about-lead">{lead}</p>}
+            {rest && <p class="about-rest">{rest}</p>}
+            <p class="about-by">Written by {h.name}.</p>
+          </section>
+        )}
+
+        {dining.length > 0 && (
+          <section aria-labelledby="dining">
+            <h2 id="dining">Dining</h2>
+            <ul class="rows">
+              {dining.map((r) => (
+                <li>
+                  <a class="row" href={`/restaurants/${r.slug}`}>
+                    <span class="row-title">{r.name}</span>
+                    {r.stars !== null && r.stars > 0
+                      ? <span class="row-meta stars" aria-label={`${r.stars} MICHELIN star${r.stars === 1 ? '' : 's'}`}>{'★'.repeat(r.stars)}</span>
+                      : <span class="row-meta">{r.cuisine ?? place(r)}</span>}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+
+        {(h.keyHistory.length > 0 || h.w50bHistory.length > 0) && (
+          <section aria-labelledby="history">
+            <h2 id="history">Over the years</h2>
+            <div class="columns">
+              {h.keyHistory.length > 0 && (
+                <div>
+                  <h3 class="col-title">MICHELIN Keys</h3>
+                  <ul>
+                    {h.keyHistory.map((k) => (
+                      <li><span class="year">{k.year}</span>
+                        {k.keys !== null && k.keys > 0 ? <span class="gold">{keysLabel(k.keys).replace(' MICHELIN', '')}</span> : <span class="muted">No Key</span>}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+              {h.w50bHistory.length > 0 && (
+                <div>
+                  <h3 class="col-title">The World’s 50 Best Hotels</h3>
+                  <ul>{h.w50bHistory.map((w) => <li><span class="year">{w.year}</span><span>{listLabel(w)}</span></li>)}</ul>
+                </div>
+              )}
+            </div>
+          </section>
+        )}
+
+        {events.length > 0 && (
+          <section aria-labelledby="events" data-events-scope>
+            <div data-event-group>
+              <h2 id="events">Coming up</h2>
+              <ul class="event-list">{events.map((e) => <EventRow event={e} />)}</ul>
+            </div>
+          </section>
+        )}
+      </article>
+
+      <aside class="details-card" aria-label="Details">
+        {h.address && (
+          <div class="detail">
+            <p class="detail-label">Address</p>
+            <p class="address">{h.address}</p>
+          </div>
+        )}
+        {h.phone && (
+          <div class="detail">
+            <p class="detail-label">Phone</p>
+            <p class="detail-value"><a href={`tel:${h.phone.replace(/[^+\d]/g, '')}`}>{h.phone}</a></p>
+          </div>
+        )}
+        {links.length > 0 && <ul class="links">{links.map((l) => <li><a href={l.href} rel="noopener">{l.label} →</a></li>)}</ul>}
+        {!h.closed && <div class="cta"><SaveControls type="hotel" id={h.id} appLabel="Add to wishlist in the app" variant="solid" /></div>}
+      </aside>
+    </div>
+    {events.length > 0 && <HideEnded />}
+  </div>
+</Base>

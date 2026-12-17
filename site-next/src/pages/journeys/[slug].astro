@@ -1,0 +1,101 @@
+---
+// A train or a ship, as journey_detail_screen.dart: the summary, where it
+// runs, the routes, on board, the table aboard, and the operator.
+import Base from '../../layouts/Base.astro';
+import SaveControls from '../../components/SaveControls.astro';
+import { loadCatalogue } from '../../lib/restaurants';
+import { countryName, loadJourneys, type Journey } from '../../lib/venues';
+import '../../styles/magazine.css';
+import '../../styles/venue-page.css';
+
+export async function getStaticPaths() {
+  const { journeys } = await loadJourneys();
+  return journeys.map((journey) => ({ params: { slug: journey.slug }, props: { journey } }));
+}
+interface Props { journey: Journey; }
+const { journey: j } = Astro.props;
+const { restaurants } = await loadCatalogue();
+const byId = new Map(restaurants.map((r) => [r.id, r]));
+const table = j.restaurantIds.map((id) => byId.get(id)).filter((r) => !!r);
+const ship = j.kind === 'ship';
+const countries = j.countryCodes.map((c) => countryName(c)).filter(Boolean).join(', ');
+const routeLine = (r: Journey['routes'][number]) => [
+  r.nights !== null ? `${r.nights} night${r.nights === 1 ? '' : 's'}` : r.duration,
+  r.season, r.departures,
+].filter(Boolean).join(' · ');
+const links = [
+  j.officialUrl && { href: j.officialUrl, label: ship ? 'Book a voyage' : 'Book a journey' },
+  j.operatorUrl && j.operatorUrl !== j.officialUrl && { href: j.operatorUrl, label: j.operator ? `${j.operator} website` : 'Operator website' },
+].filter(Boolean) as { href: string; label: string }[];
+const firstDeparture = j.firstDeparture
+  ? new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(`${j.firstDeparture}T00:00:00Z`))
+  : null;
+const status = j.status === 'retired' ? 'No longer running'
+  : j.status === 'announced' ? (firstDeparture ? `First departure ${firstDeparture}` : 'Announced') : '';
+---
+<Base title={j.name} description={j.summary ?? `${j.name}, ${ship ? 'a ship' : 'a train'}${j.operator ? ` by ${j.operator}` : ''}.`} current="guides">
+  <div class="vp">
+    <header class="band">
+      <div class="wrap inner">
+        <div class="title-block">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/journeys">Trains and ships</a></nav>
+          <h1>{j.name}</h1>
+          <p class="byline">{[ship ? (j.shipType ? j.shipType.replace(/_/g, ' ').replace(/^./, (x) => x.toUpperCase()) : 'Ship') : 'Train', j.operator, j.regions].filter(Boolean).join(' · ')}</p>
+          {status && <p class="closed">{status}</p>}
+        </div>
+        {j.routes.length > 0 && (
+          <p class="figure"><span class="figure-big">{j.routes.length}</span><span class="figure-label">route{j.routes.length === 1 ? '' : 's'}{countries && ` · ${countries}`}</span></p>
+        )}
+      </div>
+    </header>
+    <div class="wrap layout">
+      <article class="main">
+        {j.summary && <section class="about" aria-label="About"><p class="about-lead">{j.summary}</p></section>}
+        {j.routes.length > 0 && (
+          <section aria-labelledby="routes">
+            <h2 id="routes">{ship ? 'Where it sails' : 'Where it runs'}</h2>
+            <ul class="rows">
+              {j.routes.map((r) => (
+                <li>
+                  <div class="row" style="flex-direction: column; align-items: stretch; gap: 4px;">
+                    <span class="row-title">{r.name}</span>
+                    {routeLine(r) && <span class="row-meta" style="text-align: left;">{routeLine(r)}</span>}
+                    {r.stops.length > 0 && <p class="itinerary">{r.stops.map((s) => s.place).join(' → ')}</p>}
+                  </div>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {(j.cabins || j.guests) && (
+          <section aria-labelledby="aboard">
+            <h2 id="aboard">On board</h2>
+            <dl class="facts">
+              {j.cabins && <><dt>Cabins</dt><dd>{j.cabins}</dd></>}
+              {j.guests && <><dt>Guests</dt><dd>Up to {j.guests}</dd></>}
+            </dl>
+          </section>
+        )}
+        {(j.dining || table.length > 0) && (
+          <section aria-labelledby="table">
+            <h2 id="table">The table aboard</h2>
+            {j.dining && <p class="about-rest">{j.dining}</p>}
+            {table.length > 0 && (
+              <ul class="rows" style="margin-top: 16px;">
+                {table.map((r) => (
+                  <li><a class="row" href={`/restaurants/${r.slug}`}><span class="row-title">From the kitchen of {r.name}</span>
+                    {r.stars !== null && r.stars > 0 ? <span class="row-meta stars">{'★'.repeat(r.stars)}</span> : <span class="row-meta">{r.city ?? ''}</span>}</a></li>
+                ))}
+              </ul>
+            )}
+          </section>
+        )}
+      </article>
+      <aside class="details-card" aria-label="Details">
+        {j.operator && <div class="detail"><p class="detail-label">Operator</p><p class="address">{j.operator}</p></div>}
+        {links.length > 0 && <ul class="links">{links.map((l) => <li><a href={l.href} rel="noopener">{l.label} →</a></li>)}</ul>}
+        {status !== 'No longer running' && <div class="cta"><SaveControls type="journey" id={j.id} appLabel="Add to wishlist in the app" variant="solid" /></div>}
+      </aside>
+    </div>
+  </div>
+</Base>

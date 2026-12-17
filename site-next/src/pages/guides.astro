@@ -4,8 +4,19 @@ import RestaurantRow from '../components/RestaurantRow.astro';
 import PageHeader from '../components/PageHeader.astro';
 import { GUIDES, guideEdition } from '../lib/guides';
 import { guideCount, loadCatalogue } from '../lib/restaurants';
+import { loadChefs, loadEstates, loadHotels, loadJourneys } from '../lib/venues';
+import { loadAtlas } from '../lib/wine';
 
 const catalogue = await loadCatalogue();
+// Beyond restaurants (phase 6): each with its own index.
+const [{ hotels }, { estates }, { chefs }, { journeys }, atlas] = await Promise.all([loadHotels(), loadEstates(), loadChefs(), loadJourneys(), loadAtlas()]);
+const beyond = [
+  { href: '/hotels', name: 'Hotels', intro: 'MICHELIN Key hotels and The World’s 50 Best Hotels.', count: `${hotels.filter((h) => !h.closed).length} hotels` },
+  { href: '/estates', name: 'Wine estates', intro: 'The World’s 50 Best Vineyards and the classified estates of Bordeaux.', count: `${estates.length} estates` },
+  { href: '/wine', name: 'The wine atlas', intro: 'Regions and grapes: what they taste like and the names on a wine list.', count: `${atlas.regions.length} regions` },
+  { href: '/journeys', name: 'Trains and ships', intro: 'Journeys worth planning a trip around.', count: `${journeys.length} journeys` },
+  { href: '/chefs', name: 'Private chefs', intro: 'Exceptional private dining, personally selected.', count: `${chefs.length} ${chefs.length === 1 ? 'chef' : 'chefs'}` },
+];
 const guides = GUIDES.map((g) => {
   const year = g.slug === 'worlds-50-best' ? catalogue.w50bYear : guideEdition(g, catalogue).year;
   return { guide: g, count: g.members(catalogue).length, label: year ? `${g.name} ${year}` : g.name };
@@ -32,6 +43,21 @@ const agreed = catalogue.restaurants
             <span class="display guide-name">{label}</span>
             <span class="guide-intro">{guide.intro}</span>
             <span class="util guide-count">{count} restaurants →</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="wrap agreed" aria-labelledby="beyond">
+    <p class="eyebrow" id="beyond">Beyond restaurants</p>
+    <ul class="guides" style="margin-top: 14px;">
+      {beyond.map((b) => (
+        <li>
+          <a href={b.href} class="guide">
+            <span class="display guide-name">{b.name}</span>
+            <span class="guide-intro">{b.intro}</span>
+            <span class="util guide-count">{b.count} →</span>
           </a>
         </li>
       ))}

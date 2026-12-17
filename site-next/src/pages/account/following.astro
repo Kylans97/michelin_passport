@@ -16,6 +16,7 @@ import '../../styles/account.css';
     <section class="saved-group" data-group="restaurant" hidden><h2 class="eyebrow">Restaurants</h2><ul class="saved-list"></ul></section>
     <section class="saved-group" data-group="hotel" hidden><h2 class="eyebrow">Hotels</h2><ul class="saved-list"></ul></section>
     <section class="saved-group" data-group="private_chef" hidden><h2 class="eyebrow">Private chefs</h2><ul class="saved-list"></ul></section>
+    <section class="saved-group" data-group="vineyard" hidden><h2 class="eyebrow">Wine estates</h2><ul class="saved-list"></ul></section>
   </div>
 </Base>
 
@@ -49,8 +50,10 @@ import '../../styles/account.css';
       for (const r of rows) {
         let name: string | null = null, href: string | null = null, meta = '', gold: string | null = null;
         if (r.kind === 'restaurant' && cat.r[r.id]) { const x = cat.r[r.id]; name = x[1]; href = `/restaurants/${x[0]}`; meta = x[2]; gold = starLabel(x[3]); }
-        else if (r.kind === 'hotel' && cat.h[r.id]) { const x = cat.h[r.id]; name = x[0]; meta = x[1]; gold = x[2] ? `${x[2]} MICHELIN Key${x[2] > 1 ? 's' : ''} ·` : null; }
+        else if (r.kind === 'hotel' && cat.h[r.id]) { const x = cat.h[r.id]; name = x[0]; href = x[7] ? `/hotels/${x[7]}` : null; meta = x[1]; gold = x[2] ? `${x[2]} MICHELIN Key${x[2] > 1 ? 's' : ''} ·` : null; }
+        else if (r.kind === 'private_chef' && cat.c[r.id]) { const x = cat.c[r.id]; name = x[1]; href = `/chefs/${x[0]}`; meta = x[2]; }
         else if (r.kind === 'private_chef') { const c = chefById.get(r.id); if (c) { name = c.display_name || c.business_name; meta = c.home_city ?? ''; } }
+        else if (r.kind === 'vineyard' && cat.v[r.id]) { const x = cat.v[r.id]; name = x[1]; href = `/estates/${x[0]}`; meta = x[2]; }
         else { const v = live.get(r.id); if (v) { name = v.name as string; meta = [v.city_name, v.country_name].filter(Boolean).join(', '); } }
         if (!name) continue;
 

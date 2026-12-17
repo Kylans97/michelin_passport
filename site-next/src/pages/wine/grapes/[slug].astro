@@ -1,0 +1,70 @@
+---
+// A grape, as the app's GrapeScreen: what you taste, in the glass, where it
+// grows (with what it is there), and a similar grape to try.
+import Base from '../../../layouts/Base.astro';
+import TasteScale from '../../../components/TasteScale.astro';
+import { acidityWord, bodyWord, COLOUR_LABEL, loadAtlas, tanninWord, type Grape } from '../../../lib/wine';
+import '../../../styles/magazine.css';
+import '../../../styles/venue-page.css';
+
+export async function getStaticPaths() {
+  const { grapes } = await loadAtlas();
+  return grapes.map((grape) => ({ params: { slug: grape.slug }, props: { grape } }));
+}
+interface Props { grape: Grape; }
+const { grape: g } = Astro.props;
+const { grapeById } = await loadAtlas();
+const similar = g.similarId ? grapeById.get(g.similarId) ?? null : null;
+const colour = COLOUR_LABEL[g.colour] ?? g.colour;
+---
+<Base title={g.name} description={g.summary ?? `${g.name}, a ${colour.toLowerCase()} grape.`} current="guides">
+  <div class="vp">
+    <header class="band">
+      <div class="wrap inner">
+        <div class="title-block">
+          <nav class="crumbs" aria-label="Breadcrumb"><a href="/wine">The wine atlas</a> · <a href="/wine#grapes">Grapes</a></nav>
+          <h1>{g.name}</h1>
+          <p class="byline">{colour} grape{g.aliases.length > 0 && <> · Also: {g.aliases.join(', ')}</>}</p>
+        </div>
+      </div>
+    </header>
+    <div class="wrap layout">
+      <article class="main">
+        {g.summary && <section class="about" aria-label="The grape"><p class="about-lead">{g.summary}</p></section>}
+        {(g.tastes.length > 0 || g.agedNote) && (
+          <section aria-labelledby="taste">
+            <h2 id="taste">What you taste</h2>
+            <p class="about-rest">{[...g.tastes, ...(g.agedNote ? [`With age: ${g.agedNote}`] : [])].join(' · ')}</p>
+          </section>
+        )}
+        {(g.body !== null || g.acidity !== null || g.tannin !== null) && (
+          <section aria-labelledby="glass">
+            <h2 id="glass">In the glass</h2>
+            {g.body !== null && <TasteScale label="Body" value={g.body} word={bodyWord(g.body)} />}
+            {g.acidity !== null && <TasteScale label="Acidity" value={g.acidity} word={acidityWord(g.acidity)} />}
+            {g.tannin !== null && <TasteScale label="Tannin" value={g.tannin} word={tanninWord(g.tannin)} />}
+          </section>
+        )}
+        {g.regions.length > 0 && (
+          <section aria-labelledby="grows">
+            <h2 id="grows">Where it grows</h2>
+            <ul class="rows">
+              {g.regions.map((r) => (
+                <li><a class="row stack" href={`/wine/${r.slug}`}><span class="row-title">{r.name}</span><span class="row-meta">{[r.lead, r.country].filter(Boolean).join(' · ')}</span></a></li>
+              ))}
+            </ul>
+          </section>
+        )}
+        {similar && (
+          <section aria-label="A similar grape">
+            <p class="about-rest">Like this? Try <a href={`/wine/grapes/${similar.slug}`}>{similar.name}</a>{g.similarNote ? `: ${g.similarNote}` : ''}.</p>
+          </section>
+        )}
+      </article>
+      <aside class="details-card" aria-label="In the app">
+        <p class="detail-value">In the app, a wine you add to a visit finds its grape and region on your globe.</p>
+        <p class="detail-value"><a href="/wine">Every region and grape →</a></p>
+      </aside>
+    </div>
+  </div>
+</Base>

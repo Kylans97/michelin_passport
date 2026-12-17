@@ -1,0 +1,79 @@
+---
+// Report a missing listing, as report_missing_listing_sheet.dart: what it
+// is, its name and city, why it belongs, and "I work here" with a role and
+// a way to reach you (required together, by the table's own check).
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import '../../styles/account.css';
+import '../../styles/discover.css';
+---
+<Base title="Report a missing listing" description="Tell us what we’re missing." noindex>
+  <PageHeader eyebrow='<a href="/account">Your account</a>' title="Report a missing listing" intro="Tell us what we’re missing." />
+  <div class="wrap account-body">
+    <form class="dc-form" data-form novalidate>
+      <div class="dc-kinds" role="group" aria-label="What is missing">
+        <button type="button" aria-pressed="true" data-kind="restaurant">Restaurant</button>
+        <button type="button" aria-pressed="false" data-kind="hotel">Hotel</button>
+        <button type="button" aria-pressed="false" data-kind="event">Event</button>
+        <button type="button" aria-pressed="false" data-kind="private_chef">Private chef</button>
+      </div>
+      <div class="field"><label for="m-name">Name</label><input id="m-name" name="name" maxlength="200" required /></div>
+      <div class="field"><label for="m-city">City</label><input id="m-city" name="city" maxlength="120" required /></div>
+      <div class="field"><label for="m-why">Why does it belong?</label><textarea id="m-why" name="message" maxlength="2000" required></textarea></div>
+      <label class="dc-check"><input type="checkbox" name="works" data-works /> I work here</label>
+      <div data-work hidden style="display: grid; gap: 18px;">
+        <div class="field"><label for="m-role">Your role</label><input id="m-role" name="role" maxlength="120" /></div>
+        <div class="field"><label for="m-contact">Email or phone</label><input id="m-contact" name="contact" maxlength="200" /></div>
+      </div>
+      <p class="notice error" data-error hidden></p>
+      <p class="notice ok" data-ok hidden>Thank you, we’ll take a look.</p>
+      <div><button type="submit" class="pill solid">Send report</button></div>
+    </form>
+  </div>
+</Base>
+<style>[data-work][hidden] { display: none !important; }</style>
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { reportMissing, type MissingKind } from '../../lib/account/discover';
+  const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
+  async function main() {
+    const session = await requireSession();
+    let kind: MissingKind = 'restaurant';
+    const params = new URLSearchParams(location.search);
+    const asked = params.get('type');
+    document.querySelectorAll<HTMLButtonElement>('[data-kind]').forEach((b) => {
+      if (asked === b.dataset.kind) kind = asked as MissingKind;
+      b.addEventListener('click', () => {
+        kind = b.dataset.kind as MissingKind;
+        document.querySelectorAll('[data-kind]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      });
+    });
+    document.querySelectorAll('[data-kind]').forEach((x) => x.setAttribute('aria-pressed', String((x as HTMLElement).dataset.kind === kind)));
+    const works = $<HTMLInputElement>('[data-works]');
+    works.addEventListener('change', () => { $('[data-work]').hidden = !works.checked; });
+    const form = $<HTMLFormElement>('[data-form]');
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const f = new FormData(form);
+      const v = (k: string) => String(f.get(k) ?? '').trim();
+      const error = $('[data-error]');
+      const missing = !v('name') ? 'Add the name.' : !v('city') ? 'Add the city.' : !v('message') ? 'Tell us why it belongs.'
+        : works.checked && (!v('role') || !v('contact')) ? 'Add your role and an email or phone.' : null;
+      if (missing) { error.textContent = missing; error.hidden = false; return; }
+      error.hidden = true;
+      const button = form.querySelector<HTMLButtonElement>('button[type=submit]')!;
+      button.disabled = true;
+      try {
+        await reportMissing(session.user.id, { kind, name: v('name'), city: v('city'), message: v('message'), worksHere: works.checked, role: v('role'), contact: v('contact') });
+        form.reset();
+        $('[data-work]').hidden = true;
+        $('[data-ok]').hidden = false;
+      } catch {
+        error.textContent = 'That didn’t send. Please try again.';
+        error.hidden = false;
+      }
+      button.disabled = false;
+    });
+  }
+  main();
+</script>

@@ -1,0 +1,49 @@
+---
+// The wine atlas: every published region by country, then every grape by
+// colour, as the app's globe and its search ("A region, a name or a grape").
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import { COLOUR_LABEL, loadAtlas } from '../../lib/wine';
+import { loadEstates } from '../../lib/venues';
+import '../../styles/venue-page.css';
+
+const [{ regions, grapes }, { estates }] = await Promise.all([loadAtlas(), loadEstates()]);
+const byCountry = new Map<string, typeof regions>();
+for (const r of regions) (byCountry.get(r.country ?? 'Elsewhere') ?? byCountry.set(r.country ?? 'Elsewhere', []).get(r.country ?? 'Elsewhere')!).push(r);
+const countries = [...byCountry.entries()].sort((a, b) => a[0].localeCompare(b[0]));
+for (const [, list] of countries) list.sort((a, b) => a.name.localeCompare(b.name));
+const colours = [...new Set(grapes.map((g) => g.colour))];
+const estateCount = new Map<string, number>();
+for (const e of estates) if (e.wineRegionId) estateCount.set(e.wineRegionId, (estateCount.get(e.wineRegionId) ?? 0) + 1);
+const anchor = (s: string) => s.toLowerCase().replace(/[^a-z]+/g, '-');
+---
+<Base title="The wine atlas" description="Wine regions and grapes: what each tastes like, the names on a wine list, and the estates there." current="guides">
+  <PageHeader eyebrow={`${regions.length} regions · ${grapes.length} grapes`} title="The wine atlas" intro="Where a wine comes from and what it tastes like: the regions, their grapes and the names you’ll meet on a wine list." />
+  <div class="wrap vp-index">
+    <nav class="jump" aria-label="Countries">{countries.map(([c]) => <a href={`#${anchor(c)}`}>{c}</a>)}<a href="#grapes">Grapes</a><a href="/estates">Wine estates</a></nav>
+    {countries.map(([c, list]) => (
+      <section class="country" id={anchor(c)}>
+        <h2>{c}</h2>
+        <ul class="grid">
+          {list.map((r) => (
+            <li><a href={`/wine/${r.slug}`}><span class="n">{r.name}</span><span class="m">{[r.grapes.slice(0, 2).map((g) => g.name).join(', '), estateCount.get(r.id) ? `${estateCount.get(r.id)} estate${estateCount.get(r.id) === 1 ? '' : 's'}` : null].filter(Boolean).join(' · ')}</span></a></li>
+          ))}
+        </ul>
+      </section>
+    ))}
+    <section class="country" id="grapes">
+      <h2>Grapes</h2>
+      {colours.map((c) => (
+        <>
+          <p class="muted" style="margin: 24px 0 8px; font-size: 14px;">{COLOUR_LABEL[c] ?? c}</p>
+          <ul class="grid">
+            {grapes.filter((g) => g.colour === c).sort((a, b) => a.name.localeCompare(b.name)).map((g) => (
+              <li><a href={`/wine/grapes/${g.slug}`}><span class="n">{g.name}</span><span class="m">{g.regions.length ? `${g.regions.length} region${g.regions.length === 1 ? '' : 's'}` : ''}</span></a></li>
+            ))}
+          </ul>
+        </>
+      ))}
+    </section>
+    <div style="height: 96px;"></div>
+  </div>
+</Base>

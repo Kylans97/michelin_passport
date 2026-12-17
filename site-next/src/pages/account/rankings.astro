@@ -1,0 +1,91 @@
+---
+// My Rankings, as the Passport's rankings tab: every restaurant or hotel
+// the member rated, averaged per place over the chosen score and year
+// (rankings_view_model.dart). Restaurants and hotels are never mixed.
+import Base from '../../layouts/Base.astro';
+import PageHeader from '../../components/PageHeader.astro';
+import '../../styles/account.css';
+import '../../styles/discover.css';
+---
+<Base title="My Rankings" description="Your own rankings, from your visits and stays." noindex>
+  <PageHeader eyebrow='<a href="/account/passport">Passport</a>' title="My Rankings" intro="Your places, ranked by your own scores." />
+  <div class="wrap account-body">
+    <div class="tabs" role="tablist" aria-label="Restaurants or hotels">
+      <button type="button" role="tab" aria-selected="true" data-type="restaurant">Restaurants</button>
+      <button type="button" role="tab" aria-selected="false" data-type="hotel">Hotels</button>
+    </div>
+    <div class="dc-controls">
+      <label>Ranked by <select data-dimension></select></label>
+      <label>Year <select data-year><option value="">All time</option></select></label>
+    </div>
+    <p class="empty" data-loading>Loading…</p>
+    <p class="notice error" data-error hidden>Could not load rankings</p>
+    <p class="empty" data-empty hidden></p>
+    <ol class="saved-list" data-list></ol>
+  </div>
+</Base>
+<script>
+  import { requireSession } from '../../lib/account/client';
+  import { el } from '../../lib/account/catalogue';
+  import { DIMENSION_LABEL, DIMENSIONS, myRatedVisits, rank, venueInfo, type Dimension } from '../../lib/account/discover';
+  const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
+
+  async function main() {
+    const session = await requireSession();
+    try {
+      const visits = await myRatedVisits(session.user.id);
+      const info = await venueInfo(visits.map((v) => ({ type: v.type, id: v.id })));
+      let type: 'restaurant' | 'hotel' = 'restaurant';
+      let dimension: Dimension = 'overall';
+      const dimSelect = $<HTMLSelectElement>('[data-dimension]');
+      const yearSelect = $<HTMLSelectElement>('[data-year]');
+      const years = [...new Set(visits.map((v) => Number(v.visitedOn.slice(0, 4))))].sort((a, b) => b - a);
+      for (const y of years) { const o = el('option', undefined, String(y)); o.value = String(y); yearSelect.append(o); }
+
+      const fillDimensions = () => {
+        dimSelect.replaceChildren(...DIMENSIONS[type].map((d) => { const o = el('option', undefined, DIMENSION_LABEL[d]); o.value = d; return o; }));
+        if (!DIMENSIONS[type].includes(dimension)) dimension = 'overall';
+        dimSelect.value = dimension;
+      };
+      const render = () => {
+        const year = yearSelect.value ? Number(yearSelect.value) : null;
+        const ranked = rank(visits, type, dimension, year, info);
+        const ol = $('[data-list]');
+        ol.replaceChildren(...ranked.map((r, i) => {
+          const li = el('li', 'dc-rank');
+          li.append(el('span', 'n', String(i + 1)));
+          const box = el('div');
+          const name = el('p', 'saved-name');
+          if (r.href) { const a = el('a', undefined, r.name); a.href = r.href; name.append(a); } else name.textContent = r.name;
+          const meta = el('p', 'saved-meta');
+          if (r.award) meta.append(el('span', 'gold', r.award), ' · ');
+          meta.append(r.place);
+          box.append(name, meta);
+          const score = el('span', 'score', r.average.toFixed(1));
+          score.append(el('small', undefined, type === 'hotel' ? (r.count === 1 ? '1 stay' : `${r.count} stays`) : (r.count === 1 ? '1 visit' : `${r.count} visits`)));
+          li.append(box, score);
+          return li;
+        }));
+        const anyOfType = visits.some((v) => v.type === type && Object.values(v.scores).some((s) => s !== null));
+        $('[data-empty]').textContent = !anyOfType
+          ? (type === 'hotel' ? 'No rated hotel stays yet.' : 'No rated restaurant visits yet.')
+          : year === null ? `No ${DIMENSION_LABEL[dimension]} ratings yet.` : `No ${DIMENSION_LABEL[dimension]} ratings in ${year}.`;
+        $('[data-empty]').hidden = ranked.length > 0;
+      };
+      document.querySelectorAll<HTMLButtonElement>('[data-type]').forEach((b) => b.addEventListener('click', () => {
+        type = b.dataset.type as 'restaurant' | 'hotel';
+        document.querySelectorAll('[data-type]').forEach((x) => x.setAttribute('aria-selected', String(x === b)));
+        fillDimensions();
+        render();
+      }));
+      dimSelect.addEventListener('change', () => { dimension = dimSelect.value as Dimension; render(); });
+      yearSelect.addEventListener('change', render);
+      fillDimensions();
+      render();
+    } catch {
+      $('[data-error]').hidden = false;
+    }
+    $('[data-loading]').hidden = true;
+  }
+  main();
+</script>
