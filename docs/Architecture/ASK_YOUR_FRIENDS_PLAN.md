@@ -5,8 +5,9 @@ chatten met vrienden, of je bijvoorbeeld kan vragen om aanbevelingen aan je
 vrienden in de app?", then, on the proposal to build a structured question
 instead of an open chat: "Ja, schrijf het plan".
 
-Status: phase 1 built on `claude/ask-your-friends-plan` (2026-12-19), migration
-`20261102500000_add_friend_asks.sql` not yet applied, app not yet in a build.
+Status: phase 1 built on `claude/ask-your-friends-plan` (2026-12-19). Migration
+`20261102500000_add_friend_asks.sql` and the `send-push` function applied to
+production 2026-12-19; the app part is not in a build yet.
 
 Decided 2026-12-19 when building phase 1 (product owner: "Het hoeft niet
 gelinkt te zijn aan een trip. Je kan ook gewoon willen gaan eten en niet weten
