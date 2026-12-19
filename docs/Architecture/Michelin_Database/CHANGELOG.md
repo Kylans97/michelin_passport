@@ -6,6 +6,24 @@ Two passes are recorded. **Pass 1** implemented `ENGINEERING_REVIEW.md`; **Pass 
 
 ---
 
+# 2026-12-19 — Ikaria Park, Wijnbar Clos and Barlotta added to the Selection (QA-631)
+
+| | |
+|---|---|
+| Applied | 2026-12-19, to production, at the product owner's request ("Kan je de volgende restaurants toevoegen: Ikaria park, restaurant wolf atelier, wijnbar clos, barlotta Amsterdam en Roest Amsterdam", then "Yes, apply"). One guarded transaction. Read back: `rest_4414` to `rest_4416` in the Selection with bio, Instagram, hours, categories; Ikaria Park Greek; Clos three prices and band 1 |
+| Migration | none |
+| Data files | `supabase/data/enrichment/editorial_selection/`: `candidates_20261219_amsterdam_ikaria_clos_barlotta.csv`, `candidates_20261219_amsterdam_ikaria_clos_barlotta_evidence.csv`, `prepared_insert_20261219_ikaria_clos_barlotta.sql` |
+
+**Sources.** Each venue's own site, BAG pins from PDOK, Instagram only where the site links it. Barlotta's site is images only: its address and the words of its bio come from the Zenchef booking page the site embeds, its hours from its own hours image. Ikaria Park's Instagram `ikariafood` is the group's account (shared with its coffee bar, not added).
+
+**Left blank:** prices for Ikaria Park and Barlotta (à la carte only); cuisine for Clos (none stated) and Barlotta ("Mediterranean" is its own word, but the catalogue has no such cuisine); opening dates.
+
+**Not added.** Wolf Atelier is already in the Selection (`rest_4239`, since 2026-11-29) and was not touched. Roest is held back: its own site prints Jacob Bontiusplaats 1, 1018 LG, which the BAG does not hold.
+
+**Tested before the write** on a local replay of every migration; a second run was refused. **Found on the way:** Cafe Binnenvisser (`rest_4288`) sits 78 m from Ikaria Park and Restobar Massalia (`rest_4233`) 53 m from Clos; both different venues, excluded from the 150 m guard by code.
+
+---
+
 # 2026-12-16 — MOS Instagram starting handle (QA-630)
 
 | | |
