@@ -38,7 +38,9 @@ export type PushType =
   | 'visit_tag_received'
   | 'group_invite_received'
   | 'hottest_place_added'
-  | 'trip_tip_received';
+  | 'trip_tip_received'
+  | 'friend_ask_received'
+  | 'friend_ask_answered';
 export type ApnsEnvironment = 'sandbox' | 'production';
 
 export interface NotificationRow {
@@ -112,6 +114,15 @@ export interface TripTipContent {
   tripId: string;
 }
 
+/// A question to friends (20261102500000): who asked it, or, for an
+/// answer to your own, the friend who answered last and the place.
+export interface FriendAskContent {
+  askId: string;
+  question: string;
+  personName: string | null;
+  venueName: string | null;
+}
+
 export interface BookingReminderContent {
   restaurantName: string;
   plannedMonth: string; // yyyy-mm-01
@@ -136,6 +147,7 @@ export interface PushStore {
   groupInviteContent(memberRowId: string): Promise<GroupInviteContent | null>;
   hottestPlaceContent(hottestPlaceId: string): Promise<HottestPlaceContent | null>;
   tripTipContent(tipId: string): Promise<TripTipContent | null>;
+  friendAskContent(askId: string, answered: boolean): Promise<FriendAskContent | null>;
   deleteDevice(token: string): Promise<void>;
   setDeviceEnvironment(token: string, environment: ApnsEnvironment): Promise<void>;
   /// Records that APNs accepted the push for at least one device
@@ -168,6 +180,8 @@ const PUSH_TYPES: ReadonlySet<string> = new Set([
   'group_invite_received',
   'hottest_place_added',
   'trip_tip_received',
+  'friend_ask_received',
+  'friend_ask_answered',
 ]);
 
 function jsonResponse(body: unknown, status: number): Response {
@@ -191,7 +205,9 @@ function wantsPush(type: PushType, pref: PreferenceRow | undefined): boolean {
       type === 'invite_link_join_request' ||
       type === 'visit_tag_received' ||
       type === 'group_invite_received' ||
-      type === 'trip_tip_received'
+      type === 'trip_tip_received' ||
+      type === 'friend_ask_received' ||
+      type === 'friend_ask_answered'
     ? pref.push_friend_requests
     : pref.push_followed_venue_events;
 }
@@ -270,6 +286,14 @@ export function tripTipCopy(c: TripTipContent): PushCopy {
   const name = c.authorName ?? 'A friend';
   const where = c.city ? `${c.venueName}, ${c.city},` : c.venueName;
   return { body: `${name} suggested ${where} for your trip.` };
+}
+
+export function friendAskCopy(c: FriendAskContent, answered: boolean): PushCopy {
+  const name = c.personName ?? 'A friend';
+  if (!answered) return { body: `${name} asks: ${c.question}` };
+  return c.venueName
+    ? { body: `${name} suggested ${c.venueName} for your question.` }
+    : { body: `${name} answered your question.` };
 }
 
 export function birthdayCopy(): PushCopy {
@@ -505,6 +529,15 @@ export async function handleRequest(
       }
       copy = hottestPlaceCopy(place);
       extra = { restaurant_id: place.restaurantId };
+    } else if (type === 'friend_ask_received' || type === 'friend_ask_answered') {
+      const answered = type === 'friend_ask_answered';
+      const ask = await store.friendAskContent(n.subject_id, answered);
+      if (!ask) {
+        console.error('send-push: question not found for notification', { notificationId: n.id });
+        continue;
+      }
+      copy = friendAskCopy(ask, answered);
+      extra = { ask_id: ask.askId };
     } else if (type === 'trip_tip_received') {
       const tip = await store.tripTipContent(n.subject_id);
       if (!tip) {
@@ -773,6 +806,32 @@ function supabaseStore(): PushStore {
         venueName: v.name as string,
         city: city?.name ?? null,
         tripId: t.trip_id as string,
+      };
+    },
+    async friendAskContent(askId, answered) {
+      const { data: a, error } = await admin.from('friend_asks')
+        .select('id, question, author_id').eq('id', askId).maybeSingle();
+      // Deleted before the push went out: nothing to say.
+      if (error || !a) return null;
+      let personId = a.author_id as string;
+      let venueName: string | null = null;
+      if (answered) {
+        const { data: x } = await admin.from('friend_ask_answers')
+          .select('author_id, entity_type, entity_id').eq('ask_id', askId)
+          .order('created_at', { ascending: false }).limit(1).maybeSingle();
+        if (!x) return null;
+        personId = x.author_id as string;
+        const { data: v } = await admin.from(x.entity_type === 'hotel' ? 'hotels' : 'restaurants')
+          .select('name').eq('id', x.entity_id).maybeSingle();
+        venueName = (v?.name as string | undefined) ?? null;
+      }
+      const { data: p } = await admin.from('profiles')
+        .select('display_name, username').eq('id', personId).maybeSingle();
+      return {
+        askId: a.id as string,
+        question: a.question as string,
+        personName: (p?.display_name as string | undefined) ?? (p?.username as string | undefined) ?? null,
+        venueName,
       };
     },
     async groupInviteContent(memberRowId) {

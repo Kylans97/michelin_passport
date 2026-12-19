@@ -26,6 +26,8 @@ import {
   timezoneCity,
   type TripTipContent,
   tripTipCopy,
+  friendAskCopy,
+  type FriendAskContent,
 } from './index.ts';
 
 const SECRET = 'test-webhook-secret';
@@ -114,6 +116,10 @@ class FakeStore implements PushStore {
     return Promise.resolve(this.hottest);
   }
   tripTip: TripTipContent | null = { authorName: 'Sam', venueName: 'Tacite', city: 'Amsterdam', tripId: 't1' };
+  friendAsk: FriendAskContent | null = { askId: 'q1', question: 'A special dinner for two', personName: 'Anna', venueName: null };
+  friendAskContent(_id: string, answered: boolean) {
+    return Promise.resolve(this.friendAsk && answered ? { ...this.friendAsk, personName: 'Bram', venueName: 'Fyr' } : this.friendAsk);
+  }
   tripTipContent(_id: string) {
     return Promise.resolve(this.tripTip);
   }
@@ -653,6 +659,44 @@ Deno.test('a trip tip removed before the push is skipped, not sent blank', async
   store.tripTip = null;
   const apns = recordingApns();
   const res = await handleRequest(req({ body: { notification_ids: ['k1'] } }), store, apns.send, SECRET, NOW);
+  assertEquals(res.status, 200);
+  assertEquals(apns.sent.length, 0);
+});
+
+Deno.test('a question to friends and its answers are worded plainly', () => {
+  const c: FriendAskContent = { askId: 'q', question: 'A special dinner for two', personName: 'Anna', venueName: null };
+  assertEquals(friendAskCopy(c, false).body, 'Anna asks: A special dinner for two');
+  assertEquals(friendAskCopy({ ...c, personName: 'Bram', venueName: 'Fyr' }, true).body, 'Bram suggested Fyr for your question.');
+  assertEquals(friendAskCopy({ ...c, personName: null }, true).body, 'A friend answered your question.');
+});
+
+Deno.test('questions and answers are pushed under the friends toggle, with the ask id', async () => {
+  const store = new FakeStore();
+  store.notifications = [
+    { id: 'n1', recipient_id: 'u1', type: 'friend_ask_received', subject_id: 'q1' },
+    { id: 'n2', recipient_id: 'u1', type: 'friend_ask_answered', subject_id: 'q1' },
+  ];
+  store.devices = [DEVICE];
+  let apns = recordingApns();
+  await handleRequest(req({ body: { notification_ids: ['n1', 'n2'] } }), store, apns.send, SECRET, NOW);
+  assertEquals(apns.sent.length, 2);
+  const payloads = apns.sent.map((m) => m.payload as Record<string, unknown>);
+  assertEquals(payloads.map((p) => p.type).sort(), ['friend_ask_answered', 'friend_ask_received']);
+  assert(payloads.every((p) => p.ask_id === 'q1'));
+
+  store.preferences = [{ user_id: 'u1', push_friend_requests: false, push_followed_venue_events: true }];
+  apns = recordingApns();
+  await handleRequest(req({ body: { notification_ids: ['n1', 'n2'] } }), store, apns.send, SECRET, NOW);
+  assertEquals(apns.sent.length, 0);
+});
+
+Deno.test('a question deleted before the push is skipped, not sent blank', async () => {
+  const store = new FakeStore();
+  store.notifications = [{ id: 'n1', recipient_id: 'u1', type: 'friend_ask_received', subject_id: 'q1' }];
+  store.devices = [DEVICE];
+  store.friendAsk = null;
+  const apns = recordingApns();
+  const res = await handleRequest(req({ body: { notification_ids: ['n1'] } }), store, apns.send, SECRET, NOW);
   assertEquals(res.status, 200);
   assertEquals(apns.sent.length, 0);
 });
