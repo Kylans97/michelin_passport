@@ -66,6 +66,14 @@ export async function loadProfile(): Promise<Profile> {
   };
 }
 
+/** "Stamps for restaurants only" (profiles.passport_restaurants_only,
+ *  20261102490000). Null before that migration: the setting stays hidden. */
+export async function loadRestaurantsOnly(): Promise<boolean | null> {
+  const { data, error } = await db().from('profiles').select('passport_restaurants_only').eq('id', await uid()).maybeSingle();
+  if (error || !data) return null;
+  return (data as { passport_restaurants_only: boolean }).passport_restaurants_only === true;
+}
+
 /** One update of the member's own row. A taken or malformed username
  *  comes back as the app's message. */
 export async function saveProfile(fields: Record<string, unknown>): Promise<void> {

@@ -50,6 +50,7 @@ import 'delete_account_screen.dart';
 import 'journey_card.dart';
 import 'journey_metrics.dart';
 import 'my_venues_screen.dart';
+import 'passport_settings_screen.dart';
 import 'privacy_settings_screen.dart';
 import '../notifications/push_service.dart';
 import 'widgets/independence_note.dart';
@@ -453,6 +454,15 @@ class _ProfileScreenState extends State<ProfileScreen> {
                   icon: Icons.lock_outline_rounded,
                   label: 'Privacy',
                   onTap: _openPrivacySettings,
+                ),
+                _SettingsRow(
+                  icon: Icons.approval_outlined,
+                  label: 'Passport',
+                  onTap: () => Navigator.of(context).push(
+                    MaterialPageRoute<void>(
+                      builder: (_) => const PassportSettingsScreen(),
+                    ),
+                  ),
                 ),
                 // The only way into the concierge for now (product owner,
                 // 2026-12-16): off Discover until it works well enough.

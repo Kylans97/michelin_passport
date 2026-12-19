@@ -2,10 +2,11 @@
 // (lib/features/passport/own_passport_loader.dart, passport_stamp_source
 // .dart, passport_booklet_data.dart): one stamp per stamping visit, stay
 // and confirmed event attendance, never per venue; awards as they were at
-// the visit; every year. A restaurant visit stamps only when the server's
-// earns_stamp(visits) says so (a MICHELIN star or World's 50 Best at the
-// visit, 20261101930000); every visit, stamp or not, is kept in [entries]
-// for the Visited list and the globe. Nothing here writes: a stamp is made
+// the visit; every year. Every visit stamps (20261102490000) unless the
+// member chose "Restaurants only" in Settings: then a stay or an event
+// doesn't. For visits and stays the server's earns_stamp(visits) says so,
+// for events the member's own setting; every visit, stamp or not, is kept
+// in [entries] for the Visited list and the globe. Nothing here writes: a stamp is made
 // only in the app, when a visit is recorded or attendance confirmed.
 import { supabase } from './client';
 import { catalogue } from './catalogue';
@@ -31,7 +32,7 @@ export interface Stamp {
   longitude: number | null;
   /** The venue or event id, so repeat visits collapse to one pin on the globe. */
   placeId: string;
-  /** Whether this visit earns a stamp; always true for stays and events. */
+  /** Whether this visit earns a stamp: always, unless the member chose "Restaurants only" (then not for stays and events). */
   earnsStamp: boolean;
 }
 
@@ -68,12 +69,16 @@ interface EventRow { id: string; name: string; start_date: string; city: string 
 
 export async function loadPassport(userId: string): Promise<Passport> {
   const db = supabase();
-  const [profile, visits, attendance] = await Promise.all([
+  const [profile, visits, attendance, setting] = await Promise.all([
     db.from('profiles').select('display_name, username, member_number').eq('id', userId).maybeSingle(),
     db.from('visits').select('id, entity_type, entity_id, visited_on, stars_at_visit, keys_at_visit, earns_stamp').eq('user_id', userId),
     db.from('event_confirmed_attendance').select('id, event_id').eq('user_id', userId),
+    // Its own read: before 20261102490000 the column is missing, and then
+    // every visit keeps its stamp.
+    db.from('profiles').select('passport_restaurants_only').eq('id', userId).maybeSingle(),
   ]);
   for (const r of [profile, visits, attendance]) if (r.error) throw r.error;
+  const restaurantsOnly = !setting.error && (setting.data as { passport_restaurants_only?: boolean } | null)?.passport_restaurants_only === true;
   const visitRows = (visits.data ?? []) as VisitRow[];
   const attendanceRows = (attendance.data ?? []) as { id: string; event_id: string }[];
 
@@ -103,7 +108,7 @@ export async function loadPassport(userId: string): Promise<Passport> {
 
   const stamps: Stamp[] = [];
   for (const v of visitRows) {
-    const base = { id: v.id, date: v.visited_on, href: `/account/visit?id=${v.id}`, placeId: v.entity_id, eventType: null, earnsStamp: v.entity_type === 'hotel' || v.earns_stamp !== false };
+    const base = { id: v.id, date: v.visited_on, href: `/account/visit?id=${v.id}`, placeId: v.entity_id, eventType: null, earnsStamp: v.earns_stamp !== false && !(restaurantsOnly && v.entity_type === 'hotel') };
     if (v.entity_type === 'restaurant') {
       const built = cat.r[v.entity_id];
       const other = liveRestaurants.get(v.entity_id);
@@ -137,7 +142,7 @@ export async function loadPassport(userId: string): Promise<Passport> {
     stamps.push({
       id: a.id, kind: 'event', name: e.name, city: e.city ?? '', countryCode: e.country_code, date: e.start_date,
       stars: null, keys: null, eventType: TYPE_LABELS[e.event_type ?? ''] ?? 'Event',
-      href: built ? `/events/${built[0]}` : null, latitude: e.latitude, longitude: e.longitude, placeId: e.id, earnsStamp: true,
+      href: built ? `/events/${built[0]}` : null, latitude: e.latitude, longitude: e.longitude, placeId: e.id, earnsStamp: !restaurantsOnly,
     });
   }
 

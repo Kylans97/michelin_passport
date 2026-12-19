@@ -28,6 +28,10 @@ class OwnPassport {
   final String holderName;
   final String? avatarUrl;
 
+  /// The member's "Restaurants only" setting (20261102490000): when true,
+  /// only restaurant visits are stamped.
+  final bool restaurantsOnly;
+
   // Null only for the handful of pre-existing test accounts
   // 20260925120000_add_profiles_member_number.sql deliberately left
   // unnumbered — never expected for a real member.
@@ -42,6 +46,7 @@ class OwnPassport {
     this.vineyardEntries = const [],
     required this.holderName,
     required this.avatarUrl,
+    this.restaurantsOnly = false,
     required this.memberNumber,
     required this.countryNameByCode,
   });
@@ -102,6 +107,14 @@ Future<OwnPassport> loadOwnPassport(SupabaseClient client) async {
     // — a profile-load failure never blocks Passport itself.
   }
 
+  // Before 20261102490000, or if it fails: every visit keeps its stamp.
+  var restaurantsOnly = false;
+  try {
+    restaurantsOnly =
+        await ProfileRepository(client).getPassportRestaurantsOnly(uid) ??
+        false;
+  } catch (_) {}
+
   var countryNameByCode = <String, String>{};
   try {
     final countries = await getAllCountries(client);
@@ -117,6 +130,7 @@ Future<OwnPassport> loadOwnPassport(SupabaseClient client) async {
       eventEntries: eventEntries,
       journeyEntries: journeyEntries,
       vineyardEntries: vineyardEntries,
+      restaurantsOnly: restaurantsOnly,
     ),
     entries: entries,
     eventEntries: eventEntries,
@@ -124,6 +138,7 @@ Future<OwnPassport> loadOwnPassport(SupabaseClient client) async {
     vineyardEntries: vineyardEntries,
     holderName: name,
     avatarUrl: avatarUrl,
+    restaurantsOnly: restaurantsOnly,
     memberNumber: memberNumber,
     countryNameByCode: countryNameByCode,
   );

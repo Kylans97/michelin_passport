@@ -38,7 +38,7 @@ export const APP_FEATURES: AppFeature[] = [
   {
     kicker: 'Passport',
     title: 'Keep every evening',
-    text: "A stamp for every starred or World's 50 Best restaurant, every stay, journey and estate visit, with your scores, notes, photos and the wines you drank. Every other restaurant is kept in Visited, so you can always find it again. A stamp from an event comes only once you have actually been there.",
+    text: "A stamp for every visit: restaurants, hotels, wine estates, trains and ships, with your scores, notes, photos and the wines you drank. Prefer stamps for restaurants only? That is one switch in Settings. A stamp from an event comes only once you have actually been there.",
   },
   {
     kicker: 'Friends',

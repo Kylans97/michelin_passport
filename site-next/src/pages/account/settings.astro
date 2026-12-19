@@ -1,6 +1,6 @@
 ---
 // Settings, as the app's: privacy (found in Find Friends, the Cellar
-// shared with friends), notifications, password, two-step sign-in,
+// shared with friends), the Passport (stamps for restaurants only), notifications, password, two-step sign-in,
 // blocked members and deleting the account. Every text is the app's.
 import Base from '../../layouts/Base.astro';
 import PageHeader from '../../components/PageHeader.astro';
@@ -26,6 +26,15 @@ import '../../styles/venue-editor.css';
         </label>
         <p class="ve-error" data-privacy-error hidden>Could not update. Please try again.</p>
         <p class="st-links"><a href="/account/notifications">Notification settings</a> · <a href="/account/friends">Blocked users</a></p>
+      </section>
+
+      <section class="ve-card" data-passport-card hidden>
+        <h2>Passport</h2>
+        <label class="st-toggle">
+          <span class="ve-switch"><input type="checkbox" data-restaurants-only /><span></span></span>
+          <span><b>Stamps for restaurants only</b><small>Every visit earns a stamp: restaurants, hotels, events, wine estates, trains and ships. Switch this on to keep stamps for restaurant visits only. Nothing is deleted: every visit stays in your Passport lists. Friends see your Passport with this setting.</small></span>
+        </label>
+        <p class="ve-error" data-passport-error hidden>Could not update. Please try again.</p>
       </section>
 
       <section class="ve-card" data-password-card>
@@ -104,7 +113,7 @@ import '../../styles/venue-editor.css';
   import { requireSession } from '../../lib/account/client';
   import { toast } from '../../lib/account/venue-page';
   import {
-    changePassword, confirmFactor, deleteAccount, factors, hasPassword, loadProfile, removeFactor, saveProfile, startFactor, type Factor,
+    changePassword, confirmFactor, deleteAccount, factors, hasPassword, loadProfile, loadRestaurantsOnly, removeFactor, saveProfile, startFactor, type Factor,
   } from '../../lib/account/profile';
 
   const $ = <T extends HTMLElement>(s: string) => document.querySelector<T>(s)!;
@@ -127,6 +136,21 @@ import '../../styles/venue-editor.css';
       try { await saveProfile({ [box.dataset.pref!]: box.checked }); } catch { box.checked = !box.checked; $('[data-privacy-error]').hidden = false; }
       box.disabled = false;
     }));
+
+    // ── Passport (20261102490000): its own read, so the card stays hidden
+    // until the setting exists. ──
+    const only = await loadRestaurantsOnly().catch(() => null);
+    if (only !== null) {
+      const box = $<HTMLInputElement>('[data-restaurants-only]');
+      box.checked = only;
+      $('[data-passport-card]').hidden = false;
+      box.addEventListener('change', async () => {
+        $('[data-passport-error]').hidden = true;
+        box.disabled = true;
+        try { await saveProfile({ passport_restaurants_only: box.checked }); } catch { box.checked = !box.checked; $('[data-passport-error]').hidden = false; }
+        box.disabled = false;
+      });
+    }
 
     // ── Password ──
     const withPassword = await hasPassword().catch(() => true);

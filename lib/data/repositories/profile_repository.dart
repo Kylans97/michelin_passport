@@ -239,6 +239,34 @@ class ProfileRepository {
         .eq('id', userId);
   }
 
+  /// Passport stamps for restaurant visits only
+  /// (`profiles.passport_restaurants_only`, 20261102490000). The caller's
+  /// own row only. Null before that migration is applied, so the setting
+  /// stays out of sight and every visit keeps its stamp.
+  Future<bool?> getPassportRestaurantsOnly(String userId) async {
+    try {
+      final row = await _client
+          .from('profiles')
+          .select('passport_restaurants_only')
+          .eq('id', userId)
+          .limit(1)
+          .single();
+      return row['passport_restaurants_only'] as bool? ?? false;
+    } on PostgrestException {
+      return null;
+    }
+  }
+
+  Future<void> setPassportRestaurantsOnly({
+    required String userId,
+    required bool value,
+  }) async {
+    await _client
+        .from('profiles')
+        .update({'passport_restaurants_only': value})
+        .eq('id', userId);
+  }
+
   // ── Avatar (PROFILE UI REDESIGN V1 — proposed, not yet applied) ────────
   //
   // Mirrors PhotoRepository's own upload/resolve/remove shape exactly —

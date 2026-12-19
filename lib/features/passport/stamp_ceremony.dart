@@ -106,20 +106,18 @@ Future<void> celebrateNewStamp(
       : stampCeremonyPageIndex(volume, stamp.id);
   if (!context.mounted) return;
   if (volume == null || pageIndex == null) {
-    // Saved, but no stamp: a restaurant without a star or a World's 50
-    // Best listing at the visit (20261101930000). Say where it went.
-    final noStamp =
-        stamp.isVisit &&
-        passport.entries.any(
-          (e) => e.visits.any((v) => v.id == stamp.id && !v.earnsStamp),
-        );
-    if (noStamp) {
-      trackFeatureUsed(AnalyticsEvent.visitSavedWithoutStamp);
+    // Saved, but no stamp: the member chose "Restaurants only" in
+    // Settings (20261102490000) and this is a stay, an event, an estate or
+    // a journey. Say where it went.
+    if (passport.restaurantsOnly) {
+      if (stamp.isVisit) {
+        trackFeatureUsed(AnalyticsEvent.visitSavedWithoutStamp);
+      }
       ScaffoldMessenger.maybeOf(context)?.showSnackBar(
         const SnackBar(
           content: Text(
-            'Saved to your Visited list. Stamps are for MICHELIN starred '
-            "and World's 50 Best restaurants.",
+            'Saved. Your Passport stamps restaurants only; you can change '
+            'this in Settings.',
           ),
           duration: Duration(seconds: 4),
         ),

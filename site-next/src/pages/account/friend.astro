@@ -470,9 +470,9 @@ import '../../styles/discover.css';
       return x ? { name: x.name as string, href: null, place: [x.city_name, x.country_name].filter(Boolean).join(', '), country: '' } : null;
     };
 
-    // FriendProfileStats: stamps, not visits (20261101930000: a restaurant
-    // visit without a star or a World's 50 Best place at the time earns
-    // none), stars at each venue's latest visit.
+    // FriendProfileStats: stamps, not visits (earns_stamp: every visit,
+    // unless the friend chose "Restaurants only", 20261102490000), stars at
+    // each venue's latest visit.
     const countries = new Set<string>();
     const latestStars = new Map<string, number>();
     const scores = v.map((x) => x.rating).filter((x): x is number => x !== null);
@@ -481,7 +481,7 @@ import '../../styles/discover.css';
       if (ven?.country) countries.add(ven.country);
       if (x.entity_type === 'restaurant' && !latestStars.has(x.entity_id)) latestStars.set(x.entity_id, x.stars_at_visit ?? 0);
     }
-    $('[data-stamps]').textContent = String(v.filter((x) => x.entity_type === 'hotel' || x.earns_stamp !== false).length);
+    $('[data-stamps]').textContent = String(v.filter((x) => x.earns_stamp !== false).length);
     $('[data-countries]').textContent = String(countries.size);
     $('[data-stars]').textContent = String([...latestStars.values()].reduce((a, b) => a + b, 0));
     $('[data-score]').textContent = scores.length ? (scores.reduce((a, b) => a + b, 0) / scores.length).toFixed(1) : '—';

@@ -84,6 +84,7 @@ Event _event() => Event(
 OwnPassport _passport({
   List<Visit> visits = const [],
   List<EventConfirmedAttendance> attendances = const [],
+  bool restaurantsOnly = false,
 }) {
   final entries = visits.isEmpty
       ? <VenueEntry>[]
@@ -92,9 +93,14 @@ OwnPassport _passport({
     for (final a in attendances) EventAttendanceEntry(attendance: a, event: _event()),
   ];
   return OwnPassport(
-    volumes: buildPassportVolumes(entries: entries, eventEntries: eventEntries),
+    volumes: buildPassportVolumes(
+      entries: entries,
+      eventEntries: eventEntries,
+      restaurantsOnly: restaurantsOnly,
+    ),
     entries: entries,
     eventEntries: eventEntries,
+    restaurantsOnly: restaurantsOnly,
     holderName: 'Kylan',
     avatarUrl: null,
     memberNumber: 17,
@@ -296,31 +302,31 @@ void main() {
     );
 
     testWidgets(
-      'a visit that earns no stamp (no star or 50 Best at the time, '
-      '20261101930000) has no page: no ceremony, a quiet note instead',
+      'with "Restaurants only" (20261102490000) an event earns no stamp: '
+      'no ceremony, a note pointing to Settings instead',
       (tester) async {
         final context = await _pumpHome(tester);
-        final none = Visit(
-          id: 'v-selection',
-          userId: 'u1',
-          entityType: 'restaurant',
-          entityId: 'r-1',
-          visitedOn: DateTime(_year, 2, 1),
-          earnsStamp: false,
-        );
+        final attendance = _attendance('a-1');
         final loader = _Loader(
-          () async => _passport(visits: [_visit('v-1'), none]),
+          () async => _passport(
+            visits: [_visit('v-1')],
+            attendances: [attendance],
+            restaurantsOnly: true,
+          ),
         );
 
         await celebrateNewStamp(
           context,
-          EarnedStamp.visit(none),
+          EarnedStamp.attendance(attendance),
           load: loader.call,
         );
         await tester.pump();
 
         expect(_ceremony, findsNothing);
-        expect(find.textContaining('Saved to your Visited list'), findsOneWidget);
+        expect(
+          find.textContaining('Your Passport stamps restaurants only'),
+          findsOneWidget,
+        );
         await tester.pump(const Duration(seconds: 5));
       },
     );

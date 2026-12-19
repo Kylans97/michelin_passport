@@ -1,5 +1,6 @@
-// Stamps only for starred and World's 50 Best restaurants, every year in
-// the booklet, and the Visited list (20261101930000).
+// Which visits are stamps (20261101930000, then 20261102490000: every
+// visit, unless the member chose "Restaurants only"), every year in the
+// booklet, and the Visited list.
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
@@ -7,6 +8,7 @@ import 'package:michelin_passport/features/passport/models/passport_stamp_item.d
 import 'package:michelin_passport/features/passport/passport_booklet_data.dart';
 import 'package:michelin_passport/features/passport/visited_places_screen.dart';
 import 'package:michelin_passport/models/passport_venue.dart';
+import 'package:michelin_passport/models/hotel.dart';
 import 'package:michelin_passport/models/restaurant.dart';
 import 'package:michelin_passport/models/venue_entry.dart';
 import 'package:michelin_passport/models/visit.dart';
@@ -39,7 +41,67 @@ Visit visit(String id, String restaurantId, DateTime on, {bool stamp = true}) =>
       earnsStamp: stamp,
     );
 
+const _hotel = Hotel(
+  id: 'h1',
+  hotelCode: 'h1',
+  name: 'Test Hotel',
+  michelinKeys: 1,
+  cityName: 'Amsterdam',
+  cityId: 'c-ams',
+  countryCode: 'NL',
+  countryName: 'Netherlands',
+  flagEmoji: '🇳🇱',
+  address: '1 Test Street',
+  hasMichelinRestaurant: false,
+  restaurantCount: 0,
+);
+
+Visit stay(String id, DateTime on, {bool stamp = true}) => Visit(
+  id: id,
+  userId: 'u1',
+  entityType: 'hotel',
+  entityId: 'h1',
+  visitedOn: on,
+  earnsStamp: stamp,
+);
+
 void main() {
+  test('"Restaurants only" keeps restaurant stamps and drops the rest', () {
+    final entries = [
+      VenueEntry(
+        venue: RestaurantVenue(restaurant('r2', 'Onglet')),
+        visits: [visit('sel', 'r2', DateTime(2025, 5, 1))],
+      ),
+      VenueEntry(
+        venue: HotelVenue(_hotel),
+        visits: [stay('s1', DateTime(2025, 6, 1))],
+      ),
+    ];
+    final all = buildPassportVolumes(entries: entries, eventEntries: const []);
+    expect(all.single.items.map((i) => i.id), ['sel', 's1']);
+
+    final only = buildPassportVolumes(
+      entries: entries,
+      eventEntries: const [],
+      restaurantsOnly: true,
+    );
+    expect(only.single.items.map((i) => i.id), ['sel']);
+  });
+
+  test("a friend's stay the server says earns no stamp is left out", () {
+    final entries = [
+      VenueEntry(
+        venue: HotelVenue(_hotel),
+        visits: [stay('s1', DateTime(2025, 6, 1), stamp: false)],
+      ),
+    ];
+    expect(
+      buildPassportVolumes(entries: entries, eventEntries: const []),
+      isEmpty,
+    );
+  });
+
+
   test('a missing earns_stamp keeps the stamp', () {
     final v = Visit.fromJson({
       'id': 'v',

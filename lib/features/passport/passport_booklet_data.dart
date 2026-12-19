@@ -90,18 +90,32 @@ List<PassportVolume> buildPassportVolumes({
   required List<EventAttendanceEntry> eventEntries,
   List<JourneyTravelEntry> journeyEntries = const [],
   List<VineyardVisitEntry> vineyardEntries = const [],
+  bool restaurantsOnly = false,
 }) {
-  // Only restaurant visits that earn a stamp (20261101930000): a MICHELIN
-  // star or a World's 50 Best listing at the visit. The rest stay in the
-  // Visited list, never in the booklet.
+  // Every visit earns a stamp (20261102490000), unless the member chose
+  // "Restaurants only" in Settings. For restaurant visits and hotel stays
+  // the server says so per visit (`earns_stamp`), which also covers a
+  // friend's booklet; events, journeys and estates follow
+  // [restaurantsOnly], the owner's own setting. What gets no stamp stays in
+  // the Visited list and the lists of the Passport, never in the booklet.
   final restaurantItems = [
     for (final item in buildRestaurantStampItems(entries))
       if (item is! RestaurantStampItem || item.visit.earnsStamp) item,
   ];
-  final hotelItems = buildHotelStampItems(entries);
-  final eventItems = buildEventStampItems(eventEntries);
-  final journeyItems = buildJourneyStampItems(journeyEntries);
-  final vineyardItems = buildVineyardStampItems(vineyardEntries);
+  final hotelItems = [
+    for (final item in buildHotelStampItems(entries))
+      if (!restaurantsOnly && (item is! HotelStampItem || item.visit.earnsStamp))
+        item,
+  ];
+  final eventItems = restaurantsOnly
+      ? const <PassportStampItem>[]
+      : buildEventStampItems(eventEntries);
+  final journeyItems = restaurantsOnly
+      ? const <PassportStampItem>[]
+      : buildJourneyStampItems(journeyEntries);
+  final vineyardItems = restaurantsOnly
+      ? const <PassportStampItem>[]
+      : buildVineyardStampItems(vineyardEntries);
   final allItems = [
     ...restaurantItems,
     ...hotelItems,
