@@ -195,7 +195,7 @@ class _TripMapScreenState extends State<TripMapScreen> {
       shape: const RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
       ),
-      builder: (_) => _SpotSheet(items: cluster.items),
+      builder: (_) => TripMapSpotSheet(items: cluster.items),
     );
     if (key != null && mounted) setState(() => _selectedKey = key);
   }
@@ -345,12 +345,12 @@ class _TripMapScreenState extends State<TripMapScreen> {
               retinaMode: RetinaMode.isHighDensity(context),
               userAgentPackageName: 'app.mantelier',
             ),
-            _ClusteredMarkers(
+            TripMapClusteredMarkers(
               items: items,
               selectedKey: _selectedKey,
               onTap: _tapCluster,
             ),
-            _MapAttribution(lifted: selected != null),
+            TripMapAttribution(lifted: selected != null),
           ],
         ),
         if (selected != null)
@@ -375,12 +375,13 @@ const double _maxZoom = 18;
 
 /// The markers, re-clustered whenever the zoom changes: a child layer of
 /// the map, so [MapCamera.of] rebuilds it on every camera move.
-class _ClusteredMarkers extends StatelessWidget {
+class TripMapClusteredMarkers extends StatelessWidget {
   final List<TripMapItem> items;
   final String? selectedKey;
   final ValueChanged<TripMapCluster> onTap;
 
-  const _ClusteredMarkers({
+  const TripMapClusteredMarkers({
+    super.key,
     required this.items,
     required this.selectedKey,
     required this.onTap,
@@ -683,9 +684,9 @@ class _ClusterMarker extends StatelessWidget {
 
 /// The places at one spot, to pick one: they share a marker, since no
 /// zoom draws them apart. Pops with the chosen item's key.
-class _SpotSheet extends StatelessWidget {
+class TripMapSpotSheet extends StatelessWidget {
   final List<TripMapItem> items;
-  const _SpotSheet({required this.items});
+  const TripMapSpotSheet({super.key, required this.items});
 
   @override
   Widget build(BuildContext context) => SafeArea(
@@ -938,9 +939,9 @@ class _MapMessage extends StatelessWidget {
 
 /// MapTiler's required credit, kept visible; moved up above the selection
 /// card while one is open. Each name opens its copyright page.
-class _MapAttribution extends StatelessWidget {
+class TripMapAttribution extends StatelessWidget {
   final bool lifted;
-  const _MapAttribution({required this.lifted});
+  const TripMapAttribution({super.key, required this.lifted});
 
   @override
   Widget build(BuildContext context) {

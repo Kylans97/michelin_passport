@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/widgets/cs_header_drawing.dart';
 import '../../core/constants/app_colors.dart';
+import '../../core/theme/cs_fonts.dart';
 import '../../core/theme/cs_spacing.dart';
 import '../../core/theme/cs_surface_context.dart';
 import '../../core/theme/cs_typography.dart';
@@ -17,6 +18,7 @@ import '../explore/widgets/explore_discovery_cards.dart'
     show mantelierSelectionLabel, mantelierSelectionLine;
 import '../reports/widgets/report_missing_listing_sheet.dart';
 import '../restaurants/restaurant_detail_screen.dart';
+import 'selection_map_screen.dart';
 import 'widgets/guide_catalogue_layout.dart';
 import 'widgets/guide_catalogue_states.dart';
 import 'widgets/guide_cuisine_filter.dart';
@@ -42,6 +44,9 @@ import '../../core/analytics/impressions.dart';
 /// skipped; places without a kind yet close the list under "Also in the
 /// Selection". The count says how many places, each counted once. Without
 /// categories (an older server, or a failed lookup) it is one plain list.
+///
+/// A Map control beside the filters opens the whole Selection on a map,
+/// around the member (selection_map_screen.dart).
 ///
 /// The list ends with one quiet line inviting a suggestion, which opens
 /// the existing missing-listing sheet with "restaurant" chosen: the same
@@ -279,6 +284,19 @@ class _SelectionRestaurantGuideScreenState
                   selected: _cuisines,
                   onChanged: (c) => setState(() => _cuisines = c),
                 ),
+                // The Selection on a map, around you (2026-12-19).
+                if (all != null && all.isNotEmpty)
+                  _MapPill(
+                    onTap: () => Navigator.push(
+                      context,
+                      MaterialPageRoute<void>(
+                        builder: (_) => SelectionMapScreen(
+                          entries: all,
+                          categories: _categories,
+                        ),
+                      ),
+                    ),
+                  ),
               ],
             ),
             if (all != null) ...[
@@ -413,6 +431,46 @@ class _ChapterHeading extends StatelessWidget {
             ),
           ],
         ],
+      ),
+    ),
+  );
+}
+
+/// "Map", drawn like the country control beside it so the row reads as
+/// one set of controls.
+class _MapPill extends StatelessWidget {
+  final VoidCallback onTap;
+  const _MapPill({required this.onTap});
+
+  @override
+  Widget build(BuildContext context) => Material(
+    color: Colors.transparent,
+    child: InkWell(
+      onTap: onTap,
+      borderRadius: BorderRadius.circular(20),
+      child: Container(
+        padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 8),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(20),
+          border: Border.all(color: AppColors.subtleBorderLight, width: 0.5),
+        ),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            // As tall as the country control's arrow, so the two line up.
+            const SizedBox(height: 20),
+            const Icon(Icons.map_outlined, size: 15, color: AppColors.taupe),
+            const SizedBox(width: 6),
+            Text(
+              'Map',
+              style: CsFonts.sans(
+                color: AppColors.forestGreen,
+                fontSize: 13.5,
+                fontWeight: FontWeight.w600,
+              ),
+            ),
+          ],
+        ),
       ),
     ),
   );

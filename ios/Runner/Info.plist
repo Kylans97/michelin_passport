@@ -29,9 +29,9 @@
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
-	<string>Mantelier uses your location only while you use the app, to show gastronomic events happening near you. It never uses it in the background.</string>
+	<string>Mantelier uses your location only while you use the app, to show Selection restaurants and gastronomic events near you. It never uses it in the background.</string>
 	<key>NSLocationWhenInUseUsageDescription</key>
-	<string>Mantelier uses your location to show gastronomic events happening near you.</string>
+	<string>Mantelier uses your location to show Selection restaurants and gastronomic events near you.</string>
 	<key>NSPhotoLibraryUsageDescription</key>
 	<string>Mantelier uses your photo library so you can attach photos to your visits and stays, and submit photos for venues you manage.</string>
 	<key>CFBundleURLTypes</key>
