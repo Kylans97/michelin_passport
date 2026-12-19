@@ -21,12 +21,13 @@ import '../../styles/account.css';
         <button type="button" data-zoom="out" aria-label="Zoom out">−</button>
         <button type="button" class="whole" data-whole>Whole globe</button>
       </div>
+      <p class="zoom-hint" data-zoom-hint aria-hidden="true"></p>
       <div class="card" data-card hidden>
         <button class="close" type="button" data-close aria-label="Close">×</button>
         <div data-card-body></div>
       </div>
     </div>
-    <div class="wrap"><p class="hint">Drag to turn the globe; scroll or pinch to zoom. Tap a pin for your visits there. <a href="/account/add-places">Add places you remember →</a></p></div>
+    <div class="wrap"><p class="hint"><span data-hint-text>Drag to turn the globe; pinch to zoom.</span> Tap a pin for your visits there. <a href="/account/add-places">Add places you remember →</a></p></div>
   </section>
 
   <div class="wrap account-body">
@@ -44,7 +45,11 @@ import '../../styles/account.css';
   .kicker a { text-decoration: underline; text-underline-offset: 3px; }
   h1 { font-size: clamp(40px, 5.6vw, 68px); }
   .sub { color: var(--on-green-muted); margin: 10px 0 0; }
-  .canvas-box { position: relative; height: min(86vh, 900px); min-height: 420px; touch-action: none; cursor: grab; user-select: none; }
+  .canvas-box { position: relative; height: clamp(420px, calc(100svh - 250px), 860px); touch-action: none; cursor: grab; user-select: none; }
+  /* On a laptop a plain scroll moves the page; pinch or Cmd/Ctrl and scroll
+     zooms. A short hint over the globe says so when someone scrolls. */
+  .zoom-hint { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 10px 18px; border-radius: 999px; background: rgba(14, 36, 31, 0.86); color: var(--ivory); font-size: 15px; pointer-events: none; opacity: 0; transition: opacity 0.25s; white-space: nowrap; }
+  .zoom-hint.on { opacity: 1; }
   .canvas-box:active { cursor: grabbing; }
   canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
   .pins { position: absolute; inset: 0; pointer-events: none; }
@@ -221,6 +226,11 @@ import '../../styles/account.css';
     frame = requestAnimationFrame(spin);
   }
 
+  // Moves and wheel steps can come faster than the screen draws (a laptop
+  // trackpad sends many per frame): draw at most once a frame.
+  let pending = 0;
+  const requestDraw = () => { if (!pending) pending = requestAnimationFrame(() => { pending = 0; draw(); }); };
+
   // Drag to spin, two fingers or the wheel to zoom; any touch stops the idle spin.
   const pointers = new Map<number, { x: number; y: number }>();
   let pinchStart = 0, zoomStart = 1;
@@ -248,17 +258,44 @@ import '../../styles/account.css';
       const perPx = 180 / Math.PI / radius;
       camera = clampCamera({ ...camera, longitude: camera.longitude - (e.clientX - prev.x) * perPx, latitude: camera.latitude + (e.clientY - prev.y) * perPx });
     }
-    draw();
+    requestDraw();
   });
   const release = (e: PointerEvent) => pointers.delete(e.pointerId);
   box.addEventListener('pointerup', release);
   box.addEventListener('pointercancel', release);
+  // A trackpad pinch arrives as a wheel event with ctrlKey; so does Ctrl and
+  // the mouse wheel, and we take Cmd too. A plain scroll is left to the page,
+  // so the globe never traps it, and a short hint says how to zoom instead.
+  const mac = /Mac|iPhone|iPad/.test(navigator.platform);
+  const zoomHint = $('[data-zoom-hint]');
+  zoomHint.textContent = mac ? 'Pinch, or hold ⌘ and scroll, to zoom' : 'Pinch, or hold Ctrl and scroll, to zoom';
+  if (window.matchMedia('(pointer: fine)').matches) {
+    $('[data-hint-text]').textContent = mac
+      ? 'Drag to turn the globe; pinch or hold ⌘ and scroll to zoom, or use + and −.'
+      : 'Drag to turn the globe; pinch or hold Ctrl and scroll to zoom, or use + and −.';
+  }
+  let hintTimer = 0;
   box.addEventListener('wheel', (e) => {
+    if (!e.ctrlKey && !e.metaKey) {
+      zoomHint.classList.add('on');
+      clearTimeout(hintTimer);
+      hintTimer = window.setTimeout(() => zoomHint.classList.remove('on'), 1200);
+      return;
+    }
     e.preventDefault();
     idle = false;
-    camera = clampCamera({ ...camera, zoom: camera.zoom * Math.exp(-e.deltaY * 0.0015) });
-    draw();
+    zoomHint.classList.remove('on');
+    // Pinches send small steps, a mouse wheel large ones: cap each step so
+    // one notch is a gentle zoom rather than a jump.
+    const step = Math.max(-40, Math.min(40, e.deltaMode === 1 ? e.deltaY * 16 : e.deltaY));
+    camera = clampCamera({ ...camera, zoom: camera.zoom * Math.exp(-step * 0.012) });
+    requestDraw();
   }, { passive: false });
+  // Double click zooms in, as on a map.
+  box.addEventListener('dblclick', (e) => {
+    if ((e.target as HTMLElement).closest('button, [data-card]')) return;
+    flyTo(clampCamera({ ...camera, zoom: camera.zoom * 2 }));
+  });
   $('[data-close]').addEventListener('click', () => { card.hidden = true; });
   document.querySelectorAll<HTMLButtonElement>('[data-zoom]').forEach((b) => b.addEventListener('click', () => {
     flyTo(clampCamera({ ...camera, zoom: camera.zoom * (b.dataset.zoom === 'in' ? 2 : 0.5) }));
