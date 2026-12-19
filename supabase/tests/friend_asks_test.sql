@@ -252,6 +252,7 @@ create temp table t_city as
                                   array['00000000-0000-0000-0000-0000000000a1']::uuid[]) as id;
 select pg_temp.must_fail($q$select public.create_friend_ask('One too many', null, null, 'both', array['00000000-0000-0000-0000-0000000000a1']::uuid[])$q$, 'up to 5 open');
 select pg_temp.check((select country_code from public.friend_asks where id = (select id from t_city)) = 'NL', 'the city decides the country');
+select pg_temp.check((select country_name from public.get_friend_asks() where id = (select id from t_city)) is not null, 'the country is named');
 select pg_temp.as_user('00000000-0000-0000-0000-0000000000a1');
 select pg_temp.check(public.answer_friend_ask((select id from t_city), 'hotel', '00000000-0000-0000-0000-000000000201') is not null, 'a hotel for a hotel question');
 select pg_temp.must_fail(format($q$select public.answer_friend_ask(%L, 'restaurant', '00000000-0000-0000-0000-000000000101')$q$, (select id from t_city)), 'asks for hotels');

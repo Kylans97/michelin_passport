@@ -259,7 +259,22 @@ enum AnalyticsEvent {
   hottestPlaceOpened,
 
   /// The Challenges screen opened, from either of Community's entries.
-  challengesOpened;
+  challengesOpened,
+
+  // ── Ask your friends (20261102500000) ──────────────────────────────────
+  // Name only: no ids, no question text.
+
+  /// A member sent a question to friends.
+  friendAskCreated,
+
+  /// A friend suggested a place for a question.
+  friendAskAnswered,
+
+  /// A friend chose "No idea" on a question.
+  friendAskPassed,
+
+  /// The asker saved a suggested place to their wishlist.
+  friendAskAnswerSaved;
 
   /// The canonical `snake_case` wire name — the only place any of these
   /// strings is spelled out. A future provider adapter (or the debug
@@ -337,6 +352,10 @@ enum AnalyticsEvent {
     AnalyticsEvent.hottestPlacesSeen => 'hottest_places_seen',
     AnalyticsEvent.hottestPlaceOpened => 'hottest_place_opened',
     AnalyticsEvent.challengesOpened => 'challenges_opened',
+    AnalyticsEvent.friendAskCreated => 'friend_ask_created',
+    AnalyticsEvent.friendAskAnswered => 'friend_ask_answered',
+    AnalyticsEvent.friendAskPassed => 'friend_ask_passed',
+    AnalyticsEvent.friendAskAnswerSaved => 'friend_ask_answer_saved',
   };
 }
 

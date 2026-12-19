@@ -485,6 +485,7 @@ returns table (
   city_id uuid,
   city_name text,
   country_code text,
+  country_name text,
   wants text,
   created_at timestamptz,
   closes_at timestamptz,
@@ -500,7 +501,7 @@ set search_path = public
 as $$
   select a.id, a.author_id = auth.uid(),
          p.id, p.username, p.display_name, p.avatar_url,
-         a.question, a.city_id, c.name, a.country_code, a.wants,
+         a.question, a.city_id, c.name, a.country_code, co.name, a.wants,
          a.created_at, a.closes_at,
          a.closed_at is null and a.closes_at > now(),
          (select count(*)::integer from public.friend_ask_answers x
@@ -514,6 +515,7 @@ as $$
     from public.friend_asks a
     join public.profiles p on p.id = a.author_id
     left join public.cities c on c.id = a.city_id
+    left join public.countries co on co.country_code = a.country_code
    where public.can_see_friend_ask(a.id)
    order by a.created_at desc;
 $$;
@@ -581,11 +583,33 @@ grant execute on function public.get_friend_ask_answers(uuid) to authenticated;
 
 alter table notifications
   drop constraint notifications_type_check,
-  add constraint notifications_type_check CHECK ((type = ANY (ARRAY['friend_request_received'::text, 'friend_request_accepted'::text, 'missing_listing_added'::text, 'venue_invite_received'::text, 'venue_invite_accepted'::text, 'venue_invite_declined'::text, 'venue_claim_received'::text, 'venue_claim_approved'::text, 'venue_claim_rejected'::text, 'venue_about_approved'::text, 'venue_about_rejected'::text, 'venue_photo_approved'::text, 'venue_photo_rejected'::text, 'event_approved'::text, 'event_rejected'::text, 'trip_invite_received'::text, 'trip_invite_accepted'::text, 'followed_venue_event'::text, 'birthday'::text, 'booking_window_opening'::text, 'invite_link_accepted'::text, 'invite_link_join_request'::text, 'invite_link_join_approved'::text, 'invite_link_join_declined'::text, 'visit_tag_received'::text, 'visit_tag_accepted'::text, 'chapeau_received'::text, 'group_invite_received'::text, 'group_post_added'::text, 'group_list_added'::text, 'group_post_chapeau'::text, 'hottest_place_added'::text, 'trip_tip_received'::text, 'friend_challenge_completed'::text, 'group_challenge_completed'::text, 'friend_ask_received'::text, 'friend_ask_answered'::text])));
+  add constraint notifications_type_check check (type in (
+    'friend_request_received', 'friend_request_accepted',
+    'missing_listing_added', 'venue_invite_received',
+    'venue_invite_accepted', 'venue_invite_declined', 'venue_claim_received',
+    'venue_claim_approved', 'venue_claim_rejected', 'venue_about_approved',
+    'venue_about_rejected', 'venue_photo_approved', 'venue_photo_rejected',
+    'event_approved', 'event_rejected', 'trip_invite_received',
+    'trip_invite_accepted', 'followed_venue_event', 'birthday',
+    'booking_window_opening', 'invite_link_accepted',
+    'invite_link_join_request', 'invite_link_join_approved',
+    'invite_link_join_declined', 'visit_tag_received', 'visit_tag_accepted',
+    'chapeau_received', 'group_invite_received', 'group_post_added',
+    'group_list_added', 'group_post_chapeau', 'hottest_place_added',
+    'trip_tip_received', 'friend_challenge_completed',
+    'group_challenge_completed', 'friend_ask_received', 'friend_ask_answered'
+  ));
 
 alter table notifications
   drop constraint notifications_subject_type_check,
-  add constraint notifications_subject_type_check CHECK ((subject_type = ANY (ARRAY['friendship'::text, 'missing_listing_report'::text, 'venue_invite'::text, 'venue_claim'::text, 'venue_about_submission'::text, 'venue_photo_submission'::text, 'event'::text, 'planned_trip_member'::text, 'profile'::text, 'booking_reminder'::text, 'invite_link_redemption'::text, 'visit_companion'::text, 'visit'::text, 'event_stamp'::text, 'group_member'::text, 'group_post'::text, 'member_list'::text, 'hottest_place'::text, 'trip_tip'::text, 'challenge_completion'::text, 'group_challenge_completion'::text, 'friend_ask'::text])));
+  add constraint notifications_subject_type_check check (subject_type in (
+    'friendship', 'missing_listing_report', 'venue_invite', 'venue_claim',
+    'venue_about_submission', 'venue_photo_submission', 'event',
+    'planned_trip_member', 'profile', 'booking_reminder',
+    'invite_link_redemption', 'visit_companion', 'visit', 'event_stamp',
+    'group_member', 'group_post', 'member_list', 'hottest_place', 'trip_tip',
+    'challenge_completion', 'group_challenge_completion', 'friend_ask'
+  ));
 
 -- ============================================================
 -- 8. Push: both new types are pushed (send-push sends them under the
@@ -1312,14 +1336,39 @@ grant execute on function public.get_unread_notification_count_v14() to authenti
 
 alter table app_usage_events
   drop constraint app_usage_events_event_name_check,
-  add constraint app_usage_events_event_name_check CHECK ((event_name = ANY (ARRAY['screen_opened'::text, 'explore_search_performed'::text, 'explore_filter_applied'::text, 'event_opened'::text, 'ticket_link_opened'::text, 'event_website_opened'::text, 'explore_friends_visit_opened'::text, 'explore_friends_favourite_opened'::text, 'explore_taste_friend_opened'::text, 'explore_popular_opened'::text, 'explore_most_saved_opened'::text, 'friend_photo_opened'::text, 'friend_suggestion_added'::text, 'member_instagram_opened'::text, 'profile_about_saved'::text, 'profile_instagram_saved'::text, 'visit_saved_without_stamp'::text, 'member_list_created'::text, 'member_list_entry_added'::text, 'member_list_shared'::text, 'venue_recommendation_saved'::text, 'my_wines_globe_opened'::text, 'group_created'::text, 'group_invite_sent'::text, 'group_invite_accepted'::text, 'group_post_shared'::text, 'group_list_created'::text, 'group_list_entry_added'::text, 'profile_favourites_saved'::text, 'member_favourite_opened'::text, 'profile_channels_saved'::text, 'member_channel_opened'::text, 'hottest_places_seen'::text, 'hottest_place_opened'::text, 'challenges_opened'::text, 'friend_ask_created'::text, 'friend_ask_answered'::text, 'friend_ask_passed'::text, 'friend_ask_answer_saved'::text])));
+  add constraint app_usage_events_event_name_check check (event_name in (
+    'screen_opened', 'explore_search_performed', 'explore_filter_applied',
+    'event_opened', 'ticket_link_opened', 'event_website_opened',
+    'explore_friends_visit_opened', 'explore_friends_favourite_opened',
+    'explore_taste_friend_opened', 'explore_popular_opened',
+    'explore_most_saved_opened', 'friend_photo_opened',
+    'friend_suggestion_added', 'member_instagram_opened',
+    'profile_about_saved', 'profile_instagram_saved',
+    'visit_saved_without_stamp', 'member_list_created',
+    'member_list_entry_added', 'member_list_shared',
+    'venue_recommendation_saved', 'my_wines_globe_opened', 'group_created',
+    'group_invite_sent', 'group_invite_accepted', 'group_post_shared',
+    'group_list_created', 'group_list_entry_added',
+    'profile_favourites_saved', 'member_favourite_opened',
+    'profile_channels_saved', 'member_channel_opened', 'hottest_places_seen',
+    'hottest_place_opened', 'challenges_opened', 'friend_ask_created',
+    'friend_ask_answered', 'friend_ask_passed', 'friend_ask_answer_saved'
+  ));
 
 alter table app_usage_events
   drop constraint app_usage_events_screen_check,
-  add constraint app_usage_events_screen_check CHECK ((screen = ANY (ARRAY['explore'::text, 'passport'::text, 'news'::text, 'community'::text, 'profile'::text, 'events'::text, 'guides'::text, 'map'::text, 'friends'::text, 'friend_profile'::text, 'notifications'::text, 'trip_detail'::text, 'visited'::text, 'member_friends'::text, 'find_friends'::text, 'member_lists'::text, 'member_list'::text, 'groups'::text, 'group'::text, 'friend_asks'::text, 'friend_ask'::text])));
+  add constraint app_usage_events_screen_check check (screen in (
+    'explore', 'passport', 'news', 'community', 'profile', 'events',
+    'guides', 'map', 'friends', 'friend_profile', 'notifications',
+    'trip_detail', 'visited', 'member_friends', 'find_friends',
+    'member_lists', 'member_list', 'groups', 'group', 'friend_asks',
+    'friend_ask'
+  ));
 
 alter table content_reports
   drop constraint content_reports_content_type_check,
-  add constraint content_reports_content_type_check CHECK ((content_type = ANY (ARRAY['photo'::text, 'rating'::text, 'profile'::text, 'event'::text, 'friend_ask_answer'::text])));
+  add constraint content_reports_content_type_check check (content_type in (
+    'photo', 'rating', 'profile', 'event', 'friend_ask_answer'
+  ));
 
 commit;

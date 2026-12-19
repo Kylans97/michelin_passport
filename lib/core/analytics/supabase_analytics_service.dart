@@ -94,6 +94,10 @@ class SupabaseAnalyticsService implements AnalyticsService {
     AnalyticsEvent.hottestPlacesSeen,
     AnalyticsEvent.hottestPlaceOpened,
     AnalyticsEvent.challengesOpened,
+    AnalyticsEvent.friendAskCreated,
+    AnalyticsEvent.friendAskAnswered,
+    AnalyticsEvent.friendAskPassed,
+    AnalyticsEvent.friendAskAnswerSaved,
   };
 
   /// Never throws, never awaited by the caller (matches the abstract

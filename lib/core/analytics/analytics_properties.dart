@@ -172,7 +172,9 @@ enum AnalyticsScreen {
   memberLists,
   memberList,
   groups,
-  group;
+  group,
+  friendAsks,
+  friendAsk;
 
   String get wireName => switch (this) {
     AnalyticsScreen.explore => 'explore',
@@ -194,6 +196,8 @@ enum AnalyticsScreen {
     AnalyticsScreen.memberList => 'member_list',
     AnalyticsScreen.groups => 'groups',
     AnalyticsScreen.group => 'group',
+    AnalyticsScreen.friendAsks => 'friend_asks',
+    AnalyticsScreen.friendAsk => 'friend_ask',
   };
 }
 

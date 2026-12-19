@@ -7,9 +7,15 @@ enum ReportContentType {
   photo,
   rating,
   profile,
-  event;
+  event,
 
-  String get wireValue => name;
+  // A suggested place on a friend's question (20261102500000).
+  friendAskAnswer;
+
+  String get wireValue => switch (this) {
+    ReportContentType.friendAskAnswer => 'friend_ask_answer',
+    _ => name,
+  };
 }
 
 /// Deliberately short and generic — refined once real reports start

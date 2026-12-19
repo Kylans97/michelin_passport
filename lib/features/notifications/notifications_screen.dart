@@ -1,3 +1,4 @@
+import '../friends/asks/friend_ask_screen.dart';
 import 'package:flutter/material.dart';
 import 'notification_settings_screen.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
@@ -821,8 +822,36 @@ class _NotificationRow extends StatelessWidget {
                   ),
                 ),
         );
+      // A friend asked you where to go (20261102500000): opens the
+      // question, where you suggest a place.
+      case AppNotificationType.friendAskReceived:
+        return _NotificationTile(
+          unread: _unread,
+          leading: _avatar,
+          title: n.otherLabel,
+          description: 'Asks: ${n.askQuestion ?? 'where to go'}',
+          onTap: () => _openAsk(context, n.subjectId),
+        );
+      // Friends answered your question: one row per question, naming the
+      // friend who answered last.
+      case AppNotificationType.friendAskAnswered:
+        final count = n.askAnswerCount ?? 1;
+        return _NotificationTile(
+          unread: _unread,
+          leading: _avatar,
+          title: n.otherLabel,
+          description: count > 1
+              ? '$count suggestions for "${n.askQuestion ?? 'your question'}"'
+              : 'Suggested a place for "${n.askQuestion ?? 'your question'}"',
+          onTap: () => _openAsk(context, n.subjectId),
+        );
     }
   }
+
+  void _openAsk(BuildContext context, String askId) => Navigator.push(
+    context,
+    MaterialPageRoute<void>(builder: (_) => FriendAskScreen(askId: askId)),
+  );
 
   // Groups (20261102130000). An invitation is answered here or on the
   // group's own page; everything else opens the group.

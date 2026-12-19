@@ -1,3 +1,4 @@
+import '../friends/asks/friend_asks_section.dart';
 import 'package:flutter/material.dart';
 import 'package:supabase_flutter/supabase_flutter.dart';
 import '../../core/analytics/analytics_event.dart';
@@ -914,6 +915,8 @@ class _FriendsTabBodyState extends State<_FriendsTabBody> {
             );
           },
         ),
+        // Ask your friends (20261102500000): hidden until the server has it.
+        const FriendAsksSection(),
         FutureBuilder<(_FriendActivityData, FriendsTabExtras)>(
           future: _roundOneFuture,
           builder: (context, snap) {

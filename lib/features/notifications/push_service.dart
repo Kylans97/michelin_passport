@@ -1,3 +1,4 @@
+import '../friends/asks/friend_ask_screen.dart';
 import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:package_info_plus/package_info_plus.dart';
@@ -278,6 +279,14 @@ class PushService {
       // A friend's trip tip (20261102270000): its row opens the trip.
       case 'trip_tip_received':
         return MaterialPageRoute(builder: (_) => const NotificationsScreen());
+      // A question to friends, or answers to yours (20261102500000): the
+      // subject is the question itself.
+      case 'friend_ask_received':
+      case 'friend_ask_answered':
+        if (subjectId is! String) return null;
+        return MaterialPageRoute(
+          builder: (_) => FriendAskScreen(askId: subjectId),
+        );
       default:
         return null;
     }

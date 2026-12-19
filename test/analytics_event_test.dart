@@ -83,6 +83,10 @@ void main() {
         AnalyticsEvent.hottestPlacesSeen: 'hottest_places_seen',
         AnalyticsEvent.hottestPlaceOpened: 'hottest_place_opened',
         AnalyticsEvent.challengesOpened: 'challenges_opened',
+        AnalyticsEvent.friendAskCreated: 'friend_ask_created',
+        AnalyticsEvent.friendAskAnswered: 'friend_ask_answered',
+        AnalyticsEvent.friendAskPassed: 'friend_ask_passed',
+        AnalyticsEvent.friendAskAnswerSaved: 'friend_ask_answer_saved',
       };
 
       for (final event in AnalyticsEvent.values) {

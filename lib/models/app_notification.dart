@@ -97,7 +97,17 @@ enum AppNotificationType {
   // A group reached a challenge together (20261102320000): to every member
   // who has not muted the group, in the app only. groupId/groupName and
   // challengeTitle say which. Only get_notifications_v13.
-  groupChallengeCompleted;
+  groupChallengeCompleted,
+
+  // A friend asked you where to go (20261102500000): pushed under the
+  // friends toggle. other* is the friend who asked; askId and askQuestion
+  // say which question. Only get_notifications_v14.
+  friendAskReceived,
+
+  // Friends answered your question: one per question while unread, moved
+  // up by each new answer. other* is the friend who answered last and
+  // askAnswerCount counts every answer. Only get_notifications_v14.
+  friendAskAnswered;
 
   static AppNotificationType fromWire(String value) => switch (value) {
     'friend_request_received' => AppNotificationType.friendRequestReceived,
@@ -136,6 +146,8 @@ enum AppNotificationType {
     'friend_challenge_completed' =>
       AppNotificationType.friendChallengeCompleted,
     'group_challenge_completed' => AppNotificationType.groupChallengeCompleted,
+    'friend_ask_received' => AppNotificationType.friendAskReceived,
+    'friend_ask_answered' => AppNotificationType.friendAskAnswered,
     _ => throw ArgumentError('Unknown notification type: $value'),
   };
 
@@ -324,6 +336,12 @@ class AppNotification {
   final String? challengeTitle;
   final int? challengeFriendCount;
 
+  // A question to friends (get_notifications_v14). subjectId is the
+  // friend_asks row, the same as askId.
+  final String? askId;
+  final String? askQuestion;
+  final int? askAnswerCount;
+
   const AppNotification({
     required this.id,
     required this.type,
@@ -406,6 +424,9 @@ class AppNotification {
     this.challengeId,
     this.challengeTitle,
     this.challengeFriendCount,
+    this.askId,
+    this.askQuestion,
+    this.askAnswerCount,
   });
 
   /// A booking reminder's line: "Bookings for March 2027 at Le Pré
@@ -540,6 +561,9 @@ class AppNotification {
     challengeId: row['challenge_id'] as String?,
     challengeTitle: row['challenge_title'] as String?,
     challengeFriendCount: (row['challenge_friend_count'] as num?)?.toInt(),
+    askId: row['ask_id'] as String?,
+    askQuestion: row['ask_question'] as String?,
+    askAnswerCount: (row['ask_answer_count'] as num?)?.toInt(),
   );
 
   /// Whether a friend_request_received row should still offer
