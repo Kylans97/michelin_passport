@@ -124,6 +124,7 @@ The format follows Keep a Changelog.
   - Found while testing, fixed before commit: buttons and lists created by script did not get the page's scoped styles (Astro scopes styles to markup written in the page, so those rules need `:global`); two pages reused `data-name` and `data-save`, which the site header already uses, so the venue's name ended up in the header; and a one-day event, stored with `end_date` equal to `start_date`, could not be saved again until that end date is read as the same day.
 
 ### Changed
+- **`app_release.latest_version` raised from 1.6.0 to 1.17.0 on production**, 2026-12-19, after the product owner said 1.17 is live for everyone ("Yes, set it"). It had not been raised since 1.6.0, so no member was asked to update. Builds from 1.9.0 to 1.16.0 now show the quiet Update / Later sheet once; `minimum_version` stays 1.0.0, so nobody is locked out. Guarded on the old value and read back.
 
 - **Every visit earns a Passport stamp again.** Replaces the rule of 2026-11-29 (`20261101930000`): a restaurant visit no longer needs a MICHELIN star or a World's 50 Best place at the visit to be stamped, so Selection, Gault&Millau and regional 50 Best visits stamp too, including past ones. Part of `20261102490000` above, applied 2026-12-19: 17 of the 127 restaurant visits on production got their stamp back. The Visited list stays.
 
