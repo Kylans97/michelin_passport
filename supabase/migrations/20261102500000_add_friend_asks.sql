@@ -504,7 +504,9 @@ as $$
          a.question, a.city_id, c.name, a.country_code, co.name, a.wants,
          a.created_at, a.closes_at,
          a.closed_at is null and a.closes_at > now(),
-         (select count(*)::integer from public.friend_ask_answers x
+         -- Places, not answers: the same place from two friends is one.
+         (select count(distinct (x.entity_type, x.entity_id))::integer
+            from public.friend_ask_answers x
            where x.ask_id = a.id
              and not public.member_list_blocked(x.author_id, auth.uid())
              and public.friend_ask_are_friends(a.author_id, x.author_id)),
@@ -1169,7 +1171,8 @@ AS $function$
     fa.id,
     fa.question,
     case when fa.id is null then null else (
-      select count(*)::integer from public.friend_ask_answers x
+      select count(distinct (x.entity_type, x.entity_id))::integer
+        from public.friend_ask_answers x
        where x.ask_id = fa.id
          and not public.member_list_blocked(x.author_id, auth.uid())
          and public.friend_ask_are_friends(fa.author_id, x.author_id)

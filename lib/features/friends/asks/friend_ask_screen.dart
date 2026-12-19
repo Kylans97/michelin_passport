@@ -47,7 +47,9 @@ class _FriendAskScreenState extends State<FriendAskScreen> {
     return (ask, await _repo.answers(widget.askId));
   }
 
-  void _reload() => setState(() => _future = _load());
+  void _reload() => setState(() {
+    _future = _load();
+  });
 
   Future<void> _suggest(FriendAsk ask) async {
     final where = ask.placeLabel;
@@ -182,8 +184,7 @@ class _FriendAskScreenState extends State<FriendAskScreen> {
               onRetry: _reload,
             );
           }
-          final (ask, answers) =
-              snap.data ?? (null, const <FriendAskAnswer>[]);
+          final (ask, answers) = snap.data ?? (null, const <FriendAskAnswer>[]);
           if (ask == null) {
             return const _Message(text: 'This question is no longer here.');
           }
@@ -196,14 +197,13 @@ class _FriendAskScreenState extends State<FriendAskScreen> {
   Widget _body(FriendAsk ask, List<FriendAskAnswer> answers) {
     final suggestions = groupFriendAskAnswers(answers);
     final where = ask.placeLabel;
-    final status = ask.isOpen
-        ? 'Open until ${_date(ask.closesAt)}'
-        : 'Closed';
+    final status = ask.isOpen ? 'Open until ${_date(ask.closesAt)}' : 'Closed';
     final canSuggest = !ask.isMine && ask.isOpen;
     return RefreshIndicator(
       color: AppColors.forestGreen,
       onRefresh: () async => _reload(),
       child: ListView(
+        physics: const AlwaysScrollableScrollPhysics(),
         padding: const EdgeInsets.fromLTRB(
           CsSpacing.pageHorizontal,
           CsSpacing.sm,
@@ -214,7 +214,7 @@ class _FriendAskScreenState extends State<FriendAskScreen> {
           Row(
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
-              const EditorialBackButton(),
+              const EditorialBackButton(color: AppColors.textPrimary),
               if (ask.isMine)
                 PopupMenuButton<String>(
                   icon: const Icon(Icons.more_horiz, color: AppColors.taupe),
@@ -323,8 +323,18 @@ class _FriendAskScreenState extends State<FriendAskScreen> {
   }
 
   static const _months = [
-    'January', 'February', 'March', 'April', 'May', 'June', 'July',
-    'August', 'September', 'October', 'November', 'December',
+    'January',
+    'February',
+    'March',
+    'April',
+    'May',
+    'June',
+    'July',
+    'August',
+    'September',
+    'October',
+    'November',
+    'December',
   ];
 
   String _date(DateTime d) {
@@ -522,7 +532,7 @@ class _Message extends StatelessWidget {
           CsSpacing.pageHorizontal,
           0,
         ),
-        child: EditorialBackButton(),
+        child: EditorialBackButton(color: AppColors.textPrimary),
       ),
       Expanded(
         child: Center(

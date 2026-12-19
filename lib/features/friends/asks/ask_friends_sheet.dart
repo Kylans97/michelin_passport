@@ -134,8 +134,7 @@ class _AskFriendsSheetState extends State<AskFriendsSheet> {
     });
     try {
       final send =
-          widget.send ??
-          FriendAsksRepository(Supabase.instance.client).create;
+          widget.send ?? FriendAsksRepository(Supabase.instance.client).create;
       final id = await send(
         question: question,
         cityId: _city?.id,
@@ -165,7 +164,9 @@ class _AskFriendsSheetState extends State<AskFriendsSheet> {
     maxChildSize: 0.95,
     expand: false,
     builder: (context, scrollController) => Padding(
-      padding: EdgeInsets.only(bottom: MediaQuery.of(context).viewInsets.bottom),
+      padding: EdgeInsets.only(
+        bottom: MediaQuery.of(context).viewInsets.bottom,
+      ),
       child: ListView(
         controller: scrollController,
         padding: const EdgeInsets.fromLTRB(
@@ -284,9 +285,7 @@ class _AskFriendsSheetState extends State<AskFriendsSheet> {
                     padding: const EdgeInsets.only(top: CsSpacing.md),
                     child: Text(
                       'Add friends first, then ask them.',
-                      style: CsTypography.body.copyWith(
-                        color: AppColors.taupe,
-                      ),
+                      style: CsTypography.body.copyWith(color: AppColors.taupe),
                     ),
                   );
                 }
@@ -375,11 +374,7 @@ class _PlaceRow extends StatelessWidget {
         ),
         child: Row(
           children: [
-            const Icon(
-              Icons.place_outlined,
-              size: 18,
-              color: AppColors.taupe,
-            ),
+            const Icon(Icons.place_outlined, size: 18, color: AppColors.taupe),
             const SizedBox(width: CsSpacing.sm),
             Expanded(
               child: Text(

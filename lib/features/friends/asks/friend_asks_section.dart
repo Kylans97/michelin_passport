@@ -39,7 +39,9 @@ class _FriendAsksSectionState extends State<FriendAsksSection> {
     }
   }
 
-  void _reload() => setState(() => _future = _load());
+  void _reload() => setState(() {
+    _future = _load();
+  });
 
   Future<void> _ask() async {
     final id = await showAskFriendsSheet(context);
@@ -146,7 +148,9 @@ class FriendAskRow extends StatelessWidget {
     ].join(' · ');
     return Semantics(
       button: true,
-      label: '$eyebrow: ${ask.question}. $meta',
+      label: meta.isEmpty
+          ? '$eyebrow: ${ask.question}'
+          : '$eyebrow: ${ask.question}. $meta',
       excludeSemantics: true,
       child: Material(
         color: Colors.transparent,
@@ -219,7 +223,9 @@ class _FriendAsksScreenState extends State<FriendAsksScreen> {
     trackScreenOpened(AnalyticsScreen.friendAsks);
   }
 
-  void _reload() => setState(() => _future = _repo.list());
+  void _reload() => setState(() {
+    _future = _repo.list();
+  });
 
   Future<void> _open(String id) async {
     await Navigator.push(
@@ -254,7 +260,7 @@ class _FriendAsksScreenState extends State<FriendAsksScreen> {
             children: [
               const Align(
                 alignment: Alignment.centerLeft,
-                child: EditorialBackButton(),
+                child: EditorialBackButton(color: AppColors.textPrimary),
               ),
               const SizedBox(height: CsSpacing.lg),
               Text(

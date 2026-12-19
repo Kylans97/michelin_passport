@@ -5,7 +5,17 @@ chatten met vrienden, of je bijvoorbeeld kan vragen om aanbevelingen aan je
 vrienden in de app?", then, on the proposal to build a structured question
 instead of an open chat: "Ja, schrijf het plan".
 
-Status: plan only. Nothing built, no migration written.
+Status: phase 1 built on `claude/ask-your-friends-plan` (2026-12-19), migration
+`20261102500000_add_friend_asks.sql` not yet applied, app not yet in a build.
+
+Decided 2026-12-19 when building phase 1 (product owner: "Het hoeft niet
+gelinkt te zijn aan een trip. Je kan ook gewoon willen gaan eten en niet weten
+wat er leuk zou zijn"): a question needs no trip and no place; "anywhere" is
+the default. The five open questions below were taken as proposed. Two
+changes in building: thanking with Chapeau moves to phase 2 (a Chapeau on an
+answer would reach older builds as a Chapeau notification they cannot name),
+and an answer's author is named only to the asker and to the answerer's own
+friends; to the other friends asked it is "a friend of" the asker.
 
 ## What it is
 

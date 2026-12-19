@@ -288,9 +288,7 @@ class _SuggestPlaceSheetState extends State<_SuggestPlaceSheet> {
                     color: AppColors.textPrimary,
                   ),
                   decoration: InputDecoration(
-                    hintText: scoped
-                        ? 'Search $_what there'
-                        : 'Search $_what',
+                    hintText: scoped ? 'Search $_what there' : 'Search $_what',
                     hintStyle: CsTypography.editorialBody.copyWith(
                       color: AppColors.taupe,
                     ),
